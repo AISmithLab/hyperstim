@@ -18,6 +18,14 @@ Research experiments on YouTube videos, kept apart from the website.
 
 Each experiment folder has a `PLAN.md`: question, hypotheses, method, steps, results so far, open questions. Decisions are marked _(human decision)_ in place, as in the website's plans.
 
+## Long jobs
+
+A job that runs for hours (a search, a batch of reports) runs detached, as a `systemd-run --user --unit=<name>` unit, not as a background task of an agent session _(human decision, 2026-11-12: on 2026-11-11 a run died with its session's out-of-memory kill and nothing ran for 8 h)_.
+
+- **Ask the team how much memory it may use** before starting it (`-p MemoryMax=… -p MemoryHigh=…`): it depends on what else runs on the server then. Off-peak a job may use most of it; at peak a large one could bring the site down.
+- Measure each step's peak memory (`/usr/bin/time -f %M`) before running workers in parallel.
+- Write a progress file the next session can read, so a job can be checked and resumed without its session.
+
 ## YouTube budget
 
 Experiments share the server's IP and Data API key with the collector and live analysis (plan 013). A YouTube block stops all three: the first one (2026-11-01) came after ~5 downloads in 1 h / 121 in 24 h and lasted 6–10 h; the latest was 2026-11-10 02:39 UTC.
