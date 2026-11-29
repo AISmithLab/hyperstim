@@ -97,7 +97,7 @@ JOB_MEANING = {
     "discovery": "Searches for new channels, weekly.",
     "waiting-channels": "Reads the subscribers of the channels waiting to join, weekly; they set "
     "the order the channels join in. Reported after a week without a good run.",
-    "offline-check": "Checks monthly that the dataset's videos are still online.",
+    "offline-check": "Checks weekly that the dataset's videos are still online.",
     "repair": "Fills in missing titles, channel names and dates, so waiting videos can go on "
     "the site.",
     "export": "Writes the files the site's API reads; new videos don't show until it works.",

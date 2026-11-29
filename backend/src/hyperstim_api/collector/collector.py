@@ -2,7 +2,7 @@
 
 `Collector.tick()` does whatever is due and says how long to wait before the next tick:
 read channels' newest uploads (daily) and new channels' full lists, run a few discovery
-searches (each query weekly), re-check near misses (monthly), dataset videos (monthly) and
+searches (each query weekly), re-check near misses (monthly), dataset videos (weekly) and
 the dataset channels' names (weekly), fill gaps (daily), check the uploads the channel-first
 rule needs next, and download and measure the next eligible one when the pace allows.
 
@@ -70,7 +70,7 @@ CHANNELS_PER_TICK = 25  # newest-uploads reads per tick, so other work isn't hel
 MAX_PAGES = 200  # pages of a channel's uploads read in one go (50 a page); more on the next tick
 CHECK_BATCHES_PER_TICK = 10  # of 50 uploads, so years with few eligible ones can't hold a tick
 LEFT_OUT_CHECKS_PER_DAY = 50  # uploads of left-out channels checked beyond the others
-OFFLINE_EVERY_S = 30 * DAY_S
+OFFLINE_EVERY_S = 7 * DAY_S
 BLOCK_WAIT_S = 6 * 3600
 MAX_BLOCK_WAIT_S = 48 * 3600
 PACE_BACK_S = 3 * DAY_S  # a halved pace doubles after this long without a block, up to full
@@ -447,7 +447,7 @@ class Collector:
     # --- the dataset's videos still online -------------------------------------------
 
     def check_online(self, now: float) -> None:
-        """Re-check dataset videos not checked in a month; take out the ones still gone a day
+        """Re-check dataset videos not checked in a week; take out the ones still gone a day
         later (two checks)."""
         due = self.store.in_dataset(now - OFFLINE_EVERY_S, now, 50)
         if not due:
@@ -483,7 +483,7 @@ class Collector:
 
     def take_offline_hints(self) -> None:
         """Dataset videos whose thumbnail YouTube no longer has (the API's hints): due for the
-        offline check now, so a gone video leaves in about a day, not a month."""
+        offline check now, so a gone video leaves in about a day, not a week."""
         if self.s.analysis_dir is None:
             return
         for hint in sorted((self.s.analysis_dir / OFFLINE_HINTS).glob("*")):

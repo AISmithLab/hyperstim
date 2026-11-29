@@ -2544,6 +2544,22 @@ def test_offline_videos_are_taken_out(
     assert (row["added_v"], row["removed_v"], row["new_ch"]) == (0, 2, 0)
 
 
+def test_dataset_videos_are_checked_weekly(
+    tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
+) -> None:
+    clock = Clock()
+    collector = make_collector(tmp_path, youtube, pipeline, clock, at_floor=False)
+    due, not_yet = "pick0000001", "pick0000002"
+    collector.store.add_uploads(CHANNEL, [(due, "2020-01-01"), (not_yet, "2020-01-01")])
+    collector.store.set_state(due, "v2", online_at=clock.now - 7 * DAY_S - 60)
+    collector.store.set_state(not_yet, "v2", online_at=clock.now - 7 * DAY_S + 60)
+    youtube.video(due)
+    youtube.video(not_yet)
+    collector.check_online(clock.now)
+    online_at = dict(collector.store.db.execute("SELECT id, online_at FROM uploads").fetchall())
+    assert (online_at[due], online_at[not_yet]) == (clock.now, clock.now - 7 * DAY_S + 60)
+
+
 def test_a_missing_thumbnail_brings_the_offline_check_forward(
     tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
 ) -> None:

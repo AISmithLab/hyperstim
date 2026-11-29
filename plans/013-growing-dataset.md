@@ -133,8 +133,8 @@ Today a score is a percentile within the dataset. If that dataset grows every da
 
 ### 5. Videos that go offline: taken out and replaced _(human decision, 2026-10-26)_
 
-- Every dataset video is re-checked with the Data API once a month (spread over the days, ≈ 1 unit per 50 videos). Deleted, private or blocked in the US → taken out of the dataset (v2's rule). The site would otherwise show players that don't play. Nothing replaces it: with no number per channel-year there's no count to restore, and the sample is still "every eligible upload under `t`" _(follows from the 2026-10-26 decision in 1; the earlier "take out and replace" was for a fixed number per channel-year)_.
-- **A missing thumbnail brings the check forward** _(human decision, 2026-11-02: 12 of Nomad Kids TV's videos went offline within a week of their check and would have stayed on the site, with broken thumbnails, until the next one ~30 days later)_: when YouTube answers 404 for a dataset video's thumbnail (plan 009, Thumbnails), the API writes a hint file with the video's ID into `ANALYSIS_DIR` (`offline-hints/`, the place the collector already reads the `youtube-blocked` marker from). On its next tick the collector makes that video due for the offline check now and deletes the hint. The same two-check rule decides, so it's taken out about a day later. A video still online just keeps its place. At most one hint per video a day, since the server remembers a missing thumbnail for a day. Hints for videos not in the dataset (live checks) are ignored.
+- Every dataset video is re-checked with the Data API **once a week** (≈ 1 unit per 50 videos) _(human decision, 2026-11-29: a month left deleted videos on the site too long; was once a month)_. Deleted, private or blocked in the US → taken out of the dataset (v2's rule). The site would otherwise show players that don't play. Nothing replaces it: with no number per channel-year there's no count to restore, and the sample is still "every eligible upload under `t`" _(follows from the 2026-10-26 decision in 1; the earlier "take out and replace" was for a fixed number per channel-year)_.
+- **A missing thumbnail brings the check forward** _(human decision, 2026-11-02: 12 of Nomad Kids TV's videos went offline within a week of their check and would have stayed on the site, with broken thumbnails, until the next one ~30 days later; the check is weekly since 2026-11-29)_: when YouTube answers 404 for a dataset video's thumbnail (plan 009, Thumbnails), the API writes a hint file with the video's ID into `ANALYSIS_DIR` (`offline-hints/`, the place the collector already reads the `youtube-blocked` marker from). On its next tick the collector makes that video due for the offline check now and deletes the hint. The same two-check rule decides, so it's taken out about a day later. A video still online just keeps its place. At most one hint per video a day, since the server remembers a missing thumbnail for a day. Hints for videos not in the dataset (live checks) are ignored.
 - **Until it's taken out, the video stays as it is** _(human decision, 2026-11-02)_: its dot, score and place in the trend line and the channel's score; only its thumbnail shows the placeholder (plan 009). Then it goes as any removed video (its page says it's no longer available).
 - The reference set is not changed by this (scores stay put).
 - So the count can dip slightly; net it keeps going up. A visitor never sees it go down on an open page (9).
@@ -159,16 +159,16 @@ Two separate limits: the **Data API quota** (listing uploads, video details, cha
 **Data API quota.** 10,000 units a day per project, reset at midnight Pacific time; a search costs 100 units, every other call we use (`playlistItems.list`, `videos.list`, `channels.list`) 1 unit per page or per 50 IDs. More quota only through YouTube's compliance audit. YouTube's developer policies also say:
 
 - **One API project per client** (III.D.1.c). The site is one client, so the collector **shares the live check's project and key**; no second project to get more quota (the first draft proposed one; v2's rotation of several keys isn't an option for us). The budget below keeps the two apart instead.
-- The policies also limit storing API data to 30 days (III.E.4.d). **We don't apply that limit** _(human decision, 2026-10-26: titles, channel names and dates are publicly visible on YouTube)_: upload lists and details are kept, and updated only by the daily new-upload check and the monthly offline check (5).
+- The policies also limit storing API data to 30 days (III.E.4.d). **We don't apply that limit** _(human decision, 2026-10-26: titles, channel names and dates are publicly visible on YouTube)_: upload lists and details are kept, and updated only by the daily new-upload check and the weekly offline check (5).
 
 | Use | Units a day |
 |---|---|
 | Live checks (existing cap: 1,000 new checks a day, 1 unit each; usually far fewer) | ≤ 1,000 |
 | New uploads: each channel's newest page of uploads, daily (~650 channels) | ~650 |
 | Details of new uploads (eligibility, ~160 uploads a day in batches of 50) and of picked candidates | ~20 |
-| Monthly offline check of dataset videos (16K now, ~50K later) | ~10–35 |
+| Weekly offline check of dataset videos (19K now, ~50K later) | ~55–145 |
 | Discovery (36 searches a week, 3), plus near misses monthly and waiting channels weekly | ~550 |
-| **Total** | **~2,250 at most** |
+| **Total** | **~2,370 at most** |
 | Once, at the start: the full upload lists (~700K uploads), spread over 3 days | ~5,500 |
 
 - **The collector stops its Data API work at 7,000 units a day**, so at least 3,000 are always left for live checks, and pauses until the reset if YouTube says the quota is used up.
@@ -380,7 +380,7 @@ An audit of the collector on 2026-10-29 found that downloads already come back (
 2. **No final decision on one answer.** Whatever is decided for good from a single answer gets the downloads' retry schedule (1, 3 and 7 days; final at the 4th):
    - a video missing from `videos.list` (`gone`) or with no `madeForKids` field;
    - a Shorts probe that couldn't decide (v2 counted it as a Short);
-   - the monthly offline check: a video is removed only when it's still missing a day later (two checks), and the removal is written in one transaction with its `removed.tsv` row (today a crash between the two leaves it on the site and never checked again);
+   - the offline check: a video is removed only when it's still missing a day later (two checks), and the removal is written in one transaction with its `removed.tsv` row (today a crash between the two leaves it on the site and never checked again);
    - an unexpected error inside a download (disk, classifier, export) counts as a failed try, so it takes a slot and follows the schedule; today it repeats every 10 minutes outside the 150-a-day pace.
 3. **Unfinished work resumes.** A new channel's full upload list is read page by page with the next page saved, and the channel only counts as listed when the last page is in; today a listing that fails partway is never finished, so its older uploads are missing for good and the sample is skewed towards new uploads. Built: at most 200 pages a tick, the rest on the next (so a channel with over 10,000 uploads is now read in full too); on the first start after the update, every channel that joined after v2's scan is read again in full, adding only the missing uploads.
 4. **Gaps are filled by a repair pass**, daily (built so; it costs no units when nothing is missing, so a measured video waits a day, not a month):
@@ -455,7 +455,7 @@ No change needed for the collector: it handles no visitor data; it only talks to
 Build (Claude; each on the plan's branch with lint, type check, tests and build passing):
 
 1. **Review this plan** (and plan 014).
-2. **Collector core** (`backend/src/hyperstim_collector/`): Data API client (uploads, metadata, discovery, monthly offline check; daily unit budget, resumable), the sampling rule (tests: nothing leaves as `t` rises, v2 picks kept, new uploads and new channels under `t`, same chance whenever in the year a video comes out), eligibility (v2's checks and Shorts probe), priority queue, SQLite schema.
+2. **Collector core** (`backend/src/hyperstim_collector/`): Data API client (uploads, metadata, discovery, offline check; daily unit budget, resumable), the sampling rule (tests: nothing leaves as `t` rises, v2 picks kept, new uploads and new channels under `t`, same chance whenever in the year a video comes out), eligibility (v2's checks and Shorts probe), priority queue, SQLite schema.
 3. **Measure and export:** reuse `Pipeline` from `analysis.py`; category via the copied classifier; atomic `collected.tsv` / `removed.tsv`; pacing, block detection and back-off, waiting for live checks; `status` command; the daily commit (bot user, timer, guard rails), `data` type in `release.sh`, `release-notes.sh`, the hook and CI. Tests with a fake downloader.
 4. **API:** load base + collected − removed, score against the reference set, reload on file change without a restart; `asOf` on the list endpoints (tests: page 2 at an earlier time continues page 1 exactly, also across an addition and a removal); `meta` fields; the `youtube-blocked` marker from live analysis. Tests.
 5. **Deploy (plan 010, decision 11):** _built 2026-10-27._ the collector and data-bot units and timer, `server.env.example`, `env.template`, `setup.sh` (folders, bot user and key, ACLs), the sudo rule, `release.sh` (restart both), the collector's daily backup (tests), `deploy/README.md`, plans 010 and 014. Checked with `shellcheck` and a dry run of `setup.sh`'s rendering. Stop for review.
@@ -532,6 +532,8 @@ By hand (the team), in order:
     - `status` counts the videos settled as gone in the past 30 days: "Given up in 30 days: … unclear uploads, … downloads, … downloads gone for good". No changelog note: no counted column changes meaning. `backend/README.md` if it describes the retries.
     - Tests (pytest): a catching-up channel with only put-off uploads doesn't stop a first video (fails without the change); with a ready upload it still goes first; a "removed by the uploader" failure missing from the fake API becomes `ineligible` / `gone` and isn't retried (fails without the change); the same error with the video still listed, or with the API failing, gets the 1-day retry; an "exit 0 but wrote 262 B" failure gets the retry and no API call; a gone video doesn't add to the failures in a row; the start-up pass settles a waiting gone upload and leaves a waiting empty-file one, and a gone-error one listed again, alone; `status` counts a settled one for 30 days.
     - Stop for review; deployed with the next release.
+
+39. **Weekly offline check** (2026-11-29, decision 5) _(human decision)_: `OFFLINE_EVERY_S` from 30 to 7 days; the alert's job text; `backend/README.md`. The reference set was last checked together on 2026-11-25, so it comes due together again on 2026-12-02 (~320 units over a few hours), then weekly. Test (pytest): a video last seen online just over 7 days ago is checked, one seen just under 7 days ago isn't. Deployed with the next release.
 
 ## Review decisions
 

@@ -57,7 +57,7 @@ CREATE TABLE IF NOT EXISTS uploads (
     unsure INTEGER NOT NULL DEFAULT 0, -- answers that couldn't settle its state, in a row
     api_failures INTEGER NOT NULL DEFAULT 0,  -- Data API errors in a row checking it
     checked_at REAL,
-    online_at REAL,                    -- dataset videos: last seen online (monthly check)
+    online_at REAL,                    -- dataset videos: last seen online (weekly check)
     title TEXT NOT NULL DEFAULT '',
     description TEXT NOT NULL DEFAULT '',
     tags TEXT NOT NULL DEFAULT '',
