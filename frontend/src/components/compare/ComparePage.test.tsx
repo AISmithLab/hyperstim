@@ -116,8 +116,9 @@ const channels: Record<string, ChannelDetail> = {
 const ranked = (v: VideoDetail): RankedVideo => ({ ...v, category: "music", rank: 1 });
 const rankedChannel = (c: ChannelDetail): RankedChannel => ({ ...c, rank: 1 });
 
+/** Opens the page; most tests are about videos, so `view=videos` unless the query names a view. */
 function open(query = "") {
-  url.navigate(`/compare?${query}`);
+  url.navigate(`/compare?${/(^|&)view=/.test(query) ? query : ["view=videos", query].filter(Boolean).join("&")}`);
   return render(<ComparePage />);
 }
 
@@ -170,7 +171,23 @@ describe("ComparePage", () => {
     open();
     expect(screen.getByRole("heading", { level: 1, name: "Compare" })).toBeInTheDocument();
     expect(screen.getAllByRole("combobox", { name: "Video name or video link" })).toHaveLength(2);
-    expect(screen.getByRole("link", { name: /Browse the rankings/ })).toHaveAttribute("href", "/rankings");
+    expect(screen.getByRole("link", { name: /Browse the rankings/ })).toHaveAttribute("href", "/rankings?view=videos");
+  });
+
+  it("compares channels by default, with Channels first in the view control", () => {
+    url.navigate("/compare");
+    render(<ComparePage />);
+    const options = within(screen.getByRole("group", { name: "Compare" })).getAllByRole("button");
+    expect(options.map((b) => b.textContent)).toEqual(["Channels", "Videos"]);
+    expect(options[0]).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByRole("link", { name: /Browse the rankings/ })).toHaveAttribute("href", "/rankings?view=channels");
+  });
+
+  it("opens an older link with two videos, from before channels were the default, on videos", async () => {
+    url.navigate(`/compare?a=${VIDEO_A}&b=${VIDEO_B}`);
+    render(<ComparePage />);
+    expect((await screen.findAllByText("Turbo Trucks")).length).toBeGreaterThan(0);
+    expect(screen.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "true");
   });
 
   it("suggests matching videos, leaves out the other slot's, and picks with the keyboard", async () => {
@@ -193,7 +210,7 @@ describe("ComparePage", () => {
     await user.keyboard("{ArrowDown}");
     expect(box).toHaveAttribute("aria-activedescendant", within(list).getByRole("option").id);
     await user.keyboard("{Enter}");
-    expect(lastPush()).toBe(`/compare?a=${VIDEO_A}&b=${VIDEO_B}`);
+    expect(lastPush()).toBe(`/compare?view=videos&a=${VIDEO_A}&b=${VIDEO_B}`);
     // Focus lands on the filled slot.
     await waitFor(() => expect(screen.getByRole("region", { name: "Video B" })).toHaveFocus());
   });
@@ -209,7 +226,7 @@ describe("ComparePage", () => {
     expect(getVideos).not.toHaveBeenCalled();
 
     await user.keyboard("{Enter}");
-    expect(lastPush()).toBe(`/compare?a=${NEW_VIDEO}`);
+    expect(lastPush()).toBe(`/compare?view=videos&a=${NEW_VIDEO}`);
   });
 
   it("says when nothing matches, and when a channel link is pasted in video mode", async () => {
@@ -371,7 +388,7 @@ describe("ComparePage", () => {
     const user = userEvent.setup();
     open(`a=${VIDEO_A}&b=${VIDEO_B}`);
     await user.click(await screen.findByRole("button", { name: "Remove video B" }));
-    expect(lastPush()).toBe(`/compare?a=${VIDEO_A}`);
+    expect(lastPush()).toBe(`/compare?view=videos&a=${VIDEO_A}`);
     await waitFor(() => expect(screen.getByRole("combobox")).toHaveFocus());
   });
 

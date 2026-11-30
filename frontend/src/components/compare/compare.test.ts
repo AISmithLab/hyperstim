@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { Feature } from "@/lib/api";
 import { FEATURE_GROUPS } from "@/lib/features";
 import { differences, formatPair, headlines, summarize } from "./compare";
+import { compareHref } from "@/lib/routes";
 import { parseState } from "./state";
 
 const KEYS = FEATURE_GROUPS.flatMap((g) => g.keys);
@@ -14,11 +15,31 @@ const features = (values: Record<string, [number | null, number | null]>): Featu
 describe("parseState", () => {
   it("reads the view and both slots", () => {
     expect(parseState(new URLSearchParams("view=channels&a=x&b=y"))).toEqual({ view: "channels", a: "x", b: "y" });
-    expect(parseState(new URLSearchParams("view=nope"))).toEqual({ view: "videos", a: "", b: "" });
+    expect(parseState(new URLSearchParams("view=videos&a=x&b=y"))).toEqual({ view: "videos", a: "x", b: "y" });
+    expect(parseState(new URLSearchParams("view=nope"))).toEqual({ view: "channels", a: "", b: "" });
   });
 
   it("keeps only A when both slots hold the same ID", () => {
-    expect(parseState(new URLSearchParams("a=x&b=x"))).toEqual({ view: "videos", a: "x", b: "" });
+    expect(parseState(new URLSearchParams("view=videos&a=x&b=x"))).toEqual({ view: "videos", a: "x", b: "" });
+  });
+
+  it("opens channels without a view, and videos for an older link with video IDs", () => {
+    const view = (query: string) => parseState(new URLSearchParams(query)).view;
+    expect(view("")).toBe("channels");
+    expect(view("a=UCabcdefghijklmnopqrstuv&b=UCbcdefghijklmnopqrstuvw")).toBe("channels");
+    // Videos was the default until 2026-11-30, so these links carry no view.
+    expect(view("a=dQw4w9WgXcQ&b=aaaaaaaaaa1")).toBe("videos");
+    expect(view("a=dQw4w9WgXcQ")).toBe("videos");
+    expect(view("b=dQw4w9WgXcQ")).toBe("videos");
+    expect(view("view=channels&a=dQw4w9WgXcQ")).toBe("channels");
+  });
+});
+
+describe("compareHref", () => {
+  it("always writes the view, and leaves out empty slots", () => {
+    expect(compareHref({ view: "channels" })).toBe("/compare?view=channels");
+    expect(compareHref({ view: "videos", a: "dQw4w9WgXcQ" })).toBe("/compare?view=videos&a=dQw4w9WgXcQ");
+    expect(compareHref({ view: "channels", a: "UCx", b: "UCy" })).toBe("/compare?view=channels&a=UCx&b=UCy");
   });
 });
 

@@ -138,7 +138,7 @@ function Result({ video }: { video: VideoDetail }) {
                   </span>
                 )}
               </span>
-              <Link href={compareHref({ a: video.id })} className={`${TEXT_LINK} text-sm sm:-my-2.5`}>
+              <Link href={compareHref({ view: "videos", a: video.id })} className={`${TEXT_LINK} text-sm sm:-my-2.5`}>
                 <span>
                   Compare with another video&nbsp;<span aria-hidden="true">→</span>
                 </span>

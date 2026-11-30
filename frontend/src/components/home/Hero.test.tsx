@@ -51,7 +51,7 @@ describe("Hero", () => {
     const channels = screen.getByRole("link", { name: "12 channels added in the past week" });
     expect(videos).toHaveClass("bg-sky", "text-navy", "rounded-full");
     // Each opens the rankings with what it counts: the videos, or the Channels tab.
-    expect(videos).toHaveAttribute("href", expect.stringMatching(/^\/rankings\?q=added%3A%3E\d{4}-\d{2}-\d{2}$/));
+    expect(videos).toHaveAttribute("href", expect.stringMatching(/^\/rankings\?view=videos&q=added%3A%3E\d{4}-\d{2}-\d{2}$/));
     expect(channels).toHaveAttribute(
       "href",
       expect.stringMatching(/^\/rankings\?view=channels&q=added%3A%3E\d{4}-\d{2}-\d{2}$/),

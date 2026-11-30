@@ -45,9 +45,10 @@ type Row = {
   features: Feature[];
 };
 
+// In the view control's order: Channels first, the default (plan 007).
 const VIEWS: Record<View, { label: string; noun: string }> = {
-  videos: { label: "Videos", noun: "videos" },
   channels: { label: "Channels", noun: "channels" },
+  videos: { label: "Videos", noun: "videos" },
 };
 
 /** What `sort` is called in text: "Overall" or the measurement's name. */
@@ -120,7 +121,7 @@ export default function RankingsPage() {
   const update = useCallback(
     (change: Partial<RankingState>, how: "push" | "replace" = "push") => {
       const query = serializeState({ ...state, page: 1, ...change }, change.category);
-      router[how](query ? `/rankings?${query}` : "/rankings", { scroll: false });
+      router[how](`/rankings?${query}`, { scroll: false });
     },
     [state, router],
   );

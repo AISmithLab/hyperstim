@@ -4,7 +4,7 @@ import { expect, isPhone, test } from "./fixtures";
 test.describe("compare", () => {
   test("two videos picked by search, by keyboard, give a shareable comparison", async ({ page, request }) => {
     const [v1, v2] = await topVideos(request, 2);
-    await page.goto("/compare/");
+    await page.goto("/compare/?view=videos");
     for (const [slot, video] of [
       ["Video A", v1],
       ["Video B", v2],
@@ -18,7 +18,7 @@ test.describe("compare", () => {
       await expect(region.getByRole("link", { name: video.title, exact: true })).toBeVisible();
     }
     await expect(page.getByRole("heading", { level: 2, name: "How they compare" })).toBeVisible();
-    await expect(page).toHaveURL(new RegExp(`a=${v1.id}.*b=${v2.id}`));
+    await expect(page).toHaveURL(new RegExp(`view=videos&a=${v1.id}.*b=${v2.id}`));
 
     await page.reload();
     await expect(page.getByRole("heading", { level: 2, name: "How they compare" })).toBeVisible();
@@ -26,7 +26,7 @@ test.describe("compare", () => {
 
   test("a pasted video link fills the slot", async ({ page, request }) => {
     const [video] = await topVideos(request);
-    await page.goto("/compare/");
+    await page.goto("/compare/?view=videos");
     const region = page.getByRole("region", { name: "Video A" });
     await region.getByRole("combobox").fill(`https://youtu.be/${video.id}`);
     await region.getByRole("combobox").press("Enter");
@@ -35,6 +35,7 @@ test.describe("compare", () => {
 
   test("removing a video puts focus back in its picker", async ({ page, request }) => {
     const [v1, v2] = await topVideos(request, 2);
+    // A link from before channels were the default (no view) still opens the two videos.
     await page.goto(`/compare/?a=${v1.id}&b=${v2.id}`);
     const region = page.getByRole("region", { name: "Video A" });
     await region.getByRole("button", { name: "Remove video A" }).click();
@@ -42,10 +43,13 @@ test.describe("compare", () => {
     await expect(page.getByRole("heading", { level: 2, name: "How they compare" })).toHaveCount(0);
   });
 
-  test("two channels", async ({ page, request }) => {
+  test("two channels, the default", async ({ page, request }) => {
     const [c1, c2] = await topChannels(request, 2);
     await page.goto("/compare/");
-    await page.getByRole("group", { name: "Compare" }).getByRole("button", { name: "Channels" }).click();
+    await expect(page.getByRole("group", { name: "Compare" }).getByRole("button", { name: "Channels" })).toHaveAttribute(
+      "aria-pressed",
+      "true",
+    );
     for (const [slot, channel] of [
       ["Channel A", c1],
       ["Channel B", c2],
@@ -56,6 +60,7 @@ test.describe("compare", () => {
       await expect(region.getByRole("link", { name: channel.name, exact: true })).toBeVisible();
     }
     await expect(page.getByRole("heading", { level: 2, name: "How they compare" })).toBeVisible();
+    await expect(page).toHaveURL(new RegExp(`view=channels&a=${c1.id}.*b=${c2.id}`));
   });
 
   test("a video on the two-channel chart opens under the chart, without leaving the page", async ({ page, request }) => {
@@ -113,7 +118,7 @@ test.describe("compare", () => {
       Object.defineProperties(view, { height: { get: () => innerHeight - 291 }, width: { get: () => innerWidth } });
       Object.defineProperty(window, "visualViewport", { value: view });
     });
-    await page.goto("/compare/");
+    await page.goto("/compare/?view=videos");
     const field = page.getByRole("region", { name: "Video A" }).getByRole("combobox");
     await field.tap();
     await page.keyboard.type("a");

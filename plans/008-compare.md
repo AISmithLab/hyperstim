@@ -12,7 +12,7 @@ Build `/compare`: two videos, or two channels, side by side, showing **where the
 
 - **Scope.** The page, its picker, and the "Compare with…" links. Not in scope: comparing a video with a channel _(human decision)_, more than two items, comparing from the rankings rows, and any vote or "guess which" game _(human decision)_.
 - **No voting, no stored input.** Nothing the visitor does on this page is sent anywhere except the reads below. So we need no database, can't get too few votes to mean anything, and can't have the results skewed on purpose _(human decision)_.
-- **Videos or channels**, switched with the segmented control, as on the rankings page. Videos are the default. Switching clears both slots, since IDs don't carry over.
+- **Channels or videos**, switched with the segmented control, as on the rankings page: Channels first and the default, Videos second _(human decision, 2026-11-29: channel scores tell parents more than single videos)_. Switching clears both slots, since IDs don't carry over.
 - **Two slots, A and B, told apart by their letter, not by colour** _(human decision, 2026-11-11: the coral/blue coding is dropped)_. Each slot, headline and table column carries an "A" or "B" badge: a white circle with a solid navy ring (the letter's own colour) and the bold navy letter, as the blog's clip comparison marks its videos (plan 018) _(human decision, 2026-11-11)_; at the top of a slot as large as the × beside it _(human decision)_.
 - **"vs." between the two slots** _(human decision)_, in grey body text like the intro _(human decision)_, also while picking: centred between the two items once both are in, level with the fields while picking, and between the stacked pickers on phones.
 - **The picker: one field per empty slot** that takes both kinds of input, so visitors never need to know what's in our dataset:
@@ -48,8 +48,8 @@ Build `/compare`: two videos, or two channels, side by side, showing **where the
   4. **Channels only — Over the years:** both channels on **one chart**: dots and a trend line per channel, with the measurement picker (Overall + the 12) above it, as on the channel page. This is the one thing two channel pages can't show: how the two changed over time, and how widely each channel's videos spread. Hovering a dot shows the same popover as on the channel page. There are no hanging thumbnails, video panel or strip; a dot links to its video's page. Below `sm` the chart stays (it scales). The sr-only table holds both channels' values.
 - **Chart colours: both channels in navy** _(human decision, 2026-11-11: no side colours, as for the badges)_: white dots with a navy outline and navy trend lines. A's trend line is solid and B's dashed, and A's videos are circles and B's squares, so the shapes tell the two apart. The `side-a`/`side-b` tokens and their strong shades are removed.
 - **Live check in a slot.** `LiveAnalysis` gains a compact form: the step list and progress bar inside the slot, without the kid. A failure shows its message in the slot; × empties it. The other slot stays usable meanwhile. The comparison appears once both are scored.
-- **State in the URL:** `/compare?a={id}&b={id}`, with channels as `/compare?view=channels&a=…&b=…`. Defaults are left out. Filling or changing a slot adds a history entry, so links can be shared and Back works. An invalid or unknown ID shows a message in that slot ("We couldn’t find this video."); × empties it. A video ID not in the dataset still starts the live check, as on the video page.
-- **The kid: `kid_compare`** _(human decision)_: sitting cross-legged, a coral card in one hand and a blue card in the other, looking between them. The art stays as is now that the sides have no colours _(human decision, 2026-11-11)_. It sits on the card's top edge at the right of the H1 row, hidden below `md`, **as large as the home page's kid** (same head size by face width: 232 / 264 / 312 px wide at `md` / `lg` / `xl`, see 001) _(human decision, 2026-11-10: sized by eye distance, its head was larger than the home kid's; then fine-tuned by eye against it)_. The right padding that keeps the text clear grows with it at `md`. It's taller than the H1 and intro, so it rises above them rather than pushing the H1 down; the H1 stays level with the other pages'. The Videos/Channels control sits under the intro, so the kid has the row's right end (as on the rankings page).
+- **State in the URL:** `/compare?view=channels&a={id}&b={id}` or `/compare?view=videos&a=…&b=…`. `view` is always written, so every link says which view it's for _(human decision, 2026-11-30)_; other defaults are left out. A link without `view` whose IDs are video IDs (11 characters, not `UC…`) opens videos, so links shared before 2026-11-29, when videos were the default, keep working _(human decision, 2026-11-30: past links must keep working)_. Filling or changing a slot adds a history entry, so links can be shared and Back works. An invalid or unknown ID shows a message in that slot ("We couldn’t find this video."); × empties it. A video ID not in the dataset still starts the live check, as on the video page.
+- **The kid: `kid_compare`** _(human decision)_: sitting cross-legged, a coral card in one hand and a blue card in the other, looking between them. The art stays as is now that the sides have no colours _(human decision, 2026-11-11)_. It sits on the card's top edge at the right of the H1 row, hidden below `md`, **as large as the home page's kid** (same head size by face width: 232 / 264 / 312 px wide at `md` / `lg` / `xl`, see 001) _(human decision, 2026-11-10: sized by eye distance, its head was larger than the home kid's; then fine-tuned by eye against it)_. The right padding that keeps the text clear grows with it at `md`. It's taller than the H1 and intro, so it rises above them rather than pushing the H1 down; the H1 stays level with the other pages'. The Channels/Videos control sits under the intro, so the kid has the row's right end (as on the rankings page).
 - **Reuse:** page container, section card, message box, search input, segmented control, chips/select (via `MeasurementPicker`), outlined button, text link, `InfoTip` (`STYLE.md`); `parseVideoInput`, `featureDisplay`, `formatValue`, `FEATURE_INFO`; `getVideo`, `getChannel`, `getVideos`/`getChannels` with `q`; `LiveAnalysis`; the channel chart's scales, year axis and trend helpers (`chart.ts`).
   - New: `ComparePage`, `Picker` (combobox), `Slot`, `Comparison` (summary, headlines, table), `CompareChart`.
   - `TimeChart` keeps its look. Its scales and axis move into shared pieces (`timeScale` in `chart.ts`, `ChartGrid`/`TimeAxis` in `ChartAxes.tsx`), and `CompareChart` is a second, smaller chart on them (two series, no thumbnails), since the channel page's thumbnail and panel logic doesn't fit two channels.
@@ -64,7 +64,7 @@ DOM order: H1 + intro → view control → slot A → “vs.” → slot B → s
 
 | Width | Layout |
 |---|---|
-| `lg`+ | H1, intro and the Videos/Channels control under it, top left; the kid on the card's top edge at the right. One section card holds the two slots in two equal columns with “vs.” between them. Under them, in the same card, the summary and headlines, then the two tables side by side (`max-w-5xl`, centred). Channels: an "Over the years" section card below. |
+| `lg`+ | H1, intro and the Channels/Videos control under it, top left; the kid on the card's top edge at the right. One section card holds the two slots in two equal columns with “vs.” between them. Under them, in the same card, the summary and headlines, then the two tables side by side (`max-w-5xl`, centred). Channels: an "Over the years" section card below. |
 | `md`–`lg` | Same, with narrower columns. |
 | < `md` | Empty slots (pickers) stacked, with “vs.” between them. Filled slots side by side in two narrow columns with a narrow “vs.”: badge and ×, preview, title (3 lines). The summary, headlines and table run full width; long measurement names wrap. |
 
@@ -76,7 +76,7 @@ DOM order: H1 + intro → view control → slot A → “vs.” → slot B → s
 ├────────────────────────────────────────────────────────────────────────────────────────────┤
 │  Compare                                                                                   │
 │  Put two videos side by side and see where their production differs.     {kid, two cards} │
-│  ( Videos | Channels )                                                    {sits on edge}  │
+│  ( Channels | Videos )                                                    {sits on edge}  │
 │  ╭─ card ──────────────────────────────────────────────────────────────────────────────╮  │
 │  │  (A)                            ×           (B)                            ×         │  │
 │  │  ┌───────────────────────────────┐          ┌───────────────────────────────┐        │  │
@@ -122,7 +122,7 @@ DOM order: H1 + intro → view control → slot A → “vs.” → slot B → s
 ├──────────────────────────────┤
 │ Compare                      │
 │ Put two videos side by side… │
-│ ( Videos | Channels )        │
+│ ( Channels | Videos )        │
 │ ╭─ card ───────────────────╮ │
 │ │ (A)      ×   (B)      ×  │ │
 │ │ [preview] vs. [preview]  │ │
@@ -161,7 +161,7 @@ DOM order: H1 + intro → view control → slot A → “vs.” → slot B → s
 | Meta description | Is one kids’ video or channel more overstimulating than another? Put two side by side and see how their scene changes, colors, and sounds differ. _(human decision, 2026-10-29; plan 011, Page descriptions)_ |
 | H1 | Compare |
 | Intro | Videos: Put two videos side by side and see where their production differs. · Channels: Put two channels side by side and see where their production differs. |
-| View control `aria-label` | Compare · Videos · Channels |
+| View control `aria-label` | Compare · Channels · Videos _(human decision, 2026-11-29: channel scores tell parents more than single videos)_ |
 | Slot heading (sr-only H2) | Video A / Video B · Channel A / Channel B |
 | Picker label | Videos: Video name or video link · Channels: Channel name or channel link |
 | Picker placeholder | Title, channel, or video link… · Channel name or link… |
@@ -274,6 +274,7 @@ The frontend is built against mock data, then reviewed. There is no backend step
 - Desktop sketch: the Videos/Channels control moved under the intro, and the kid sits on the card's top edge at the right (see **Decisions**, the kid).
 - Desktop, picking and phone sketches: × at each slot's top right, “vs.” between the slots, linked titles, no scores in the suggestions, and the headlines and table in place of the bars (see **Decisions**: "vs.", the picker, a filled slot, what a comparison shows).
 - Desktop and phone sketches (2026-11-09): the summary reads “more stimulating” (see **Copy**).
+- Desktop and phone sketches (2026-11-29): the view control reads ( Channels | Videos ), Channels the default (see **Decisions**, Channels or videos).
 - Desktop and phone sketches: headlines in 0–100 values, the table in two columns from `lg`, the headline rows highlighted (see **Decisions**, what a comparison shows).
 
 ## Open questions

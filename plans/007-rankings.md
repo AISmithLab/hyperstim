@@ -9,7 +9,7 @@ Build `/rankings`: every video or channel in the dataset, ranked by the overall 
 ## Decisions
 
 - **Scope.** The page, the extended list endpoints, and the page's states. Not in scope: comparing, rows for live-analyzed videos (these never join the dataset, plan 004), and downloads or exports.
-- **Videos or channels**, switched with the segmented control (as on the home card). Videos are the default. Switching keeps the search, category, and ranking criterion, and goes back to page 1.
+- **Channels or videos**, switched with the segmented control (as on the home card): Channels first and the default, Videos second _(human decision, 2026-11-29: channel scores tell parents more than single videos)_. Switching keeps the search, category, and ranking criterion, and goes back to page 1.
 - **Columns:** rank, name, Overall, then the 12 measurements in the research taxonomy's three groups (the order of the measurement table, plan 004). Video rows: title, with the channel (linked) on a second line. Channel rows: name, with "{N} videos" on a second line. A row links to its video or channel page.
 - **Ranking criterion:** Overall by default. Clicking a column header (Overall or any measurement) ranks by that column, keeping the current order _(human decision: switching columns used to jump back to most stimulating first)_. Clicking the selected header again flips the order. One criterion at a time.
 - **Order button** _(human decision: an order switch on wide screens too, on the category row; quiet, so it doesn't race the view control for attention)_: a text button with a ⇅ icon that shows the current order ("Most stimulating first" / "Least stimulating first") _(human decision, 2026-11-09: “stimulating”, not “intense” or “calm”)_ and flips it on click. No border or fill (`STYLE.md`, Order button). From `lg` at the right end of the category row; below `lg` next to the "Rank by" select (under it below `sm`) _(human decision: the same button on narrow screens, in place of a segmented control)_.
@@ -41,7 +41,7 @@ Build `/rankings`: every video or channel in the dataset, ranked by the overall 
   - The parser is `lib/search-filters.ts`.
 - **Channels listed:** the ones with ≥ 5 scored videos (512), as on the home card, so the two agree _(human decision)_.
 - **Paging on the server:** 25 rows per page, fetched with `offset` + `limit`, so a page never loads the whole dataset. A numbered page control sits under the table (**new**, see **Design**). Changing the page moves focus to the results line above the table and scrolls it into view (instantly with reduced motion), so keyboard users start at the new rows.
-- **State in the URL:** `/rankings?view=channels&sort=cuts_per_min&order=asc&category=music&q=…&page=2`, with defaults left out. Links can be shared and Back works. Typing in search replaces the history entry; every other change adds one. Invalid values fall back to their defaults. The home card's link carries its current view (`/rankings?view=channels`).
+- **State in the URL:** `/rankings?view=videos&sort=cuts_per_min&order=asc&category=music&q=…&page=2`. `view` is always written (`view=channels` too), so every link says which view it's for _(human decision, 2026-11-30)_; other defaults are left out. Links can be shared and Back works. Typing in search replaces the history entry; every other change adds one. Invalid values fall back to their defaults. The home card's link carries its current view (`/rankings?view=channels` or `/rankings?view=videos`); so do the home hero's “+N this week” links and the compare page's link. Since 2026-11-29 a link without `view` opens channels, unless its search `q` is a video link or video ID: then it opens videos, so older shared links to a video stay as they were _(human decision, 2026-11-30)_.
 - **While loading:** skeleton rows on first load. On later changes the current rows stay, dimmed (`opacity-60`, `aria-busy`), until the new page arrives, so the table doesn't jump. A response to an older request is ignored, so a slow, outdated response never replaces a newer one (`useApi` gains a `stale` flag).
 - **Phones and tablets (below `lg`): cards instead of the table.** The table needs about 900 px (14 columns), so the full table starts at `lg` (overrides 001's `md`). Each card shows rank, name, second line, the Overall tile, and the tile of the selected measurement when one is selected. All 12 are on the row's own page _(human decision)_. Table and cards are both rendered and CSS breakpoints show one (likewise chips or select, and the "Rank by" row), so the first paint already fits the screen _(human decision: no flash of the phone controls on load)_. Since there are no headers to click, a "Rank by" select (Overall + the 12 in `<optgroup>`s, as the measurement picker's phone select) and the order button take their place.
 - **The kid: `kid_blocks_2`, a pose from the team** _(human decision, 2026-10-16: the kneeling `kid_blocks` was too large at the shared head size)_: lying on the tummy, stacking colourful blocks. Flipped horizontally, so the kid faces the page rather than out of it _(human decision: flip if it looks better)_. At the H1 row's right, body and blocks resting on the card's top edge. **Its head the same size as the home kid's** _(human decision, 2026-10-16)_, compared by face width _(human decision, 2026-11-10: sized by eye distance, its head was larger than the home kid's; then fine-tuned by eye against it)_: 216 / 248 / 288 px wide at `md` / `lg` / `xl` (001). It's placed `absolute` at the hero's bottom right, as on the compare page, so where it's taller than the text it rises above it instead of pushing the H1 down; the text keeps clear of it with right padding (kid width + its margin). Transparent background, so no blend mode. Decorative, hidden below `md`.
@@ -56,7 +56,7 @@ DOM order: H1 + intro → rankings card (search + view switch, category chips, r
 
 | Width | Layout |
 |---|---|
-| `lg`+ | H1 and intro on the top left. Section card: search input (left, `max-w-md`) and the Videos/Channels control (right) on one row; category chips under them; results line; the table; the page control centred under it. The kid on the card's top edge at the right. |
+| `lg`+ | H1 and intro on the top left. Section card: search input (left, `max-w-md`) and the Channels/Videos control (right) on one row; category chips under them; results line; the table; the page control centred under it. The kid on the card's top edge at the right. |
 | `md`–`lg` | Same card. Below the chips: a "Rank by" select and the order button on one row. Cards instead of the table. |
 | `sm`–`md` | The view control, then the search full width under it _(human decision: view control first on narrow screens)_; chips; "Rank by" and order on one row. Cards. No kid. |
 | < `sm` | As above, with a category select instead of chips, side by side with "Rank by" (two columns), so the results start higher _(human decision)_; the order button under them. Page control reduced to ‹ · Page 3 of 655 · ›. |
@@ -73,7 +73,7 @@ DOM order: H1 + intro → rankings card (search + view switch, category chips, r
 │  16,375 videos and 512 channels, ranked by how stimulating they are.                      │
 │                                                                           {kid with lens}  │
 │  ╭─ rankings card ──────────────────────────────────────────────────────────────────────╮  │
-│  │  ( 🔍 Search videos or channels…           )                 ( Videos | Channels )   │  │
+│  │  ( 🔍 Search videos or channels…           )                 ( Channels | Videos )   │  │
 │  │  Category  (All) (Music) (Narrative) (Play & activity) (Educational) (Gaming)  ⇅ Most…│  │
 │  │                                                                                      │  │
 │  │  Showing 1–25 of 16,375 videos                                                       │  │
@@ -105,7 +105,7 @@ DOM order: H1 + intro → rankings card (search + view switch, category chips, r
 │ 16,375 videos and 512        │
 │ channels, ranked by …        │
 │ ╭─ card ───────────────────╮ │
-│ │ ( Videos | Channels )    │ │
+│ │ ( Channels | Videos )    │ │
 │ │ ( 🔍 Search videos…     )│ │
 │ │ Category     Rank by     │ │
 │ │ [ All     ▾] [ Rapid c ▾]│ │
@@ -145,7 +145,7 @@ DOM order: H1 + intro → rankings card (search + view switch, category chips, r
 | Intro | Videos and channels in our dataset, ranked by how stimulating they are. _(human decision, 2026-11-09: “stimulating”, not “intense” or “calm”)_ Then, on its own line _(human decision)_: [What the measurements mean →](/how-it-works) (no counts: the results line has them, and needs no extra request; no sentence on the 5-video minimum _(human decision)_) |
 | Search label (sr-only) / placeholder | Search videos / Title, channel, or video link… · Search channels / Channel name or link… (short enough for 320 px) |
 | Link messages | This video isn’t in our dataset. Check it → · {Name} isn’t in our dataset yet. · That’s a channel link. Switch to Channels to find a channel. · That’s a video link. To find a channel, paste a channel’s link or type its name. · That doesn’t look like a YouTube link or video ID. · the lookup's errors as in plan 008 |
-| View control `aria-label` | Show ranking of · Videos · Channels |
+| View control `aria-label` | Show ranking of · Channels · Videos _(human decision, 2026-11-29: channel scores tell parents more than single videos)_ |
 | Category label | Category · All · Music · Narrative · Play & activity · Educational · Gaming |
 | Rank by (below `lg`) | Rank by · Overall · {12 names} |
 | Order button | ⇅ Most stimulating first / ⇅ Least stimulating first (`aria-label` “Order: …”) _(human decision, 2026-11-09: “stimulating”, not “intense” or “calm”)_ |
@@ -218,6 +218,7 @@ Order: the frontend first (steps 2–5, on mock data) and a review of it; then t
 - Layout sketch (phone): the category and "Rank by" selects side by side (see Layout, < `sm`).
 - Layout sketches (2026-11-09): the intro and order button read “stimulating” (see Copy).
 - Layout sketch (phone): the order button replaces the segmented order control that was planned under “Rank by” (see Decisions, Order button).
+- Layout sketches (2026-11-29): the view control reads ( Channels | Videos ), Channels the default; the sketched rows still show the Videos view (see Decisions, Channels or videos).
 
 ## Open questions
 

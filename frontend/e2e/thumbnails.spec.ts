@@ -121,7 +121,7 @@ test.describe("a thumbnail that can't load", () => {
   test("is a placeholder in the compare picker's suggestions", async ({ page, request }) => {
     const { video } = await oldestVideo(request);
     await gone(page, video.id);
-    await page.goto("/compare/");
+    await page.goto("/compare/?view=videos");
     const picker = page.getByRole("region", { name: "Video A" }).getByRole("combobox", { name: "Video name or video link" });
     await picker.fill(video.title);
     // Only its own suggestion (another video may share the title).

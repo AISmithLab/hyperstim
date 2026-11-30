@@ -1,4 +1,6 @@
 // The compare page's state, kept in the URL (plan 008): /compare?view=channels&a=…&b=…
+import { isVideoId } from "@/lib/youtube";
+
 export type View = "videos" | "channels";
 export type Side = "a" | "b";
 
@@ -16,6 +18,13 @@ export function parseState(params: URLSearchParams): CompareState {
   const id = (key: Side) => (params.get(key) ?? "").trim().slice(0, MAX_ID);
   const a = id("a");
   const b = id("b");
-  return { view: params.get("view") === "channels" ? "channels" : "videos", a, b: b === a ? "" : b };
+  const view = params.get("view");
+  return {
+    // Without `view` (Videos was the default until 2026-11-30), video IDs open Videos, so older
+    // shared links keep working; anything else opens Channels.
+    view: view === "videos" || view === "channels" ? view : isVideoId(a) || isVideoId(b) ? "videos" : "channels",
+    a,
+    b: b === a ? "" : b,
+  };
 }
 

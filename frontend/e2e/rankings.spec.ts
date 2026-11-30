@@ -11,7 +11,7 @@ function results(page: Page, kind: "Videos" | "Channels" = "Videos") {
 test.describe("rankings", () => {
   test("lists the most stimulating video first and opens it", async ({ page, request }) => {
     const [video] = await topVideos(request);
-    await page.goto("/rankings/");
+    await page.goto("/rankings/?view=videos");
     const first = results(page).getByRole("link").first();
     await expect(first).toHaveAccessibleName(video.title.replace(/\s+/g, " "));
     await first.click();
@@ -20,14 +20,14 @@ test.describe("rankings", () => {
 
   test("least stimulating first puts the least stimulating video at the top", async ({ page, request }) => {
     const video = await leastStimulatingVideo(request);
-    await page.goto("/rankings/");
+    await page.goto("/rankings/?view=videos");
     await page.getByRole("button", { name: /^Order:/ }).click();
     await expect(page).toHaveURL(/order=asc/);
     await expect(results(page).getByRole("link", { name: video.title, exact: true })).toBeVisible();
   });
 
   test("a category narrows the list and is kept in the link", async ({ page }) => {
-    await page.goto("/rankings/");
+    await page.goto("/rankings/?view=videos");
     const showing = page.getByText(/^Showing 1–\d+ of /);
     await expect(showing).toHaveText(/ of [\d,]+ videos$/);
     const category = page.getByRole("group", { name: "Category" }).filter({ visible: true });
@@ -46,7 +46,7 @@ test.describe("rankings", () => {
 
   test("search finds a video by its title, by keyboard", async ({ page, request }) => {
     const [video] = await topVideos(request);
-    await page.goto("/rankings/");
+    await page.goto("/rankings/?view=videos");
     const search = page.getByRole("searchbox", { name: "Search videos" });
     await tabTo(page, search);
     await page.keyboard.type(video.title);
@@ -58,14 +58,14 @@ test.describe("rankings", () => {
   test("a click anywhere in a table row opens its video", async ({ page, request }) => {
     test.skip(isPhone(), "phones get a list of cards");
     const [video] = await topVideos(request);
-    await page.goto("/rankings/");
+    await page.goto("/rankings/?view=videos");
     const row = results(page).getByRole("row").filter({ has: page.getByRole("link", { name: video.title, exact: true }) });
     await row.getByRole("cell").nth(2).click();
     await expect(page.getByRole("heading", { level: 1, name: video.title })).toBeVisible();
   });
 
   test("the filter highlights stay under their words in a long search", async ({ page }) => {
-    await page.goto("/rankings/");
+    await page.goto("/rankings/?view=videos");
     const search = page.getByRole("searchbox", { name: "Search videos" });
     await search.click();
     await page.keyboard.type("a long search for trucks and diggers in the garden after:2024-01-01");
@@ -81,10 +81,16 @@ test.describe("rankings", () => {
       .toEqual([true, true]);
   });
 
-  test("the channels view lists channels and opens one", async ({ page, request }) => {
+  test("opens on channels, switches to videos, and opens a channel", async ({ page, request }) => {
     const [channel] = await topChannels(request);
     await page.goto("/rankings/");
-    await page.getByRole("group", { name: "Show ranking of" }).getByRole("button", { name: "Channels" }).click();
+    const view = page.getByRole("group", { name: "Show ranking of" });
+    await expect(view.getByRole("button", { name: "Channels" })).toHaveAttribute("aria-pressed", "true");
+    await expect(page.getByText(/^Showing 1–\d+ of [\d,]+ channels$/)).toBeVisible();
+    await view.getByRole("button", { name: "Videos" }).click();
+    await expect(page).toHaveURL(/view=videos/);
+    await expect(results(page)).toBeVisible();
+    await view.getByRole("button", { name: "Channels" }).click();
     await expect(page).toHaveURL(/view=channels/);
     // The most stimulating channel first (the videos stay in view until the channels load).
     const first = results(page, "Channels").getByRole("link").first();
@@ -93,16 +99,23 @@ test.describe("rankings", () => {
     await expect(page.getByRole("heading", { level: 1, name: channel.name })).toBeVisible();
   });
 
+  test("an older link to a video, without a view, still opens it among the videos", async ({ page, request }) => {
+    const [video] = await topVideos(request);
+    await page.goto(`/rankings/?q=${video.id}`);
+    await expect(page.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "true");
+    await expect(results(page).getByRole("link", { name: video.title, exact: true })).toBeVisible();
+  });
+
   test("a measurement column sorts the list by it", async ({ page }) => {
     test.skip(isPhone(), "Phones pick the measurement elsewhere");
-    await page.goto("/rankings/");
+    await page.goto("/rankings/?view=videos");
     await page.getByRole("columnheader", { name: "Rapid cutting" }).getByRole("button").click();
     await expect(page.getByRole("table", { name: /ranked by Rapid cutting/ })).toBeVisible();
   });
 
   test("the column names stay in view while scrolling the table", async ({ page }) => {
     test.skip(isPhone(), "phones get a list of cards");
-    await page.goto("/rankings/");
+    await page.goto("/rankings/?view=videos");
     const table = results(page);
     const rows = table.getByRole("row").filter({ has: page.getByRole("link") });
     await rows.last().scrollIntoViewIfNeeded();

@@ -60,9 +60,17 @@ async function loadedTable(name: string | RegExp) {
   return table;
 }
 
+/** Renders the card and switches it to videos (it opens on channels). */
+async function renderVideos() {
+  const user = userEvent.setup();
+  const result = render(<RankingsCard />);
+  await user.click(screen.getByRole("button", { name: "Videos" }));
+  return result;
+}
+
 describe("RankingsCard", () => {
   it("shows the 3 most and 3 least stimulating videos in one table", async () => {
-    render(<RankingsCard />);
+    await renderVideos();
 
     const table = await loadedTable("The 3 most and 3 least stimulating videos");
     expect(rankCells(table)).toEqual([
@@ -87,7 +95,7 @@ describe("RankingsCard", () => {
 
   it("shows the gap as a quiet divider that isn't a row to click", async () => {
     const user = userEvent.setup();
-    render(<RankingsCard />);
+    await renderVideos();
     const table = await loadedTable(/videos/);
     const gap = within(table).getByText("Least stimulating").closest("tr")!;
     expect(within(gap).queryByRole("link")).toBeNull();
@@ -101,7 +109,7 @@ describe("RankingsCard", () => {
 
   it("opens a row's page from a click anywhere in it; the name's link covers its cell, not the row", async () => {
     const user = userEvent.setup();
-    render(<RankingsCard />);
+    await renderVideos();
     const table = await loadedTable(/videos/);
     const name = within(table).getByRole("link", { name: "Video 120" });
     // Safari ignores `relative` on a row, so the link would cover the whole card instead.
@@ -113,13 +121,11 @@ describe("RankingsCard", () => {
     expect(push).toHaveBeenCalledWith("/video?id=video000120");
   });
 
-  it("switches to channels", async () => {
+  it("shows channels first, then switches to videos", async () => {
     const user = userEvent.setup();
     render(<RankingsCard />);
-    await loadedTable(/videos/);
-    expect(screen.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "true");
-
-    await user.click(screen.getByRole("button", { name: "Channels" }));
+    const options = within(screen.getByRole("group", { name: "Show ranking of" })).getAllByRole("button");
+    expect(options.map((b) => b.textContent)).toEqual(["Channels", "Videos"]);
 
     const table = await loadedTable("The 3 most and 3 least stimulating channels");
     expect(rankCells(table).slice(3)).toEqual([
@@ -135,6 +141,12 @@ describe("RankingsCard", () => {
     expect(screen.getByRole("button", { name: "Channels" })).toHaveAttribute("aria-pressed", "true");
     expect(screen.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "false");
     expect(screen.getByRole("link", { name: /See full rankings/ })).toHaveAttribute("href", "/rankings?view=channels");
+
+    await user.click(screen.getByRole("button", { name: "Videos" }));
+    await loadedTable("The 3 most and 3 least stimulating videos");
+    expect(screen.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByRole("button", { name: "Channels" })).toHaveAttribute("aria-pressed", "false");
+    expect(screen.getByRole("link", { name: /See full rankings/ })).toHaveAttribute("href", "/rankings?view=videos");
   });
 
   it("ranks every channel, as the rankings page does, however few videos it has", async () => {
@@ -143,10 +155,7 @@ describe("RankingsCard", () => {
         ? { ...channelsDesc, items: [{ ...channel("Tiny", 99), videoCount: 1 }, ...channelsDesc.items.slice(1)] }
         : channelsAsc,
     );
-    const user = userEvent.setup();
     render(<RankingsCard />);
-    await loadedTable(/videos/);
-    await user.click(screen.getByRole("button", { name: "Channels" }));
     const table = await loadedTable("The 3 most and 3 least stimulating channels");
     expect(within(table).getByText("1 video")).toBeInTheDocument();
     for (const [params] of vi.mocked(getChannels).mock.calls)
@@ -168,13 +177,13 @@ describe("RankingsCard", () => {
     vi.mocked(getVideos).mockImplementation(async ({ order }) =>
       order === "desc" ? { items: v.slice(0, 3), total: 4, asOf: "2026-10-26T00:00:00Z" } : { items: [v[3], v[2], v[1]], total: 4, asOf: "2026-10-26T00:00:00Z" },
     );
-    render(<RankingsCard />);
+    await renderVideos();
 
     expect(rankCells(await loadedTable(/videos/))).toEqual(["1", "2", "3", "4"]);
   });
 
   it("shows a busy table with loading text while loading", () => {
-    vi.mocked(getVideos).mockReturnValue(new Promise(() => {}));
+    vi.mocked(getChannels).mockReturnValue(new Promise(() => {}));
     render(<RankingsCard />);
 
     expect(screen.getByRole("status")).toHaveTextContent("Loading rankings…");
@@ -184,7 +193,7 @@ describe("RankingsCard", () => {
 
   it("shows an error with a retry that reloads", async () => {
     const user = userEvent.setup();
-    vi.mocked(getVideos).mockRejectedValueOnce(new Error("down"));
+    vi.mocked(getChannels).mockRejectedValueOnce(new Error("down"));
     render(<RankingsCard />);
 
     expect(await screen.findByText("We couldn’t load the rankings.")).toBeInTheDocument();
@@ -192,11 +201,11 @@ describe("RankingsCard", () => {
 
     await user.click(screen.getByRole("button", { name: "Try again" }));
 
-    expect(await screen.findByRole("link", { name: "Video 1" })).toBeInTheDocument();
+    expect(await screen.findByRole("link", { name: "Loud" })).toBeInTheDocument();
   });
 
   it("shows a message when there are no rankings", async () => {
-    vi.mocked(getVideos).mockResolvedValue({ items: [], total: 0, asOf: "2026-10-26T00:00:00Z" });
+    vi.mocked(getChannels).mockResolvedValue({ items: [], total: 0, asOf: "2026-10-26T00:00:00Z" });
     render(<RankingsCard />);
 
     expect(await screen.findByText("No rankings yet.")).toBeInTheDocument();
@@ -206,20 +215,20 @@ describe("RankingsCard", () => {
   it("has no accessibility violations, for videos and channels", async () => {
     const user = userEvent.setup();
     render(<RankingsCard />);
-    await screen.findByRole("link", { name: "Video 1" });
-    await expectNoAxeViolations();
-    await user.click(screen.getByRole("button", { name: "Channels" }));
     await screen.findByRole("link", { name: "Loud" });
+    await expectNoAxeViolations();
+    await user.click(screen.getByRole("button", { name: "Videos" }));
+    await screen.findByRole("link", { name: "Video 1" });
     await expectNoAxeViolations();
   });
 
   it("has no accessibility violations while loading or on an error", async () => {
-    vi.mocked(getVideos).mockReturnValueOnce(new Promise(() => {}));
+    vi.mocked(getChannels).mockReturnValueOnce(new Promise(() => {}));
     const { unmount } = render(<RankingsCard />);
     await expectNoAxeViolations();
     unmount();
 
-    vi.mocked(getVideos).mockRejectedValueOnce(new Error("down"));
+    vi.mocked(getChannels).mockRejectedValueOnce(new Error("down"));
     render(<RankingsCard />);
     await screen.findByText("We couldn’t load the rankings.");
     await expectNoAxeViolations();

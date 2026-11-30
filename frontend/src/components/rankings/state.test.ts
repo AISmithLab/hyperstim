@@ -27,15 +27,31 @@ describe("parseState", () => {
     expect(parseState(new URLSearchParams("page=2.5")).page).toBe(1);
   });
 
+  it("opens channels by default, and videos for an older link that searched a video", () => {
+    expect(DEFAULT_STATE.view).toBe("channels");
+    const view = (query: string) => parseState(new URLSearchParams(query)).view;
+    expect(view("")).toBe("channels");
+    expect(view("q=peppa")).toBe("channels");
+    expect(view("q=UCabcdefghijklmnopqrstuv")).toBe("channels");
+    expect(view("q=https%3A%2F%2Fwww.youtube.com%2F%40CoComelon")).toBe("channels");
+    // Videos was the default until 2026-11-30, so these links carry no view.
+    expect(view("q=dQw4w9WgXcQ")).toBe("videos");
+    expect(view("q=https%3A%2F%2Fyoutu.be%2FdQw4w9WgXcQ")).toBe("videos");
+    expect(view("q=category%3Amusic+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ")).toBe("videos");
+    // A view in the link wins.
+    expect(view("view=channels&q=dQw4w9WgXcQ")).toBe("channels");
+    expect(view("view=videos&q=peppa")).toBe("videos");
+  });
+
   it("cuts the search box's text to 200 characters", () => {
     expect(parseState(new URLSearchParams({ q: "a".repeat(250) })).q).toHaveLength(200);
   });
 });
 
 describe("serializeState", () => {
-  it("leaves out defaults", () => {
-    expect(serializeState(DEFAULT_STATE)).toBe("");
-    expect(serializeState({ ...DEFAULT_STATE, view: "channels", page: 2 })).toBe("view=channels&page=2");
+  it("always writes the view, and leaves out the other defaults", () => {
+    expect(serializeState(DEFAULT_STATE)).toBe("view=channels");
+    expect(serializeState({ ...DEFAULT_STATE, view: "videos", page: 2 })).toBe("view=videos&page=2");
   });
 
   it("round-trips", () => {

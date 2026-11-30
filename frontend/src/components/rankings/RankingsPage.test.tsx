@@ -95,8 +95,9 @@ const busy = (element: HTMLElement) => element.closest("[aria-busy]");
 const orderButton = (where: "wide" | "narrow") =>
   screen.getAllByRole("button", { name: /^Order:/ }).find((b) => b.classList.contains("lg:flex") === (where === "wide"))!;
 
+/** Opens the page; most tests are about videos, so `view=videos` unless the query names a view. */
 function open(query = "") {
-  url.navigate(`/rankings?${query}`);
+  url.navigate(`/rankings?${/(^|&)view=/.test(query) ? query : ["view=videos", query].filter(Boolean).join("&")}`);
   return render(<RankingsPage />);
 }
 
@@ -127,6 +128,24 @@ describe("RankingsPage", () => {
     expect(await screen.findByText(/^Showing 1–25 of 60 videos$/)).toBeInTheDocument();
     expect(screen.queryByTestId("rolling-number")).not.toBeInTheDocument();
     expect(getMeta).not.toHaveBeenCalled();
+  });
+
+  it("shows channels by default, with Channels first in the view control", async () => {
+    url.navigate("/rankings");
+    render(<RankingsPage />);
+    expect(await screen.findByText("Showing 1–25 of 30 channels")).toBeInTheDocument();
+    const group = screen.getByRole("group", { name: "Show ranking of" });
+    const options = within(group).getAllByRole("button");
+    expect(options.map((b) => b.textContent)).toEqual(["Channels", "Videos"]);
+    expect(options[0]).toHaveAttribute("aria-pressed", "true");
+  });
+
+  it("opens an older link to a video, from before channels were the default, on videos", async () => {
+    vi.mocked(getVideos).mockImplementation(list(video, 1));
+    url.navigate("/rankings?q=dQw4w9WgXcQ"); // a pasted link leaves the ID in the URL
+    render(<RankingsPage />);
+    expect(await screen.findByText("Showing 1–1 of 1 video for this link")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "true");
   });
 
   it("lists every channel, however few videos it has, so the count matches the home page's", async () => {
@@ -211,13 +230,13 @@ describe("RankingsPage", () => {
     await screen.findByRole("table");
 
     await user.click(screen.getByRole("button", { name: "Rapid cutting" }));
-    expect(lastCall(url.push)).toBe("/rankings?sort=cuts_per_min");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos&sort=cuts_per_min");
     expect(screen.getByRole("columnheader", { name: "Rapid cutting" })).toHaveAttribute("aria-sort", "descending");
     expect(screen.getByRole("columnheader", { name: "Overall" })).not.toHaveAttribute("aria-sort");
     await waitFor(() => expect(lastCall(vi.mocked(getVideos))).toMatchObject({ sort: "cuts_per_min", order: "desc" }));
 
     await user.click(screen.getByRole("button", { name: "Rapid cutting" }));
-    expect(lastCall(url.push)).toBe("/rankings?sort=cuts_per_min&order=asc");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos&sort=cuts_per_min&order=asc");
     expect(screen.getByRole("columnheader", { name: "Rapid cutting" })).toHaveAttribute("aria-sort", "ascending");
     await waitFor(() => expect(lastCall(vi.mocked(getVideos))).toMatchObject({ sort: "cuts_per_min", order: "asc" }));
     expect(await screen.findByRole("table", { name: "Videos, ranked by Rapid cutting, least stimulating first" })).toBeInTheDocument();
@@ -241,12 +260,12 @@ describe("RankingsPage", () => {
 
     expect(orderButton("wide")).toHaveAccessibleName("Order: Most stimulating first");
     await user.click(orderButton("wide"));
-    expect(lastCall(url.push)).toBe("/rankings?sort=lufs&order=asc");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos&sort=lufs&order=asc");
     expect(screen.getByRole("columnheader", { name: "Audio intensity" })).toHaveAttribute("aria-sort", "ascending");
 
     expect(orderButton("wide")).toHaveAccessibleName("Order: Least stimulating first");
     await user.click(orderButton("wide"));
-    expect(lastCall(url.push)).toBe("/rankings?sort=lufs");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos&sort=lufs");
   });
 
   it("keeps least stimulating first when ranking by another column", async () => {
@@ -255,11 +274,11 @@ describe("RankingsPage", () => {
     await screen.findByRole("table");
 
     await user.click(screen.getByRole("button", { name: "Rapid cutting" }));
-    expect(lastCall(url.push)).toBe("/rankings?sort=cuts_per_min&order=asc");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos&sort=cuts_per_min&order=asc");
     expect(screen.getByRole("columnheader", { name: "Rapid cutting" })).toHaveAttribute("aria-sort", "ascending");
 
     await user.selectOptions(screen.getByRole("combobox", { name: "Rank by" }), "lufs");
-    expect(lastCall(url.push)).toBe("/rankings?sort=lufs&order=asc");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos&sort=lufs&order=asc");
   });
 
   it("shows a dash for rows without a rank", async () => {
@@ -299,7 +318,7 @@ describe("RankingsPage", () => {
     expect(url.replace).not.toHaveBeenCalled();
 
     await waitFor(() => expect(url.replace).toHaveBeenCalledTimes(1));
-    expect(lastCall(url.replace)).toBe("/rankings?q=zippy");
+    expect(lastCall(url.replace)).toBe("/rankings?view=videos&q=zippy");
     expect(url.push).not.toHaveBeenCalled();
     // The trailing space the user typed stays in the field.
     expect(screen.getByRole("searchbox")).toHaveValue("zippy ");
@@ -342,7 +361,7 @@ describe("RankingsPage", () => {
     expect(screen.getByRole("button", { name: "All" })).toHaveAttribute("aria-pressed", "true");
 
     await user.click(screen.getByRole("button", { name: "Play & activity" }));
-    expect(lastCall(url.push)).toBe("/rankings?q=category%3Aplay");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos&q=category%3Aplay");
     expect(screen.getByRole("button", { name: "Play & activity" })).toHaveAttribute("aria-pressed", "true");
     expect(await screen.findByText(/of 60 play & activity videos/)).toBeInTheDocument();
   });
@@ -353,8 +372,8 @@ describe("RankingsPage", () => {
       open("q=peppa");
       await screen.findByRole("table");
       await user.click(screen.getByRole("button", { name: "Music" }));
-      expect(lastCall(url.push)).toBe("/rankings?q=category%3Amusic+peppa");
-      url.navigate("/rankings?q=category%3Amusic+peppa");
+      expect(lastCall(url.push)).toBe("/rankings?view=videos&q=category%3Amusic+peppa");
+      url.navigate("/rankings?view=videos&q=category%3Amusic+peppa");
       await waitFor(() => expect(screen.getByRole("searchbox")).toHaveValue("category:music peppa"));
       expect(document.querySelector("mark")).toHaveTextContent("category:music");
     });
@@ -364,13 +383,13 @@ describe("RankingsPage", () => {
       open("q=added%3A%3E2026-10-19"); // as the home page's pill links
       await screen.findByRole("table");
       await user.click(screen.getByRole("button", { name: "Music" }));
-      expect(lastCall(url.push)).toBe("/rankings?q=added%3A%3E2026-10-19+category%3Amusic");
+      expect(lastCall(url.push)).toBe("/rankings?view=videos&q=added%3A%3E2026-10-19+category%3Amusic");
       url.navigate(lastCall(url.push)!);
       await waitFor(() => expect(screen.getByRole("searchbox")).toHaveValue("added:>2026-10-19 category:music"));
       await user.click(screen.getByRole("button", { name: "Gaming" }));
-      expect(lastCall(url.push)).toBe("/rankings?q=added%3A%3E2026-10-19+category%3Agaming");
+      expect(lastCall(url.push)).toBe("/rankings?view=videos&q=added%3A%3E2026-10-19+category%3Agaming");
       await user.click(screen.getByRole("button", { name: "All" }));
-      expect(lastCall(url.push)).toBe("/rankings?q=added%3A%3E2026-10-19");
+      expect(lastCall(url.push)).toBe("/rankings?view=videos&q=added%3A%3E2026-10-19");
     });
 
     it("picks the chip and filters by date when typed", async () => {
@@ -379,7 +398,7 @@ describe("RankingsPage", () => {
       await screen.findByRole("table");
       await user.type(screen.getByRole("searchbox"), "category:gaming added:>2026-10-19 zip");
       // A slow keystroke can send part of the text first.
-      await waitFor(() => expect(lastCall(url.replace)).toBe("/rankings?q=category%3Agaming+added%3A%3E2026-10-19+zip"));
+      await waitFor(() => expect(lastCall(url.replace)).toBe("/rankings?view=videos&q=category%3Agaming+added%3A%3E2026-10-19+zip"));
       url.navigate(lastCall(url.replace)!);
       await waitFor(() =>
         expect(lastCall(vi.mocked(getVideos))).toMatchObject({
@@ -422,7 +441,7 @@ describe("RankingsPage", () => {
 
     await user.selectOptions(screen.getByRole("combobox", { name: "Category" }), "gaming");
 
-    expect(lastCall(url.push)).toBe("/rankings?q=category%3Agaming");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos&q=category%3Agaming");
   });
 
   it("pages through the results and moves focus to the results line", async () => {
@@ -435,7 +454,7 @@ describe("RankingsPage", () => {
 
     await user.click(within(pages).getByRole("button", { name: "Next page" }));
 
-    expect(lastCall(url.push)).toBe("/rankings?page=2");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos&page=2");
     const line = await screen.findByText("Showing 26–50 of 60 videos");
     await waitFor(() => expect(line).toHaveFocus());
     expect(lastCall(vi.mocked(getVideos))).toMatchObject({ offset: 25, limit: 25 });
@@ -457,7 +476,7 @@ describe("RankingsPage", () => {
   it("goes to the last page from a link past the end", async () => {
     open("page=9");
 
-    await waitFor(() => expect(lastCall(url.replace)).toBe("/rankings?page=3"));
+    await waitFor(() => expect(lastCall(url.replace)).toBe("/rankings?view=videos&page=3"));
     expect(await screen.findByText(/Showing 51–60 of 60 videos/)).toBeInTheDocument();
   });
 
@@ -472,10 +491,10 @@ describe("RankingsPage", () => {
     expect(first.querySelectorAll("[data-filled]")).toHaveLength(2);
 
     await user.selectOptions(screen.getByRole("combobox", { name: "Rank by" }), "overall");
-    expect(lastCall(url.push)).toBe("/rankings");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos");
 
     await user.click(orderButton("narrow"));
-    expect(lastCall(url.push)).toBe("/rankings?order=asc");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos&order=asc");
     expect(orderButton("narrow")).toHaveTextContent("Least stimulating first");
   });
 
@@ -489,7 +508,7 @@ describe("RankingsPage", () => {
 
     // The box holds the category filter too, so clearing it shows everything.
     await user.click(screen.getByRole("button", { name: "Clear search" }));
-    expect(lastCall(url.push)).toBe("/rankings");
+    expect(lastCall(url.push)).toBe("/rankings?view=videos");
   });
 
   describe("links in the search", () => {
@@ -503,7 +522,7 @@ describe("RankingsPage", () => {
       const box = screen.getByRole("searchbox", { name: "Search videos" });
       await user.click(box);
       await user.paste(`https://youtu.be/${VIDEO_ID}?si=abc`);
-      await waitFor(() => expect(lastCall(url.replace)).toBe(`/rankings?q=${VIDEO_ID}`));
+      await waitFor(() => expect(lastCall(url.replace)).toBe(`/rankings?view=videos&q=${VIDEO_ID}`));
       expect(box).toHaveValue(`https://youtu.be/${VIDEO_ID}?si=abc`);
       // The results line doesn't repeat the ID.
       vi.mocked(getVideos).mockImplementation(list(video, 1));

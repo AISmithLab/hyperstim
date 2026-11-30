@@ -61,11 +61,14 @@ test.describe("home", () => {
     const [channel] = await topChannels(request);
     await page.goto("/");
     const card = page.getByRole("region", { name: "Stimulation rankings" });
-    await expect(card.getByRole("link", { name: video.title, exact: true })).toBeVisible();
-    await card.getByRole("button", { name: "Channels" }).click();
+    // Channels first.
     await expect(card.getByRole("button", { name: "Channels" })).toHaveAttribute("aria-pressed", "true");
     await expect(card.getByRole("link", { name: channel.name, exact: true })).toBeVisible();
+    await card.getByRole("button", { name: "Videos" }).click();
+    await expect(card.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "true");
+    await expect(card.getByRole("link", { name: video.title, exact: true })).toBeVisible();
     await card.getByRole("link", { name: "See full rankings" }).click();
+    await expect(page).toHaveURL(/\/rankings\/?\?view=videos$/);
     await expect(page.getByRole("heading", { level: 1, name: "Stimulation rankings" })).toBeVisible();
   });
 

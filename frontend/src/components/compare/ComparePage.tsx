@@ -75,8 +75,8 @@ export default function ComparePage() {
         <SegmentedControl
           label="Compare"
           options={[
-            { value: "videos", label: "Videos" },
             { value: "channels", label: "Channels" },
+            { value: "videos", label: "Videos" },
           ]}
           value={view}
           onChange={(next) => next !== view && go({ view: next, a: "", b: "" })}
@@ -139,7 +139,7 @@ export default function ComparePage() {
         <p className="mt-4 text-center text-sm text-ink/80">
           Not sure where to start?{" "}
           <Link
-            href={view === "channels" ? "/rankings?view=channels" : "/rankings"}
+            href={`/rankings?view=${view}`}
             className="font-bold text-navy underline decoration-2 underline-offset-4 hover:decoration-sunny"
           >
             Browse the rankings&nbsp;<span aria-hidden="true">→</span>
@@ -187,7 +187,7 @@ function Hero({ view, children }: { view: View; children?: ReactNode }) {
 export function Loading() {
   return (
     <div className={CONTAINER} aria-busy="true">
-      <Hero view="videos" />
+      <Hero view="channels" />
       <p role="status" className="sr-only">
         Loading…
       </p>

@@ -76,16 +76,17 @@ async function loadChannels(): Promise<Row[]> {
 
 type View = "videos" | "channels";
 
+// In the view control's order: Channels first, the default (plan 002).
 const VIEWS: Record<View, { chip: string; column: string; caption: string }> = {
-  videos: {
-    chip: "Videos",
-    column: "Video",
-    caption: "The 3 most and 3 least stimulating videos",
-  },
   channels: {
     chip: "Channels",
     column: "Channel",
     caption: "The 3 most and 3 least stimulating channels",
+  },
+  videos: {
+    chip: "Videos",
+    column: "Video",
+    caption: "The 3 most and 3 least stimulating videos",
   },
 };
 
@@ -96,7 +97,7 @@ const ROW = "h-20";
 const ROW_LINE = "border-b border-navy/10 last:border-0";
 
 export default function RankingsCard() {
-  const [view, setView] = useState<View>("videos");
+  const [view, setView] = useState<View>("channels");
   // Both lists load up front so switching views is instant.
   const videos = useApi(loadVideos);
   const channels = useApi(loadChannels);
@@ -187,7 +188,7 @@ export default function RankingsCard() {
       )}
 
       <Link
-        href={view === "videos" ? "/rankings" : "/rankings?view=channels"}
+        href={`/rankings?view=${view}`}
         className="mt-6 inline-flex min-h-11 items-center font-bold text-navy underline decoration-2 underline-offset-4 hover:decoration-sunny"
       >
         See full rankings&nbsp;<span aria-hidden="true">→</span>

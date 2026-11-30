@@ -105,7 +105,7 @@ function DatasetLine() {
           value={growth.pastWeek.videos}
           duration={countUpMs(rises[2], longest)}
           noun="videos"
-          href={`/rankings?${query}`}
+          href={`/rankings?view=videos&${query}`}
         />{" "}
         videos from{" "}
         <b className="font-bold text-navy">
