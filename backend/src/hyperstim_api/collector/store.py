@@ -17,6 +17,7 @@ from typing import Any
 from hyperstim_api.collector import sampling
 from hyperstim_api.collector.sampling import (
     FIRST_VIDEOS_PER_DAY,
+    IN_ALL_MIN,
     KIDS_ANSWERS_MIN,
     PER_YEAR_MIN,
     left_out,
@@ -99,7 +100,8 @@ CREATE TABLE IF NOT EXISTS left_out (
     kids INTEGER NOT NULL,             -- of its answers, made for kids
     answers INTEGER NOT NULL,          -- checked uploads whose made-for-kids answer is known
     per_year REAL,                     -- estimated eligible uploads per active year
-    reason TEXT NOT NULL DEFAULT 'kids_share'  -- kids_share | per_year | both
+    reason TEXT NOT NULL DEFAULT 'kids_share', -- kids_share | per_year | both | too_few
+    in_all REAL                        -- estimated eligible uploads in all
 );
 -- Who was left out and when (decision 10): a row each time a judging leaves a channel out
 -- (`out`, with its reason), lets it back in (`in`), or changes its reason (`out` again). It
@@ -144,7 +146,11 @@ ADDED_COLUMNS = {
         "ch_yr_med": "REAL",
         "ch_held": "INTEGER",
     },
-    "left_out": {"per_year": "REAL", "reason": "TEXT NOT NULL DEFAULT 'kids_share'"},
+    "left_out": {
+        "per_year": "REAL",
+        "reason": "TEXT NOT NULL DEFAULT 'kids_share'",
+        "in_all": "REAL",
+    },
 }
 V2_JOINED = "2026-08-26"
 # A channel's videos in the dataset or on their way: what the floor counts.
@@ -543,6 +549,21 @@ class Store:
             ).fetchone()[0]
         )
 
+    def too_few_spans(self) -> list[tuple[str, float, float | None]]:
+        """Each time a channel was left out for too few eligible uploads in all (decision 1,
+        2026-11-30), from the log: the channel, when it left, and when it came back or was left
+        out for another reason instead (None while it's still out for it)."""
+        spans: list[tuple[str, float, float | None]] = []
+        start: dict[str, float] = {}
+        for r in self.db.execute("SELECT channel_id, at, change, reason FROM left_out_log "
+                                 "ORDER BY at, rowid"):  # fmt: skip
+            c = r["channel_id"]
+            if c in start:
+                spans.append((c, start.pop(c), float(r["at"])))
+            if r["change"] == "out" and r["reason"] == "too_few":
+                start[c] = float(r["at"])
+        return spans + [(c, at, None) for c, at in start.items()]
+
     def daily(self) -> dict[str, sqlite3.Row]:
         """The recorded counts by day: `ch_ready`, `ch_out`, `ch_held`, `ch_yr_2nd` and
         `ch_yr_med` (None before each was recorded) and `at`, the time they stand for (None
@@ -577,9 +598,11 @@ class Store:
 
     def update_left_out(self, today: str, at: float) -> list[sqlite3.Row]:
         """Works out each channel's kids share and eligible uploads per active year (on `today`)
-        from its answers, and keeps the channels left out by either (decision 1), logging at `at`
-        who left, came back or changed reason (decision 10); returns them (`channel_id`, `kids`,
-        `answers`, `per_year`, `reason`), by ID."""
+        and in all from its answers, and keeps the channels left out by any (decision 1; `too_few`
+        only when the first two let it in), logging at `at` who left, came back or changed reason
+        (decision 10); returns them (`channel_id`, `kids`, `answers`, `per_year`, `reason`,
+        `in_all`), by ID. A channel whose uploads are still being listed isn't judged in all
+        before `KIDS_ANSWERS_MIN` answers, as its unchecked ones may not all be known yet."""
         kids = {
             r["channel_id"]: (int(r["kids"]), int(r["answers"]))
             for r in self.db.execute(
@@ -587,11 +610,16 @@ class Store:
                 f"FROM uploads WHERE {ANSWERED} GROUP BY channel_id"
             )
         }
-        per_year = sampling.channel_estimates(self.year_rows(0, "", today), today)
+        estimates = sampling.channel_estimates(self.year_rows(0, "", today), today)
+        listing = {
+            r[0] for r in self.db.execute("SELECT id FROM channels WHERE full_listing IS NOT NULL")
+        }
         out = []
-        for channel_id in sorted(set(kids) | set(per_year)):
+        for channel_id in sorted(set(kids) | set(estimates)):
             k, answers = kids.get(channel_id, (0, 0))
-            estimate = per_year.get(channel_id)
+            estimate, in_all = estimates.get(channel_id, (None, None))
+            if channel_id in listing and answers < KIDS_ANSWERS_MIN:
+                in_all = None
             reasons = [
                 name
                 for name, hit in (
@@ -600,10 +628,11 @@ class Store:
                 )
                 if hit
             ]
+            if not reasons and in_all is not None and in_all < IN_ALL_MIN:
+                reasons = ["too_few"]
             if reasons:
-                out.append(
-                    (channel_id, k, answers, estimate, "both" if len(reasons) == 2 else reasons[0])
-                )
+                reason = "both" if len(reasons) == 2 else reasons[0]
+                out.append((channel_id, k, answers, estimate, reason, in_all))
         logged = bool(self.get("left_out_log_from"))  # before its first judging: all are new
         before = dict(self.db.execute("SELECT channel_id, reason FROM left_out")) if logged else {}
         after = {r[0]: r[4] for r in out}
@@ -614,8 +643,8 @@ class Store:
         with self.transaction():
             self.db.execute("DELETE FROM left_out")
             self.db.executemany(
-                "INSERT INTO left_out (channel_id, kids, answers, per_year, reason) "
-                "VALUES (?, ?, ?, ?, ?)",
+                "INSERT INTO left_out (channel_id, kids, answers, per_year, reason, in_all) "
+                "VALUES (?, ?, ?, ?, ?, ?)",
                 out,
             )
             self.db.executemany("INSERT INTO left_out_log VALUES (?, ?, ?, ?)", changes)
@@ -625,12 +654,12 @@ class Store:
 
     def left_out_list(self) -> list[sqlite3.Row]:
         """The channels left out at the last `update_left_out`, by ID: `channel_id`, `title`,
-        `kids`, `answers`, `per_year`, `reason`, `since` (when it was last left out, from the
-        log; None before it) and `videos` (its videos in the dataset, as the site would count
-        them)."""
+        `kids`, `answers`, `per_year`, `in_all`, `reason`, `since` (when it was last left out,
+        from the log; None before it) and `videos` (its videos in the dataset, as the site would
+        count them)."""
         return self.db.execute(
             "SELECT l.channel_id, COALESCE(c.title, '') AS title, l.kids, l.answers, l.per_year, "
-            "l.reason, "
+            "l.in_all, l.reason, "
             "(SELECT MIN(g.at) FROM left_out_log g WHERE g.channel_id = l.channel_id "
             "AND g.at > COALESCE((SELECT MAX(i.at) FROM left_out_log i "
             "WHERE i.channel_id = l.channel_id AND i.change = 'in'), 0)) AS since, "

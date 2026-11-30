@@ -385,6 +385,19 @@ def test_a_left_out_channel_is_never_there_and_no_score_moves(
     assert "chan-a" not in ids(channels)
 
 
+def test_a_channel_left_out_for_too_few_uploads_is_never_there(
+    dataset_path: Path, collected: Path
+) -> None:
+    """The file's layout since 2026-11-30 (`in_all`, reason `too_few`) is read the same way."""
+    (collected / "excluded-channels.tsv").write_text(
+        "channel_id\tchannel_title\tchecked\tfor_kids\tkids_pct\tper_year\tin_all\treason\t"
+        "since\tvideos\nchan-a\tChannel A\t22\t22\t100.0\t16.0\t4.0\ttoo_few\t2026-11-30\t4\n"
+    )
+    grown = load_dataset(dataset_path, collected)
+    assert "chan-a" not in grown.channels_by_id
+    assert all(v.channel_id != "chan-a" for v in grown.all_videos)
+
+
 def test_a_channel_comes_back_when_its_left_out_file_changes(
     dataset_path: Path, collected: Path
 ) -> None:

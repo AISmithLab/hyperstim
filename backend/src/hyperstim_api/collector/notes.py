@@ -30,6 +30,7 @@ NOTES: tuple[tuple[str, str | None], ...] = (
         "2026-11-18",
     ),
     (HELD_READY, None),
+    ("Channels under 5 videos refilled first; those that can't reach 5 left out", None),
 )
 
 # old wording: new wording, for notes reworded after they were dated.

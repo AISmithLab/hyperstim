@@ -226,7 +226,8 @@ def left_out_line(store: Store) -> str:
         f"Left out ({sampling.KIDS_ANSWERS_MIN}+ answers): {sum(reasons.values())} channels, "
         f"{videos} of their videos; under {sampling.KIDS_PERCENT_MIN} % made for kids "
         f"{reasons.get('kids_share', 0)}, under {sampling.PER_YEAR_MIN} eligible a year "
-        f"{reasons.get('per_year', 0)}, both {reasons.get('both', 0)}"
+        f"{reasons.get('per_year', 0)}, both {reasons.get('both', 0)}, under "
+        f"{sampling.IN_ALL_MIN} in all {reasons.get('too_few', 0)}"
     )
 
 

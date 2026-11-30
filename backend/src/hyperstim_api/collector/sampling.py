@@ -7,10 +7,10 @@ year farthest from its years with videos, then a random one), the one with the l
 a random one (`pick_order`). Eligibility is v2's: made for kids, 2-60
 minutes, not a Short, online and not blocked in the US; and not a compilation (by its title,
 `is_compilation`). A channel that marks only a few of its
-uploads as made for kids, or makes fewer than 5 eligible videos a year, is left out with all
-its videos (`left_out`). A third of the downloads goes to new channels until they catch up with
-the others, and to channels that fell under 5 videos until they're back (`explore_turn`,
-`catch_up_order`).
+uploads as made for kids, makes fewer than 5 eligible videos a year, or can't make 5 in all, is
+left out with all its videos (`left_out`). A third of the downloads goes to new channels until
+they catch up with the others, and to channels that fell under 5 videos until they're back
+(`explore_turn`, `catch_up_order`).
 """
 
 import hashlib
@@ -40,9 +40,11 @@ CATCH_UP_MIN_VIDEOS = 5
 CATCH_UP_MIN_PER_YEAR = 0.5
 CHECKS_PER_YEAR = 3  # unchecked uploads of a channel-year checked at a time, lowest numbers first
 # A channel whose checked uploads are under 10 % made for kids is left out (decision 1),
-# judged once it has 20 answers; so is one with fewer than 5 eligible uploads per active year.
+# judged once it has 20 answers; so is one with fewer than 5 eligible uploads per active year,
+# or fewer than 5 in all (judged also once all its uploads are checked, 2026-11-30).
 KIDS_PERCENT_MIN, KIDS_ANSWERS_MIN = 10, 20
 PER_YEAR_MIN = 5
+IN_ALL_MIN = 5
 # v2's duration rules (57_enumerate_and_sample.py): <= 60 s is a Short without asking,
 # 60-180 s may be one (asked at /shorts/<id>), > 180 s can't be.
 MIN_DURATION_S, MAX_DURATION_S = 120, 3600
@@ -286,9 +288,12 @@ def years_from(rows: Iterable[Any], today: str) -> list[Year]:
     ]
 
 
-def channel_estimates(rows: Iterable[Any], today: str) -> dict[str, float | None]:
-    """Each channel's estimated eligible uploads per active year (`eligible_per_year`), from the
-    store's rows (`year_rows`), over all its years from `FIRST_YEAR` on."""
+def channel_estimates(
+    rows: Iterable[Any], today: str
+) -> dict[str, tuple[float | None, float | None]]:
+    """Each channel's estimated eligible uploads per active year (`eligible_per_year`) and in
+    all (`eligible_in_all`), from the store's rows (`year_rows`), over all its years from
+    `FIRST_YEAR` on."""
     rows = list(rows)
     dates, day = _dates(rows), date.fromisoformat(today)  # a first upload before 2015 too
     rows = [r for r in rows if int(r["y"]) >= FIRST_YEAR]
@@ -299,8 +304,13 @@ def channel_estimates(rows: Iterable[Any], today: str) -> dict[str, float | None
         for i, key in enumerate(("v2", "found", "answers", "fresh")):
             acc[i] += int(r[key])
         acc[4] += active_part(int(r["y"]), *dates[c], day)
-    return {c: eligible_per_year(int(a[0]), int(a[1]), int(a[2]), int(a[3]), a[4])
-            for c, a in sums.items()}  # fmt: skip
+    return {
+        c: (
+            eligible_per_year(int(a[0]), int(a[1]), int(a[2]), int(a[3]), a[4]),
+            eligible_in_all(int(a[0]), int(a[1]), int(a[2]), int(a[3])),
+        )
+        for c, a in sums.items()
+    }
 
 
 def eligible_per_year(
@@ -313,6 +323,17 @@ def eligible_per_year(
     if answers < KIDS_ANSWERS_MIN or not part:
         return None
     return (v2 + found + unchecked * found / answers) / part
+
+
+def eligible_in_all(v2: int, found: int, answers: int, unchecked: int) -> float | None:
+    """A channel's estimated eligible uploads in all (2026-11-30): as `eligible_per_year`, not
+    divided by its years. Exact once none is left unchecked, so judged then too; else None
+    before `KIDS_ANSWERS_MIN` answers."""
+    if not unchecked:
+        return float(v2 + found)
+    if answers < KIDS_ANSWERS_MIN:
+        return None
+    return v2 + found + unchecked * found / answers
 
 
 def rule_version(pick: str) -> str:

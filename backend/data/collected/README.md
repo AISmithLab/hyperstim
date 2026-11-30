@@ -5,26 +5,26 @@ The videos added to the HyperStim dataset since the reference set (16,375 videos
 - `<year>.tsv`: the videos added that year, in the order they were added.
 - `removed.tsv`: videos taken out because they went offline (`reason`: `gone`, `region`) or no longer fit our collection criteria (`criteria`).
 - `channel-names.tsv`: the current name of each channel with videos in the dataset, read from YouTube weekly. The site shows it instead of the channel name in a video's row, which is the name the channel had when the video was collected.
-- `excluded-channels.tsv`: channels left out because few of their uploads are made for kids, or they make too few videos we can use (below).
+- `excluded-channels.tsv`: channels left out because few of their uploads are made for kids, or they make too few videos we can use, a year or in all (below).
 - `CHANGELOG.tsv`: one row a finished day, the newest first (below).
 - `growth.svg`, `growth-dark.svg`: the chart in the repo's README.
 
 ## CHANGELOG.tsv
 
-The site at the end of each finished day: every count is at 23:59:59 UTC, and the day still running has no row yet. Channels left out for their kids share are counted nowhere, as on the site, using today's list for every row, so a channel that comes or goes changes the past rows too. Videos taken out for no longer fitting our collection criteria count nowhere either, from the day each was added, so the totals don't drop on the day they were taken out.
+The site at the end of each finished day: every count is at 23:59:59 UTC, and the day still running has no row yet. Channels left out for their kids share or their eligible videos a year are counted nowhere, as on the site, using today's list for every row, so a channel that comes or goes changes the past rows too. A channel left out for having under 5 eligible videos in all (from 2026-11-30) is different: it counts as taken out on the day it was left out, its videos in `removed_v` and the channel in `removed_ch`, and as added back on the day it returns, so the totals can drop that day and the past rows don't change. Videos taken out for no longer fitting our collection criteria count nowhere either, from the day each was added, so the totals don't drop on the day they were taken out.
 
 | Column | What it counts |
 |---|---|
 | `date` | the day (UTC) |
 | `videos`, `channels` | on the site |
 | `ch_ready` | channels not on the site yet, with a video checked and waiting to download |
-| `ch_left_out` | channels kept off the site because they don't fit the dataset: under 10% of their checked videos are made for kids, or they post under 5 eligible videos a year, or both (the list below), with or without videos |
+| `ch_left_out` | channels kept off the site because they don't fit the dataset: under 10% of their checked videos are made for kids, or they post under 5 eligible videos a year, or have under 5 in all (the list below), with or without videos |
 | `ch_held` | channels on the site that still have uploads to take, but none ready in a year with fewer videos per year than the channel's own average, so the collector skips them for now. Ready means it can be downloaded or checked now; an upload put off for later (a failed download waiting for its retry, a live stream or an unclear answer waiting for its next check) doesn't count, so channels come and go as those come due |
 | `ch_yr_2nd` | the thinnest channels: the second smallest of the channels' videos per year, among the channels on the site with an upload left to take that aren't held. A channel's videos per year are its videos on the site over the years (2015 to that day) in which it has an eligible upload, each counted for the part the channel was active (from its first upload; the running year to that day) |
 | `ch_yr_med` | the typical channel: the median of the channels' videos per year, over all channels on the site |
-| `added_v`, `removed_v` | videos added that day, and taken out because they went offline |
-| `new_ch` | channels that got their first video that day |
-| `removed_ch` | channels that lost their last video on the site that day (it went offline) |
+| `added_v`, `removed_v` | videos added that day, and taken out because they went offline; also the videos of a channel left out that day for under 5 eligible videos in all, or back that day |
+| `new_ch` | channels that got their first video that day, or came back after being left out for under 5 eligible videos in all |
+| `removed_ch` | channels that lost their last video on the site that day (it went offline, or the channel was left out for under 5 eligible videos in all) |
 | `note` | a change to what the collector picks, or in what order, or to how this file counts, that went live that day; and when `ch_ready`, `ch_left_out`, `ch_held`, `ch_yr_2nd` and `ch_yr_med` aren't from 23:59:59, when they are from |
 
 `ch_ready`, `ch_left_out`, `ch_held`, `ch_yr_2nd` and `ch_yr_med` can't be worked out again later (for the last three, the channels' upload lists keep growing), so the collector records them when it closes a day, just after midnight. They're blank for the days before it started recording them: `ch_yr_2nd` and `ch_yr_med` start on 2026-11-01, worked out from the backup taken at that day's end; `ch_held` starts on the day its note says, and on the days before it back to the oldest backup kept then. Since the collector began keeping a log of who is left out and when, `ch_left_out` is counted from that log at 23:59:59 instead. When they aren't from 23:59:59 (the collector was down at midnight, or the day was recounted from a backup taken just after it), the note says when they're from, e.g. "ch_ready, ch_left_out, ch_held, ch_yr_2nd and ch_yr_med as of 2026-10-27 00:00:41 UTC"; "at the day's last export (time not kept)" marks a day recorded before the time was kept.
@@ -54,7 +54,7 @@ The commits and release notes stay as they were; the changelog's rows in the lat
 
 ## excluded-channels.tsv
 
-The channels left out of the site now, by channel ID, for either of two reasons, both judged from 20 checked uploads on. A channel's **kids share** is the share of its checked uploads that YouTube marks as made for kids; under 10 %, it's left out. Its **eligible uploads per year** are an estimate of the videos we could use (made for kids, 2 to 60 minutes, not a Short) per year it was active, from the share of its checked uploads that were; under 5, it's left out. A channel left out goes with its videos. Both are worked out again every time the files are written, so a channel comes back once it's above both; the file's history shows when one came or went.
+The channels left out of the site now, by channel ID, for any of three reasons, judged from 20 checked uploads on. A channel's **kids share** is the share of its checked uploads that YouTube marks as made for kids; under 10 %, it's left out. Its **eligible uploads per year** are an estimate of the videos we could use (made for kids, 2 to 60 minutes, not a Short) per year it was active, from the share of its checked uploads that were; under 5, it's left out. Its **eligible uploads in all** are the same estimate not divided by its years (from 2026-11-30); under 5, it's left out, so a young channel joins once it has made enough and a channel whose videos went offline with nothing left to replace them leaves. This one is also judged once all its uploads are checked, if it has fewer than 20. A channel left out goes with its videos. All three are worked out again every time the files are written, so a channel comes back once it's above all three; the file's history shows when one came or went.
 
 | Column | What it is |
 |---|---|
@@ -63,7 +63,8 @@ The channels left out of the site now, by channel ID, for either of two reasons,
 | `for_kids` | of those, made for kids |
 | `kids_pct` | `for_kids` as a percentage of `checked` |
 | `per_year` | its estimated eligible uploads per active year |
-| `reason` | `kids_share`, `per_year`, or `both` |
+| `in_all` | its estimated eligible uploads in all (from 2026-11-30) |
+| `reason` | `kids_share`, `per_year`, or `both`; `too_few` when it passes those two but has under 5 eligible uploads in all |
 | `since` | the day (UTC) it was last left out; for the channels already left out when the collector began logging this, that day: they were left out on or before it |
 | `videos` | its videos in the dataset, not shown on the site while it's left out |
 

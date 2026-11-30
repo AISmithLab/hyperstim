@@ -37,7 +37,7 @@ from hyperstim_api import scoring
 from hyperstim_api.analysis import BLOCK_MARKER, PIPELINE_DIR, AnalysisError, Pipeline
 from hyperstim_api.collector import notes, sampling
 from hyperstim_api.collector.seed import tier
-from hyperstim_api.collector.store import IN_STATES, KEPT, Store, Upload
+from hyperstim_api.collector.store import IN_STATES, Store, Upload
 from hyperstim_api.collector.youtube import ApiError, DataApi, OutOfUnits, quota_day
 from hyperstim_api.dataset import LEFT_OUT_FILE, Dataset
 from hyperstim_api.thumbnails import OFFLINE_HINTS
@@ -1324,25 +1324,26 @@ def channel_names(store: Store) -> list[dict[str, object]]:
 
 
 LEFT_OUT_COLUMNS = (
-    "channel_id", "channel_title", "checked", "for_kids", "kids_pct", "per_year", "reason",
-    "since", "videos",
+    "channel_id", "channel_title", "checked", "for_kids", "kids_pct", "per_year", "in_all",
+    "reason", "since", "videos",
 )  # fmt: skip
 
 
 def left_out_rows(store: Store) -> list[dict[str, object]]:
-    """The channels left out for their kids share or their eligible uploads per year, with the
-    numbers behind it (plan 013, decisions 1 and 10): the checked uploads, how many of them are
-    made for kids, their share, the estimated eligible uploads per active year, why it's left
-    out, the day it was last left out (UTC), and the channel's videos in the dataset that the
-    site doesn't show."""
+    """The channels left out for their kids share or their eligible uploads per year or in all,
+    with the numbers behind it (plan 013, decisions 1 and 10): the checked uploads, how many of
+    them are made for kids, their share (blank without checked uploads), the estimated eligible
+    uploads per active year and in all, why it's left out, the day it was last left out (UTC),
+    and the channel's videos in the dataset that the site doesn't show."""
     return [
         {
             "channel_id": r["channel_id"],
             "channel_title": r["title"],
             "checked": r["answers"],
             "for_kids": r["kids"],
-            "kids_pct": f"{100 * r['kids'] / r['answers']:.1f}",
+            "kids_pct": f"{100 * r['kids'] / r['answers']:.1f}" if r["answers"] else "",
             "per_year": "" if r["per_year"] is None else f"{r['per_year']:.1f}",
+            "in_all": "" if r["in_all"] is None else f"{r['in_all']:.1f}",
             "reason": r["reason"],
             "since": "" if r["since"] is None else utc(r["since"])[:10],
             "videos": r["videos"],
@@ -1362,9 +1363,12 @@ def changelog(store: Store, now: float) -> list[dict[str, object]]:
     first: the site at 23:59:59 (videos, channels), the channels ready to join, left out and
     held, and the thinnest and typical channel's videos per year as recorded when the day was
     closed, the day's changes (videos added and taken out, channels that got their first video
-    and that lost their last) and its notes. The channels left out now count as never there, as
-    on the site, and so do the videos taken out for no longer fitting the criteria (the
-    compilations), so the totals don't drop on the day the rule started. The days before each
+    and that lost their last) and its notes. The channels left out now for their kids share or
+    their eligible uploads per year count as never there, as on the site, and so do the videos
+    taken out for no longer fitting the criteria (the compilations), so the totals don't drop on
+    the day each rule started. A channel left out for too few eligible uploads in all is taken
+    out on the day it left instead, with its videos, and comes back on the day it returned
+    (2026-11-30). The days before each
     record began have none (blank), since they can't be counted again; a recorded count not
     from 23:59:59 gets a note saying when it's from."""
     today = time.strftime("%Y-%m-%d", time.gmtime(now))
@@ -1374,9 +1378,10 @@ def changelog(store: Store, now: float) -> list[dict[str, object]]:
         for r in store.db.execute(
             "SELECT id, channel_id FROM uploads WHERE (state IN ('v2', 'collected') "
             "OR (state = 'removed' AND reason != 'criteria')) "
-            f"AND channel_id {KEPT}"
+            "AND channel_id NOT IN (SELECT channel_id FROM left_out WHERE reason != 'too_few')"
         )
     }
+    known = set(channel_of.values())
     collected = {
         r["video_id"]: r["added_at"] for r in store.collected_rows() if r["video_id"] in channel_of
     }
@@ -1386,11 +1391,18 @@ def changelog(store: Store, now: float) -> list[dict[str, object]]:
         for r in store.removed_rows()
         if r["video_id"] in channel_of
     ]
+    for channel, gone, back in store.too_few_spans():
+        if channel in known:
+            events.append((utc(gone), "leave", channel))
+            if back is not None:
+                events.append((utc(back), "return", channel))
     events.sort()
     daily = store.daily()
     notes_by_day = store.notes()
     # The reference set: v2's picks, also the ones removed since.
     visible = Counter(channel_of[v] for v in channel_of if v not in collected)
+    away: Counter[str] = Counter()  # the videos of a channel out for too few, while it's out
+    out: set[str] = set()
     days = sorted(d for d in {at[:10] for at, _, _ in events} | set(daily) | set(notes_by_day)
                   if d < today)  # fmt: skip
     lines: list[dict[str, object]] = []
@@ -1398,10 +1410,15 @@ def changelog(store: Store, now: float) -> list[dict[str, object]]:
     for day in days:
         line: dict[str, object] = {"added_v": 0, "removed_v": 0, "new_ch": 0, "removed_ch": 0}
         while i < len(events) and events[i][0][:10] == day:
-            _, kind, video_id = events[i]
+            _, kind, key = events[i]
             i += 1
-            channel = channel_of[video_id]
-            if kind == "add":
+            if kind in ("leave", "return"):
+                _too_few(line, kind, key, visible, away, out)
+                continue
+            channel = channel_of[key]
+            if channel in out:  # while it's out, its videos come and go unseen
+                away[channel] = max(away[channel] + (1 if kind == "add" else -1), 0)
+            elif kind == "add":
                 line["added_v"] = int(str(line["added_v"])) + 1
                 line["new_ch"] = int(str(line["new_ch"])) + (visible[channel] == 0)
                 visible[channel] += 1
@@ -1412,13 +1429,13 @@ def changelog(store: Store, now: float) -> list[dict[str, object]]:
         recorded = daily.get(day)
         end = calendar.timegm(time.strptime(day, "%Y-%m-%d")) + DAY_S
         logged = store.left_out_at(end)  # from the log, from its first day on
-        out = recorded["ch_out"] if logged is None and recorded is not None else logged
+        left = recorded["ch_out"] if logged is None and recorded is not None else logged
         line |= {
             "date": day,
             "videos": sum(visible.values()),
             "channels": sum(1 for n in visible.values() if n > 0),
             "ch_ready": recorded["ch_ready"] if recorded else "",
-            "ch_left_out": "" if out is None else out,
+            "ch_left_out": "" if left is None else left,
             "ch_held": "" if not recorded or recorded["ch_held"] is None else recorded["ch_held"],
             "ch_yr_2nd": _avg(recorded["ch_yr_2nd"]) if recorded else "",
             "ch_yr_med": _avg(recorded["ch_yr_med"]) if recorded else "",
@@ -1428,6 +1445,29 @@ def changelog(store: Store, now: float) -> list[dict[str, object]]:
         }
         lines.append(line)
     return lines[::-1]
+
+
+def _too_few(
+    line: dict[str, object],
+    kind: str,
+    channel: str,
+    visible: Counter[str],
+    away: Counter[str],
+    out: set[str],
+) -> None:
+    """A channel leaving for too few eligible uploads in all, or coming back (2026-11-30): its
+    videos on the site are taken out (or added back) that day, and it counts as a channel that
+    lost its last video (or got its first). They alternate, from the log's spans."""
+    if kind == "leave":
+        out.add(channel)
+        away[channel], visible[channel] = visible[channel], 0
+        line["removed_v"] = int(str(line["removed_v"])) + away[channel]
+        line["removed_ch"] = int(str(line["removed_ch"])) + (away[channel] > 0)
+    else:
+        out.discard(channel)
+        visible[channel], away[channel] = away[channel], 0
+        line["added_v"] = int(str(line["added_v"])) + visible[channel]
+        line["new_ch"] = int(str(line["new_ch"])) + (visible[channel] > 0)
 
 
 def rule_years(store: Store, now: float) -> tuple[list[Any], list[sampling.Year]]:

@@ -1530,6 +1530,7 @@ def test_the_waiting_channel_with_the_most_subscribers_gets_the_first_video(
         store.upsert_channel(id=channel_id, title="C", status="in", source="discovery",
                              listed_at=NOW, subscriber_count=subscribers)  # fmt: skip
         eligible_waiting(store, channel_id, [video_id], 2024)
+    eligible_waiting(store, unjudged, level_ids("unj", 4), 2024)  # 5 in all: not left out
     answered(store, out, 0, 20, "out")
     collector.export()  # judges the channels: `out` is left out
     assert store.left_out_ids() == {out}
@@ -1835,7 +1836,7 @@ def test_a_left_out_channel_gets_no_downloads_and_comes_back(
     # The numbers behind it, and its 15 v2 picks the site doesn't show. Its eligible uploads per
     # year are enough: only its kids share leaves it out.
     assert rows == [{"channel_id": SMALL, "channel_title": "Small", "checked": "22",
-                     "for_kids": "2", "kids_pct": "9.1", "per_year": "12.3",
+                     "for_kids": "2", "kids_pct": "9.1", "per_year": "12.3", "in_all": "16.5",
                      "reason": "kids_share", "since": "2026-10-26", "videos": "15"}]  # fmt: skip
     run(collector, clock, 5, step=3600)
     assert collected_ids(collector) == []  # nothing downloaded
@@ -1858,6 +1859,7 @@ def test_a_channel_under_5_eligible_a_year_is_left_out_and_comes_back(tmp_path: 
     store.upsert_channel(id=SMALL, title="Small", status="in", source="v2", listed_at=NOW)
     span(store, SMALL)  # 2023, 2024 and 2026 so far: 2.82 active years
     fill_floor(store, SMALL, 2, year=2023)
+    listing(store, SMALL)
     answered(store, SMALL, 19, 0, "kid")  # made for kids, but none eligible (too long)
     assert store.update_left_out("2026-10-26", NOW) == []  # 19 answers: not judged yet
     answered(store, SMALL, 20, 0, "kid")
@@ -1909,9 +1911,144 @@ def test_the_log_keeps_who_left_came_back_or_changed_reason_and_since_when(
     assert [r["since"] for r in left_out_rows(store)] == ["2026-10-26"]
 
 
+def young_channel(store: Store, eligible: int) -> list[str]:
+    """SMALL, discovered, uploading since 2026-07-26 (a quarter of a year by 2026-10-26): 16
+    uploads checked and too long, and `eligible` found eligible, all checked."""
+    store.upsert_channel(id=SMALL, title="Small", status="in", source="discovery",
+                         listed_at=NOW)  # fmt: skip
+    span(store, SMALL, first="2026-07-26", last="2026-10-25")
+    long_ = [f"lng{i:07d}" for i in range(16)]
+    store.add_uploads(SMALL, [(v, "2026-08-01T00:00:00Z") for v in long_])
+    for video_id in long_:
+        store.set_state(video_id, "ineligible", "duration")
+    ids = level_ids("yng", eligible)
+    eligible_waiting(store, SMALL, ids, 2026)
+    return ids
+
+
+def test_a_young_channel_under_5_eligible_uploads_in_all_is_left_out_and_comes_back(
+    tmp_path: Path,
+) -> None:
+    store = make_store(tmp_path)
+    young_channel(store, 4)
+    # 4 eligible in a quarter of a year is 16 a year, so the per-year filter lets it in; 4 in
+    # all can't make 5 videos.
+    (row,) = store.update_left_out("2026-10-26", NOW)
+    assert (row["channel_id"], row["reason"], row["in_all"]) == (SMALL, "too_few", 4.0)
+    assert row["per_year"] > sampling.PER_YEAR_MIN
+    assert store.first_video(NOW) is None  # no first video while it's left out
+    assert left_out_rows(store)[0]["in_all"] == "4.0"
+    # A fifth eligible upload: it's back, and can get its first video.
+    eligible_waiting(store, SMALL, ["new00000005"], 2026)
+    assert store.update_left_out("2026-10-27", NOW + DAY_S) == []
+    assert store.first_video(NOW + DAY_S) is not None
+    log = store.db.execute("SELECT change, reason FROM left_out_log WHERE channel_id = ?",
+                           (SMALL,)).fetchall()  # fmt: skip
+    assert [tuple(r) for r in log] == [("out", "too_few"), ("in", None)]
+
+
+def test_a_channel_whose_videos_go_offline_with_nothing_left_is_left_out(tmp_path: Path) -> None:
+    store = make_store(tmp_path)
+    store.upsert_channel(id=SMALL, title="Small", status="in", source="v2", listed_at=NOW)
+    picks = fill_floor(store, SMALL, 5, year=2026)  # its only uploads
+    assert store.update_left_out("2026-10-26", NOW) == []
+    store.set_state(picks[0], "removed", "gone")
+    store.add_removed(picks[0], utc(NOW), "gone")
+    (row,) = store.update_left_out("2026-10-27", NOW + DAY_S)
+    assert (row["channel_id"], row["reason"], row["in_all"]) == (SMALL, "too_few", 4.0)
+
+
+def test_eligible_uploads_in_all_are_judged_from_20_answers_or_once_all_are_checked(
+    tmp_path: Path,
+) -> None:
+    assert sampling.eligible_in_all(v2=0, found=4, answers=19, unchecked=10) is None
+    # 4 found of 20 answers (20 %), and 20 % of the 10 not checked.
+    assert sampling.eligible_in_all(v2=0, found=4, answers=20, unchecked=10) == 6.0
+    assert sampling.eligible_in_all(v2=2, found=2, answers=3, unchecked=0) == 4.0  # exact
+    store = make_store(tmp_path)
+    young_channel(store, 3)
+    store.add_uploads(SMALL, [(f"unc{i:07d}", "2026-09-01T00:00:00Z") for i in range(5)])
+    long_ = store.db.execute("SELECT id FROM uploads WHERE id LIKE 'lng%' LIMIT 1").fetchone()[0]
+    store.set_state(long_, "new")  # 18 answers, with uploads left unchecked: not judged
+    assert store.update_left_out("2026-10-26", NOW) == []
+    # Every upload checked, but its list is still being read: not judged before 20 answers.
+    store.db.execute("DELETE FROM uploads WHERE state = 'new'")
+    listing(store, SMALL)
+    assert store.update_left_out("2026-10-26", NOW) == []
+    store.update_channel(SMALL, full_listing=None)
+    assert [r["reason"] for r in store.update_left_out("2026-10-26", NOW)] == ["too_few"]
+
+
+def test_the_kids_share_and_per_year_filter_name_the_reason_before_too_few(tmp_path: Path) -> None:
+    store = make_store(tmp_path)
+    store.upsert_channel(id=SMALL, title="Small", status="in", source="v2", listed_at=NOW)
+    fill_floor(store, SMALL, 2, year=2023)
+    answered(store, SMALL, 0, 20, "nfk")  # not made for kids, and 2 in all over 2 years
+    (row,) = store.update_left_out("2026-10-26", NOW)
+    assert (row["reason"], row["in_all"]) == ("both", 2.0)
+
+
+def test_a_channel_left_out_for_too_few_is_taken_out_that_day_in_the_changelog(
+    tmp_path: Path,
+) -> None:
+    store = make_store(tmp_path)
+    store.upsert_channel(id=SMALL, title="Small", status="in", source="v2", listed_at=NOW)
+    picks = fill_floor(store, SMALL, 5, year=2026)  # its only uploads: on the site from the start
+    assert store.update_left_out("2026-10-26", NOW) == []
+    # The next day one goes offline and leaves 4: it's left out, its 4 taken out that day.
+    store.set_state(picks[0], "removed", "gone")
+    store.add_removed(picks[0], utc(NOW + DAY_S), "gone")
+    store.update_left_out("2026-10-27", NOW + DAY_S + 60)
+    rows = {r["date"]: r for r in changelog(store, MIDNIGHT + DAY_S + 60)}
+    day = rows["2026-10-27"]
+    assert (day["videos"], day["channels"], day["removed_v"], day["removed_ch"]) == (0, 0, 5, 1)
+    assert day["ch_left_out"] == 1
+    # Another goes offline while it's out: no change on the site that day. A video measured
+    # before it left goes out then too, unseen until it's back.
+    store.set_state(picks[1], "removed", "gone")
+    store.add_removed(picks[1], utc(NOW + 2 * DAY_S), "gone")
+    added(store, SMALL, "add00000001", NOW + 2 * DAY_S + 60)
+    # A channel without videos left out for too few changes no count.
+    store.db.execute("INSERT INTO left_out_log VALUES (?, ?, 'out', 'too_few')", (TINY, NOW))
+    # Two eligible uploads found later bring it back to 5: its 3 videos come back that day.
+    eligible_waiting(store, SMALL, ["new00000001", "new00000002"], 2026)
+    assert store.update_left_out("2026-10-29", NOW + 3 * DAY_S) == []
+    rows = {r["date"]: r for r in changelog(store, MIDNIGHT + 3 * DAY_S + 60)}
+    assert rows["2026-10-27"]["videos"] == 0  # the past rows stay as they were
+    day = rows["2026-10-28"]
+    assert (day["videos"], day["added_v"], day["removed_v"]) == (0, 0, 0)
+    back = rows["2026-10-29"]
+    assert (back["videos"], back["channels"], back["added_v"], back["new_ch"]) == (4, 1, 4, 1)
+
+
+def test_a_channel_left_out_for_its_kids_share_still_counts_as_never_there(
+    tmp_path: Path,
+) -> None:
+    store = make_store(tmp_path)
+    store.upsert_channel(id=SMALL, title="Small", status="in", source="v2", listed_at=NOW)
+    fill_floor(store, SMALL, 5, year=2026)
+    added(store, SMALL, "add00000001", NOW)
+    store.update_left_out("2026-10-26", NOW)
+    answered(store, SMALL, 0, 30, "nfk")
+    store.update_left_out("2026-10-27", NOW + DAY_S)
+    rows = changelog(store, MIDNIGHT + DAY_S + 60)
+    assert all(r["videos"] == 0 and r["removed_v"] == 0 for r in rows)
+
+
+def test_too_few_spans_end_when_a_channel_comes_back_or_changes_reason(tmp_path: Path) -> None:
+    store = make_store(tmp_path)
+    store.db.executemany("INSERT INTO left_out_log VALUES (?, ?, ?, ?)", [
+        (SMALL, 1.0, "out", "too_few"), (SMALL, 2.0, "in", None),
+        (TINY, 3.0, "out", "too_few"), (TINY, 4.0, "out", "per_year"),
+        (CHANNEL, 5.0, "out", "kids_share"), (SMALL, 6.0, "out", "too_few"),
+    ])  # fmt: skip
+    assert store.too_few_spans() == [(SMALL, 1.0, 2.0), (TINY, 3.0, 4.0), (SMALL, 6.0, None)]
+
+
 def test_ch_out_is_counted_from_the_log_from_its_first_day(tmp_path: Path) -> None:
     store = make_store(tmp_path)
     added(store, CHANNEL, "add00000001", NOW - DAY_S)
+    listing(store, CHANNEL)
     store.record_daily("2026-10-25", 0, 7, MIDNIGHT - DAY_S)  # before the log: as recorded
     store.record_daily("2026-10-26", 0, 99, MIDNIGHT)
     store.record_daily("2026-10-27", 0, 99, MIDNIGHT + DAY_S)
@@ -1963,7 +2100,7 @@ def test_status_shows_the_channels_left_out(
     collector.store.update_left_out("2026-10-26", NOW)
     assert left_out_line(collector.store) == (
         "Left out (20+ answers): 1 channels, 2 of their videos; under 10 % made for kids 0, "
-        "under 5 eligible a year 0, both 1"
+        "under 5 eligible a year 0, both 1, under 5 in all 0"
     )
 
 
@@ -2007,7 +2144,8 @@ def test_export_is_read_by_the_api(
                  "Pace lowered from 150 to 120 videos a day after three blocks; "
                  "ch_yr_2nd leaves out held channels, now in ch_held; ch_out is ch_left_out; "
                  "Took out compilations of existing videos; no new ones are collected; "
-                 "ch_held also counts channels whose thin years have nothing ready"}
+                 "ch_held also counts channels whose thin years have nothing ready; "
+                 "Channels under 5 videos refilled first; those that can't reach 5 left out"}
     ]  # fmt: skip
     assert "CHANGELOG.tsv" not in [p.name for p in collected_files(folder)]
 
@@ -2033,6 +2171,12 @@ def added(store: Store, channel_id: str, video_id: str, at: float) -> None:
     store.set_state(video_id, "collected", checked_at=at - DAY_S)
     store.log_attempt(video_id, at, "collected")
     store.add_collected(video_id, utc(at), None, {}, 0.0, {})
+
+
+def listing(store: Store, channel_id: str) -> None:
+    """The channel's uploads are still being listed, so its few known ones aren't judged in
+    all (it may have more): for tests about something else."""
+    store.update_channel(channel_id, full_listing="")
 
 
 def changelog_rows(store: Store, now: float) -> list[dict[str, object]]:
@@ -2429,6 +2573,7 @@ def test_recount_takes_the_counts_from_each_backup_with_its_time(tmp_path: Path)
     store = make_store(tmp_path)
     span(store, CHANNEL)
     added(store, CHANNEL, "add00000001", NOW)  # the first day: 2026-10-26
+    listing(store, CHANNEL)
     waiting(store, SMALL, ["wait0000001"])
     store.upsert_channel(id=TINY, title="C", status="in", source="v2", listed_at=NOW)
     answered(store, TINY, 0, 20, "nfk")  # left out, but not judged yet in the backup
@@ -2460,6 +2605,7 @@ def test_recount_keeps_a_closer_count_and_fills_in_only_its_blank_videos_per_yea
     store.date_notes([(notes.HELD_READY, None)], "2026-10-26")  # counted with the rule
     span(store, CHANNEL)
     added(store, CHANNEL, "add00000001", NOW)
+    listing(store, CHANNEL)
     store.record_daily("2026-10-26", 3, 2, MIDNIGHT)  # at 23:59:59, before ch_yr_* were kept
     backup = backup_at(store, tmp_path / "collector-2026-10-27.db", MIDNIGHT + 41)
     scratch = tmp_path / "scratch"
@@ -2484,6 +2630,7 @@ def test_recount_keeps_a_closer_count_and_fills_in_only_its_blank_videos_per_yea
 def test_recount_uses_the_files_time_for_a_backup_without_tick_at(tmp_path: Path) -> None:
     store = make_store(tmp_path)
     added(store, CHANNEL, "add00000001", NOW)
+    listing(store, CHANNEL)
     backup = backup_at(store, tmp_path / "collector-2026-10-27.db", None)
     os.utime(backup, (MIDNIGHT + 75, MIDNIGHT + 75))
     scratch = tmp_path / "scratch"
@@ -2503,8 +2650,8 @@ def test_the_left_out_list_counts_only_the_videos_the_site_would_show(tmp_path: 
     store.update_left_out("2026-10-26", NOW)
     assert left_out_rows(store) == [
         {"channel_id": SMALL, "channel_title": "Small", "checked": 35, "for_kids": 3,
-         "kids_pct": "8.6", "per_year": "2.2", "reason": "both", "since": "2026-10-26",
-         "videos": 2}
+         "kids_pct": "8.6", "per_year": "2.2", "in_all": "3.0", "reason": "both",
+         "since": "2026-10-26", "videos": 2}
     ]  # fmt: skip
 
 
@@ -2595,6 +2742,7 @@ def test_offline_videos_are_taken_out(
     )
     collector.store.set_state("pick0000001", "v2", online_at=0)
     collector.store.set_state("pick0000002", "v2", online_at=0)
+    listing(collector.store, CHANNEL)  # not left out for its 0 left once both are gone
     youtube.video("pick0000002", contentDetails__regionRestriction={"blocked": ["US"]})
     collector.check_online(clock.now)
     assert collector.store.removed_rows() == []  # not on one answer: checked again in a day
@@ -3028,6 +3176,7 @@ def test_the_recount_command_records_and_writes_the_files(
     data = tmp_path / "data"
     store = make_store(data)
     added(store, CHANNEL, "add00000001", NOW)
+    listing(store, CHANNEL)
     backup = backup_at(store, tmp_path / "collector-2026-10-27.db", MIDNIGHT + 41)
     store.close()
     monkeypatch.setenv("COLLECTOR_DATA_DIR", str(data))
