@@ -696,9 +696,18 @@ class Collector:
         ready in one of its years below its threshold, the thinnest such year, its lowest
         number. Either goes to the other when it has nothing ready. A channel catching up with
         nothing ready (all put off) doesn't hold back first videos (2026-11-21). A channel that
-        caught up is marked so here."""
+        caught up is marked so here, and one in that fell back under the minimum (fewer than 5
+        videos, say after videos went offline) marked as refilling while it's in exploring's
+        order (2026-11-30)."""
         _, ahead, done, expand = plan(self.store, now)
+        catching, refilling = self.store.catching_up(), self.store.refilling()
         for channel_id in done:
+            if channel_id in catching:
+                self.store.set_catching_up(channel_id, False)
+        needing = {channel_id for channel_id, _ in ahead}
+        for channel_id in needing - catching - refilling:  # so its downloads count as exploring
+            self.store.set_catching_up(channel_id, True, refill=True)
+        for channel_id in refilling - needing:  # back at the minimum (or nothing ready to take)
             self.store.set_catching_up(channel_id, False)
 
         def explore() -> Upload | None:

@@ -40,7 +40,8 @@ CREATE TABLE IF NOT EXISTS channels (
     api_failures INTEGER NOT NULL DEFAULT 0,  -- Data API errors in a row reading its uploads
     retry_at REAL NOT NULL DEFAULT 0,  -- after an error: not read again before this
     full_listing TEXT,                 -- reading all its uploads: '' or the next page; else NULL
-    catching_up INTEGER NOT NULL DEFAULT 0,  -- 1 from its first video until it caught up
+    catching_up INTEGER NOT NULL DEFAULT 0,  -- 1 from its first video until it caught up; 2
+                                             -- while it's refilled to the minimum
     named_at TEXT                      -- last time its name was read (dataset channels, weekly)
 );
 CREATE TABLE IF NOT EXISTS uploads (
@@ -450,8 +451,16 @@ class Store:
         rows = self.db.execute("SELECT id FROM channels WHERE catching_up = 1")
         return frozenset(r[0] for r in rows)
 
-    def set_catching_up(self, channel_id: str, on: bool) -> None:
-        self.db.execute("UPDATE channels SET catching_up = ? WHERE id = ?", (int(on), channel_id))
+    def refilling(self) -> frozenset[str]:
+        """The channels in that fell back under the minimum and are refilled to it (decision 2,
+        2026-11-30)."""
+        rows = self.db.execute("SELECT id FROM channels WHERE catching_up = 2")
+        return frozenset(r[0] for r in rows)
+
+    def set_catching_up(self, channel_id: str, on: bool, refill: bool = False) -> None:
+        """Marks the channel catching up (a new one), refilling (`refill`), or neither."""
+        value = (2 if refill else 1) if on else 0
+        self.db.execute("UPDATE channels SET catching_up = ? WHERE id = ?", (value, channel_id))
 
     def first_video_left(self, now: float) -> bool:
         return self.first_videos_today(now) < FIRST_VIDEOS_PER_DAY
@@ -708,10 +717,10 @@ class Store:
 
     def log_attempt(self, video_id: str, at: float, outcome: str, message: str = "") -> None:
         """A download attempt; an exploring one (decision 2) if its channel is catching up or
-        has no video in the dataset (a first video)."""
+        refilling, or has no video in the dataset (a first video)."""
         self.db.execute(
             "INSERT INTO attempts (video_id, at, outcome, message, explore) VALUES (?, ?, ?, ?, "
-            "COALESCE((SELECT c.catching_up = 1 OR NOT EXISTS (SELECT 1 FROM uploads v "
+            "COALESCE((SELECT c.catching_up > 0 OR NOT EXISTS (SELECT 1 FROM uploads v "
             f"WHERE v.channel_id = c.id AND v.state IN {IN_STATES}) FROM uploads u "
             "JOIN channels c ON c.id = u.channel_id WHERE u.id = ?), 0))",
             (video_id, at, outcome, message[-500:], video_id),

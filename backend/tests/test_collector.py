@@ -1108,19 +1108,20 @@ def test_downloads_follow_the_channel_first_rule(
     collector = make_collector(tmp_path, youtube, pipeline, clock, at_floor=False)
     store = collector.store
     store.upsert_channel(id=SMALL, title="Small", status="in", source="v2", listed_at=NOW)
-    for channel_id, picks in ((CHANNEL, 5), (SMALL, 1)):
+    # Both at 5 videos or more, so neither is under the minimum that exploring refills.
+    for channel_id, picks in ((CHANNEL, 9), (SMALL, 5)):
         span(store, channel_id)
         fill_floor(store, channel_id, picks, year=2023)
         fresh = eligible_in(youtube, channel_id, 2024, 8)
         store.add_uploads(channel_id, [(v, "2024-05-01T00:00:00Z") for v in fresh])
         judged(store, channel_id, year=2025)
     run(collector, clock, 8, step=3600)
-    # Over 2023-2025, SMALL has 1/3 a year on average and CHANNEL 5/3. Each takes its 2024
-    # while it's under its threshold (its own average or the other's, whichever is higher),
-    # the lower average first; once neither is under its threshold (both at 3), the open years
-    # take turns, the fewest videos first, SMALL on the tie.
+    # Over 2023-2025, SMALL has 5/3 a year on average and CHANNEL 3. Each takes its 2024 while
+    # it's under its threshold (its own average or the other's, whichever is higher), the lower
+    # average first: SMALL to 3 in 2024 (8/3 a year), then CHANNEL to 1 (10/3), which lifts
+    # SMALL's threshold so it takes a 4th; then CHANNEL's 2024 stays under its own average.
     channels = [channel_of(store, v) for v in collected_ids(collector)]
-    assert channels == [SMALL, SMALL, CHANNEL, CHANNEL, SMALL, CHANNEL, SMALL, CHANNEL]
+    assert channels == [SMALL, SMALL, SMALL, CHANNEL, SMALL, CHANNEL, CHANNEL, CHANNEL]
     assert {year_of(store, v) for v in collected_ids(collector)} == {"2024"}
 
 
@@ -1357,7 +1358,7 @@ def test_a_third_of_the_days_downloads_go_to_exploring() -> None:
 
 
 def test_a_new_channel_catches_up_its_empty_years_first_then_to_the_lowest_channel_in() -> None:
-    others = [a_year(CHANNEL, 2023, 2), a_year(CHANNEL, 2024, 2)]  # 2 a year, can take more
+    others = [a_year(CHANNEL, 2023, 3), a_year(CHANNEL, 2024, 3)]  # 3 a year, can take more
     full = [a_year(SMALL, 2023, 9, open_=False)]  # nothing left: doesn't set the level
     new = [a_year(TINY, 2023, 1), a_year(TINY, 2024, 0), a_year(TINY, 2025, 0)]
     order, done = sampling.catch_up_order(others + full + new, {TINY}, {})
@@ -1366,12 +1367,16 @@ def test_a_new_channel_catches_up_its_empty_years_first_then_to_the_lowest_chann
     assert channel_id == TINY
     assert [y.year for y in years][2:] == [2023]  # its years with no video first
     assert {y.year for y in years[:2]} == {2024, 2025}
-    caught = [a_year(TINY, 2023, 2), a_year(TINY, 2024, 2), a_year(TINY, 2025, 2)]
+    # 6 videos, 2 a year: past the minimum, but still under the level.
+    under = [a_year(TINY, 2023, 2), a_year(TINY, 2024, 2), a_year(TINY, 2025, 2)]
+    assert [c for c, _ in sampling.catch_up_order(others + under, {TINY}, {})[0]] == [TINY]
+    caught = [a_year(TINY, 2023, 3), a_year(TINY, 2024, 3), a_year(TINY, 2025, 3)]
     assert sampling.catch_up_order(others + caught, {TINY}, {}) == ([], [TINY])
 
 
 def test_a_new_channel_gets_at_least_5_videos_and_one_every_other_year() -> None:
-    others = [a_year(CHANNEL, 2023, 1), a_year(CHANNEL, 2024, 0)]  # 0.5 a year: a low level
+    # 0.5 a year over 2015-2024, 5 in all: a low level, and not under the minimum itself.
+    others = [a_year(CHANNEL, y, int(y % 2 == 0)) for y in range(2015, 2025)]
 
     def needs(new: list[sampling.Year]) -> list[int]:
         order, _ = sampling.catch_up_order(others + new, {TINY}, {})
@@ -1685,6 +1690,69 @@ def test_status_names_the_channels_next_in_line_for_a_first_video(
         "Waiting for a first video: 6 channels; next: Ch1 (45,000,000), Ch2 (300,000), "
         "Ch0 (20,000), Ch5 (3,000), Ch4 (2,000)"
     )
+
+
+def test_a_channel_that_falls_under_5_videos_is_refilled_first_and_stays_on_the_site(
+    tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
+) -> None:
+    clock = Clock()
+    clock.now = NOW - NOW % DAY_S + 3600  # 01:00 UTC
+    youtube.uploads[CHANNEL] = []
+    collector = make_collector(tmp_path, youtube, pipeline, clock, at_floor=False)
+    store = collector.store
+    picks = fill_floor(store, CHANNEL, 5, year=2016)
+    for video_id in picks[:2]:  # went offline: 3 left
+        store.set_state(video_id, "removed", "gone")
+        store.add_removed(video_id, utc(NOW - DAY_S), "gone")
+    refill = level_ids("ref", 3)
+    eligible_waiting(store, CHANNEL, refill, 2016)  # its one year: 9 a year, far above SMALL
+    store.upsert_channel(id=SMALL, title="Small", status="in", source="v2", listed_at=NOW)
+    span(store, SMALL)
+    fill_floor(store, SMALL, 5, year=2023)  # 5 over 2023-2025: channel first's lowest
+    eligible_waiting(store, SMALL, level_ids("sml", 10), 2024)
+    judged(store, SMALL, year=2025)
+    new_channel(store, TINY)  # waiting for its first video
+    (first,) = level_ids("tny", 1)
+    eligible_waiting(store, TINY, [first], 2024)
+    run(collector, clock, 7, step=3600)
+    # Exploring's turns (the 1st and 4th) refill CHANNEL to 5 before TINY's first video, which
+    # waits for the next turn; channel first alone would have given CHANNEL nothing.
+    channels = [channel_of(store, v) for v in collected_ids(collector)]
+    assert channels == [CHANNEL, SMALL, SMALL, CHANNEL, SMALL, SMALL, TINY]
+    assert explore_flags(store) == [1, 0, 0, 1, 0, 0, 1]
+    assert CHANNEL not in store.left_out_ids()  # on the site all along
+    # Back at 5: channel first takes it again, so it isn't filled up to the level.
+    assert CHANNEL not in store.catching_up()
+    run(collector, clock, 3, step=3600)
+    assert CHANNEL not in {channel_of(store, v) for v in collected_ids(collector)[7:]}
+
+
+def test_a_refilled_channel_under_the_level_goes_back_to_channel_first_at_5(
+    tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
+) -> None:
+    clock = Clock()
+    clock.now = NOW - NOW % DAY_S + 3600
+    youtube.uploads[CHANNEL] = []
+    collector = make_collector(tmp_path, youtube, pipeline, clock, at_floor=False)
+    store = collector.store
+    picks = fill_floor(store, CHANNEL, 5, year=2016)
+    for video_id in picks[:2]:  # went offline: 3 left
+        store.set_state(video_id, "removed", "gone")
+        store.add_removed(video_id, utc(NOW - DAY_S), "gone")
+    eligible_waiting(store, CHANNEL, level_ids("ref", 8), 2016)
+    span(store, CHANNEL, first="2016-01-01", last="2016-12-31")  # 2016 in full: 3 a year
+    store.upsert_channel(id=SMALL, title="Small", status="in", source="v2", listed_at=NOW)
+    span(store, SMALL, first="2023-01-01", last="2023-12-31")
+    fill_floor(store, SMALL, 9, year=2023)  # 9 a year, with more to take: the level
+    eligible_waiting(store, SMALL, level_ids("sml", 8), 2023)
+    run(collector, clock, 6, step=3600)
+    mine = [(i, flag) for i, (v, flag) in enumerate(zip(collected_ids(collector),
+            explore_flags(store), strict=True)) if channel_of(store, v) == CHANNEL]  # fmt: skip
+    # Refilled from exploring to 5; then, though still under SMALL's 9 a year, it's no new
+    # channel catching up to the level: channel first fills it, from expanding's share.
+    assert [flag for _, flag in mine][:2] == [1, 1]
+    assert len(mine) > 2 and {flag for _, flag in mine[2:]} == {0}
+    assert store.refilling() == set() and store.catching_up() == set()
 
 
 def test_status_shows_the_days_exploring_and_the_channels_catching_up(

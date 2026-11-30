@@ -9,7 +9,8 @@ minutes, not a Short, online and not blocked in the US; and not a compilation (b
 `is_compilation`). A channel that marks only a few of its
 uploads as made for kids, or makes fewer than 5 eligible videos a year, is left out with all
 its videos (`left_out`). A third of the downloads goes to new channels until they catch up with
-the others (`explore_turn`, `catch_up_order`).
+the others, and to channels that fell under 5 videos until they're back (`explore_turn`,
+`catch_up_order`).
 """
 
 import hashlib
@@ -33,7 +34,8 @@ REGION = "US"
 EXPLORE_SHARE = Fraction(1, 3)
 FIRST_VIDEOS_PER_DAY = 3  # channels that get their first video in a day (UTC), at most
 # A new channel catches up to at least this many videos, and this many a year, so it isn't
-# scored from one or two (fewer only when it has nothing more to take).
+# scored from one or two (fewer only when it has nothing more to take); a channel that falls
+# back under it catches up again (2026-11-30).
 CATCH_UP_MIN_VIDEOS = 5
 CATCH_UP_MIN_PER_YEAR = 0.5
 CHECKS_PER_YEAR = 3  # unchecked uploads of a channel-year checked at a time, lowest numbers first
@@ -164,22 +166,37 @@ def _spread(by: Mapping[str, list[Year]]) -> Callable[[Year], tuple[float, float
     return key
 
 
+def under_minimum(years: Iterable[Year]) -> bool:
+    """Whether a channel has fewer than `CATCH_UP_MIN_VIDEOS` videos in the dataset or averages
+    under `CATCH_UP_MIN_PER_YEAR` (decision 2)."""
+    years = list(years)
+    return (
+        sum(y.videos for y in years) < CATCH_UP_MIN_VIDEOS
+        or (average(years) or 0.0) < CATCH_UP_MIN_PER_YEAR
+    )
+
+
 def catch_up_order(
     years: Iterable[Year], catching: Iterable[str], scores: Mapping[str, float | None]
 ) -> tuple[list[tuple[str, list[Year]]], list[str]]:
     """Exploring's order (decision 2): the channels catching up (`catching`, from their first
-    video), fewest videos per year first (the higher score on a tie), each with the years it
-    still needs, fewest videos per active year first: while it has fewer than
-    `CATCH_UP_MIN_VIDEOS` videos or averages under `CATCH_UP_MIN_PER_YEAR`, its open years; then,
-    while its average is under the level of the channels in (the lowest average of those that
-    can still take a video), its open years under that level. Also the channels that need nothing
-    more: they're caught up, and channel first (`pick_order`) takes them from there. `years`
-    are every channel's on the site."""
+    video) and the channels in that fell back under the minimum (fewer than
+    `CATCH_UP_MIN_VIDEOS` videos or under `CATCH_UP_MIN_PER_YEAR`, say after videos went
+    offline), fewest videos per year first (the higher score on a tie), each with the years it
+    still needs, fewest videos per active year first: while it's under that minimum, its open
+    years; then, for a new channel only, while its average is under the level of the channels in
+    (the lowest average of those that can still take a video), its open years under that level.
+    Also the channels that need nothing more: they're caught up, and channel first
+    (`pick_order`) takes them from there. `years` are every channel's on the site."""
     catching = set(catching)
     by: dict[str, list[Year]] = {}
     for y in years:
         by.setdefault(y.channel_id, []).append(y)
-    ahead = {c: ys for c, ys in by.items() if c in catching and any(y.videos for y in ys)}
+    ahead = {
+        c: ys
+        for c, ys in by.items()
+        if any(y.videos for y in ys) and (c in catching or under_minimum(ys))
+    }
     _, avgs, _, _ = _lines(y for c, ys in by.items() if c not in ahead for y in ys)
     level = min((a for c, a in avgs.items() if any(y.counted and y.open for y in by[c])),
                 default=0.0)  # fmt: skip
@@ -188,10 +205,8 @@ def catch_up_order(
     for c, ys in ahead.items():
         can = [y for y in ys if y.counted and y.open]
         avg = average(ys) or 0.0
-        if sum(y.videos for y in ys) < CATCH_UP_MIN_VIDEOS or avg < CATCH_UP_MIN_PER_YEAR:
-            need = can
-        else:
-            need = [y for y in can if avg < level and y.rate < level]
+        # Past the minimum, only a new channel is still in `ahead`: then up to the level.
+        need = can if under_minimum(ys) else [y for y in can if avg < level and y.rate < level]
         if need:
             order.append((c, sorted(need, key=lambda y: (y.rate, *spread(y)))))
         else:
