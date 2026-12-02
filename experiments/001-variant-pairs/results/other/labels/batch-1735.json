@@ -1,0 +1,12 @@
+[
+{"a":"w5bJ9j3awac","b":"NFSFdFTOSQw","label":"same-template","confidence":0.85,"note":"pipe cleaner ring tutorials on same template; daisy vs rose, different craft footage"},
+{"a":"YuiY9nkSYEs","b":"HVg0CFRDn-U","label":"same-template","confidence":0.85,"note":"pipe cleaner ornament tutorials; poinsettia vs wreath, different footage, same book end card"},
+{"a":"YE1UjFiqXI4","b":"NFSFdFTOSQw","label":"same-template","confidence":0.85,"note":"pipe cleaner ring tutorials; flower vs rose, different footage"},
+{"a":"w5bJ9j3awac","b":"YuiY9nkSYEs","label":"same-template","confidence":0.85,"note":"different pipe cleaner crafts (daisy ring vs poinsettia ornament), shared channel template"},
+{"a":"7Sd9-Vi-7LY","b":"YbcjSIBlNn8","label":"same-template","confidence":0.85,"note":"rock painting tutorials; Santa vs snowman, different real footage, same thumbnail layout"},
+{"a":"YE1UjFiqXI4","b":"w5bJ9j3awac","label":"same-template","confidence":0.85,"note":"pipe cleaner ring tutorials; flower vs daisy, different footage"},
+{"a":"XuzHpGVVLp8","b":"ggkcCrvaVHA","label":"shared-segments","confidence":0.6,"note":"B is a short vertical cut of the same spider craft; same plates in thumbnail"},
+{"a":"85JZ5--t7i0","b":"NEWLW5f0D7c","label":"same-template","confidence":0.8,"note":"slime recipe videos; green vs blue, filmed separately with same setup"},
+{"a":"qDTBoHY5sUM","b":"iL-BwDbz4c4","label":"same-template","confidence":0.85,"note":"perler bead pattern videos; fruit vs summer designs, different footage"},
+{"a":"rEK93slgGm4","b":"RefC2MoUICE","label":"same-template","confidence":0.85,"note":"beaded pipe cleaner crafts; dragonflies vs butterflies, different footage"}
+]

@@ -1,0 +1,12 @@
+[
+{"a":"XWJNSESQ96Y","b":"u7chMGyI-XU","label":"re-edit","confidence":0.5,"note":"same bath episode, same thumb shot; 1/4 and 3/4 show different shots, cut differently"},
+{"a":"tWVZQXCS84s","b":"XWJNSESQ96Y","label":"re-edit","confidence":0.5,"note":"same bath episode, same opening shot; middle shots differ (monster vs sponge), cut differently"},
+{"a":"0BlOHP6iFz8","b":"fa4aOMr_9YY","label":"re-edit","confidence":0.5,"note":"same handwashing shot, 1/4 and 3/4 show other shots; recut short from same episode"},
+{"a":"0BlOHP6iFz8","b":"9BqEb9lsyOY","label":"re-edit","confidence":0.5,"note":"same handwashing shot, 1/4 and 3/4 show other shots; recut short from same episode"},
+{"a":"MeIxploJ9aY","b":"EoiEHp6eKbk","label":"re-upload","confidence":0.85,"note":"same short, all frames match"},
+{"a":"vux4PQjH33g","b":"K8UVRUqmFdM","label":"re-upload","confidence":0.85,"note":"same short, all frames match"},
+{"a":"dL8TaI-2hlE","b":"KFKs74BkOM0","label":"re-edit","confidence":0.5,"note":"same eating scene; 1/4 and 3/4 differ (closer vs wider shots), recut or reframed"},
+{"a":"MeIxploJ9aY","b":"ytA8PDF_nxA","label":"re-upload","confidence":0.85,"note":"same short, all frames match"},
+{"a":"vux4PQjH33g","b":"RDUNTP6Se5I","label":"re-upload","confidence":0.8,"note":"same short, frames match"},
+{"a":"9hxGTuoSyDY","b":"rDE6ORP59iE","label":"re-edit","confidence":0.55,"note":"same bunnies song shots, B shows wider framing of some shots, 3 s shorter; cropped/zoomed or recut"}
+]

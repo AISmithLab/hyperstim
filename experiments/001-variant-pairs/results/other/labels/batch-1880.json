@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2drKqJWWTMk",
+  "b": "wKPk9hl2ND4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "2drKqJWWTMk",
+  "b": "VSsOqVjjELo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "2drKqJWWTMk",
+  "b": "OwUkHDnToXk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "w5s8JJAsYMQ",
+  "b": "rioMWp1CAwo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "HL1VQf6aekM",
+  "b": "hIiPZkPRo_k",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same First Kiss clip, same frames at 1/4 and 3/4; 1/2 likely timing offset; new title"
+ },
+ {
+  "a": "72DZtah0vRw",
+  "b": "2EW5paR5-lk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "rlsX9S4WZes",
+  "b": "OwUkHDnToXk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "zRhTOAo_aGc",
+  "b": "IxR0SXDLERM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "HL1VQf6aekM",
+  "b": "IxR0SXDLERM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "IxR0SXDLERM",
+  "b": "AigFZNkHqdU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "a": "T4oSeGINEJA",
+  "b": "xvZnvOazDCs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical, same length; only the title differs"
+ },
+ {
+  "a": "xvZnvOazDCs",
+  "b": "L7rnX4JHDd0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical, same title and length"
+ }
+]

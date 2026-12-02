@@ -1,0 +1,72 @@
+[
+ {
+  "a": "G9qw-vv1DvE",
+  "b": "_kIz4RrKFhY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames; only the 3/4 frame shows a slightly different moment of the ice cream scene"
+ },
+ {
+  "a": "G_OdL4T3_YY",
+  "b": "ubMT78eP0F0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames; 3/4 frame differs only by a swirl transition timing"
+ },
+ {
+  "a": "SfVCPM1lhGs",
+  "b": "yaz7UdFQmL8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same thumbnail and 1/2 shot; 1/4 and 3/4 show different shots, likely swapped segments"
+ },
+ {
+  "a": "TJhZYcLOI2M",
+  "b": "_kIz4RrKFhY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same song frames, but 1/4 shows an inserted princess shot from another video"
+ },
+ {
+  "a": "ubMT78eP0F0",
+  "b": "_kIz4RrKFhY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames; 3/4 differs only by swirl transition timing"
+ },
+ {
+  "a": "bSutc_gM8Do",
+  "b": "_kIz4RrKFhY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames; 3/4 differs only by swirl transition timing"
+ },
+ {
+  "a": "fGRUAE_xNuc",
+  "b": "yaz7UdFQmL8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and 1/2 shot; 1/4 and 3/4 show different scenes, likely swapped segments"
+ },
+ {
+  "a": "lZDw9_EhDaQ",
+  "b": "xq1mrkjET_M",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Bingo song; same thumbnail and BINGO shot, other frames show different scenes"
+ },
+ {
+  "a": "MGtu5FRZEVw",
+  "b": "tE6bwK4pfXI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Peek a boo; similar shots (glasses close-up, pink swirl) appear at different positions, likely reordered"
+ },
+ {
+  "a": "ib__1hXwCEw",
+  "b": "TTtop_JfjT4",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "All frames match; tiny timing difference at 3/4"
+ }
+]

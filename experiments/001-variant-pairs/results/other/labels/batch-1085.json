@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ragiCjSmClU",
+  "b": "cl_oprR7rBU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames throughout; only the title changed"
+ },
+ {
+  "a": "YAQru-1H7LU",
+  "b": "3Qv0pGnV-Y0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames throughout; only the title changed"
+ },
+ {
+  "a": "Vj7ZogX8niQ",
+  "b": "KVzrM3WVzsU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same title and identical frames"
+ },
+ {
+  "a": "iFnlMt9Wmxg",
+  "b": "ri7nTGJ8emY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "Kvxnj0KyZFE",
+  "b": "eiE_LQgJC78",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, thumb and middle frame match but 1/4 and 3/4 show different shots; possibly re-cut"
+ },
+ {
+  "a": "ragiCjSmClU",
+  "b": "MJLzum3zFrs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "cl_oprR7rBU",
+  "b": "MJLzum3zFrs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "OSVZnOFcDCc",
+  "b": "MJLzum3zFrs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "ragiCjSmClU",
+  "b": "OSVZnOFcDCc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "cl_oprR7rBU",
+  "b": "OSVZnOFcDCc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ }
+]

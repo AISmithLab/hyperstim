@@ -1,0 +1,16 @@
+[
+ {
+  "a": "3I-y12LLH-k",
+  "b": "1rzMcFjwGmo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different letters (G vs J) on the same ABC template"
+ },
+ {
+  "a": "8u5Q9K_TMIk",
+  "b": "3I-y12LLH-k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different letters (D vs G) on the same ABC template"
+ }
+]

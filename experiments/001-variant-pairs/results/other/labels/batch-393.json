@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7ePyZJIIxis",
+  "b": "m_Ez_diK1LE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames throughout; only title (Nest vs Newt) differs"
+ },
+ {
+  "a": "R-eFZeutaJs",
+  "b": "CNTqMZqPAFc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; new thumbnail and title"
+ },
+ {
+  "a": "wwbsgHye6Hg",
+  "b": "8nfZ-9MX6H8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; new thumbnail and title"
+ },
+ {
+  "a": "vZbzGI8yEFA",
+  "b": "CNTqMZqPAFc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "KRPIa79xPGE",
+  "b": "F_hGPQL4Xvg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; new thumbnail and title"
+ },
+ {
+  "a": "ArJvfRafiOU",
+  "b": "xQiGgIDnq3c",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same thumbnail"
+ },
+ {
+  "a": "M92oNnAenik",
+  "b": "YfBVxQuYMAM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song and art style, but frames show different shots (parrots, ant, night circus vs elephant, monkey)"
+ },
+ {
+  "a": "qJpKe0cd4E4",
+  "b": "KZE7Ci4jsgY",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same shots and poses at each frame; new thumbnail and title"
+ },
+ {
+  "a": "Q-i_8VUUOC0",
+  "b": "xQiGgIDnq3c",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; only thumbnail differs"
+ },
+ {
+  "a": "Q-i_8VUUOC0",
+  "b": "ArJvfRafiOU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; only thumbnail differs"
+ }
+]

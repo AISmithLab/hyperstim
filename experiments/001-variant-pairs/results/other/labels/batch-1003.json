@@ -1,0 +1,72 @@
+[
+ {
+  "a": "RO0s4eCuDQI",
+  "b": "SEP335Hr0LM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Learn About Animals series, paper cut-out template, different animal"
+ },
+ {
+  "a": "soglv19F9Hs",
+  "b": "J22_c5g0z8k",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pok Pok toy vehicle shorts, same set template, different truck"
+ },
+ {
+  "a": "SEP335Hr0LM",
+  "b": "6mDGVALpfWM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Learn About Animals series, different animal (whale vs penguin)"
+ },
+ {
+  "a": "Y5xTxjnJphE",
+  "b": "soglv19F9Hs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Things That Go shorts, same template, different toy"
+ },
+ {
+  "a": "RO0s4eCuDQI",
+  "b": "6mDGVALpfWM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Learn About Animals series, different animal (bear vs penguin)"
+ },
+ {
+  "a": "3VW5H9W8o9I",
+  "b": "ypVBXCCs4Xo",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same drawing subject; long draw-along vs short overhead drawing clip, frames don't clearly match"
+ },
+ {
+  "a": "u_EBO9xn3M4",
+  "b": "NruPSL-4jd4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Big & Small shorts, same template, different toys"
+ },
+ {
+  "a": "u_EBO9xn3M4",
+  "b": "JsP_URQ7sAU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Big & Small shorts, same template, different content (toys vs tablet app)"
+ },
+ {
+  "a": "NruPSL-4jd4",
+  "b": "JsP_URQ7sAU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Big & Small shorts, same template, different content"
+ },
+ {
+  "a": "soglv19F9Hs",
+  "b": "QG2MLnxOVSY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Things That Go shorts, same template, truck vs chalkboard drawing"
+ }
+]

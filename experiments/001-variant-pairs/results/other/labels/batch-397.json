@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DDHjUsbK09E",
+  "b": "f3rlKacRO3Q",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same song; cage shot with similar layout, B in snowy Christmas setting with Santa; rest unclear"
+ },
+ {
+  "a": "gq-XPlENAwg",
+  "b": "1963RaqNaXg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "series template 'where is my...', different content"
+ },
+ {
+  "a": "qJ4wFhYJkRE",
+  "b": "qdY1LcPADsY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song, mostly different animation"
+ },
+ {
+  "a": "Y6shUmY8TA4",
+  "b": "1iY-oYtTzNg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song title, different shots throughout"
+ },
+ {
+  "a": "s8GijP5x5eg",
+  "b": "xljVgkv87kM",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B is an 8+ minute compilation starting with A"
+ },
+ {
+  "a": "iCkIwBI6pIw",
+  "b": "89ApPke9Vpg",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters and theme, different content"
+ },
+ {
+  "a": "uHBdsbmDX94",
+  "b": "w_UqJaJmVU4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "rescue songs with same characters, different content"
+ },
+ {
+  "a": "JdCjsqqXgMI",
+  "b": "8VkYmZcEGl0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters, different songs and shots"
+ },
+ {
+  "a": "OQ0IACpbeGs",
+  "b": "lb6_nEl1z_g",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same title, different shots (street vs playground, popsicles)"
+ },
+ {
+  "a": "VLk4QEVH9aM",
+  "b": "ZerluZXBeO4",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B is an 8+ minute compilation led by A"
+ }
+]

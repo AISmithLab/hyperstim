@@ -1,0 +1,72 @@
+[
+ {
+  "a": "injc6wELp2A",
+  "b": "UitYCjG8bnM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two different Justice League Action shorts; same series template, different story"
+ },
+ {
+  "a": "e-DioNZdTFI",
+  "b": "ucAhY48qWj4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two different Justice League Action shorts; same series template, different story"
+ },
+ {
+  "a": "vWqN3dMaG1g",
+  "b": "UitYCjG8bnM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two different Justice League Action shorts; same series template, different story"
+ },
+ {
+  "a": "injc6wELp2A",
+  "b": "yt9ywJjP5zs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two different Justice League Action shorts; same series template, different story"
+ },
+ {
+  "a": "NYlj9DyUSNQ",
+  "b": "UitYCjG8bnM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two different Justice League Action shorts; same series template, different story"
+ },
+ {
+  "a": "8G9eyZvKd48",
+  "b": "NYlj9DyUSNQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two different Justice League Action shorts; same series template, different story"
+ },
+ {
+  "a": "QdY1tO8YUb4",
+  "b": "pkbR4ee9s3A",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "DC Super Friends episodes (Kids React vs regular); different stories, Riddler vs Lex"
+ },
+ {
+  "a": "yt9ywJjP5zs",
+  "b": "NYlj9DyUSNQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two different Justice League Action shorts; same series template, different story"
+ },
+ {
+  "a": "e6VcNYj5uEA",
+  "b": "yt9ywJjP5zs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two different Justice League Action shorts; same series template, different story"
+ },
+ {
+  "a": "8G9eyZvKd48",
+  "b": "vWqN3dMaG1g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two different Justice League Action shorts; same series template, different story"
+ }
+]

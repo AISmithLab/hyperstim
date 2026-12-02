@@ -1,0 +1,72 @@
+[
+ {
+  "a": "W2u-kD7KN0E",
+  "b": "gojuJmWeKqA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same phonics slideshow template, different letters (H-O vs O-U)"
+ },
+ {
+  "a": "UankpCV2Yys",
+  "b": "M2ix9asmszk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Kitchen alphabet template, different letters (A-G vs O-T)"
+ },
+ {
+  "a": "5ZKm1c7ryZo",
+  "b": "bTGX22Po5xQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Kitchen alphabet template, different letters (H-N vs U-Z)"
+ },
+ {
+  "a": "5ZKm1c7ryZo",
+  "b": "M2ix9asmszk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Kitchen alphabet template, different letters (H-N vs O-T)"
+ },
+ {
+  "a": "M2ix9asmszk",
+  "b": "bTGX22Po5xQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Kitchen alphabet template, different letters (O-T vs U-Z)"
+ },
+ {
+  "a": "BX2pr54N-ts",
+  "b": "2FOxR5wFpS0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Still-card slideshow U-Z, same words and zebra footage, cards redrawn in a new theme (dino vs superhero)"
+ },
+ {
+  "a": "7gzrrthorPo",
+  "b": "2FOxR5wFpS0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Still-card slideshow U-Z, same words (yak, van) and zebra clip, cards redrawn for superhero theme"
+ },
+ {
+  "a": "7gzrrthorPo",
+  "b": "uXS2gyg9aYw",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Still-card slideshow U-Z, same yak card and zebra clip, circus-themed cards; order partly differs"
+ },
+ {
+  "a": "Lt7VkkWUdCo",
+  "b": "LcRD2EA0Xew",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Still-card slideshow A-G, same elephant card, circus-themed cards; order partly differs"
+ },
+ {
+  "a": "J5EEMBVXCSg",
+  "b": "_2zOPKGjFT0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Space phonics template, different letters (G-N vs N-T)"
+ }
+]

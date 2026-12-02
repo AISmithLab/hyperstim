@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1jQn6yOuV5w",
+  "b": "lRljf-nX9lU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different units of the 80 Jobs series: same presenter set and intro, different job content"
+ },
+ {
+  "a": "1jQn6yOuV5w",
+  "b": "fX83fzgRiMM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different units of the 80 Jobs series: same presenter set and intro, different job content"
+ },
+ {
+  "a": "1jQn6yOuV5w",
+  "b": "9fP7jxfFgU0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different units of the 80 Jobs series: same presenter set and intro, different job content"
+ },
+ {
+  "a": "64hObQ50uik",
+  "b": "1jQn6yOuV5w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different units of the 80 Jobs series: same presenter set and intro, different job content"
+ },
+ {
+  "a": "1jQn6yOuV5w",
+  "b": "0t-DKcOrx1w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different units of the 80 Jobs series: same presenter set and intro, different job content"
+ },
+ {
+  "a": "Kjv8xUG8d6Q",
+  "b": "1jQn6yOuV5w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different units of the 80 Jobs series: same presenter set and intro, different job content"
+ },
+ {
+  "a": "1jQn6yOuV5w",
+  "b": "hITRejSGcek",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different units of the 80 Jobs series: same presenter set and intro, different job content"
+ },
+ {
+  "a": "ySXFIeDD5BE",
+  "b": "1jQn6yOuV5w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different units of the 80 Jobs series: same presenter set and intro, different job content"
+ },
+ {
+  "a": "MWl-nxZsT1c",
+  "b": "64hObQ50uik",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different units of the 80 Jobs series: same presenter set and intro, different job content"
+ },
+ {
+  "a": "64hObQ50uik",
+  "b": "kGCPctdgJFs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different units of the 80 Jobs series: same presenter set and intro, different job content"
+ }
+]

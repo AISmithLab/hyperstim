@@ -1,0 +1,177 @@
+[
+ {
+  "a": "eIuv8zXptbo",
+  "b": "YBxwRAygXV4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Odo episodes, different stories"
+ },
+ {
+  "a": "NHDK8Xb77Zc",
+  "b": "sQq9aaPb3gw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wildlife for Kids episodes, different characters"
+ },
+ {
+  "a": "RSyAviR149I",
+  "b": "kZKDWkoBCPA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Christmas countdown shorts, different days"
+ },
+ {
+  "a": "nGgQqaVfC4Q",
+  "b": "IlgkOF83n1s",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "jokes episode vs kids jokes in vertical framed layout; different shots visible"
+ },
+ {
+  "a": "AFTFHI0lZLM",
+  "b": "IyMjYSKM2a8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "20s and 6s promos with same opening card; A uses Let's Have Fun shots"
+ },
+ {
+  "a": "VymjOwWx92Q",
+  "b": "sQq9aaPb3gw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Wildlife for Kids episodes"
+ },
+ {
+  "a": "yUb36QjUMng",
+  "b": "C7TETGk8CeU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, same thumbnail and opening shot, later frames differ"
+ },
+ {
+  "a": "UjEfQohzY-w",
+  "b": "9z2_W-PQVbs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length; owl-flamingo shot shared, other shots differ"
+ },
+ {
+  "a": "7ei32WCp4c8",
+  "b": "Km6_IxoJ5Fc",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same length, same shots reordered (cereal, owls, geese), new title card"
+ },
+ {
+  "a": "sFVzH5U_IlY",
+  "b": "qXUYV1DiViQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Odo episodes with different content"
+ },
+ {
+  "a": "sFVzH5U_IlY",
+  "b": "UjEfQohzY-w",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Odo episodes with different content"
+ },
+ {
+  "a": "VymjOwWx92Q",
+  "b": "L0F-eRmhCj0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Wildlife for Kids episodes"
+ },
+ {
+  "a": "sFVzH5U_IlY",
+  "b": "1tK0lomQ00g",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Odo episodes with different content"
+ },
+ {
+  "a": "sQq9aaPb3gw",
+  "b": "L0F-eRmhCj0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Wildlife for Kids episodes"
+ },
+ {
+  "a": "9z2_W-PQVbs",
+  "b": "C7TETGk8CeU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Odo episodes with different content"
+ },
+ {
+  "a": "aYmSi8GQsCM",
+  "b": "w00IJCEab2s",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Odo episodes with different content"
+ },
+ {
+  "a": "qYZU6BYGbQ0",
+  "b": "w00IJCEab2s",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Odo episodes with different content"
+ },
+ {
+  "a": "UjEfQohzY-w",
+  "b": "qXUYV1DiViQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Odo episodes with different content"
+ },
+ {
+  "a": "yUb36QjUMng",
+  "b": "9z2_W-PQVbs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Odo episodes with different content"
+ },
+ {
+  "a": "QCmvzQUpJ6I",
+  "b": "qYZU6BYGbQ0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "owl-with-glasses and feather shots shared; rest different"
+ },
+ {
+  "a": "QCmvzQUpJ6I",
+  "b": "zQu0zbGfHZk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Odo episodes with different content"
+ },
+ {
+  "a": "QCmvzQUpJ6I",
+  "b": "eIuv8zXptbo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Odo episodes with different content"
+ },
+ {
+  "a": "TfjhC-wt3_4",
+  "b": "QCmvzQUpJ6I",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Odo episodes with different content"
+ },
+ {
+  "a": "VymjOwWx92Q",
+  "b": "NHDK8Xb77Zc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Wildlife for Kids episodes"
+ },
+ {
+  "a": "sFVzH5U_IlY",
+  "b": "9z2_W-PQVbs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Odo episodes with different content"
+ }
+]

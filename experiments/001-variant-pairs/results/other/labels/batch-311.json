@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FUvofGmovyE",
+  "b": "t7Q9W67CNVY",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same alphabet chart layout, B rendered in 3D with new colors; frames differ in layout, length differs"
+ },
+ {
+  "a": "lR7q-zW5O34",
+  "b": "YoSteJbGdVE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "live-action color compilations with different clips and intro cards"
+ },
+ {
+  "a": "hSXD3M5sXeU",
+  "b": "6o_PHvQoPpU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same ABC song length; stage set vs space, different shots"
+ },
+ {
+  "a": "H8kafIuLDws",
+  "b": "DP2uFl-ErS8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "A\u2013L and M\u2013Z halves of one phonics series, different letters"
+ },
+ {
+  "a": "avap5xFeaAU",
+  "b": "Q2GFNjvFQyE",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same letter characters (phone, microwave, sun S); stage curtain replaced by space background, shots may differ"
+ },
+ {
+  "a": "iCBbg367zmY",
+  "b": "6pzo1SA3_GI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC song with different letter characters and shots"
+ },
+ {
+  "a": "je-Y2zzcGOo",
+  "b": "0HlkPyIE42g",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC song; B uses puppy-style letters and different shots"
+ },
+ {
+  "a": "Rp9mc_x5b-g",
+  "b": "bSoqBsOYtkA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC song; costume letters on stage vs plain letters in space"
+ },
+ {
+  "a": "E91JoGthWS8",
+  "b": "D7ExXQqbf7s",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same letter characters; B is a short with close-up shots, A full grids"
+ },
+ {
+  "a": "Uh-zpEYieOE",
+  "b": "4eaCSgW8U48",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same grid-of-one-letter layout and length; flat 2D letters replaced by plush 3D letters, new background"
+ }
+]

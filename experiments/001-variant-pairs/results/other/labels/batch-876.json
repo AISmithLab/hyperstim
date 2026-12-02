@@ -1,0 +1,30 @@
+[
+ {
+  "a": "21coeE2wYbo",
+  "b": "gLBc3w_1vLE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts from the Rana & Riv series; different episodes or parts, different shots"
+ },
+ {
+  "a": "FILkPZemNUU",
+  "b": "gLBc3w_1vLE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts from the Rana & Riv series; different episodes or parts, different shots"
+ },
+ {
+  "a": "md2wD4IoAJU",
+  "b": "21coeE2wYbo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts from the Rana & Riv series; different episodes or parts, different shots"
+ },
+ {
+  "a": "idQW73loHGs",
+  "b": "odyloQUarZc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts from the Rana & Riv series; different episodes or parts, different shots"
+ }
+]

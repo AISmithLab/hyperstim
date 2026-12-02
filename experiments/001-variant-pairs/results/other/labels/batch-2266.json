@@ -1,0 +1,72 @@
+[
+ {
+  "a": "meCaMn_-Bpw",
+  "b": "8KAkDXF35KY",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Toy Blippi shorts, same style, different content"
+ },
+ {
+  "a": "7oXgVbVqcfw",
+  "b": "4Hg9b_DGXb4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi Wonders episodes, same style and characters, different story"
+ },
+ {
+  "a": "YG_I-ryZFl0",
+  "b": "EY1NDZkvYwM",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "zS9SkXAsnDA",
+  "b": "0oAO6a-vrHA",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "EY1NDZkvYwM",
+  "b": "R_oxOtv_LPY",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "EY1NDZkvYwM",
+  "b": "iXm1lXhGUlA",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "xAs2tQuSDxs",
+  "b": "meCaMn_-Bpw",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Toy Blippi shorts, same style, different content"
+ },
+ {
+  "a": "YFO_TMuLxK0",
+  "b": "R_oxOtv_LPY",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "w5kGb-Qg8ZY",
+  "b": "QnhViIhOmH4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same series format and toy/Blippi style, different content"
+ },
+ {
+  "a": "F_K44NNKCv0",
+  "b": "3nFTZWwVWVs",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ }
+]

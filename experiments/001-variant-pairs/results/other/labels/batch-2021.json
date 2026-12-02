@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cHn2BhtTwUY",
+  "b": "jWgi081Pw5k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Om Nom Stories episodes; shared characters and style, different content"
+ },
+ {
+  "a": "Ywk9cHg1V_4",
+  "b": "jWgi081Pw5k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Om Nom Stories episodes; shared characters and style, different content"
+ },
+ {
+  "a": "DAzaEQAIZz0",
+  "b": "D0PC39UQB84",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "two Gecko's Garage episodes; same intro card and characters, different story (snow rescue vs bedtime repairs)"
+ },
+ {
+  "a": "6kvMy33yync",
+  "b": "uH3GTijchps",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Om Nom Cafe episodes, different stories"
+ },
+ {
+  "a": "5zQtBPeGhGc",
+  "b": "7EBJS4WRtFQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle the Magic Pet Sitter episodes; same characters, different stories (hobby horse vs Halloween)"
+ },
+ {
+  "a": "cHn2BhtTwUY",
+  "b": "pDT8JDwpTHw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Om Nom Stories episodes; shared characters and style, different content"
+ },
+ {
+  "a": "Kbh5nhp-oh4",
+  "b": "pDT8JDwpTHw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Om Nom Stories episodes; shared characters and style, different content"
+ },
+ {
+  "a": "cHn2BhtTwUY",
+  "b": "Ywk9cHg1V_4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Om Nom Stories episodes; shared characters and style, different content"
+ },
+ {
+  "a": "pDT8JDwpTHw",
+  "b": "jWgi081Pw5k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Om Nom Stories episodes; shared characters and style, different content"
+ },
+ {
+  "a": "AH6oF0e3xlU",
+  "b": "jWgi081Pw5k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Om Nom Stories episodes; shared characters and style, different content"
+ }
+]

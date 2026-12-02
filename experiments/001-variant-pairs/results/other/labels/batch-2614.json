@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rZFH25ULF3g",
+  "b": "o0e5A5hceUs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "3cJM0JS1mjM",
+  "b": "rZFH25ULF3g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "3cJM0JS1mjM",
+  "b": "o0e5A5hceUs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "o0e5A5hceUs",
+  "b": "wkahkuaQA7k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "rZFH25ULF3g",
+  "b": "wkahkuaQA7k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "NB6NW868CqU",
+  "b": "rZFH25ULF3g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "NB6NW868CqU",
+  "b": "o0e5A5hceUs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "dRIfRUOzoGQ",
+  "b": "DSxHXa3hOg8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same three paper birds and step, reshot differently"
+ },
+ {
+  "a": "CufBTAcL0Ig",
+  "b": "BWJPPURTuJY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "3cJM0JS1mjM",
+  "b": "wkahkuaQA7k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ }
+]

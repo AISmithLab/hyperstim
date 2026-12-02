@@ -1,0 +1,12 @@
+[
+{"a":"HgXXJOWEo9c","b":"3NdqwXKsiIk","label":"same-song","confidence":0.5,"note":"same song, different framing and art; circle clips not clearly the same shots"},
+{"a":"0IqlNsz8tA0","b":"SKTc8y6Ib1k","label":"same-song","confidence":0.6,"note":"same song; A full CoComelon footage, B still school art with different circle clips"},
+{"a":"1rzMcFjwGmo","b":"7heDHZptPfc","label":"same-template","confidence":0.9,"note":"alphabet series, J vs W letter episodes"},
+{"a":"tzk99Mg64H0","b":"BscLn8iCfzw","label":"same-song","confidence":0.5,"note":"same song, different background art and different circle footage"},
+{"a":"lQYxYjIVtnY","b":"hnXWM4dr9V0","label":"same-song","confidence":0.5,"note":"Wheels on the Bus variants; different animation and scenes (rain version)"},
+{"a":"lYvWJJzIFbw","b":"yaPCmViJ4hE","label":"re-edit","confidence":0.6,"note":"similar circle video (girl, purple monster) over new still art: bear vs dogs"},
+{"a":"8u5Q9K_TMIk","b":"nEsBn6L502Q","label":"same-template","confidence":0.9,"note":"alphabet series, D vs T letter episodes"},
+{"a":"7OnYO8cVoKE","b":"ApwwTLOFQzQ","label":"same-song","confidence":0.5,"note":"same song; A still art with circle clip, B puzzle-piece version, unclear shared footage"},
+{"a":"nEsBn6L502Q","b":"qX3yx-o7sA8","label":"same-template","confidence":0.9,"note":"alphabet series, T vs H letter episodes"},
+{"a":"1wGpH_ACEyU","b":"dzf8t3F_wrM","label":"same-template","confidence":0.7,"note":"lowercase vs uppercase B episodes; same words but different clip art"}
+]

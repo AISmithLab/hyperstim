@@ -1,0 +1,72 @@
+[
+ {
+  "a": "R56OLeT56Sk",
+  "b": "qv3Aa4Y696Q",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same footage; live-action child face at 3/4 may be a different kid; title card letter text changed"
+ },
+ {
+  "a": "W1CGOFUPO6Y",
+  "b": "8ioCiBMi_fY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames, only a timing offset; new thumbnail"
+ },
+ {
+  "a": "iS2MYzJDVkk",
+  "b": "3fRz2vvPDBQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; new thumbnail and title"
+ },
+ {
+  "a": "UghkYoCq5yA",
+  "b": "_R3wXfISBiU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same scenes at slightly shifted moments; new thumbnail"
+ },
+ {
+  "a": "w8OhMZQaRcc",
+  "b": "pqPRH6TUeS0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: sea animals vs vehicles, different content"
+ },
+ {
+  "a": "f3pXyFXGN-8",
+  "b": "DZTDJaMSEpI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same animation, but live-action child face swapped for a different child"
+ },
+ {
+  "a": "7y24h7dISfk",
+  "b": "FxmSrxF-qxE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames; new thumbnail and title"
+ },
+ {
+  "a": "gHbX2b3QfVA",
+  "b": "jU8gNbOr7tE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC series episodes: S for sun vs A for apple"
+ },
+ {
+  "a": "RazbQ8NkSjs",
+  "b": "epvY0tFfiqI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: farm animals vs jobs"
+ },
+ {
+  "a": "nWkPwmo-x5M",
+  "b": "3baTVUeS_Rc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames; new thumbnail"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_0F029d5tP0",
+  "b": "hBOAN_Evo1M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "CVBJmwrAOOM",
+  "b": "DSD8pj8VsGM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "o64PiYbmdIE",
+  "b": "QfijRgRt6Bo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same memory-game template with Blippi; dinosaur cards vs vehicle cards, different game"
+ },
+ {
+  "a": "D-XPJRlqcNM",
+  "b": "qvLjIQ98fzY",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same episode, same length; shot at 1/4 differs, 1/2 and 3/4 identical; new thumbnail"
+ },
+ {
+  "a": "FXsGn7b7Sp4",
+  "b": "oC--tLzp4os",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "1NDcFrvB5rs",
+  "b": "HPkEhRagOw8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same episode, frames identical; only thumbnail and title changed"
+ },
+ {
+  "a": "IiZ4pkgVAyY",
+  "b": "OHTHxWYxkPw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same jello stacking frames throughout; only title changed"
+ },
+ {
+  "a": "hP8d2iPzgUY",
+  "b": "sfbLA_Qgu8M",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, same title and date"
+ },
+ {
+  "a": "mYnOZL6Y8mw",
+  "b": "Ojq04xTHZhY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical Jingle Bells frames; only title changed"
+ },
+ {
+  "a": "HX7xLLyw1kg",
+  "b": "0bNhUTSnPgQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same Animal Time series, different songs and animation"
+ }
+]

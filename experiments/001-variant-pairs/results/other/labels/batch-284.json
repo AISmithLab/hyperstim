@@ -1,0 +1,58 @@
+[
+ {
+  "a": "RWEb9Mz0UsE",
+  "b": "fH3A0Nv5LzA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "alphabet character shorts, different shots and backgrounds"
+ },
+ {
+  "a": "5uRgNJukYuA",
+  "b": "NkVK9dbTtKA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "curtain stage alphabet shorts, different letters and content"
+ },
+ {
+  "a": "piNOO0A4uR4",
+  "b": "7U0U0RPg6dk",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same curtain stage alphabet characters; B looks like a vertical short cut from A"
+ },
+ {
+  "a": "zSLXK2-KUpc",
+  "b": "BiSXkuLNhIo",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same curtain stage letters made of characters; B short possibly cut from A"
+ },
+ {
+  "a": "vSFmJ2LCEw0",
+  "b": "L-woLCVUAyc",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character shorts on dark background, different content"
+ },
+ {
+  "a": "PLWdCcjSsxo",
+  "b": "L-woLCVUAyc",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character shorts, curtain vs dark background, different content"
+ },
+ {
+  "a": "RWEb9Mz0UsE",
+  "b": "m_gWtUmn18Y",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "alphabet character shorts, different shots; one similar Y/Z character"
+ },
+ {
+  "a": "BiSXkuLNhIo",
+  "b": "2SusLNO5xNM",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "curtain stage alphabet shorts, different letters and content"
+ }
+]

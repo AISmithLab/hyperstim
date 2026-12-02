@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Q37qkSwWz3c",
+  "b": "3V8nlox0Ldk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Lilo and Stitch clips, shared channel template and end screen"
+ },
+ {
+  "a": "EtF0n799m-A",
+  "b": "4AzcJLjHEmc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template (intro, characters), different episode content"
+ },
+ {
+  "a": "MuqDDwvlW1s",
+  "b": "XUQZX7CtZP0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Pocahontas swim clip, B 10 s shorter and frames shifted; possibly trimmed or re-cut"
+ },
+ {
+  "a": "qio81pwhTFQ",
+  "b": "yUGqHf2K2BY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "LEGO Disney Princess shorts, same intro card, different content"
+ },
+ {
+  "a": "vzTBMrZYoFU",
+  "b": "RO3zU79eunY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template (intro, characters), different episode content"
+ },
+ {
+  "a": "PpAzkQLMs8k",
+  "b": "XRwphKKtMCA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template (intro, characters), different episode content"
+ },
+ {
+  "a": "5FoFYfcWiQI",
+  "b": "D2sfDpXDZOg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template (intro, characters), different episode content"
+ },
+ {
+  "a": "jFwmM74CBhw",
+  "b": "sSnCKW_b_ms",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Cinderella moments clip, B 11 s shorter, one frame shows a different shot; possibly re-cut"
+ },
+ {
+  "a": "CClDkKupRMs",
+  "b": "qlWdqvMTKt0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template (intro, characters), different episode content"
+ },
+ {
+  "a": "ZVr5PIRSWVU",
+  "b": "ZhFkBcqL-uU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different T.O.T.S. songs, same series"
+ }
+]

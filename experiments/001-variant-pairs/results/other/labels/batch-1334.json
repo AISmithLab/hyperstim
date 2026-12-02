@@ -1,0 +1,72 @@
+[
+ {
+  "a": "toxL-2D5pBk",
+  "b": "Io5bBN1BaWs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "h2bQpivtwKg",
+  "b": "PVHirKjBFvk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different best-moments compilations"
+ },
+ {
+  "a": "-A4Y5cJc3KQ",
+  "b": "vqSR0QtTqIk",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "short card-framed clip; may share freestyle footage with the long video"
+ },
+ {
+  "a": "G9KZwywmuKQ",
+  "b": "fPNlJXCDMPk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "z2vdaB-DAFk",
+  "b": "zT5XcJr1YFE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "z2vdaB-DAFk",
+  "b": "3xlgudfkZJQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "dH-hQM8XYTM",
+  "b": "fPNlJXCDMPk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "BDfzGFyHtbg",
+  "b": "hBP4-35KRr8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "24EabBWBuXk",
+  "b": "FDh-j5zQIaQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "BV8N8bigLME",
+  "b": "tqzE5pqB8rM",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "B longer, may include the beach shot of A; mostly different"
+ }
+]

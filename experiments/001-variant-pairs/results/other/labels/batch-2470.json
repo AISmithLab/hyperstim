@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ieCLic9Ec80",
+  "b": "Cb_XtZ0ZjUw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage in first half, different ending shot; slightly shorter"
+ },
+ {
+  "a": "ABJce5wA5sE",
+  "b": "pgpAGt_67sU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song; quarter frames identical, middle shot and thumbnail differ"
+ },
+ {
+  "a": "_JxS9GPfKwc",
+  "b": "ABJce5wA5sE",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different Christmas animation"
+ },
+ {
+  "a": "TLA-xo8UWcU",
+  "b": "pgpAGt_67sU",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different footage"
+ },
+ {
+  "a": "EqWCWaAJ4yM",
+  "b": "3dQVLolbuNc",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "ieCLic9Ec80",
+  "b": "ABJce5wA5sE",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different footage"
+ },
+ {
+  "a": "_JxS9GPfKwc",
+  "b": "pgpAGt_67sU",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different footage"
+ },
+ {
+  "a": "60fnnFngk9k",
+  "b": "4KBXddUFJvw",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is 10-min compilation containing the fruits song"
+ },
+ {
+  "a": "vKg1od8r2ds",
+  "b": "hrrAdOL3TXs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Baby Shark holiday variants, different content"
+ },
+ {
+  "a": "ieCLic9Ec80",
+  "b": "TLA-xo8UWcU",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different footage"
+ }
+]

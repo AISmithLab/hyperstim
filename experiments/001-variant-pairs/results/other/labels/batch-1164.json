@@ -1,0 +1,6 @@
+[
+ {"a": "5wFMwiopzrs", "b": "G-n-dwTtLBs", "label": "re-upload", "confidence": 0.85, "note": "same length, all three frames identical; only title and thumbnail differ"},
+ {"a": "hkk7thM447o", "b": "0_E3AmhYWlU", "label": "same-template", "confidence": 0.8, "note": "Gecko's Garage songs, different content and shots"},
+ {"a": "-ipnzhsiPJc", "b": "_YeoUa406Fo", "label": "re-upload", "confidence": 0.85, "note": "same length, frames identical incl. lyrics; only title and thumbnail differ"},
+ {"a": "kgSzGNjHbSE", "b": "uDTMzMA5Rgs", "label": "same-template", "confidence": 0.85, "note": "Dr Poppy episodes on same set, different animal patients"}
+]

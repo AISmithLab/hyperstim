@@ -1,0 +1,72 @@
+[
+ {
+  "a": "icF8cHFm6qA",
+  "b": "BWxLIi_xmFE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode and length; 1/2 frame identical, 1/4 and 3/4 differ: segments likely reordered"
+ },
+ {
+  "a": "bbaxQCdKs2U",
+  "b": "BraEhSb6lHo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode and length; 1/4 same, other frames differ or appear at other positions: reordered segments"
+ },
+ {
+  "a": "H7mAYbUt_JE",
+  "b": "GwJ6g332rpc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length; 1/2 identical, 1/4 shows logo intro in B, 3/4 differs"
+ },
+ {
+  "a": "T2SJoO5BIUk",
+  "b": "KZtWyzUhXps",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same title and length; all frames identical"
+ },
+ {
+  "a": "M2nXpl1Q-LQ",
+  "b": "t96cqM2oI80",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same song video, same length; frames match with slight timing shift"
+ },
+ {
+  "a": "M7j00ezbeeo",
+  "b": "RORPXS7qH5w",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same title and length; frames identical, same end screen"
+ },
+ {
+  "a": "ToIDt-1uhP4",
+  "b": "M9VW7SHaDCI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode and length; 1/4 and 1/2 identical, 3/4 differs"
+ },
+ {
+  "a": "vmWEa39Hq9k",
+  "b": "ODBJliTc2j4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length compilation; similar Halloween scenes but frames at different moments; possibly reordered"
+ },
+ {
+  "a": "pWuupP6j2K4",
+  "b": "ODBJliTc2j4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length; thumb-scene and 1/2 identical, 1/4 and 3/4 differ: likely reordered segments"
+ },
+ {
+  "a": "SLmOnM3LQxY",
+  "b": "S9avaYPnuaE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode and length; 1/2 identical, 1/4 and 3/4 differ"
+ }
+]

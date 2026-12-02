@@ -1,0 +1,65 @@
+[
+ {
+  "a": "RrltcQeoLso",
+  "b": "a_qJIhSayGw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different safety shorts, same characters"
+ },
+ {
+  "a": "MzmB9C3fokc",
+  "b": "j-7UyXxoqx8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different good habits songs"
+ },
+ {
+  "a": "rhjlH-dZEwI",
+  "b": "j-7UyXxoqx8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different good habits songs"
+ },
+ {
+  "a": "yHWLZAi1yEQ",
+  "b": "Qty6ujqQ36M",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template with duck vs letters; shared outro"
+ },
+ {
+  "a": "R8PToxQHV6k",
+  "b": "Hm0wSGuO5fE",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the Bus, different animation (colors vs candy land)"
+ },
+ {
+  "a": "R8PToxQHV6k",
+  "b": "fYKMAXlG8G0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the Bus, different animation (colors vs ABC)"
+ },
+ {
+  "a": "10M0rS19K5g",
+  "b": "6NeJpPDAo9E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same ABC game format, ducks vs ghost theme, refilmed"
+ },
+ {
+  "a": "5eD44xPDEYY",
+  "b": "rBFnScGOsBI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same ski footage; B adds logo, 3/4 frame shows chairlift instead of skiing shot"
+ },
+ {
+  "a": "7EYOKDKo_Zo",
+  "b": "x0-2mwvdWQQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same ball-pit alphabet song and setup, different puppet featured in shots; unclear if same footage"
+ }
+]

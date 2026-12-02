@@ -1,0 +1,72 @@
+[
+ {
+  "a": "IlB44xhyDWw",
+  "b": "hP8bj63ZeyQ",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Boo Boo song, different characters and shots"
+ },
+ {
+  "a": "oMsJwaslRcM",
+  "b": "lNX0Pc_7vSA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same knock knock song, different shots"
+ },
+ {
+  "a": "PQNRdYVWV2s",
+  "b": "u0IgU0tXoIE",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Boo Boo song, different characters and shots"
+ },
+ {
+  "a": "p9HTGvZNMow",
+  "b": "a8bBg7xvp68",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same boy, pig, farm layout; poses and pig shots differ, new logo; may be redrawn, needs measuring"
+ },
+ {
+  "a": "oMsJwaslRcM",
+  "b": "Y2QyonAMgXY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same knock knock song, different shots"
+ },
+ {
+  "a": "ZrpU5sW6RsI",
+  "b": "u0IgU0tXoIE",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Boo Boo song, different characters and shots"
+ },
+ {
+  "a": "l4U_IkIB0b0",
+  "b": "p9HTGvZNMow",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Old MacDonald song, different shots and animals"
+ },
+ {
+  "a": "ZrpU5sW6RsI",
+  "b": "hP8bj63ZeyQ",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Boo Boo song, different characters and shots"
+ },
+ {
+  "a": "IlB44xhyDWw",
+  "b": "u0IgU0tXoIE",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Boo Boo song, different characters and shots"
+ },
+ {
+  "a": "YbsfQu2_wOA",
+  "b": "IlB44xhyDWw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/4 and 1/2 identical, 3/4 shot differs (girl sitting vs bee); same look"
+ }
+]

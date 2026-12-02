@@ -1,0 +1,72 @@
+[
+ {
+  "a": "154VoUQbgvc",
+  "b": "dSnNkgMbtfs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different times-table songs, same live-action dance style"
+ },
+ {
+  "a": "lnjp6r7IMns",
+  "b": "S8ZX1uROWzo",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same line-plot song, same kids redrawn as line art on purple with text; 3/4 lyric matches; layout differs"
+ },
+ {
+  "a": "NnyzzkIVNSQ",
+  "b": "povqzkcV5mU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different fraction songs, different animation"
+ },
+ {
+  "a": "MloZcl1JJEI",
+  "b": "xhF5sC97JyE",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "60s vertical short cut from the long place value song, with captions"
+ },
+ {
+  "a": "70aG99v704k",
+  "b": "zlNaIPnOZoY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different times-table songs (3 vs 6)"
+ },
+ {
+  "a": "WdF_vFAxwas",
+  "b": "PABb8HhmteM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different times-table songs (7 vs 12)"
+ },
+ {
+  "a": "PABb8HhmteM",
+  "b": "LZAqhF_2vvs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different times-table songs (12 vs 5)"
+ },
+ {
+  "a": "kk3RVs1ah3o",
+  "b": "LyhxQev7Xks",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Spanish songs, same end card with singers"
+ },
+ {
+  "a": "SZaXtOHNh6s",
+  "b": "JcIfi8g-0QE",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "59s vertical short cut from the fractions on a number line song, with captions"
+ },
+ {
+  "a": "WV5VY76Pf5U",
+  "b": "pqY-WESPc9E",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "58s vertical short cut from the fractions-to-decimals song, with captions"
+ }
+]

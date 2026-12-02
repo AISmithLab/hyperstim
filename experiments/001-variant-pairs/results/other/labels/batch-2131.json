@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wUlSu6BfU9g",
+  "b": "nCPv0BLR16U",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same kids' ABC dance footage; B longer (Summer Games) with captions and a different final dance shot"
+ },
+ {
+  "a": "TWNkYFMWUT4",
+  "b": "nCPv0BLR16U",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same footage and captions at 1/4 and 1/2; B 26 s longer with a different group dance shot added"
+ },
+ {
+  "a": "LxD1aRvDXv4",
+  "b": "AXngDqzakTw",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Wheels on the Bus, different animation (bus with animals vs vehicle collage)"
+ },
+ {
+  "a": "c_h832KN2xc",
+  "b": "GCrzCIxM6qg",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Apples and Bananas, different animation and characters"
+ },
+ {
+  "a": "LxD1aRvDXv4",
+  "b": "pJba_6M3Suc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same bus, window layout and shots; town animals redrawn as jungle animals, new background"
+ },
+ {
+  "a": "0nLPm7pUXWE",
+  "b": "Kdd4SezXE_U",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Rain rain go away, different animation"
+ },
+ {
+  "a": "7CIV1LOMxyU",
+  "b": "V4VnXSvA6dU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same vehicle compilation; train and bus segments shared, one segment swapped (vehicles collage vs boat)"
+ },
+ {
+  "a": "2OopYLtKzG0",
+  "b": "wUlSu6BfU9g",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "ABCD brush teeth song: animated letter cards vs live-action kids dance video"
+ },
+ {
+  "a": "TWNkYFMWUT4",
+  "b": "2OopYLtKzG0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "ABCD brush teeth song: live-action kids dance vs animated letter cards"
+ },
+ {
+  "a": "pqQqrHj09aQ",
+  "b": "zeIjSF3SVpc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same ABC compilation segments (bear, duck, RSTU), slightly different order/length"
+ }
+]

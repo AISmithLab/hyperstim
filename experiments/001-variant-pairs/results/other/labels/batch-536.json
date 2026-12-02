@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ul1YYZekzak",
+  "b": "2te4BX1ChRM",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different drawings: plain snowman vs Frosty with broom"
+ },
+ {
+  "a": "-RxYpnlJyHY",
+  "b": "7bfPWdSJoNM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same drawing footage; title-card layout vs letterboxed, different moments at frames"
+ },
+ {
+  "a": "TzzwhMJBti0",
+  "b": "2_fF40Coo5U",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dragon drawings: yellow background vs blue sky"
+ },
+ {
+  "a": "BMxfPBUWmmY",
+  "b": "27M_ZaOkwdk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Britto-style heart vs cat, different drawings"
+ },
+ {
+  "a": "b9mfi2s7Kqg",
+  "b": "E0_1gNdirto",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "pop art landscape vs figure, different drawings"
+ },
+ {
+  "a": "l-yLXEACf_o",
+  "b": "lheS50I8eCI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same eye drawing footage; title card layout vs letterboxed, intro differs"
+ },
+ {
+  "a": "MwXsnXxXhGg",
+  "b": "PjFp6gwEs8A",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Klee cat footage; title overlay removed and letterboxed, 1/2 identical"
+ },
+ {
+  "a": "fSd2StfJTNc",
+  "b": "ZxAcskGJRQ4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "vampire vs nutcracker drawings"
+ },
+ {
+  "a": "FwHu3Bi-IwQ",
+  "b": "uUovdeC1n9U",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "polar bear vs cartoon bear with hat and scarf, different drawings"
+ },
+ {
+  "a": "ifVjD9dBl1c",
+  "b": "Ia3DXtbvc-E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same elf drawing footage; B shorter and letterboxed without title"
+ }
+]

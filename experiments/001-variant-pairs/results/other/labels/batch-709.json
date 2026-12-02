@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CD5UL59WqxA",
+  "b": "y3X7IH-JDBw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title changed"
+ },
+ {
+  "a": "lMKRQJg4GBU",
+  "b": "0TSKaNA-QQY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same 132 s length and shots, but segments appear in different order; B has a new thumbnail"
+ },
+ {
+  "a": "yKZichB15aY",
+  "b": "j1i3m5O05LY",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "A (122 s) includes the pumpkin counting part B (88 s) shows, plus a color section"
+ },
+ {
+  "a": "xSckekcOtxE",
+  "b": "X9Nekh8-wBw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same face-painting shots; B ends with an end card where A still shows painting"
+ },
+ {
+  "a": "yKZichB15aY",
+  "b": "BEH5oLgY_xU",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "A (122 s) includes the pumpkin counting part B (88 s) shows, plus a color section"
+ },
+ {
+  "a": "nGhcNB_G2YM",
+  "b": "Db91NKLxWgc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at all positions; title changed"
+ },
+ {
+  "a": "EI4emofzGK8",
+  "b": "X9Nekh8-wBw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same face-painting frames and end card; identical title"
+ },
+ {
+  "a": "0sVxcKURb_c",
+  "b": "6eVCU9fgnlk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same magic show frames throughout; title changed"
+ },
+ {
+  "a": "Dph3BWR0stk",
+  "b": "6XxVoku_1Gw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "surprise eggs with Om Nom in both; different lengths and scenes, possibly a cut"
+ },
+ {
+  "a": "OqWuGEMZC1o",
+  "b": "f-Ex3g3YtP4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same duck and finger family shots; one shot differs (sheep vs hand)"
+ }
+]

@@ -1,0 +1,863 @@
+[
+ {
+  "a": "ZZnWQjaj1oc",
+  "b": "Ifgs17SYnLw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Baa Baa Black Sheep, different 3D scenes and characters"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "gtuD_YVMK8Y",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "XsVzxWKIjtw",
+  "b": "OzHqytDIomg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "XsVzxWKIjtw",
+  "b": "jCQk5SgNuqY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "OaCKnFVOp5c",
+  "b": "tPM8MgmXH9M",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "8c2BeMOdRHw",
+  "b": "GWzAIpl8iKc",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same dispenser-over-bowls and egg shots moved to a space scene with planets"
+ },
+ {
+  "a": "OaCKnFVOp5c",
+  "b": "jCQk5SgNuqY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "XsVzxWKIjtw",
+  "b": "pdqNH1FIzuo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "LL0c6W9LTOE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "gtuD_YVMK8Y",
+  "b": "LL0c6W9LTOE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "cwAFbfj3Vdg",
+  "b": "OzHqytDIomg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "cX2Bg7ZVCe4",
+  "b": "GWzAIpl8iKc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "gtuD_YVMK8Y",
+  "b": "8c2BeMOdRHw",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "8c2BeMOdRHw",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "cX2Bg7ZVCe4",
+  "b": "gtuD_YVMK8Y",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "cX2Bg7ZVCe4",
+  "b": "I6oq8ZHvASI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "0C0PraSoJIQ",
+  "b": "ZD3BtM9DNBs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "color ball/egg song series with shared characters, different shots"
+ },
+ {
+  "a": "pdqNH1FIzuo",
+  "b": "UumA0xfLMLo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "palxBWnAaqA",
+  "b": "zj1Bq1HmmVY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "color ball/egg song series with shared characters, different shots"
+ },
+ {
+  "a": "IqRv4uwVu_o",
+  "b": "JGYYzcPY03A",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "color ball/egg song series with shared characters, different shots"
+ },
+ {
+  "a": "GWzAIpl8iKc",
+  "b": "TfUDgJ87fHI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "gtuD_YVMK8Y",
+  "b": "Xfnqwyn9IOI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "Xfnqwyn9IOI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "RXnfSeE7c-o",
+  "b": "YGgeHunYMJs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "color ball/egg song series with shared characters, different shots"
+ },
+ {
+  "a": "77v8PEOwfhU",
+  "b": "TfUDgJ87fHI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "GWzAIpl8iKc",
+  "b": "Xfnqwyn9IOI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "gtuD_YVMK8Y",
+  "b": "9hw6sev85TE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "9hw6sev85TE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "_ft6slog9EE",
+  "b": "2FrHyWAK9SI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Five Little Ducks, different animation"
+ },
+ {
+  "a": "LL0c6W9LTOE",
+  "b": "9hw6sev85TE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "XsVzxWKIjtw",
+  "b": "6FFkhwK4U3E",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "cwAFbfj3Vdg",
+  "b": "pdqNH1FIzuo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "XsVzxWKIjtw",
+  "b": "sZNvNoSjZBs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "SIQUUS3UzdU",
+  "b": "77v8PEOwfhU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "GWzAIpl8iKc",
+  "b": "sn9wkBv1pGc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "77v8PEOwfhU",
+  "b": "zLhZDv4-PP0",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "OaCKnFVOp5c",
+  "b": "sZNvNoSjZBs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "SIQUUS3UzdU",
+  "b": "GWzAIpl8iKc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "gtuD_YVMK8Y",
+  "b": "SIQUUS3UzdU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "_euYC2JgO04",
+  "b": "cjxALT5kWA8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "SIQUUS3UzdU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "UumA0xfLMLo",
+  "b": "ThO5CVdhPPk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "gtuD_YVMK8Y",
+  "b": "77v8PEOwfhU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "UumA0xfLMLo",
+  "b": "71dREHGj66w",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "gtuD_YVMK8Y",
+  "b": "GWzAIpl8iKc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "GWzAIpl8iKc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "dy6VcPvmHSw",
+  "b": "ThO5CVdhPPk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "cX2Bg7ZVCe4",
+  "b": "Xfnqwyn9IOI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "OzHqytDIomg",
+  "b": "jCQk5SgNuqY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "pdqNH1FIzuo",
+  "b": "71dREHGj66w",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "ThO5CVdhPPk",
+  "b": "71dREHGj66w",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "kfGKmNAVV7Y",
+  "b": "2FrHyWAK9SI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Five Little Ducks, different animation"
+ },
+ {
+  "a": "XsVzxWKIjtw",
+  "b": "71dREHGj66w",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "dy6VcPvmHSw",
+  "b": "OaCKnFVOp5c",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "77v8PEOwfhU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "cwAFbfj3Vdg",
+  "b": "dy6VcPvmHSw",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "UumA0xfLMLo",
+  "b": "6FFkhwK4U3E",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "XsVzxWKIjtw",
+  "b": "OaCKnFVOp5c",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "UumA0xfLMLo",
+  "b": "jCQk5SgNuqY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "dy6VcPvmHSw",
+  "b": "tPM8MgmXH9M",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "pdqNH1FIzuo",
+  "b": "sZNvNoSjZBs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "dy6VcPvmHSw",
+  "b": "jCQk5SgNuqY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "cwAFbfj3Vdg",
+  "b": "jCQk5SgNuqY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "XsVzxWKIjtw",
+  "b": "UumA0xfLMLo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "zLhZDv4-PP0",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "gtuD_YVMK8Y",
+  "b": "zLhZDv4-PP0",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "pdqNH1FIzuo",
+  "b": "OaCKnFVOp5c",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "dy6VcPvmHSw",
+  "b": "pdqNH1FIzuo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "palxBWnAaqA",
+  "b": "0C0PraSoJIQ",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "color ball/egg song series with shared characters, different shots"
+ },
+ {
+  "a": "sZNvNoSjZBs",
+  "b": "OzHqytDIomg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "mSoosSDVJ7M",
+  "b": "ZD3BtM9DNBs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "color ball/egg song series with shared characters, different shots"
+ },
+ {
+  "a": "mVt5g1nAp_s",
+  "b": "2FrHyWAK9SI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Five Little Ducks, different animation"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "cwAFbfj3Vdg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "kfGKmNAVV7Y",
+  "b": "0TFvgvpu6V8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Five Little Ducks, different animation"
+ },
+ {
+  "a": "Ynifr-La_RQ",
+  "b": "cjxALT5kWA8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "IqRv4uwVu_o",
+  "b": "vvrRMNrCaMk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "color ball/egg song series with shared characters, different shots"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "sn9wkBv1pGc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "TfUDgJ87fHI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "gtuD_YVMK8Y",
+  "b": "TfUDgJ87fHI",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same dispenser and egg shots, new background with sun, recolored barn"
+ },
+ {
+  "a": "gtuD_YVMK8Y",
+  "b": "sn9wkBv1pGc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "cX2Bg7ZVCe4",
+  "b": "77v8PEOwfhU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "farm color-egg song: same dispenser-over-bowls and egg-by-barn layout, eggs and barn redesigned; partly redone"
+ },
+ {
+  "a": "OaCKnFVOp5c",
+  "b": "6FFkhwK4U3E",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "mSoosSDVJ7M",
+  "b": "zj1Bq1HmmVY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "color ball/egg song series with shared characters, different shots"
+ },
+ {
+  "a": "dy6VcPvmHSw",
+  "b": "71dREHGj66w",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "dy6VcPvmHSw",
+  "b": "6FFkhwK4U3E",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "c87tIevv9dE",
+  "b": "Itlcfv9yqio",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "jCQk5SgNuqY",
+  "b": "71dREHGj66w",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "ThO5CVdhPPk",
+  "b": "tPM8MgmXH9M",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "OzHqytDIomg",
+  "b": "tPM8MgmXH9M",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "dy6VcPvmHSw",
+  "b": "UumA0xfLMLo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "XsVzxWKIjtw",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "Itlcfv9yqio",
+  "b": "cA2iyAsm628",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "jCQk5SgNuqY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "jCQk5SgNuqY",
+  "b": "tPM8MgmXH9M",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "pdqNH1FIzuo",
+  "b": "tPM8MgmXH9M",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "cwAFbfj3Vdg",
+  "b": "sZNvNoSjZBs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "ThO5CVdhPPk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "_euYC2JgO04",
+  "b": "cA2iyAsm628",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "cwAFbfj3Vdg",
+  "b": "6FFkhwK4U3E",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "sZNvNoSjZBs",
+  "b": "jCQk5SgNuqY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "OzHqytDIomg",
+  "b": "6FFkhwK4U3E",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "c87tIevv9dE",
+  "b": "cA2iyAsm628",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "6FFkhwK4U3E",
+  "b": "GkTxl1JO4co",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "pdqNH1FIzuo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "Itlcfv9yqio",
+  "b": "x19cbOAxTWI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "sZNvNoSjZBs",
+  "b": "ThO5CVdhPPk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "cwAFbfj3Vdg",
+  "b": "ThO5CVdhPPk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "Ynifr-La_RQ",
+  "b": "x19cbOAxTWI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "OzHqytDIomg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "_euYC2JgO04",
+  "b": "x19cbOAxTWI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "UumA0xfLMLo",
+  "b": "tPM8MgmXH9M",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "cjxALT5kWA8",
+  "b": "x19cbOAxTWI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "6FFkhwK4U3E",
+  "b": "enKxg2uOG8I",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "cwAFbfj3Vdg",
+  "b": "OaCKnFVOp5c",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "mVt5g1nAp_s",
+  "b": "kfGKmNAVV7Y",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Five Little Ducks, different animation"
+ },
+ {
+  "a": "UumA0xfLMLo",
+  "b": "OaCKnFVOp5c",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "GkTxl1JO4co",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "cjxALT5kWA8",
+  "b": "cA2iyAsm628",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "Ynifr-La_RQ",
+  "b": "cA2iyAsm628",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "cjxALT5kWA8",
+  "b": "Itlcfv9yqio",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "c87tIevv9dE",
+  "b": "wW5S_VQowTE",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "lollipop/finger family song, different scenes"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "OaCKnFVOp5c",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "71dREHGj66w",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cave surprise-egg series: same baby and hammer template, different scenes and surprises"
+ }
+]

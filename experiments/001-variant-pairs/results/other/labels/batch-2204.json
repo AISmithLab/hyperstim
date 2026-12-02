@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ttrg2OX8vpw",
+  "b": "LJYznv24arQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "hTS6Mcu3c8Y",
+  "b": "WB9QFYcB-m8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "btHi4fNyu9w",
+  "b": "WB9QFYcB-m8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "share cat-toilet man shot; rest different"
+ },
+ {
+  "a": "UKF0KS6zIbU",
+  "b": "xBQvLx6XADA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "ZSDNGqOhf0w",
+  "b": "jsEV8u5yiAo",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "guess-the-egg game, different eggs and animation"
+ },
+ {
+  "a": "Cd1Ln12BBqU",
+  "b": "quzlZOUA_pE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "TwE0vKaYvqk",
+  "b": "GB5VIRe52Zg",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "toothbrush songs, different animation"
+ },
+ {
+  "a": "ZSDNGqOhf0w",
+  "b": "X1kDiNj855E",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "guess-the-egg game, different eggs and animation"
+ },
+ {
+  "a": "IZz6dZvT3Pg",
+  "b": "YNZIX9asEis",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "bath song, different shots (grandma tub vs baby bath)"
+ },
+ {
+  "a": "_TNUWr8KOZo",
+  "b": "XrI3QC25EZw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ }
+]

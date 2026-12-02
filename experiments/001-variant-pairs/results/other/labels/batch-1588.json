@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YA4L0E2JKdw",
+  "b": "AR3tmQbUe1Q",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same live-action footage, frames match; B a few seconds shorter (trimmed or slightly sped up), no new look"
+ },
+ {
+  "a": "YA4L0E2JKdw",
+  "b": "0-NDi5Cs_w0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same live-action footage, frames match; B a few seconds shorter (trimmed or slightly sped up), no new look"
+ },
+ {
+  "a": "J6OZjt1Husc",
+  "b": "8RQLm8S99X0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same live-action footage, frames match; B a few seconds shorter (trimmed or slightly sped up), no new look"
+ },
+ {
+  "a": "KMSOx1hvTws",
+  "b": "-5L4rdo1gwQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same live-action footage, frames match; B a few seconds shorter (trimmed or slightly sped up), no new look"
+ },
+ {
+  "a": "yHl9Ry0uo4U",
+  "b": "49ADJ324IY0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same drawing footage, same shots; B 3s shorter (trimmed or slightly sped up), no new look"
+ },
+ {
+  "a": "s2BaYFDmBmE",
+  "b": "eqvMQLPdeX8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage and title cards; B 2s shorter (trimmed or slightly sped up)"
+ },
+ {
+  "a": "wdJSn6NnTn4",
+  "b": "jfgz9CIxdOI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, lengths 15 vs 16 s; only title/thumbnail differ"
+ },
+ {
+  "a": "BLFlpLIFCVI",
+  "b": "jfgz9CIxdOI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, lengths 15 vs 16 s; only title differs"
+ },
+ {
+  "a": "0u0w_c1iVQg",
+  "b": "FR-bNrO1hrg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage and shots; B 5s longer, possibly added or slowed parts"
+ },
+ {
+  "a": "lsdvQL3AqY0",
+  "b": "PCPri78-qCw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same clay-math footage; B 7s shorter (trimmed or sped up), no new look"
+ }
+]

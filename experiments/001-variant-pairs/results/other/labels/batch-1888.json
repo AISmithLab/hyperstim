@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gvLfM5DnuBA",
+  "b": "Lvr9yUw5En8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different toy music videos on the same template: garbage truck vs fire truck"
+ },
+ {
+  "a": "H1SHG8UzWns",
+  "b": "e3tR8YsPJAQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short; 1/4 frame differs (question-mark overlay vs digging shot), rest matches"
+ },
+ {
+  "a": "SXQHlzcRCyw",
+  "b": "8_U5R7bPsCM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "SyMS8o2ygk0",
+  "b": "s9RCKfQZS4c",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "meCaMn_-Bpw",
+  "b": "bLNUrvHPTyU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short; 3/4 frame differs (truck vs bin figure), rest identical"
+ },
+ {
+  "a": "t6puECkuQOA",
+  "b": "-tqOoJjLmWo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Blippi Wonders episodes"
+ },
+ {
+  "a": "hZ_QER-3SI4",
+  "b": "IYP9eVMqFck",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "MZhBXlSsZio",
+  "b": "hyzWz4c1a_4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "GTTLs66Gb-A",
+  "b": "t6puECkuQOA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Blippi Wonders episodes"
+ },
+ {
+  "a": "1chm1s3TS4U",
+  "b": "BnOE2Gh5Phk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ }
+]

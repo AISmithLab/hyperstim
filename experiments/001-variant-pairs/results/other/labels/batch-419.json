@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uOPUbaadV_s",
+  "b": "rwx-oNcKC2A",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "new thumbnail; 1/2 and 3/4 match, 1/4 slightly different moment"
+ },
+ {
+  "a": "uOPUbaadV_s",
+  "b": "kX-yKudjWf8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage at 1/4 but 1/2 and 3/4 show other scenes; possibly reordered or cut differently"
+ },
+ {
+  "a": "rwx-oNcKC2A",
+  "b": "kX-yKudjWf8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same scenes but different order or cuts at 1/2 and 3/4"
+ },
+ {
+  "a": "uPTmnVjoLPk",
+  "b": "6aN6Q1tTHm0",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "1/4 and 1/2 match, 3/4 slightly different moment"
+ },
+ {
+  "a": "41NWcOdEacE",
+  "b": "nqChfy3q_iw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames match"
+ },
+ {
+  "a": "uPTmnVjoLPk",
+  "b": "7dljZwerEkw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "new thumbnail, frames match"
+ },
+ {
+  "a": "ByBUd9Z78S8",
+  "b": "IjnqyXp6w_w",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "new thumbnail, frames match"
+ },
+ {
+  "a": "Yt4BCl2w9Nw",
+  "b": "Y8dsCT2P85k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "A shows title card at 1/4; 1/2 matches, 1/4 and 3/4 differ; possibly re-cut"
+ },
+ {
+  "a": "-KZrtXUX4RY",
+  "b": "6aN6Q1tTHm0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "thumbnail recolored; frames match, 3/4 slightly different moment"
+ },
+ {
+  "a": "tRmZNmazKtw",
+  "b": "8iNSR_6NfwU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames match"
+ }
+]

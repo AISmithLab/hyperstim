@@ -1,0 +1,72 @@
+[
+ {
+  "a": "H60zas8yK74",
+  "b": "7SmCPukFtS0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Sheriff Labrador shorts, same characters"
+ },
+ {
+  "a": "j-7UyXxoqx8",
+  "b": "ti3vj2wVtE0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different good habits songs, same characters"
+ },
+ {
+  "a": "7SmCPukFtS0",
+  "b": "zwUYptzHOYQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Sheriff Labrador shorts, same characters"
+ },
+ {
+  "a": "IxR2aBZo0zM",
+  "b": "nQdbvvqlXgE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different monster truck episodes"
+ },
+ {
+  "a": "JJxbfM0ODMY",
+  "b": "nkmKzKjhb-8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different monster truck rescue episodes"
+ },
+ {
+  "a": "-bN3gT3TViI",
+  "b": "Sk1xirMSj50",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different play safe episodes"
+ },
+ {
+  "a": "BaseQNkt5vk",
+  "b": "mF70UVt6qqA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same dinosaur animation and thumbnail; B 33 s longer with added verses, different shots at same points"
+ },
+ {
+  "a": "r2LQFhUmiIQ",
+  "b": "MJ3GX4j7gQc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different safety songs, same characters"
+ },
+ {
+  "a": "MzmB9C3fokc",
+  "b": "ti3vj2wVtE0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different good habits songs"
+ },
+ {
+  "a": "nPSkvvr34JM",
+  "b": "LFDlj99K1c8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Sheriff Labrador safety shorts"
+ }
+]

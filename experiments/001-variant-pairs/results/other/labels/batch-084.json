@@ -1,0 +1,12 @@
+[
+{"a":"59YXMg7dZzY","b":"SXKhrpp1hoQ","label":"same-template","confidence":0.6,"note":"same finger-family template and background; heads vs hair objects, different shots"},
+{"a":"E3eBtkuQvL0","b":"DlA8Vmdpn7c","label":"same-template","confidence":0.65,"note":"same template, spinners vs clothes, different backgrounds and shots"},
+{"a":"UhUxcrLnURo","b":"59YXMg7dZzY","label":"same-template","confidence":0.6,"note":"same heads template, different background and character set, shots differ"},
+{"a":"kMN9ShLWUs4","b":"rO8E7eWKTWc","label":"re-skin","confidence":0.55,"note":"same lipstick makeup layout and blob shot; Doraemon cast swapped for Motu Patlu cast; later frames less clear"},
+{"a":"IhRx16NNN84","b":"DlA8Vmdpn7c","label":"same-template","confidence":0.6,"note":"faces vs clothes episodes, different backgrounds and shots"},
+{"a":"IhRx16NNN84","b":"E3eBtkuQvL0","label":"same-template","confidence":0.6,"note":"same background and layout; faces vs spinners objects, different content"},
+{"a":"eZz1-X5Ut1w","b":"T405YUWGDCE","label":"same-template","confidence":0.6,"note":"superhero dress episodes, different backgrounds and shots"},
+{"a":"IhRx16NNN84","b":"59YXMg7dZzY","label":"same-template","confidence":0.6,"note":"faces vs heads episodes, different backgrounds and shots"},
+{"a":"kMN9ShLWUs4","b":"bl0fIYzPRnY","label":"same-template","confidence":0.55,"note":"same lipstick template; different background and cast, shots only loosely similar"},
+{"a":"rO8E7eWKTWc","b":"bl0fIYzPRnY","label":"re-skin","confidence":0.5,"note":"same lipstick makeup episode, similar row and center shots; new sunburst background, Dr. Jhatka cast"}
+]

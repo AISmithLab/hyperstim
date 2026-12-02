@@ -1,0 +1,9 @@
+[
+ {"a": "ywY3wQgoJXc", "b": "37glOPSvjzA", "label": "re-upload", "confidence": 0.9, "note": "frames identical at all points; only title and thumbnail changed"},
+ {"a": "IMtcx_86J04", "b": "a8bBg7xvp68", "label": "re-upload", "confidence": 0.9, "note": "same thumbnail and frames; only title changed"},
+ {"a": "3OUnu_mzHA0", "b": "qyEwwSF2jiI", "label": "re-skin", "confidence": 0.7, "note": "same shots and poses; child now has dark hair and eyebrows, tooth unchanged"},
+ {"a": "Wjdn9YCGT40", "b": "_kMLDchgnE8", "label": "re-upload", "confidence": 0.6, "note": "same robot bunny shots and thumbnail; no visible change despite new title"},
+ {"a": "rFSsjYI76S0", "b": "sVtny6Yoy0Q", "label": "same-song", "confidence": 0.5, "note": "same song and thumbnail; one elephant shot shared, other shots differ"},
+ {"a": "kHM1ykOuf8k", "b": "8tmaO9iCuJU", "label": "same-song", "confidence": 0.5, "note": "bus song verses with same girl and bus; similar start, later shots differ"},
+ {"a": "KUvXC2X30Ms", "b": "3TJu0FDaLtQ", "label": "same-template", "confidence": 0.9, "note": "same presenter, set and layout; different animal topic"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_iGyDS-_QuQ",
+  "b": "PE0TlesGfNM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same shots of De Los Santos clip; same length, no visible change"
+ },
+ {
+  "a": "BqekImnsMJU",
+  "b": "MncbNt6cNx0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Part 1 vs Part 2 of the same freestyle event footage, different content"
+ },
+ {
+  "a": "sJS1qBegw1c",
+  "b": "Aau46QHIzEI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "mgnOiOBgc2U",
+  "b": "AO77cQR4cYs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical split-screen freestyle frames, new title"
+ },
+ {
+  "a": "G6zPfTNR5K0",
+  "b": "9UktVtujtdI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length and characters; 1/4 and 3/4 shots shared, 1/2 shot differs; maybe reordered"
+ },
+ {
+  "a": "GU9c5zuzbrg",
+  "b": "OoPZY6dGmWg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Skarra shots early; 3/4 shows a different scene (tied old man), no logo"
+ },
+ {
+  "a": "dZrre9rjRI4",
+  "b": "DAjkp8Di_g0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical rap battle frames, new title"
+ },
+ {
+  "a": "tDS1BH8Pjbc",
+  "b": "hBP4-35KRr8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "_iGyDS-_QuQ",
+  "b": "Ye2Sg_TEhVs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same shots of De Los Santos clip; same length, no visible change"
+ },
+ {
+  "a": "PE0TlesGfNM",
+  "b": "Ye2Sg_TEhVs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same shots of De Los Santos clip; same length, no visible change"
+ }
+]

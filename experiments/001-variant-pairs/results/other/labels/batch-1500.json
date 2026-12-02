@@ -1,0 +1,72 @@
+[
+ {
+  "a": "f8T6SRtDrKQ",
+  "b": "-g47XSpUHD4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same trailer, all frames identical; title date changed"
+ },
+ {
+  "a": "fEbMg8k_AKY",
+  "b": "zVgFdmPYMFs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "emoji hunt format with different episode clips"
+ },
+ {
+  "a": "08nIotuLpg4",
+  "b": "fEbMg8k_AKY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "emoji hunt format with different episode clips"
+ },
+ {
+  "a": "DK8Z2ptNF3k",
+  "b": "0HA24-iXDBc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "trailers for different seasons, different shots"
+ },
+ {
+  "a": "M5nt-UW7OkI",
+  "b": "zwbXNPnj4hY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "trailers for different chapters, different shots"
+ },
+ {
+  "a": "xrzWv-_RSkI",
+  "b": "DK8Z2ptNF3k",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "two different trailers for the show, no shared frames seen"
+ },
+ {
+  "a": "LPp5fWP7J5Q",
+  "b": "zNkBovFzAhA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Lost and Found format, different episode footage"
+ },
+ {
+  "a": "bT6phbyO6J4",
+  "b": "DK8Z2ptNF3k",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "short and long Season 2 trailer; same thumbnail, frames differ, short may be a cut of the long"
+ },
+ {
+  "a": "37vyy8xvrc8",
+  "b": "5rF2v6siGIA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different episode clips of the series"
+ },
+ {
+  "a": "UrvyCEAQ7Xw",
+  "b": "MzgqoqatwY8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different Mr Tod episode clips"
+ }
+]

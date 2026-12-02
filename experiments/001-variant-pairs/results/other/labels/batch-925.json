@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zZ1W3ZaL-nE",
+  "b": "AWO2-zqCoDw",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "horse scene shared; B longer with added bird and duck animals"
+ },
+ {
+  "a": "zrCu2noZgCY",
+  "b": "amTkoR-ApBE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song and girl, scenes partly similar, B longer with different shots"
+ },
+ {
+  "a": "zxID5CZLez4",
+  "b": "jyid5J223Gk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, only title changed"
+ },
+ {
+  "a": "UyaDKJzCkzY",
+  "b": "OIACk1qpUfg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, only title changed"
+ },
+ {
+  "a": "7B2HtBnJ9d0",
+  "b": "1T55xGX8KeM",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same Santa finger family shots; 1/4 background differs (green vs ornaments), unclear"
+ },
+ {
+  "a": "uQIE7it-AZs",
+  "b": "hjMzdfojIX4",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "ABC song, completely different animation"
+ },
+ {
+  "a": "GW25Ap9h0i4",
+  "b": "tgqPT86H87o",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same lollipop color cups, different colors shown at each frame; maybe reordered"
+ },
+ {
+  "a": "MwwbXMbKgu8",
+  "b": "OEIBQylgtic",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Jingle Bells, different animation (bunny/sheep vs Santa/kids)"
+ },
+ {
+  "a": "ySgDV1NUBYQ",
+  "b": "d4GjotoG4qs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, only thumbnail changed"
+ },
+ {
+  "a": "9FGui2pslIQ",
+  "b": "ZLPImVWbfkc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus, hip hop version with different animation"
+ }
+]

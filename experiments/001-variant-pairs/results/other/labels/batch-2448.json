@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Hl1I2eX8jNU",
+  "b": "gz8LL1DVL00",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "GiRDK30ht1w",
+  "b": "BEvlcdFfxPg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "AUBCO1ma_uY",
+  "b": "GiRDK30ht1w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "AUBCO1ma_uY",
+  "b": "cDQo_Jctp-8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same opening and house shots, reordered; B ends with new card"
+ },
+ {
+  "a": "P4QB0TTSbAs",
+  "b": "p1AZrSh8tPM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "BEvlcdFfxPg",
+  "b": "h7uJkDOsgd0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "gz8LL1DVL00",
+  "b": "4DBBELZIBJ8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "one shared color-cups shot, rest differs"
+ },
+ {
+  "a": "gz8LL1DVL00",
+  "b": "Ar16dT5Rw24",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "duOZJIn1JbE",
+  "b": "Ar16dT5Rw24",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "Hl1I2eX8jNU",
+  "b": "Ar16dT5Rw24",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ }
+]

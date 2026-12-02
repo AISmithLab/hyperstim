@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FXVhK6Tso5k",
+  "b": "fkiS7QPMF5k",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same animation, only title differs"
+ },
+ {
+  "a": "c_peBomuycc",
+  "b": "FXVhK6Tso5k",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same animation; TONGUE text label missing in one"
+ },
+ {
+  "a": "vqbCo_5odjE",
+  "b": "k7FxH2N5GU0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same game animation, nothing changed"
+ },
+ {
+  "a": "KNN0-aXSCFE",
+  "b": "H8vlakjiej8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same animation, only title differs"
+ },
+ {
+  "a": "FoiewcFNfOw",
+  "b": "29iOEe81OFE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same intro shot, other shots swapped; mute sign added, shorter"
+ },
+ {
+  "a": "gIzix5V-Bsc",
+  "b": "tUiBUWi0Dns",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout and staging, one grayscale vs colored with different look"
+ },
+ {
+  "a": "Euv0Wp72Fw4",
+  "b": "haJB1ZCyVkk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage mostly, some shots differ"
+ },
+ {
+  "a": "4FQE4lHQfkY",
+  "b": "6ExABs1p1A0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots in first half, later shots differ"
+ },
+ {
+  "a": "dvLmmy8Qg2s",
+  "b": "9d-lGktT6h0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same opening, some shots swapped"
+ },
+ {
+  "a": "OzvCZdnrfhw",
+  "b": "G-srkq4IWrI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same animation, same title"
+ }
+]

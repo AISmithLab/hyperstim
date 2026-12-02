@@ -1,0 +1,177 @@
+[
+ {
+  "a": "Udr_rYapEOQ",
+  "b": "37hAWHMx5Ng",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "HeG920vC8hM",
+  "b": "x6PhYTfvPtk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same color/monkeys song, different scenes and setting"
+ },
+ {
+  "a": "FEb4E4HBiZI",
+  "b": "M1AZ-M7DWds",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "OaphYUyDg7c",
+  "b": "Udr_rYapEOQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "FEb4E4HBiZI",
+  "b": "2HDtFCqHWwU",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "wUbhAL-PXpY",
+  "b": "K9CcUpJBN-Q",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same toothbrush song, different scenes and setting"
+ },
+ {
+  "a": "u9792P1nRVM",
+  "b": "IQZD0vmAdOY",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same monster-in-the-dark song, different shots"
+ },
+ {
+  "a": "Qc20PpcWJ2M",
+  "b": "x6PhYTfvPtk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same color/monkeys song, different scenes"
+ },
+ {
+  "a": "Bs0pun_EO4w",
+  "b": "gg6xAzmfwu8",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same lollipop finger family song, different animation"
+ },
+ {
+  "a": "M1AZ-M7DWds",
+  "b": "1shgnANWYQk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "7uKB0IPNQJk",
+  "b": "Udr_rYapEOQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "Udr_rYapEOQ",
+  "b": "6pbmjEN8L_Q",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "M1AZ-M7DWds",
+  "b": "T2RYv6br3MQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "Qc20PpcWJ2M",
+  "b": "HeG920vC8hM",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same color/monkeys song, different scenes"
+ },
+ {
+  "a": "Udr_rYapEOQ",
+  "b": "T2RYv6br3MQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "M1AZ-M7DWds",
+  "b": "2HDtFCqHWwU",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "FEb4E4HBiZI",
+  "b": "Udr_rYapEOQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "FlYm-TU6yw8",
+  "b": "Udr_rYapEOQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "Udr_rYapEOQ",
+  "b": "FFCP-IxJsXA",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "M1AZ-M7DWds",
+  "b": "37hAWHMx5Ng",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "M1AZ-M7DWds",
+  "b": "kpx7LzlEObw",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "EIQHSfWNOF8",
+  "b": "x6PhYTfvPtk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same color/monkeys song, different scenes"
+ },
+ {
+  "a": "M1AZ-M7DWds",
+  "b": "Udr_rYapEOQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "OaphYUyDg7c",
+  "b": "M1AZ-M7DWds",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same surprise-egg song, different animation: different sets, eggs and shots"
+ },
+ {
+  "a": "GhvNe1VTM98",
+  "b": "x6PhYTfvPtk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same color/monkeys song, different scenes"
+ }
+]

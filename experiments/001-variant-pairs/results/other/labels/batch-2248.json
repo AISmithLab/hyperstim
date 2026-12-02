@@ -1,0 +1,72 @@
+[
+ {
+  "a": "JwKW3_MP7z0",
+  "b": "sdHXSqjSQEA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "2C3WQJNyKqs",
+  "b": "EFW8mvZq7cQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same character and look, some shots swapped (pig shot)"
+ },
+ {
+  "a": "159r3UeBmfI",
+  "b": "WoObgPw02KI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters, different content (cake vs donut)"
+ },
+ {
+  "a": "NbQ10opnYck",
+  "b": "WRXC18cLT60",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same mermaid theme, mostly different shots"
+ },
+ {
+  "a": "IWAevlEiBSQ",
+  "b": "PkW5WU6jt5M",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same fork-drawing shots, a few shots swapped"
+ },
+ {
+  "a": "HF9t0QaudG4",
+  "b": "04qyEgWaDTs",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "0qdIOddz4TU",
+  "b": "8eWU5VWprrU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots, some replaced (car shot, dark shot)"
+ },
+ {
+  "a": "2_W4zYHmflQ",
+  "b": "Wu2NHx4uibM",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same layout and timing, characters redrawn as blue monster"
+ },
+ {
+  "a": "sr02S8OjXSw",
+  "b": "3DRHYGO-nKU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, only caption text differs slightly"
+ },
+ {
+  "a": "djN4ezbfaJs",
+  "b": "Wu2NHx4uibM",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same layout and timing, characters redrawn as blue monster"
+ }
+]

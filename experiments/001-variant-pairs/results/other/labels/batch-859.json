@@ -1,0 +1,72 @@
+[
+ {
+  "a": "lpsAEgv3_V8",
+  "b": "MvDNrnnGJRU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same bike and ball-game shots; at 3/4 A shows end card, B more ball game; maybe reordered"
+ },
+ {
+  "a": "lUgcWJ1lk7I",
+  "b": "Za6KdquGFwM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same sheep shots at 1/4 and 3/4; shot at 1/2 differs (glasses girl vs bonnet girl); new thumbnail"
+ },
+ {
+  "a": "R8mo250jPGI",
+  "b": "7UBuyLn7mkw",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same toy, layout and finger taps; objects changed (hearts/stars vs pink balls/yellow squares); may be template"
+ },
+ {
+  "a": "OTiSwsePHw0",
+  "b": "9FGui2pslIQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same bus character and song; backgrounds and interior shots look redrawn; unclear how much shared"
+ },
+ {
+  "a": "Qh6T1UePJW0",
+  "b": "yaoAZhqV-dw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames throughout, only thumbnail differs"
+ },
+ {
+  "a": "W7-fr2efGbM",
+  "b": "66PiMhRXLvI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames at all positions, same end card"
+ },
+ {
+  "a": "BP--0Z-tmNk",
+  "b": "7DC9hg60DlI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same candy finger animation; at 1/4 a gummy bear swapped for chocolate candy; different end card"
+ },
+ {
+  "a": "yAHBMxUJyuQ",
+  "b": "wm8YNZl04dk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same ball game, same look; timing differs and B ends on an end card overlay"
+ },
+ {
+  "a": "zPioYNIt_0c",
+  "b": "nN7A4Ib6kGM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same fruit-shelf shots at 1/4; B adds turtle and cow shop scene and plum where A has watermelon"
+ },
+ {
+  "a": "uG9dpgO3Nc0",
+  "b": "HcGLDyGqTqc",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song, different animation (simple 2D vs cowboy-themed)"
+ }
+]

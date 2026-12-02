@@ -1,0 +1,10 @@
+[
+{"a":"qEr-dZgTkNE","b":"dL24NJbqdM4","label":"shared-segments","confidence":0.6,"note":"B is a 161 s box compilation that shows A's pink gold box shot among other boxes"},
+{"a":"pivZHEVaSxE","b":"AmdlGh_lhPw","label":"same-template","confidence":0.65,"note":"mystery box series: red bow striped box vs patterned box with green bow"},
+{"a":"8s13XXjTShc","b":"BrhuMBzLvkQ","label":"same-template","confidence":0.6,"note":"monster truck shorts: indoor toy slide vs outdoor ramp counting, different footage"},
+{"a":"dL24NJbqdM4","b":"ipjvE1Tj5gI","label":"shared-segments","confidence":0.5,"note":"A is a 161 s box compilation; B's red bow box not seen in A's frames but may be included"},
+{"a":"5vs-QnwNceE","b":"lJm3Rqv7L_c","label":"shared-segments","confidence":0.5,"note":"same trampoline basketball session; A has close-ups, B wide shots, one wide shot looks shared"},
+{"a":"X1389wk48hU","b":"iIhQ06LI0wM","label":"same-template","confidence":0.55,"note":"balloon pop sink or float on same set; squishy ball and fruit vs toy car, different shots"},
+{"a":"ik8SZLBDSJk","b":"5un1Mxp_4go","label":"same-template","confidence":0.65,"note":"yellow slide shorts: outdoor slide vs indoor playground slide, different footage"},
+{"a":"AfVt57_oNP8","b":"OamSDo5eGY4","label":"same-template","confidence":0.65,"note":"slide shorts: outdoor yellow slide vs indoor yellow and red slide, different footage"}
+]

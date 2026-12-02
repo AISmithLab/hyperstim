@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cnT6mCrXiU4",
+  "b": "reLjYn-FwA4",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different characters and animation"
+ },
+ {
+  "a": "4TxWZS6cDQY",
+  "b": "sD-_XN--rgc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "MjiTsqGvajg",
+  "b": "KzcnUrxK58s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "FP3z_iXnyfc",
+  "b": "yxYG1lTH3gQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "1RgI5Inu3wU",
+  "b": "GAteDXQO5So",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "4usrlRLU3e4",
+  "b": "1Q1FdIm9NDg",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different characters and content"
+ },
+ {
+  "a": "MfGF7pniLKs",
+  "b": "oohK2TB72UM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same red car shots, different cuts and length"
+ },
+ {
+  "a": "IqfLnOMpVNM",
+  "b": "KSgWE5mmNzo",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different content"
+ },
+ {
+  "a": "qLkPmiMD5Rw",
+  "b": "1RgI5Inu3wU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "bSCZ-D1NwaQ",
+  "b": "5MsF6ZPlv8k",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B short may be cut from long train song; same platform family scene"
+ }
+]

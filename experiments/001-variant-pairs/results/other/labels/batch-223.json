@@ -1,0 +1,14 @@
+[
+{"a":"bx2NaBfjmQg","b":"vrOyzKQKouE","label":"re-edit","confidence":0.5,"note":"mashup of borrowed clips; same doctor/phone split shots appear in both, reordered; some shots differ"},
+{"a":"vrOyzKQKouE","b":"IMrFVEwzQCA","label":"shared-segments","confidence":0.5,"note":"same thumbnail style; mostly different clips, red-shirt woman on phone shared"},
+{"a":"8VFzzJVXys0","b":"UntloNqbXFM","label":"re-edit","confidence":0.5,"note":"same borrowed clips (red woman, doctor split, overalls woman) in different order"},
+{"a":"gTvAYhTJahw","b":"PZzORjLO4Sk","label":"shared-segments","confidence":0.5,"note":"kid-in-monkey-hat clip shared; later shots differ (pink 3D monkeys vs Pinkfong, realistic monkeys)"},
+{"a":"3L0yd7G8oSw","b":"RFYG_M7IwNY","label":"same-song","confidence":0.5,"note":"same song, recolored thumbnail; frames show different animations"},
+{"a":"2Zg_FqATqEA","b":"ZlnlvYkzUOw","label":"same-song","confidence":0.45,"note":"same song mashup; frames show mostly different borrowed clips"},
+{"a":"6a4VHs2eFWQ","b":"75yb3jjQ9zA","label":"shared-segments","confidence":0.5,"note":"kid-in-monkey-hat clip in both; B adds 3D bed animation; recolored thumbnail"},
+{"a":"MRpD6QCmWwU","b":"XizD_urWheE","label":"shared-segments","confidence":0.5,"note":"doctor/phone split shot shared; other shots differ"},
+{"a":"UL2nP0x3MeU","b":"N8e_cbzmclc","label":"re-edit","confidence":0.5,"note":"same clips (red woman, doctor split) reordered; B adds monkey-costume dance shot"},
+{"a":"6vCfHNS8URg","b":"GFHT7d71AIs","label":"re-edit","confidence":0.55,"note":"same live-action doctor clip with lyrics, shots reordered; thumbnail recolored orange to purple"},
+{"a":"bx2NaBfjmQg","b":"IMrFVEwzQCA","label":"shared-segments","confidence":0.45,"note":"mostly different clips; few shared borrowed shots"},
+{"a":"XizD_urWheE","b":"ldqMZzMbnFo","label":"shared-segments","confidence":0.5,"note":"doctor/phone split and kid clip shared; other shots differ"}
+]

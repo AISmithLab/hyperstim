@@ -1,0 +1,72 @@
+[
+ {
+  "a": "OjAN9dJGQms",
+  "b": "CTE_t_hxMbU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames; only thumbnail differs"
+ },
+ {
+  "a": "3eacZ8KSB_s",
+  "b": "z98eiH0DPT8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "long video contains the short song"
+ },
+ {
+  "a": "z98eiH0DPT8",
+  "b": "ss2VqHWhdKY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song; shots at same positions differ, maybe reordered"
+ },
+ {
+  "a": "xDuAmBPocvA",
+  "b": "HN6jYL1nVRs",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames; only thumbnail differs"
+ },
+ {
+  "a": "kDUQtXOwW0I",
+  "b": "QTvAekkZiBo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes, same style"
+ },
+ {
+  "a": "Vyn6l-jOTow",
+  "b": "3eacZ8KSB_s",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "long video contains the short song"
+ },
+ {
+  "a": "Vyn6l-jOTow",
+  "b": "ss2VqHWhdKY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song; shots at same positions differ, maybe reordered"
+ },
+ {
+  "a": "TT6svD52D_c",
+  "b": "SEuqH_eMx_8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes, same style"
+ },
+ {
+  "a": "A_4IuJ7-2RI",
+  "b": "bTERdGZEQEA",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same long topic, some frames shared, others differ"
+ },
+ {
+  "a": "VlJ2hh4rmpk",
+  "b": "A_4IuJ7-2RI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same topic, mostly different shots"
+ }
+]

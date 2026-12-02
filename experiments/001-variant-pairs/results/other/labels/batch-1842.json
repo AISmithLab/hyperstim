@@ -1,0 +1,16 @@
+[
+ {
+  "a": "xiBw2k1yt5Q",
+  "b": "M2ix9asmszk",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same O-T phonics template, knitted vs kitchen look; different words (rabbit, parrot) and letters offset in time, so likely new animation"
+ },
+ {
+  "a": "xiBw2k1yt5Q",
+  "b": "t4H5dWfjAOQ",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same letters, words (queen, orange) and card layout at same times; knitted 3D look redrawn as flat 2D; mostly still cards"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "L8CIIbvTfSM",
+  "b": "rn87UEcoamQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Go Buster episodes: same bus character and style, different story and scenes"
+ },
+ {
+  "a": "9LhLE49LEbQ",
+  "b": "wzUWzj0N450",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Go Buster episodes: same bus character and style, different story and scenes"
+ },
+ {
+  "a": "IWuitqJTTMg",
+  "b": "ruNyPq7ZsvY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Go Buster episodes: same bus character and style, different story and scenes"
+ },
+ {
+  "a": "L8CIIbvTfSM",
+  "b": "0KSXh9HXBEo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Go Buster episodes: same bus character and style, different story and scenes"
+ },
+ {
+  "a": "9LhLE49LEbQ",
+  "b": "gCeWE1OUc6U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Go Buster episodes: same bus character and style, different story and scenes"
+ },
+ {
+  "a": "0KSXh9HXBEo",
+  "b": "ruNyPq7ZsvY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Go Buster episodes: same bus character and style, different story and scenes"
+ },
+ {
+  "a": "qI3Y7HExfE4",
+  "b": "_YeoUa406Fo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "counting song, 5 buses vs 5 ice cream trucks; different shots"
+ },
+ {
+  "a": "pcQPIhEvMGE",
+  "b": "k-BNzvpCTvc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ },
+ {
+  "a": "f4daqvel3ew",
+  "b": "enPs9hQ7B6A",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same length; only the thumbnail changed"
+ },
+ {
+  "a": "JcAWafa3mBM",
+  "b": "tFMh7V6tnD4",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same tune, rainbow school bus vs Gecko's trucks; different shots"
+ }
+]

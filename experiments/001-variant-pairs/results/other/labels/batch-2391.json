@@ -1,0 +1,37 @@
+[
+ {
+  "a": "wFL1tLY_xF8",
+  "b": "xi_khEKB7Us",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "wT6i2hWIgY8",
+  "b": "SYSucYBM9Ng",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "u7VlqjiGDLo",
+  "b": "mZM4WvUCOps",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "xi_khEKB7Us",
+  "b": "QtHwBBKcrI0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "7i8nvaBJrkk",
+  "b": "sKkHlIpDXFU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ }
+]

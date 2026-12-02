@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sVrF9iEa2Jc",
+  "b": "quzlZOUA_pE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "zqkhW5v7rBs",
+  "b": "ZSDNGqOhf0w",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "guess-the-egg game, different eggs and animation"
+ },
+ {
+  "a": "IZz6dZvT3Pg",
+  "b": "AHU84SIg650",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same backyard and orange-burst shots; grandma-tub shot swapped for boy in shower"
+ },
+ {
+  "a": "ZSDNGqOhf0w",
+  "b": "iNdoAru67ks",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "guess-the-egg game, different eggs and animation"
+ },
+ {
+  "a": "306w6OaK16c",
+  "b": "quzlZOUA_pE",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B compiles shots from several shorts incl. A's camera mouse and mouse-hole shots"
+ },
+ {
+  "a": "WB9QFYcB-m8",
+  "b": "o7ImgPMxyvg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "different short cuts from one long video; share one shot"
+ },
+ {
+  "a": "T8THAryspuw",
+  "b": "o7ImgPMxyvg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "different short cuts from one long video; share one shot"
+ },
+ {
+  "a": "wYRiTcKf23A",
+  "b": "quzlZOUA_pE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "0SfSDljrBIA",
+  "b": "ZSDNGqOhf0w",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "guess-the-egg game, different eggs and animation"
+ },
+ {
+  "a": "IZz6dZvT3Pg",
+  "b": "umFyZK8QjLw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same backyard and orange-burst shots; grandma-tub shot swapped for mom reading in tub"
+ }
+]

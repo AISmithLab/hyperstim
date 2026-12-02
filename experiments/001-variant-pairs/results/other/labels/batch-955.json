@@ -1,0 +1,72 @@
+[
+ {
+  "a": "I1oiQWEeOJY",
+  "b": "0G3mus50V-4",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail and song; sampled frames show different shots (kitchen, table vs chef hat, door, cake)"
+ },
+ {
+  "a": "ytULINN7VIY",
+  "b": "2AI9M6PXNNk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail; balloon shots shared, other shots differ (crib vs washing); possibly reshuffled cut"
+ },
+ {
+  "a": "twz9FsCK45Q",
+  "b": "2AI9M6PXNNk",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "one balloon shot shared, other frames differ; may be a different cut of the same material"
+ },
+ {
+  "a": "FfX6M_Ql3TA",
+  "b": "nxe_ZhmuZGY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail, other sampled frames all different shots"
+ },
+ {
+  "a": "CmpiDjuWiv8",
+  "b": "BkmpcRcBV5k",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "one shot (cat face girl) shared, other frames different shots; cut differently or different animation"
+ },
+ {
+  "a": "Ld9DUOoltCo",
+  "b": "HsQe9rQmsyQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail and set, but sampled shots differ"
+ },
+ {
+  "a": "dMBXQlMUhnA",
+  "b": "c57rgJd-MWQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; B mostly fruit-character animation, different shots"
+ },
+ {
+  "a": "LtVt2GAYAx4",
+  "b": "e3cmkqLejo8",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same set; apple shot shared but different lines and shots elsewhere; possibly reshuffled"
+ },
+ {
+  "a": "nXJDDP2ypbQ",
+  "b": "0G3mus50V-4",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail and song; sampled frames all differ"
+ },
+ {
+  "a": "zZZrM52lKWE",
+  "b": "-B6rnG76mUY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "identical 1/4 shot, then different shots at 1/2 and 3/4; possibly re-cut"
+ }
+]

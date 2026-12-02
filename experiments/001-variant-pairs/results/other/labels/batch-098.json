@@ -1,0 +1,16 @@
+[
+{"a":"9Px-O8-8fkM","b":"wIUqSqMC3wA","label":"re-edit","confidence":0.55,"note":"same episode title, 3/4 frame identical, 1/4 and 1/2 show other shots; likely reordered or recut upload"},
+{"a":"NG2_5qIgDOo","b":"A6qmvEky60c","label":"re-upload","confidence":0.8,"note":"same title, all frames match, one second length difference"},
+{"a":"Kkrj9aRvCUU","b":"AjxQoqL88_8","label":"re-upload","confidence":0.85,"note":"same title, all frames identical, only thumbnail differs"},
+{"a":"DqtB3YIEktU","b":"ei9yGqSQN74","label":"re-edit","confidence":0.55,"note":"same episode; 1/2 and 3/4 match, 1/4 shows title card vs slide scene"},
+{"a":"FRKNU785Nyk","b":"xOuWxP_TJr8","label":"re-edit","confidence":0.4,"note":"same title and length but no frames match; possibly segments reordered"},
+{"a":"FRKNU785Nyk","b":"hNoozpBfPbw","label":"re-edit","confidence":0.4,"note":"same title and length but no frames match; possibly segments reordered"},
+{"a":"GMw-gZKItLQ","b":"wIUqSqMC3wA","label":"re-edit","confidence":0.55,"note":"same episode; 1/4 and 3/4 match, 1/2 differs; likely recut"},
+{"a":"YxNuZczks_Y","b":"IcJfVrB5cz4","label":"re-edit","confidence":0.5,"note":"same title; only 1/2 blue monsters shot matches, other frames differ, B ends on logo"},
+{"a":"NG2_5qIgDOo","b":"JbEW7ZZncx0","label":"re-edit","confidence":0.55,"note":"same episode; 1/4 and 1/2 match, 3/4 differs; likely recut"},
+{"a":"k52_h8mmIWA","b":"JblyPzLzKx8","label":"re-edit","confidence":0.5,"note":"same episode; 1/2 matches, TV shot appears at different points; reordered segments"},
+{"a":"wIUqSqMC3wA","b":"KaIw_dud2Gc","label":"re-upload","confidence":0.8,"note":"same title, all frames match, new thumbnail"},
+{"a":"wIUqSqMC3wA","b":"rHQHLqNFhh8","label":"re-upload","confidence":0.8,"note":"same title, all frames match, new thumbnail"},
+{"a":"wIUqSqMC3wA","b":"z9BZHv8uMfE","label":"re-edit","confidence":0.55,"note":"1/2 and 3/4 match, 1/4 differs; slight recut of same episode"},
+{"a":"U8vMJ-wmukw","b":"Kkrj9aRvCUU","label":"same-template","confidence":0.7,"note":"different episodes of same series, shared characters and sets, TV segment with different math content"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WSmgQAo7A6U",
+  "b": "MrZcR13OYM8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Reading comprehension series with the same red panda host; different lessons and books"
+ },
+ {
+  "a": "UF7uL54p7gU",
+  "b": "0x6O57J98e8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Place value series with same bird host and title card template; addition vs comparing numbers"
+ },
+ {
+  "a": "MrZcR13OYM8",
+  "b": "l8Ic9o3uWXE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Reading comprehension series; different hosts and books, same template"
+ },
+ {
+  "a": "DTzTxaEz8NY",
+  "b": "0x6O57J98e8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Place value series with same template; subtraction vs comparing numbers"
+ },
+ {
+  "a": "UF7uL54p7gU",
+  "b": "DTzTxaEz8NY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same place value template and layout; different numbers, addition vs subtraction"
+ },
+ {
+  "a": "kkncqGSsm5U",
+  "b": "LHF9S-NvZF0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Vowel teams series, same host and title card; different words (ai/ay vs ue/ui)"
+ },
+ {
+  "a": "uVfVPRFhYD4",
+  "b": "MrZcR13OYM8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Reading comprehension series with same red panda host; different lessons"
+ },
+ {
+  "a": "IFHq35MIGFg",
+  "b": "xY9SDcv2aV0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Letters series with elephant host; letter M vs letter U, different scenes"
+ },
+ {
+  "a": "SexuBC1Xrnc",
+  "b": "IFHq35MIGFg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Letters series with elephant host; letter I vs letter M, different scenes"
+ },
+ {
+  "a": "SexuBC1Xrnc",
+  "b": "xY9SDcv2aV0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Letters series with elephant host; letter I vs letter U, different scenes"
+ }
+]

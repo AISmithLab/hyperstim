@@ -1,0 +1,72 @@
+[
+ {
+  "a": "g5r8K7mavAw",
+  "b": "6t3S4ITB4YQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episodes of one series: same characters and look, different story and shots"
+ },
+ {
+  "a": "Le-_QIYIlPc",
+  "b": "lLmBXO_Mnm4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episodes of one series: same characters and look, different story and shots"
+ },
+ {
+  "a": "-aTIo7Fc-Gw",
+  "b": "4eSeGj6PFSs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episodes of one series: same characters and look, different story and shots"
+ },
+ {
+  "a": "rqNZ60cwdkM",
+  "b": "4eSeGj6PFSs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episodes of one series: same characters and look, different story and shots"
+ },
+ {
+  "a": "-TbDpZPUgTc",
+  "b": "rqNZ60cwdkM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episodes of one series: same characters and look, different story and shots"
+ },
+ {
+  "a": "xLqlaO0_ocE",
+  "b": "Le-_QIYIlPc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episodes of one series: same characters and look, different story and shots"
+ },
+ {
+  "a": "3MXa37TvX98",
+  "b": "aUPLgfX86Cg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episodes of one series: same characters and look, different story and shots"
+ },
+ {
+  "a": "iDwJK2zQC74",
+  "b": "8wVNxg9K6Hc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episodes of one series: same characters and look, different story and shots"
+ },
+ {
+  "a": "HPP3jX5PdOs",
+  "b": "JFqy_X52B5Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episodes of one series: same characters and look, different story and shots"
+ },
+ {
+  "a": "6cnBGeE2OSQ",
+  "b": "tT0YtbxcCQc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episodes of one series: same characters and look, different story and shots"
+ }
+]

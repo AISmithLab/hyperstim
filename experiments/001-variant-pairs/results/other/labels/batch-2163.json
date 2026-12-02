@@ -1,0 +1,72 @@
+[
+ {
+  "a": "GtnHkeRxUBY",
+  "b": "07TM1Wd3Mac",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Guess the Letter shorts, same layout, different letter, animal and colors"
+ },
+ {
+  "a": "75mYFft2k7E",
+  "b": "ga2fAi-LvtM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same presenter footage and counting graphics, same length; frame at 1/2 differs (purple vs black sheep); new thumbnail and title"
+ },
+ {
+  "a": "jo_6aA9JRts",
+  "b": "hGIfFwSfEB4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Letter Hunt shorts, same caption layout, different puzzle and backdrop"
+ },
+ {
+  "a": "qpsHbyoZUvY",
+  "b": "kVkDKPkcr48",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same ABC phonics song and presenter shots, background redrawn (sky watercolor vs green room); letter timing may differ"
+ },
+ {
+  "a": "n7UGD4Fv09g",
+  "b": "Aqb34Yg43fU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Letter of the Day episodes, same presenter and set, different content"
+ },
+ {
+  "a": "KiV04qjMjVY",
+  "b": "n7UGD4Fv09g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Letter of the Day episodes, same presenter and set, different content"
+ },
+ {
+  "a": "gJlyqLRfMQw",
+  "b": "p6S8TDfskTw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Letter of the Day episodes, same presenter and set, different content"
+ },
+ {
+  "a": "X4feqfCX0ws",
+  "b": "nZLxSvkOwuE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Letter of the Day episodes, same presenter and set, different content"
+ },
+ {
+  "a": "KiV04qjMjVY",
+  "b": "jBESAW-6By8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Letter of the Day episodes, same presenter and set, different content"
+ },
+ {
+  "a": "xUs5p3xZa8U",
+  "b": "X4feqfCX0ws",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Letter of the Day episodes, same presenter and set, different content"
+ }
+]

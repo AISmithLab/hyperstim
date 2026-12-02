@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6hMrTFMXHmE",
+  "b": "e87xaEjYMtg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same PB&J song clip in vertical frame; logo moved, frames at same points show different moments; maybe different cut"
+ },
+ {
+  "a": "cAMbqRWqLXQ",
+  "b": "atTgTz6UKa4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Down By The Bay #2: same characters/set, new verses; some shots may be shared"
+ },
+ {
+  "a": "I_qUVEUZyTU",
+  "b": "EqEfTWx9n3c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treetop Family series, different songs"
+ },
+ {
+  "a": "kz_EQSfFx0g",
+  "b": "fPMjnlTEZwU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Noodle & Pals series, different songs"
+ },
+ {
+  "a": "jYAWf8Y91hA",
+  "b": "Asb8N0nz9OI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Colors song series, blue vs pink, shared characters and car set"
+ },
+ {
+  "a": "1pCFfkqmU2A",
+  "b": "oHcI2vtjybU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Phonics review series, different letters"
+ },
+ {
+  "a": "Fotkt0dPra0",
+  "b": "oHcI2vtjybU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Phonics review series, different letters"
+ },
+ {
+  "a": "TCOUVbjcARc",
+  "b": "cJhWiI02YEs",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same Santa puppet short, same length, frames identical"
+ },
+ {
+  "a": "lryk31wxqlQ",
+  "b": "I_qUVEUZyTU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treetop Family series, different songs"
+ },
+ {
+  "a": "cAMbqRWqLXQ",
+  "b": "VK8t4-yzGog",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Halloween version of Down By The Bay, mostly new animation"
+ }
+]

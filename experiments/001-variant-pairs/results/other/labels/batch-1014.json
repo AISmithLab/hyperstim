@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1YaTJOm3VNY",
+  "b": "mmEFr01dydc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode title and length but no frame matches; maybe different cut or ordering"
+ },
+ {
+  "a": "cwG4CvUuyR0",
+  "b": "1e94Bpflh7E",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same length; 1/4 and 3/4 identical, 1/2 nearby moment of same scene"
+ },
+ {
+  "a": "1e94Bpflh7E",
+  "b": "87zbxW5RoQ0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode title and length; frames all differ, same scenes at other moments"
+ },
+ {
+  "a": "HycV7fxB-QI",
+  "b": "1h5iuuBEN-Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode and length; frames identical"
+ },
+ {
+  "a": "3rF5J8xg0xQ",
+  "b": "9uLAhHUmbX4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length; 1/2 identical, 1/4 differs (live-action segment in A), 3/4 nearby"
+ },
+ {
+  "a": "4Q3clz1t7Mw",
+  "b": "Jb-tDetmi2k",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length; 1/2 identical, 1/4 and 3/4 differ"
+ },
+ {
+  "a": "CX7NlBZg4_M",
+  "b": "5-NrR8JH8fc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode title, length; frames all differ, scenes from the same episode"
+ },
+ {
+  "a": "6ieR71Ue5Io",
+  "b": "TbyP9b8pyVQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length; 1/4 identical, 1/2 and 3/4 differ"
+ },
+ {
+  "a": "7ch8KZkLc2M",
+  "b": "mbHpp5yqLBM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode and length; frames identical"
+ },
+ {
+  "a": "J328C0YTqVs",
+  "b": "BSJUlUTDhoY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length; 1/2 similar scene, 1/4 and 3/4 differ"
+ }
+]

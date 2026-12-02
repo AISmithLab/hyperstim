@@ -1,0 +1,72 @@
+[
+ {
+  "a": "o9Hg8EEwicE",
+  "b": "J9_yMg3Olpo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short version of the long bee tutorial; same finished drawing"
+ },
+ {
+  "a": "2JHhNu4zhUs",
+  "b": "kGSVbJWeUhg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "sAOmyt2DaZU",
+  "b": "rgG1Or-JhIQ",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "long cube tutorial vs short; same drawing and step 9 frames"
+ },
+ {
+  "a": "y73MRizcpMs",
+  "b": "1Bmm14baY08",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Grinch drawing filmed again with a different setup and steps"
+ },
+ {
+  "a": "lheS50I8eCI",
+  "b": "-qYs2T2TcHE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "uUovdeC1n9U",
+  "b": "Xm0QI4kbOYU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "28dwRWFvl_Q",
+  "b": "9BRqm_TAItA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "RjlCyvrDkuc",
+  "b": "NHbyssANKV0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "ZxAcskGJRQ4",
+  "b": "33JKjhzUdlo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "lMI4iZqkUYo",
+  "b": "9PHulcJ0Kck",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short cut of the long Richard Wawro tractor tutorial"
+ }
+]

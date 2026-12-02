@@ -1,0 +1,16 @@
+[
+ {
+  "a": "B-pprfkzZm0",
+  "b": "JD2zQNKUw00",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "kZCl6j2gV-A",
+  "b": "_v8cOIqewlc",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs"
+ }
+]

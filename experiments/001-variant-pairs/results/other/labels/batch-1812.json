@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kWhTYwESViE",
+  "b": "FiyovAxI01g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only the thumbnail and title changed"
+ },
+ {
+  "a": "DLGaYKcJXWI",
+  "b": "gsoUa0aIpew",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title/thumbnail changed"
+ },
+ {
+  "a": "aEjWWMmwXHQ",
+  "b": "MS56ZIpu4g0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title/thumbnail changed"
+ },
+ {
+  "a": "exLYuev-qRs",
+  "b": "zrVEXQevljY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title/thumbnail changed"
+ },
+ {
+  "a": "XZMeEyJcEEg",
+  "b": "9_KmWg1P7gM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title/thumbnail changed"
+ },
+ {
+  "a": "PGlLp2xkTXI",
+  "b": "MCTe2_eVGfc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title/thumbnail changed"
+ },
+ {
+  "a": "aPZqctlgURI",
+  "b": "P_Rn_MgZIoc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title/thumbnail changed"
+ },
+ {
+  "a": "VHIKjFlYFT0",
+  "b": "xIbDEZdQinM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title/thumbnail changed"
+ },
+ {
+  "a": "aPZqctlgURI",
+  "b": "xfK9byxhpfY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title/thumbnail changed"
+ },
+ {
+  "a": "rg7Mpu99Fkk",
+  "b": "XdnalFnKjcs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title/thumbnail changed"
+ }
+]

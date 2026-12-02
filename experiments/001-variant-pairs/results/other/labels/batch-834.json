@@ -1,0 +1,16 @@
+[
+ {
+  "a": "mQZKgsvYw9Q",
+  "b": "zT5NK65mVbo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same ad; Moana drawing ending swapped for end card, download button added"
+ },
+ {
+  "a": "oCbNDC-gzWs",
+  "b": "x_J8_kxzz7U",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same vertical ad, frames look identical including end card"
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {"a": "a-bLcd-vjUI", "b": "_ZyeS44o7H8", "label": "same-template", "confidence": 0.75, "note": "live presenter series on one template; different animal taught (hippo vs ostrich), different gestures"},
+ {"a": "iZ25ttv3emQ", "b": "w7sTSagvIE4", "label": "same-template", "confidence": 0.75, "note": "Halloween presenter template; different topic (spider vs candy) and gestures"},
+ {"a": "s9i5OO1m07s", "b": "EERa3bGKHD0", "label": "same-template", "confidence": 0.75, "note": "same savanna presenter template; different animal (leopard vs baboon)"},
+ {"a": "0wpOh8MiVa0", "b": "3TJu0FDaLtQ", "label": "same-template", "confidence": 0.75, "note": "same ocean presenter template; different animal (dolphin vs stingray)"},
+ {"a": "FwqMadtKIXc", "b": "joore_Yjkmw", "label": "same-template", "confidence": 0.75, "note": "same template and structure; different animal (rhino vs meerkat), new background"},
+ {"a": "HyC_pbrdSXU", "b": "nN7iPGPdSdA", "label": "same-template", "confidence": 0.75, "note": "ocean presenter template; different animal (stingray vs squid)"},
+ {"a": "ugFki4gCflk", "b": "UN6-yD1CCpM", "label": "same-template", "confidence": 0.75, "note": "savanna presenter template; different animal (cheetah vs crocodile) and gestures"},
+ {"a": "Ceonpp5ZjqE", "b": "ugFki4gCflk", "label": "same-template", "confidence": 0.7, "note": "presenter footage looks nearly the same but teaches a different animal (zebra vs cheetah)"},
+ {"a": "Ceonpp5ZjqE", "b": "UN6-yD1CCpM", "label": "same-template", "confidence": 0.75, "note": "savanna presenter template; different animal (zebra vs crocodile) and gestures"}
+]

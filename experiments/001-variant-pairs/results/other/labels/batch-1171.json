@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ISUZonh7CR4",
+  "b": "AJjcVLPZG44",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "ISUZonh7CR4",
+  "b": "evlkcMTmBhE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "KnIBhnAfztk",
+  "b": "W3kwlF3cdrk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "ISUZonh7CR4",
+  "b": "4LpaHNbH2zE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "ISUZonh7CR4",
+  "b": "cY4QER_i6XE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "T7W_EISIUs0",
+  "b": "KnIBhnAfztk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "R1SF6CCyz9c",
+  "b": "ORfXUA8WyxA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cinderella game parts 3 and 6; different levels, shared map screen"
+ },
+ {
+  "a": "ISUZonh7CR4",
+  "b": "oXj5Jg3lQDE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "KnIBhnAfztk",
+  "b": "8Q2brbRDGNo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "Qm-nrPwKvMk",
+  "b": "KnIBhnAfztk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ }
+]

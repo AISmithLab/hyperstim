@@ -1,0 +1,72 @@
+[
+ {
+  "a": "oAl7JkbHOjc",
+  "b": "qBcWg3J_62g",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Same La Bamba dance short; B is a 60 s cut of the 113 s video"
+ },
+ {
+  "a": "9WEJ8rRuRpQ",
+  "b": "g4j47QIEf6s",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same frog short, same length and shots"
+ },
+ {
+  "a": "NYp8M0vCV8M",
+  "b": "AcASGOjl1ws",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same cockroach short and length; different shots at 1/4 and 3/4, maybe recut"
+ },
+ {
+  "a": "IshYjljIBS8",
+  "b": "IGIWnixVD0g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same length, title slightly changed"
+ },
+ {
+  "a": "63uEFyvKePg",
+  "b": "bBOBmcCAAa4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length"
+ },
+ {
+  "a": "imui2k7e3Eg",
+  "b": "anhbye3aNzY",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same balloon letters short, same frames and length"
+ },
+ {
+  "a": "pzPkdAigP6c",
+  "b": "iKjpzG9ZGbY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same color train short; B adds a 'New nursery rhyme' promo card and some different shots"
+ },
+ {
+  "a": "bAoZyr3dAWM",
+  "b": "lnMKJHbjRHc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same dance party short, same length; frames differ in order (frog, Cleo, blonde girl)"
+ },
+ {
+  "a": "Sq1-oBbBgC4",
+  "b": "B7FoBvyKaiM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same red bus short, same length; some shots differ (Cuquin indoors vs bus on road)"
+ },
+ {
+  "a": "rgWxSIbcaSM",
+  "b": "anhbye3aNzY",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same balloon letters short, same frames and length"
+ }
+]

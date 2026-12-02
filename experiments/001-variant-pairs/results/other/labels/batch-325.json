@@ -1,0 +1,16 @@
+[
+ {
+  "a": "H_JQAGF0F8w",
+  "b": "XheIuxKT4cQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage and length; 1/2 and 3/4 identical, but the 1/4 frame shows a different shot (E Earth Mover vs A-D grid)"
+ },
+ {
+  "a": "l7XHX3FiZhE",
+  "b": "NGkwgZbyOac",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical, same title and length"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aTOlomgVSBg",
+  "b": "bNXZRPuG174",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "separate gameplay runs of the same game mission, different costumes; not the same footage"
+ },
+ {
+  "a": "DY4B2w22L24",
+  "b": "87YHWQhNdSc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "separate gameplay runs of El Macho's Lair level with different minion costumes"
+ },
+ {
+  "a": "GBAmNKguuRc",
+  "b": "ecNYSTZShfA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "separate gameplay runs, Halloween map, different costumes and moments"
+ },
+ {
+  "a": "S42iNTUwAuw",
+  "b": "bNXZRPuG174",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "separate gameplay runs of the Piggy Power mission, different costumes"
+ },
+ {
+  "a": "ss2q6doa5lY",
+  "b": "z2FXJLlAyKE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "separate gameplay runs vs El Macho, different costumes"
+ },
+ {
+  "a": "aTOlomgVSBg",
+  "b": "S42iNTUwAuw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "separate gameplay runs of the same mission, different footage"
+ },
+ {
+  "a": "ArvAJeTY9WU",
+  "b": "zJSEfI64_bQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "separate gameplay runs of Minion Rush, different levels and costumes"
+ },
+ {
+  "a": "fK0QrKwz9Qc",
+  "b": "gbeXP2GUG4M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "separate gameplay runs, Halloween candy event, different costumes"
+ },
+ {
+  "a": "XFIYY17Nnvw",
+  "b": "yrV99bJ4__4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "separate gameplay runs, different costumes and levels"
+ },
+ {
+  "a": "p5sDlbDAs9k",
+  "b": "ZThfJ_EtEzY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "separate gameplay runs at Minion Beach, different costumes"
+ }
+]

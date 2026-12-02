@@ -1,0 +1,30 @@
+[
+ {
+  "a": "3iWsGfJh_DY",
+  "b": "r663ODTCjf4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Arpo episodes"
+ },
+ {
+  "a": "w1yO2WMSlBA",
+  "b": "AyMR-Q-cjp0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different Arpo shorts, different scenes"
+ },
+ {
+  "a": "c5a9IcW27hQ",
+  "b": "WP2iCsObDgQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, new title"
+ },
+ {
+  "a": "5z75PhABCsE",
+  "b": "CySOmf6J-Do",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Arpo episodes"
+ }
+]

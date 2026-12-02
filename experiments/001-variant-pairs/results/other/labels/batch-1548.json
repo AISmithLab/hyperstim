@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gU6zQYfmL_c",
+  "b": "wGjHyjnOxUo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Series shorts with different characters and gags"
+ },
+ {
+  "a": "7sSuvlNY4gA",
+  "b": "UaDj3AfP5dM",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Same episode title, but no shared frames seen; possibly different clips or a different cut"
+ },
+ {
+  "a": "xakKJ4m6Bgc",
+  "b": "8ZRV7JxxlWg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes of the series, different scenes"
+ },
+ {
+  "a": "SZVMAifZKWA",
+  "b": "4AIclUwJrtY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different series shorts, different scenes"
+ },
+ {
+  "a": "EcV-1nvjlsc",
+  "b": "9E7yJn0TU7I",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same date, story and length; A is a vertical crop; 3/4 Gwen with clipboard matches, other frames unclear"
+ },
+ {
+  "a": "k_zJMxeePUY",
+  "b": "hIE9IvHM91E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes, shared title card only"
+ },
+ {
+  "a": "SzryiL7-Zcg",
+  "b": "4oCLUEZm2Oo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes, shared title card only"
+ },
+ {
+  "a": "e1fmIzEIE7Q",
+  "b": "2JeaWwagaG4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes of the series"
+ },
+ {
+  "a": "6HcX46j5oQQ",
+  "b": "yZNDEsVFU90",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different series shorts, different scenes"
+ },
+ {
+  "a": "WxYgxFB1d3Y",
+  "b": "3y3yzTfMj8g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different series shorts, different scenes"
+ }
+]

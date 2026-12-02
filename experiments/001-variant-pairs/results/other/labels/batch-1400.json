@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9e1gpSijpwA",
+  "b": "ePjrQxKHIWo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Tinga Tinga episode, same length; frames match or differ only by sampled moment; 1/2 identical"
+ },
+ {
+  "a": "LzR8k2AtZWY",
+  "b": "eyjMphKIAjU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, same length, frames identical; new thumbnail"
+ },
+ {
+  "a": "NRcj0iyV0Sw",
+  "b": "pmpjRGec2Jo",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode and length; sampled frames all differ, likely sampling only"
+ },
+ {
+  "a": "YF5vGw7UQ_s",
+  "b": "vckDGhWNOA8",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same Tinga Tinga episode, same length; frames match or differ only by sampled moment"
+ },
+ {
+  "a": "q3DdkXyB8gk",
+  "b": "eGz0644BaXM",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same Tinga Tinga episode, same length; frames match or differ only by sampled moment"
+ },
+ {
+  "a": "opaJRPWfmpo",
+  "b": "eGz0644BaXM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Tinga Tinga episode, same length; frames match or differ only by sampled moment"
+ },
+ {
+  "a": "kww92zc4jjs",
+  "b": "kWt3WQFijNs",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode and length; sampled frames all differ, likely sampling only"
+ },
+ {
+  "a": "opaJRPWfmpo",
+  "b": "sYk4hU93MPc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Tinga Tinga episode, same length; frames match or differ only by sampled moment"
+ },
+ {
+  "a": "opaJRPWfmpo",
+  "b": "q3DdkXyB8gk",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Tinga Tinga episode, same length; frames match or differ only by sampled moment"
+ },
+ {
+  "a": "q3DdkXyB8gk",
+  "b": "sYk4hU93MPc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, same length, frames identical; new thumbnail"
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {"a": "FbDi4r8yqmo", "b": "URUEpt8lMJg", "label": "shared-segments", "confidence": 0.6, "note": "mashups of borrowed clips; some clips shared (red-dress phone, doctor split) but different order and other clips"},
+ {"a": "ZlnlvYkzUOw", "b": "Lw7vYZIrVVs", "label": "shared-segments", "confidence": 0.55, "note": "same thumbnail art, mashups of borrowed clips; frames show mostly different clips"},
+ {"a": "LuYC8Sb_KIo", "b": "IfwAR7Sqfn0", "label": "shared-segments", "confidence": 0.6, "note": "both mashups share the storybook clip at 1/2; other frames show different clips"},
+ {"a": "s5wDNWGV7Gw", "b": "_lrKFqdUJks", "label": "shared-segments", "confidence": 0.55, "note": "mashups of borrowed clips; similar sources but different clips at each frame"},
+ {"a": "8pQvRMczcBw", "b": "v8ilDiVijuk", "label": "shared-segments", "confidence": 0.6, "note": "same thumbnail style; shared split-screen phone clip and costume kid, but cut differently with other clips"}
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "a": "iHq4dcuJ1Zk",
+  "b": "uC4w4gMfMK8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and captions; only thumbnail and title wording differ"
+ },
+ {
+  "a": "Qdzae60l9QQ",
+  "b": "FJL5jZ1Lp4Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet C vs E: same shorts template, different letter"
+ },
+ {
+  "a": "5-ko4McMtGw",
+  "b": "vnadh8gYqyg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same channel characters, different songs (frogs vs monkeys)"
+ },
+ {
+  "a": "tyMRqXBy89A",
+  "b": "2g7PWqsnZTs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger Family shorts for different members, same characters and yard"
+ },
+ {
+  "a": "lWeEsmN910A",
+  "b": "gQJTWzNbLq4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger Family shorts for different members, same characters and yard"
+ },
+ {
+  "a": "2g7PWqsnZTs",
+  "b": "gQJTWzNbLq4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger Family shorts for different members, same characters and yard"
+ },
+ {
+  "a": "lWeEsmN910A",
+  "b": "tyMRqXBy89A",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger Family shorts for different members, same characters and yard"
+ },
+ {
+  "a": "4JCuww37tGo",
+  "b": "yMOJMHUStsQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Pocoyo star/space animation, same length but 3/4 frame differs (Loula vs Pato); new thumbnail"
+ }
+]

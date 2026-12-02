@@ -1,0 +1,65 @@
+[
+ {
+  "a": "0On1DOyO7gA",
+  "b": "fnB1D8qE1gI",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Part 1 vs part 2 of same song; different bus and scenes, same characters"
+ },
+ {
+  "a": "t463SpYNGLY",
+  "b": "A47OoRzA0ZQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dino series episodes, different songs and scenes"
+ },
+ {
+  "a": "bL6R6ruI4MQ",
+  "b": "5hv09cIgw_0",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Same rhyme; outdoor babies/dino animation vs bedroom family animation"
+ },
+ {
+  "a": "CACSwHnaNuI",
+  "b": "t463SpYNGLY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dino series episodes, different songs and scenes"
+ },
+ {
+  "a": "2aMIBHcs318",
+  "b": "5JmU94f7rIc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "2018 vs 2026 4K version; same number lineup shot, car scene with different background; new outro"
+ },
+ {
+  "a": "2yqJayTkigo",
+  "b": "L3RYiRoO_MQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dino series episodes, different songs and scenes"
+ },
+ {
+  "a": "FF4C1udibkc",
+  "b": "ZyG2ElbkbLQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "2018 vs 2026 4K version; same room and shots, characters redrawn (clothing, faces), room colors changed"
+ },
+ {
+  "a": "xSDCH5HHSNs",
+  "b": "pfMMWuUBjIc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Space song short vs part 3; different shots"
+ },
+ {
+  "a": "Oqv4ZXdPkrg",
+  "b": "W7581MqrkO8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same title and length but different scenes (race vs carousel)"
+ }
+]

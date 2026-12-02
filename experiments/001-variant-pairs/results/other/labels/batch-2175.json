@@ -1,0 +1,44 @@
+[
+ {
+  "a": "dtdXG5bs7ug",
+  "b": "BLhCA-TUL2Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Mario Kart workout series, part 2 with new course and footage"
+ },
+ {
+  "a": "SACYqeUIwyA",
+  "b": "TDXZg65DbaE",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a 12-min compilation; its 3/4 frame matches A's bush shot, rest differs"
+ },
+ {
+  "a": "SACYqeUIwyA",
+  "b": "uamXmBZU5N0",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "B is a longer compilation with same title; shared footage not visible in frames, may include A"
+ },
+ {
+  "a": "t2gYpcDeEQw",
+  "b": "uamXmBZU5N0",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a compilation containing A's school bus T-rex shot"
+ },
+ {
+  "a": "t2gYpcDeEQw",
+  "b": "SACYqeUIwyA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same characters and dinosaur theme, different songs and animation"
+ },
+ {
+  "a": "fOf3AbZh67Y",
+  "b": "RQV8xVTz_dY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "both monster truck songs with same characters, different animation and trucks"
+ }
+]

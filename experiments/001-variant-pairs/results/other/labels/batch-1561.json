@@ -1,0 +1,44 @@
+[
+ {
+  "a": "cmJo-_d7J34",
+  "b": "HAkLjLDRNIg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Gecko's Garage episodes (playground accident vs unwell), same characters and set"
+ },
+ {
+  "a": "19Q22y2mBGk",
+  "b": "tDnQVRs5Pco",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same episode, same length; 1/2 and 3/4 frames identical, 1/4 shows a nearby car-wash shot; new thumbnail"
+ },
+ {
+  "a": "QCbQWqAD1cY",
+  "b": "Fu6gq4zocGU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different episodes (hero day vs rainy day) of the same series"
+ },
+ {
+  "a": "iyVCEWEURms",
+  "b": "PGlhP4HK1Pk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different episodes (car wash vs baby giggles) of the same series"
+ },
+ {
+  "a": "-z_6fRBlvE4",
+  "b": "pxYrAzcDGHM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different monster truck episodes; different trucks and shots"
+ },
+ {
+  "a": "LKG8gu_HkNM",
+  "b": "NyYua1V_Hss",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Short, all frames identical; only title changed"
+ }
+]

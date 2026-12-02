@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2ZGdOoiGa8o",
+  "b": "FHL_aDKkngw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "G24BrQwaEi0",
+  "b": "_z3ppYgDo3s",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "2ZGdOoiGa8o",
+  "b": "CgbNhYRL6kE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "bedtime story compilations; may share a lion-and-mouse story (2ZGd thumbnail), no shared frames seen"
+ },
+ {
+  "a": "xCyenX5TWQs",
+  "b": "CgbNhYRL6kE",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "FHL_aDKkngw",
+  "b": "CgbNhYRL6kE",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "GTCbyOcBzeQ",
+  "b": "c2k5vwDCZKk",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "FHL_aDKkngw",
+  "b": "rm71q8xykMc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "xCyenX5TWQs",
+  "b": "j3G2OuW-5OU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "GTCbyOcBzeQ",
+  "b": "_z3ppYgDo3s",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "CgbNhYRL6kE",
+  "b": "rm71q8xykMc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ }
+]

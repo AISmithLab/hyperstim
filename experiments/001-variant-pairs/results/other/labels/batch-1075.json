@@ -1,0 +1,6 @@
+[
+ {"a": "-mqTd0T9nLE", "b": "l4SjFTqMn98", "label": "re-edit", "confidence": 0.5, "note": "same toy-play footage and lyrics; logo card sits at different points (1/4 in B, 3/4 in A), maybe reordered"},
+ {"a": "1puauqTNX_8", "b": "CZnGIEpqHFI", "label": "re-upload", "confidence": 0.85, "note": "frames identical, same length; only thumbnail differs"},
+ {"a": "OKrdg1PzVFI", "b": "Km8bci_pjd0", "label": "same-song", "confidence": 0.6, "note": "Wheels on the Bus, pink bus episode vs purple bus with fire truck; different shots"},
+ {"a": "E6R6iLxhS4A", "b": "-VxT2-PSu24", "label": "same-template", "confidence": 0.85, "note": "different songs (Muffin Man vs ABC Soup), same Cody karaoke series"}
+]

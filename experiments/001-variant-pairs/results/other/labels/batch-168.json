@@ -1,0 +1,72 @@
+[
+ {
+  "a": "nqB81INu3GE",
+  "b": "6PRj9qcOX1M",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length; 1/2 identical, 1/4 shot differs, 3/4 adds skyline/fireworks background; new thumbnail"
+ },
+ {
+  "a": "DhzRNoZk56c",
+  "b": "AFHXWyYcN78",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Vertical short, all frames identical; only title changed"
+ },
+ {
+  "a": "d94AdDSyDZk",
+  "b": "bPtJe1_FKP4",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same length and theme, but all frames show different shots and lyrics"
+ },
+ {
+  "a": "gI-Qc8N-D0c",
+  "b": "1gasa3g2oqI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only title changed"
+ },
+ {
+  "a": "iIUBiBv5lgg",
+  "b": "3sWeh526hq4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Shared treehouse intro, then different songs and scenes"
+ },
+ {
+  "a": "07-tTuMlvNk",
+  "b": "o9-EKOhqhlE",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "Vertical short; 1/4 and 1/2 same shots with different lyric text, 3/4 differs"
+ },
+ {
+  "a": "c-K0I8Zbmvk",
+  "b": "V9Bn7T4kkQo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Napkin Man episodes, different content"
+ },
+ {
+  "a": "WiUV2qZl6fU",
+  "b": "BLVRuKMnXFc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length; 1/2 and 3/4 match, 1/4 shot differs in pose and caption"
+ },
+ {
+  "a": "g-qMxKpSkqE",
+  "b": "R0OzcpyqhEc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Napkin Man shorts, different content"
+ },
+ {
+  "a": "FjzBAF5ys84",
+  "b": "CAruwq-ANM0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Napkin Man episodes, different songs and scenes"
+ }
+]

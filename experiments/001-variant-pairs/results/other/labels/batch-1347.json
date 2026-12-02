@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5wFMwiopzrs",
+  "b": "vUyPS-34AEc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "monster truck stunt song vs Blippi monster truck song; different shots"
+ },
+ {
+  "a": "0_E3AmhYWlU",
+  "b": "lpbHGs2Qooc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "construction truck song vs Blippi baby truck dance; different shots"
+ },
+ {
+  "a": "TRdWn6eOpck",
+  "b": "2ifcLTiE7fE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi baby truck song vs Halloween baby truck at night; no matching shots seen"
+ },
+ {
+  "a": "2ifcLTiE7fE",
+  "b": "k-BNzvpCTvc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Halloween baby truck vs baby truck birthday; different shots"
+ },
+ {
+  "a": "Ixb965Qt6R8",
+  "b": "vUyPS-34AEc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "monster truck stunt song vs Blippi monster truck song; different shots"
+ },
+ {
+  "a": "pcQPIhEvMGE",
+  "b": "5wFMwiopzrs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Blippi monster truck song vs monster truck stunt song; different shots"
+ },
+ {
+  "a": "ruNyPq7ZsvY",
+  "b": "gCeWE1OUc6U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories and shots"
+ },
+ {
+  "a": "TRdWn6eOpck",
+  "b": "0_E3AmhYWlU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Blippi baby truck song vs construction truck song; different shots"
+ },
+ {
+  "a": "1rO7_PEzJmg",
+  "b": "YaZ8JToWzjE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "two Gecko Halloween songs, different animation and shots"
+ },
+ {
+  "a": "pcQPIhEvMGE",
+  "b": "ioMz9rWXY2Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Blippi monster truck song vs recycling truck song; different shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FP3z_iXnyfc",
+  "b": "1RgI5Inu3wU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same frog counting layout, frog redrawn with hat and green"
+ },
+ {
+  "a": "YRHhB8BF0tc",
+  "b": "c0bCXxEDydw",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "20-min compilation contains the short"
+ },
+ {
+  "a": "0DEoOdvkSGY",
+  "b": "gKanG6Dd7dI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same log scene, A adds purple frog intro"
+ },
+ {
+  "a": "yxYG1lTH3gQ",
+  "b": "wr_jlg3W_G8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same log and frog shots, recut"
+ },
+ {
+  "a": "FP3z_iXnyfc",
+  "b": "0DEoOdvkSGY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared purple frog shots, recut"
+ },
+ {
+  "a": "eM0EmAS0hLA",
+  "b": "sD-_XN--rgc",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "YYwkt1Zn5T8",
+  "b": "ST4uHdsF1WA",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "compilation contains the song"
+ },
+ {
+  "a": "c0bCXxEDydw",
+  "b": "hxRBRGljMyE",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "compilation contains the song"
+ },
+ {
+  "a": "tdk2Nuh1WGw",
+  "b": "CZ4xbGjly10",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same timing and layout, holiday characters redrawn"
+ },
+ {
+  "a": "LhcTqg5CpS0",
+  "b": "EPBNZwva-wo",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "compilation contains the song"
+ }
+]

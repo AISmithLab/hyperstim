@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MUlVkW_H6uM",
+  "b": "nkx2Y_byh7E",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same rhythm layout, Halloween costume and colors"
+ },
+ {
+  "a": "nkx2Y_byh7E",
+  "b": "3XbXRJQXdgY",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout, Halloween vs Christmas character"
+ },
+ {
+  "a": "c56dfl9NChs",
+  "b": "3XbXRJQXdgY",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout, Christmas reindeer vs plain"
+ },
+ {
+  "a": "MUlVkW_H6uM",
+  "b": "c56dfl9NChs",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout, Bluey vs Bingo"
+ },
+ {
+  "a": "MUlVkW_H6uM",
+  "b": "3XbXRJQXdgY",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout, Bluey vs Christmas Bingo"
+ },
+ {
+  "a": "nkx2Y_byh7E",
+  "b": "c56dfl9NChs",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout, Halloween vs Bingo"
+ },
+ {
+  "a": "coqhwrsXX6o",
+  "b": "SyTnHAETFQY",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "same minuet animation, spring flowers vs winter snowflakes"
+ },
+ {
+  "a": "UBEvKnonho4",
+  "b": "SyTnHAETFQY",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "same minuet animation, autumn leaves vs winter snowflakes"
+ },
+ {
+  "a": "BhM3ootpbCY",
+  "b": "KPRcqp1OaqM",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same staff layout, new valentine background"
+ },
+ {
+  "a": "jKDN7yCPpuc",
+  "b": "ZAHd41BhgMA",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same Christmas steady beat layout, Bluey vs Stitch"
+ }
+]

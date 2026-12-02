@@ -1,0 +1,12 @@
+[
+{"a":"dGpHx6MxvcY","b":"aGi8nIPwdJc","label":"shared-segments","confidence":0.6,"note":"same spider-candy animation; B is a 4 s cut of the 10 s video"},
+{"a":"feotHm1Sm-k","b":"xiuBAjxtehs","label":"shared-segments","confidence":0.55,"note":"share Santa scene frames; B shorter with other Christmas shots"},
+{"a":"XobgjUgD5OA","b":"-QNwhjeOkI4","label":"same-song","confidence":0.55,"note":"same alphabet song, remix with different animation: purple background, different letter scenes"},
+{"a":"dIYFnOm0If0","b":"0PTrruR4OUg","label":"re-skin","confidence":0.7,"note":"same pop-it shots and poses; ball recolored orange to purple, plane swapped for car; B 5 s shorter"},
+{"a":"SY3Xh_v9piQ","b":"AnaX9SsPK1o","label":"re-upload","confidence":0.85,"note":"identical frames and length"},
+{"a":"Aq4CqWuOyvM","b":"EW4m4EASdi8","label":"re-upload","confidence":0.85,"note":"identical frames and length"},
+{"a":"WxX4rwyIPao","b":"iEcyITZQrmg","label":"re-edit","confidence":0.45,"note":"same race cartoon and length; sampled frames differ (A has end card at 3/4), possibly reordered"},
+{"a":"sbqmyu-V3d4","b":"B7qkQY9ipVA","label":"re-upload","confidence":0.8,"note":"identical frames at 1/4, 1/2, 3/4; only thumbnail differs"},
+{"a":"fGB3YbAai0Y","b":"dIYFnOm0If0","label":"re-skin","confidence":0.7,"note":"same pop-it shots and poses; ball recolored pink to orange, bicycle swapped for plane"},
+{"a":"48KeQ-xeB3M","b":"My4MWovWYWM","label":"same-song","confidence":0.7,"note":"finger family song, different animation and characters' scenes"}
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "Ov647IOeAUg",
+  "b": "aEK_47lqX6E",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same purple lollipop and hand shots, same look; B 12 s is a short cut of A 27 s"
+ },
+ {
+  "a": "GDjNSdYMMd0",
+  "b": "fGB3YbAai0Y",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "Same pop-it animation and grey balls, ball recolored red to pink, fire truck replaced by bicycle"
+ },
+ {
+  "a": "axVzsjTUAZc",
+  "b": "EW4m4EASdi8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same finger family hand template, different lollipop character (green mommy vs purple daddy)"
+ },
+ {
+  "a": "mwQbYRlOng0",
+  "b": "6-o8s06zqh0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same dancing-balls machine and girl; B fruit balls and girl close-up; may share shots"
+ },
+ {
+  "a": "zxID5CZLez4",
+  "b": "EW4m4EASdi8",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Same lollipop finger family shots; A 27 s, B 12 s short version"
+ },
+ {
+  "a": "dES_V6GdhpU",
+  "b": "aEK_47lqX6E",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same purple daddy lollipop and hand shots; B 12 s cut of A 27 s"
+ },
+ {
+  "a": "GDjNSdYMMd0",
+  "b": "m59MVnUggto",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same pop-it animation, ball recolored red to yellow, fire truck replaced by school bus"
+ }
+]

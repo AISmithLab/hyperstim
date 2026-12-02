@@ -1,0 +1,12 @@
+[
+ {"a": "JXMDU-4YLL8", "b": "T-7NTQjw53Y", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical; only thumbnail changed"},
+ {"a": "kQQRSzDnSr4", "b": "JiteIRgIPxU", "label": "re-edit", "confidence": 0.5, "note": "same length and footage at 1/2 and 3/4; 1/4 shows title card instead of cat shot, likely reordered"},
+ {"a": "K5GGG9SHbNE", "b": "jQwM-yaYVHg", "label": "re-edit", "confidence": 0.55, "note": "same transition at 1/2, same length; other frames show different disaster shots, likely reordered or swapped"},
+ {"a": "wyuHczX2OmY", "b": "KFFn-6iCbGk", "label": "re-upload", "confidence": 0.85, "note": "all frames identical; only thumbnail differs"},
+ {"a": "lEbZmA2aPBI", "b": "KFFn-6iCbGk", "label": "re-upload", "confidence": 0.85, "note": "all frames identical; only thumbnail differs"},
+ {"a": "Nb7RP5xSqrY", "b": "vL5zR0d971c", "label": "re-edit", "confidence": 0.55, "note": "same footage at 1/4 and 3/4; tongue shot replaced by teeth stock clip at 1/2, outline added on hand"},
+ {"a": "Nb7RP5xSqrY", "b": "bxxAJgeUZ0Q", "label": "re-upload", "confidence": 0.85, "note": "all frames identical; only thumbnail differs"},
+ {"a": "YTRpdv3nyuc", "b": "Nb7RP5xSqrY", "label": "re-upload", "confidence": 0.85, "note": "all frames identical; only thumbnail differs"},
+ {"a": "Nb7RP5xSqrY", "b": "XBJReOnKX6U", "label": "re-edit", "confidence": 0.55, "note": "same footage at 1/4 and 3/4; tongue shot replaced by teeth stock clip at 1/2, outline added on hand"},
+ {"a": "Nb7RP5xSqrY", "b": "U8BtDeMRo_E", "label": "re-upload", "confidence": 0.85, "note": "all frames identical; only thumbnail differs"}
+]

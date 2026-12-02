@@ -1,0 +1,72 @@
+[
+ {
+  "a": "y_DBLgERio8",
+  "b": "NF2oKsUmGlg",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "frames identical, last frame nearly the same"
+ },
+ {
+  "a": "ygd_io77cSg",
+  "b": "7-ZeCF9A13U",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ },
+ {
+  "a": "CSHwVLb72Mo",
+  "b": "MZTuPCsxQVE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bath song shots in different order, B starts with close-up"
+ },
+ {
+  "a": "aKKjhwszz6U",
+  "b": "S4ZlJplUV6Y",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same finger family animation, 1/4 block scene differs, rest identical; new title and thumbnail"
+ },
+ {
+  "a": "tBUN1Bv12Pw",
+  "b": "BEH5oLgY_xU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "pumpkin color sorting series, different content and length"
+ },
+ {
+  "a": "jyXo9Sj-PtU",
+  "b": "y_DBLgERio8",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "frames nearly identical, small timing offset at 1/2"
+ },
+ {
+  "a": "qH69-_4jkhw",
+  "b": "XYAKRyqxuXE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 3/4 identical, 1/2 finger shot differs"
+ },
+ {
+  "a": "71324mTFWY8",
+  "b": "7RqiUtbRRLQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ },
+ {
+  "a": "ycsrj9MMZaE",
+  "b": "vUEjaaRG_YA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ },
+ {
+  "a": "Qd6SSEjQjz0",
+  "b": "7RqiUtbRRLQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ }
+]

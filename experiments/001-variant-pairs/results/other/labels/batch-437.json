@@ -1,0 +1,16 @@
+[
+ {
+  "a": "EK2SoiowW_A",
+  "b": "gy71sAW5ERg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Playground series, same boy, different scenes (sandcastle vs slide)"
+ },
+ {
+  "a": "EK2SoiowW_A",
+  "b": "VJUgkuNYbdU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Playground series, same characters, different scenes"
+ }
+]

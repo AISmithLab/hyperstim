@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pNKHFeTyGOs",
+  "b": "vHGGff_XPJQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "jWAjaaX8xRg",
+  "b": "vHGGff_XPJQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "EQrRIj64JYE",
+  "b": "imD2aKQMTYA",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same cat song, different versions; no frames match"
+ },
+ {
+  "a": "7qN0_GjNr5Q",
+  "b": "530CIlfHWs8",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same turtle song, different cast versions; different scenes"
+ },
+ {
+  "a": "530CIlfHWs8",
+  "b": "UcWNYdg3gB0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "T-HNbSkr1ew",
+  "b": "8WXM5Fv_RMA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "IvpNK6ByVSM",
+  "b": "jWAjaaX8xRg",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same rain song, same singer; different scenes in every frame"
+ },
+ {
+  "a": "EQrRIj64JYE",
+  "b": "YLMb_uxMxJs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "8WXM5Fv_RMA",
+  "b": "jUzC9-Dai_U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "f9PWWzwRLjU",
+  "b": "gQRMiht5Pr0",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same crab song, different scenes and characters"
+ }
+]

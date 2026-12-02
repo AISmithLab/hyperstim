@@ -1,0 +1,12 @@
+[
+{"a":"JLuErITCoD0","b":"xTngCSW2QBI","label":"re-upload","confidence":0.85,"note":"identical frames and length; only the thumbnail differs"},
+{"a":"SRGJqo-r3K0","b":"03BrPE-hXlg","label":"re-edit","confidence":0.55,"note":"same length, 1/4 and 1/2 frames identical; 3/4 shows a different shot, new thumbnail"},
+{"a":"rtMQyKDNHD4","b":"Yl36e5qtQSU","label":"same-song","confidence":0.65,"note":"same birthday song, B is an older flat-style animation with different shots"},
+{"a":"tLB-_RyJabY","b":"C-kyONv95Os","label":"captions","confidence":0.55,"note":"same live-action dance shots; A has on-screen lyrics, B none"},
+{"a":"z3Ci4O5OuE0","b":"-6Xmu_DeOWA","label":"re-skin","confidence":0.55,"note":"same live-action shots, teal backdrop swapped for pink striped one in several shots; B 18 s shorter"},
+{"a":"ijbII_5YYXg","b":"P_3eQxy5aw8","label":"re-upload","confidence":0.85,"note":"identical frames and length; only the thumbnail differs"},
+{"a":"A46IsfUH-As","b":"mCPy0rj2Jo4","label":"re-edit","confidence":0.55,"note":"same shots, pattern backgrounds recolored teal to pink in places; B 17 s shorter"},
+{"a":"FAPNlhzMXlk","b":"wH95yl3FGAA","label":"same-template","confidence":0.85,"note":"I Spy series, letter B vs letter D episodes"},
+{"a":"gLXYtZm8vR4","b":"nLnmzu7DHC4","label":"re-skin","confidence":0.6,"note":"same characters and poses (chick and panda on keyboard, cat and cow), backgrounds redrawn from forest to plain sky"},
+{"a":"WZDhDRcPj9w","b":"IxTRGpR4u-w","label":"re-edit","confidence":0.55,"note":"several shots identical; later shot differs (rocket vs bedroom with lyrics); B 24 s shorter"}
+]

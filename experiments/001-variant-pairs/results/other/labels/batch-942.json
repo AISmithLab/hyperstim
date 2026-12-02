@@ -1,0 +1,72 @@
+[
+ {
+  "a": "57ik18yJh5c",
+  "b": "5dDwiUAzhjM",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same thumbnail and spider shot at 1/4; later frames differ (playground, Lola Cow); B longer, may add other footage"
+ },
+ {
+  "a": "0jG-cF51_iY",
+  "b": "wPvfJIAezjI",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same thumbnail, same characters and sets; all frames show different shots; B 5 s shorter, maybe trimmed or recut"
+ },
+ {
+  "a": "Gsoz5eU2Nr8",
+  "b": "JAXaubzXr_Q",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same thumbnail and characters; kitchen shot looks differently lit; other frames differ; B 5 s shorter"
+ },
+ {
+  "a": "GsaiQjHX6LI",
+  "b": "t4EiZlIS7dU",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail, same room and characters at nearby moments; B 5 s shorter, maybe intro removed; check by download"
+ },
+ {
+  "a": "zybbmSaVJQE",
+  "b": "hXIajNo0ogg",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail, same living room set and poses at nearby moments; B 5 s shorter, maybe intro removed"
+ },
+ {
+  "a": "an0DPGAHbGk",
+  "b": "ex9XeR0AVdc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same length, identical frames at 1/4, 1/2, 3/4; only thumbnail differs"
+ },
+ {
+  "a": "GsaiQjHX6LI",
+  "b": "LjC6XATV6zM",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail, same room and characters at nearby moments; B 5 s shorter, maybe intro removed; check by download"
+ },
+ {
+  "a": "zybbmSaVJQE",
+  "b": "Ip1zwp_GW0U",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail, same living room set and poses at nearby moments; B 5 s shorter, maybe intro removed"
+ },
+ {
+  "a": "hBkN-v17HOE",
+  "b": "c23IDjjOpmM",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same thumbnail and characters; frames show different shots (toys, red-haired girl); B 5 s shorter"
+ },
+ {
+  "a": "TDd315X_TjM",
+  "b": "H8hyx5QQxZU",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same thumbnail; frames show different shots and places (playground vs indoors); B 5 s shorter"
+ }
+]

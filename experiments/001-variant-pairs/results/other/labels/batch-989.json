@@ -1,0 +1,65 @@
+[
+ {
+  "a": "YgxkXVAvW5g",
+  "b": "sxTCHwDO55o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "6QWh1c5NPbw",
+  "b": "kxxdtzPmj1s",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "MnD4oXdS_us",
+  "b": "5hGRHuQdUds",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "Z-iKZKAgAV4",
+  "b": "Va2-3iDW_zI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "_bXKijncsVw",
+  "b": "YgxkXVAvW5g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "fPw7IFgxaVA",
+  "b": "_0VwBVLtUGc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "fuys5jl-poI",
+  "b": "_0VwBVLtUGc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "YgxkXVAvW5g",
+  "b": "xeFknh9rLkg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "kxxdtzPmj1s",
+  "b": "On2kK20tR_Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zLg_40v1lVw",
+  "b": "CG5CfsOD0YU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at 1/4, 1/2, 3/4; same length, new thumbnail"
+ },
+ {
+  "a": "qU-45eMTN1w",
+  "b": "Oa2nDkoHK3E",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episodes at 1/4 and 1/2; 3/4 shows a different story, segment swapped"
+ },
+ {
+  "a": "Qx7RQj8e_pk",
+  "b": "Oa2nDkoHK3E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same laundry scene at 1/2; other frames differ, compilation reordered or swapped"
+ },
+ {
+  "a": "OH8iCFMp114",
+  "b": "GKm-U4Dj6AU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same 1/2 scene and firefighter story; 1/4 differs, compilation partly changed"
+ },
+ {
+  "a": "OH8iCFMp114",
+  "b": "jRkdAELl0Eo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same 1/4 and 1/2 frames; 3/4 a different moment of the firefighter story"
+ },
+ {
+  "a": "zFfyUmcpVEY",
+  "b": "COfcmgI5eaM",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Umbrella episodes early on, 21 s shorter; 3/4 shows a different scene"
+ },
+ {
+  "a": "zFfyUmcpVEY",
+  "b": "oKEb0MvMR_0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Umbrella episodes early on, 20 s shorter; 3/4 shows a different scene"
+ },
+ {
+  "a": "REga42ff4tg",
+  "b": "5u-xGXK39zs",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "shares circus tent at 3/4; other frames from different stories, compilation changed"
+ },
+ {
+  "a": "KUH2yW93i_I",
+  "b": "PPkcksIAMkI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared watering-can scene and identical 3/4 house frame; boat scene added in B"
+ },
+ {
+  "a": "hIZM_p85sLM",
+  "b": "MW-3dQ38Wy0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "identical 1/4 and 1/2 frames; 3/4 shows a different story"
+ }
+]

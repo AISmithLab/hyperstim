@@ -1,0 +1,72 @@
+[
+ {
+  "a": "vgsFRK1vUec",
+  "b": "-acqWvZTCX4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same video, same shots, republished days later"
+ },
+ {
+  "a": "lfuE_N-MB48",
+  "b": "FWILWRP5M84",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Go Buster episodes, different content"
+ },
+ {
+  "a": "2JZ0rJiPZdE",
+  "b": "OP_hDVeaCOw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared sandcastle shapes shot, other shots differ; measure"
+ },
+ {
+  "a": "7QR4jkG0ZVg",
+  "b": "FWILWRP5M84",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Go Buster episodes"
+ },
+ {
+  "a": "BUTBoItkNcE",
+  "b": "D_AVB9fPwxg",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different shows"
+ },
+ {
+  "a": "wSlJhNLDAQM",
+  "b": "bkf9Ux061tw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Lellobee Christmas vs cooking, different content"
+ },
+ {
+  "a": "TDNRdvJLfE0",
+  "b": "1rarVYjdrJ8",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different content"
+ },
+ {
+  "a": "ArCTUm2aUh0",
+  "b": "d7Y1dsMqLEo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Twinkle episodes, different content"
+ },
+ {
+  "a": "X1YtwHie8Lg",
+  "b": "kZpJvIhhVaQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Twinkle fruits vs ABC, different animation"
+ },
+ {
+  "a": "XwYkv_cTLYQ",
+  "b": "kZpJvIhhVaQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Twinkle fruits vs ABC, different animation"
+ }
+]

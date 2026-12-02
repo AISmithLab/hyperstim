@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hvfTrRYrmbI",
+  "b": "UZhJTrxDn48",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same host read-aloud format, different books (No David vs David Goes to School)"
+ },
+ {
+  "a": "e6MvquSixzE",
+  "b": "dZ6GxBkHG4g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same nursery rhyme short template (book page, blurred background, captions), different rhyme and illustration"
+ },
+ {
+  "a": "LB5iOc_PhsA",
+  "b": "wAq1lQ_DynY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same nursery rhyme short template (book page, blurred background, captions), different rhyme and illustration"
+ },
+ {
+  "a": "Ao0ckBOjgos",
+  "b": "4cqEcUFh2Y8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same host read-aloud format, different fables and books"
+ },
+ {
+  "a": "AWh-74gGVlk",
+  "b": "0AMEgwc9hTQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same nursery rhyme short template (book page, blurred background, captions), different rhyme and illustration"
+ },
+ {
+  "a": "RHWS_UqvE4w",
+  "b": "LB5iOc_PhsA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same nursery rhyme short template (book page, blurred background, captions), different rhyme and illustration"
+ },
+ {
+  "a": "hpwM_LvlBus",
+  "b": "UIr_CnZx2d0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same nursery rhyme short template (book page, blurred background, captions), different rhyme and illustration"
+ },
+ {
+  "a": "JvNdmCuNhHI",
+  "b": "hab8deAHWmo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same nursery rhyme short template (book page, blurred background, captions), different rhyme and illustration"
+ },
+ {
+  "a": "hab8deAHWmo",
+  "b": "wAq1lQ_DynY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same nursery rhyme short template (book page, blurred background, captions), different rhyme and illustration"
+ },
+ {
+  "a": "dZ6GxBkHG4g",
+  "b": "XkG3Bk5CelU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same nursery rhyme short template (book page, blurred background, captions), different rhyme and illustration"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "6NhJo3asKqg",
+  "b": "ah95YdzzQVA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both include the same Daddy Shark beach segment; otherwise different content"
+ },
+ {
+  "a": "dDgJsd-9wJA",
+  "b": "ovfdRHdGR_w",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Same song, different animation and character designs"
+ },
+ {
+  "a": "rb8bmZxycG4",
+  "b": "xtjpIawMjEw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different songs in the same LooLoo series style and end screen"
+ },
+ {
+  "a": "5v3DsAfEFrU",
+  "b": "lpW1p9ETqdo",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song, rainbow emoji animation vs baby room animation"
+ }
+]

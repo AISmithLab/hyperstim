@@ -1,0 +1,16 @@
+[
+ {
+  "a": "teky0HXYlM8",
+  "b": "N3M8FPMCkCI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same timing and layout of color shots, characters and balls redrawn (green/purple vs brown/red kids)"
+ },
+ {
+  "a": "FvLA9_FfZj0",
+  "b": "O7DMsMSryCk",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, only title changed"
+ }
+]

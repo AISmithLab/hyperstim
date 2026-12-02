@@ -1,0 +1,23 @@
+[
+ {
+  "a": "UKSGnGWvQUk",
+  "b": "3J4tPkPIhgM",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same G-N phonics shots and timing (H horse, lion photo); blur theme vs circus theme redesign of cards"
+ },
+ {
+  "a": "J5EEMBVXCSg",
+  "b": "UKSGnGWvQUk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same G-N phonics song, space theme with different pictures and timing"
+ },
+ {
+  "a": "UKSGnGWvQUk",
+  "b": "_KH_yZGjx-U",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same G-N song; B uses other pictures (ice cream, cartoon lion), timing differs"
+ }
+]

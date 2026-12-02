@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2XVoxaKF0TY",
+  "b": "8UhNvbszq38",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Woohoo School sight word episodes, same characters, different word and story"
+ },
+ {
+  "a": "2XVoxaKF0TY",
+  "b": "85_IEkC-4qU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Woohoo School sight word episodes, same characters, different word and story"
+ },
+ {
+  "a": "CXbTZISMw6Y",
+  "b": "hg89qGCll0w",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Roys Bedoys read-aloud episodes, different stories"
+ },
+ {
+  "a": "R-xoAur0jhA",
+  "b": "2XVoxaKF0TY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Woohoo School sight word episodes, same characters, different word and story"
+ },
+ {
+  "a": "85_IEkC-4qU",
+  "b": "8UhNvbszq38",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Woohoo School sight word episodes, same characters, different word and story"
+ },
+ {
+  "a": "R-xoAur0jhA",
+  "b": "IeEyvJtGCN8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Woohoo School sight word episodes, same characters, different word and story"
+ },
+ {
+  "a": "IeEyvJtGCN8",
+  "b": "8UhNvbszq38",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Woohoo School sight word episodes, same characters, different word and story"
+ },
+ {
+  "a": "R-xoAur0jhA",
+  "b": "6cAU_rhSCZE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Woohoo School sight word episodes, same characters, different word and story"
+ },
+ {
+  "a": "R-xoAur0jhA",
+  "b": "8UhNvbszq38",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Woohoo School sight word episodes, same characters, different word and story"
+ },
+ {
+  "a": "WOIZkJQJo0Y",
+  "b": "O8xwNU0NvUU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Roys Bedoys read-aloud episodes, different stories"
+ }
+]

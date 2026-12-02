@@ -1,0 +1,12 @@
+[
+{"a":"U9Zei-wfgzI","b":"qEr-dZgTkNE","label":"same-template","confidence":0.65,"note":"mystery box series: cupcake box vs pink gold musical box, different footage"},
+{"a":"wVcQShKG88k","b":"3PA5iBm2snw","label":"same-template","confidence":0.6,"note":"sink or float on same set with pink tank; different objects and shots (car vs squishy ball)"},
+{"a":"qEr-dZgTkNE","b":"ipjvE1Tj5gI","label":"same-template","confidence":0.65,"note":"mystery box series: pink gold box vs striped box with red bow"},
+{"a":"8I_qTHHgOGw","b":"iIhQ06LI0wM","label":"same-template","confidence":0.55,"note":"balloon pop sink or float on same set; different objects (avocado, squishy ball vs toy car), shots differ"},
+{"a":"lrs3_i523yw","b":"xSIJQUbgg3U","label":"same-template","confidence":0.6,"note":"Blippi and Meekah shorts: healthy-habits dance vs paper airplanes, different content"},
+{"a":"ipjvE1Tj5gI","b":"iXnUKjI7xN8","label":"same-template","confidence":0.65,"note":"mystery box series: striped box with red bow vs patterned box with green bow"},
+{"a":"gf9Jyl4KXbA","b":"xPjZqhRMZ8A","label":"same-template","confidence":0.6,"note":"obstacle course shorts: indoor soft-play course vs outdoor pirate course, different footage"},
+{"a":"wVcQShKG88k","b":"8I_qTHHgOGw","label":"same-template","confidence":0.6,"note":"sink or float on same set; car vs balloons, avocado and squishy ball, different shots"},
+{"a":"pivZHEVaSxE","b":"dL24NJbqdM4","label":"shared-segments","confidence":0.5,"note":"B is a 161 s box-opening compilation; frames show other boxes, A's box segment may be included"},
+{"a":"EshwpTt_VVM","b":"8TE6elmc9aY","label":"unrelated","confidence":0.8,"note":"paper doll craft vs candy cane slime with a child, different content"}
+]

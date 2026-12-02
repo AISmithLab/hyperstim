@@ -1,0 +1,30 @@
+[
+ {
+  "a": "zsW1V9FfwjU",
+  "b": "-_Bh9m4wkP4",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same lesson, French vs Korean"
+ },
+ {
+  "a": "Q-aPx-XsVzY",
+  "b": "zORpjD-OvIA",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same lesson, Chinese vs Korean"
+ },
+ {
+  "a": "-_Bh9m4wkP4",
+  "b": "bDSCmbOhmbk",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same lesson, Korean vs Spanish"
+ },
+ {
+  "a": "Q-aPx-XsVzY",
+  "b": "RzgeP9p9NF0",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same lesson, Chinese vs Spanish"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FHVbltY4NFc",
+  "b": "f5wJAj-DAZg",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "fairy-tale compilations with the same lead story; no matching frames at 1/4-3/4, segment order differs"
+ },
+ {
+  "a": "MAkLNLTitq4",
+  "b": "tZTB_Ggur3E",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "compilations; same throne segment at 1/2, other frames from different stories"
+ },
+ {
+  "a": "QqoU1m5u2Wk",
+  "b": "OHdP9xKaVes",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "compilations with Alice lead story; no matching frames, different other segments"
+ },
+ {
+  "a": "P3vNmYWdr2U",
+  "b": "tZTB_Ggur3E",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "compilations; same throne segment at 1/2, other segments differ"
+ },
+ {
+  "a": "QqoU1m5u2Wk",
+  "b": "xI2sUuNe7yM",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "compilations with Alice lead story; no matching frames, different other segments"
+ },
+ {
+  "a": "WtllC2qK2gA",
+  "b": "tZTB_Ggur3E",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "compilations; same duckling shot at 1/4, later segments differ"
+ },
+ {
+  "a": "gRkJSDgMDSQ",
+  "b": "dJodCwZmaq4",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "compilations with Merlin lead story; no matching frames, segment order differs"
+ },
+ {
+  "a": "kMPmZAIH_To",
+  "b": "tZTB_Ggur3E",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "compilations; same duckling story at start, later segments differ"
+ },
+ {
+  "a": "LwnE8iZlCYs",
+  "b": "93wPRcAmcc0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same frames at 1/4 and 1/2, different 3/4 segment; compilation re-cut with one story swapped"
+ },
+ {
+  "a": "WC55i6mZCLE",
+  "b": "xJRBJNGb0ck",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Pocahontas compilations; no matching frames, different accompanying stories"
+ }
+]

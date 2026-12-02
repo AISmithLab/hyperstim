@@ -1,0 +1,12 @@
+[
+{"a":"hqRKj3VAj7M","b":"A46IsfUH-As","label":"re-edit","confidence":0.55,"note":"same poo-pattern song shots, B adds story scenes with new characters, 28 s longer"},
+{"a":"ha8ng-YuInI","b":"RwxLouJN5fk","label":"captions","confidence":0.55,"note":"same fruit animation (grapes shot identical), B adds subtitles; B 1/4 shot differs, may be re-cut"},
+{"a":"7lxpHf6Pfnk","b":"zFzCNgLw18k","label":"same-template","confidence":0.8,"note":"different Lingokids dance songs, same characters and style"},
+{"a":"VFRhKGp_YHI","b":"bd9MgBt4T4A","label":"same-template","confidence":0.8,"note":"Summer Games live-action dance series, different songs"},
+{"a":"-_gTEJJ86nQ","b":"OsnFCiqfWPo","label":"same-template","confidence":0.8,"note":"Dance Time series, bubbles vs weather, different footage"},
+{"a":"BTRWCQgw1Og","b":"RvFcNy6WgU4","label":"same-template","confidence":0.8,"note":"lowercase ABC series, chant vs train, different animation"},
+{"a":"Zz_LcwaRz1c","b":"RxFr0QHOTNI","label":"captions","confidence":0.65,"note":"same shots (crossing, toys), B adds subtitles and drops the intro card"},
+{"a":"qhSFM_8_7Cc","b":"AXngDqzakTw","label":"same-song","confidence":0.75,"note":"Wheels on the Bus, animal bus vs graphic wheels animation"},
+{"a":"d8V7imf5cRo","b":"WZDhDRcPj9w","label":"re-edit","confidence":0.5,"note":"bus-stop shot identical, other frames differ (sofa, rocket added); B 18 s longer; unsure how much shared"},
+{"a":"nkVBuM1kt-Q","b":"fn-sgib9gqU","label":"same-song","confidence":0.5,"note":"hello songs with different animation and setting"}
+]

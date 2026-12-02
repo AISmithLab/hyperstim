@@ -1,0 +1,16 @@
+[
+ {
+  "a": "6utIBODMbvY",
+  "b": "ccBes-pV7p8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different song, different animation; only the channel's shared characters and style"
+ },
+ {
+  "a": "Cu0V7fsY5xY",
+  "b": "ccBes-pV7p8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different song, different animation; only the channel's shared characters and style"
+ }
+]

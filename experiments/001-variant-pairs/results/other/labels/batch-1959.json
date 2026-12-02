@@ -1,0 +1,23 @@
+[
+ {
+  "a": "5WBbJeIekPo",
+  "b": "zC4Q6myVwew",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "drawing tutorials, tractor vs truck, shared intro"
+ },
+ {
+  "a": "MfT5-Q6Lt6E",
+  "b": "zC4Q6myVwew",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different truck drawings, shared intro"
+ },
+ {
+  "a": "Qi5fUE_Tm6c",
+  "b": "0ua54VMNF4I",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "body-part slideshow reusing some drawings, new card design, different items, shorter"
+ }
+]

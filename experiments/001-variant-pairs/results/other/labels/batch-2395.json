@@ -1,0 +1,23 @@
+[
+ {
+  "a": "dJGSrwkW00o",
+  "b": "wAQci1jTY8w",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "prKgt3u0xso",
+  "b": "kbSccC5c1M4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different animals"
+ },
+ {
+  "a": "d9BuT82NVq4",
+  "b": "gFXzMjd0wY0",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation"
+ }
+]

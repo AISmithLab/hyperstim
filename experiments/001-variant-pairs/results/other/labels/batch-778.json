@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1RiA4DGIpXM",
+  "b": "_ac-ApHtz5Y",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation: carnival dance vs exercise with kids; only end screen shared"
+ },
+ {
+  "a": "6GllDbnh8cE",
+  "b": "k8nmTrlmmvE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jumblikans dinosaur series, same characters and set, different song and scenes"
+ },
+ {
+  "a": "GT2o9uiGKok",
+  "b": "LWPRVcscz5I",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Short title, but frames show different shots (bus vs train, baby); different cuts of one song"
+ },
+ {
+  "a": "k8nmTrlmmvE",
+  "b": "r1KEQSW_q08",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jumblikans dinosaur series, same characters and set, different song and scenes"
+ },
+ {
+  "a": "93celoY8CQA",
+  "b": "WAKXI6kTD5c",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Short title, frames show different shots (sty and pig vs horse stable, igloo)"
+ },
+ {
+  "a": "6GllDbnh8cE",
+  "b": "r1KEQSW_q08",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jumblikans dinosaur series, same characters and set, different song and scenes"
+ },
+ {
+  "a": "_-RiJZ1fzL0",
+  "b": "IWk295l43lQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "2019 vs 2026 4K remake; similar teacher and park, but compositions differ; unsure how much animation is shared"
+ },
+ {
+  "a": "k8nmTrlmmvE",
+  "b": "vDcMDzvMkOg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jumblikans dinosaur series, same characters and set, different song and scenes"
+ },
+ {
+  "a": "zvQOKufvs-8",
+  "b": "GCku7IUxPuQ",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Johny Johny variants: ice cream vs grandparents version, different scenes; only end screen shared"
+ },
+ {
+  "a": "6GllDbnh8cE",
+  "b": "vDcMDzvMkOg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jumblikans dinosaur series, same characters and set, different song and scenes"
+ }
+]

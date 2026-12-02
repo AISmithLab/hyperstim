@@ -1,0 +1,12 @@
+[
+{"a":"EApFV2fNPmo","b":"1BqVD1xTJ7s","label":"re-upload","confidence":0.8,"note":"all three frames identical, same title and length; only the thumbnail differs"},
+{"a":"EApFV2fNPmo","b":"2Z8MXGkhgkc","label":"re-upload","confidence":0.8,"note":"all three frames identical, same title and length; only the thumbnail differs"},
+{"a":"EApFV2fNPmo","b":"JwMUoRwlIrY","label":"re-upload","confidence":0.8,"note":"all three frames identical, same title and length; only the thumbnail differs"},
+{"a":"vmepqeBP-7M","b":"ghk7r4LkdP0","label":"re-skin","confidence":0.5,"note":"same title and length; 1/4 and 3/4 identical, 1/2 Bingo box shot swapped for a different shot"},
+{"a":"yn2qa4ELGGQ","b":"0Yn-Eq_QkDE","label":"shared-segments","confidence":0.55,"note":"same two songs in reversed order; same pig and finger family shots at different positions"},
+{"a":"cWiF7MrVxUU","b":"4y_ffwsDw90","label":"re-skin","confidence":0.55,"note":"same title and length; 1/2 and 3/4 identical, 1/4 pig-nose shot with lyrics swapped for toy car shot"},
+{"a":"Dpqb56S0q6Y","b":"hUQfmYTPT5s","label":"re-skin","confidence":0.55,"note":"same title and length; 1/4 and 1/2 identical, 3/4 bucket shot swapped for sea shot"},
+{"a":"Cw1-19kt4wg","b":"zU-oxiXjZeQ","label":"re-skin","confidence":0.5,"note":"Old MacDonald part identical; Seven Continents part redrawn (flat map vs globe, different shots)"},
+{"a":"Cw1-19kt4wg","b":"WlAoVu4MfrI","label":"re-skin","confidence":0.5,"note":"Old MacDonald part identical; Seven Continents part redrawn (flat map vs globe, different shots)"},
+{"a":"JwMUoRwlIrY","b":"2Z8MXGkhgkc","label":"re-upload","confidence":0.8,"note":"thumbnail and all three frames identical, same title and length"}
+]

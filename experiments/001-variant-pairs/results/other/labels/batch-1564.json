@@ -1,0 +1,72 @@
+[
+ {
+  "a": "eXwXdZ_j6Eo",
+  "b": "LEcc8Xaf_1c",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "g55c83BrzSg",
+  "b": "jpD5vCT2cTk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "different Wheels on the Bus parts; different shots and characters"
+ },
+ {
+  "a": "-8O0KsK6dr0",
+  "b": "hVdv0hMqJEA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "half and thumb identical; 1/4 and 3/4 show different car wash shots; same length, maybe recut"
+ },
+ {
+  "a": "O_NYh0WL_Wc",
+  "b": "xzaZsOiBmQE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same garage party scenes and look; 1/4 and 3/4 different moments, maybe shots reordered"
+ },
+ {
+  "a": "-8O0KsK6dr0",
+  "b": "K7CsP1xKx10",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "half and thumb identical; 1/4 and 3/4 show different car wash shots; same length, maybe recut"
+ },
+ {
+  "a": "aOqU64AjhG0",
+  "b": "DU1XYRJjCvw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 identical; 1/4 green bus shot differs (wide vs close); possibly small recut"
+ },
+ {
+  "a": "wLJvDF87acI",
+  "b": "62toAo-O34I",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, 1/2 identical; 1/4 and 3/4 show different shots (muddy Buster, classroom); same length"
+ },
+ {
+  "a": "A96GEoRz0Ao",
+  "b": "v5HXqtGbXXY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode, 1/2 identical; 1/4 new Moonbug logo card, 3/4 different shot; same length"
+ },
+ {
+  "a": "chb3q5PocoA",
+  "b": "_3FtsJkeMSA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb, 1/2, 3/4 identical; 1/4 shows a different close-up of the bus"
+ },
+ {
+  "a": "W8u2-0DnCQE",
+  "b": "wzqYG3AYcMs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ }
+]

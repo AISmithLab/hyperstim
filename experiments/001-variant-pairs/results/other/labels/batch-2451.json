@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Hl1I2eX8jNU",
+  "b": "wiqrUEIKRL8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Paw Patrol toy videos, different content"
+ },
+ {
+  "a": "Hl1I2eX8jNU",
+  "b": "duOZJIn1JbE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Paw Patrol toy videos, different content"
+ },
+ {
+  "a": "SevQMkYot98",
+  "b": "gQ1ywdd5rI8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Paw Patrol toy videos, different content"
+ },
+ {
+  "a": "gz8LL1DVL00",
+  "b": "duOZJIn1JbE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Paw Patrol toy videos, different content"
+ },
+ {
+  "a": "knhoMldaGTE",
+  "b": "p1AZrSh8tPM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Paw Patrol toy videos, different content"
+ },
+ {
+  "a": "wiqrUEIKRL8",
+  "b": "oKMc-_YsMD8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Paw Patrol toy videos, different content"
+ },
+ {
+  "a": "Hl1I2eX8jNU",
+  "b": "nF5LNLiPmtw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Paw Patrol toy videos, different content"
+ },
+ {
+  "a": "0pcY3hDcYWo",
+  "b": "Hl1I2eX8jNU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Paw Patrol toy videos, different content"
+ },
+ {
+  "a": "3cmV1wtkfGs",
+  "b": "h7uJkDOsgd0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Paw Patrol toy videos, different content"
+ },
+ {
+  "a": "nF5LNLiPmtw",
+  "b": "Ar16dT5Rw24",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Paw Patrol toy videos, different content"
+ }
+]

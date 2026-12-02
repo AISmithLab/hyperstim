@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yECdZPXNK0I",
+  "b": "uDTMzMA5Rgs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dr Poppy episodes, same set and vet, different patients"
+ },
+ {
+  "a": "0_E3AmhYWlU",
+  "b": "ioMz9rWXY2Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Gecko's Garage songs, different trucks and scenes"
+ },
+ {
+  "a": "0HcP-a4kH3Y",
+  "b": "vnCStAjiRDQ",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "different train songs, different animation and characters"
+ },
+ {
+  "a": "o_keg5AgClE",
+  "b": "0KSXh9HXBEo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories"
+ },
+ {
+  "a": "4HaAqafYnG8",
+  "b": "44PaIc4ZC4g",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Wheels on the Bus versions, different animation; A is a long compilation"
+ },
+ {
+  "a": "L8CIIbvTfSM",
+  "b": "aomdqSMh5Wk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories"
+ },
+ {
+  "a": "9LhLE49LEbQ",
+  "b": "41PpUHxVg_E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories"
+ },
+ {
+  "a": "yECdZPXNK0I",
+  "b": "ht01Tch_2uI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dr Poppy episodes, same set, different patients"
+ },
+ {
+  "a": "0KSXh9HXBEo",
+  "b": "gCeWE1OUc6U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories"
+ },
+ {
+  "a": "Hqu-jplnZMw",
+  "b": "dfNO0HWK8m0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the ... song, sleigh vs city bus, different animation"
+ }
+]

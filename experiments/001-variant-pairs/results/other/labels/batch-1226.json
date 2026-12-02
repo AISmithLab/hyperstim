@@ -1,0 +1,72 @@
+[
+ {
+  "a": "biFvMSKleqw",
+  "b": "1bRfVmiBPfk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same shots and frames throughout, nothing visibly changed; only title differs"
+ },
+ {
+  "a": "L4ozHHp4MMc",
+  "b": "-bnbkLE4kPc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, purple bus vs red bus with different shots and scenes"
+ },
+ {
+  "a": "ZZHJZlCwUnc",
+  "b": "gLX_pBQtooQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same thumbnail and opening shot; some later shots use different camera angles or framing; same look"
+ },
+ {
+  "a": "hsFflKLxRFM",
+  "b": "h8BX6h-7a1c",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different song, different animation; only the channel's shared characters and style"
+ },
+ {
+  "a": "WPIyYWUTqXs",
+  "b": "ccBes-pV7p8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different song, different animation; only the channel's shared characters and style"
+ },
+ {
+  "a": "Cu0V7fsY5xY",
+  "b": "hsFflKLxRFM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different song, different animation; only the channel's shared characters and style"
+ },
+ {
+  "a": "xQVlQqBJcx4",
+  "b": "yrTcKE5Ww6k",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same buses scene and look; some shots differ (garage vs kids waving), others identical; same length"
+ },
+ {
+  "a": "y2IPTxYguHs",
+  "b": "5Xcwk5BvirU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different song, different animation; only the channel's shared characters and style"
+ },
+ {
+  "a": "u08A48VWV3c",
+  "b": "heU9_wOnAZs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different song, different animation; only the channel's shared characters and style"
+ },
+ {
+  "a": "tNBIcs2Gxao",
+  "b": "6o6jqHsBqNk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different song, different animation; only the channel's shared characters and style"
+ }
+]

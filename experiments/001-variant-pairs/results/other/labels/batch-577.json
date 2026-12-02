@@ -1,0 +1,23 @@
+[
+ {
+  "a": "uGG1xsI8eVg",
+  "b": "N2UkGUXaKZQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same duck short set and shots, different verse cut; duck colors differ in one shot"
+ },
+ {
+  "a": "FTXKIkEfepY",
+  "b": "LEDzy9WR1vA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Johny Johny song, different animation"
+ },
+ {
+  "a": "JBLaZqKhCQs",
+  "b": "hKa6bWGvwOY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same bus short song, different shots and characters"
+ }
+]

@@ -1,0 +1,5 @@
+[
+ {"a": "CMcvSmwuAmQ", "b": "qohs9Xls2yw", "label": "re-skin", "confidence": 0.5, "note": "same girl dance on farm set, 1/4 and 3/4 match; 1/2 close-up face replaced by medium shot; title says Guli Guli"},
+ {"a": "dSd3xLX0cLI", "b": "F2NNVL7r3Yk", "label": "same-song", "confidence": 0.5, "note": "same puppy song title; different shots throughout (balloons, chase vs purple dog, boy with orange cat)"},
+ {"a": "iCtCy9idxjA", "b": "kqDsWVuLQik", "label": "same-song", "confidence": 0.4, "note": "same girl dancing to Ram Sam Sam; different framing and camera distance, flower set vs windmill farm"}
+]

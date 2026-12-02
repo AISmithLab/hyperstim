@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wssOFIiR3iQ",
+  "b": "LQlZP4VFthY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; new title"
+ },
+ {
+  "a": "FB64BaL8Ooc",
+  "b": "Y6I8kNSbb0M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same thumbnail"
+ },
+ {
+  "a": "oGYHpmNo-Lg",
+  "b": "slEZS_lffDU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb and 3/4 similar, 1/4 and 1/2 differ (school bus shots added); maybe patched"
+ },
+ {
+  "a": "fsBJkwSlJVw",
+  "b": "fer04i203us",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "1/4 and 3/4 identical, 1/2 same scene other pose; new thumbnail"
+ },
+ {
+  "a": "aneFwCS2kv4",
+  "b": "DcxXJlHrYtk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "EM0a-O24pHA",
+  "b": "uOkcmhIlzGg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 identical, 1/4 a different daddy shot"
+ },
+ {
+  "a": "kcDHHJcZqgU",
+  "b": "owh6FFuKI24",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb, 1/4, 1/2 alike; 3/4 a different shot"
+ },
+ {
+  "a": "poYTWeq0ZmA",
+  "b": "4nTHFbjeFg4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same characters and style, different stories (fears vs dinosaurs)"
+ },
+ {
+  "a": "PhmFikkfs8g",
+  "b": "UmGMYoQRF0M",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, published seconds apart"
+ },
+ {
+  "a": "DYriq5E6Ozg",
+  "b": "tP5rHeUA2L4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ }
+]

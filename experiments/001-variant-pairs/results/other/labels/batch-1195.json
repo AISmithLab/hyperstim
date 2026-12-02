@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZAV4zypqtEs",
+  "b": "awQS-pmy5fM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames throughout, only title changed"
+ },
+ {
+  "a": "2AQethGX4Zk",
+  "b": "yc8dOQt57e8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same guess-the-player frames, silhouette and reveal identical; title changed"
+ },
+ {
+  "a": "Fx3JCUKzAZQ",
+  "b": "Zux91R1saIc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same CoComelon commentary clip, 1/2 and 3/4 identical, 1/4 shows a different shot"
+ },
+ {
+  "a": "s7YOGNZzt5Y",
+  "b": "WXBf52dpJkQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, A framed tighter/cropped (number 6 vs 16 visible); otherwise unchanged"
+ },
+ {
+  "a": "7EIjsNoeKt4",
+  "b": "75jUdqGlsF4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at all positions, only title changed"
+ },
+ {
+  "a": "yTIYvJ-XJdY",
+  "b": "vKFaNTD5zNo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at all positions, only title changed"
+ },
+ {
+  "a": "HiLLkIAm0Y0",
+  "b": "l8eBq8UHR6A",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same livestream clip frames, only title and thumbnail tweak"
+ },
+ {
+  "a": "hQ1UjduWHOk",
+  "b": "nq1eHuCs5xk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail and title differ"
+ },
+ {
+  "a": "GUtkmON359w",
+  "b": "PAxngDxVgVU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames throughout, shorter title"
+ },
+ {
+  "a": "UETR6i88y8I",
+  "b": "FxN-aUL2xdM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same split-screen Blippi reaction frames; thumbnail and title differ"
+ }
+]

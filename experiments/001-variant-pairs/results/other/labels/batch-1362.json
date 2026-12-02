@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-D-4fBKAwmA",
+  "b": "rxmSrDgWWgo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Find the Letter series: same template and crab mascot, different letter, scenes and animals."
+ },
+ {
+  "a": "-D-4fBKAwmA",
+  "b": "qA_8lrwYFLQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Find the Letter series: same template and crab mascot, different letter, scenes and animals."
+ },
+ {
+  "a": "-D-4fBKAwmA",
+  "b": "FCDdUUXIlFM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Find the Letter series: same template and crab mascot, different letter, scenes and animals."
+ },
+ {
+  "a": "4hmTW7rftKM",
+  "b": "oePks1ImHH0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Letter-writing lesson template: same layout and characters, different letter being written."
+ },
+ {
+  "a": "lZsIBruLAVs",
+  "b": "4hmTW7rftKM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Letter-writing lesson template: same layout and characters, different letter being written."
+ },
+ {
+  "a": "4hmTW7rftKM",
+  "b": "FZ4x7Fe1pYg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Letter-writing lesson template: same layout and characters, different letter being written."
+ },
+ {
+  "a": "EsVrsJGHsbs",
+  "b": "4hmTW7rftKM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Letter-writing lesson template: same layout and characters, different letter being written."
+ },
+ {
+  "a": "6gJc0xT-0MM",
+  "b": "oePks1ImHH0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Letter-writing lesson template: same layout and characters, different letter being written."
+ },
+ {
+  "a": "lZsIBruLAVs",
+  "b": "6gJc0xT-0MM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Letter-writing lesson template: same layout and characters, different letter being written."
+ },
+ {
+  "a": "hPRx77s1S1g",
+  "b": "6gJc0xT-0MM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Letter-writing lesson template: same layout and characters, different letter being written."
+ }
+]

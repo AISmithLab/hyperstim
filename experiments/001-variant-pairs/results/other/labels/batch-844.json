@@ -1,0 +1,30 @@
+[
+ {
+  "a": "oqapRU4bSxk",
+  "b": "KRkbgzQAj9c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Lingokids game promos on shared template, different games"
+ },
+ {
+  "a": "t2-6nch7siQ",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "animated CoComelon scene vs live-action popsicles"
+ },
+ {
+  "a": "Y3PbV6PaTk8",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "animated farm song vs live-action popsicles"
+ },
+ {
+  "a": "5XUGyyaF2C4",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "animated pool scene vs live-action popsicles"
+ }
+]

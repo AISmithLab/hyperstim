@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BRmdfiZsOEI",
+  "b": "AM4Y89wb0Gc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots (kids, school bus), B zoomed and cut differently, 184s vs 194s"
+ },
+ {
+  "a": "AM4Y89wb0Gc",
+  "b": "r5LWmLmLqq4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short song inside longer compilation"
+ },
+ {
+  "a": "BRmdfiZsOEI",
+  "b": "r5LWmLmLqq4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short song inside longer compilation"
+ },
+ {
+  "a": "AM4Y89wb0Gc",
+  "b": "y36xjbw6ZOk",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short song inside longer compilation"
+ },
+ {
+  "a": "BRmdfiZsOEI",
+  "b": "y36xjbw6ZOk",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short song inside longer compilation"
+ },
+ {
+  "a": "0ov8yi0B7JA",
+  "b": "0aa9iQ5GGEw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different compilations, same characters"
+ },
+ {
+  "a": "3oDv1Z14YVQ",
+  "b": "NSKkZ5Dxa6c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different compilations, same characters"
+ },
+ {
+  "a": "y36xjbw6ZOk",
+  "b": "NSKkZ5Dxa6c",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "both compilations of the same characters; shared footage unclear"
+ },
+ {
+  "a": "BRmdfiZsOEI",
+  "b": "TTk4kXmdhX8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "short song vs long compilation"
+ },
+ {
+  "a": "rpiydbDB52U",
+  "b": "0aa9iQ5GGEw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different compilations, same characters"
+ }
+]

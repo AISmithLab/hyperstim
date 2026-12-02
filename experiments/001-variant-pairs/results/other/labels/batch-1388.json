@@ -1,0 +1,72 @@
+[
+ {
+  "a": "iltcVWW2o3w",
+  "b": "lAHg0zNuf0s",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames and length; new thumbnail"
+ },
+ {
+  "a": "iu00BPCOKtA",
+  "b": "l74FqITRl7Y",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames and length; new thumbnail"
+ },
+ {
+  "a": "jsH-SUjbGq8",
+  "b": "ohB52ZjZcCM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, midpoint frame identical but 1/4 and 3/4 show different shots; maybe reordered"
+ },
+ {
+  "a": "xYnctjGx_Ps",
+  "b": "oTuvSdJUM9Q",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same length, 1/2 and 3/4 identical; 1/4 title card vs nearby monkey shot, new thumbnail"
+ },
+ {
+  "a": "j_6dDxibR_I",
+  "b": "wp-Y2f3FtGs",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "107 s short cut vs 694 s full episode; shares monkey vine shot"
+ },
+ {
+  "a": "OyeUEL408m4",
+  "b": "8B0NM9ybONk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames and length; new thumbnail"
+ },
+ {
+  "a": "-13GHgIZKcs",
+  "b": "NgMrN4GtrHM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames and length; new thumbnail"
+ },
+ {
+  "a": "6fwMUgLcLoM",
+  "b": "N4XOMVI8snw",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same length, 1/2 and 3/4 identical; 1/4 differs (likely adjacent shot)"
+ },
+ {
+  "a": "Cyew1bIDhhY",
+  "b": "NP4jipHdOdg",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames and length; new thumbnail"
+ },
+ {
+  "a": "Kea1iTp_mEw",
+  "b": "iM5ysjTBkVU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames and length; new thumbnail"
+ }
+]

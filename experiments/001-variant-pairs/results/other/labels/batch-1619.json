@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hb2l2GxqkqE",
+  "b": "agPVYfns2rI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "series format, different saints/stories and different art"
+ },
+ {
+  "a": "0Uczdfag6XE",
+  "b": "mt0D6xCX-88",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same priest series template, different saint"
+ },
+ {
+  "a": "0Uczdfag6XE",
+  "b": "-oDBEQMFZ3o",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same priest series template, different saint"
+ },
+ {
+  "a": "KkMYYrOmlxA",
+  "b": "vHi_85jheeM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Mass-for-kids series, different topics"
+ },
+ {
+  "a": "RXZB9SDku54",
+  "b": "vHi_85jheeM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Mass-for-kids series, different topics"
+ },
+ {
+  "a": "vHi_85jheeM",
+  "b": "PkXsVkaUmWs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Mass-for-kids series, different topics"
+ },
+ {
+  "a": "Z3DCwYhEtXc",
+  "b": "agPVYfns2rI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same story (Guadalupe), entirely different visuals"
+ },
+ {
+  "a": "fYDqamY1h1U",
+  "b": "Jzwn477ZJbE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "ask-a-priest series, different question"
+ },
+ {
+  "a": "Kc0LVRqBNyM",
+  "b": "qU6kOioomgQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "glorious mysteries series, different mystery"
+ },
+ {
+  "a": "RFWgNIiDepA",
+  "b": "qU6kOioomgQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "glorious mysteries series, different mystery"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TOwrQEC_WAQ",
+  "b": "lOg94FscnY0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "remix of the song; same thumbnail but different footage in every frame"
+ },
+ {
+  "a": "ux_nGT4m8ag",
+  "b": "X02ZfnvQ4ro",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 1/2 same footage, 3/4 different shot; new thumbnail"
+ },
+ {
+  "a": "CvkobScPJPk",
+  "b": "MlnkOyJ-ei0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "bBu-WO0-Cx4",
+  "b": "Ribb1VLUiXc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/2, 3/4 same; 1/4 a different shot"
+ },
+ {
+  "a": "-6OzmxQ8jS0",
+  "b": "uhgWInemgKU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "mUnm71-8Lb8",
+  "b": "8S8oJPD5yGE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "MEJ4Se_TSNA",
+  "b": "hY_7L2DdVsA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage mostly; 1/2 shows glow-in-the-dark dance shot instead of close-up"
+ },
+ {
+  "a": "j-_vBie9k-A",
+  "b": "TgtShtLIVPg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "MaMHvBZS-eg",
+  "b": "NMOj0-fa5rs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "TlnSXcRHP00",
+  "b": "rwih7k52snk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames; timer graphic slightly smaller; new title"
+ }
+]

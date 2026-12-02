@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YtuAITibmqU",
+  "b": "3qxGh6pf9UE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same thumbnail and pizza characters, but all three frames show different shots; different story"
+ },
+ {
+  "a": "WbHVnzrGb8g",
+  "b": "IqeUQZ8BXIc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Santa shots identical; elf shots differ (red-coat vs blue-coat elf, other character at 3/4); unsure if shots swapped or redrawn"
+ },
+ {
+  "a": "8QJ6q8ERPe4",
+  "b": "AMRzIbtW5iY",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "thumbnail, 1/2 and 3/4 frames identical; only the pink plush shot redrawn with glow and stitches"
+ },
+ {
+  "a": "U5N-Gqa0wP8",
+  "b": "xhmb_JvVcuY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all three frames identical incl. lyrics; only thumbnail differs"
+ },
+ {
+  "a": "tvIu28NiLnU",
+  "b": "uN-7vouW1uU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same title and length; frames identical, 3/4 game screen in slightly different state"
+ },
+ {
+  "a": "Dv8IuutvBOc",
+  "b": "b9jXB-ngAQk",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "thumbnail, 1/4, 1/2 identical; 3/4 same shower shot with different pose, likely timing"
+ },
+ {
+  "a": "6eznqz-xssg",
+  "b": "m4RoQnUTqs8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same disco set and shots, faces changed (nose vs face parts missing), captions replaced by banner; new song variant"
+ },
+ {
+  "a": "vxRKaCpITNg",
+  "b": "SahhNtnDONA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "uUqETbB7gu0",
+  "b": "toHVusFPXbA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "tHB7LDB4tZ0",
+  "b": "WoObgPw02KI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail and characters sharing a toy, but frames show different animation; 40 vs 47 s"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "a": "YcZTyU3_mS0",
+  "b": "XU1GE_q8iaw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Woody shorts: Rome vs Gabby gator"
+ },
+ {
+  "a": "4Adk7twODFQ",
+  "b": "IKqS4T7N1LE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Woody shorts: magician trap vs treasure hunt"
+ },
+ {
+  "a": "UGXd09Bur2U",
+  "b": "4Adk7twODFQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Woody shorts: bowling vs magician trap"
+ },
+ {
+  "a": "7Q8aVNnCRUk",
+  "b": "XU1GE_q8iaw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Woody shorts: spa vs Gabby gator scenes"
+ },
+ {
+  "a": "mSRThibZu6A",
+  "b": "Qtid8zJAQgo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Woody shorts: magician vs Wally tree scenes"
+ }
+]

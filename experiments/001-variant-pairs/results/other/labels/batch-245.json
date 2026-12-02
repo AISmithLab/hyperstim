@@ -1,0 +1,16 @@
+[
+ {
+  "a": "Ifgs17SYnLw",
+  "b": "W3MZCsRJJws",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Baa Baa Black Sheep; farm with baby and wolf vs farmer and colored sheep, different animation."
+ },
+ {
+  "a": "ZZnWQjaj1oc",
+  "b": "W3MZCsRJJws",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Baa Baa Black Sheep; rainbow sheep and truck vs farmer with colored sheep, different animation."
+ }
+]

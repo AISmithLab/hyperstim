@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WKCltQL-DeA",
+  "b": "CA5vvbOY5dQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sheriff Labrador shorts, different stories and scenes (copying vs cooking)"
+ },
+ {
+  "a": "EARSewTnKLM",
+  "b": "RgPLggLTMfk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series, obstacle challenge vs baby alien; different animation"
+ },
+ {
+  "a": "QlJhEiH9EKs",
+  "b": "L-A_xl8GrTI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "similar 'which one is real' idea, but different scenes and characters"
+ },
+ {
+  "a": "7lLmpPM0avY",
+  "b": "l5dT5Se4TEc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same sharing theme, different animation and scenes"
+ },
+ {
+  "a": "HOXV--Z_u4c",
+  "b": "7lLmpPM0avY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same sharing theme and title card frame, different scenes"
+ },
+ {
+  "a": "c12gcZk9t8Q",
+  "b": "JrQxIYvCTLY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different safety stories (climbing vs strangers), different animation"
+ },
+ {
+  "a": "K966W-l1a3U",
+  "b": "Oy2InGkOGcM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different stories in same series template, frames differ"
+ },
+ {
+  "a": "gmGMdar6SJ0",
+  "b": "nF0x_vvjOAA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and exact length, 3/4 frame identical, 1/4 and 1/2 frames differ; maybe re-upload with offset"
+ },
+ {
+  "a": "vd2LRIMm4cI",
+  "b": "ijfCmazO8wA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different manners episodes (friends vs library), different animation"
+ },
+ {
+  "a": "YkxDeqJBwTk",
+  "b": "2B2kp2kHH98",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different safety episodes (manhole vs washing machine)"
+ }
+]

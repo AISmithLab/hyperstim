@@ -1,0 +1,65 @@
+[
+ {
+  "a": "vxYeqsUPr0g",
+  "b": "44PaIc4ZC4g",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "frames identical; new thumbnail with Gecko and new title"
+ },
+ {
+  "a": "Vfxey-O_0mA",
+  "b": "qI3Y7HExfE4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same five-vehicles counting format; trucks vs buses, different animation"
+ },
+ {
+  "a": "KnLXvnFqAnk",
+  "b": "Re2hbDg1V7Y",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same bus characters, bus stop and night scenes; buses repainted rainbow/polka dots; frame timing differs"
+ },
+ {
+  "a": "Vfxey-O_0mA",
+  "b": "Re2hbDg1V7Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same five-vehicles counting format; trucks vs buses, different animation"
+ },
+ {
+  "a": "k-BNzvpCTvc",
+  "b": "5wFMwiopzrs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Gecko's Garage songs; baby truck birthday vs monster truck stunts, different content"
+ },
+ {
+  "a": "Vfxey-O_0mA",
+  "b": "-ipnzhsiPJc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "five trucks counting songs; B has big numbers and lyrics, different animation"
+ },
+ {
+  "a": "qI3Y7HExfE4",
+  "b": "mpxEYmwFDl4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same five-vehicles counting format; buses vs dump trucks, different animation"
+ },
+ {
+  "a": "Ixb965Qt6R8",
+  "b": "k-BNzvpCTvc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Gecko's Garage songs; monster truck stunts vs baby truck birthday, different content"
+ },
+ {
+  "a": "tkDlj3lHda0",
+  "b": "JcAWafa3mBM",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "both rainbow versions of school bus animation; different rainbow paint, B shows fence and slide shots; timing differs"
+ }
+]

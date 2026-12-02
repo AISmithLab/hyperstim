@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Yl36e5qtQSU",
+  "b": "jop5AVyk5XY",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same birthday song, different animation and characters"
+ },
+ {
+  "a": "VxXdaJMSJxQ",
+  "b": "ZnnMP8vlzYk",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same animation and timing; A adds live-action dancing kids composited over most of the picture"
+ },
+ {
+  "a": "IMkqsERvefE",
+  "b": "7HW8HB7uFQo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots with lyrics; B 23s longer with extra/reordered shots"
+ },
+ {
+  "a": "v5E6w78QAbA",
+  "b": "-3EHLSKNa08",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "same animation; B adds lyric subtitles"
+ },
+ {
+  "a": "6UvgHVXlwSg",
+  "b": "0ZsA0F8S3RE",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same animation, frames identical; small length difference (intro/end)"
+ },
+ {
+  "a": "5ob2YpTABG4",
+  "b": "qhSFM_8_7Cc",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same bus animation, frames identical; slightly shorter"
+ },
+ {
+  "a": "Bs6CzbfeqmA",
+  "b": "i3sJG9WhWOo",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "2022 vs 2023 versions, completely different animation"
+ },
+ {
+  "a": "SNjR-WNKVuA",
+  "b": "bC1PBHglwDU",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same nursery rhyme, different animation and characters"
+ },
+ {
+  "a": "FGe3XQuGh3U",
+  "b": "XhBf1acVj1Y",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "same animation; B adds lyric subtitles, slightly shorter"
+ },
+ {
+  "a": "OMcV3o4ju9g",
+  "b": "btgUCmcDSFo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same stadium crowd set and characters, different chants (ABC vs bubbles)"
+ }
+]

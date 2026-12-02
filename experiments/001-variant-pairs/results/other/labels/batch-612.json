@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Gb9iqfwyLHI",
+  "b": "8F2YCdQFisI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Tony's Sketchbook episodes, shared intro and end card, different stories."
+ },
+ {
+  "a": "Gb9iqfwyLHI",
+  "b": "FiwCRC-XPbs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Tony's Sketchbook episodes, shared intro and end card, different stories."
+ },
+ {
+  "a": "8F2YCdQFisI",
+  "b": "s8KazkV_Y8g",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Tony's Sketchbook episodes, shared intro and end card, different stories."
+ },
+ {
+  "a": "BKuAP41wDpQ",
+  "b": "tTrdLhssLVE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Sunny Bank Garden episodes, different content."
+ },
+ {
+  "a": "Gb9iqfwyLHI",
+  "b": "s8KazkV_Y8g",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Tony's Sketchbook episodes, shared intro and end card, different stories."
+ },
+ {
+  "a": "8F2YCdQFisI",
+  "b": "FiwCRC-XPbs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Tony's Sketchbook episodes, shared intro and end card, different stories."
+ },
+ {
+  "a": "FiwCRC-XPbs",
+  "b": "s8KazkV_Y8g",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Tony's Sketchbook episodes, shared intro and end card, different stories."
+ },
+ {
+  "a": "va6F6VHIEc4",
+  "b": "boL5iAkXsbs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Ronja episodes."
+ },
+ {
+  "a": "WiBkWg_PeLc",
+  "b": "5AoKnIepO8k",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Woolly and Tig episodes; shared opening shot, different outings."
+ },
+ {
+  "a": "Yxx5ytrbY4A",
+  "b": "tTrdLhssLVE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Sunny Bank songs compilation vs episode; no shared frames seen."
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ciQmET2tV4M",
+  "b": "BKtsPi-tVPQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, new title"
+ },
+ {
+  "a": "QIahCi__4s8",
+  "b": "WSfQJCccjd8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same animation and frames; B pillarboxed, new thumbnail"
+ },
+ {
+  "a": "A7uE9K-TB88",
+  "b": "Tbmd2PXWadI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same animation, lowercase word text changed to uppercase and a different child face patched in"
+ },
+ {
+  "a": "wGT75HRw6Pk",
+  "b": "f3kXgvM6nRg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames, new thumbnail with word text"
+ },
+ {
+  "a": "aD2CA2dSJQE",
+  "b": "8AEQcagTtKU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same maze animation, letters changed and different child face patched in, B pillarboxed"
+ },
+ {
+  "a": "7y24h7dISfk",
+  "b": "zsZdphhYj9k",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots, word text recased, different child in live insert, B pillarboxed"
+ },
+ {
+  "a": "Zoc06FOwYZY",
+  "b": "2ufDVoASyHs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same jungle shots with different child face; 1/2 frame differs (goat vs giraffe)"
+ },
+ {
+  "a": "wlh4kI_ZsUg",
+  "b": "w7Z6PTwEj0Y",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same animation in two of three frames; 1/4 shot differs, B has subtitles"
+ },
+ {
+  "a": "hYA2RSHXVB8",
+  "b": "m_TV2XV876o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames with same subtitles, same length"
+ },
+ {
+  "a": "8QxJ8yBsZv4",
+  "b": "aD2CA2dSJQE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same maze animation, letters changed and different child face patched in, A pillarboxed"
+ }
+]

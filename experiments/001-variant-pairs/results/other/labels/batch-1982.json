@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0LWWHJJHB3Q",
+  "b": "DmnSz7X2Ipw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions"
+ },
+ {
+  "a": "Fvq0WPwpGjc",
+  "b": "vkUguYEdszc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 shows a different shot (hand-washing close-up vs mirror)"
+ },
+ {
+  "a": "3YGsKgrtpfI",
+  "b": "kFBndRThZ0o",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same pool song footage but frames show different shots at each position; possibly reordered or recut"
+ },
+ {
+  "a": "X51wfemvP8w",
+  "b": "AL1BT4Etlr4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions"
+ },
+ {
+  "a": "TES50uKpRDI",
+  "b": "AfW5-QXdn60",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions"
+ },
+ {
+  "a": "kFBndRThZ0o",
+  "b": "PdzUU-erc6A",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same pool song footage but different shots at each position; possibly reordered or recut"
+ },
+ {
+  "a": "Mvd6OA36tFA",
+  "b": "AwEQ3PC-jwI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames; only thumbnail differs"
+ },
+ {
+  "a": "fJ-J7rkZSCU",
+  "b": "XFbt8l0e43k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "first shots match (xylophone, balloon) but later frames differ; possibly recut"
+ },
+ {
+  "a": "CZfmr2pcdPU",
+  "b": "DmnSz7X2Ipw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions"
+ },
+ {
+  "a": "Mp0FWP33FZw",
+  "b": "f8IAuyn87U8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "two color-ball episodes, different content and length"
+ }
+]

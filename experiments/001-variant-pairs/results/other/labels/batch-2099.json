@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0lpuzXEhIrU",
+  "b": "q8L3lTzhOo8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 frame shows different moment, dog looks darker; same length and title; likely same video, measure"
+ },
+ {
+  "a": "9e-GlyOY8KE",
+  "b": "q8L3lTzhOo8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 3/4 frames show different moments, dog looks darker; same length; likely same video, measure"
+ },
+ {
+  "a": "kLLarDvj8N8",
+  "b": "BCbNZEHOWSE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same title and length but all frames show different shots of the same series footage; possibly reordered"
+ },
+ {
+  "a": "TnhSYbKY1WM",
+  "b": "lm9Unj3MqWY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in all four images; same title and length"
+ },
+ {
+  "a": "hdvV4xTSKkg",
+  "b": "O77RdGbyFIw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in all four images; same title and length"
+ },
+ {
+  "a": "mJ6zYmL9-2g",
+  "b": "Yp81qeOIDkE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same title and length, different frames at 1/4, 1/2, 3/4 (same characters); possibly shots reordered"
+ },
+ {
+  "a": "3JYieHe4M0k",
+  "b": "RtcmsuAUqKA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in all four images; same title and length"
+ },
+ {
+  "a": "O77RdGbyFIw",
+  "b": "TKC64mefiBE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in all four images; same title and length"
+ },
+ {
+  "a": "fLbl53LT0aQ",
+  "b": "3cb3srN-vuA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in all four images; same title and length"
+ },
+ {
+  "a": "fGGkK9s9k6M",
+  "b": "lGSbjoW2k7Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in all four images; same title and length"
+ }
+]

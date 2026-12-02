@@ -1,0 +1,72 @@
+[
+ {
+  "a": "U-B0kPjr32Q",
+  "b": "XK2RRF0cl9g",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same Lost Color song and thumbnail idea, frames differ (snow vs park scenes), different lengths"
+ },
+ {
+  "a": "vLoKUtE-K1w",
+  "b": "ChbefOoSZB8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "'Who is it?' series template, Santa vs police officer content"
+ },
+ {
+  "a": "etR1a0qQb7c",
+  "b": "5BN2CVc__pg",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "same ants song footage; A is a longer 210 s version, B a 102 s cut"
+ },
+ {
+  "a": "rTiwHWqTX9Q",
+  "b": "1963RaqNaXg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "'Where is' series, different stories and scenes"
+ },
+ {
+  "a": "y6w09GASyxk",
+  "b": "xz_w0LXHwfg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "rescue team color series, different scenes"
+ },
+ {
+  "a": "9msNoC7mD6k",
+  "b": "rTiwHWqTX9Q",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "snowman and silhouette-box scenes appear in both, cut differently; worth measuring"
+ },
+ {
+  "a": "9msNoC7mD6k",
+  "b": "4xs-HERTgbs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same series and length, different scenes"
+ },
+ {
+  "a": "Bkz0B7pUF9M",
+  "b": "Nci5y_g4YOw",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "117 s song inside a 501 s compilation"
+ },
+ {
+  "a": "SM960_VJsH8",
+  "b": "NGRRhDEGRxw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "rescue team series, Christmas vs other episode, different scenes"
+ },
+ {
+  "a": "8Tcexo40iv4",
+  "b": "aDpu71j4Jik",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "'Go away' song pattern, mosquito vs monster, different animation"
+ }
+]

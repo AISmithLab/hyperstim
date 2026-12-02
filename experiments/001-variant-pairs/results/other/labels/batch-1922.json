@@ -1,0 +1,44 @@
+[
+ {
+  "a": "hVh8DDpVktg",
+  "b": "0-ILd9pSn1g",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "family episode vs jelly beans/cars compilation; no shared frames visible"
+ },
+ {
+  "a": "hVh8DDpVktg",
+  "b": "8gX79dy_JRA",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "family episode vs candy compilation; no shared frames visible"
+ },
+ {
+  "a": "8gX79dy_JRA",
+  "b": "0-ILd9pSn1g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two finger family compilations, candy vs jelly beans/cars"
+ },
+ {
+  "a": "3lodAN8DI0o",
+  "b": "0-ILd9pSn1g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two finger family compilations, cupcakes vs jelly beans/cars"
+ },
+ {
+  "a": "8gX79dy_JRA",
+  "b": "spEKxrw-X_A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two finger family compilations, candy vs robots/fruits"
+ },
+ {
+  "a": "8gX79dy_JRA",
+  "b": "3lodAN8DI0o",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two finger family compilations, candy vs cupcakes"
+ }
+]

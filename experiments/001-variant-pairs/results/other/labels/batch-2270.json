@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rmaiU5RhvSA",
+  "b": "cOKBFj8abiI",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames throughout; only channel name in title differs"
+ },
+ {
+  "a": "Qhm1yViw5n4",
+  "b": "vEAOZjK3l7E",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length; intro differs, ambulance scene timing shifted"
+ },
+ {
+  "a": "Mm1UTmpf5no",
+  "b": "hU34R13p3lU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length and opening scenes; later scenes differ, possibly intro swapped"
+ },
+ {
+  "a": "kZCl6j2gV-A",
+  "b": "55g80wSt-2M",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "colors song, different animation"
+ },
+ {
+  "a": "afjjBE54mts",
+  "b": "j2J-Tv5jLXc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "TT6svD52D_c",
+  "b": "CkEfsogVYpM",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same show style, different songs"
+ },
+ {
+  "a": "LJxg8IE6jZY",
+  "b": "7FnHFZvUp8U",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames; only thumbnail colors differ"
+ },
+ {
+  "a": "hykz3oNiG_4",
+  "b": "jrc4lZV03eY",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different songs"
+ },
+ {
+  "a": "AygaDaL-XTY",
+  "b": "CkEfsogVYpM",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different songs"
+ },
+ {
+  "a": "cO_iVKWtY7E",
+  "b": "8F-CjKG5ljk",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same show style, different safety songs"
+ }
+]

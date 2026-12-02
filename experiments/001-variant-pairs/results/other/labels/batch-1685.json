@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BNaFew5RleA",
+  "b": "10hgfQ-MccQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same title, thumbnail and length, but frames show different shots and characters (baby/mom vs chick/dad/girl)"
+ },
+ {
+  "a": "u93dCfcgBBA",
+  "b": "6CsQu4Qnyi4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same dentist scenes and shots; title changed, no visible change in frames"
+ },
+ {
+  "a": "jWT1t2eR-30",
+  "b": "2HOo5_Oi58o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "4CxNu3KZ7Ds",
+  "b": "P0e1_nXQ8CM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and lyrics; only thumbnail and channel branding in title changed"
+ },
+ {
+  "a": "cUPFvh6wL7g",
+  "b": "-hpW87fKsLE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song and length but all three frames show different beach shots"
+ },
+ {
+  "a": "Kg9nKK8JERU",
+  "b": "6Ad37aJ5HKQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "3/4 cupcake shot with same caption matches; 1/4 and 1/2 show different shots (wide stand vs close-ups)"
+ },
+ {
+  "a": "sLsjlC96S3Y",
+  "b": "ZBp-sa_t9bw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 shots identical; 1/4 shot differs (bike fall vs play), same length"
+ },
+ {
+  "a": "ro7qzXrVkR8",
+  "b": "WsKaDeyasm4",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same potty scenes, B 8s longer with lyric captions visible; other shots differ, may be re-cut"
+ },
+ {
+  "a": "PSP41rFG1rs",
+  "b": "iFSr4H8AeWA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different mermaid songs with the same Little Angel characters"
+ },
+ {
+  "a": "yBRjA7aa2EI",
+  "b": "yYjrSsPBP54",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different shorts (Mommy song vs seat belt), different scenes"
+ }
+]

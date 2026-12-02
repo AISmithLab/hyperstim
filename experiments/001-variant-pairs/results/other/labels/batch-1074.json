@@ -1,0 +1,8 @@
+[
+ {"a": "oDrrReinVnU", "b": "tVQQwHBSr9A", "label": "same-song", "confidence": 0.8, "note": "Same song; red bus vs blue bus with different scenes and characters, different animation."},
+ {"a": "QkHP7D43QXE", "b": "h1wguSn9re8", "label": "same-song", "confidence": 0.7, "note": "Same song; pink bus street scenes vs purple bus interior, fire truck and lift scenes; shots don't match."},
+ {"a": "h1wguSn9re8", "b": "Fu1uqVB2rIk", "label": "same-song", "confidence": 0.8, "note": "Same song; purple bus with lift scene vs teal bus on bridge with ducks, different animation."},
+ {"a": "QkHP7D43QXE", "b": "Fu1uqVB2rIk", "label": "same-song", "confidence": 0.8, "note": "Same song; pink bus street scenes vs teal bus bridge and ducks, different animation."},
+ {"a": "Km8bci_pjd0", "b": "4zaWAz8dd3Q", "label": "same-song", "confidence": 0.8, "note": "Same song, both karaoke lyrics; purple bus with lift vs teal bus with ducks, different animation."},
+ {"a": "LZdBXmvFvyg", "b": "Kb0BDAV2nGA", "label": "re-upload", "confidence": 0.85, "note": "Identical frames and length; only title changed."}
+]

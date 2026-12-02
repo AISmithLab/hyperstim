@@ -1,0 +1,11 @@
+[
+{"a":"udCw7j2eXiE","b":"8tiEFoDUdgg","label":"re-upload","confidence":0.85,"note":"same live-action green-screen footage in all frames, only title changed"},
+{"a":"XcVqnj39_uE","b":"vgR8BWEtiow","label":"re-upload","confidence":0.9,"note":"all four frames identical"},
+{"a":"i2Sjb84xgNA","b":"zu1ozKM5aZI","label":"re-edit","confidence":0.5,"note":"shared vampire and princess clips, but B shows vampire where A shows finger-puppet hand; shots swapped"},
+{"a":"OlGL6-a8QrY","b":"zQbszu2tJQs","label":"re-edit","confidence":0.5,"note":"same opening shots, B longer (43 vs 30 s) with new costume heroes added later"},
+{"a":"3Uqf9PKt1fA","b":"MA0rElVVjcc","label":"re-edit","confidence":0.45,"note":"same opening shots, later shots differ (monkey vs frog-suit girl, new emoji scene)"},
+{"a":"qIlpEyy4cYk","b":"T8fW4M3FObc","label":"re-upload","confidence":0.9,"note":"all four frames identical"},
+{"a":"gvaxjwxfdAA","b":"EzG7ljUaAI4","label":"re-upload","confidence":0.85,"note":"all four frames the same footage, tiny timing difference at 3/4"},
+{"a":"5SBrfS3ACZ4","b":"q3IeVcdliD0","label":"same-template","confidence":0.6,"note":"same carnival-song green-screen frame format, different kids and costumes in every frame"},
+{"a":"06yfR3xUmn0","b":"DPPuW61Mt7w","label":"same-song","confidence":0.55,"note":"same title, different live-action footage: girl with ball on street vs dad and girls in park"}
+]

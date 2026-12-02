@@ -1,0 +1,44 @@
+[
+ {
+  "a": "ZOBOQ6LvmpU",
+  "b": "W5-m8ZxS2fU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treehouse episodes, different content"
+ },
+ {
+  "a": "W5-m8ZxS2fU",
+  "b": "i08kE4DYSIU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treehouse episodes, different content"
+ },
+ {
+  "a": "W5-m8ZxS2fU",
+  "b": "FoEJpKul_eY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treehouse episodes, different content"
+ },
+ {
+  "a": "yc1CTs_5lDg",
+  "b": "W5-m8ZxS2fU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treehouse episodes, different content"
+ },
+ {
+  "a": "W5-m8ZxS2fU",
+  "b": "adjUr_ArgNA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treehouse episodes, different content"
+ },
+ {
+  "a": "N6c71foUK6w",
+  "b": "W5-m8ZxS2fU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treehouse episodes, different content"
+ }
+]

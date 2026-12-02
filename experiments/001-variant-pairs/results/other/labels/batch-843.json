@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4798RQVuizM",
+  "b": "Y77usRdFUB4",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Apples and Bananas, different animation"
+ },
+ {
+  "a": "Y77usRdFUB4",
+  "b": "cfzI4FdjPDM",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Apples and Bananas, different animation (2D JJ vs fruit stack)"
+ },
+ {
+  "a": "0_xdzf8BHVk",
+  "b": "Yipx8wN4mV8",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs, different scenes"
+ },
+ {
+  "a": "OiMsTdf3pEE",
+  "b": "uFW-CM2CaUk",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Little Angel shorts, different scenes"
+ },
+ {
+  "a": "EgU5iHmIcC8",
+  "b": "gRbtP1oqFKU",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Little Angel shorts, different scenes"
+ },
+ {
+  "a": "EgU5iHmIcC8",
+  "b": "e1aleUYN4UY",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Little Angel shorts, different scenes"
+ },
+ {
+  "a": "e1aleUYN4UY",
+  "b": "OiMsTdf3pEE",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Little Angel shorts, different scenes"
+ },
+ {
+  "a": "gRbtP1oqFKU",
+  "b": "e1aleUYN4UY",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Little Angel shorts, different scenes"
+ },
+ {
+  "a": "88fQrnSbtoM",
+  "b": "uFW-CM2CaUk",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Little Angel shorts, different scenes"
+ },
+ {
+  "a": "e1aleUYN4UY",
+  "b": "D9StQhA65Mo",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Little Angel shorts, different scenes"
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {"a":"oNtscMsdWVM","b":"rU3wO8Q3l-k","label":"same-template","confidence":0.6,"note":"same Ninja ad kitchen shoot, different footage and recipe"},
+ {"a":"7DeB8qnPyAc","b":"EY1NDZkvYwM","label":"same-template","confidence":0.6,"note":"Roblox shorts series, different scenes and song"},
+ {"a":"YG_I-ryZFl0","b":"i-1OzCBGNd8","label":"re-upload","confidence":0.8,"note":"frames at 1/4, 1/2, 3/4 identical; only thumbnail and title differ"},
+ {"a":"IXQx4M32mQQ","b":"YgKcQWXoNHw","label":"unrelated","confidence":0.85,"note":"chocolate making vs helicopter ride"},
+ {"a":"hYMWO1YphEI","b":"eZl5AtFaOBE","label":"re-upload","confidence":0.85,"note":"same volcano clip, frames identical; new title"},
+ {"a":"G4O93ZwGUgM","b":"4JwTyOcbwUQ","label":"unrelated","confidence":0.85,"note":"affirmations outdoors vs painting indoors"},
+ {"a":"1lPsOXZF52I","b":"xPQtoIF0EgU","label":"unrelated","confidence":0.75,"note":"different live-action outings, different footage"},
+ {"a":"Wr1CW0jriHk","b":"6s-JLTKIKwk","label":"same-template","confidence":0.7,"note":"same set and outfit, different toy rescue content"},
+ {"a":"DcYi-lndx5Q","b":"t6puECkuQOA","label":"same-template","confidence":0.85,"note":"Blippi Wonders episodes, shared intro shot, different topics"},
+ {"a":"maxev2ISX3Y","b":"M60yp1lJ6-Y","label":"same-template","confidence":0.5,"note":"same indoor playground shoot, different shots and lengths"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sltQa-Vnheo",
+  "b": "KxaSYoofsw0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same book, read-aloud vs new Christmas animation; different scenes"
+ },
+ {
+  "a": "bHP44blI3mM",
+  "b": "txgZP3uL7n8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same book, page read-aloud vs new animation of the art"
+ },
+ {
+  "a": "RaBDZDK2DiE",
+  "b": "VAgJl1o-gcA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "baby shark style song template, crabs vs shrimp, different shots"
+ },
+ {
+  "a": "7oLZa4WzaJw",
+  "b": "jow6tlnI_Xo",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same book, page read-aloud vs new animation; different frames"
+ },
+ {
+  "a": "kqgtV9wKlj8",
+  "b": "LilqlaWnaX8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same book, read-aloud vs new animated version; different scenes"
+ },
+ {
+  "a": "MyS8taF8S2E",
+  "b": "e8Ia-2cOaGM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same book, page read-aloud vs new animation"
+ },
+ {
+  "a": "3nREM2-LVOY",
+  "b": "5yER4hRDgBQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "alphabet series, letter A vs letter B"
+ },
+ {
+  "a": "cP-y40Kiuag",
+  "b": "hMOiUsIvQFA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "read-aloud series, two different Pigeon books"
+ },
+ {
+  "a": "EUpyBLkgsB4",
+  "b": "FyXtHPpgapg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same book, page read-aloud vs new animation; different frames"
+ },
+ {
+  "a": "fOunbbJHa38",
+  "b": "Xkt0yOLc3v8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "read-aloud series, two different Leslie Patricelli books"
+ }
+]

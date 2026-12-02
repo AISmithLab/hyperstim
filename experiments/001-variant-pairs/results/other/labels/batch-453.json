@@ -1,0 +1,72 @@
+[
+ {
+  "a": "awbdtun_RrI",
+  "b": "lkm2h3KNW4E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same owl footage; B adds an orange in the owl's hands at 1/2; letter may change upper to lower case"
+ },
+ {
+  "a": "qyKeKgQtr3Y",
+  "b": "R-eFZeutaJs",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames at all positions; new title and thumbnail"
+ },
+ {
+  "a": "LTdISAPGiFw",
+  "b": "p43MBPcOQa0",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same baby footage; uppercase vs lowercase letter version, likely only the on-screen letter differs"
+ },
+ {
+  "a": "xQiGgIDnq3c",
+  "b": "FvlNFJO3nQ0",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same shots; B shows lyrics captions, A none; A has logo intro at 1/4"
+ },
+ {
+  "a": "qyKeKgQtr3Y",
+  "b": "CNTqMZqPAFc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames at all positions; new title and thumbnail"
+ },
+ {
+  "a": "f3kXgvM6nRg",
+  "b": "lkm2h3KNW4E",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "both lowercase versions; same frames incl. orange; new title and thumbnail"
+ },
+ {
+  "a": "qyKeKgQtr3Y",
+  "b": "vZbzGI8yEFA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames at all positions; new title and thumbnail"
+ },
+ {
+  "a": "awbdtun_RrI",
+  "b": "wGT75HRw6Pk",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same owl footage; uppercase vs lowercase letter version, only the on-screen letter seems to differ"
+ },
+ {
+  "a": "awbdtun_RrI",
+  "b": "f3kXgvM6nRg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same owl footage; B adds an orange at 1/2; uppercase vs lowercase letter"
+ },
+ {
+  "a": "VZmQz6f7OHo",
+  "b": "GaZyCtbBVIU",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same song, same length, same Pocoyo Christmas set; frames at 1/4-3/4 show different shots"
+ }
+]

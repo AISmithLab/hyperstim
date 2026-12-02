@@ -1,0 +1,16 @@
+[
+ {
+  "a": "UC6MJNB_vMI",
+  "b": "9UoaNIqKjoM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Halloween shorts (spooky monsters vs Yes Papa), different shots."
+ },
+ {
+  "a": "tjbcG3Y_xws",
+  "b": "2dUISktjyMs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Christmas shorts (We Wish You vs Yes Papa), different shots."
+ }
+]

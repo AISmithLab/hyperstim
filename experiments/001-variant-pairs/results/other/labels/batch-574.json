@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-gNbvH-46KU",
+  "b": "ih7jCfzDB04",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "pKs2jq1oEm4",
+  "b": "5APfFrOfdOc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "1i0zuXAL-TM",
+  "b": "2rsH8sCB_mM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "pKs2jq1oEm4",
+  "b": "2rsH8sCB_mM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "pKs2jq1oEm4",
+  "b": "-gNbvH-46KU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "1i0zuXAL-TM",
+  "b": "5APfFrOfdOc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "ih7jCfzDB04",
+  "b": "RazbQ8NkSjs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "pKs2jq1oEm4",
+  "b": "KRPIa79xPGE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "akArVgIX_FA",
+  "b": "ylk4NQU2etI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "1i0zuXAL-TM",
+  "b": "-gNbvH-46KU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ynifr-La_RQ",
+  "b": "HF8WmP0YgHc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "lollipop song, different animation"
+ },
+ {
+  "a": "sZNvNoSjZBs",
+  "b": "d3DGQjJaSb0",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "A's cave hammer and numbered eggs shots appear in longer B"
+ },
+ {
+  "a": "wW5S_VQowTE",
+  "b": "m3mHn_Yymuc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "finger family, bottles vs puppets, different animation"
+ },
+ {
+  "a": "Itlcfv9yqio",
+  "b": "HF8WmP0YgHc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters; A is teeth brushing, B lollipop song"
+ },
+ {
+  "a": "jiJwkm9XEqs",
+  "b": "GWzAIpl8iKc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "farm eggs song, different shots"
+ },
+ {
+  "a": "cjxALT5kWA8",
+  "b": "HF8WmP0YgHc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "ice pop vs lollipop, different animation"
+ },
+ {
+  "a": "_euYC2JgO04",
+  "b": "HF8WmP0YgHc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "lollipop song, different animation"
+ },
+ {
+  "a": "_ft6slog9EE",
+  "b": "7GkMrob6mcc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "ducks song, different animation"
+ },
+ {
+  "a": "jiJwkm9XEqs",
+  "b": "77v8PEOwfhU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "farm eggs song, different shots"
+ },
+ {
+  "a": "c87tIevv9dE",
+  "b": "HF8WmP0YgHc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "lollipop/ice pop song, different animation"
+ }
+]

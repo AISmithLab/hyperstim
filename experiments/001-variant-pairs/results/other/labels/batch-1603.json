@@ -1,0 +1,23 @@
+[
+ {
+  "a": "ZtvuZzYtpVg",
+  "b": "_-I22DdxgnU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series, Uncle vs Cousin, different characters and colors"
+ },
+ {
+  "a": "8MtAqcn31nk",
+  "b": "ZtvuZzYtpVg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series, Brother vs Uncle, different characters and colors"
+ },
+ {
+  "a": "BcybCuNgQlM",
+  "b": "HuDTqOAiVbw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Phonics series, letter F vs G"
+ }
+]

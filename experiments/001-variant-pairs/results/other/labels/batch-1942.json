@@ -1,0 +1,72 @@
+[
+ {
+  "a": "KXF-YW4qqDE",
+  "b": "VRxdHHF8N7s",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B long compilation includes A's drawing-pencils song (same cloud shot)"
+ },
+ {
+  "a": "6e91jFo7LNE",
+  "b": "rCcH_Y55HeI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B 26-min compilation led by the Copy Me song of A"
+ },
+ {
+  "a": "xrU-YT2pJ7o",
+  "b": "KXF-YW4qqDE",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "A long compilation includes the drawing-pencils song of B"
+ },
+ {
+  "a": "VRxdHHF8N7s",
+  "b": "lR6fZsdd5-U",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "two long color-song compilations, possibly overlapping songs"
+ },
+ {
+  "a": "FQ1Lxcic-NE",
+  "b": "3G9qa7PjntA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "two long repair-vehicles compilations, likely overlapping songs"
+ },
+ {
+  "a": "5tYmtFw12V4",
+  "b": "gu88nwA4LEc",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "two long body-puzzle compilations, mermaid song in both, different shots"
+ },
+ {
+  "a": "-h7fr0jn5_w",
+  "b": "tDue-A_H7Hs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "karaoke versions of different songs, same characters"
+ },
+ {
+  "a": "-lFMKBFDaTE",
+  "b": "_SjQAZ-Kl1M",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "two lost-baby compilations, different shots seen"
+ },
+ {
+  "a": "c8HWNewtvPU",
+  "b": "29aueCJvoTY",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "two school-bus compilations, different shots seen"
+ },
+ {
+  "a": "8R_45tUHLoA",
+  "b": "Jrmsyx1aMWo",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "two ambulance-lost-wheel compilations, same lead song, different other songs"
+ }
+]

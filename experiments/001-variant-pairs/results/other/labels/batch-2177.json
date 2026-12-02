@@ -1,0 +1,72 @@
+[
+ {
+  "a": "m4SkvAw5kMk",
+  "b": "KHkJw-ZwJCM",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same letter range, one moment matches, cards redrawn in a new theme; timing may differ"
+ },
+ {
+  "a": "xrQ5PzjfkQo",
+  "b": "xyM7luSFReU",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same letter range, same cards at same moments (same words), all cards redrawn in a new theme"
+ },
+ {
+  "a": "-OFL-3RAN-I",
+  "b": "ZgMbXNwAffg",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same letter range, R rabbit and recap card at same moments, cards redrawn Blur vs Circus theme"
+ },
+ {
+  "a": "juF1-llEcH4",
+  "b": "2FOxR5wFpS0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same alphabet-song series, different letter range"
+ },
+ {
+  "a": "2bN24fuslDA",
+  "b": "QDS4ebOlE0w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same alphabet-song series, different letter range"
+ },
+ {
+  "a": "l2uZkdSeZhc",
+  "b": "feAu2ZfM1ag",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same alphabet-song series, different letter range"
+ },
+ {
+  "a": "9ILY8KgBuwk",
+  "b": "t4H5dWfjAOQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same alphabet-song series, different letter range"
+ },
+ {
+  "a": "UKSGnGWvQUk",
+  "b": "LcRD2EA0Xew",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same alphabet-song series, different letter range"
+ },
+ {
+  "a": "t4H5dWfjAOQ",
+  "b": "c5smY0IzSm8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range and words, new theme, frames show different letters at each point"
+ },
+ {
+  "a": "BX2pr54N-ts",
+  "b": "7gzrrthorPo",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same letter range, one moment matches, cards redrawn in a new theme; timing may differ"
+ }
+]

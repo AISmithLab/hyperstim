@@ -1,0 +1,30 @@
+[
+ {
+  "a": "GliM7mj2D4o",
+  "b": "L0UiVJVaCwg",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Unicorn cake card vs birthday cake drawing, different footage"
+ },
+ {
+  "a": "BUpVWH854pY",
+  "b": "16TEJYup90M",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Different dot mandala pieces (red/white vs yellow spiral)"
+ },
+ {
+  "a": "za8QxTN_pyY",
+  "b": "qSdRN26KQ9E",
+  "label": "unrelated",
+  "confidence": 0.65,
+  "note": "Pink hearts bottle vs black bottle with dots, different footage"
+ },
+ {
+  "a": "qSdRN26KQ9E",
+  "b": "R4x_pNTxypo",
+  "label": "unrelated",
+  "confidence": 0.65,
+  "note": "Black dotted bottle vs blue painted bottle, different footage"
+ }
+]

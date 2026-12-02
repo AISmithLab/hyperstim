@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_sKUi44_55w",
+  "b": "BMcF1GtrPfM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same Elsa doll apartment makeover, remade with added shots"
+ },
+ {
+  "a": "D5PyQc-aKk4",
+  "b": "j3FAnY26KYQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same channel craft"
+ },
+ {
+  "a": "uJK4AZRUaBc",
+  "b": "W0lHJQi8V3A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "worksheet crafts"
+ },
+ {
+  "a": "DpKt-r6foBU",
+  "b": "j3FAnY26KYQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different crafts"
+ },
+ {
+  "a": "5LX8GWfqVew",
+  "b": "scFsuZzDUwo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "paper doll house"
+ },
+ {
+  "a": "rDnk__WNWHM",
+  "b": "ATS9v5Zulh8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crafts"
+ },
+ {
+  "a": "8LdjKbpDosE",
+  "b": "958wztLDFIs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crafts"
+ },
+ {
+  "a": "scFsuZzDUwo",
+  "b": "k6iDmsLqTjo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "paper doll house series"
+ },
+ {
+  "a": "B2Cij1Uv8pc",
+  "b": "JUGI03hhs1c",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crafts"
+ },
+ {
+  "a": "JaO8KAgty6M",
+  "b": "7j1qU0RN4Hw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crafts"
+ }
+]

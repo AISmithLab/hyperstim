@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FDk-RDLL8AY",
+  "b": "X4feqfCX0ws",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "n7UGD4Fv09g",
+  "b": "N_9A3gM9hK8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "xUs5p3xZa8U",
+  "b": "gJlyqLRfMQw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "gJlyqLRfMQw",
+  "b": "n7UGD4Fv09g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "24GJh2Z5ai0",
+  "b": "CyUP7ATEYk8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different puzzle episodes (ladybug vs fish), same host and format"
+ },
+ {
+  "a": "FDk-RDLL8AY",
+  "b": "xUs5p3xZa8U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "FDk-RDLL8AY",
+  "b": "nZLxSvkOwuE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "FDk-RDLL8AY",
+  "b": "gJlyqLRfMQw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "FDk-RDLL8AY",
+  "b": "N_9A3gM9hK8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "FDk-RDLL8AY",
+  "b": "n7UGD4Fv09g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uy2tmS7x3X8",
+  "b": "KbjaFWYstHA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same frames; one frame slightly zoomed or offset; new title only"
+ },
+ {
+  "a": "nahQtPdIfuY",
+  "b": "Sf6_wodmc1I",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shots except at 1/4 (group on sofa vs blue creature alone); possibly a swapped shot"
+ },
+ {
+  "a": "BVlgLaLVhJs",
+  "b": "UkNl1MlyqNc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Shared monkey and mouse shots; B shorter (15s vs 23s) with a different 1/4 shot; cut down"
+ },
+ {
+  "a": "KAxktfTjDVU",
+  "b": "1DY3grLpO5U",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames; new title"
+ },
+ {
+  "a": "DhJZ4TJ9QCs",
+  "b": "q_PsRpdBinE",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same shots, layout and bus; main blue monster replaced by blue-haired boy throughout"
+ },
+ {
+  "a": "c-YL9sbRx1M",
+  "b": "5bT5Xe4H8Ng",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames; only thumbnail differs"
+ },
+ {
+  "a": "ZJEaQSvyLRM",
+  "b": "6AyEeNvAr30",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shots except 1/4 (girl with brush vs boy with elephant); a shot swapped"
+ },
+ {
+  "a": "bVynLqyOyI4",
+  "b": "BbOL-fb2SoI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames; only thumbnail differs"
+ },
+ {
+  "a": "c-YL9sbRx1M",
+  "b": "QlIyyogotSg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames; only thumbnail differs"
+ },
+ {
+  "a": "qcVMGVlBzLs",
+  "b": "uCP9EtHBSUM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames; new title"
+ }
+]

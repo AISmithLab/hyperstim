@@ -1,0 +1,72 @@
+[
+ {
+  "a": "vNenF5bfLbM",
+  "b": "-IjPiOMSC8Y",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same bug song; A letterboxed with grasshopper, B full-frame with stick insect and caterpillar; different shots"
+ },
+ {
+  "a": "1iEhj5kuPAE",
+  "b": "T9qPZ4ytJMQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "two different good-habits songs on the same CheetahBoo template"
+ },
+ {
+  "a": "Bel0XTC4Coo",
+  "b": "n3KIAMQnXaA",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "ship and girl shots look identical; only the small top label changes (logo vs text); maybe re-upload"
+ },
+ {
+  "a": "_McZfdqyh1w",
+  "b": "MjXESpRVa2A",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "share the cheetah telescope intro; other shots differ (narwhals, red shark vs yellow and green sharks); B shorter"
+ },
+ {
+  "a": "lqPYmKbP0GY",
+  "b": "SwLK-t-bqW0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different good-habits songs (vegetables vs potty) on same template"
+ },
+ {
+  "a": "wAEUdFkpEoA",
+  "b": "cd3AzjNpk_Q",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "whale shark and grey shark shots identical; 3/4 sawshark shot differs in pose and background; B 11 s longer"
+ },
+ {
+  "a": "lqPYmKbP0GY",
+  "b": "1iEhj5kuPAE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different good-habits songs (vegetables vs clean up) on same template"
+ },
+ {
+  "a": "imtSNZ_hTfY",
+  "b": "_Toy4ThwsRo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two dinosaur fossil shorts with the same characters; different shots and story"
+ },
+ {
+  "a": "meM1pio8PoI",
+  "b": "ZQaU8fst2QE",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same cheer song, same length; thumbnail, 1/2 and 3/4 shots identical; one Olympic-flag shot replaced by pompom shot"
+ },
+ {
+  "a": "GwW1EgtqKxQ",
+  "b": "745OwoSzMKI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same bone song; only opening cheetah shot shared, other shots differ (crying in space vs triceratops)"
+ }
+]

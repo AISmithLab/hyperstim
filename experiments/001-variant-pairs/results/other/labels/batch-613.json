@@ -1,0 +1,72 @@
+[
+ {
+  "a": "seYWd6syUzI",
+  "b": "c7NG_T9iHM0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "WSfQJCccjd8",
+  "b": "h_yJSn2NF5U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail and title"
+ },
+ {
+  "a": "oxcP9hcrpZs",
+  "b": "V95Unn1fGAA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "RysFzMhYPo0",
+  "b": "JTnNCRxMK3k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "lower-case vs upper-case A version; 1/2 frame same apple, 3/4 shows different kid shot"
+ },
+ {
+  "a": "omGOlc13dzs",
+  "b": "sD5SMwh3pS4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "R5-4smh0Pdc",
+  "b": "PvOvzPffNKg",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "lower-case vs upper-case title; frames identical"
+ },
+ {
+  "a": "m-10E3ApeyM",
+  "b": "7ePyZJIIxis",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "7hwTntZoJXM",
+  "b": "OYAmeqKaiBw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "fyG5tKxWj4A",
+  "b": "0U6rOIE6RKI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "4704iSPqKRA",
+  "b": "vR7NhFUyBew",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "lower-case vs upper-case title; frames identical"
+ }
+]

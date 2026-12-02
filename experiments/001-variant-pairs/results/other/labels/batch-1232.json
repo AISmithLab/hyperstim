@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Q9Njj4is3Xw",
+  "b": "KymtfHAo25w",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cocoa Talk episodes, different guests and content on the same set"
+ },
+ {
+  "a": "v2pbZzx2w8k",
+  "b": "94gp4bhOUsk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "5 Min Family Devotional episodes, different stories, shared intro and outro"
+ },
+ {
+  "a": "KymtfHAo25w",
+  "b": "ARU6Ij-MBs0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cocoa Talk episodes, different guests"
+ },
+ {
+  "a": "k_7OLwYt0nE",
+  "b": "KymtfHAo25w",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cocoa Talk episodes, different guests"
+ },
+ {
+  "a": "29tS4yiUTbA",
+  "b": "3EXeEQ62kog",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "devotional series, different song/story, shared outro"
+ },
+ {
+  "a": "zuWWtLTgUlU",
+  "b": "Xw38_fClb3k",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Bible story shorts, shared end card"
+ },
+ {
+  "a": "lSIR8yALD-s",
+  "b": "3EXeEQ62kog",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "devotional series with recurring host and plane puppet segments, different stories"
+ },
+ {
+  "a": "R8qXbPHCqIM",
+  "b": "sriCOVPkS8w",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Advent candle prayer shorts, shared opening, different prayer and ending"
+ },
+ {
+  "a": "pqKdKwzXwvM",
+  "b": "By2OUcHvZPY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "5 Min Family Devotional episodes, different stories"
+ },
+ {
+  "a": "yV2IsHW-wh4",
+  "b": "s_q4raAu0Gc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cocoa Talk episodes, different guests"
+ }
+]

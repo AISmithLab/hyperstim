@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0_xdzf8BHVk",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "different songs and content: animated bedtime scene vs live-action popsicles"
+ },
+ {
+  "a": "Yipx8wN4mV8",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "animated space lullaby vs live-action popsicles"
+ },
+ {
+  "a": "e1aleUYN4UY",
+  "b": "uFW-CM2CaUk",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Little Angel shorts, different scenes and songs"
+ },
+ {
+  "a": "K4seGxrqH4I",
+  "b": "L_qEkmIQoBg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe series, different songs and scenes"
+ },
+ {
+  "a": "gXS_4QV0gAY",
+  "b": "cfzI4FdjPDM",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Apples and Bananas, different animation (3D mouse vs 2D fruit stack)"
+ },
+ {
+  "a": "4798RQVuizM",
+  "b": "cfzI4FdjPDM",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Apples and Bananas, different animation"
+ },
+ {
+  "a": "gXS_4QV0gAY",
+  "b": "Y77usRdFUB4",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Apples and Bananas, different animation (3D mouse vs 2D/live-action mix)"
+ },
+ {
+  "a": "OtkUAi1QX7Q",
+  "b": "kbMMTixebRE",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Wheels on the Bus, different CoComelon episodes and scenes"
+ },
+ {
+  "a": "gRbtP1oqFKU",
+  "b": "OiMsTdf3pEE",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Little Angel shorts, different scenes"
+ },
+ {
+  "a": "OtkUAi1QX7Q",
+  "b": "REqqPxwpEXA",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Wheels on the Bus, different CoComelon animation (fantasy animals)"
+ }
+]

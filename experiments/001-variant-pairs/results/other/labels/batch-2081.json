@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fy2Q2jDC8Z0",
+  "b": "-dhDrv6Obc0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "long Save-the-Earth compilation vs short Wheels on the Bus; bus shots look different"
+ },
+ {
+  "a": "QpFc4SibMDw",
+  "b": "CGaA0sgMClw",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "short ABC train vs 20-min compilation with other songs"
+ },
+ {
+  "a": "kIencOmw4Qo",
+  "b": "eVdYU4MK2q0",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "short surprise eggs vs 17-min compilation with other songs"
+ },
+ {
+  "a": "pbrutW5rvf0",
+  "b": "aMFywE8F2Wk",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short Alice the Camel vs 12-min compilation; B frames show other songs"
+ },
+ {
+  "a": "Y_9z8tgQMFo",
+  "b": "o5_2F02Wm9A",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same title, different length; frames show different scenes (bus vs ducks with speakers)"
+ },
+ {
+  "a": "5iSEV93fMUE",
+  "b": "e06LUIiJQr8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short Hickory Dickory Dock vs 20-min compilation"
+ },
+ {
+  "a": "G2NASHNTfVs",
+  "b": "NlyWATjNv98",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Old MacDonald, different animation (fruit farm vs onion farmer)"
+ },
+ {
+  "a": "51kwPWcM1Eo",
+  "b": "3jZCbD1K87E",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Playground part 1 and part 2, same characters and style, different content"
+ },
+ {
+  "a": "4AUTMpyeEWM",
+  "b": "-dhDrv6Obc0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the Bus, recycling version vs plain bus animation; different shots"
+ },
+ {
+  "a": "trJDB1tzlTo",
+  "b": "J5Z6114BanE",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short juice song vs 19-min compilation with other songs"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "tDusIYNVbGc",
+  "b": "npSz54BPxm4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "long compilations, few matching shots"
+ },
+ {
+  "a": "tDusIYNVbGc",
+  "b": "oF8rk1uGEFk",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "long compilations, few matching shots"
+ },
+ {
+  "a": "R6gqaXRLMOE",
+  "b": "oF8rk1uGEFk",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "long compilations, few matching shots"
+ },
+ {
+  "a": "R6gqaXRLMOE",
+  "b": "npSz54BPxm4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "long compilations, few matching shots"
+ },
+ {
+  "a": "4ud9ZvF_PUg",
+  "b": "5TLIYE_M6VA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "read-aloud series, different books"
+ },
+ {
+  "a": "YWcgyn9rt9w",
+  "b": "YL_guKE9ZAQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "read-aloud series, different books"
+ },
+ {
+  "a": "ZiY5JLUBoF4",
+  "b": "zmXGS7OwEJ4",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different books"
+ },
+ {
+  "a": "QfYmXlGZd80",
+  "b": "qXXBbjXGygw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "read-aloud series, different books"
+ },
+ {
+  "a": "vyYJuMXt2EU",
+  "b": "HmlMW7UC1k4",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different books"
+ },
+ {
+  "a": "EyM6nna3n1k",
+  "b": "QfYmXlGZd80",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same book video, thumbnails and some frames match, different length"
+ }
+]

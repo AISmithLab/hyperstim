@@ -1,0 +1,72 @@
+[
+ {
+  "a": "RwBPB911PQA",
+  "b": "Gx3FBlNBr-0",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "British vs American English version, same visuals"
+ },
+ {
+  "a": "4cJe85Jkg0s",
+  "b": "QIKcuJFh7zw",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "British vs American English version"
+ },
+ {
+  "a": "_eoDsrAICRE",
+  "b": "4icYb-aTw9A",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "British vs American English version"
+ },
+ {
+  "a": "xg4cHMYhNb8",
+  "b": "L2bFqMu3W-g",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "British vs American English version"
+ },
+ {
+  "a": "P6kFav191wM",
+  "b": "QLT6ZAWCRfA",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "British vs American English version"
+ },
+ {
+  "a": "lPMnvSvr8gw",
+  "b": "W0YxU5W4NRk",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "British vs American English version"
+ },
+ {
+  "a": "_HJKdWTVd94",
+  "b": "yNR5riB5Hnk",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "British vs American English version"
+ },
+ {
+  "a": "dZ180ow7cvI",
+  "b": "_PhLsRV2YVs",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "child reading book, different shots"
+ },
+ {
+  "a": "m2_HPRpYSz4",
+  "b": "Z2vQTAzmKsY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different phonics songs"
+ },
+ {
+  "a": "x7ABUfC58eI",
+  "b": "_Aar8ntUdgw",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same tennis song animation, B zoomed and cropped with tint"
+ }
+]

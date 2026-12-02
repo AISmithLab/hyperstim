@@ -1,0 +1,72 @@
+[
+ {
+  "a": "irA4Rqc2Flw",
+  "b": "38mn4NDksqM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "irA4Rqc2Flw",
+  "b": "hEDIPgHl4dQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "jRm2MdLYiFU",
+  "b": "puNCaO5e0_w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "ApHIBWDe4lI",
+  "b": "gyciMIMMWuc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "EQI538JnqYU",
+  "b": "WLKzXjPcbuY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "CKR0DVY00eQ",
+  "b": "xen9Bnal3o8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "FSVld_Iaelo",
+  "b": "XljxQm552QI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "sn7MPas4Fbk",
+  "b": "Baa0JAoE-fs",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same pirate water-balloon theme and props (ball baskets, toy boats); no frame matches directly, may share some footage"
+ },
+ {
+  "a": "gyciMIMMWuc",
+  "b": "5bgYHmzuP24",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "QmMK5S-o_wY",
+  "b": "5bgYHmzuP24",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ }
+]

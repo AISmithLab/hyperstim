@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ir3H4PzNVBc",
+  "b": "Y77usRdFUB4",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; live-action host eating vs CoComelon animation"
+ },
+ {
+  "a": "5lQPvZGxmLI",
+  "b": "FDZcWPeDdt8",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same song, different CoComelon scenes (Cody and dad vs JJ and driver)"
+ },
+ {
+  "a": "SHZtr5PJ4JQ",
+  "b": "kbMMTixebRE",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "A is a 10-minute compilation; shown frames differ from B's bear version"
+ },
+ {
+  "a": "XFnFtANG2fo",
+  "b": "cKmXc4SGTdM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same marble-run set and toy series, different shots (waterfall track vs rocks with balls)"
+ },
+ {
+  "a": "orypX2rI3Co",
+  "b": "dkUmigz0qsk",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; CoComelon animation vs live-action host"
+ },
+ {
+  "a": "0OHzmHG6DNU",
+  "b": "35ouXvm6kIg",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; 3D bus animation vs split-screen coloring video"
+ },
+ {
+  "a": "Tu03tOBLf8Y",
+  "b": "4CKl5_kf7zg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Episodes of Cody's Spy Song series, different scenes"
+ },
+ {
+  "a": "H85rdL4AE9k",
+  "b": "VIjek4qDdJ4",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "A long compilation; B's star-overlay hallway shot and orange gears look match A's; B likely cut from it"
+ },
+ {
+  "a": "YBMoStT-7yA",
+  "b": "orypX2rI3Co",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song, different animations (girl and spider vs CoComelon park)"
+ },
+ {
+  "a": "_Hnv7pxK0n8",
+  "b": "35ouXvm6kIg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same split-screen coloring format, different characters and drawings"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DZCDJRgliH4",
+  "b": "XZpvRP5yXkM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb and 3/4 same; 1/4 and 1/2 shots differ (princess crying, rocks) at same length"
+ },
+ {
+  "a": "_DabeLy6iCE",
+  "b": "GP8tk42qz4U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "KyFPBkURuyQ",
+  "b": "lEDjXxeIMds",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 1/2 identical; 3/4 shot differs (glasses cat vs diving mask)"
+ },
+ {
+  "a": "MGtu5FRZEVw",
+  "b": "Vylv0sbdqbY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same shots at all positions, slight timing offset"
+ },
+ {
+  "a": "bKQKbmWnm50",
+  "b": "MvxHRTHMa_I",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same shots at all positions, slight timing offset"
+ },
+ {
+  "a": "U84-l530vQU",
+  "b": "fyO6QznjWWU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same bus shots shifted earlier in B; B adds dinosaur and pink monster shot at 3/4"
+ },
+ {
+  "a": "ygdo2cOejMY",
+  "b": "WkUsC90RG_o",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same shots at all positions, slight timing offset"
+ },
+ {
+  "a": "e1EfjhBtX4I",
+  "b": "_DabeLy6iCE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 same; 1/4 shot differs (letter B vs window)"
+ },
+ {
+  "a": "rgqXn5VnUKc",
+  "b": "2uDUX1Bdr3M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "bKQKbmWnm50",
+  "b": "36T9h5zKhuA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ }
+]

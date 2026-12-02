@@ -1,0 +1,12 @@
+[
+ {"a": "tpuwLdtJEds", "b": "C74zdG9y0Cg", "label": "same-template", "confidence": 0.8, "note": "GTA car race mod series, different tracks, cars and lengths"},
+ {"a": "aTLtwitsr64", "b": "DiNY3iyucB0", "label": "same-template", "confidence": 0.85, "note": "Hot Wheels race series, sky track parkour vs desert traffic, different footage"},
+ {"a": "PuYerkUaWdU", "b": "zMV5HvD1xBU", "label": "same-template", "confidence": 0.55, "note": "same Miss Fritter derby on same speedway, frames look similar but not matching shots; B longer"},
+ {"a": "PuYerkUaWdU", "b": "UYvVBCLzJfE", "label": "same-template", "confidence": 0.75, "note": "same derby setting, B has rocket-boosted bus and different shots, shorter"},
+ {"a": "QHZCsFqJCEc", "b": "DTZc3ru4IFA", "label": "same-template", "confidence": 0.6, "note": "same track and identical length, but different featured car and different shots in frames"},
+ {"a": "WCd7fNHFX6Q", "b": "MHMR8hjOkSE", "label": "same-template", "confidence": 0.6, "note": "identical length, but different tracks and cars in all frames"},
+ {"a": "MCgZwqKsUVA", "b": "GbCR7U1V1Ag", "label": "same-template", "confidence": 0.55, "note": "similar length; B snowy Christmas track with different cars, shots don't clearly match"},
+ {"a": "dhANlAR83LI", "b": "ju21Cj8RAtM", "label": "same-template", "confidence": 0.8, "note": "monster truck series, junkyard vs beach jumps, different footage"},
+ {"a": "DTZc3ru4IFA", "b": "LcwWJ8ZRofI", "label": "same-template", "confidence": 0.8, "note": "NASCAR series episodes, different featured car and shots"},
+ {"a": "PuYerkUaWdU", "b": "k6KbOPNZDyY", "label": "re-skin", "confidence": 0.5, "note": "same derby on same track, thunderstorm night weather; shots possibly same but unclear, longer"}
+]

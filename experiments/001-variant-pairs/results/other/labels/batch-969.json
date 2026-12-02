@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xVU7imUqgJg",
+  "b": "noGokYmXk10",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song; mid frames differ (beach chairs, sandcastle) though water shots of same kids recur; maybe reordered shots"
+ },
+ {
+  "a": "zSSObbm7SbM",
+  "b": "ytULINN7VIY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same thumbnail, identical 1/2 frame; 1/4 different balloon shot, 3/4 from another song; compilation cut differently"
+ },
+ {
+  "a": "G4px4sMYKBk",
+  "b": "SNxXApBM-pI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and identical 1/4 frame; later frames from different songs, compilation reordered"
+ },
+ {
+  "a": "ccsDak9eQEI",
+  "b": "JxjJqawznb8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song; frames show different shots for the same lyric, little visible shared footage"
+ },
+ {
+  "a": "Wpl6sF5PKa4",
+  "b": "JxjJqawznb8",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Same thumbnail and song; no frames shared, A has disco and white-background dance scenes"
+ },
+ {
+  "a": "9D3Mi7PYUjU",
+  "b": "Tg3vddcCyP0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length; thumbnail, 1/4 and 3/4 identical, 1/2 shows a different jar shot; patched version"
+ },
+ {
+  "a": "Dy2qUJtBi5w",
+  "b": "LU3KI9JXO5I",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same length, all frames identical including captions"
+ },
+ {
+  "a": "J_2KbtnABHM",
+  "b": "vCxzDk5i5o0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same length, all frames identical including captions"
+ },
+ {
+  "a": "SMIQ5lcDh6c",
+  "b": "gnnuWvDDmm4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same length, all frames identical including captions"
+ },
+ {
+  "a": "VNGPm9ngoTs",
+  "b": "pjnGxPhjhLc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length; thumbnail and 1/4 identical, later frames show nearby mirror scenes shifted; possibly cut differently"
+ }
+]

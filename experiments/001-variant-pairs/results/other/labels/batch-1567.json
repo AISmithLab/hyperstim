@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Y1jONFVHuGE",
+  "b": "K2SXCewTU8c",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "6_lc-sZ_5U4",
+  "b": "K2SXCewTU8c",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "K2SXCewTU8c",
+  "b": "WsYMFXoy8I4",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "K2SXCewTU8c",
+  "b": "mEDApTBaPFs",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "K2SXCewTU8c",
+  "b": "g55c83BrzSg",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "K2SXCewTU8c",
+  "b": "ZyqhKBNwbIc",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "K2SXCewTU8c",
+  "b": "rLxnX6MSyYI",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "Y1jONFVHuGE",
+  "b": "mEDApTBaPFs",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "V5DLkMsjWUw",
+  "b": "6_lc-sZ_5U4",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "6_lc-sZ_5U4",
+  "b": "Y1jONFVHuGE",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {"a": "SD9tFriM8fA", "b": "bvfs6zhvZ1k", "label": "captions", "confidence": 0.7, "note": "identical frames and lyrics; only title card text changed Sing-Along to Karaoke"},
+ {"a": "cLH8qYTlKZk", "b": "t-05AqguxHI", "label": "re-edit", "confidence": 0.55, "note": "same movie clip video with lyrics; mid frame identical, other frames show different footage at same lyrics"},
+ {"a": "CZVuMNiZItw", "b": "Y4ZNJNnef9o", "label": "captions", "confidence": 0.65, "note": "same animation and timing; title card adds Karaoke Version, lyric text differs in places"},
+ {"a": "7XDWFRWhHeU", "b": "KBXk-2iTClQ", "label": "same-song", "confidence": 0.85, "note": "same song; A cartoon birds, B real sunflower footage"},
+ {"a": "WeYX6EqZGCc", "b": "xaf1nyrEK04", "label": "re-edit", "confidence": 0.5, "note": "same framed movie clips template and footage; B much shorter (169 vs 236 s), parts left out"},
+ {"a": "2C5_GSetLTc", "b": "3S62f4jw51Y", "label": "re-upload", "confidence": 0.7, "note": "frames and lyrics identical; only thumbnail adds Karaoke"},
+ {"a": "R6KLE6WIJPM", "b": "Hmyanom2lUc", "label": "re-edit", "confidence": 0.5, "note": "same intro and framed template; later frames show different clips, lengths 177 vs 210 s"},
+ {"a": "ygfgOM0Y1_Q", "b": "fNNful3PBK8", "label": "re-upload", "confidence": 0.55, "note": "same animation and lyrics; new thumbnail, B adds thank-you end card, 8 s longer"},
+ {"a": "2rTZ9UndNeI", "b": "xZ56QLbKFHo", "label": "same-song", "confidence": 0.85, "note": "same song, entirely different animation"},
+ {"a": "jdp_7iRsx_Y", "b": "jSj2afpkJqg", "label": "same-template", "confidence": 0.6, "note": "different Little Mermaid songs in same karaoke style"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qRfHjY15bN8",
+  "b": "H8SB3Th6k7w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shoot; fold shot shared, other actions differ (restore vs tear/cut); likely recut from same footage"
+ },
+ {
+  "a": "Z6Kmo8nulUw",
+  "b": "oJNPGZSSq5o",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames at every position; B 2 s shorter, maybe trimmed"
+ },
+ {
+  "a": "s1quUlV4pwM",
+  "b": "-QWqx5PADys",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same topic (what animals eat), different footage"
+ },
+ {
+  "a": "poYwuJO6W2E",
+  "b": "QR4DqAOl63c",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same frames at all positions but B 8 s shorter; likely trimmed or shots dropped"
+ },
+ {
+  "a": "hJRVK7Jpqps",
+  "b": "ieZNkVpTi9g",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shoot; thumb and 1/2 match, 1/4 and 3/4 shots differ"
+ },
+ {
+  "a": "c4xIUPWd4bg",
+  "b": "6kPSWvy1bQ4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same opening shots; later shots differ, B 5 s longer with new shots"
+ },
+ {
+  "a": "mrV-l86Jcwo",
+  "b": "a7zdVvAEXy4",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same thumbnail/head shot; other shots differ, B longer; may be different cut of same shoot"
+ },
+ {
+  "a": "IuZYSworXFo",
+  "b": "R1FAAaM4R0c",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same topic (hand washing), different people and footage"
+ },
+ {
+  "a": "tpOt7ODUTQg",
+  "b": "GzuSbzO0C2s",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "toilet-roll doll craft, different presenters and footage"
+ },
+ {
+  "a": "LvLq50tb9vQ",
+  "b": "iHVFrZQSS6s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ }
+]

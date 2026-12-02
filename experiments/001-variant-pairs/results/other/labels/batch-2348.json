@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gKanG6Dd7dI",
+  "b": "wr_jlg3W_G8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same frog-log animation; B opens with close-up frogs instead, similar end logo"
+ },
+ {
+  "a": "-c21KCe2PKI",
+  "b": "tdk2Nuh1WGw",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "693s compilation vs 41s short, Halloween characters"
+ },
+ {
+  "a": "CqzLFtD0rnw",
+  "b": "cnT6mCrXiU4",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "124s video vs 27s short, same dance song"
+ },
+ {
+  "a": "J73mpfnhc00",
+  "b": "tcFj3LtfSu0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "70s song vs 1141s compilation"
+ },
+ {
+  "a": "FP3z_iXnyfc",
+  "b": "KtZlogPhFXk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "frog counting, different scenes"
+ },
+ {
+  "a": "H2hKd8dt9Hg",
+  "b": "JgnuqoykpD0",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "shapes song, different animation"
+ },
+ {
+  "a": "1ckN5sRJcbU",
+  "b": "hbJ9vF0Tp24",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "104s song vs 18s short"
+ },
+ {
+  "a": "FP3z_iXnyfc",
+  "b": "gKanG6Dd7dI",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "frog counting, different scenes"
+ },
+ {
+  "a": "MjiTsqGvajg",
+  "b": "uFBfa1fbG_0",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "cow song, different animation"
+ },
+ {
+  "a": "1RgI5Inu3wU",
+  "b": "KtZlogPhFXk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "frog counting, different frogs"
+ }
+]

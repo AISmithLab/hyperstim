@@ -1,0 +1,30 @@
+[
+ {
+  "a": "itmcBr8zlDw",
+  "b": "D0RnL-VPmiM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same song, timing and 1/2 shot; shots at 1/4 and 3/4 replaced with other camera angles/shots"
+ },
+ {
+  "a": "e3cmkqLejo8",
+  "b": "0byyzEdAsvI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical incl. lyrics; only title differs"
+ },
+ {
+  "a": "i7yLsrDEibA",
+  "b": "HWrhYtce0mQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; only title differs"
+ },
+ {
+  "a": "gyQFxPrDENo",
+  "b": "D0RnL-VPmiM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same song, timing and 1/2 shot; shots at 1/4 and 3/4 replaced with other shots"
+ }
+]

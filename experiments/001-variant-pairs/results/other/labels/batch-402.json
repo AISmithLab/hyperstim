@@ -1,0 +1,58 @@
+[
+ {
+  "a": "mbNxPB_DuDg",
+  "b": "kfVg954f0oU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "PJ Masks clips from different episodes; different shots"
+ },
+ {
+  "a": "alXxfyMeZE0",
+  "b": "1FnmVwQT1VU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames, same lyric at 1/2 with slightly different JJ shot; new thumbnail"
+ },
+ {
+  "a": "eAxQEbQPURg",
+  "b": "1e10bjOzpDc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only thumbnail differs"
+ },
+ {
+  "a": "U4nBcXvT7Sg",
+  "b": "1e10bjOzpDc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only thumbnail differs"
+ },
+ {
+  "a": "1FnmVwQT1VU",
+  "b": "Z8UfMjK96rc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only thumbnail differs"
+ },
+ {
+  "a": "aK8Up7bfu0s",
+  "b": "CmQmVGqoNYk",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames, same lyric at 1/2 with slightly different JJ shot; new thumbnail"
+ },
+ {
+  "a": "kTKeDmeUf8Y",
+  "b": "Fr0fPkP6om8",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames, same lyric at 1/2 with slightly different JJ shot; new thumbnail"
+ },
+ {
+  "a": "aK8Up7bfu0s",
+  "b": "kTKeDmeUf8Y",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames, same lyric at 1/2 with slightly different JJ shot; new thumbnail"
+ }
+]

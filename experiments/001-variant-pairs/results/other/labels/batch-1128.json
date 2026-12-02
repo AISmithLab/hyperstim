@@ -1,0 +1,72 @@
+[
+ {
+  "a": "u-d6i8KGVaA",
+  "b": "oNYNiARRQzU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "dlhgcDp-LJI",
+  "b": "5M8GEmWmBBc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "lI6P3Q1R9T0",
+  "b": "dlhgcDp-LJI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "w2Uxa-pNYhM",
+  "b": "u-d6i8KGVaA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "lI6P3Q1R9T0",
+  "b": "5M8GEmWmBBc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "w2Uxa-pNYhM",
+  "b": "lI6P3Q1R9T0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "4kNmwxouwGY",
+  "b": "lI6P3Q1R9T0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "w2Uxa-pNYhM",
+  "b": "5M8GEmWmBBc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "u-d6i8KGVaA",
+  "b": "lI6P3Q1R9T0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "4kNmwxouwGY",
+  "b": "oNYNiARRQzU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ }
+]

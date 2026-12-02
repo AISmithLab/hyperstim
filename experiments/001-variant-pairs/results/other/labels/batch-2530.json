@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mebm5wm6hRs",
+  "b": "NvH3g8_5s04",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same footage; only lower-third title on thumbnail"
+ },
+ {
+  "a": "TWLL4oYv_l8",
+  "b": "woHw_idkBQk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared shots but reordered, lengths 137 vs 143 s"
+ },
+ {
+  "a": "B3mSM-R-iyo",
+  "b": "F52RcNeDztU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical short"
+ },
+ {
+  "a": "IlQHWfuK8Uk",
+  "b": "nHUxDhHg6cc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical short"
+ },
+ {
+  "a": "qmcVMR-S-vQ",
+  "b": "ERDvJiMKKdE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel template"
+ },
+ {
+  "a": "ERDvJiMKKdE",
+  "b": "Pu0S14XSDeQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel template"
+ },
+ {
+  "a": "i-C3W3v9HTk",
+  "b": "KWEU_R9vBT8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel template"
+ },
+ {
+  "a": "pyr_835BcBc",
+  "b": "NTycUMAJxZg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel template"
+ },
+ {
+  "a": "jzv3LF_GR3M",
+  "b": "ba6ki1bfxuM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel template"
+ },
+ {
+  "a": "qmcVMR-S-vQ",
+  "b": "Pu0S14XSDeQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel template"
+ }
+]

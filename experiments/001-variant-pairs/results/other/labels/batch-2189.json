@@ -1,0 +1,44 @@
+[
+ {
+  "a": "vNYKhEWMue4",
+  "b": "xrQ5PzjfkQo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "2D A-G vs farm G-O; different letters and art"
+ },
+ {
+  "a": "YY96YamXbPM",
+  "b": "y9Nqnkr6ARA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "G-O vs 2D A-G; different letters"
+ },
+ {
+  "a": "_KH_yZGjx-U",
+  "b": "jllC5_PclnU",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same letters G-N, plain vs toy box theme; I ice cream at 1/4 in both but new art"
+ },
+ {
+  "a": "tTiSnPhcIPM",
+  "b": "BVm3lYguxuo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "2D G-O vs music band O-Y; different letters"
+ },
+ {
+  "a": "QDS4ebOlE0w",
+  "b": "uXS2gyg9aYw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same letters U-Z, toy box vs circus theme; new art, different timing; shared zebra clip"
+ },
+ {
+  "a": "49kBSBLU-4A",
+  "b": "jxMspQZJRcg",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same letters O-Y, winter vs 2D theme; new art, letters at different times"
+ }
+]

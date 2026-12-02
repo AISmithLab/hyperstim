@@ -1,0 +1,163 @@
+[
+ {
+  "a": "fdp0JbwfjZE",
+  "b": "wlWaqWhOxvY",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "two-song compilations sharing Old MacDonald title; sampled frames all differ; look unchanged, only song selection differs"
+ },
+ {
+  "a": "dd_bpMxoecU",
+  "b": "fdp0JbwfjZE",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "identical frame at 1/2; second songs differ (Donkey vs ABC); look unchanged, only segment selection differs"
+ },
+ {
+  "a": "da5etzOKgao",
+  "b": "hbWmspFl74o",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "both Bingo plus Old MacDonald, 204 s, but different animation in sampled frames (pig-nose kids vs real pigs)"
+ },
+ {
+  "a": "dd_bpMxoecU",
+  "b": "wlWaqWhOxvY",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "compilations sharing Old MacDonald title and intro card; other frames differ; look unchanged, only song selection differs"
+ },
+ {
+  "a": "i9k-YdlrzDw",
+  "b": "4y_ffwsDw90",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same thumbnail and identical Old MacDonald frame; second song differs; look unchanged, only segment selection differs"
+ },
+ {
+  "a": "JmQK1oScz6Y",
+  "b": "zU-oxiXjZeQ",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "both open with Old MacDonald but different shots sampled; second songs differ; look unchanged, only song selection differs"
+ },
+ {
+  "a": "Ft0bzDPxnkw",
+  "b": "8AUNdMMu5Jg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Old MacDonald and Finger Family segments in swapped order; identical Finger Family frame; look unchanged, only order changed"
+ },
+ {
+  "a": "4y_ffwsDw90",
+  "b": "ALyauaGYDzA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same thumbnail and identical Old MacDonald car frame; Number Song vs Zigaloo; look unchanged, only segment selection differs"
+ },
+ {
+  "a": "sB0Ql9pP4Go",
+  "b": "4rXJKvx9Sk4",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "compilations sharing Old MacDonald title; sampled frames differ; look unchanged, only song selection differs"
+ },
+ {
+  "a": "Vj0uguiZPJQ",
+  "b": "zU-oxiXjZeQ",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "identical Old MacDonald car frame; Zigaloo vs Seven Continents second half; look unchanged, only segment selection differs"
+ },
+ {
+  "a": "wlWaqWhOxvY",
+  "b": "JmQK1oScz6Y",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "compilations sharing Old MacDonald title; sampled frames differ; look unchanged, only song selection differs"
+ },
+ {
+  "a": "JmQK1oScz6Y",
+  "b": "4rXJKvx9Sk4",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "pig vs car Old MacDonald shots, different second songs; look unchanged, only song selection differs"
+ },
+ {
+  "a": "Vj0uguiZPJQ",
+  "b": "AtZLUFURYRk",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "car vs pig Old MacDonald shots, Zigaloo vs Finger Family; look unchanged, only song selection differs"
+ },
+ {
+  "a": "JmQK1oScz6Y",
+  "b": "cWiF7MrVxUU",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "different Old MacDonald shots, Finger Family vs Number Song; look unchanged, only song selection differs"
+ },
+ {
+  "a": "hUQfmYTPT5s",
+  "b": "ALyauaGYDzA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same thumbnail and identical Old MacDonald car frame; Number Song vs Zigaloo; look unchanged, only segment selection differs"
+ },
+ {
+  "a": "yn2qa4ELGGQ",
+  "b": "8AUNdMMu5Jg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same two songs, order swapped; identical Finger Family frame; look unchanged, only order changed"
+ },
+ {
+  "a": "AtZLUFURYRk",
+  "b": "Ft0bzDPxnkw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames at 1/4, 1/2, 3/4 identical, same length; only thumbnail differs; look unchanged"
+ },
+ {
+  "a": "i9k-YdlrzDw",
+  "b": "vmepqeBP-7M",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "compilations sharing Old MacDonald title; sampled frames differ; look unchanged, only song selection differs"
+ },
+ {
+  "a": "Ft0bzDPxnkw",
+  "b": "ghk7r4LkdP0",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "compilations sharing Old MacDonald title; sampled frames differ; look unchanged, only song selection differs"
+ },
+ {
+  "a": "i9k-YdlrzDw",
+  "b": "hUQfmYTPT5s",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same thumbnail and identical Old MacDonald car frame; Five Little Monkeys vs Number Song; look unchanged"
+ },
+ {
+  "a": "4rXJKvx9Sk4",
+  "b": "WlAoVu4MfrI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "identical Old MacDonald car frame; Zigaloo vs Seven Continents; look unchanged, only segment selection differs"
+ },
+ {
+  "a": "oS24N3Fmso0",
+  "b": "Ft0bzDPxnkw",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "identical Old MacDonald pig frame; Animal Sounds vs Finger Family second half; look unchanged"
+ },
+ {
+  "a": "AtZLUFURYRk",
+  "b": "4rXJKvx9Sk4",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "pig vs car Old MacDonald shots, Finger Family vs Zigaloo; look unchanged, only song selection differs"
+ }
+]

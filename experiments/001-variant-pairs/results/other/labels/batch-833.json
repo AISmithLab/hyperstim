@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mQZKgsvYw9Q",
+  "b": "13xp0eZHZMk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same ad template; shared app-screen opening, but sparkle shot and Elsa ending vs taps and Moana drawing"
+ },
+ {
+  "a": "i256ts8uR48",
+  "b": "13xp0eZHZMk",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "same ad footage; Elsa ending instead of Moana drawing, QR code overlay added"
+ },
+ {
+  "a": "JNgu0FARHbM",
+  "b": "x_J8_kxzz7U",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same vertical ad shots; Moana sparkle ending swapped for end card, QR overlay removed"
+ },
+ {
+  "a": "JNgu0FARHbM",
+  "b": "oCbNDC-gzWs",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same vertical ad shots; Moana sparkle ending swapped for end card, QR overlay removed"
+ },
+ {
+  "a": "fE7oAQThXcI",
+  "b": "_d1c5K-_M18",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same ad template; sparkle shot and end card vs app menu shot and Moana drawing"
+ },
+ {
+  "a": "dCXOezvihqc",
+  "b": "_d1c5K-_M18",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same ad; sparkle shot swapped for app menu shot, rest same"
+ },
+ {
+  "a": "dCXOezvihqc",
+  "b": "fE7oAQThXcI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same ad; Moana drawing ending swapped for download end card, QR added"
+ },
+ {
+  "a": "mrT_w6CH2gY",
+  "b": "gGCeN1wNlVU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same vertical ad; Lingokids app shot swapped for Disney cards shot"
+ },
+ {
+  "a": "i256ts8uR48",
+  "b": "zT5NK65mVbo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same ad template; sparkle and Moana shots replaced by taps and end card, download button added"
+ },
+ {
+  "a": "i256ts8uR48",
+  "b": "mQZKgsvYw9Q",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same ad; sparkle shot replaced by another tap shot, QR overlay removed"
+ }
+]

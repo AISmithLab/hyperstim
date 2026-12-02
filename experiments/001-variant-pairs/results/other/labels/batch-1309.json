@@ -1,0 +1,12 @@
+[
+ {"a": "wnTTnJGkhwQ", "b": "0xOgCMOyq7E", "label": "same-template", "confidence": 0.9, "note": "two Morphle and the Magic Pets episodes, same characters, different scenes"},
+ {"a": "EuJyQH_KTQg", "b": "iOZcdj7GzSI", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, new title"},
+ {"a": "GXBWmBPrhiE", "b": "5CTX5R-jeME", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, new title"},
+ {"a": "eV1FbosbzGU", "b": "I0BWl4rjmvA", "label": "re-upload", "confidence": 0.85, "note": "same frames, only thumbnail differs"},
+ {"a": "LaKzYhQqNNE", "b": "Qi_VRUw1Xc4", "label": "re-edit", "confidence": 0.55, "note": "same short; A has Float caption, 3/4 shows spiky ball vs balloon in B: one test segment swapped"},
+ {"a": "7ULFfW-f7EY", "b": "Qi_VRUw1Xc4", "label": "re-edit", "confidence": 0.55, "note": "same frames except 3/4: spiky ball segment replaced by balloon test"},
+ {"a": "EuJyQH_KTQg", "b": "7tXnG-g05x4", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, new title"},
+ {"a": "C-2vALggFHQ", "b": "XOPf9jYxlfc", "label": "re-edit", "confidence": 0.5, "note": "same title and length, 1/4 identical, 1/2 and 3/4 show different scenes; new thumbnail; possibly reordered"},
+ {"a": "-oMd65uJ7P4", "b": "Uu4A07eUnKc", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, new title"},
+ {"a": "e5IPJ2lJX7U", "b": "xP-9OAp6Xqw", "label": "re-upload", "confidence": 0.8, "note": "frames match, 3/4 nearly same moment; new title"}
+]

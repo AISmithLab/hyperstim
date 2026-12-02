@@ -1,0 +1,72 @@
+[
+ {
+  "a": "SxNjYrsWW3g",
+  "b": "rmfnBISUqeM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ },
+ {
+  "a": "t88qPz1xaNs",
+  "b": "5dqjueJmqgQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ },
+ {
+  "a": "3-JYNPK_e6g",
+  "b": "YTGrhGIj3KA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ },
+ {
+  "a": "uGd9ncDZGgA",
+  "b": "rmfnBISUqeM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ },
+ {
+  "a": "6ex-AwgBK_U",
+  "b": "t88qPz1xaNs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ },
+ {
+  "a": "uGd9ncDZGgA",
+  "b": "t88qPz1xaNs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ },
+ {
+  "a": "t88qPz1xaNs",
+  "b": "440oo4zx8-Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ },
+ {
+  "a": "t88qPz1xaNs",
+  "b": "rmfnBISUqeM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ },
+ {
+  "a": "rmfnBISUqeM",
+  "b": "5dqjueJmqgQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ },
+ {
+  "a": "440oo4zx8-Q",
+  "b": "rmfnBISUqeM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uUovdeC1n9U",
+  "b": "tambDoJEpXI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same channel format, different bear drawings (green hat vs red scarf polar bear)."
+ },
+ {
+  "a": "qvRzMUhXSRI",
+  "b": "Fka2GYnZq_I",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same drawing session at matching stages, B half the length: likely a 2x sped-up copy."
+ },
+ {
+  "a": "RwFtDeTlzl8",
+  "b": "P2cRDlvfJtw",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Same gnome footage at matching stages; A has a title band, B none and reframed."
+ },
+ {
+  "a": "49WywF2f2H4",
+  "b": "27M_ZaOkwdk",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "Same Britto cat footage; A has title band, B letterboxed without title; 1/2 frames differ slightly."
+ },
+ {
+  "a": "NuU3q7KOqpc",
+  "b": "0kiZSqv9oBY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different characters (Pooh vs Piglet) in the same tutorial format."
+ },
+ {
+  "a": "BnbOtkgg0yo",
+  "b": "73UuQaBXUlM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same subject, a new drawing with different colors and cone; different footage."
+ },
+ {
+  "a": "4bhnV4NVdiY",
+  "b": "6Dm0kq7WtRk",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same snowman footage at all stages; B only adds black letterbox bars."
+ },
+ {
+  "a": "r_N7brEt4xI",
+  "b": "oY41jRKO35s",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same painting; A has title band, B letterboxed, 3/4 frames differ (A still painting, B finished)."
+ },
+ {
+  "a": "S9303ps6ZGA",
+  "b": "qHCkjAS4O3A",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same gingerbread drawing; B is a shorter 38 s cut with the finished drawing shown first."
+ },
+ {
+  "a": "_mjTqhubOns",
+  "b": "lka4fWjmMgA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same valentine cat drawing; A title band, B letterboxed; B 3/4 shows an earlier stage, order may differ."
+ }
+]

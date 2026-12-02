@@ -1,0 +1,72 @@
+[
+ {
+  "a": "nvbIN3i8jeQ",
+  "b": "KHkJw-ZwJCM",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same A-G range, winter vs ocean art; D dog at same point but other frames differ"
+ },
+ {
+  "a": "m9qr2jPuZJA",
+  "b": "KHkJw-ZwJCM",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range, new AI art and different objects/timing; only stock end clip or one shot shared"
+ },
+ {
+  "a": "cu4U5vAd-5E",
+  "b": "xyM7luSFReU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range, new AI art and different objects/timing; only stock end clip or one shot shared"
+ },
+ {
+  "a": "vNYKhEWMue4",
+  "b": "m4SkvAw5kMk",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same A-G range, same words at same points (D dolphin, F fairy), card layout same, 2D vs farm art redrawn"
+ },
+ {
+  "a": "UankpCV2Yys",
+  "b": "l4Z5rn3wuSw",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same A-G timing (apple, E, ABCDE recap at same points), kitchen vs birthday art, E object differs (elephant/egg)"
+ },
+ {
+  "a": "l2uZkdSeZhc",
+  "b": "2FOxR5wFpS0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range (Superhero theme)"
+ },
+ {
+  "a": "Lt7VkkWUdCo",
+  "b": "7gzrrthorPo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range (Blur theme)"
+ },
+ {
+  "a": "PXjoZDDzY0U",
+  "b": "BX2pr54N-ts",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range (Dino theme)"
+ },
+ {
+  "a": "sq63NlERy0I",
+  "b": "KHkJw-ZwJCM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range"
+ },
+ {
+  "a": "BX2pr54N-ts",
+  "b": "QDS4ebOlE0w",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same U-Z range, dino vs toy-box art; V van at same point and shared zebra clip, rest differs"
+ }
+]

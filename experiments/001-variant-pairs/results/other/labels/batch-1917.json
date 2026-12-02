@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NG5O26UIuys",
+  "b": "mPh8h2e0Qps",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, only title changed"
+ },
+ {
+  "a": "H0NXKbcX3mg",
+  "b": "Wec2OMmnL6U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "I'm an Animal series, different animal episodes"
+ },
+ {
+  "a": "YuW-GPbZNvs",
+  "b": "xSzF4ddtfqE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "I'm an Animal series, different animal episodes"
+ },
+ {
+  "a": "H0NXKbcX3mg",
+  "b": "aRMWwPwf_QY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "I'm an Animal series, different animal episodes"
+ },
+ {
+  "a": "H0NXKbcX3mg",
+  "b": "YuW-GPbZNvs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "I'm an Animal series, different animal episodes"
+ },
+ {
+  "a": "xSzF4ddtfqE",
+  "b": "3eL2SLBNaew",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "I'm an Animal series, different animal episodes"
+ },
+ {
+  "a": "RRvGAVhjb88",
+  "b": "Wec2OMmnL6U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "I'm an Animal series, different animal episodes"
+ },
+ {
+  "a": "H0NXKbcX3mg",
+  "b": "xSzF4ddtfqE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "I'm an Animal series, different animal episodes"
+ },
+ {
+  "a": "aRMWwPwf_QY",
+  "b": "tbiXQoTr_98",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "I'm an Animal series, different animal episodes"
+ },
+ {
+  "a": "Wec2OMmnL6U",
+  "b": "3eL2SLBNaew",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "I'm an Animal series, different animal episodes"
+ }
+]

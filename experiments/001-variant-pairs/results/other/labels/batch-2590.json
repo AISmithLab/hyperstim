@@ -1,0 +1,72 @@
+[
+ {
+  "a": "o9nu5HpD4xU",
+  "b": "jcHCehszjb0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same set and game, different reveals; durations differ slightly"
+ },
+ {
+  "a": "0AjvVhPbTYg",
+  "b": "vxVBtDwTSg4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same show, different colors/objects, refilmed"
+ },
+ {
+  "a": "k-07n_KLwkM",
+  "b": "jcHCehszjb0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same video, frames match; only thumbnail differs"
+ },
+ {
+  "a": "mM98QCzRzvk",
+  "b": "tvr7HTY-SkA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "weekly live, different episodes"
+ },
+ {
+  "a": "tvr7HTY-SkA",
+  "b": "t5QHIkZbrzk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "weekly live, different episodes"
+ },
+ {
+  "a": "0xlmA_wr0KM",
+  "b": "zO0V3CP4RdI",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "two compilations, different clips"
+ },
+ {
+  "a": "dLsnOAwDMDo",
+  "b": "f7Q5f5qmV1k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "weekly live, different outfits"
+ },
+ {
+  "a": "B-w3e2kQitI",
+  "b": "f7Q5f5qmV1k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "weekly live, different episodes"
+ },
+ {
+  "a": "B-w3e2kQitI",
+  "b": "t5QHIkZbrzk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "weekly live, different episodes"
+ },
+ {
+  "a": "dLsnOAwDMDo",
+  "b": "B-w3e2kQitI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "weekly live, different episodes"
+ }
+]

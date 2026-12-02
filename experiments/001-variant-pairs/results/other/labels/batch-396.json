@@ -1,0 +1,30 @@
+[
+ {
+  "a": "qx-FhyQjnpE",
+  "b": "b4_-hXluqJU",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different songs and animation (birds vs aliens)"
+ },
+ {
+  "a": "RkLxGluoQ50",
+  "b": "ZUrckqZmOeA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Pocoyo duck songs, different animation (bathtub/river vs pond with goggles)"
+ },
+ {
+  "a": "QrsKBrWjtEQ",
+  "b": "ZUrckqZmOeA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Pocoyo duck songs, different animation (bathtub/river vs pond with goggles)"
+ },
+ {
+  "a": "gQpAwxBt5eY",
+  "b": "1oEetiZu9y8",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different songs and animation (aliens vs birds)"
+ }
+]

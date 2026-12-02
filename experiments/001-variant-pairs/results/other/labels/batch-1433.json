@@ -1,0 +1,12 @@
+[
+{"a":"PXfRSowknV4","b":"hgYsAqIxfbU","label":"same-song","confidence":0.7,"note":"Finger Family; different animation (home scenes vs stage with dancers)"},
+{"a":"8tex6TX0NSY","b":"zdZJYzy7sJY","label":"shared-segments","confidence":0.6,"note":"different songs (dogs on slides vs Bingo); both include the same Johny Johny grandpa-at-door segment"},
+{"a":"ajVA03zbVlc","b":"LIY8eV3Vu9E","label":"shared-segments","confidence":0.65,"note":"A is a 12-min compilation containing a slime Johny Johny; B is the short Johny Johny slime video"},
+{"a":"DS5k-b2-ioA","b":"2iaNGVEi8t0","label":"same-song","confidence":0.55,"note":"Incy Wincy; shared monster design in thumbnails but frames show different scenes"},
+{"a":"r2kNBcY1FQ8","b":"zdZJYzy7sJY","label":"shared-segments","confidence":0.6,"note":"different medleys (Wheels on the Bus vs Bingo); share the Johny Johny grandpa segment"},
+{"a":"7E8O3DLStVk","b":"2iaNGVEi8t0","label":"re-edit","confidence":0.5,"note":"spider-on-deckchair shot identical; B shorter with logo intro, other frames differ; share unclear"},
+{"a":"Vuxaw4oiJtk","b":"SpqqTVpI1_0","label":"same-song","confidence":0.5,"note":"Five Little Dinos; B vertical dance-along shows only the baby dancing, A has car and dino scenes"},
+{"a":"sfNLRQRFS_w","b":"xL8_rlGNW04","label":"shared-segments","confidence":0.55,"note":"same Johny Johny grandpa segment; Rain Rain parts and gumball vs marble-run openings differ"},
+{"a":"3fSo72QbZ-M","b":"tskpw0-j7nY","label":"unrelated","confidence":0.85,"note":"Bingo vs Skidamarink, different songs and scenes"},
+{"a":"2R5sDG10dEg","b":"zdZJYzy7sJY","label":"shared-segments","confidence":0.6,"note":"Halloween Finger Family vs Bingo medleys; share the Johny Johny grandpa segment"}
+]

@@ -1,0 +1,12 @@
+[
+{"a":"6N4mdS3ayFg","b":"vROBMmaHNoo","label":"shared-segments","confidence":0.5,"note":"long 3-song compilation vs short 2-song video; bus and Johny balloon kitchen shots shared, bus backgrounds differ"},
+{"a":"E3dsFzBd_0A","b":"Tg1RHo5gnlk","label":"shared-segments","confidence":0.85,"note":"40 s vertical short cut from the full Teacup video"},
+{"a":"MRlEida0tDw","b":"M1UIHDlxWDg","label":"shared-segments","confidence":0.55,"note":"different first song (ducks vs monkeys); Johny ball-pit segment shared in both, ball colors differ"},
+{"a":"JzjIQHljZCM","b":"XQKX1FNQMaQ","label":"shared-segments","confidence":0.55,"note":"Ram Sam Sam + Johny medley vs Johny balloons alone; Johny kitchen shot appears in both"},
+{"a":"iooVi5ZWIiw","b":"MRlEida0tDw","label":"shared-segments","confidence":0.55,"note":"3-song medley vs 2-song version; Johny part likely shared, duck shots look different"},
+{"a":"XQKX1FNQMaQ","b":"wfGZEPWQTO4","label":"shared-segments","confidence":0.5,"note":"Johny balloons vs Rain Rain + Johny medley; similar Johny kitchen balloon set, much other content"},
+{"a":"9AeV5AytdU0","b":"JzjIQHljZCM","label":"re-skin","confidence":0.55,"note":"same length and songs; Ram Sam Sam shot identical; Johny part themed marble run vs balloons; later frames show different moments"},
+{"a":"44jnX8-PhHs","b":"lJpKEOdlRQg","label":"same-song","confidence":0.7,"note":"both Baa Baa Black Sheep, different sheep animation; only end screen shared"},
+{"a":"F4tHL8reNCs","b":"yDls1xEDmbU","label":"same-song","confidence":0.6,"note":"old Johny Johny animation vs newer longer Johny + Zigaloo medley with different shots"},
+{"a":"nPbzmgPWCsY","b":"vROBMmaHNoo","label":"re-edit","confidence":0.5,"note":"same two songs in swapped order; Johny balloon shot identical; bus part may be redone as Animal Rescue"}
+]

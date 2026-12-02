@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aBr_i8vTlb4",
+  "b": "0zZDs2AtOrg",
+  "label": "re-skin",
+  "confidence": 0.8,
+  "note": "same shots, poses and bus layout; jungle animals replaced by farm animals and new window art"
+ },
+ {
+  "a": "eoalLRyTC90",
+  "b": "u64McQVtHYg",
+  "label": "captions",
+  "confidence": 0.65,
+  "note": "same footage; A has burned-in lyric subtitles, B has none; new title only"
+ },
+ {
+  "a": "aBr_i8vTlb4",
+  "b": "pJba_6M3Suc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, captions and timing; only title differs"
+ },
+ {
+  "a": "aBr_i8vTlb4",
+  "b": "z6742G3Gv6s",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same bus shots and layout; jungle animals swapped for sea creatures, road and backgrounds redrawn"
+ },
+ {
+  "a": "-cXVrXHHQ_A",
+  "b": "vWjvQ1DhFdc",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames throughout, one second shorter; tiny timing offset only"
+ },
+ {
+  "a": "juysm8ZcWzE",
+  "b": "gzzS2Bc7Ls4",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "thumb, 1/2 and 3/4 identical; 1/4 shows a different shot, likely small timing offset in fast cuts"
+ },
+ {
+  "a": "inLjx-mmWDU",
+  "b": "VxXdaJMSJxQ",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same live-action dance footage; A has burned-in subtitles, B none; frames slightly offset"
+ },
+ {
+  "a": "7xTiu4769Bs",
+  "b": "0GdNtt4Dbuc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same animation, same length; 3/4 frame only slightly offset"
+ },
+ {
+  "a": "2Tp0u6Y5yJM",
+  "b": "Bs6CzbfeqmA",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 3/4 identical; 1/2 shows a different shot, maybe offset or a swapped shot"
+ },
+ {
+  "a": "NNaY-icwJNE",
+  "b": "Fj5ZrjylTCU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; same title"
+ }
+]

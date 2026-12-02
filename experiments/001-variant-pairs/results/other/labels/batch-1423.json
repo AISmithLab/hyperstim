@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8J1Np9-BHf0",
+  "b": "9vvpX0A0dVQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "both Johny Johny; B Christmas-decorated crib and set; A much longer"
+ },
+ {
+  "a": "9vvpX0A0dVQ",
+  "b": "XQKX1FNQMaQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Johny Johny; Christmas decorations vs ball pit and balloons over same base shots"
+ },
+ {
+  "a": "2R5sDG10dEg",
+  "b": "YxuyOB2rOzY",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Johny Johny on same base; Halloween props vs balloons and balls; A has finger family part"
+ },
+ {
+  "a": "a0Yx8Jea9nE",
+  "b": "jmUOVj5LBhI",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "same Johny Johny sing-along shots; B adds Wheels on the Bus, A has park section"
+ },
+ {
+  "a": "vHEmf54bEa4",
+  "b": "oMUC6lawmLI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same papa-at-door shots; balloons and balls added in A, gumball machine in B"
+ },
+ {
+  "a": "OTT4kfNa79Q",
+  "b": "vVioXhBuFJc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Johny Johny body shots (papa at door, holding baby); different opening segment (car vs surprise eggs)"
+ },
+ {
+  "a": "2R5sDG10dEg",
+  "b": "XQKX1FNQMaQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same Johny Johny base; Halloween props vs ball pit and balloons"
+ },
+ {
+  "a": "vVioXhBuFJc",
+  "b": "wS-v33miLKU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Johny Johny body shots; different opening segment (eggs vs jungle animals)"
+ },
+ {
+  "a": "r2kNBcY1FQ8",
+  "b": "2R5sDG10dEg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "medleys sharing Johny Johny footage; different second songs"
+ },
+ {
+  "a": "jFSpt8Ttcvg",
+  "b": "vs-6A_mS4vk",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different monkey characters and animation"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "GPIWwFIL33A",
+  "b": "4oD2uu3HAc4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cutians comedy episodes, same characters, different stories"
+ },
+ {
+  "a": "DZVu_PuIPTo",
+  "b": "vUzT5BpNbaM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ChuChuTV Police shorts on shared desk intro, different stories"
+ },
+ {
+  "a": "DZVu_PuIPTo",
+  "b": "EnDU_GKF5MU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ChuChuTV Police shorts on shared desk intro, different stories"
+ },
+ {
+  "a": "EnDU_GKF5MU",
+  "b": "vUzT5BpNbaM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ChuChuTV Police shorts on shared desk intro, different stories"
+ },
+ {
+  "a": "d5c1UdXBzOI",
+  "b": "EnDU_GKF5MU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ChuChuTV Police shorts on shared desk intro, different stories"
+ },
+ {
+  "a": "eOk1A6lWLDk",
+  "b": "tP8nKIOVL8U",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same title Ice Cream Truck, but different truck/cart and scenes; different animation"
+ },
+ {
+  "a": "4oD2uu3HAc4",
+  "b": "8xfE_zLtt8o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cutians comedy episodes, same characters, different stories"
+ },
+ {
+  "a": "BbJBJHbglDQ",
+  "b": "QxcZhlvsvlQ",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same title Strength in Unity, different characters and scenes; different animation"
+ },
+ {
+  "a": "-0CpdZwfrjY",
+  "b": "vUzT5BpNbaM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ChuChuTV Police shorts on shared desk intro, different stories"
+ },
+ {
+  "a": "z6LuWWQo5ck",
+  "b": "2DGw_dOkVKI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same movie title, 180s vs 114s; one matching scene at 1/2, others differ; shorter cut"
+ }
+]

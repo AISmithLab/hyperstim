@@ -1,0 +1,23 @@
+[
+ {
+  "a": "6nWqfa34YjE",
+  "b": "2fzrhw9IKsc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, title and length."
+ },
+ {
+  "a": "-g2874ll-jk",
+  "b": "tsVtN3aKUpU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same kindergarten opening shots; B 13s shorter with new outdoor shot."
+ },
+ {
+  "a": "ShbYSnrcMZQ",
+  "b": "tsVtN3aKUpU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same kindergarten opening shots; B 13s shorter with new outdoor shot."
+ }
+]

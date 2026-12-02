@@ -1,0 +1,9 @@
+[
+{"a":"xMiALOrGtj0","b":"q3DUVqevof0","label":"same-template","confidence":0.5,"note":"two ~10-min 'Baby Finger' compilations with near-same title and length; no shared frames seen"},
+{"a":"ysGmiDYZN5o","b":"aYkd3ENKQlE","label":"shared-segments","confidence":0.6,"note":"both compilations; same beach balloon shot at 1/4, rest differs (ball pit vs water balloons, bus)"},
+{"a":"xMiALOrGtj0","b":"aYkd3ENKQlE","label":"same-template","confidence":0.5,"note":"finger family compilations; no shared shots seen"},
+{"a":"2wMYu30uiow","b":"3vI74ITt6-Y","label":"same-template","confidence":0.85,"note":"Giggle Wiggle dance series; live kids over 3D sets, different songs (penguin vs cat)"},
+{"a":"NyazEcz5Mfs","b":"R-j9oHOPOKM","label":"unrelated","confidence":0.75,"note":"different songs and art styles (crayon spider vs flat-drawn kids on bridge)"},
+{"a":"2Hh0fTnjaiE","b":"63BRNDG07PQ","label":"same-template","confidence":0.7,"note":"counting songs with channel characters; different songs and scenes"},
+{"a":"MAAms20v7Ho","b":"ySRxsC9quWM","label":"same-template","confidence":0.7,"note":"counting songs; different animation, only the shared end screen matches"}
+]

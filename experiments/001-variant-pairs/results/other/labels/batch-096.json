@@ -1,0 +1,156 @@
+[
+ {
+  "a": "GMw-gZKItLQ",
+  "b": "35P2y1Kl8lw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "9Px-O8-8fkM",
+  "b": "35P2y1Kl8lw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "5Aiz_p95OVQ",
+  "b": "gUWTdQEb0fU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same frames at all positions; only thumbnail differs"
+ },
+ {
+  "a": "GMw-gZKItLQ",
+  "b": "754Dcz45Wbk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "9Px-O8-8fkM",
+  "b": "754Dcz45Wbk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "iwIyj4LCEZE",
+  "b": "7LMuDdHYyHY",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, frames match at all positions; minor differences only"
+ },
+ {
+  "a": "eLjaJ5QdIMY",
+  "b": "7LMuDdHYyHY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode; one frame shows a title card instead of the scene, others match"
+ },
+ {
+  "a": "n91vvLSzG6s",
+  "b": "7NrP70xkQsg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode; two of three frames match, last differs"
+ },
+ {
+  "a": "U8vMJ-wmukw",
+  "b": "88OV-mDZhes",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same frames at all positions; only thumbnail differs"
+ },
+ {
+  "a": "EnabXyOVmMA",
+  "b": "88OV-mDZhes",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same frames at all positions; only thumbnail differs"
+ },
+ {
+  "a": "U8vMJ-wmukw",
+  "b": "EnabXyOVmMA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same frames at all positions; only thumbnail differs"
+ },
+ {
+  "a": "35P2y1Kl8lw",
+  "b": "z9BZHv8uMfE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "35P2y1Kl8lw",
+  "b": "rHQHLqNFhh8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "35P2y1Kl8lw",
+  "b": "KaIw_dud2Gc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "754Dcz45Wbk",
+  "b": "z9BZHv8uMfE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "754Dcz45Wbk",
+  "b": "rHQHLqNFhh8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "754Dcz45Wbk",
+  "b": "KaIw_dud2Gc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "0SMBSRRHn9c",
+  "b": "88OV-mDZhes",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same frames at all positions; only thumbnail differs"
+ },
+ {
+  "a": "0TuF2sK4HE8",
+  "b": "gUWTdQEb0fU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same frames at all positions; only thumbnail differs"
+ },
+ {
+  "a": "2vIZE6dXyuk",
+  "b": "7NrP70xkQsg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "HDXfYo9vxxg",
+  "b": "7NrP70xkQsg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ },
+ {
+  "a": "HDXfYo9vxxg",
+  "b": "n91vvLSzG6s",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but frames differ at most positions; likely segments reordered or swapped"
+ }
+]

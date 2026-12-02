@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xdQoWb7t-0A",
+  "b": "j6fflfaFje8",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, same 1524 s; 1/2 and 3/4 frames identical, 1/4 differs (sampling)"
+ },
+ {
+  "a": "oAtKJpyGytE",
+  "b": "oRs34JUFiKE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same length; 1/4, 1/2, 3/4 frames identical"
+ },
+ {
+  "a": "vYa-2oYpLfk",
+  "b": "t3fR7alywII",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, same length; 1/4 and 1/2 frames identical"
+ },
+ {
+  "a": "Qql0w0Cqlxc",
+  "b": "TiOk17EKmlg",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same episode, same length; 1/2 frame identical, others similar scenes"
+ },
+ {
+  "a": "UdDjIjCIrFA",
+  "b": "hKR4Cx2ANTc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, same length; 1/2 and 3/4 frames identical"
+ },
+ {
+  "a": "CT40GYTwong",
+  "b": "x9NasRJdE_o",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same episode, same 1584 s; 1/2 frame identical, others differ"
+ },
+ {
+  "a": "rl1ZBhp4yzI",
+  "b": "UuIEQrdyIhM",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, same 1527 s; 1/2 frame identical"
+ },
+ {
+  "a": "Xh1bAqRUG_k",
+  "b": "3330vZwwyRg",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same episode, same 1514 s; 1/2 frame identical"
+ },
+ {
+  "a": "NRsOMNKfiRw",
+  "b": "4OIYPSDrVKU",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same episode, same 1525 s; 1/2 frame identical"
+ },
+ {
+  "a": "2nHKWwVgYnw",
+  "b": "VDPgRaj-DxE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode title and 1525 s, but no sampled frame matches; scenes from same story"
+ }
+]

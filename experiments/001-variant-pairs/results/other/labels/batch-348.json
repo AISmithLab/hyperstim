@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Id9Dem-6QLo",
+  "b": "jX45l62Ou0I",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "JFxlE6MntUU",
+  "b": "PPTPd0zsOG4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "MZOW7P3RXOk",
+  "b": "JLbex-tyQ9E",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "_JWZLq-Vflg",
+  "b": "JQuSBxTuy7w",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "JaFyeWxZtG8",
+  "b": "tZUE40FjRAI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "REW-RU1-ulM",
+  "b": "JgS7PSxKofw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "JkIK-eeLzHQ",
+  "b": "_bxQsqL812Y",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "tkc-A-X78DI",
+  "b": "KadRJlC8b7I",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail changed (Owl instead of Macaw)"
+ },
+ {
+  "a": "LR1ghQKjrQw",
+  "b": "KdsLArQKsew",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; thumbnail photo slightly different"
+ },
+ {
+  "a": "XzsSPMTatac",
+  "b": "L-SZS1MdWtY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical"
+ }
+]

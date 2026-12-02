@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wcjrpa9qhHE",
+  "b": "37XFzY1YYww",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short and length; dino shot matches but other frames show different shots (Cleo vs Cuquin), maybe reordered"
+ },
+ {
+  "a": "i4-fA1PtmtY",
+  "b": "hoMh5ej_C78",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same short, same frames; small difference (frisbee) likely timing"
+ },
+ {
+  "a": "2LNL-b4bujo",
+  "b": "zYQ8b_S92c0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same song, new thumbnail; finger puppets frame differs slightly, rest identical"
+ },
+ {
+  "a": "Ex3aY0Au334",
+  "b": "er70dRwJ3AM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same video mostly; farmer Cuquin with beard in A vs without in B, 3/4 shot differs"
+ },
+ {
+  "a": "hoMh5ej_C78",
+  "b": "6KPvxFg4jYk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short; duck at 1/4 has eyelashes in B, rest same; tiny change or timing"
+ },
+ {
+  "a": "JcExM367TJ4",
+  "b": "MYlMvATd4YA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short; 3/4 frame differs (Cuquin driving vs grandma in bus), rest same"
+ },
+ {
+  "a": "i4-fA1PtmtY",
+  "b": "6KPvxFg4jYk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short; duck at 1/4 differs (eyelashes) and frisbee, rest same"
+ },
+ {
+  "a": "l1ibPgBbQyQ",
+  "b": "At2ruh6vH_k",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "a-tcU9rl3k8",
+  "b": "6JLvuLH2_XI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same start; 1/2 and 3/4 frames show different shots"
+ },
+ {
+  "a": "2RYhmq6lfXg",
+  "b": "lGSbjoW2k7Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ }
+]

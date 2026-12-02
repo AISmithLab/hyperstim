@@ -1,0 +1,72 @@
+[
+ {
+  "a": "PQwotnuL1Bo",
+  "b": "0OHzmHG6DNU",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; live-action Blippi bus video vs cartoon bus animation"
+ },
+ {
+  "a": "669Unhr0LEs",
+  "b": "LD0gf-04a8Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "CoComelon Cody and JJ episodes, different songs and scenes"
+ },
+ {
+  "a": "6TifzK_rIfg",
+  "b": "e1aleUYN4UY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Little Angel shorts, different stories and scenes"
+ },
+ {
+  "a": "dIWeoAYs4W0",
+  "b": "kbMMTixebRE",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "15-min compilation vs new Bear bus song; compilation likely contains it, frames differ"
+ },
+ {
+  "a": "FDZcWPeDdt8",
+  "b": "PQwotnuL1Bo",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; CoComelon 3D animation vs live-action Blippi"
+ },
+ {
+  "a": "RM53K9Ig1KE",
+  "b": "REqqPxwpEXA",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Compilation vs Fantasy Animals bus song; pink pig bus shot appears in both"
+ },
+ {
+  "a": "zbKK46mlR6M",
+  "b": "GqlOcY6rLEw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, different stories and characters"
+ },
+ {
+  "a": "WGgG3SOJfYA",
+  "b": "JPhWNT2Tg4Y",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Similar family-comes-home song, different characters and shots"
+ },
+ {
+  "a": "5wXt2xYc2o8",
+  "b": "Eu6htCofCZ0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Blippi and Meekah live-action songs, different content"
+ },
+ {
+  "a": "rYMd-TIXLQ4",
+  "b": "5gyuB62a1vk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Ice Cream song; A has baby and dad scenes, B dad-only shots, mostly different"
+ }
+]

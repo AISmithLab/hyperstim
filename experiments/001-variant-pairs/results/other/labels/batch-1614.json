@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0Uczdfag6XE",
+  "b": "zBiuioagWzQ",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same priest talking-head footage; A has large word captions, B small captions"
+ },
+ {
+  "a": "Hfv4MGJ4bm0",
+  "b": "fKamB8dXCjA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same mascot and prayer text cards, rearranged from wide side-by-side to vertical stacked layout"
+ },
+ {
+  "a": "k0Z3c5aJHxk",
+  "b": "qoQoiutJ4dQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same presenter footage; B is a vertical crop with burned-in captions, A wide with logo overlay"
+ },
+ {
+  "a": "RXZB9SDku54",
+  "b": "KkMYYrOmlxA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the Mass series; same priest and set, different content"
+ },
+ {
+  "a": "KkMYYrOmlxA",
+  "b": "PkXsVkaUmWs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes of the Mass series; same boy and priest shoot, different content"
+ },
+ {
+  "a": "RXZB9SDku54",
+  "b": "PkXsVkaUmWs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the Mass series; same priest and set, different content"
+ },
+ {
+  "a": "eLiz5j1XJ2E",
+  "b": "ffVRMfRqp_g",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "identical frames and subtitles; title marks A as old version"
+ },
+ {
+  "a": "2jEhN7HiLVA",
+  "b": "ywfn9BPUw0U",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same mascot and prayer text cards, rearranged from wide side-by-side to vertical stacked layout"
+ },
+ {
+  "a": "FFelMkMEjwE",
+  "b": "2U5o3U1dAYQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same mascot and prayer text cards, rearranged from wide side-by-side to vertical stacked layout"
+ },
+ {
+  "a": "lp4kxJf_Dfw",
+  "b": "EIDpc3q2kbY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same mascot and prayer text cards, rearranged from wide side-by-side to vertical stacked layout"
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "a": "2te4BX1ChRM",
+  "b": "AOqS15oKVH4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Frosty drawing footage; title overlay vs letterboxed, different moments"
+ },
+ {
+  "a": "FwHu3Bi-IwQ",
+  "b": "tambDoJEpXI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "polar bear vs bear with scarf, different drawings"
+ },
+ {
+  "a": "3fsSQheh_tg",
+  "b": "lheS50I8eCI",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "igloo vs eye drawing, same series format"
+ },
+ {
+  "a": "gpLlJf_GSw0",
+  "b": "lheS50I8eCI",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "igloo vs eye drawing, same series format"
+ },
+ {
+  "a": "5djIINhJsFE",
+  "b": "HxPp7z7XH3c",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel episodes, sandcastle vs musical chairs"
+ },
+ {
+  "a": "DjxG7Sfu3sY",
+  "b": "PXslkR_inyI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length; 1/4 and 1/2 identical, 3/4 shows a different shot; new thumbnail"
+ },
+ {
+  "a": "11fNgHpTfOI",
+  "b": "bmOA3y04JN4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, similar shots with small pose differences; A has lyrics, B none"
+ },
+ {
+  "a": "yQnBhEj9w4s",
+  "b": "pGrHeddoH3s",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "ballet shorts with same characters, different shots"
+ },
+ {
+  "a": "KGcDxvKII2I",
+  "b": "0GqhrMLevvE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same live-action opening at 1/4 and 1/2; 3/4 differs, B 5 s shorter"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a": "_LhlQJ1Uswg", "b": "PyRH-Xegpos", "label": "shared-segments", "confidence": 0.7, "note": "Two farm compilations of different lengths sharing the same hen shot; otherwise different segments"},
+{"a": "-PrrXvxTekM", "b": "FXkdMUGsMME", "label": "shared-segments", "confidence": 0.55, "note": "Long hospital-play compilation vs short Doctor Tenny song on the same set; compilation likely includes song segments"},
+{"a": "A8rqt7cKSh0", "b": "Ah9kkHf8BxI", "label": "shared-segments", "confidence": 0.8, "note": "Same pool footage; B is a much longer compilation adding playground segments"},
+{"a": "FXkdMUGsMME", "b": "F10LYDBkd2M", "label": "shared-segments", "confidence": 0.55, "note": "Short Doctor Tenny song vs longer compilation on the same hospital set with other patients"},
+{"a": "FXkdMUGsMME", "b": "4twH0ZgHAOc", "label": "same-template", "confidence": 0.8, "note": "Doctor Tenny episodes on the same set; Baby Shark patient vs red T-Rex patient"},
+{"a": "C95NsVQbmqc", "b": "yuNDWCgvNpU", "label": "shared-segments", "confidence": 0.75, "note": "Identical boo-boo song shots with animated animals; B is a longer compilation with other segments"},
+{"a": "C95NsVQbmqc", "b": "POvEFHSviX0", "label": "shared-segments", "confidence": 0.75, "note": "Same boo-boo song shots; B is a longer compilation adding octopus and shark segments"},
+{"a": "aj32rpXtFo8", "b": "dLYPJTkD5Ts", "label": "same-template", "confidence": 0.8, "note": "Two children's museum episodes with different stories (missing microphone vs zebra's birthday)"},
+{"a": "MTilIJwBlLs", "b": "-PrrXvxTekM", "label": "shared-segments", "confidence": 0.75, "note": "Both compilations share the same Baby Shark song shot; other segments differ"},
+{"a": "DOFQGgdJXJo", "b": "-PrrXvxTekM", "label": "shared-segments", "confidence": 0.65, "note": "Hospital-play compilations sharing the toy hospital scene; other segments differ"}
+]

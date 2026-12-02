@@ -1,0 +1,72 @@
+[
+ {
+  "a": "dI7ZX9FldCU",
+  "b": "rheXb5xeWx4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same footage; 1/4 and 1/2 identical, 3/4 shows a different shot (Head shot vs eyes shot)"
+ },
+ {
+  "a": "zs_AKdTFXeI",
+  "b": "GZWhieflsns",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same Spanish version, identical frames; only title differs"
+ },
+ {
+  "a": "sxoYx3lEueE",
+  "b": "uC1g52J9Uto",
+  "label": "dub",
+  "confidence": 0.6,
+  "note": "Identical footage; B titled Spanish version, likely Spanish audio/lyrics"
+ },
+ {
+  "a": "Erm8_1fPS6A",
+  "b": "X6L5OaFSL3E",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "Identical frames; A is the Spanish version, B the English one"
+ },
+ {
+  "a": "Erm8_1fPS6A",
+  "b": "Tzpir60L_C0",
+  "label": "dub",
+  "confidence": 0.5,
+  "note": "Identical frames; A Spanish version, B title gives no language, probably English"
+ },
+ {
+  "a": "GZWhieflsns",
+  "b": "nnICkOG2pWY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Both Spanish version, identical frames; only title differs"
+ },
+ {
+  "a": "jIsly5JHjH4",
+  "b": "ull8FXV0qDQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames, same length; only title differs"
+ },
+ {
+  "a": "WQmKompW-qE",
+  "b": "Cd28AUCXLWc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames, same length; only title differs"
+ },
+ {
+  "a": "lqdnrKB1Ejc",
+  "b": "ull8FXV0qDQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames, same length; only title differs"
+ },
+ {
+  "a": "Tzpir60L_C0",
+  "b": "X6L5OaFSL3E",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Identical frames, same length; B English title, A language unclear"
+ }
+]

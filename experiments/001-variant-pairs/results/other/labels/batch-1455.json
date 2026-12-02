@@ -1,0 +1,23 @@
+[
+ {
+  "a": "cuqOsYvXCZI",
+  "b": "JQT_zefTenA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Both have the cartoon-room scene; A adds playroom part, B violin part"
+ },
+ {
+  "a": "SqgZFJkcKfs",
+  "b": "TSbhPtTpPfQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same Humpty title; A playroom and wall scenes, B a colours lesson"
+ },
+ {
+  "a": "T61EpSFEVMM",
+  "b": "e7HZbGXe1eU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same playroom series format, different city intro and different animated part"
+ }
+]

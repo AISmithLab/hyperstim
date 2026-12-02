@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zgoG1rfiqJA",
+  "b": "6ANPmWornWk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Doctor McWheelie series template, doctor same pose, but a different car being painted and different later scenes"
+ },
+ {
+  "a": "ESq5BT8wE3c",
+  "b": "SIvxgslJb3Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only title differs"
+ },
+ {
+  "a": "Cz3bXGq2iYc",
+  "b": "TJWXYq8sLPE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; only title differs"
+ },
+ {
+  "a": "JAGoM1fCPaY",
+  "b": "GZDRx1lLfgc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames at 1/4 and 1/2; 3/4 shows a different moment of the same scene"
+ },
+ {
+  "a": "qmxc7P-_utU",
+  "b": "tkq0J6ywJOg",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same bus song animation in matching frames"
+ },
+ {
+  "a": "9BYBUv-sI88",
+  "b": "Ivyh7BmURFY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same bus song footage, B longer (48s vs 33s); A has a framed inset shot and other cars"
+ },
+ {
+  "a": "kXO1V-KfRLY",
+  "b": "PMVz18Tq1TE",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same farm animals song, different animation shots"
+ },
+ {
+  "a": "TGFr_qrRgCI",
+  "b": "SfD9V48blHo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Car Toons episodes sharing the vehicle-grid intro, different stories"
+ },
+ {
+  "a": "Nrb_M5mjb5M",
+  "b": "Nx-vjGF9GrY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Max the Excavator episodes, different trucks and scenes"
+ },
+ {
+  "a": "TZiuO-UsWs4",
+  "b": "rVBYGbIa_Bc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Car Toons episodes sharing the vehicle-grid intro, different stories"
+ }
+]

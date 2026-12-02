@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ls80sNncEyg",
+  "b": "TGycOcCxy_w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "two promos cut from same series footage; some shots shared (woody flying, snowy scene), reordered"
+ },
+ {
+  "a": "UGXd09Bur2U",
+  "b": "pekSK6np1ZE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Woody shorts with blurred frame, different cartoon content"
+ },
+ {
+  "a": "ykjJ69PG6Y4",
+  "b": "ZLwdIpuhiio",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Woody seal shorts, different scenes; no shared frames visible"
+ },
+ {
+  "a": "i3_VjexE7IQ",
+  "b": "p78uQRnpM_E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Woody shorts format, different cartoon content"
+ },
+ {
+  "a": "kquvwd3BMt0",
+  "b": "8_H0LncPbkQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same-title compilation, same length; middle frame identical, other frames different episodes order"
+ },
+ {
+  "a": "8_H0LncPbkQ",
+  "b": "PGtwFRXcDos",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same-title compilation, same length; episodes appear in different order"
+ },
+ {
+  "a": "xEKC4i9NmeY",
+  "b": "K_-JyOMXh3o",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "1/4, 1/2, 3/4 frames identical; only thumbnail differs"
+ },
+ {
+  "a": "Peu4LsVScd8",
+  "b": "cW8eYsAseDI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "frames identical; only thumbnail differs"
+ },
+ {
+  "a": "Z1h13uOOQRY",
+  "b": "Rs22lYKibog",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same compilation, frames match"
+ },
+ {
+  "a": "eHYuW9sJ1TA",
+  "b": "sCIB-uKaTXA",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "frames identical; only thumbnail differs"
+ }
+]

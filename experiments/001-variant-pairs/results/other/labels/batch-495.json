@@ -1,0 +1,11 @@
+[
+{"a":"oCOPGSfKQGg","b":"rI92sFYd1uo","label":"re-edit","confidence":0.5,"note":"same thumbnail, length and 1/2 frame; 1/4 and 3/4 different shots"},
+{"a":"cw0yCsR64cI","b":"pMomDxJHdVE","label":"re-edit","confidence":0.55,"note":"thumb, 1/4, 1/2 identical; 3/4 carrot vs tomato, vegetables likely reordered"},
+{"a":"_ULj1FpfCoU","b":"8pXdJlS6KXQ","label":"re-upload","confidence":0.85,"note":"all frames identical"},
+{"a":"Dw5A4jS8A-w","b":"K3DFBu12aPU","label":"re-upload","confidence":0.85,"note":"all frames identical including end card"},
+{"a":"YoeNTBGNWe0","b":"Pz7hTSNrRo8","label":"same-template","confidence":0.5,"note":"balloon finger family on same background; A yellow balloon static, B red balloon different layout"},
+{"a":"GmRjtkHhV3g","b":"FvkLKLQXH_g","label":"re-skin","confidence":0.6,"note":"same lollipop-on-finger animation and layout; pink lollipop and stripes recolored blue"},
+{"a":"oiifMWz1SMc","b":"zRTOZr8-wLU","label":"re-upload","confidence":0.85,"note":"all frames identical including end card"},
+{"a":"aWdbaUcMG6Q","b":"n2JePcaumFU","label":"re-edit","confidence":0.5,"note":"same girl and animal clips in same layout, but different shots at each frame; maybe reordered"},
+{"a":"NIsOuFQFTco","b":"-d6auIbTIkw","label":"re-upload","confidence":0.85,"note":"all frames identical"}
+]

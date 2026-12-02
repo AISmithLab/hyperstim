@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aeDjUfLZAK0",
+  "b": "o8m5KI85v6Y",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Halloween live-action Blippi vs animated short, different content"
+ },
+ {
+  "a": "aeDjUfLZAK0",
+  "b": "sdk6Jhr1mos",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different Halloween shorts, different animation and characters"
+ },
+ {
+  "a": "vVr-U604024",
+  "b": "Y3PbV6PaTk8",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs: Red Riding Hood vs Old MacDonald shorts"
+ },
+ {
+  "a": "FGsl7h0chfA",
+  "b": "KkG_Tc8TJR0",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "17-min Wheels on the Bus animal compilation likely includes the monkey bus episode; frames not shared"
+ },
+ {
+  "a": "LYObQesCbPc",
+  "b": "cNMWYLCRu6g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same balloon-twisting host and set, different balloon animals"
+ },
+ {
+  "a": "gqg2hzK2QEI",
+  "b": "NvYEL2ZNx7Y",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "long episode vs 19 s vertical short of same song; different shots seen"
+ },
+ {
+  "a": "LYObQesCbPc",
+  "b": "bVBVwkpMYp0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same balloon host series, different animals made"
+ },
+ {
+  "a": "zaVCMZRwiFo",
+  "b": "4CKl5_kf7zg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Cody's Spy Song series, different episodes and scenes"
+ },
+ {
+  "a": "REqqPxwpEXA",
+  "b": "nbNMpJqyWzg",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15-min flying bus compilation may include the fantasy animals bus; no shared frames seen"
+ },
+ {
+  "a": "55h6ZzzxZNg",
+  "b": "TS-I79lylDM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Crafting Cody series, different craft materials and backgrounds"
+ }
+]

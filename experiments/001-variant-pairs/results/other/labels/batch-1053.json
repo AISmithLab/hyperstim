@@ -1,0 +1,72 @@
+[
+ {
+  "a": "z-ptr03EJ1o",
+  "b": "sD5m83GvmOM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ },
+ {
+  "a": "uLDlQQFgCiU",
+  "b": "PSCZEp1rjsQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ },
+ {
+  "a": "sD5m83GvmOM",
+  "b": "tOCgtWo9NGc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ },
+ {
+  "a": "4S-R28-BtIc",
+  "b": "gumkWuk7gtA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Counting with dancing fruits, 6-10 vs 1-10; different fruits shown in frames, possibly shared counting segments"
+ },
+ {
+  "a": "aTUHK-HMDCo",
+  "b": "kpaCclBoktM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ },
+ {
+  "a": "8wGJA8NeHqo",
+  "b": "TXTaIKG4Xls",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ },
+ {
+  "a": "uLDlQQFgCiU",
+  "b": "h7NnXGPY0y0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ },
+ {
+  "a": "xXqrhjx8kQ4",
+  "b": "aTUHK-HMDCo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ },
+ {
+  "a": "xXqrhjx8kQ4",
+  "b": "h7NnXGPY0y0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ },
+ {
+  "a": "PSCZEp1rjsQ",
+  "b": "c5rz4sNDuuA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ }
+]

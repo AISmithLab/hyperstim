@@ -1,0 +1,107 @@
+[
+ {
+  "a": "xg4B2A2dl2g",
+  "b": "jQwM-yaYVHg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same disaster slides and grid transition, same length; frames show different scenes; maybe reordered."
+ },
+ {
+  "a": "txR6ZGdyzO4",
+  "b": "jQwM-yaYVHg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 frames match (desert), 1/4 tornado vs grid transition; new thumbnail; maybe reordered."
+ },
+ {
+  "a": "t2j76i2CGS4",
+  "b": "jQwM-yaYVHg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 frames match (desert), 1/4 tornado vs grid transition; new thumbnail; maybe reordered."
+ },
+ {
+  "a": "qrdbm_p2tiQ",
+  "b": "mk9405yelvg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same intro frame and length; swan/turkey vs pigeon/rooster later; birds maybe reordered."
+ },
+ {
+  "a": "o0hpkVGvaKw",
+  "b": "mk9405yelvg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same intro frame and length; swan/turkey vs pigeon/rooster later; birds maybe reordered."
+ },
+ {
+  "a": "ogdzUgNXyHU",
+  "b": "nCtCkZfxF3g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length; only the thumbnail differs."
+ },
+ {
+  "a": "nG9lBLkQNbQ",
+  "b": "wh_mHoh4hyY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Turtle and orca frames identical, manatee vs manta ray at 3/4; same length; new thumbnail."
+ },
+ {
+  "a": "1fwRWStpDn4",
+  "b": "hUQX0Ze4yTQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length; only the thumbnail differs."
+ },
+ {
+  "a": "7G1E0141CSU",
+  "b": "xHLRbehIEr0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Donkey frame identical; rabbit/piglet vs dog/lamb later; same length; animals maybe reordered."
+ },
+ {
+  "a": "BoRYv61QInQ",
+  "b": "hUQX0Ze4yTQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length; only the thumbnail differs."
+ },
+ {
+  "a": "5tpPhlSi0g8",
+  "b": "aDeiJKgQ_h8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Freight and end frames identical; tram street video vs tram picture at 1/2; same length; new thumbnail."
+ },
+ {
+  "a": "6LONCX44OfA",
+  "b": "aDeiJKgQ_h8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Freight and end frames identical; tram street video vs tram picture at 1/2; same length; new thumbnail."
+ },
+ {
+  "a": "7zpzQeK3W2c",
+  "b": "aDeiJKgQ_h8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Freight and end frames identical; tram street video vs tram picture at 1/2; same length; new thumbnail."
+ },
+ {
+  "a": "fPQcfLHI7sk",
+  "b": "8F9RGIJcS8U",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Turtle and orca frames identical, manta ray vs narwhal at 3/4; same length; new thumbnail."
+ },
+ {
+  "a": "F5JeA5woRco",
+  "b": "aDeiJKgQ_h8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Freight and end frames identical; tram street video vs tram picture at 1/2; same length; new thumbnail."
+ }
+]

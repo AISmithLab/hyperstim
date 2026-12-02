@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Z_FVajMRrfw",
+  "b": "MhgUhRn6AOw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Spot the Long Dog episodes, different Bluey scenes"
+ },
+ {
+  "a": "vGHhOmTeotI",
+  "b": "tXnkucg8xWk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Guess the Scenes game parts, different characters and scenes"
+ },
+ {
+  "a": "MhgUhRn6AOw",
+  "b": "HSzmSSNrO_4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Spot the Long Dog episodes, different scenes"
+ },
+ {
+  "a": "Z_FVajMRrfw",
+  "b": "HSzmSSNrO_4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Spot the Long Dog episodes, different scenes"
+ },
+ {
+  "a": "9gDjcohTllw",
+  "b": "_zo5BEYRONc",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same layout and text, Bingo swapped for Muffin; may be template with different faces"
+ },
+ {
+  "a": "U8rveDMOUrk",
+  "b": "HSzmSSNrO_4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Spot the Long Dog episodes, different scenes"
+ },
+ {
+  "a": "Z_FVajMRrfw",
+  "b": "U8rveDMOUrk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Spot the Long Dog episodes, different scenes"
+ },
+ {
+  "a": "MhgUhRn6AOw",
+  "b": "U8rveDMOUrk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Spot the Long Dog episodes, different scenes"
+ },
+ {
+  "a": "y0NxUah04kI",
+  "b": "oWDHjVswW-Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "how-to-draw series, different characters"
+ },
+ {
+  "a": "8Ej1axPgcmg",
+  "b": "KxQZodxEEL8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "guess-the-episode shorts, different toy scenes"
+ }
+]

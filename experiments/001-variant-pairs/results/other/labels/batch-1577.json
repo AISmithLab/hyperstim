@@ -1,0 +1,37 @@
+[
+ {
+  "a": "2drNSUPXJN8",
+  "b": "Jvl3sTvKqOw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same live-action series template (presenter, puppet, Incy song), different city episode content"
+ },
+ {
+  "a": "Eq9sP6r3PzM",
+  "b": "dB2K8xXjKaU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Down in the Jungle both; different presenter talk and props, jungle green-screen performance differs"
+ },
+ {
+  "a": "3NjD0otxD0k",
+  "b": "ONrijR3XOHE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Old MacDonald episodes with different live talk and puppets; song animation differs (horse vs cow)"
+ },
+ {
+  "a": "DlZzyXxG3To",
+  "b": "3NjD0otxD0k",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Different live-action talk; the horse song animation frame looks identical, song part may be shared"
+ },
+ {
+  "a": "DlZzyXxG3To",
+  "b": "ONrijR3XOHE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Old MacDonald episodes with different live talk (cat vs puppets); song animation differs"
+ }
+]

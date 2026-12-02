@@ -1,0 +1,5 @@
+[
+ {"a": "WI7n-e1jvc8", "b": "7bXDbL0CZlA", "label": "same-song", "confidence": 0.7, "note": "same Rapunzel story and length, but different shots in all frames (reading, witch, prince on horse)"},
+ {"a": "ywPkVjzziQs", "b": "VPPzW7G_3fY", "label": "same-song", "confidence": 0.75, "note": "same Goldilocks story, different character designs and shots"},
+ {"a": "JrBmgQreBxw", "b": "UkOZA3aVS7s", "label": "re-upload", "confidence": 0.85, "note": "identical thumbnail and frames, same length; only title differs"}
+]

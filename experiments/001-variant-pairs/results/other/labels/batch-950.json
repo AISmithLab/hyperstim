@@ -1,0 +1,16 @@
+[
+ {
+  "a": "BDor-GsUiuI",
+  "b": "otvX6_gpNX0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song and characters, same length, but frames show different shots and camera angles; possibly reshot, unclear"
+ },
+ {
+  "a": "tnfDfeAEljo",
+  "b": "q6xDBZP7GGE",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "13 s vertical short cut from the long Wheels on the Bus video, stacked crop of its footage"
+ }
+]

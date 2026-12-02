@@ -1,0 +1,12 @@
+[
+{"a":"licuGzTqtRQ","b":"yrejP0M-c2w","label":"re-skin","confidence":0.5,"note":"same egg song and length; forest vs playroom setting, frames show different moments; may share animation"},
+{"a":"37hAWHMx5Ng","b":"T2RYv6br3MQ","label":"re-skin","confidence":0.5,"note":"same egg song, similar cave set recolored dark vs pink; shown moments differ (duck vs sheep)"},
+{"a":"OQKhHJ2Wn5Q","b":"dUZPBJRsxws","label":"re-skin","confidence":0.55,"note":"same toothbrush song and length; recolored bathrooms, similar poses at 1/2, other frames differ"},
+{"a":"OQKhHJ2Wn5Q","b":"XnA-XW0PgU0","label":"re-skin","confidence":0.5,"note":"same song and length; different bathroom look, frames show different shots"},
+{"a":"FlYm-TU6yw8","b":"6pbmjEN8L_Q","label":"re-skin","confidence":0.5,"note":"same egg song in cave, different lighting and props; frames show different moments"},
+{"a":"7uKB0IPNQJk","b":"T2RYv6br3MQ","label":"re-skin","confidence":0.5,"note":"same egg song, mushroom cave vs pink torch cave; frames differ"},
+{"a":"XnA-XW0PgU0","b":"dUZPBJRsxws","label":"re-skin","confidence":0.6,"note":"same song and length; matching close-up brushing shot at 3/4, purple vs green bathroom"},
+{"a":"4Pt-jkUBvtQ","b":"C_Z_jqc8fgM","label":"re-skin","confidence":0.55,"note":"same finger family song and length; ball pit and finger shots similar, different background and outfit"},
+{"a":"OVYkCOjSHCo","b":"C_Z_jqc8fgM","label":"re-skin","confidence":0.6,"note":"same finger shot at 1/2 with barn vs palm background; other frames differ"},
+{"a":"4Pt-jkUBvtQ","b":"OVYkCOjSHCo","label":"re-skin","confidence":0.55,"note":"same song and length; similar finger and ball shots with different backgrounds and colors"}
+]

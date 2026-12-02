@@ -1,0 +1,72 @@
+[
+ {
+  "a": "83qD7A92DXQ",
+  "b": "86Is1ERaCN8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same clip, all frames identical; retitled, slightly different thumbnail"
+ },
+ {
+  "a": "6nNkwJ0MHkQ",
+  "b": "f0sFGBXO-Tg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, egg shot identical at 1/2, other frames differ; possibly recut clip"
+ },
+ {
+  "a": "6nNkwJ0MHkQ",
+  "b": "QaLJX42x8zY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episode clips of the same series"
+ },
+ {
+  "a": "Bl5mWh-SXsQ",
+  "b": "ZxxdEAFeQgs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same clip, frames and end screen identical; retitled"
+ },
+ {
+  "a": "6nNkwJ0MHkQ",
+  "b": "r4FArZQth9Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episode clips of the same series"
+ },
+ {
+  "a": "2K8eDO_F1Qs",
+  "b": "Hn7WFZ50g6I",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episode clips of the same series"
+ },
+ {
+  "a": "fWibiEFNZyQ",
+  "b": "xrgmM3eZh8M",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "frames identical at all positions; A 21 s longer, likely longer end screen"
+ },
+ {
+  "a": "ofY5er9YxTI",
+  "b": "QaLJX42x8zY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "both show the chickens lineup shot; other frames differ, B ends earlier with end screen"
+ },
+ {
+  "a": "up9Kvt5-TpQ",
+  "b": "3UQq3DlfXlM",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title and length but all frames differ; different clips of the series"
+ },
+ {
+  "a": "dfAgvT6F-p4",
+  "b": "mabcdr-XLf0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "similar retitled name and same length, but all frames differ"
+ }
+]

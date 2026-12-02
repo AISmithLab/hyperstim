@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1i7g7oA2nGI",
+  "b": "QgbqC97egDs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Neo's World episodes, popcorn colors song vs Halloween hospital; different shots"
+ },
+ {
+  "a": "fMI02Zg8-iE",
+  "b": "IxR2aBZo0zM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Monster truck car series, ambulance vs police car songs; different animation"
+ },
+ {
+  "a": "EBgw9OiPj-A",
+  "b": "4UDqjzK8oas",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "BabyBus good-habits songs, different characters and scenes"
+ },
+ {
+  "a": "UdrReIC_TtI",
+  "b": "QyO2irBs4IE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Neo's World food songs, donuts vs ice cream robot; different shots"
+ },
+ {
+  "a": "z-j5pe966_M",
+  "b": "h90uzQxS8W0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Monster car series with Trouble Maker; fire truck vs police car episodes, different shots"
+ },
+ {
+  "a": "RtZtHPXWRV4",
+  "b": "0qeWK9QOo2U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Neo's World vehicle songs, different stories and shots"
+ },
+ {
+  "a": "fpna3Nzsm9s",
+  "b": "PQRG5sCd-N0",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Same title; B twice as long with A's panda shot at 1/4, likely A plus added material"
+ },
+ {
+  "a": "1i7g7oA2nGI",
+  "b": "QyO2irBs4IE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Neo's World food color songs, popcorn vs ice cream; different shots"
+ },
+ {
+  "a": "5M6FkKuzx5E",
+  "b": "prwJG3UHeZs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Baby Panda episodes, healthy eating vs sharing; different content"
+ },
+ {
+  "a": "2uHhjNOUkgE",
+  "b": "WXaq-35jx34",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Police dog shorts; similar police dog shot in both, different monster vs alien stories"
+ }
+]

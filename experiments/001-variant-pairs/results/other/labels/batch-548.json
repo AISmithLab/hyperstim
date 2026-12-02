@@ -1,0 +1,72 @@
+[
+ {
+  "a": "RXJjrT7-S7Y",
+  "b": "TN4pNeOhdyU",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "identical frames and duration; only title differs"
+ },
+ {
+  "a": "2cow4n6fLaI",
+  "b": "oQerjPwf0fE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "1/2 and 3/4 identical; 1/4 frame differs slightly, likely small offset; same thumbnail, duration"
+ },
+ {
+  "a": "aLseFHjh9e4",
+  "b": "2ovm_4inqL8",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "identical frames, thumbnail and duration"
+ },
+ {
+  "a": "3DQI4gaa78Y",
+  "b": "pe_VscBhi5c",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "identical frames, thumbnail and duration"
+ },
+ {
+  "a": "8BpwbfxEgpQ",
+  "b": "gE5_1Pjj32g",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "identical frames, thumbnail and duration"
+ },
+ {
+  "a": "8sj1kSyCRyk",
+  "b": "Vh62zjYwfSY",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "identical frames, thumbnail and duration"
+ },
+ {
+  "a": "9HFF2iL4z38",
+  "b": "n-6Z85mHxlM",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "identical frames, thumbnail and duration"
+ },
+ {
+  "a": "AFgDOkAr45U",
+  "b": "P8svujQ4bv8",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "identical frames, thumbnail and duration"
+ },
+ {
+  "a": "BswX5GF7wEk",
+  "b": "uCW8Wln_llI",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "1/2 and 3/4 identical; 1/4 frame differs, likely small offset; same thumbnail, duration"
+ },
+ {
+  "a": "Cz9ID8Ktu_A",
+  "b": "CohFy8ZpNWI",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "same title, thumbnail and length but all three frames show different shots; unclear how much is shared"
+ }
+]

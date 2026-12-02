@@ -1,0 +1,12 @@
+[
+{"a":"gnDHbAJK8ZM","b":"0n9rQsNSgGI","label":"same-template","confidence":0.7,"note":"counting shorts: trees in jungle set vs toy cars in a room, different footage"},
+{"a":"ETHEpwVQIsg","b":"jCHSKl4y2VM","label":"same-template","confidence":0.6,"note":"slide shorts: boat on water slide vs red slide with dragon, different footage"},
+{"a":"U-sHEmc3n6U","b":"x886L2ZpmgU","label":"re-edit","confidence":0.55,"note":"same toy slide set and some same shots, but reordered with Bye card early and a different standing shot; unsure"},
+{"a":"HPOVDZ-IYnc","b":"YiaVIqRE6DM","label":"re-edit","confidence":0.5,"note":"same drink-guess session with straws; one shot looks shared but other frames differ (turtle toy vs check mark)"},
+{"a":"HPOVDZ-IYnc","b":"brY0cvIHPY0","label":"re-edit","confidence":0.5,"note":"same drink-guess session; one similar shot, B adds title card and teapot graphic, other frames differ"},
+{"a":"U2gsMuIpWaE","b":"VhTy2h330qI","label":"same-template","confidence":0.6,"note":"ball pit shorts in different pits (rainbow vs pink/white), different footage"},
+{"a":"grmWvtabjMA","b":"gnDHbAJK8ZM","label":"same-template","confidence":0.7,"note":"counting shorts: toy cars vs trees, different footage"},
+{"a":"W8o23UGwncI","b":"1z86HwUdoqY","label":"same-template","confidence":0.6,"note":"toy bike in playroom vs bike on soft-play slide, different footage"},
+{"a":"7Z4VgvifF-M","b":"YiaVIqRE6DM","label":"same-template","confidence":0.7,"note":"guessing game series: animal charades vs drink tasting, different content"},
+{"a":"pivZHEVaSxE","b":"iXnUKjI7xN8","label":"same-template","confidence":0.65,"note":"what's in the box series: red bow box with plush vs patterned box, different footage"}
+]

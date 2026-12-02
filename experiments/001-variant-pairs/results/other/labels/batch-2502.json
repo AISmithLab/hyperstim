@@ -1,0 +1,72 @@
+[
+ {
+  "a": "F4Dcpq2ZxrU",
+  "b": "GQ4iGA8155Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different shorts, same host/template"
+ },
+ {
+  "a": "8kFkZRTKU0c",
+  "b": "Cw5UTHQb7zY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different shorts, same host/template"
+ },
+ {
+  "a": "vEvwqSR8uOE",
+  "b": "GQ4iGA8155Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different shorts, same host/template"
+ },
+ {
+  "a": "xuzEfPEabQI",
+  "b": "GQ4iGA8155Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different shorts, same host/template"
+ },
+ {
+  "a": "F4Dcpq2ZxrU",
+  "b": "5z00ShyYbEg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different shorts, same host/template"
+ },
+ {
+  "a": "GQ4iGA8155Q",
+  "b": "Cw5UTHQb7zY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different shorts, same host/template"
+ },
+ {
+  "a": "2S9VHAAeWuM",
+  "b": "F4Dcpq2ZxrU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different shorts, same host/template"
+ },
+ {
+  "a": "yDXFtMBWP0Y",
+  "b": "GQ4iGA8155Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different shorts, same host/template"
+ },
+ {
+  "a": "5z00ShyYbEg",
+  "b": "Cw5UTHQb7zY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different shorts, same host/template"
+ },
+ {
+  "a": "5z00ShyYbEg",
+  "b": "GQ4iGA8155Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different shorts, same host/template"
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {"a": "4vU55wu6WcE", "b": "-jTdQFPCQvI", "label": "re-upload", "confidence": 0.6, "note": "same Spanish lyric video, same length and look; frames at different moments, likely identical"},
+ {"a": "0ay_hidnyBI", "b": "w57ZBJuc-xE", "label": "same-template", "confidence": 0.85, "note": "series episodes on same set and character, different memory words"},
+ {"a": "p46I0b9x3kc", "b": "u_OzF-f1eaA", "label": "same-template", "confidence": 0.85, "note": "series episodes on same set and character, different memory words"},
+ {"a": "w57ZBJuc-xE", "b": "u_OzF-f1eaA", "label": "same-template", "confidence": 0.85, "note": "series episodes on same set and character, different memory words"},
+ {"a": "CxdNCSh-JVg", "b": "6Ex0SG7x_40", "label": "same-template", "confidence": 0.8, "note": "same static series image throughout, different songs"},
+ {"a": "XRQVj39WkDE", "b": "kzpO4GVZ6Bw", "label": "same-song", "confidence": 0.75, "note": "same Beatitudes song, beginner vs advanced motions, different live-action footage"},
+ {"a": "Tjfbsk2h_VY", "b": "XiVNMjyUOeg", "label": "re-upload", "confidence": 0.6, "note": "same Spanish lyric video, same length and style; frames at different moments"},
+ {"a": "Z0I9r8FJQtc", "b": "7_gIXZsefGU", "label": "re-upload", "confidence": 0.75, "note": "identical frames and length, only title changed"},
+ {"a": "6U3_YD9MV0g", "b": "f_HUAkPKC0Y", "label": "same-template", "confidence": 0.85, "note": "series episodes, same set and intro, different hosts and puppets"},
+ {"a": "4xCgjZWiMVs", "b": "ez1lVLNYoB4", "label": "same-template", "confidence": 0.85, "note": "series episodes, same set and intro, different hosts and puppets"}
+]

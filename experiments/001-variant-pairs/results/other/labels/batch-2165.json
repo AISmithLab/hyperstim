@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jN9Ww85T2V4",
+  "b": "jBESAW-6By8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "gJlyqLRfMQw",
+  "b": "N_9A3gM9hK8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "FDk-RDLL8AY",
+  "b": "jBESAW-6By8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "cBtvk4-4Vq0",
+  "b": "3xgS6Shux2A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "playdoh countdown calendar part 1 vs part 2, different counting content"
+ },
+ {
+  "a": "3PbRyLAnlck",
+  "b": "24GJh2Z5ai0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same ladybug puzzle and title, but different framing and length; likely a new recording"
+ },
+ {
+  "a": "dr93a0IbFl8",
+  "b": "CyUP7ATEYk8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same fish puzzle, bee puppet and pose; background sky vs underwater; may be a different take"
+ },
+ {
+  "a": "FDk-RDLL8AY",
+  "b": "KiV04qjMjVY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "S2O5-1gOmIg",
+  "b": "n7UGD4Fv09g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "S2O5-1gOmIg",
+  "b": "Aqb34Yg43fU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "-5WayM-GOnE",
+  "b": "Y1_25U4FBU0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC hunt series: animals vs dinosaurs, same format"
+ }
+]

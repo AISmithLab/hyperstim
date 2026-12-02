@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rQ6Db7fVEpg",
+  "b": "0eyTQxMxWKY",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same poses and hands shot; boy character redrawn as girl at sink"
+ },
+ {
+  "a": "_LGI6AUm4OM",
+  "b": "ZYA2n0UyauQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same farm set and kids, different song (holiday vs wool)"
+ },
+ {
+  "a": "Cd1Ln12BBqU",
+  "b": "fEN0mvF8Wdw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "fEN0mvF8Wdw",
+  "b": "sVrF9iEa2Jc",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "heZt0v6uWtU",
+  "b": "fEN0mvF8Wdw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "oZ8jx99PbQU",
+  "b": "XrI3QC25EZw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "share the dog-and-boy shot; other shots differ"
+ },
+ {
+  "a": "306w6OaK16c",
+  "b": "V1WbSTbi650",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "jhrqdk9MyO4",
+  "b": "ttrg2OX8vpw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "_TNUWr8KOZo",
+  "b": "UKF0KS6zIbU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "GB5VIRe52Zg",
+  "b": "rZ0C1Xu6fvs",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "toothbrush and germ characters, different song and shots"
+ }
+]

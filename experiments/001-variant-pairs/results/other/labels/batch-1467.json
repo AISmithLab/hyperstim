@@ -1,0 +1,12 @@
+[
+{"a":"tqoqwhhYRoY","b":"SSV-W7ctdo8","label":"shared-segments","confidence":0.6,"note":"short cut from the full Old MacDonald video; pig-nose kids shot shared"},
+{"a":"2zh4mqQfMNE","b":"hPDww0b4ZEA","label":"same-song","confidence":0.5,"note":"same sharing story, different scenes: Johny with Monica vs Johny with Zigaloo dinosaur"},
+{"a":"eB4SkTRoPdY","b":"8J1Np9-BHf0","label":"same-song","confidence":0.7,"note":"Johny Johny Yes Papa, Lea and Pop version vs grandpa version, different animation"},
+{"a":"JvxuRjJfBIQ","b":"zyvuFBWtNYA","label":"same-template","confidence":0.6,"note":"different songs sharing the LooLoo Kids intro and characters"},
+{"a":"gnvS_nn8o04","b":"FImu6GuelQg","label":"shared-segments","confidence":0.5,"note":"short likely cut from full Down By The Bay video; frames not clearly matching"},
+{"a":"XfHzf1JlonU","b":"xjUecXDhJjo","label":"same-template","confidence":0.5,"note":"Super Bowl shorts: dinosaur in football gear vs elephant and Johny, different shots"},
+{"a":"QVHvsvaHOFc","b":"lGQt0fRxJ2s","label":"same-template","confidence":0.5,"note":"ABC song vs ABC phonics song, different songs and scenes, same intro"},
+{"a":"SOqae4q8s-g","b":"QozeowRO3Go","label":"same-template","confidence":0.5,"note":"Five Little Monkeys short vs Five Little Ducks short, different songs"},
+{"a":"aOH-7G94PqQ","b":"duYSOyFdjjY","label":"shared-segments","confidence":0.5,"note":"short likely cut from long Wheels On The Bus video; frames not clearly matching"},
+{"a":"LIY8eV3Vu9E","b":"yyCQ4XRgYjM","label":"shared-segments","confidence":0.55,"note":"compilation contains Johny Johny grandpa scenes; A adds balloons and colors to similar shots"}
+]

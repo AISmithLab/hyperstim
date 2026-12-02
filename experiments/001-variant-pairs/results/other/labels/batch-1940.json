@@ -1,0 +1,16 @@
+[
+ {
+  "a": "S_leLhYONZ8",
+  "b": "gE8SLZr0JzM",
+  "label": "re-upload",
+  "confidence": 0.4,
+  "note": "fruit picture slideshow; same kiwi card and label, B adds rainbow border; order and set may differ"
+ },
+ {
+  "a": "-ES-HlVorEE",
+  "b": "aseJGCTCM1I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same drawing-tutorial template, pig vs car"
+ }
+]

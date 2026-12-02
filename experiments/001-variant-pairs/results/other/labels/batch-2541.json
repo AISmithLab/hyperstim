@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8MIRW1qOQNo",
+  "b": "0aa9iQ5GGEw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B's kitchen/yard shots appear in long compilation A"
+ },
+ {
+  "a": "AM4Y89wb0Gc",
+  "b": "8MIRW1qOQNo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "wheels on the bus, different animation"
+ },
+ {
+  "a": "y36xjbw6ZOk",
+  "b": "0aa9iQ5GGEw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "wheels on the bus; compilation vs single"
+ },
+ {
+  "a": "BRmdfiZsOEI",
+  "b": "8MIRW1qOQNo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "wheels on the bus, different animation"
+ },
+ {
+  "a": "rpiydbDB52U",
+  "b": "NSKkZ5Dxa6c",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "compilation vs shorter police episode"
+ },
+ {
+  "a": "-xlKuLzVgDY",
+  "b": "0aa9iQ5GGEw",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "compilation vs single episode"
+ },
+ {
+  "a": "AM4Y89wb0Gc",
+  "b": "TTk4kXmdhX8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "wheels on the bus, different animation"
+ },
+ {
+  "a": "OZM9VkoHFaY",
+  "b": "lp79QsgBfeo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length compilations, similar thumbnails; sampled frames differ, measure"
+ },
+ {
+  "a": "iVo8khdU5VU",
+  "b": "0aa9iQ5GGEw",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "compilation vs single episode"
+ },
+ {
+  "a": "0aa9iQ5GGEw",
+  "b": "h-8ysybhNBA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "wheels on the bus; short vs long compilation"
+ }
+]

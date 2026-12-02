@@ -1,0 +1,65 @@
+[
+ {
+  "a": "1kFW8XLEoQw",
+  "b": "l1XZ0vc2nmA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different paper craft made in the same hands-on short format"
+ },
+ {
+  "a": "zyJvvWkoTRw",
+  "b": "ypECYaBzFsI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different paper craft made in the same hands-on short format"
+ },
+ {
+  "a": "zwT67na2j2Q",
+  "b": "BjI9dfBET6I",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different paper craft made in the same hands-on short format"
+ },
+ {
+  "a": "MJI9ZO_JPRQ",
+  "b": "EnJIvLBjPGQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different paper craft made in the same hands-on short format"
+ },
+ {
+  "a": "zwT67na2j2Q",
+  "b": "9shZJZiwR2o",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different paper craft made in the same hands-on short format"
+ },
+ {
+  "a": "7qk2RSY7U4w",
+  "b": "xnjB-9nMtMA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two different paper penguin designs, same craft-short format"
+ },
+ {
+  "a": "xnjB-9nMtMA",
+  "b": "O4VdnjP4QrY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different paper craft made in the same hands-on short format"
+ },
+ {
+  "a": "zVwoEg9RjlI",
+  "b": "PFbjX91GnUw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different paper craft made in the same hands-on short format"
+ },
+ {
+  "a": "vii2bgcPHF0",
+  "b": "Hto0AfNKT_U",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different paper craft made in the same hands-on short format"
+ }
+]

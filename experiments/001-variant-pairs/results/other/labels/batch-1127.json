@@ -1,0 +1,72 @@
+[
+ {
+  "a": "nzaWxXi1AMc",
+  "b": "OzQsT0MHFsM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Wheels on the Bus song; birthday bus interior vs Halloween street scenes, different animation"
+ },
+ {
+  "a": "4kNmwxouwGY",
+  "b": "5M8GEmWmBBc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "1XP99vRQD7M",
+  "b": "onb-6PUVDQc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only thumbnail branding differs (Moonbug vs Little Angel)"
+ },
+ {
+  "a": "ohZEO2NZzg8",
+  "b": "zWS6Kd5s8Bg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same Blippi excavator puzzle short, frames identical; only title changed"
+ },
+ {
+  "a": "hcDrcErV2Y8",
+  "b": "zsHqzsoXk-U",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same classroom animation at 1/2 and 3/4; different shot at 1/4, A shows lyrics captions; needs measuring"
+ },
+ {
+  "a": "u-d6i8KGVaA",
+  "b": "5M8GEmWmBBc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "dlhgcDp-LJI",
+  "b": "oNYNiARRQzU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "9y4j6NnG4Og",
+  "b": "WVgz--_jNO8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same counting buses short, frames identical; only title changed"
+ },
+ {
+  "a": "lI6P3Q1R9T0",
+  "b": "oNYNiARRQzU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ },
+ {
+  "a": "5M8GEmWmBBc",
+  "b": "oNYNiARRQzU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes: shared intro and characters, different songs and scenes"
+ }
+]

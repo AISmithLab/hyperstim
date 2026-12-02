@@ -1,0 +1,72 @@
+[
+ {
+  "a": "L-1_hua3xBg",
+  "b": "v4NSJ4rbzSc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Countdown series, different characters"
+ },
+ {
+  "a": "j2y4tBJr7so",
+  "b": "v4NSJ4rbzSc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Countdown series, different characters"
+ },
+ {
+  "a": "jL8RL4w-9a0",
+  "b": "j2y4tBJr7so",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Countdown series, different characters"
+ },
+ {
+  "a": "jF2Cxjj0LSg",
+  "b": "v4NSJ4rbzSc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Countdown series, different characters"
+ },
+ {
+  "a": "jL8RL4w-9a0",
+  "b": "7rKrmXC4hdo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Countdown series, different characters"
+ },
+ {
+  "a": "jF2Cxjj0LSg",
+  "b": "yVdE8ZFGNKA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Countdown series, different characters"
+ },
+ {
+  "a": "L-1_hua3xBg",
+  "b": "EWEVmtSKfP0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Countdown series, different characters"
+ },
+ {
+  "a": "7rKrmXC4hdo",
+  "b": "yVdE8ZFGNKA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Countdown series, different characters"
+ },
+ {
+  "a": "fQLICOi6gyU",
+  "b": "EF6dzenjar0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Movie character intro series"
+ },
+ {
+  "a": "NfhlkFMtiGk",
+  "b": "dfmWamgzWao",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different promos"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "a": "KmNQy_PAs-o",
+  "b": "pBTPAievRBU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "1MJgKNbwBMQ",
+  "b": "pBTPAievRBU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "HOLQgAO0Hls",
+  "b": "9vC6_bu-YPs",
+  "label": "re-skin",
+  "confidence": 0.8,
+  "note": "same shots and timing; 3D render instead of 2D, new colors"
+ }
+]

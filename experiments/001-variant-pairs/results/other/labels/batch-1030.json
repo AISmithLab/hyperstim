@@ -1,0 +1,72 @@
+[
+ {
+  "a": "a97W4sh11fA",
+  "b": "vlukKh6WIMc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi Wonders episodes (bee vs yeti): shared vehicle shots, different content"
+ },
+ {
+  "a": "vlukKh6WIMc",
+  "b": "2gxfthK3kCg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi Wonders episodes (yeti vs rainforest animals): shared vehicle shots, different content"
+ },
+ {
+  "a": "VkMwF32h9PQ",
+  "b": "a97W4sh11fA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi Wonders episodes (crab vs bee): shared vehicle shots, different content"
+ },
+ {
+  "a": "xkvQ4X0R2tw",
+  "b": "YlHsnBSGSTQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi Wonders episodes (duck vs fly): shared vehicle shots, different content"
+ },
+ {
+  "a": "VkMwF32h9PQ",
+  "b": "2gxfthK3kCg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi Wonders episodes (crab vs rainforest animals): shared vehicle shots, different content"
+ },
+ {
+  "a": "VkMwF32h9PQ",
+  "b": "vlukKh6WIMc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi Wonders episodes (crab vs yeti): shared vehicle shots, different content"
+ },
+ {
+  "a": "tLgoq4HzPNI",
+  "b": "VkMwF32h9PQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi Wonders episodes (fly vs crab): shared vehicle shots, different content"
+ },
+ {
+  "a": "a97W4sh11fA",
+  "b": "YlHsnBSGSTQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi Wonders episodes (bee vs fly): shared vehicle shots, different content"
+ },
+ {
+  "a": "VkMwF32h9PQ",
+  "b": "xkvQ4X0R2tw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi Wonders episodes (crab vs duck): shared vehicle shots, different content"
+ },
+ {
+  "a": "tLgoq4HzPNI",
+  "b": "a97W4sh11fA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi Wonders episodes (fly vs bee): shared vehicle shots, different content"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "a": "OxQnu_52_9s",
+  "b": "JaO8KAgty6M",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different doll crafts"
+ },
+ {
+  "a": "D5PyQc-aKk4",
+  "b": "JaO8KAgty6M",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different doll crafts"
+ },
+ {
+  "a": "J1UcTPvVdhg",
+  "b": "4w6O5uCrN7g",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same thumbnail and title; A frames show only a door"
+ },
+ {
+  "a": "J1UcTPvVdhg",
+  "b": "QudTNPwvMEs",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same thumbnail and title; A frames show only a door"
+ },
+ {
+  "a": "QudTNPwvMEs",
+  "b": "4w6O5uCrN7g",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Elsa apartment shots, same title"
+ }
+]

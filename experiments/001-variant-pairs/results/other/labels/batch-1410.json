@@ -1,0 +1,72 @@
+[
+ {
+  "a": "oMzmrp5Kdo0",
+  "b": "2R5sDG10dEg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B joins a Halloween finger family part to the Johny Johny base; plain grandpa shot shared, themed inserts differ"
+ },
+ {
+  "a": "Wqdm-N-BzZs",
+  "b": "o2OMiJPZvcQ",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation: monster and kids vs helmeted kids in a town"
+ },
+ {
+  "a": "vVioXhBuFJc",
+  "b": "lAhOynYFxNI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Johny Johny base shots (grandpa at door, crib); A adds a surprise-egg insert, B has none"
+ },
+ {
+  "a": "aY3WYLvRBFU",
+  "b": "j6s3xBNKnRk",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation: pond with ducks vs kids in a purple pool"
+ },
+ {
+  "a": "FnCpxqJhD6Q",
+  "b": "Ehg9UbHudok",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short's footage and thumbnail; B shorter cut with end card, A framed with black side bars"
+ },
+ {
+  "a": "_rac7Eo--_A",
+  "b": "7mPZXMkqFL8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different songs: five little monkeys vs five little ducks"
+ },
+ {
+  "a": "PXfRSowknV4",
+  "b": "kepMGG6nXDY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same finger family handprint story; frames show different moments, no shot clearly shared"
+ },
+ {
+  "a": "YxuyOB2rOzY",
+  "b": "XQKX1FNQMaQ",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same Johny Johny shots; B adds balloons and balls over all frames, A only in some"
+ },
+ {
+  "a": "LIY8eV3Vu9E",
+  "b": "XQKX1FNQMaQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same Johny Johny base; A has slime inserts and some plain shots, B balloons and balls throughout"
+ },
+ {
+  "a": "tbxVSEBdnrQ",
+  "b": "2zh4mqQfMNE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ }
+]

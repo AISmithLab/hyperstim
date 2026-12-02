@@ -1,0 +1,37 @@
+[
+ {
+  "a": "rV7IKb_RdbA",
+  "b": "i9-Q8Tlk91U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "7QW6rqv-bfA",
+  "b": "17uEMxDyHq4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "7QW6rqv-bfA",
+  "b": "i9-Q8Tlk91U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "5Ab0gpjx8Sc",
+  "b": "17uEMxDyHq4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "5Ab0gpjx8Sc",
+  "b": "i9-Q8Tlk91U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ }
+]

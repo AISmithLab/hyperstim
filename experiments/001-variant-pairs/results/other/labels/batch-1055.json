@@ -1,0 +1,72 @@
+[
+ {
+  "a": "966AV7znGvk",
+  "b": "4h-dOBW-X_M",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode and length; frames differ, likely storyboard offset"
+ },
+ {
+  "a": "9Q3rFC_aaWI",
+  "b": "mmEFr01dydc",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode and length; frames differ, likely storyboard offset"
+ },
+ {
+  "a": "xLACCPbaElM",
+  "b": "sfTwFaazam4",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode and length; frames differ, likely storyboard offset"
+ },
+ {
+  "a": "-r717ZusSPw",
+  "b": "hWg-j7LIG4U",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames at 1/4, 1/2, 3/4"
+ },
+ {
+  "a": "-r717ZusSPw",
+  "b": "ACQU0ibO6Yc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames at 1/4, 1/2, 3/4"
+ },
+ {
+  "a": "rwVJiQly6bY",
+  "b": "0IfraYWyr6w",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; frames partly differ, cave scene matches"
+ },
+ {
+  "a": "0IfraYWyr6w",
+  "b": "DZ4nrr5F5_k",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames at 1/2 and 3/4 identical"
+ },
+ {
+  "a": "kc4WaJ9Kc3c",
+  "b": "2ATli2GsR7Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames at 1/2 and 3/4 identical"
+ },
+ {
+  "a": "ObBYg_FbZis",
+  "b": "2ATli2GsR7Q",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames"
+ },
+ {
+  "a": "4NTvTYWAX28",
+  "b": "kNQNIfNzgy0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames at 1/4 and 3/4 identical"
+ }
+]

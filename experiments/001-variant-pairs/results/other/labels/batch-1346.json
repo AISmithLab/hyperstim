@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aAvb6SPzYUo",
+  "b": "kgSzGNjHbSE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dr Poppy's Pet Rescue episodes, different animals"
+ },
+ {
+  "a": "k-BNzvpCTvc",
+  "b": "vUyPS-34AEc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "baby truck birthday vs Blippi monster truck song; different shots"
+ },
+ {
+  "a": "CVpJZKenOgo",
+  "b": "mt9X-Wduxks",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Trucks vs Wheels on the Bus; different vehicles and scenes"
+ },
+ {
+  "a": "2ifcLTiE7fE",
+  "b": "0_E3AmhYWlU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Halloween baby truck vs construction truck song; different shots"
+ },
+ {
+  "a": "YaZ8JToWzjE",
+  "b": "UP2Vd9fMOt4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Halloween truck song at night vs Blippi baby truck song; different shots"
+ },
+ {
+  "a": "rn87UEcoamQ",
+  "b": "zSXGjEtVCVU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories and shots"
+ },
+ {
+  "a": "zSXGjEtVCVU",
+  "b": "9LhLE49LEbQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories and shots"
+ },
+ {
+  "a": "k-BNzvpCTvc",
+  "b": "hkk7thM447o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "baby truck birthday vs fix baby truck; different shots"
+ },
+ {
+  "a": "IWuitqJTTMg",
+  "b": "gCeWE1OUc6U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories and shots"
+ },
+ {
+  "a": "o_keg5AgClE",
+  "b": "gCeWE1OUc6U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories and shots"
+ }
+]

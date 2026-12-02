@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pCMrGhboNxs",
+  "b": "jNLH0o9fcq0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and length, but 1/4-3/4 frames show different shots; maybe reordered cut, needs measuring"
+ },
+ {
+  "a": "zT99vukGoaM",
+  "b": "7zkeRTzMPHA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same short, identical frames; only thumbnail differs"
+ },
+ {
+  "a": "br4ycaobcWU",
+  "b": "6Zhrt48s8hE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "karaoke series, different songs and scenes"
+ },
+ {
+  "a": "vux4PQjH33g",
+  "b": "aHRFn6wZvf4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same short, identical frames"
+ },
+ {
+  "a": "6Qa6IffTbk4",
+  "b": "ERrzU7vlnSQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same short, identical frames"
+ },
+ {
+  "a": "Upj5Hr-pEKM",
+  "b": "72pYavCQ1t0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same short, identical frames; thumbnail differs"
+ },
+ {
+  "a": "12c_9CS3tjA",
+  "b": "_ozbqAI49tU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same short, frames match"
+ },
+ {
+  "a": "B-T-AVy0r2Q",
+  "b": "ZhFWs1KskZg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, middle frame matches but other frames differ; maybe sampling offset or swapped shots"
+ },
+ {
+  "a": "x1PKHjjL_0o",
+  "b": "ZIRtyX8nqTQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, one frame matches, others differ; maybe sampling offset or reordered shots"
+ },
+ {
+  "a": "qrgUXGNXN58",
+  "b": "Fdyffkn-P48",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, two frames match, avocado vs tomato shot at 1/4; maybe swapped shot or offset"
+ }
+]

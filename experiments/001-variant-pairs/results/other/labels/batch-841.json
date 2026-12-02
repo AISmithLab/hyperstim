@@ -1,0 +1,44 @@
+[
+ {
+  "a": "JNgu0FARHbM",
+  "b": "mrT_w6CH2gY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Moana app, games grid, coloring); 16 s cut vs 31 s version"
+ },
+ {
+  "a": "JNgu0FARHbM",
+  "b": "gGCeN1wNlVU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Moana app, games grid, coloring); 16 s cut vs 31 s version"
+ },
+ {
+  "a": "oCbNDC-gzWs",
+  "b": "gGCeN1wNlVU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Moana app, games grid, coloring); 16 s cut vs 31 s version"
+ },
+ {
+  "a": "vjCCwbKWEMc",
+  "b": "3kHtgSDVMKk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "step-by-step drawing series, different subject"
+ },
+ {
+  "a": "rIPecajxY0A",
+  "b": "tcleX3vjrhI",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same Sport Numbers game video, same length, 2022 upload re-posted 2026 with new thumbnail"
+ },
+ {
+  "a": "uWokMUigxYY",
+  "b": "ryHjLZsnsQU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "NASA Unit 1 series, different games"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "a": "jgbqAzsNS_E",
+  "b": "tWgwYufQV9k",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "xYLHRJRvMd4",
+  "b": "8KAkDXF35KY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "6xEGfpsBj0I",
+  "b": "O9sh_2vtynk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "lpiQBTEnGoY",
+  "b": "6xEGfpsBj0I",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "lpiQBTEnGoY",
+  "b": "O9sh_2vtynk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "g9Mgy0TBGW4",
+  "b": "GTTLs66Gb-A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Blippi Wonders episodes"
+ },
+ {
+  "a": "lOXbsxz8yos",
+  "b": "-tqOoJjLmWo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Blippi Wonders episodes"
+ },
+ {
+  "a": "g9Mgy0TBGW4",
+  "b": "lOXbsxz8yos",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Blippi Wonders episodes"
+ }
+]

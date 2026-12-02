@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hxmKSvEpXcw",
+  "b": "cUts-gpWfNE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "lyrics vs karaoke; same kitchen scene at 1/4,1/2 but 3/4 differs; timing shifted"
+ },
+ {
+  "a": "v1f_ODtkdTY",
+  "b": "IWvaOHvuKXo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 identical; 1/4 differs (dad vs baby in stroller)"
+ },
+ {
+  "a": "4aCW4lwuw0A",
+  "b": "VipDVOY2smg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical"
+ },
+ {
+  "a": "qmbHKUA8lKc",
+  "b": "_NIVIQV0dlg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "lyrics vs karaoke; same scenes but in shifted order/timing"
+ },
+ {
+  "a": "jP32p81FZrI",
+  "b": "oCqinp22VN0",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "only 1/2 shot shared; 1/4 and 3/4 differ (stars vs boy in bed)"
+ },
+ {
+  "a": "aR_KRYjL7nY",
+  "b": "5B0AhjtCjGI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "EJc4Dr7TrPE",
+  "b": "BfGEBEV6-Y8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "karaoke vs lyrics; same scenes, 1/4 a different moment; likely audio-only change"
+ },
+ {
+  "a": "hLQpuSxki5Q",
+  "b": "aR_KRYjL7nY",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 identical; 1/4 differs (duckling close-up vs baby duck)"
+ },
+ {
+  "a": "WlG0RVV2dRo",
+  "b": "TLT3YD9DnTs",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "karaoke vs lyrics; frames identical, only thumbnail badge added"
+ },
+ {
+  "a": "msenuqnrp2o",
+  "b": "mfT0QdOOP4k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "lyrics vs karaoke; same shots in shifted order/timing"
+ }
+]

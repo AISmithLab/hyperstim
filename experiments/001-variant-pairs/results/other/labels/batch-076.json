@@ -1,0 +1,13 @@
+[
+ {"a": "PBFFpr4ItWk", "b": "0XWUC9EY0Kg", "label": "same-template", "confidence": 0.85, "note": "same phonics template, A-L versus M-Z letters and animals"},
+ {"a": "Wa68NBtD3JM", "b": "SdL0RLMfkPs", "label": "re-skin", "confidence": 0.6, "note": "same length and build-a-letter sequence, letters redrawn as 3D blocks; unclear how many shots match"},
+ {"a": "XTkbQiBoebI", "b": "PLWdCcjSsxo", "label": "re-edit", "confidence": 0.5, "note": "same curtain stage and lowercase characters, Shorts cut; frames partly differ"},
+ {"a": "Yx7aLoucwBE", "b": "kgEt1nxGGio", "label": "same-song", "confidence": 0.6, "note": "same song and lyrics timing, different stock footage and thumbnail pictures"},
+ {"a": "2SusLNO5xNM", "b": "5uRgNJukYuA", "label": "same-song", "confidence": 0.5, "note": "same lowercase ABC stage setting, different scenes in sampled frames"},
+ {"a": "JdJBsdIBxk4", "b": "M1bFnr8ewZ0", "label": "same-template", "confidence": 0.5, "note": "same curtain stage and uppercase characters, different scenes in sampled frames"},
+ {"a": "QHHXoEt1-OI", "b": "rIobPIW02Vc", "label": "same-song", "confidence": 0.5, "note": "similar ABC-made-of-letters opening and grid, B uppercase only, other frames differ"},
+ {"a": "yiBqBSA3tRw", "b": "uxW1QXGgfNw", "label": "same-song", "confidence": 0.6, "note": "same colors song and length, different stock footage"},
+ {"a": "oF7lhiOpYy0", "b": "4FgiLKKJ8Xk", "label": "re-edit", "confidence": 0.55, "note": "same letter grids and look, order and ending differ, 4 s longer"},
+ {"a": "mnW9jmKaT0A", "b": "sIHF8WfdEBU", "label": "same-song", "confidence": 0.45, "note": "same ice alphabet characters, Shorts version frames mostly differ"},
+ {"a": "CKX28iIZLiY", "b": "SdL0RLMfkPs", "label": "same-song", "confidence": 0.5, "note": "same build-a-letter idea and length, B in 3D blocks, A's curtain scenes absent"}
+]

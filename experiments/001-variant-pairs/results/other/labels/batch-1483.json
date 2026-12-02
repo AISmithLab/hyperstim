@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-tjeuh4vmDA",
+  "b": "2pDHNJQ9vxA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same read-aloud, same length, same pages and card, published same day; only title punctuation differs"
+ },
+ {
+  "a": "LNy-Cit4xQA",
+  "b": "9cDeTDUEExU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Storytime Now read-aloud of different Old Lady books, same card and outro"
+ },
+ {
+  "a": "HARhjB0K0Uo",
+  "b": "LNy-Cit4xQA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Storytime Now read-aloud of different Old Lady books, same card and outro"
+ },
+ {
+  "a": "Hq5ssAzsK-c",
+  "b": "LNy-Cit4xQA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Storytime Now read-aloud of different Old Lady books, same card and outro"
+ },
+ {
+  "a": "nX8JOmLd7PQ",
+  "b": "LNy-Cit4xQA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Storytime Now read-aloud of different Old Lady books, same card and outro"
+ },
+ {
+  "a": "LNy-Cit4xQA",
+  "b": "e-IHn_r6osg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Storytime Now read-aloud of different Old Lady books, same card and outro"
+ },
+ {
+  "a": "LNy-Cit4xQA",
+  "b": "1jD-8qRjvzM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Storytime Now read-aloud of different Old Lady books, same card and outro"
+ },
+ {
+  "a": "Hq5ssAzsK-c",
+  "b": "9cDeTDUEExU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Storytime Now read-aloud of different Old Lady books, same card and outro"
+ },
+ {
+  "a": "HARhjB0K0Uo",
+  "b": "1jD-8qRjvzM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Storytime Now read-aloud of different Old Lady books, same card and outro"
+ },
+ {
+  "a": "9cDeTDUEExU",
+  "b": "e-IHn_r6osg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Storytime Now read-aloud of different Old Lady books, same card and outro"
+ }
+]

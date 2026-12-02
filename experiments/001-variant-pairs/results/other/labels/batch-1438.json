@@ -1,0 +1,44 @@
+[
+ {
+  "a": "x79HCp9wQBs",
+  "b": "vzgcv_HjBd4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same space animation; B adds a new character intro, counting number overlays and different end card"
+ },
+ {
+  "a": "pQ6eV5VzbAo",
+  "b": "lOQ-DhjE0BI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same farm-animal astronaut animation; B adds new intro and end card, some shots framed closer"
+ },
+ {
+  "a": "pQ6eV5VzbAo",
+  "b": "vzgcv_HjBd4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same rocket-on-earth layout, farm animals swapped for bunny/alien/spider astronauts; B adds intro and numbers"
+ },
+ {
+  "a": "nVSB_lTFm_A",
+  "b": "PXLwDgEBSro",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same green-screen monkey song footage; B longer with added playroom segment"
+ },
+ {
+  "a": "pQ6eV5VzbAo",
+  "b": "X97DipQQ0n0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilation opening with the alien-version Zoom song; A is the farm-animal version"
+ },
+ {
+  "a": "pQ6eV5VzbAo",
+  "b": "sJ6kKaRP8QY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilation opening with the alien-version Zoom song; A is the farm-animal version"
+ }
+]

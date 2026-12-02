@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LUHgZQ5l9gE",
+  "b": "gy71sAW5ERg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "shorts with same characters, different songs"
+ },
+ {
+  "a": "LUHgZQ5l9gE",
+  "b": "VJUgkuNYbdU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "shorts with same characters, different songs"
+ },
+ {
+  "a": "PohOBPJmUEw",
+  "b": "QfefWCP1KZc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "bus song shorts, different shots"
+ },
+ {
+  "a": "PC6TUaqpHWM",
+  "b": "Wvw49cMVkOM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "duck song variants, same duck-costume boy, different shots"
+ },
+ {
+  "a": "hKa6bWGvwOY",
+  "b": "m6h6uWIffyY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same verse, different animation"
+ },
+ {
+  "a": "WKPMAt2dFHM",
+  "b": "l7ydDKELE3Q",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "-nIkwhWElr4",
+  "b": "yBeL5n31Nac",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "bus song shorts, different shots"
+ },
+ {
+  "a": "q9bxLVmOqp0",
+  "b": "x0fIxRDYsh8",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "frogs song vs monkeys compilation; no shared frames visible"
+ },
+ {
+  "a": "WKPMAt2dFHM",
+  "b": "7H6B-5QE7kk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "l7ydDKELE3Q",
+  "b": "EmcAVP7iN4w",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "song vs compilation; no shared frames visible"
+ }
+]

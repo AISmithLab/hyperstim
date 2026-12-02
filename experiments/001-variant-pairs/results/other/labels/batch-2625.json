@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4jTDwYPqWpk",
+  "b": "nvwoFZxXxek",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same Roblox Thomas series, different crashes"
+ },
+ {
+  "a": "j2CfhisxaOA",
+  "b": "tfAr-BVOtI8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same Roblox Thomas series, different crashes"
+ },
+ {
+  "a": "qZfx5RcW7mM",
+  "b": "9cp4jz6rIa0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "equal length, frames differ; same game, possibly same footage patched"
+ },
+ {
+  "a": "o5HpK-EDOCk",
+  "b": "HoKEmUvXp_o",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "equal length, frames differ; same game, possibly same footage patched"
+ },
+ {
+  "a": "Pm8q6hPPxGs",
+  "b": "jHHRoKEgNu8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "equal length, frames differ; same game, possibly same footage patched"
+ },
+ {
+  "a": "XZHXp1xTUKM",
+  "b": "j2CfhisxaOA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "equal length, frames differ; same game, possibly same footage patched"
+ },
+ {
+  "a": "hBn8OKABBqo",
+  "b": "nRUMuH-Ez5Q",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "equal length, frames differ; same game, possibly same footage patched"
+ },
+ {
+  "a": "zEqiy58Du8k",
+  "b": "yAF6md5v2sY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "equal length, frames differ; same game, possibly same footage patched"
+ },
+ {
+  "a": "fikPEU4y-BU",
+  "b": "Evs4zAKEYu0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "equal length, frames differ; same game, possibly same footage patched"
+ },
+ {
+  "a": "rOvKUmh_Nrk",
+  "b": "McrTQOeOq8E",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "equal length, frames differ; same game, possibly same footage patched"
+ }
+]

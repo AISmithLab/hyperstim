@@ -1,0 +1,72 @@
+[
+ {
+  "a": "RkLxGluoQ50",
+  "b": "Qn6vfmi2LaU",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same animation, B is karaoke version 7 s longer; lyrics not visible in sampled frames"
+ },
+ {
+  "a": "WHKN6gZ6YP8",
+  "b": "pJujqQYUtko",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "short: two of three frames identical, one shot differs (aliens jumping vs in bed)"
+ },
+ {
+  "a": "fri94sQ0CTI",
+  "b": "q8P-tHP97H0",
+  "label": "captions",
+  "confidence": 0.8,
+  "note": "same animation, B karaoke adds lyrics text on screen"
+ },
+ {
+  "a": "34SueWZc3FY",
+  "b": "6NkHYl0ZonQ",
+  "label": "captions",
+  "confidence": 0.75,
+  "note": "same animation, A karaoke has lyrics text; B plain"
+ },
+ {
+  "a": "Fyov_1VqtEg",
+  "b": "Y4ZCCjIk_Fk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; only side padding differs (black vs blurred)"
+ },
+ {
+  "a": "LuPEiTvmWJ0",
+  "b": "bfu0oFiH1Wo",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical dance frames; only side padding differs"
+ },
+ {
+  "a": "yqc5_w1JUd0",
+  "b": "wOtGLBpWIuo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same finger family shots at 1/2; others differ, B 2 s longer; possibly cut differently"
+ },
+ {
+  "a": "Qn6vfmi2LaU",
+  "b": "QrsKBrWjtEQ",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same animation; A karaoke version 5 s longer, lyrics not visible in sampled frames"
+ },
+ {
+  "a": "-KokV5Nsx1I",
+  "b": "h2iANwBWcKk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pocoyo garden episodes, same characters, different content"
+ },
+ {
+  "a": "WJaiP7_hp5I",
+  "b": "6NkHYl0ZonQ",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same animation at 1/2 and 3/4, no lyrics in either; new thumbnail"
+ }
+]

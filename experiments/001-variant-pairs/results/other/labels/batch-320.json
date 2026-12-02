@@ -1,0 +1,58 @@
+[
+ {
+  "a": "SrH0Pq7wuXU",
+  "b": "QhDr0vPgS6o",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same ABC+numbers layouts (grids, three-character closeups); plush on starfield vs 2D on stage, order may differ"
+ },
+ {
+  "a": "aE0mhdCagl4",
+  "b": "eEEbvhKUU4Q",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same ABC shorts template; different character sets and shots"
+ },
+ {
+  "a": "eXo2Kwp_FZc",
+  "b": "KqbOpi_U9NM",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same vertical curtain layout A-G in thumbnail and 1/2; different character designs, B longer"
+ },
+ {
+  "a": "a6xtsidRig8",
+  "b": "-fwvnjCZRBI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "A uppercase character grid, B plain letters with lowercase; different animation"
+ },
+ {
+  "a": "mjsntAlfXNc",
+  "b": "QhDr0vPgS6o",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same ABC+numbers composition (letter row, number grid); flat on purple bokeh vs stage curtains"
+ },
+ {
+  "a": "KUBw_NVY_-Q",
+  "b": "QhDr0vPgS6o",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC+numbers song; plain faceless letters on starfield vs faced characters on stage"
+ },
+ {
+  "a": "a6xtsidRig8",
+  "b": "xxFbGq32kv4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Channel's ABC shorts template; A-Z grid vs A-L repeated-letter grids, different content"
+ },
+ {
+  "a": "eEEbvhKUU4Q",
+  "b": "meCqgNtwD4I",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same A-Z grid template; different character designs and backgrounds"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "33XW3Tw7ULg",
+  "b": "VqO6thvHIzs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "ABC shorts on a shared letter-grid template with different animal clips"
+ },
+ {
+  "a": "9tISMbHCpEo",
+  "b": "VqO6thvHIzs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "ABC shorts on a shared letter-grid template with different clips"
+ },
+ {
+  "a": "9tISMbHCpEo",
+  "b": "33XW3Tw7ULg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "ABC shorts on a shared letter-grid template with different clips"
+ },
+ {
+  "a": "dBD8FKzCrJs",
+  "b": "xq8G2VF5xvE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "alphabet song, entirely different visuals"
+ },
+ {
+  "a": "9tISMbHCpEo",
+  "b": "kp2Q3zUE61E",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "ABC shorts on a shared letter-grid template with different clips"
+ },
+ {
+  "a": "Mebul420aOA",
+  "b": "gAY2gtoaQsw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "ABC shorts with different letter styles and clips"
+ },
+ {
+  "a": "odDGEi-vWCw",
+  "b": "ePpW6eSP9Mo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "bedtime lullaby shorts; different still images (silhouette vs baby on moon)"
+ },
+ {
+  "a": "hd8GgXDaSH4",
+  "b": "dBD8FKzCrJs",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "alphabet song, entirely different visuals"
+ },
+ {
+  "a": "t-5hvKiK8Xc",
+  "b": "61UVf3AP2es",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "geometric alphabet song, entirely different visuals"
+ },
+ {
+  "a": "VqO6thvHIzs",
+  "b": "kp2Q3zUE61E",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "ABC shorts on a shared letter-grid template with different clips"
+ }
+]

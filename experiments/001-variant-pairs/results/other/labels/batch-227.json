@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xzS857HdSxQ",
+  "b": "WqvBLEkBmh0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage reframed as vertical Short, kids stacked over animal clips"
+ },
+ {
+  "a": "2MeNSlHsNLY",
+  "b": "v7uhO56k0Gs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same ad reframed as vertical Short with blurred sides"
+ },
+ {
+  "a": "uJ3GOenOi_s",
+  "b": "08b7nRBXgNA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Wonder List episodes, same host and set, different cloud types"
+ },
+ {
+  "a": "9bF-9M34WE4",
+  "b": "EZUlJUgF_vE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "50 Birds 50 States episodes, different state and bird"
+ },
+ {
+  "a": "s9ahcadguRw",
+  "b": "DSLJ09KhFn0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "50 Birds 50 States episodes, different state and bird"
+ },
+ {
+  "a": "ECr5K0WNPBE",
+  "b": "mrjDmn6-hhM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Just Joking episodes, shared intro, different jokes"
+ },
+ {
+  "a": "-gCHN5sjFmA",
+  "b": "S224Yg8o3Ew",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Weird But True shorts, different topics and art"
+ },
+ {
+  "a": "uPPkie3t-YA",
+  "b": "-SOFavN9xQA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Just Joking episodes, shared intro, different jokes"
+ },
+ {
+  "a": "EqEtriuN-0g",
+  "b": "aVie36hVQck",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Just Joking episodes, shared intro, different jokes"
+ },
+ {
+  "a": "CTt-m97OB00",
+  "b": "keq9i4yhMH8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same ad reframed as vertical Short with blurred sides"
+ }
+]

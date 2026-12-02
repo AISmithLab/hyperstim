@@ -1,0 +1,37 @@
+[
+ {
+  "a": "BiSJ3VOme78",
+  "b": "swyEV_CwOOE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Seat belt song shorts, different parts and shots"
+ },
+ {
+  "a": "A47OoRzA0ZQ",
+  "b": "nQF9upxv8XI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans episodes, different songs"
+ },
+ {
+  "a": "LzwL4uVg6GU",
+  "b": "pg-uR2xFie0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, different games"
+ },
+ {
+  "a": "BiSJ3VOme78",
+  "b": "xSDCH5HHSNs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans shorts, seat belt vs space song"
+ },
+ {
+  "a": "LWPRVcscz5I",
+  "b": "Pmv-00hELJU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans shorts, vehicles vs sky song"
+ }
+]

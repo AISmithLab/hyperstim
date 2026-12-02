@@ -1,0 +1,30 @@
+[
+ {
+  "a": "67fto4bko1U",
+  "b": "txDEwlZQAG0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Zig & Sharko short clips; no shared shots"
+ },
+ {
+  "a": "kD_Lqp41_N0",
+  "b": "nhFHDyiWIwU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same characters, poses and layout; coins and prices swapped Canada vs Australia; same length; borderline localized copy"
+ },
+ {
+  "a": "UyzaLd7r7wY",
+  "b": "nhFHDyiWIwU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same characters, poses and layout; coins and prices localized UK vs Australia; different length; borderline"
+ },
+ {
+  "a": "UyzaLd7r7wY",
+  "b": "kD_Lqp41_N0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same characters, poses and layout; coins and prices localized UK vs Canada; different length; borderline"
+ }
+]

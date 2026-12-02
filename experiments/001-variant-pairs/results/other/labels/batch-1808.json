@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pZD4zeFu_z0",
+  "b": "nmmGhK_vlvE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, same length; only thumbnail and title differ"
+ },
+ {
+  "a": "wo3AKX-lU0A",
+  "b": "kI3nFUUeubA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, same length; only thumbnail and title differ"
+ },
+ {
+  "a": "io9DPEJxBcE",
+  "b": "IDJ3ZpUezNU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, same length; only title differs"
+ },
+ {
+  "a": "gmHQvR2Z090",
+  "b": "HHVML4HO5yw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, same length; only title differs"
+ },
+ {
+  "a": "ISxcE0qrnow",
+  "b": "HHVML4HO5yw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, same length; only title differs"
+ },
+ {
+  "a": "ISxcE0qrnow",
+  "b": "4z3iJAjKyO4",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, same length; only title differs"
+ },
+ {
+  "a": "MZDYkYf4QBE",
+  "b": "uV9UVvuiS2U",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, same length; only title differs"
+ },
+ {
+  "a": "QG26chzL_4U",
+  "b": "Z_SNz0TuoUI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, same length; only title differs"
+ },
+ {
+  "a": "peZmuxkHIqE",
+  "b": "uV9UVvuiS2U",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, but A has a Halloween skeleton shot at 1/2 where B shows the boy"
+ },
+ {
+  "a": "peZmuxkHIqE",
+  "b": "tQ39CP3G8lw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, but A has a Halloween skeleton shot at 1/2 where B shows the boy"
+ }
+]

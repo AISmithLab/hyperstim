@@ -1,0 +1,72 @@
+[
+ {
+  "a": "IEtrMQT5E84",
+  "b": "V8PhphhsOPI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same cartoon cut, same length; most frames match but 3/4 frame differs, maybe reordered"
+ },
+ {
+  "a": "mt7ClsLfW3g",
+  "b": "GCLtxaG0aGs",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same cartoon cut and length; frames match except 1/4, maybe slight timing shift"
+ },
+ {
+  "a": "WXBxdCn6Bxg",
+  "b": "Od_4GlWeCkQ",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Same cut and length, same end card; 1/4 frame differs (red-tinted scene vs danger sign)"
+ },
+ {
+  "a": "9HT0XKP7Pqk",
+  "b": "ZeQBYE3k2gk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody cartoon clips"
+ },
+ {
+  "a": "4Gz7i-enj0Y",
+  "b": "8S_M7kP9_X8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same treasure clip and length, same end card, frames match at 1/2"
+ },
+ {
+  "a": "9XyQ2ejAGSg",
+  "b": "RqBRLgONR9Q",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same bored-at-school clip and length; most frames match, one differs"
+ },
+ {
+  "a": "wfonGB3B-4Y",
+  "b": "pekSK6np1ZE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody cartoon clips (fishing vs wedding)"
+ },
+ {
+  "a": "2VfZoiap7eQ",
+  "b": "8R-T_AbV1Sc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same plank clip and length; B shows end card at 3/4, rest matches"
+ },
+ {
+  "a": "yEudNXPVGGs",
+  "b": "pekSK6np1ZE",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Live-action movie trailer vs classic cartoon short"
+ },
+ {
+  "a": "OAVhn6QNBq0",
+  "b": "3Debsiv6wn8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same magic-show cartoon, B shorter cut (50 vs 57 s)"
+ }
+]

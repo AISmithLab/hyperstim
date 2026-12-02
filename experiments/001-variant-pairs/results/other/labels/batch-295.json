@@ -1,0 +1,72 @@
+[
+ {
+  "a": "h9Hu5magvKo",
+  "b": "H2KBBoXnTJs",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Same thumbnail and format, but frames show different letters/vegetables at each point"
+ },
+ {
+  "a": "I9UnmEsb7ho",
+  "b": "c5Bs-1wtzdw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "fSOmOJKoKZs",
+  "b": "J1HUGR_oYOo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "wjCXLqMherM",
+  "b": "KadlfAlAouM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "NhRHPIu78JE",
+  "b": "hdpA-5xKfU8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "O1b4mUOTYtE",
+  "b": "kKSfkCLA0RY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "YZy83kTdcT4",
+  "b": "P4SJiURd0EQ",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "Same footage; at 1/2 the grid's animal name labels missing in B; rest identical"
+ },
+ {
+  "a": "PQOkTARu-6c",
+  "b": "eloXVTBsI4E",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "oFJKD_uzCEE",
+  "b": "PVsnof3CU1M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "PeBzlm0fttk",
+  "b": "njk_cjoM3K8",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same thumbnail and style; letter segments at different positions (E vs A-D grid, I-L vs M-P), likely rearranged"
+ }
+]

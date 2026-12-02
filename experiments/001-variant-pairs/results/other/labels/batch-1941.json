@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Lx4JZgCwkaw",
+  "b": "3gh-0yJIdO8",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same 3D Christmas room; A adds game start screen, B a shorter different walkthrough"
+ },
+ {
+  "a": "BmWaoUzCduw",
+  "b": "0qzigU840ug",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "360 letter series, B vs C, different scenes"
+ },
+ {
+  "a": "Buyaqe_L5-Y",
+  "b": "1dDEns4TdEs",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B full video contains A's lesson shots plus Mage Math ads"
+ },
+ {
+  "a": "A71xR1eaL3E",
+  "b": "5w8WKiabbrM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "360 letter series, D vs E, different scenes"
+ },
+ {
+  "a": "_QgC1tfrO84",
+  "b": "Hgi72hZqwj0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "two trailers for the same game, different footage"
+ },
+ {
+  "a": "BmWaoUzCduw",
+  "b": "A71xR1eaL3E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "360 letter series, B vs D"
+ },
+ {
+  "a": "qcvViuu2tA4",
+  "b": "_qvJZtpKDCU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "360 letter series, F vs H"
+ },
+ {
+  "a": "BmWaoUzCduw",
+  "b": "5w8WKiabbrM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "360 letter series, B vs E"
+ },
+ {
+  "a": "qcvViuu2tA4",
+  "b": "8ACSZBwDGY8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "360 letter series, F vs G"
+ },
+ {
+  "a": "6EJUyTEqkqw",
+  "b": "0qzigU840ug",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "360 letter series, A vs C"
+ }
+]

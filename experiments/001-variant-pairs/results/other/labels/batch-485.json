@@ -1,0 +1,23 @@
+[
+ {
+  "a": "KRbDslyV7ZY",
+  "b": "bKSd-YSvwV8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage and length; 1/4 and 3/4 match but 1/2 shows a different shot, maybe reordered or swapped"
+ },
+ {
+  "a": "HehnJ0-rONc",
+  "b": "bKSd-YSvwV8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical incl. lyrics; only thumbnail differs"
+ },
+ {
+  "a": "bKSd-YSvwV8",
+  "b": "B7tSvuW1-Dw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical incl. lyrics; only thumbnail differs"
+ }
+]

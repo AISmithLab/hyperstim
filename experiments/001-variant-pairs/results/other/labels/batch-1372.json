@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YpsCyeA3USI",
+  "b": "qa9yzKBtbOg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Mr Bean compilations of equal length; roadworks episode vs old lady episode, no shared shots visible."
+ },
+ {
+  "a": "w4XGuqNvJYk",
+  "b": "WfokswhbOSE",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Larva compilations; same brush song opening frame, later frames show different songs (Down by the hill, Bingo vs picnic, rainbow)."
+ },
+ {
+  "a": "24EQ-evvB0o",
+  "b": "3rJmISj-oZI",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same-length series compilations; frames show different episodes, no shared shots visible."
+ },
+ {
+  "a": "5QJ0ovOTVtI",
+  "b": "2h-KezGUnHs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same-length series compilations; frames show different episodes, no shared shots visible."
+ },
+ {
+  "a": "3rJmISj-oZI",
+  "b": "CRuCS7CIOVo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same-length series compilations; frames show different episodes, no shared shots visible."
+ },
+ {
+  "a": "tVivx-yrVuY",
+  "b": "79HKOORkJlM",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same-length series compilations; frames show different episodes, no shared shots visible."
+ },
+ {
+  "a": "MAgr0nQcDQ0",
+  "b": "79HKOORkJlM",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same-length series compilations; frames show different episodes, no shared shots visible."
+ },
+ {
+  "a": "G3V99ORbeE0",
+  "b": "quC_CoLR7wg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Miffy compilations of equal length; different episodes (crocodile, kite vs Aunt Alice sick, bed)."
+ },
+ {
+  "a": "b5maT81EMRc",
+  "b": "Jt22qXfYlwo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same-length series compilations; frames show different episodes, no shared shots visible."
+ },
+ {
+  "a": "MAgr0nQcDQ0",
+  "b": "ljqrjuR1lfs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Hydro and Fluid compilations; B thumbnail shows A's hat episode scene, other frames differ."
+ }
+]

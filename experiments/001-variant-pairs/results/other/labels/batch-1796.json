@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7X5tkwj6hZ4",
+  "b": "rmfnBISUqeM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "WKEZlage0h0",
+  "b": "rmfnBISUqeM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "t88qPz1xaNs",
+  "b": "PbyFBsbDjFo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "HxNB64V-okA",
+  "b": "t88qPz1xaNs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "6ex-AwgBK_U",
+  "b": "rmfnBISUqeM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "YTGrhGIj3KA",
+  "b": "rmfnBISUqeM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "POtOjHqMJ7Y",
+  "b": "rmfnBISUqeM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "3-JYNPK_e6g",
+  "b": "uGd9ncDZGgA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "YTGrhGIj3KA",
+  "b": "t88qPz1xaNs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "6ex-AwgBK_U",
+  "b": "WKEZlage0h0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "a": "lhKKSCe3bDI",
+  "b": "4mCvJRZmz_I",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "sheep song vs ducks song"
+ },
+ {
+  "a": "uGG1xsI8eVg",
+  "b": "4mCvJRZmz_I",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "duck series on shared set and character, different shots"
+ },
+ {
+  "a": "4mCvJRZmz_I",
+  "b": "1NnUZhn0pqk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "duck series on shared set and character, different shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "umFyZK8QjLw",
+  "b": "YNZIX9asEis",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Bath songs; woman in bath and dog vs baby bath with mom; different animation"
+ },
+ {
+  "a": "btHi4fNyu9w",
+  "b": "o7ImgPMxyvg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Shared shots (man with litter box, baby) in different order; B shorter, tiger shot missing"
+ },
+ {
+  "a": "UKF0KS6zIbU",
+  "b": "ioPCCpJnJzs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same apology footage (kids with package, dog, boy) reordered"
+ },
+ {
+  "a": "ioPCCpJnJzs",
+  "b": "XrI3QC25EZw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same apology footage (kids with package, dog, boy) reordered"
+ },
+ {
+  "a": "Cbv6_XzbQJE",
+  "b": "umFyZK8QjLw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Bath songs; mom bathing baby vs woman in tub and dog; different animation"
+ },
+ {
+  "a": "AHU84SIg650",
+  "b": "umFyZK8QjLw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Shared dog and ending shots; bather differs (man in shower vs woman in tub)"
+ },
+ {
+  "a": "heZt0v6uWtU",
+  "b": "V1WbSTbi650",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Santa Mouse song; mouse photographer scene vs Santa mouse with orange; different shots"
+ },
+ {
+  "a": "zqkhW5v7rBs",
+  "b": "X1kDiNj855E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Guess-the-egg game episodes: caterpillar/green egg vs bandit egg"
+ },
+ {
+  "a": "fEN0mvF8Wdw",
+  "b": "306w6OaK16c",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Santa Mouse song; Santa mouse with orange vs mouse photographer; different shots"
+ },
+ {
+  "a": "EfXUd_qHWAI",
+  "b": "IZz6dZvT3Pg",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Bath songs; mom bathing baby with duck vs grandma in tub and dog"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "a": "SJShSDGUrTI",
+  "b": "BHZp6YdWvWk",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and scenes"
+ },
+ {
+  "a": "Dk70sCspko8",
+  "b": "r_7GdQ02jzk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "wheels on the bus, underwater version vs Halloween road version, different shots"
+ },
+ {
+  "a": "SJShSDGUrTI",
+  "b": "Y3PbV6PaTk8",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Cece's dance vs Old MacDonald farm"
+ }
+]

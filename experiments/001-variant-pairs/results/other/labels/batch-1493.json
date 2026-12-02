@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UqG90NVfSME",
+  "b": "PSdHPp5y-K0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All four frames identical; only title changed."
+ },
+ {
+  "a": "yX0GbPGuEPg",
+  "b": "WqhSVc2opvI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames throughout; B adds a Shorts watermark only."
+ },
+ {
+  "a": "lQvGqxEvQ0U",
+  "b": "hQ6qkvgJrPk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Throne shots and ending match; B's 1/4 frame is a skull close-up instead of the mermaid shot, maybe recut."
+ },
+ {
+  "a": "kIvAgATgegE",
+  "b": "HVRhYFhBg9E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Thumb, 1/4, 1/2 identical; 3/4 shows a different shot (shark and flying moose vs mermaid on floor)."
+ },
+ {
+  "a": "I_hZSyohb0U",
+  "b": "hQ6qkvgJrPk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Throne shots and ending match; B's 1/4 frame is a skull close-up instead of the mermaid shot, maybe recut."
+ },
+ {
+  "a": "-QaU9Uhn3rE",
+  "b": "qOsg4XtrkXY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same baby-basket shots; 3/4 frame shows Sharko absent in B, likely a slightly different moment."
+ },
+ {
+  "a": "JNI1gu8eAm4",
+  "b": "4PwirWjpaIw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All four frames identical; only title changed."
+ },
+ {
+  "a": "51DHDxLKfZo",
+  "b": "qOsg4XtrkXY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same baby-basket shots; 3/4 frame shows Sharko absent in B, likely a slightly different moment."
+ },
+ {
+  "a": "lmxSTrfHiqg",
+  "b": "fAwWi6Q8Zsg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Thumb, 1/4, 1/2 identical; 3/4 shows a different shot (purple goggle-eyed creature vs shark at pool)."
+ },
+ {
+  "a": "nHNc1sthvzA",
+  "b": "qOsg4XtrkXY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same baby-basket shots; 3/4 frame differs slightly (Sharko holding sheep vs absent), A has Shorts watermark."
+ }
+]

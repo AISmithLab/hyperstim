@@ -1,0 +1,72 @@
+[
+ {
+  "a": "D0rAWxqBwlE",
+  "b": "03-LDLbSO0k",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Both channel promo shorts with similar pitch, but different footage, outfits and sets"
+ },
+ {
+  "a": "h5FiRsQoIdc",
+  "b": "EXC1j11u34Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same sign-language letter series and set; letter R vs letter Y"
+ },
+ {
+  "a": "BRvw8SSq3M0",
+  "b": "-APIPCRZ4lg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same letter series and set; letter E vs letter I"
+ },
+ {
+  "a": "BRvw8SSq3M0",
+  "b": "LJNpCttmCD8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same letter series and set; letter E vs letter J"
+ },
+ {
+  "a": "b2ggNwIwCJc",
+  "b": "o86KBE3r6-Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same letter series and set; letter A vs letter I"
+ },
+ {
+  "a": "-APIPCRZ4lg",
+  "b": "Fw80Z50BnH4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same letter series and set; letter I vs letter M"
+ },
+ {
+  "a": "0IRSrOkfulM",
+  "b": "Fw80Z50BnH4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same letter series and set; letter O vs letter M"
+ },
+ {
+  "a": "BRvw8SSq3M0",
+  "b": "Fw80Z50BnH4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same letter series and set; letter E vs letter M"
+ },
+ {
+  "a": "1-Oidt5odQk",
+  "b": "FBuhRrip4M8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Both letter B on same set and pose, but expressions differ in every frame: looks like a different take; A adds caption text"
+ },
+ {
+  "a": "LeeCQme_OmM",
+  "b": "d9BgIXfTCDA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Both letter L on same set, but expressions and framing differ (B ends on wider shot); likely a different take; text recolored"
+ }
+]

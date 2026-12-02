@@ -1,0 +1,44 @@
+[
+ {
+  "a": "nmU4b9k42hc",
+  "b": "sPo3tMYfL5Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different crafts (finger snowmen, robot, butterflies vs paper roll shark, clown face); same compilation format"
+ },
+ {
+  "a": "F5IZlj-kZzI",
+  "b": "haJAcC3r-ak",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different crafts (crab, bee, mouse vs flower plates, fish, egg carton); same compilation format"
+ },
+ {
+  "a": "ueEDz59bx2w",
+  "b": "L-gnmVQQiTg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different origami (bow, envelope, box vs stars, boats, birds); same compilation format"
+ },
+ {
+  "a": "PY1q3SGTpdw",
+  "b": "ueEDz59bx2w",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different crafts (strawberries, lips, pine brush vs bow, envelope, box); same compilation format"
+ },
+ {
+  "a": "bdUueUVF1-s",
+  "b": "MpYG8zSAfII",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different crafts (chick, walnut mice, hand vs bee, turtles, flower bouquet, watermelon); same format"
+ },
+ {
+  "a": "bdUueUVF1-s",
+  "b": "nmU4b9k42hc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different crafts (chick, walnut mice vs robot, finger snowmen, butterflies); same compilation format"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "ppRBYDrmkmI",
+  "b": "0brekvJC4cs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Beadies episodes, same characters and style, different content"
+ },
+ {
+  "a": "Etw2CfiOoq0",
+  "b": "0brekvJC4cs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Beadies episodes, same characters and style, different content"
+ },
+ {
+  "a": "mUU76aCfJeE",
+  "b": "De1AYQz1CQk",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different My Little Pony episodes"
+ },
+ {
+  "a": "Yw-ORXMBTtE",
+  "b": "De1AYQz1CQk",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different My Little Pony episodes"
+ }
+]

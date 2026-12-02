@@ -1,0 +1,72 @@
+[
+ {
+  "a": "oJz2pfmdYao",
+  "b": "pUCantqKleY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same Stop and Go song, different live footage and lengths"
+ },
+ {
+  "a": "tc9zWbLtDE8",
+  "b": "-ar9MpHBTLg",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same live footage; only thumbnail and title differ"
+ },
+ {
+  "a": "gyaOvWRbSvA",
+  "b": "Wz9MzFCCvic",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same title but different footage (brick wall vs soft play)"
+ },
+ {
+  "a": "H3WJsjj9DQc",
+  "b": "xx1BnX9AlEw",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same mystery-box footage; sticker overlays slightly different, titles retargeted for Halloween"
+ },
+ {
+  "a": "7VWbS7kUD4U",
+  "b": "HcUHx_QP3Qc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same Dove series set and cast, different songs and footage"
+ },
+ {
+  "a": "FuccYQENpBg",
+  "b": "7mV_ETwXgEk",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Bingo song both, different footage (close-up vs farm full shot)"
+ },
+ {
+  "a": "HcUHx_QP3Qc",
+  "b": "j1gvFCV0K4Q",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same series cast, different songs and footage"
+ },
+ {
+  "a": "_U7KuB-9mLI",
+  "b": "M1FMB8rPFHU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Animated Blippi and Meekah shorts with different scenes"
+ },
+ {
+  "a": "thW3LNdnik4",
+  "b": "uad9b4FJpEg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same backyard sink-or-float set; different objects and shots, B has captions"
+ },
+ {
+  "a": "C8uSKGlm050",
+  "b": "nXSLQEjVvGc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same footage frame for frame; thumbnail differs"
+ }
+]

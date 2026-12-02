@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0aSrVn3-m9o",
+  "b": "47UrqK33S8Y",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different dinosaur shorts with Cheetahboo; different scenes and characters"
+ },
+ {
+  "a": "z3LqZXwuPJU",
+  "b": "PRuDPl8BdNY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Both open on same T-rex dance shot; B has teal-background variant and stage scene, A heart scene; 52s vs 40s"
+ },
+ {
+  "a": "z7P67v6nq8o",
+  "b": "u4vSXTUZbYU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Monkey family series, different songs and scenes"
+ },
+ {
+  "a": "5rxxOs1_TkY",
+  "b": "feexbUHbtjM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same opening and 3/4 T-rex shot; middle shot differs; 67s vs 49s, possibly recut"
+ },
+ {
+  "a": "T9qPZ4ytJMQ",
+  "b": "TWu8fhQkxWo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Good habits series, different songs and scenes"
+ },
+ {
+  "a": "Tk07UzDI5kk",
+  "b": "XaKKx5cucIQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Dinosaur shorts, different scenes"
+ },
+ {
+  "a": "Saq28duFj-A",
+  "b": "X0EuL5jenBI",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same pilot thumbnail shot; plane in similar front pose but different background, other shots differ; different song"
+ },
+ {
+  "a": "fhMEf477Vp4",
+  "b": "AzfQnOXDHZQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Both T-rex songs with same characters, different scenes and songs"
+ },
+ {
+  "a": "CV5E3S9fGVI",
+  "b": "hlNL7AJjBIM",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Fire truck hospital vs police dino car, different scenes"
+ },
+ {
+  "a": "11iietle_e4",
+  "b": "923Rxj63bRM",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same fire truck opening shot; other frames differ; 58s vs 38s, maybe same song cut differently"
+ }
+]

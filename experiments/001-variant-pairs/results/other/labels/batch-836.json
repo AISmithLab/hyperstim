@@ -1,0 +1,58 @@
+[
+ {
+  "a": "1c4uTlJnnjw",
+  "b": "MPm8Lmi8xV4",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus: Blippi live action vs CoComelon playground animation"
+ },
+ {
+  "a": "EgU5iHmIcC8",
+  "b": "OiMsTdf3pEE",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different Little Angel songs"
+ },
+ {
+  "a": "sL43Jitzx-U",
+  "b": "REqqPxwpEXA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the Bus variants: pirate ship vs fantasy animals, different animation"
+ },
+ {
+  "a": "dsdlymwWUbM",
+  "b": "_h3Cx8CdDWg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B splits screen with grayscale bus shots resembling A plus other footage"
+ },
+ {
+  "a": "rYMd-TIXLQ4",
+  "b": "88fQrnSbtoM",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different ice cream songs, CoComelon vs Little Angel"
+ },
+ {
+  "a": "E91MgFLrVrg",
+  "b": "REqqPxwpEXA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Wheels on the Bus variants; compilation does not clearly contain B"
+ },
+ {
+  "a": "r_7GdQ02jzk",
+  "b": "sdk6Jhr1mos",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Halloween CoComelon shorts, different content"
+ },
+ {
+  "a": "XFnFtANG2fo",
+  "b": "TofO0kMDwd8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "marble run footage possibly the same track with Blippi vs Jellybean character overlay; unclear"
+ }
+]

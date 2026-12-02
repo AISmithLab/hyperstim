@@ -1,0 +1,16 @@
+[
+ {
+  "a": "tVivx-yrVuY",
+  "b": "ljqrjuR1lfs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same-length series compilations; frames show different episodes, no shared shots visible."
+ },
+ {
+  "a": "1yPgpx_LOwY",
+  "b": "quC_CoLR7wg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Miffy compilations of equal length; postcard episode vs Aunt Alice episode, no shared shots visible."
+ }
+]

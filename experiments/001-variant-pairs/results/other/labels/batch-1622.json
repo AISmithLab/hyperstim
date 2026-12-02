@@ -1,0 +1,30 @@
+[
+ {
+  "a": "rKTMzN9o_60",
+  "b": "CBqCVKSLELc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/4 and 3/4 identical; middle language segment differs (Chinese vs Portuguese); maybe reordered"
+ },
+ {
+  "a": "7tMX8EWxg4o",
+  "b": "RHwKY2_cW9E",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different classic songs, different art styles"
+ },
+ {
+  "a": "dTrVL9XODSQ",
+  "b": "GgIUCW-6Otw",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different classic songs, different art styles"
+ },
+ {
+  "a": "GgIUCW-6Otw",
+  "b": "A51Bc4Y0X38",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different classic songs, different art styles"
+ }
+]

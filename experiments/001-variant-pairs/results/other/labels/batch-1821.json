@@ -1,0 +1,16 @@
+[
+ {
+  "a": "y9Nqnkr6ARA",
+  "b": "vNYKhEWMue4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same A-G phonics song, different words and pictures per letter"
+ },
+ {
+  "a": "vNYKhEWMue4",
+  "b": "tTiSnPhcIPM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "2D phonics series, A-G vs G-O"
+ }
+]

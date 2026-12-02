@@ -1,0 +1,72 @@
+[
+ {
+  "a": "miepZnM8GIU",
+  "b": "TiOK87kYf5I",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same fruit slideshow cards; new thumbnail, slightly different border"
+ },
+ {
+  "a": "sZ7oH5SoC7c",
+  "b": "tgCFaP-VuV0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "flower name cards, different flowers"
+ },
+ {
+  "a": "tV4W5t0TEQA",
+  "b": "7LdaIsuDufA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "coloring shorts, different drawings"
+ },
+ {
+  "a": "P6twXrV0xZo",
+  "b": "aseJGCTCM1I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing tutorials, sun vs car"
+ },
+ {
+  "a": "-ES-HlVorEE",
+  "b": "AsUnMfVU2HA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing tutorials, pig vs apple"
+ },
+ {
+  "a": "P6twXrV0xZo",
+  "b": "AsUnMfVU2HA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing tutorials, sun vs apple"
+ },
+ {
+  "a": "kOD0YyVtH28",
+  "b": "5R0TWaUhTuU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different ice cream drawings"
+ },
+ {
+  "a": "rCLVLUSGcsU",
+  "b": "n0IWQEDPTqg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "slideshow, same 685 s; cat card at 1/4 shared, other cards differ, maybe reordered"
+ },
+ {
+  "a": "UEQ6NtAW4yA",
+  "b": "eJdlwjrV8P8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing shorts, mushroom vs snail"
+ },
+ {
+  "a": "KeJWPsMi1yg",
+  "b": "vV7Nj7bSK0s",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "flower drawing tutorials, marigold vs tulip"
+ }
+]

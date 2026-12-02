@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yy9eMxUlPpI",
+  "b": "nX4GdLEiOnM",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "YG_I-ryZFl0",
+  "b": "R_oxOtv_LPY",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "QnhViIhOmH4",
+  "b": "NxOjl9bYN7w",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same series format and toy/Blippi style, different content"
+ },
+ {
+  "a": "w5kGb-Qg8ZY",
+  "b": "gvLfM5DnuBA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same series format and toy/Blippi style, different content"
+ },
+ {
+  "a": "w5kGb-Qg8ZY",
+  "b": "Lvr9yUw5En8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same series format and toy/Blippi style, different content"
+ },
+ {
+  "a": "QnhViIhOmH4",
+  "b": "gvLfM5DnuBA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same series format and toy/Blippi style, different content"
+ },
+ {
+  "a": "eYjwZJ6REfo",
+  "b": "q8S2ha1oPRI",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "mizW73Kz3kc",
+  "b": "7DeB8qnPyAc",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "YG_I-ryZFl0",
+  "b": "7DeB8qnPyAc",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "GTTLs66Gb-A",
+  "b": "_E7nxWDaoIA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi Wonders episodes, same style and characters, different story"
+ }
+]

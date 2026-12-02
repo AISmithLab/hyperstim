@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FTZSmqZoy24",
+  "b": "KPwafyf2uUc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Sun episode; 3/4 shot differs, rest same"
+ },
+ {
+  "a": "VBbzZS3Rdko",
+  "b": "jxPmTsB43_k",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same Flavors episode, shifted moments"
+ },
+ {
+  "a": "FzYMJ-6rTrw",
+  "b": "qypl863SK1s",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same ABC song, different animation"
+ },
+ {
+  "a": "Po_nx_U3168",
+  "b": "x33tNuSPlSo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Digestion episode, frames match"
+ },
+ {
+  "a": "7ebgzrfdy3E",
+  "b": "TAqNG5V6dLw",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Dinosaurs episode, frames match"
+ },
+ {
+  "a": "r9RDBAypxbM",
+  "b": "kX0Fk_NgfsA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Pets episode; B adds I Know Nothing intro shot"
+ },
+ {
+  "a": "oN5k7ESOlSM",
+  "b": "-l-Fg34JeTM",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilation sharing some Baby Bot scenes"
+ },
+ {
+  "a": "g4or_Rw8U2w",
+  "b": "eegSAai2eBY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same Moon video, identical frames"
+ },
+ {
+  "a": "m_VDMbVxS2c",
+  "b": "TAqNG5V6dLw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same Dinosaurs video, identical frames"
+ },
+ {
+  "a": "eegSAai2eBY",
+  "b": "YxNNnbUll1A",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Moon episode, partly shared shots"
+ }
+]

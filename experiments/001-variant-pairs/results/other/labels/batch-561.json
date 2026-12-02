@@ -1,0 +1,65 @@
+[
+ {
+  "a": "dejDjbTFEH0",
+  "b": "-wkxPXnxjv4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same shots at 1/4 and 1/2; 3/4 shows a different shot; new thumbnail"
+ },
+ {
+  "a": "go8x0fvPfWU",
+  "b": "GeYBzg4WhZk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only thumbnail differs"
+ },
+ {
+  "a": "QC3HQEsUiUw",
+  "b": "GeYBzg4WhZk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only thumbnail differs"
+ },
+ {
+  "a": "2n71aeUwsdA",
+  "b": "GeYBzg4WhZk",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames; caption line at 1/2 differs slightly, likely small timing shift"
+ },
+ {
+  "a": "FB2oNy25YPc",
+  "b": "yvAeMMynJeM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song and footage but different order: logo mid-video, frogs-in-water scene; same length"
+ },
+ {
+  "a": "di17iC0dV6E",
+  "b": "FB2oNy25YPc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song and footage but different order: logo mid-video, frogs-in-water scene; same length"
+ },
+ {
+  "a": "a6ng_L1a8T8",
+  "b": "yvAeMMynJeM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same scenes; 1/2 frame shows a different moment with lyrics; timing or order shifted"
+ },
+ {
+  "a": "unxIP1C5gj8",
+  "b": "niaY7JeFQFI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only thumbnail differs"
+ },
+ {
+  "a": "di17iC0dV6E",
+  "b": "a6ng_L1a8T8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only thumbnail differs"
+ }
+]

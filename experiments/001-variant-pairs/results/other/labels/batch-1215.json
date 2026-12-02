@@ -1,0 +1,65 @@
+[
+ {
+  "a": "M1MXwJRhxtA",
+  "b": "59x5P-r7zRw",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "compilations; one shared crocodile-table scene at 3/4, other frames different episodes"
+ },
+ {
+  "a": "xu8MdvjaEA0",
+  "b": "6gYtbj5Gui8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Maisy Christmas compilations with different episodes; no shared frames"
+ },
+ {
+  "a": "e1-4iKJYFjk",
+  "b": "tuZH1tmTkXQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations; beach scene with ball and crab in both, other frames different episodes"
+ },
+ {
+  "a": "L4eotO09dqk",
+  "b": "TYFhPH8OK-0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Maisy compilations of different episodes"
+ },
+ {
+  "a": "skx0DLR0PF0",
+  "b": "V9nsoEly4GQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Maisy compilations of different episodes"
+ },
+ {
+  "a": "mFZhfZYeQ7U",
+  "b": "TYFhPH8OK-0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four frames identical; B 19 s shorter, likely trimmed end"
+ },
+ {
+  "a": "u1etP-7ebhM",
+  "b": "pvAvIbZZ7Lw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Maisy Christmas compilations of different episodes"
+ },
+ {
+  "a": "x03Ha_Nmjsw",
+  "b": "E4FElBv9ONk",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same hose, tank and pond scenes at same positions; middle frame slightly different moment"
+ },
+ {
+  "a": "tHH2VpmUbmE",
+  "b": "E4FElBv9ONk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shares hose and pond scenes; middle segment differs, episodes likely reordered or swapped"
+ }
+]

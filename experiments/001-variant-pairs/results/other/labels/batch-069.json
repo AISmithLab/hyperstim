@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TfjDPMPUJDM",
+  "b": "iKs0_k280Lw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Halloween safari song and length, different images: flamingo, gorilla, elephant vs lion and gorilla scenes"
+ },
+ {
+  "a": "fWHeq4h2Lig",
+  "b": "ZsPfeSmwdcE",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same animal sounds song, different art: flat cartoon on cyan vs jungle scenes"
+ },
+ {
+  "a": "TfjDPMPUJDM",
+  "b": "ERE6oTR92MI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song and length, different images and style in every frame"
+ },
+ {
+  "a": "St9T45MAYYo",
+  "b": "OyOcnaW1IxA",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Halloween safari song, different animals and images: zebra, rhino vs crocodile, hippo"
+ },
+ {
+  "a": "fZJyRlGInhc",
+  "b": "AUft1sTHcPc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same farm animal sounds song, different art style and scenes"
+ },
+ {
+  "a": "Ft90r1pPbCk",
+  "b": "7Mj0115zMCY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "animal sounds series on similar flat style, different animals and song"
+ },
+ {
+  "a": "ZM4OCNE0opo",
+  "b": "AUft1sTHcPc",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "farm animal sounds, different art: cyan flat animals vs grass-field cartoon"
+ },
+ {
+  "a": "LxYNneq2k-E",
+  "b": "Xi1HUXRF1P0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "safari sounds song, different images: warthog, panther vs crocodile, red rhino"
+ },
+ {
+  "a": "LxYNneq2k-E",
+  "b": "TfjDPMPUJDM",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song and length, different images in every frame"
+ },
+ {
+  "a": "St9T45MAYYo",
+  "b": "dfJDN2kQDW4",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Halloween safari song, different images: zebra, rhino vs blue lion, baboon, warthog"
+ }
+]

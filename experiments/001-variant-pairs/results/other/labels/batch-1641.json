@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MhkWZqzT1vw",
+  "b": "3GTGlbgGaAM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same art and shots; 1/4 shot differs (close-up vs drummers), shots possibly reordered"
+ },
+ {
+  "a": "whZhxxhaHns",
+  "b": "TnGW1c-Ab0I",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames with same lyrics; thumbnail differs"
+ },
+ {
+  "a": "AmMguYeuwlA",
+  "b": "FKGSk2Mn_I0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same 3D puppy shots; B adds subscribe overlay and a different shot at 1/2"
+ },
+ {
+  "a": "JoZTyCqa1PQ",
+  "b": "3GTGlbgGaAM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and lyrics at all positions"
+ },
+ {
+  "a": "AfcCzX6QM5s",
+  "b": "Cv0S4MgXGk4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same street shots; 1/4 shows traffic-light shot in B vs car shot in A"
+ },
+ {
+  "a": "NRI7UQ_oPiI",
+  "b": "tyejF-jk9yg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same art; 1/4 shot differs (horse with drum vs boy riding), rest same"
+ },
+ {
+  "a": "sLmgo7qQYRI",
+  "b": "l7ssLGcZ04w",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same soldier shots; 3/4 background differs slightly, likely timing"
+ },
+ {
+  "a": "qsf2pAHJkgE",
+  "b": "cPOTXVv6438",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames; karaoke label on thumbnail, difference likely audio only"
+ },
+ {
+  "a": "4o3-tFunado",
+  "b": "GFOLpf2h6ME",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same duck animation, shots shifted; B adds subscribe overlay"
+ },
+ {
+  "a": "7f4IcUsplDA",
+  "b": "3PvgGfpHAic",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same song title, different 3D animation and characters"
+ }
+]

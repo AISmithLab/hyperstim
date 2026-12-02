@@ -1,0 +1,7 @@
+[
+{"a":"t8FUKKQESew","b":"Fu1uqVB2rIk","label":"same-song","confidence":0.65,"note":"Wheels on the Bus, yellow rainy bus vs teal bus; different scenes"},
+{"a":"bUIhw1vHKSA","b":"9wScGBxHZOE","label":"same-song","confidence":0.6,"note":"Wheels on the Bus, orange vs blue bus; frames show different shots and lyrics"},
+{"a":"wwQYjwuG29Y","b":"xad0hgOCWW0","label":"same-template","confidence":0.9,"note":"JJ's Fantasy Animals karaoke series, different songs"},
+{"a":"t8FUKKQESew","b":"QkHP7D43QXE","label":"same-song","confidence":0.65,"note":"Wheels on the Bus, yellow rainy bus vs pink bus; different scenes"},
+{"a":"t8FUKKQESew","b":"h1wguSn9re8","label":"same-song","confidence":0.65,"note":"Wheels on the Bus, yellow rainy bus vs purple bus; different scenes"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Wo1MKIZjw04",
+  "b": "kfFVVLZlmUU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same bus scene template, different color verses (Part 2 vs Part 4)"
+ },
+ {
+  "a": "kUVlNs-DYFU",
+  "b": "v3UGEn2i9hw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "consecutive parts of one long phonics song; may overlap around the L section"
+ },
+ {
+  "a": "xyM7luSFReU",
+  "b": "-rovKiN9SbY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "GY_mRQ2eq38",
+  "b": "J5EEMBVXCSg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "df50pCUdL_w",
+  "b": "W2u-kD7KN0E",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "y9Nqnkr6ARA",
+  "b": "9ILY8KgBuwk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "1F3c6kAhcNU",
+  "b": "1pD7jTG3SxA",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same Five Little Ducks song, different animation and scenes"
+ },
+ {
+  "a": "m4SkvAw5kMk",
+  "b": "3gjkFnQtPEc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "6ahzSUHIakM",
+  "b": "plIQaBkoKdI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same jungle animal art and backdrop, similar length; animals shown in different order or set"
+ },
+ {
+  "a": "y9Nqnkr6ARA",
+  "b": "tTiSnPhcIPM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ }
+]

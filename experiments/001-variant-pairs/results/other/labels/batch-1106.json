@@ -1,0 +1,37 @@
+[
+ {
+  "a": "T-HNbSkr1ew",
+  "b": "YG-nn1x6qOY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "YLMb_uxMxJs",
+  "b": "UcWNYdg3gB0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "530CIlfHWs8",
+  "b": "XZvgHBXRWrk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "jWAjaaX8xRg",
+  "b": "_WndlbJzpH0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "Sd4_du_QxoE",
+  "b": "8WXM5Fv_RMA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ }
+]

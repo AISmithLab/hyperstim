@@ -1,0 +1,16 @@
+[
+ {
+  "a": "_v8cOIqewlc",
+  "b": "LvV6TdtyIHk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same Meowmi family show, different episodes"
+ },
+ {
+  "a": "1W6HN2aIV0k",
+  "b": "4VTfbsX9UPA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, only title and thumbnail differ"
+ }
+]

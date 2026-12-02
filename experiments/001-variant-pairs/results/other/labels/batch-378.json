@@ -1,0 +1,10 @@
+[
+{"a": "-mj8qytXOn0", "b": "7FHCCTjpNss", "label": "same-song", "confidence": 0.75, "note": "same song, different animation and characters"},
+{"a": "q9bxLVmOqp0", "b": "FBKW1yPkPeA", "label": "same-template", "confidence": 0.8, "note": "channel characters, different songs and scenes"},
+{"a": "q9bxLVmOqp0", "b": "vFEMnnFp30c", "label": "same-template", "confidence": 0.8, "note": "channel characters, different songs and scenes"},
+{"a": "bRBzvR9YjS8", "b": "CzeVfUIgR_Q", "label": "re-edit", "confidence": 0.6, "note": "1/4 and 1/2 frames identical; 3/4 shows a different shot (red bean vs gorilla); new thumbnail"},
+{"a": "gQpAwxBt5eY", "b": "AzHtjRMHb4Q", "label": "re-upload", "confidence": 0.75, "note": "same length, frames identical; only thumbnail and title changed"},
+{"a": "SM960_VJsH8", "b": "y6w09GASyxk", "label": "same-template", "confidence": 0.8, "note": "same rescue team characters, different episodes"},
+{"a": "1963RaqNaXg", "b": "4xs-HERTgbs", "label": "same-template", "confidence": 0.8, "note": "same characters, different songs and scenes"},
+{"a": "NGRRhDEGRxw", "b": "xz_w0LXHwfg", "label": "same-template", "confidence": 0.8, "note": "same characters, different episodes"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Gkfyuk-MbNk",
+  "b": "qdXx2NktcLs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same hide-and-seek series template; cereal pit vs bedroom train set, different scenes"
+ },
+ {
+  "a": "Gkfyuk-MbNk",
+  "b": "i7PPyTEnqWI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series intro and end card; cereal scenes vs dollhouse furniture, different content"
+ },
+ {
+  "a": "dXYRPj2plFM",
+  "b": "QDVo0nwBd6E",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same series and playset theme; Christmas episode shows different rooms, robot and tree, no shared shots seen"
+ },
+ {
+  "a": "wV-UedW363g",
+  "b": "A2eFl2dKbA4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series intro and dollhouse; kitchen with Daddy Pig vs bedroom train and crocodile scenes"
+ },
+ {
+  "a": "n1QK0hB-fDo",
+  "b": "A2eFl2dKbA4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series intro and dollhouse; different interior scenes"
+ },
+ {
+  "a": "Kt0-1oaPZXw",
+  "b": "i7PPyTEnqWI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series intro and dollhouse exterior; different scenes inside"
+ },
+ {
+  "a": "yafx9jPzBnI",
+  "b": "i7PPyTEnqWI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series; treehouse playset vs dollhouse furniture"
+ },
+ {
+  "a": "dXYRPj2plFM",
+  "b": "i7PPyTEnqWI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series; real toy playset house vs animated dollhouse, different shots"
+ },
+ {
+  "a": "dXYRPj2plFM",
+  "b": "Tu4CbRQjQ7s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series intro; different playset scenes and characters"
+ },
+ {
+  "a": "dXYRPj2plFM",
+  "b": "snsyTxYSWyE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series; family home playset vs swimming pool toys"
+ }
+]

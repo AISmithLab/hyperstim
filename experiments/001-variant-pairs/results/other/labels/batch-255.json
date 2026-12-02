@@ -1,0 +1,37 @@
+[
+ {
+  "a": "SpZXzkQQ4Wg",
+  "b": "g8W0HENi968",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Little Puppy song, different shots with orange cat at bench"
+ },
+ {
+  "a": "3OUnu_mzHA0",
+  "b": "G9JijAfEag4",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "dentist songs, scared boy and tooth vs germs and dentist chair"
+ },
+ {
+  "a": "G9JijAfEag4",
+  "b": "B6nPv6dqsBg",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "dentist song vs ghost song, same boy character, different content"
+ },
+ {
+  "a": "Iqo4eX8wAWk",
+  "b": "gSL1diKSGYs",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "scared baby vs vampire boy Halloween song; different shots"
+ },
+ {
+  "a": "Iqo4eX8wAWk",
+  "b": "BtVW3cfuQWE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "scared girl vs boy and monster; different shots"
+ }
+]

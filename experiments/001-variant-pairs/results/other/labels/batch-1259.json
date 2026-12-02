@@ -1,0 +1,58 @@
+[
+ {
+  "a": "lGkGZSCHnUU",
+  "b": "qw5tow5V6Ts",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different Oscar's Oasis episodes, no shared shots"
+ },
+ {
+  "a": "M921I36PE_0",
+  "b": "hSdVnmJiRKk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same Roblox series intro, different gameplay"
+ },
+ {
+  "a": "M921I36PE_0",
+  "b": "Bp3BZe_IZrk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same Roblox series intro, different gameplay"
+ },
+ {
+  "a": "Aa6938epfhc",
+  "b": "0FJ0fJTCqWU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same intro; pumpkin house shot vs different gameplay"
+ },
+ {
+  "a": "SfSVi8STp4I",
+  "b": "HjpAAh-86_E",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same Roblox series intro, different gameplay"
+ },
+ {
+  "a": "M921I36PE_0",
+  "b": "_hx606mDO0s",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same Roblox series intro, different gameplay"
+ },
+ {
+  "a": "_hx606mDO0s",
+  "b": "TR9MtOfmUAs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same intro; shared game world, different gameplay"
+ },
+ {
+  "a": "Bzh_4GrCw0M",
+  "b": "0FJ0fJTCqWU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same intro; different gameplay areas"
+ }
+]

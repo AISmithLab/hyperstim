@@ -1,0 +1,12 @@
+[
+ {"a": "5mPWvBlZpt4", "b": "I6U4O1VrWYc", "label": "same-template", "confidence": 0.85, "note": "two different Barney's World music videos, same characters and set, different songs and scenes"},
+ {"a": "mUsIfNIGp3Q", "b": "NCJFPH3vMBk", "label": "re-upload", "confidence": 0.9, "note": "same title, length, thumbnail and identical frames at all positions"},
+ {"a": "idMqkLyF6Wc", "b": "J3YpFa4g-xg", "label": "same-template", "confidence": 0.85, "note": "two Love Monster shorts with shared Cartoonito intro, different scenes"},
+ {"a": "y_lLQICKitE", "b": "D7BkFALG6w8", "label": "same-template", "confidence": 0.85, "note": "different Love Monster shorts (snow vs gardening), shared intro"},
+ {"a": "JpQq-1tRgaY", "b": "xFUpJgT2RhA", "label": "same-template", "confidence": 0.8, "note": "different Baby Looney Tunes episodes, different scenes"},
+ {"a": "Oi_twNt4QiQ", "b": "CdEBPlcLndE", "label": "same-template", "confidence": 0.85, "note": "different Bugs Bunny Builders episodes, shared intro, different content"},
+ {"a": "ejUreqM5yO4", "b": "e7FQl5jR2M8", "label": "same-template", "confidence": 0.85, "note": "different Barney's World music videos, different songs and scenes"},
+ {"a": "WzfcIDDa2CE", "b": "MRB_mj4QWEg", "label": "same-template", "confidence": 0.85, "note": "different Boy From Far Away episodes, shared eyes intro, different content"},
+ {"a": "RAPmMk251qs", "b": "7Q6LFzv97cw", "label": "same-template", "confidence": 0.85, "note": "character intro series, different characters and scenes"},
+ {"a": "cBy2h7OWTpU", "b": "GoQIhO1p3cs", "label": "same-template", "confidence": 0.85, "note": "different Mecha Builders mini episodes, different scenes"}
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "a": "zTxgAcKAXTE",
+  "b": "HpiCBvdcK1o",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same song and length; 1/2 frame identical, 1/4 same train shot with added GO letters, 3/4 differs; maybe shots swapped"
+ },
+ {
+  "a": "sgKTgCy2vOA",
+  "b": "M2xJfRqHKZU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same animation and length; 1/4 identical, other frames show same shots at different positions with different captions; maybe reordered"
+ },
+ {
+  "a": "h6cnDZKX3FA",
+  "b": "hIql5aW2SUk",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames at 1/2 and 3/4, 1/4 same shot; only thumbnail differs"
+ },
+ {
+  "a": "f3DleNoAEXU",
+  "b": "fj3cFcnAWCU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames at all positions, tiny motion differences; only thumbnail differs"
+ },
+ {
+  "a": "mO4qU8bBZtk",
+  "b": "6UvgHVXlwSg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same characters and day-card layout, 1/2 identical; 1/4 shows Wednesday vs Friday card, 3/4 differs; maybe re-cut"
+ },
+ {
+  "a": "PqkaOVuXbJU",
+  "b": "C-kyONv95Os",
+  "label": "captions",
+  "confidence": 0.75,
+  "note": "Same live-action plus animation shots; A has a subtitle bar, B none"
+ },
+ {
+  "a": "HL3h4Czkmn4",
+  "b": "Kdd4SezXE_U",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same rain shots at matching positions; 4 s shorter, new thumbnail"
+ },
+ {
+  "a": "mwaS78-necA",
+  "b": "Bs6CzbfeqmA",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Same song; A is a four-panel character grid, B a forest and sea animation"
+ },
+ {
+  "a": "2Tp0u6Y5yJM",
+  "b": "mwaS78-necA",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Same song; A forest and sea animation, B four-panel character grid"
+ }
+]

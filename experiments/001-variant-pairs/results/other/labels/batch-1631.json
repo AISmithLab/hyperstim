@@ -1,0 +1,12 @@
+[
+{"a":"jivWG8lzYC0","b":"DmhFypjbdDE","label":"shared-segments","confidence":0.7,"note":"B (305 s) compilation; its 1/4 frame is A's first-aid shot with same caption; later frames other songs"},
+{"a":"vV1Ikdz-CG4","b":"tyHLfVs3TyM","label":"same-template","confidence":0.5,"note":"A long compilation, B surprise-eggs song; no shared shots visible, same characters"},
+{"a":"aOrKJN6HH_s","b":"QEba4dOoP7Q","label":"same-song","confidence":0.55,"note":"both finger family songs with Ben; different scenes (garden/pool vs finger puppets, doll)"},
+{"a":"zLq4B6siJPE","b":"M2nsGtnD7c0","label":"same-template","confidence":0.7,"note":"different songs (Are You Sleeping vs Here You Are) with same characters and sets"},
+{"a":"xMiALOrGtj0","b":"_wLUwnPD7nc","label":"same-template","confidence":0.5,"note":"finger family compilation vs Daddy Finger song; different scenes (dinner, Bingo vs beach balloons)"},
+{"a":"x2KI4Sv3t2s","b":"RQVljJec2cs","label":"same-song","confidence":0.45,"note":"lollipop color songs; B compilation with different lollipop shots, no clearly shared frames"},
+{"a":"tyHLfVs3TyM","b":"fWRCrmS2izo","label":"same-song","confidence":0.45,"note":"same 'let's knock the egg' lyric, different scene in B; B compilation with beach songs"},
+{"a":"tyHLfVs3TyM","b":"9jtncMhKzOg","label":"same-template","confidence":0.55,"note":"surprise egg songs; B dinosaur eggs compilation with other songs, no shared shots seen"},
+{"a":"kH5KKxb4jLo","b":"d0W06Y_MKwg","label":"shared-segments","confidence":0.6,"note":"B compilation 'Humpty Grocery + Surprise Eggs'; grocery store set as in A, likely contains A's song"},
+{"a":"xMiALOrGtj0","b":"XFgFOz3-fUk","label":"same-template","confidence":0.5,"note":"finger family videos; B balloon/pool scenes, A dinner and Bingo scenes; no shared shots seen"}
+]

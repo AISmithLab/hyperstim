@@ -1,0 +1,72 @@
+[
+ {
+  "a": "OphXZ_P2D2Y",
+  "b": "mAGvdQ1t5X4",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same hand and lollipop finger family layout; lollipop recolored red vs green, yellow-green vs pink background"
+ },
+ {
+  "a": "zZ1W3ZaL-nE",
+  "b": "jziJPqDzi8Y",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, title changed"
+ },
+ {
+  "a": "s-d7nldmQKk",
+  "b": "gcpt9kVaS3Y",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ball machine; stars on dark background vs red hearts on orange; lengths differ"
+ },
+ {
+  "a": "SQBKspSLZJY",
+  "b": "7OWsOT5oe8c",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same kittens animation and lyrics at 1/2, 3/4; one shot differs at 1/4 (bike vs sofa)"
+ },
+ {
+  "a": "jkWZdJsGz0k",
+  "b": "37uC-39ZUPk",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same body-parts frames; only thumbnail differs"
+ },
+ {
+  "a": "PD5EXPrG5dg",
+  "b": "lMvREIJ--g4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ball machine, hand and layout; ball colors and background differ, may be one template with other color order"
+ },
+ {
+  "a": "mAGvdQ1t5X4",
+  "b": "98eZZT1hZos",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same hand and lollipop finger family layout; green lollipop on pink vs red on yellow-green"
+ },
+ {
+  "a": "_4y317aXg3o",
+  "b": "Yzn8SJh-daE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same wooden truck shapes frames, same length; thumbnail differs"
+ },
+ {
+  "a": "PD5EXPrG5dg",
+  "b": "fyJRabsyDyI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ball machine, hand and layout; ball colors and background differ, may be one template with other color order; lengths differ"
+ },
+ {
+  "a": "mwQbYRlOng0",
+  "b": "luUXlVOVWQM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "dancing balls machine series on different songs"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "a": "fYKMAXlG8G0",
+  "b": "UOPdQRrJM4g",
+  "label": "unrelated",
+  "confidence": 0.55,
+  "note": "Short ABC bus song vs long numbers bus compilation; different animation in all frames."
+ },
+ {
+  "a": "fTRb0S_sQ50",
+  "b": "JCAB3kOq3uk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song; old 2D kids version vs new compilation with redesigned sheep character, different animation."
+ },
+ {
+  "a": "fTRb0S_sQ50",
+  "b": "saqfGXxYtic",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song; old 2D kids version vs new compilation with redesigned sheep character, different animation."
+ },
+ {
+  "a": "CV4F2emLqu0",
+  "b": "pepzUOTzslI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Long older compilation vs short new Baa Baa version; sheep character redrawn, no shared shots visible."
+ },
+ {
+  "a": "HtP06LN4VcA",
+  "b": "pnhlmHWvpE8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "2D counting bus song vs 3D Wheels on the Bus; different animation."
+ },
+ {
+  "a": "CV4F2emLqu0",
+  "b": "saqfGXxYtic",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Two Baa Baa compilations; different frames throughout, different sheep design."
+ },
+ {
+  "a": "CV4F2emLqu0",
+  "b": "JCAB3kOq3uk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Two Baa Baa compilations; different frames throughout, different sheep design."
+ },
+ {
+  "a": "saqfGXxYtic",
+  "b": "JCAB3kOq3uk",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations open with the same new Baa Baa sheep shots (1/4 frames match), then different songs."
+ }
+]

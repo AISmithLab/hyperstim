@@ -1,0 +1,23 @@
+[
+ {
+  "a": "9hxGTuoSyDY",
+  "b": "hcEZZ6olfnQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Bunnies on the bed song again, but frames show different shots and moments"
+ },
+ {
+  "a": "hrjexvol2I8",
+  "b": "NxngOzVQH0k",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames at all positions, same title and length"
+ },
+ {
+  "a": "aHyS4Ym5LX8",
+  "b": "NxngOzVQH0k",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames at all positions, same title and length"
+ }
+]

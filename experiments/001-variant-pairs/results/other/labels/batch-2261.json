@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Gp6Bc8DPOH4",
+  "b": "GSnRN7Wg60U",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Frames identical, only title differs"
+ },
+ {
+  "a": "Gp6Bc8DPOH4",
+  "b": "YC0ZUVk03Ug",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Frames identical, only title differs"
+ },
+ {
+  "a": "kVZCyAoSHOY",
+  "b": "AEyqy4reZPA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shots, but 51s vs 36s so cut shorter"
+ },
+ {
+  "a": "PPsR1u1exL0",
+  "b": "3BXQ9qi15kI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same animation, added Popcorn Day text and some shots changed"
+ },
+ {
+  "a": "CqTFckBaQzI",
+  "b": "yOl4EA28tbU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same layout and shots, B recolored grayscale/pink; lengths differ"
+ },
+ {
+  "a": "bfadJWvKK10",
+  "b": "0nw7agaUO3Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical"
+ },
+ {
+  "a": "FQB-aq5n_Is",
+  "b": "D6vYyxewh_M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical"
+ },
+ {
+  "a": "dDGvCvS0Da4",
+  "b": "oSfKcy5ONqY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same animation, last shot differs"
+ },
+ {
+  "a": "4Z41Yw35t0g",
+  "b": "tXpRWMLBahs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical"
+ },
+ {
+  "a": "9RNVoz4PmC0",
+  "b": "Gp6Bc8DPOH4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Frames identical"
+ }
+]

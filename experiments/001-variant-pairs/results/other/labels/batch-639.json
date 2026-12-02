@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Nm6X3rBvXv8",
+  "b": "BjzovSPxUW4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "aaXpASnolWQ",
+  "b": "VNfQ_cOAGa4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "yHL2jqcBQzQ",
+  "b": "GyaD7PfgXP0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage, same length, different scenes at each position; parts reordered"
+ },
+ {
+  "a": "177RgDA5zM4",
+  "b": "Nm6X3rBvXv8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "3j34LwXbJnE",
+  "b": "edN99sLTbHM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "H6hC6sU4eoo",
+  "b": "GyaD7PfgXP0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage and length, but frames at some positions show different scenes; likely parts reordered"
+ },
+ {
+  "a": "NvcMujXApsw",
+  "b": "H6hC6sU4eoo",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "lxOpx0tRS-M",
+  "b": "NvcMujXApsw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage, same length, different scenes at each position; parts reordered"
+ },
+ {
+  "a": "28YoU5gHD0s",
+  "b": "ZaPHtPUaYVk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "177RgDA5zM4",
+  "b": "aaXpASnolWQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage and length, but frames at some positions show different scenes; likely parts reordered"
+ }
+]

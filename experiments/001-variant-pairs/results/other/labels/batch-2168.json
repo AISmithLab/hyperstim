@@ -1,0 +1,65 @@
+[
+ {
+  "a": "jBESAW-6By8",
+  "b": "p6S8TDfskTw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "jBESAW-6By8",
+  "b": "nZLxSvkOwuE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "n7UGD4Fv09g",
+  "b": "p6S8TDfskTw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "n7UGD4Fv09g",
+  "b": "nZLxSvkOwuE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "FDk-RDLL8AY",
+  "b": "p6S8TDfskTw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "xUs5p3xZa8U",
+  "b": "nZLxSvkOwuE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "FDk-RDLL8AY",
+  "b": "jN9Ww85T2V4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "FDk-RDLL8AY",
+  "b": "Aqb34Yg43fU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ },
+ {
+  "a": "S2O5-1gOmIg",
+  "b": "X4feqfCX0ws",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Letter of the day episodes: same host and set, different letter and content"
+ }
+]

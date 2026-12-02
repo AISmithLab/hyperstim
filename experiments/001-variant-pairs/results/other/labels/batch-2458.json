@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uNcZwOrtZXU",
+  "b": "Rc-tQtRvwHU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical short"
+ },
+ {
+  "a": "Qc2d-o8Yo_U",
+  "b": "JwhmZp2FZHM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical short"
+ },
+ {
+  "a": "mx4-eeFlbtI",
+  "b": "16YRCkpgYsQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical short"
+ },
+ {
+  "a": "DEd2K_355rg",
+  "b": "V90qYevZ7Uc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical short"
+ },
+ {
+  "a": "RiWCd4ekuWo",
+  "b": "NYXD0Rxnxec",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same short, shots look same"
+ },
+ {
+  "a": "RiWCd4ekuWo",
+  "b": "AMAc4SKgSug",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical short"
+ },
+ {
+  "a": "u8hV-yPcFKU",
+  "b": "QComq-VxQ4M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical short"
+ },
+ {
+  "a": "eqlyqiSZltU",
+  "b": "NGUENmWCkNU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical short"
+ },
+ {
+  "a": "axzXkOp9fyA",
+  "b": "SctTdNGD25c",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical short"
+ },
+ {
+  "a": "juDY7A_-EE8",
+  "b": "T4G8Ny6Z-aU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical short"
+ }
+]

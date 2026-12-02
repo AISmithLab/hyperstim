@@ -1,0 +1,30 @@
+[
+ {
+  "a": "MrtpIYilnwA",
+  "b": "Z8UfMjK96rc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ },
+ {
+  "a": "MrtpIYilnwA",
+  "b": "alXxfyMeZE0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 3/4 identical, 1/2 shot differs (close-up instead of pointing)"
+ },
+ {
+  "a": "yvAeMMynJeM",
+  "b": "-3ZkZU-f-fI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 identical, 1/2 and 3/4 show different frog counts; sections may be reordered"
+ },
+ {
+  "a": "di17iC0dV6E",
+  "b": "-3ZkZU-f-fI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ }
+]

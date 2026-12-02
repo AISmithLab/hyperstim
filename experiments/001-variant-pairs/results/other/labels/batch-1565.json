@@ -1,0 +1,16 @@
+[
+ {
+  "a": "WsYMFXoy8I4",
+  "b": "jpD5vCT2cTk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "different Wheels on the Bus parts; different shots and characters"
+ },
+ {
+  "a": "hVdv0hMqJEA",
+  "b": "K7CsP1xKx10",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ }
+]

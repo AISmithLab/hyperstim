@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FXDEpjlu8g0",
+  "b": "4zaWAz8dd3Q",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; different Wheels on the Bus animation (fire truck version vs teal bus version)"
+ },
+ {
+  "a": "TpYXPxQYyNw",
+  "b": "pummFKPLs1E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different karaoke songs, same JJ fantasy animals series and end card"
+ },
+ {
+  "a": "V4orXVg0YOk",
+  "b": "zNeddhuzIyo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different karaoke songs in same CoComelon fantasy animals series"
+ },
+ {
+  "a": "BCaV9AgrgrY",
+  "b": "R3osxQyQKlo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title hashtags differ"
+ },
+ {
+  "a": "kL_a3zTAdOk",
+  "b": "KsZ3U8jFDWI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different karaoke songs in same series"
+ },
+ {
+  "a": "r9RKVz0oi4Y",
+  "b": "_N1ONLokJbA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; new Halloween thumbnail only"
+ },
+ {
+  "a": "KDT3Im1pXNc",
+  "b": "0GPezdOtMbE",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same shots; B adds lyrics captions and a Lellobee logo card; check by download"
+ },
+ {
+  "a": "tpZE9iw0vZo",
+  "b": "4zaWAz8dd3Q",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song; yellow bus vs teal bus versions with different shots"
+ },
+ {
+  "a": "KsZ3U8jFDWI",
+  "b": "5kmJfeR_6Q8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different karaoke songs in same series"
+ },
+ {
+  "a": "E6R6iLxhS4A",
+  "b": "ObDNzTQJoig",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Cody Time karaoke songs, shared characters"
+ }
+]

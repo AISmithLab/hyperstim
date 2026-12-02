@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7g_-R_FOppI",
+  "b": "-C-vhGo1E6Y",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical"
+ },
+ {
+  "a": "bJ0ie60wrEk",
+  "b": "-alg3yay3ZE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical"
+ },
+ {
+  "a": "-lH3RZ1mgsY",
+  "b": "LzoZ5zeD7MQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical"
+ },
+ {
+  "a": "V5c70t2LBE8",
+  "b": "01RxPfHjw4Y",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage; 1/4 shows E excavator vs A ambulance, rest identical"
+ },
+ {
+  "a": "04s0TzV0gHo",
+  "b": "YNnVLCdE094",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical"
+ },
+ {
+  "a": "DTtGD6d4Xis",
+  "b": "0GjkJ-jvNz8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, slight crop difference"
+ },
+ {
+  "a": "0eIvhbaXKTA",
+  "b": "YrEr2Zk9zNI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical"
+ },
+ {
+  "a": "4kjI8EY6naI",
+  "b": "0k3upiOKlF0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same letter clips, but grid and single-letter segments sit at different points"
+ },
+ {
+  "a": "8t0vPSWU2vc",
+  "b": "0tS7zxSDqwE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical"
+ },
+ {
+  "a": "2PRLJL3Nyaw",
+  "b": "U0EZepd3K_Q",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical"
+ }
+]

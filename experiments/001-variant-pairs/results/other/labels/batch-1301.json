@@ -1,0 +1,72 @@
+[
+ {
+  "a": "shJQMi79fRI",
+  "b": "hcgW5tI1xsE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two 15-minute compilations in one series; no shared songs visible in the frames"
+ },
+ {
+  "a": "i-QGS2ZVvew",
+  "b": "hHcGptONE5M",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Compilations share the number 1 'Tralalala' song; other segments differ"
+ },
+ {
+  "a": "ya0faqYZUfo",
+  "b": "i-QGS2ZVvew",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Compilations share some songs (number 1, monster band) in different order; others differ"
+ },
+ {
+  "a": "6o1xJ5Sgavw",
+  "b": "pwEva2iuobI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "15-min vs 30-min compilations in one series; no shared segment visible"
+ },
+ {
+  "a": "uuRzq89pOwM",
+  "b": "xwUpAS3ZqZI",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Same police car song in both; B is a 30-min compilation with other songs"
+ },
+ {
+  "a": "shJQMi79fRI",
+  "b": "bp_55vZKXLY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two compilations in one series; no shared songs visible"
+ },
+ {
+  "a": "7Rxuqw7BvSo",
+  "b": "lsl-mTwvNUU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations include the pink bus phonics song; other segments differ"
+ },
+ {
+  "a": "0fqg1W3bkKg",
+  "b": "lsl-mTwvNUU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations include the pink bus phonics song; other segments differ"
+ },
+ {
+  "a": "6o1xJ5Sgavw",
+  "b": "UMgXduRA7TQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Compilations of the same song pool; no identical moment visible, may share segments"
+ },
+ {
+  "a": "Of5OQjCVV4w",
+  "b": "E9NUL5AMNBQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two number compilations in one series; different songs visible"
+ }
+]

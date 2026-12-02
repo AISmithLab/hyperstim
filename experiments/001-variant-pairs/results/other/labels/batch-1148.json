@@ -1,0 +1,12 @@
+[
+ {"a": "yBdWgryykCo", "b": "TRdWn6eOpck", "label": "re-edit", "confidence": 0.6, "note": "1/2 and 3/4 frames identical; 1/4 shot differs (road vs garage), new thumbnail"},
+ {"a": "zS1x0vghips", "b": "DYyoqKCLcS8", "label": "re-upload", "confidence": 0.85, "note": "all frames identical, only title and thumbnail changed"},
+ {"a": "TGHdCHsXLS0", "b": "aER3xTMrdXU", "label": "re-upload", "confidence": 0.85, "note": "short; all frames identical"},
+ {"a": "f4daqvel3ew", "b": "l4cAG7_ZWRc", "label": "re-skin", "confidence": 0.5, "note": "same song and length; one shot identical, others show rainbow-painted trucks and different scenes; unclear how much is shared"},
+ {"a": "FD7QnzB9KFM", "b": "CkvUC0AJiR0", "label": "re-edit", "confidence": 0.6, "note": "1/4 and 1/2 frames identical, 3/4 shot differs (fire truck vs cherry picker on beach)"},
+ {"a": "Vfxey-O_0mA", "b": "f2MTPMxuO1U", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical, new title and thumbnail"},
+ {"a": "L8CIIbvTfSM", "b": "9LhLE49LEbQ", "label": "same-template", "confidence": 0.8, "note": "Go Buster episodes, carwash vs soccer, different content"},
+ {"a": "FD7QnzB9KFM", "b": "yR6ibfD-Do4", "label": "re-edit", "confidence": 0.6, "note": "1/4 and 1/2 frames identical, 3/4 shot differs (fire truck vs cherry picker on beach)"},
+ {"a": "UP2Vd9fMOt4", "b": "lpbHGs2Qooc", "label": "re-edit", "confidence": 0.6, "note": "1/2 and 3/4 frames identical; 1/4 shot differs (road vs garage), new thumbnail"},
+ {"a": "WW3GHrgUVk0", "b": "vUyPS-34AEc", "label": "same-song", "confidence": 0.55, "note": "monster truck song; B adds Blippi live-action and the shots seen differ"}
+]

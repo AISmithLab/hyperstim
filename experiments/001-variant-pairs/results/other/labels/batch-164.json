@@ -1,0 +1,12 @@
+[
+{"a":"hZeIE4tf8kk","b":"ACAqAlYDBek","label":"re-skin","confidence":0.7,"note":"same shots and poses, bald baby redrawn as red-haired boy"},
+{"a":"5MN8cj2ed9U","b":"_PyZaLjAzzA","label":"same-song","confidence":0.7,"note":"same surprise eggs song and lyrics, different animation"},
+{"a":"2A2yaBs2XqA","b":"6x0d6byIGT8","label":"same-song","confidence":0.7,"note":"Old MacDonald, different animation"},
+{"a":"ThcQ05WmYPk","b":"oKNvuaVNiFk","label":"same-song","confidence":0.6,"note":"finger family song, pool edition is different animation"},
+{"a":"MB_LMTOaJHQ","b":"GXfSHilbl0w","label":"re-skin","confidence":0.5,"note":"same length and song, family scenes may be re-staged in new settings; unclear"},
+{"a":"VBzgx3yR05A","b":"JdWl0EojMCk","label":"same-song","confidence":0.7,"note":"Five Little Ducks, different animation"},
+{"a":"JdWl0EojMCk","b":"D2VVEOSE_BM","label":"same-template","confidence":0.6,"note":"different songs, same channel characters and intro"},
+{"a":"8X2yLH1_erc","b":"cnSuCMqDiDE","label":"same-template","confidence":0.6,"note":"finger family variants, different scenes"},
+{"a":"ThcQ05WmYPk","b":"WIrV_5Xqq6M","label":"same-song","confidence":0.6,"note":"finger family song, different animation"},
+{"a":"GckxGRPzUUo","b":"D2VVEOSE_BM","label":"same-song","confidence":0.7,"note":"Five Little Monkeys, different animation"}
+]

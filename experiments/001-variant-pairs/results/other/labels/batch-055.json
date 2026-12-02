@@ -1,0 +1,12 @@
+[
+ {"a": "MUDi3apNkZg", "b": "EcwKuulVWAE", "label": "same-song", "confidence": 0.5, "note": "same birds ABC song and letter style, but frames show different bird clips and letters at each point"},
+ {"a": "Zu5F1H-hErM", "b": "VkD3hppOzAs", "label": "same-song", "confidence": 0.5, "note": "same sea animals ABC song, same thumbnail clip, but different footage at H and in the grids"},
+ {"a": "lU6DhlNyn2k", "b": "zCemEuYCcd8", "label": "same-template", "confidence": 0.6, "note": "vegetables ABC on same template, different vegetables and footage (prunes vs kohlrabi, yam)"},
+ {"a": "JURDPpfmq2M", "b": "yvGAqTqEhhU", "label": "re-skin", "confidence": 0.75, "note": "same footage and timing (MNOP grid, scarlet tanager), letters now on a scenic background instead of white"},
+ {"a": "ZkyOUa5qeoc", "b": "xW_-ozPH9i0", "label": "re-edit", "confidence": 0.6, "note": "identical thumbnail, ABCD grid and kiwi frames, same look; 3/4 frame differs (Ximenia vs tomato)"},
+ {"a": "b310cBGgcgI", "b": "gYVAzc9ZiEE", "label": "same-template", "confidence": 0.55, "note": "vehicles ABC on same template, different vehicles and footage at each point besides dump truck thumbnail"},
+ {"a": "cAkat4Sf32M", "b": "mzpQ82pChJQ", "label": "re-upload", "confidence": 0.7, "note": "all four frames match: puffin, ABCD grid, Indian robin, waxwing; no visible change"},
+ {"a": "-S72V7QztO4", "b": "4addiyKrh1E", "label": "same-template", "confidence": 0.55, "note": "vehicles ABC, same logging truck thumbnail, but different footage, words and label font"},
+ {"a": "yPvgxv1gols", "b": "8i8VVkqsnzg", "label": "same-song", "confidence": 0.5, "note": "birds ABC song, similar albatross thumbnail, but different birds and clips in frames"},
+ {"a": "exjIrR_-ais", "b": "H-PQC11-4_g", "label": "same-song", "confidence": 0.5, "note": "sea animals ABC with flying fish thumbnail, but different clips and letters in all frames"}
+]

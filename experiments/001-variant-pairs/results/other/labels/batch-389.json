@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ehJvu34Brys",
+  "b": "6XPW-V1JqyE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same ice cream cup play-doh series and intro, different toys and content"
+ },
+ {
+  "a": "gMRa_n_6gXU",
+  "b": "1g3mnfuBtQA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Watermelon cups series, different toys and content"
+ },
+ {
+  "a": "TCnj-9Mr5_Y",
+  "b": "ehJvu34Brys",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same play-doh cup series and intro, different content"
+ },
+ {
+  "a": "XxykZkY6vAQ",
+  "b": "5jNKOTJEwuU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same title and length, same kinetic sand footage in all frames"
+ },
+ {
+  "a": "a4gZykwwy_I",
+  "b": "p3AM7zSAxck",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Both kinetic sand builds, different objects (house vs sofa)"
+ },
+ {
+  "a": "TCnj-9Mr5_Y",
+  "b": "6XPW-V1JqyE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same play-doh cup series and intro, different content"
+ },
+ {
+  "a": "pGmc2yfdJG0",
+  "b": "ehJvu34Brys",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Play-doh ice cream cup series, different cups and toys"
+ },
+ {
+  "a": "pGmc2yfdJG0",
+  "b": "6XPW-V1JqyE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Play-doh ice cream cup series, different cups and toys"
+ },
+ {
+  "a": "ehJvu34Brys",
+  "b": "1g3mnfuBtQA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Ice cream cup series, different content"
+ },
+ {
+  "a": "VO8gnn1bNxw",
+  "b": "a4gZykwwy_I",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kinetic sand rainbow house series, different houses"
+ }
+]

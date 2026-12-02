@@ -1,0 +1,6 @@
+[
+ {"a": "Tk3l1iKuuL4", "b": "nsaPs28RNeA", "label": "re-upload", "confidence": 0.8, "note": "Same lyric slides and timing; backing-track version, only audio and thumbnail tag differ"},
+ {"a": "trkXN4srrV8", "b": "Boz3tJdufVs", "label": "same-template", "confidence": 0.8, "note": "Same music-box moon-and-clouds background, different song and title banner"},
+ {"a": "hwO--H2nTTY", "b": "Smd1AN_o9zQ", "label": "re-upload", "confidence": 0.6, "note": "Same park background and lyric text; backing-track version, frames offset slightly, no visible change"},
+ {"a": "bOG_ebSO1QM", "b": "6nfiTnjDZ0Q", "label": "captions", "confidence": 0.6, "note": "Same live-action performance and set; A has lyric captions, B (4K) has none"}
+]

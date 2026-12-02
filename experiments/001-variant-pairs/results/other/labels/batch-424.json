@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HQDMn7sKXK4",
+  "b": "exeKQ4VKx-g",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Finger family; A indoor version, B long garden compilation, different shots"
+ },
+ {
+  "a": "WKrX7RCgzPM",
+  "b": "exeKQ4VKx-g",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Finger family; A beach version, B garden compilation, different shots"
+ },
+ {
+  "a": "P3x44QlHd0w",
+  "b": "bmtMMAsrZ7g",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger Family Shorts series, different color verses"
+ },
+ {
+  "a": "bmtMMAsrZ7g",
+  "b": "pGVn07vh_LU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger Family Shorts series, green vs red verses"
+ },
+ {
+  "a": "6I0iP3wlMo8",
+  "b": "pGVn07vh_LU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger Family Shorts series, yellow vs red verses"
+ },
+ {
+  "a": "6I0iP3wlMo8",
+  "b": "P3x44QlHd0w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger Family Shorts series, different verses and characters"
+ },
+ {
+  "a": "HQDMn7sKXK4",
+  "b": "WKrX7RCgzPM",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Same finger family song; indoor home vs beach, different animation"
+ },
+ {
+  "a": "I9vPpExaEC8",
+  "b": "iHqcd8iBiVE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B compilation with similar redrawn thumbnail; frames show other songs"
+ },
+ {
+  "a": "Ygpy0IH1HM0",
+  "b": "7MFXCay426Q",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B compilation contains A's dinosaur shots (triceratops by tree), then other songs"
+ },
+ {
+  "a": "Ygpy0IH1HM0",
+  "b": "yoH8-blc8no",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B compilation starts with A's dinosaur song, then other songs"
+ }
+]

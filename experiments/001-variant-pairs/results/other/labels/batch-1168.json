@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zZ1Akjyfu6I",
+  "b": "m2V7B9dNLuQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same game playthrough, same length; 1/4 and 3/4 identical, 1/2 differs"
+ },
+ {
+  "a": "KnIBhnAfztk",
+  "b": "ISUZonh7CR4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games on the same template"
+ },
+ {
+  "a": "8olyev4mZFI",
+  "b": "ORfXUA8WyxA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "consecutive parts of the Cinderella game series"
+ },
+ {
+  "a": "zZ1Akjyfu6I",
+  "b": "FhhNmSuApDc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a 32s trailer of the same Dream World game"
+ },
+ {
+  "a": "KnIBhnAfztk",
+  "b": "TVRjk2xAUv0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dress-up games; B is a longer multi-game video"
+ },
+ {
+  "a": "KnIBhnAfztk",
+  "b": "AJjcVLPZG44",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dress-up games; B is a longer multi-game video"
+ },
+ {
+  "a": "ISUZonh7CR4",
+  "b": "W3kwlF3cdrk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dress-up games; B is a longer multi-game video"
+ },
+ {
+  "a": "ISUZonh7CR4",
+  "b": "8Q2brbRDGNo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dress-up games; B is a longer multi-game video"
+ },
+ {
+  "a": "T7W_EISIUs0",
+  "b": "ISUZonh7CR4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dress-up games on the same template"
+ },
+ {
+  "a": "ISUZonh7CR4",
+  "b": "TVRjk2xAUv0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dress-up games; B is a longer multi-game video"
+ }
+]

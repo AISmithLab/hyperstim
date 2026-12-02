@@ -1,0 +1,520 @@
+[
+ {
+  "a": "G9qw-vv1DvE",
+  "b": "TJhZYcLOI2M",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage, one shot swapped for another clip; small effect overlays added"
+ },
+ {
+  "a": "HfCIgRnnI8Q",
+  "b": "fFN2BYiz1zY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots, B adds transition effect overlays and swaps the last shot"
+ },
+ {
+  "a": "hiXMM5R1_wA",
+  "b": "-aI2PDjc_Nk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Bingo song edits sharing the intro, mostly different shots"
+ },
+ {
+  "a": "8EnRzWkOCGM",
+  "b": "hiXMM5R1_wA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Bingo song edits sharing the intro, mostly different shots"
+ },
+ {
+  "a": "v6kbqtuUMA4",
+  "b": "A-BJkBTt6oE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "pat-a-cake: same intro and kitchen footage, some shots swapped"
+ },
+ {
+  "a": "VyzRbN7JGgA",
+  "b": "A-BJkBTt6oE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "pat-a-cake: same intro and kitchen footage, some shots swapped"
+ },
+ {
+  "a": "VEZH_o-dGBo",
+  "b": "Irh3rScbCuM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same bath song shots, small timing shifts"
+ },
+ {
+  "a": "ME4rZZcEcp0",
+  "b": "b_9Wn5ylxEc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same bath song shots, small timing shifts"
+ },
+ {
+  "a": "ME4rZZcEcp0",
+  "b": "UMWMdHAgUDU",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same bath song shots, small timing shifts"
+ },
+ {
+  "a": "VyzRbN7JGgA",
+  "b": "yMkDqP2LhsA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "pat-a-cake: same intro and kitchen footage, some shots swapped"
+ },
+ {
+  "a": "v6kbqtuUMA4",
+  "b": "yMkDqP2LhsA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "pat-a-cake: same intro and kitchen footage, some shots swapped"
+ },
+ {
+  "a": "A2f5FEyGVts",
+  "b": "UMRgjiyvrKc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same bath song shots, small timing shifts"
+ },
+ {
+  "a": "VEZH_o-dGBo",
+  "b": "oaFiYsyuU2E",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same bath song shots, small timing shifts"
+ },
+ {
+  "a": "G_zL1q7vxu8",
+  "b": "-h2P34UXs3o",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "hide and seek: same shots except one swapped near the end"
+ },
+ {
+  "a": "-h2P34UXs3o",
+  "b": "FvvYclU8iGQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "hide and seek: same shots except one swapped near the end"
+ },
+ {
+  "a": "-h2P34UXs3o",
+  "b": "0Ef5QG1ZIWs",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same hide and seek frames throughout"
+ },
+ {
+  "a": "uvGbirJ8rJI",
+  "b": "0Ef5QG1ZIWs",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same hide and seek frames throughout"
+ },
+ {
+  "a": "4V3Z64jxWkY",
+  "b": "0N3GRTOJLnU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "pat-a-cake: same intro and kitchen footage, some shots swapped"
+ },
+ {
+  "a": "4V3Z64jxWkY",
+  "b": "L6hQJh6Ezis",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames throughout"
+ },
+ {
+  "a": "VEZH_o-dGBo",
+  "b": "A2f5FEyGVts",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same bath song shots, small timing shifts"
+ },
+ {
+  "a": "eCnWw0eUlNo",
+  "b": "FvvYclU8iGQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same hide and seek frames throughout"
+ },
+ {
+  "a": "TJhZYcLOI2M",
+  "b": "G2cZncMnH-w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage, one shot swapped for another clip; small effect overlays added"
+ },
+ {
+  "a": "G_zL1q7vxu8",
+  "b": "eCnWw0eUlNo",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same hide and seek frames throughout"
+ },
+ {
+  "a": "Hk4-Gmk2m4g",
+  "b": "a9KZOS1yukI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "brush teeth: same intro and house shot, one or two shots swapped"
+ },
+ {
+  "a": "UdGDpaIY-e8",
+  "b": "Hk4-Gmk2m4g",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames throughout"
+ },
+ {
+  "a": "z0RIKRbiq2k",
+  "b": "a9KZOS1yukI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "brush teeth: same intro and house shot, one or two shots swapped"
+ },
+ {
+  "a": "eCnWw0eUlNo",
+  "b": "uvGbirJ8rJI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "hide and seek: same shots except one swapped near the end"
+ },
+ {
+  "a": "g8vuRtMQWW8",
+  "b": "0N3GRTOJLnU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "pat-a-cake edits sharing the intro, mostly different shots"
+ },
+ {
+  "a": "g8vuRtMQWW8",
+  "b": "4V3Z64jxWkY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "pat-a-cake edits sharing the intro, mostly different shots"
+ },
+ {
+  "a": "5gP3m3W4rTQ",
+  "b": "c3ff3jix9NI",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Bingo: some shots shared, others swapped, effect overlays added"
+ },
+ {
+  "a": "KB9pdS2kTA0",
+  "b": "A-BJkBTt6oE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "pat-a-cake edits sharing the intro, mostly different shots"
+ },
+ {
+  "a": "e1EfjhBtX4I",
+  "b": "BRG_Sew_iw4",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Bingo: some shots shared, others swapped, effect overlays added"
+ },
+ {
+  "a": "G9qw-vv1DvE",
+  "b": "XZpvRP5yXkM",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "clean up song: intro and one shot shared, other shots swapped"
+ },
+ {
+  "a": "UdGDpaIY-e8",
+  "b": "GH0CMye6IbM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "brush teeth: same intro and house shot, one or two shots swapped"
+ },
+ {
+  "a": "Hk4-Gmk2m4g",
+  "b": "GH0CMye6IbM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "brush teeth: same intro and house shot, one or two shots swapped"
+ },
+ {
+  "a": "v6kbqtuUMA4",
+  "b": "KB9pdS2kTA0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "pat-a-cake edits sharing the intro, mostly different shots"
+ },
+ {
+  "a": "VyzRbN7JGgA",
+  "b": "KB9pdS2kTA0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "pat-a-cake edits sharing the intro, mostly different shots"
+ },
+ {
+  "a": "g8vuRtMQWW8",
+  "b": "L6hQJh6Ezis",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "pat-a-cake edits sharing the intro, mostly different shots"
+ },
+ {
+  "a": "cN6X1rAn1Ho",
+  "b": "MGtu5FRZEVw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots except the 3/4 shot swapped"
+ },
+ {
+  "a": "VChPllmHaLQ",
+  "b": "MGtu5FRZEVw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots except the 3/4 shot swapped"
+ },
+ {
+  "a": "TCaIAZABlVs",
+  "b": "uTpu0-YU8uI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots except the 3/4 shot swapped"
+ },
+ {
+  "a": "TJhZYcLOI2M",
+  "b": "XZpvRP5yXkM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage, one shot swapped for another clip; small effect overlays added"
+ },
+ {
+  "a": "UQgt-OPIjOI",
+  "b": "e0Qm21St9uI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots, B adds transition effect overlays and swaps the last shot"
+ },
+ {
+  "a": "bSutc_gM8Do",
+  "b": "XZpvRP5yXkM",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "clean up song: intro and one shot shared, other shots swapped"
+ },
+ {
+  "a": "c3ff3jix9NI",
+  "b": "e1EfjhBtX4I",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Bingo: some shots shared, others swapped, effect overlays added"
+ },
+ {
+  "a": "7YPWh685h9I",
+  "b": "g8vuRtMQWW8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "pat-a-cake edits sharing the intro, mostly different shots"
+ },
+ {
+  "a": "G2cZncMnH-w",
+  "b": "3P0LQ18CFRY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage, one shot swapped for another clip; small effect overlays added"
+ },
+ {
+  "a": "xq1mrkjET_M",
+  "b": "-aI2PDjc_Nk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Bingo song edits sharing the intro, mostly different shots"
+ },
+ {
+  "a": "eCnWw0eUlNo",
+  "b": "0Ef5QG1ZIWs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "hide and seek: same shots except one swapped near the end"
+ },
+ {
+  "a": "G_zL1q7vxu8",
+  "b": "0Ef5QG1ZIWs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "hide and seek: same shots except one swapped near the end"
+ },
+ {
+  "a": "TJhZYcLOI2M",
+  "b": "3P0LQ18CFRY",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames throughout"
+ },
+ {
+  "a": "G9qw-vv1DvE",
+  "b": "3P0LQ18CFRY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage, one shot swapped for another clip; small effect overlays added"
+ },
+ {
+  "a": "oaFiYsyuU2E",
+  "b": "3VFoB9q74ps",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same bath song shots, small timing shifts"
+ },
+ {
+  "a": "3VFoB9q74ps",
+  "b": "Irh3rScbCuM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same bath song shots, small timing shifts"
+ },
+ {
+  "a": "S--5QhsxL6Q",
+  "b": "5gP3m3W4rTQ",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Bingo: some shots shared, others swapped, effect overlays added"
+ },
+ {
+  "a": "c3ff3jix9NI",
+  "b": "BRG_Sew_iw4",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Bingo: some shots shared, others swapped, effect overlays added"
+ },
+ {
+  "a": "G_zL1q7vxu8",
+  "b": "FvvYclU8iGQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same hide and seek frames throughout"
+ },
+ {
+  "a": "G9qw-vv1DvE",
+  "b": "G2cZncMnH-w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage, one shot swapped for another clip; small effect overlays added"
+ },
+ {
+  "a": "G_zL1q7vxu8",
+  "b": "uvGbirJ8rJI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "hide and seek: same shots except one swapped near the end"
+ },
+ {
+  "a": "oaFiYsyuU2E",
+  "b": "Irh3rScbCuM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same bath song shots, small timing shifts"
+ },
+ {
+  "a": "UMRgjiyvrKc",
+  "b": "Irh3rScbCuM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same bath song shots, small timing shifts"
+ },
+ {
+  "a": "oaFiYsyuU2E",
+  "b": "UMRgjiyvrKc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same bath song shots, small timing shifts"
+ },
+ {
+  "a": "qrC76YnduAo",
+  "b": "UcKkr3o0vw8",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "hide and seek: intro and beach shot shared, two shots differ"
+ },
+ {
+  "a": "UdGDpaIY-e8",
+  "b": "z0RIKRbiq2k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "brush teeth: same intro and house shot, one or two shots swapped"
+ },
+ {
+  "a": "UdGDpaIY-e8",
+  "b": "a9KZOS1yukI",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "brush teeth: intro shared, other shots differ"
+ },
+ {
+  "a": "rqOTOKRKVRI",
+  "b": "WY0RUmWP7M0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same car song frames throughout"
+ },
+ {
+  "a": "d0aWU9WayIQ",
+  "b": "h6E6Zh2x5ko",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage with shots shifted, swapped or effects added"
+ },
+ {
+  "a": "yRxPOUvY57g",
+  "b": "NAAq8ji4KKw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage with shots shifted, swapped or effects added"
+ },
+ {
+  "a": "d0aWU9WayIQ",
+  "b": "c_EIN7ahhsA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage with shots shifted, swapped or effects added"
+ },
+ {
+  "a": "0N3GRTOJLnU",
+  "b": "L6hQJh6Ezis",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage with shots shifted, swapped or effects added"
+ },
+ {
+  "a": "yRxPOUvY57g",
+  "b": "2pea6KWuPAE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage with shots shifted, swapped or effects added"
+ },
+ {
+  "a": "8EnRzWkOCGM",
+  "b": "-aI2PDjc_Nk",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Bingo: some shots shared, others swapped, effect overlays added"
+ },
+ {
+  "a": "-oK6KQu6QY4",
+  "b": "a9KZOS1yukI",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "brush teeth: intro shared, other shots differ"
+ },
+ {
+  "a": "8EnRzWkOCGM",
+  "b": "xq1mrkjET_M",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Bingo song edits sharing the intro, mostly different shots"
+ }
+]

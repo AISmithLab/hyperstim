@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NhTDiz7Sod0",
+  "b": "bL2aJWzB4R0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same short, same dancing boy shots; 3/4 shows a different moment of same footage"
+ },
+ {
+  "a": "l7ydDKELE3Q",
+  "b": "7H6B-5QE7kk",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, entirely different animation and characters"
+ },
+ {
+  "a": "w6lLzWfNCLQ",
+  "b": "Pu-pmJjAXyQ",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation, characters and setting"
+ },
+ {
+  "a": "cyWxBqZAsLc",
+  "b": "N2UkGUXaKZQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same short, identical frames; new thumbnail"
+ },
+ {
+  "a": "5MkjsaNOPsw",
+  "b": "GiaKg9G7pGg",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same pond duck shots but shifted in order; possibly re-cut, needs measuring"
+ },
+ {
+  "a": "VQ6oFo6-k0Q",
+  "b": "hKa6bWGvwOY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same bus-song short template and characters, different verse (horn vs mommy)"
+ },
+ {
+  "a": "EK2SoiowW_A",
+  "b": "PfVY5fk56no",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "QZhTneH4HkA",
+  "b": "T_ppNORLg9k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same set and end shot; 1/4 and 1/2 differ, possibly verses cut or reordered"
+ },
+ {
+  "a": "T_ppNORLg9k",
+  "b": "vFEMnnFp30c",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, B is a different outdoor animation"
+ },
+ {
+  "a": "X_5ZjYRzRBU",
+  "b": "qefqmFoghN8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same doctor and monkey-bed shots in different order; possibly reordered cut"
+ }
+]

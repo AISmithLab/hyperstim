@@ -1,0 +1,58 @@
+[
+ {
+  "a": "yHV5nsSTdbI",
+  "b": "ZLA0PILILZs",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same easel drawing poses and layout, different drawing and background; may be template only"
+ },
+ {
+  "a": "sxTCHwDO55o",
+  "b": "M3bqHedXitE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "Z-iKZKAgAV4",
+  "b": "xeFknh9rLkg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "_bXKijncsVw",
+  "b": "0V0lBbQLbpY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "48dWFvcHS6A",
+  "b": "KUainVORr94",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "48dWFvcHS6A",
+  "b": "HxFW8VMjsP0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "8sH23lfw7-k",
+  "b": "0V0lBbQLbpY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "sxTCHwDO55o",
+  "b": "On2kK20tR_Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ }
+]

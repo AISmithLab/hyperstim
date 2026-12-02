@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CceHkhv9fRs",
+  "b": "EPXT7twQMm8",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song; 3D baby boy animation vs 3D farmer animation"
+ },
+ {
+  "a": "x_kT-sFVaKo",
+  "b": "NIsOuFQFTco",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; 3D GoGoBus truck vs 2D school bus animation"
+ },
+ {
+  "a": "diAo16AOnMo",
+  "b": "CceHkhv9fRs",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; 2D Kids Camp girl vs 3D baby boy animation"
+ },
+ {
+  "a": "GmRjtkHhV3g",
+  "b": "YoeNTBGNWe0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "finger family series: lollipop vs balloon characters"
+ },
+ {
+  "a": "ACW-R4LqOMg",
+  "b": "7Im8nzGdk7w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "finger family series: lollipops vs balloons, different shots"
+ },
+ {
+  "a": "diAo16AOnMo",
+  "b": "Vc6OgmwVuLU",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; 2D girl animation vs 3D cow and farmer animation"
+ },
+ {
+  "a": "diAo16AOnMo",
+  "b": "hMMzltX3RcE",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; 2D girl animation vs 3D cow and farmer animation"
+ },
+ {
+  "a": "Rn7-WsfVcLs",
+  "b": "8S5ghQ88w7I",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Johny Johny variant; 2D monkey vs 3D baby doctor animation"
+ },
+ {
+  "a": "9svU4n6gtz4",
+  "b": "Pz7hTSNrRo8",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "balloon where-are-you series: green vs red balloon, shared layout"
+ },
+ {
+  "a": "Vc6OgmwVuLU",
+  "b": "EPXT7twQMm8",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same 3D farm style but different shots: cow/hippo vs farmer with sheep/tractor"
+ }
+]

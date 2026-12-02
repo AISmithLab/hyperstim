@@ -1,0 +1,72 @@
+[
+ {
+  "a": "itI1HhGI7oo",
+  "b": "T1lSydpy-KU",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Short episode vs 12-min compilation; picnic scene may be included, no clear matching frames"
+ },
+ {
+  "a": "AwRVEo-c_ik",
+  "b": "ISAYrsylHmQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "ISAYrsylHmQ",
+  "b": "BhyGAVeYe4k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "itI1HhGI7oo",
+  "b": "NI4pArv4Kqg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Short episode vs 12-min compilation of other episodes; no shared frames seen"
+ },
+ {
+  "a": "AwRVEo-c_ik",
+  "b": "BhyGAVeYe4k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "niJe5zPHZ3g",
+  "b": "CVOKoYEdZkQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same title and length; Tinky Winky tummy shot shared, other frames differ; possibly reordered compilation"
+ },
+ {
+  "a": "KAR0yzTHZVk",
+  "b": "tuFMSuXbPLY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "QuE55n2VMKk",
+  "b": "tuFMSuXbPLY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "1yPgpx_LOwY",
+  "b": "nDFH2hC0a7U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "G3V99ORbeE0",
+  "b": "RsWLAShozC0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ }
+]

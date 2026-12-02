@@ -1,0 +1,72 @@
+[
+ {
+  "a": "GTTLs66Gb-A",
+  "b": "-tqOoJjLmWo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Blippi Wonders episodes, same series template"
+ },
+ {
+  "a": "YFO_TMuLxK0",
+  "b": "YG_I-ryZFl0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "JlRswY_naBM",
+  "b": "rkyD2K9l63Y",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "aHC5-iOmNMQ",
+  "b": "snZkae9hOhg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage; sparkle lines added in one shot, otherwise identical"
+ },
+ {
+  "a": "xAs2tQuSDxs",
+  "b": "xYLHRJRvMd4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage in first frames; 3/4 shows Blippi close-up instead of T-rex toy"
+ },
+ {
+  "a": "1WZPbEayiGo",
+  "b": "PDV1TcMm9Yo",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "lOXbsxz8yos",
+  "b": "GTTLs66Gb-A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Blippi Wonders episodes, same series template"
+ },
+ {
+  "a": "ccr59_AJ4iE",
+  "b": "-BR1z54Vx6c",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same sundae footage; animated Blippi overlay in different poses, later shots differ slightly"
+ },
+ {
+  "a": "jgbqAzsNS_E",
+  "b": "tLFW6e6Y5LE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "tWgwYufQV9k",
+  "b": "tLFW6e6Y5LE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, new title"
+ }
+]

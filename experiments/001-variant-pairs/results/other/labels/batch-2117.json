@@ -1,0 +1,37 @@
+[
+ {
+  "a": "vux4PQjH33g",
+  "b": "6Qa6IffTbk4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same short, identical frames"
+ },
+ {
+  "a": "vux4PQjH33g",
+  "b": "ERrzU7vlnSQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same short, identical frames"
+ },
+ {
+  "a": "zT99vukGoaM",
+  "b": "AwEQ3PC-jwI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "finger-family song, different finger featured; only one shot (boy) shared"
+ },
+ {
+  "a": "Mvd6OA36tFA",
+  "b": "zT99vukGoaM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "finger-family song, different finger featured; only one shot (boy) shared"
+ },
+ {
+  "a": "6Qa6IffTbk4",
+  "b": "aHRFn6wZvf4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same short, identical frames"
+ }
+]

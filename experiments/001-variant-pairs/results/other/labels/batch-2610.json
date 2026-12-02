@@ -1,0 +1,72 @@
+[
+ {
+  "a": "33augMY5VRo",
+  "b": "IzjFaGU7QJI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "LEA--xPACIA",
+  "b": "a4uyianR42o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "cTFr4rC2Zdg",
+  "b": "CoL7P8wQl4w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "LBhjHN3Vxz8",
+  "b": "VfsfiOs89nw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "Qd3wYKjiAP0",
+  "b": "VfsfiOs89nw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "m-dxas0dHeU",
+  "b": "CoL7P8wQl4w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "DoJCckkwc9c",
+  "b": "YjetYUCym8k",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same game, different character"
+ },
+ {
+  "a": "QbqCsbk7Xfo",
+  "b": "yLNiB5BZowI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "-FrsUiXDZfU",
+  "b": "LvkKpk3t7es",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "identical thumbnail, different gameplay"
+ },
+ {
+  "a": "9XE4FuoUVSE",
+  "b": "QEZfC-mwEI8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ }
+]

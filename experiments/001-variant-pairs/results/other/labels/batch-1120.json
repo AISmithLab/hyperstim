@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-32W3px_u2A",
+  "b": "ukGsehpDtDo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "street vehicles theme, different characters and toys"
+ },
+ {
+  "a": "bZRiamnplg4",
+  "b": "ukGsehpDtDo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "toy train/vehicles vs street vehicles, different shots"
+ },
+ {
+  "a": "Xw47KThr2ZQ",
+  "b": "-32W3px_u2A",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same series, different vehicle toys and shots"
+ },
+ {
+  "a": "Xw47KThr2ZQ",
+  "b": "uygpS9-mT68",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same series, different vehicle toys and shots"
+ },
+ {
+  "a": "Xw47KThr2ZQ",
+  "b": "bZRiamnplg4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same series, different toys and shots"
+ },
+ {
+  "a": "rkGYd72x304",
+  "b": "g6unCuCQ_TM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "crocodile number puzzle vs finger counting, different content"
+ },
+ {
+  "a": "rkGYd72x304",
+  "b": "bZRiamnplg4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "number puzzle vs vehicles, different content"
+ },
+ {
+  "a": "rkGYd72x304",
+  "b": "1YepSL83zrY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "crocodile puzzle vs caterpillar toy, different content"
+ },
+ {
+  "a": "NUSRBEpdlLw",
+  "b": "txoXeIByKdo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "fruit learning theme, different scenes and characters"
+ },
+ {
+  "a": "O6aOTW4UnjY",
+  "b": "NIdAf1pz-kM",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same ABC puzzle template, fish puzzle vs lion puzzle, different toy"
+ }
+]

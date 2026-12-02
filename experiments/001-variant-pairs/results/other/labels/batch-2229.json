@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LY1oAC1nUaw",
+  "b": "ZYA2n0UyauQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same farm characters and fence set, different songs and shots"
+ },
+ {
+  "a": "XzDfuKrZM8g",
+  "b": "EyVCrd35BVM",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same vegetable song title, different shots"
+ },
+ {
+  "a": "umFyZK8QjLw",
+  "b": "OsjQHvgt5oE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "B reuses A's yard and orange-background shots, adds grandma bath shot, longer"
+ },
+ {
+  "a": "nzw5VBnbs9c",
+  "b": "3SjJ7T0KpGs",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same bat song, mostly different shots"
+ },
+ {
+  "a": "SyJ5LQm65sY",
+  "b": "Nd5Hdu91A3M",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same baboon song; one yellow-background shot shared, B adds giraffe scene"
+ },
+ {
+  "a": "E3DK7NBibac",
+  "b": "TwE0vKaYvqk",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same toothbrush series, different scenes (boy at sink vs family)"
+ },
+ {
+  "a": "WsBPZqJ0pwI",
+  "b": "j7FeIZU1_6M",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same series, different scenes"
+ },
+ {
+  "a": "70jwt-DveoU",
+  "b": "FmYeUW1uI3w",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same cat series, different scenes"
+ },
+ {
+  "a": "ZsTWJbdl2WY",
+  "b": "E3DK7NBibac",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same Hacky Smacky series, different scenes"
+ },
+ {
+  "a": "m9kXcXaL5rc",
+  "b": "UNGlPU2lvGQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same germ-in-teeth shots; B longer with added sink shot, A has cake shot"
+ }
+]

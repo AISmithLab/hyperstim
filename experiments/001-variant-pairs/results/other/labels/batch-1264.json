@@ -1,0 +1,72 @@
+[
+ {
+  "a": "a4dFBhR4qHo",
+  "b": "oVvaFQGWMH8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "2PpQfCpMC4Q",
+  "b": "8QdJp7W1ZAQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and length, same fencing episode, but 1/4-3/4 show different shots; maybe recut"
+ },
+ {
+  "a": "HAS-CxKnXx4",
+  "b": "NvxTd_xStpI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "o9XgLY9I9G0",
+  "b": "8QdJp7W1ZAQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and length, same fencing episode, but 1/4-3/4 show different shots; maybe recut"
+ },
+ {
+  "a": "4A3deSJC8vI",
+  "b": "KsQPqDO2loM",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same thumbnail and length, same relay episode, but all frames are different shots; recut or different clip"
+ },
+ {
+  "a": "GtAXHlMMWN8",
+  "b": "N1BJTa8y880",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same thumbnail and length, same volleyball episode, but frames show different shots; recut or different clip"
+ },
+ {
+  "a": "NLHsjLIoh1k",
+  "b": "y2x9maVv8wI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage; 1/2 identical, 3/4 slightly offset, 1/4 different shot; possibly trimmed or re-timed"
+ },
+ {
+  "a": "MBHQ2St9I5k",
+  "b": "Ar6wU1g1coI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode footage and length, 3/4 nearly same, 1/2 different shot; likely recut"
+ },
+ {
+  "a": "0ziULDk8a2s",
+  "b": "5ejGqKthPIY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "zD1VuDknM4w",
+  "b": "1C7mepX99z0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ }
+]

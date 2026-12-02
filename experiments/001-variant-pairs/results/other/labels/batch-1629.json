@@ -1,0 +1,72 @@
+[
+ {
+  "a": "KkMYYrOmlxA",
+  "b": "ekdPS_Q_tFw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Mass for kids series; same thumbnail template and boy in pew, different topics"
+ },
+ {
+  "a": "-oDBEQMFZ3o",
+  "b": "M7pMepv6h9E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "juicebox shorts with the same priest storyteller; related topic, different takes"
+ },
+ {
+  "a": "R2-fCasNUDE",
+  "b": "Q1Vld1SdHns",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "juicebox saint stories, same priest storyteller, different saints"
+ },
+ {
+  "a": "qxBE-4fIoPg",
+  "b": "R2-fCasNUDE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "juicebox saint stories; animated St. Francis vs priest storyteller"
+ },
+ {
+  "a": "KkMYYrOmlxA",
+  "b": "K4qIjOZlgPU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Mass for kids series, different topics; B much longer"
+ },
+ {
+  "a": "RXZB9SDku54",
+  "b": "K4qIjOZlgPU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Mass for kids series, different topics; B much longer"
+ },
+ {
+  "a": "R2-fCasNUDE",
+  "b": "GdhPnTQb7Yk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "juicebox saint stories, different saints and presenters"
+ },
+ {
+  "a": "PkXsVkaUmWs",
+  "b": "K4qIjOZlgPU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Mass for kids series, different topics"
+ },
+ {
+  "a": "2b1yi2ZT3o8",
+  "b": "RXZB9SDku54",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "13-minute full Mass video vs 60 s procession episode; short may be cut from it, no frame overlap seen"
+ },
+ {
+  "a": "JrEEezFzrqA",
+  "b": "ACKkltpupJg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "sins explained series, same kids on colored backgrounds, different sins"
+ }
+]

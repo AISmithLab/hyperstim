@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ec1cz_jHQM8",
+  "b": "gWwGeeYKEAo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Go Away song and kids, monsters differ (goblin, skeleton, bat); unclear how many shots shared"
+ },
+ {
+  "a": "fPMjnlTEZwU",
+  "b": "GS_cGsAnQvQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Noodle & Pals songs, Walking Walking vs Alphabet Chant"
+ },
+ {
+  "a": "T1oz_d0-HtE",
+  "b": "tgUDYOlgx1M",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Treetop Family songs, different scenes"
+ },
+ {
+  "a": "P65yE_EXLd8",
+  "b": "3noL0nBOD4M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Rock Scissors Paper #1 vs #2: different animation"
+ },
+ {
+  "a": "lryk31wxqlQ",
+  "b": "T1oz_d0-HtE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Treetop Family songs, different scenes"
+ },
+ {
+  "a": "kz_EQSfFx0g",
+  "b": "GS_cGsAnQvQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Noodle & Pals songs, Seven Steps vs Alphabet Chant"
+ },
+ {
+  "a": "ToeaHKxqKWA",
+  "b": "1dvxuqaXcTI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Five vs Six Little Ghosts: same song idea, different animation"
+ },
+ {
+  "a": "1pCFfkqmU2A",
+  "b": "Fotkt0dPra0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "phonics review series, letters A-I vs J-R"
+ },
+ {
+  "a": "TjmGTbNLj6Q",
+  "b": "TlRHqE6VodQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "10 Little Dinosaurs remake: different dinosaurs and animation"
+ },
+ {
+  "a": "jnfsPan6Qo4",
+  "b": "I_qUVEUZyTU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Treetop Family songs, different scenes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "s6VodLGcmVc",
+  "b": "GfyzPQo2SXM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "quiz series parts on same pink template, different questions"
+ },
+ {
+  "a": "s6VodLGcmVc",
+  "b": "EksGI9_PijE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "quiz series parts on same pink template, different questions"
+ },
+ {
+  "a": "EksGI9_PijE",
+  "b": "GfyzPQo2SXM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "quiz series parts on same pink template, different questions"
+ },
+ {
+  "a": "B2C4NK4eQVk",
+  "b": "JusShKQ4EJw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song lyric video vs karaoke version; new title card, 1/2 frame same, 3/4 different scene and text"
+ },
+ {
+  "a": "s6VodLGcmVc",
+  "b": "Q7jakQf2Qrk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "quiz series parts on same pink template, different questions"
+ },
+ {
+  "a": "EksGI9_PijE",
+  "b": "Q7jakQf2Qrk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "quiz series parts on same pink template, different questions"
+ },
+ {
+  "a": "Q7jakQf2Qrk",
+  "b": "GfyzPQo2SXM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "quiz series parts on same pink template, different questions"
+ },
+ {
+  "a": "IJqyEyJ4SeA",
+  "b": "GfyzPQo2SXM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "quiz series parts on same pink template, different questions"
+ },
+ {
+  "a": "2Ql8xkXq8rM",
+  "b": "Bb3jKpAhhkg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs (Pesawat vs Jeruk), same lyric-video style"
+ },
+ {
+  "a": "IJqyEyJ4SeA",
+  "b": "EksGI9_PijE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "quiz series parts on same pink template, different questions"
+ }
+]

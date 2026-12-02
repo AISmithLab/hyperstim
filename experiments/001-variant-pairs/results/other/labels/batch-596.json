@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zpEdu2kZxz4",
+  "b": "EPjutPXvR0s",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilation vs single Twinkle song; may share the song segment"
+ },
+ {
+  "a": "F9kk1QJQIak",
+  "b": "lhKKSCe3bDI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Black sheep vs white sheep short; similar poses but backgrounds and shots look different"
+ },
+ {
+  "a": "Pbw7JoHvSPQ",
+  "b": "YysYUKQOI_8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Animal sound shorts: same barn background, cow vs sheep"
+ },
+ {
+  "a": "VFj9f_V8nqY",
+  "b": "NDQN-sb01qU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same frames in different order of sampling; new thumbnail and title"
+ },
+ {
+  "a": "E023n8q6PS0",
+  "b": "HPoSzXVNkyc",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Sick song vs baby shark, different content"
+ },
+ {
+  "a": "E023n8q6PS0",
+  "b": "o15JBZA1cMQ",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different songs and characters"
+ },
+ {
+  "a": "3oh7FqOJD0o",
+  "b": "l4diV6IK1Y0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Cow song compilation vs single Moo Moo Cow video, likely shared segment"
+ },
+ {
+  "a": "PfVY5fk56no",
+  "b": "dnLxq4wATlo",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Different songs, same channel characters"
+ },
+ {
+  "a": "uTGw3cZsx14",
+  "b": "9EA0Dzfg6B8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song, characters and sets; frames at different moments, unclear how much is shared"
+ },
+ {
+  "a": "XBOJaRmzwDM",
+  "b": "o15JBZA1cMQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Miss Polly / sick doll song, different shots"
+ }
+]

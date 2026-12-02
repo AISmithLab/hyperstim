@@ -1,0 +1,37 @@
+[
+ {
+  "a": "Ld5XwCbY1i4",
+  "b": "rBZHwjq-7ME",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical lyric frames; backing track version, thumbnail badge only"
+ },
+ {
+  "a": "ZMKeKsnvGZs",
+  "b": "xhnpkxIPrto",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different advent episodes, same set and puppet"
+ },
+ {
+  "a": "Ytxi7x7Q2Xs",
+  "b": "ksPe8JDTCT4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical lyric frames; backing track version, thumbnail badge only"
+ },
+ {
+  "a": "5zfgFAOhWXw",
+  "b": "h9r9AU2y5n8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static lullaby card, different song"
+ },
+ {
+  "a": "yjJZs0hXVpo",
+  "b": "b6m_9dKxisI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static lullaby card, different song"
+ }
+]

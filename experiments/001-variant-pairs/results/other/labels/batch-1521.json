@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DHXSij4TZDY",
+  "b": "qX3yx-o7sA8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same H-song clip in circle over near-identical letter card (border removed); frames at different moments, 4 s shorter"
+ },
+ {
+  "a": "Dgwwatjrzdc",
+  "b": "HoQwC85BuwM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series, letter D vs letter E episodes"
+ },
+ {
+  "a": "HgXXJOWEo9c",
+  "b": "TE1YE3PbLqI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Noodle & Pals clip in circle, new still art behind (white logo vs red/cyan characters)"
+ },
+ {
+  "a": "051paAcU3Mo",
+  "b": "qX3yx-o7sA8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter-song series, L vs H"
+ },
+ {
+  "a": "051paAcU3Mo",
+  "b": "6dxc8_Fh6LI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter-song series, L vs N"
+ },
+ {
+  "a": "9hQKGx1IemQ",
+  "b": "_cepHP5tfz0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same peekaboo cat animation in circle over new still art (orange room vs fish/aquarium)"
+ },
+ {
+  "a": "8t36gH2iIU4",
+  "b": "3w70H8Xhit8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same ducks clip in circle likely, new still art (pond vs big 3D-style ducks)"
+ },
+ {
+  "a": "N9hL52zJ8HU",
+  "b": "dZN3YUYAUnk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Miss Muffet clip in circle, still art same but blue panel changed to red, extra small circle removed"
+ },
+ {
+  "a": "0HjEfKOxDbc",
+  "b": "Ho85KxEcUag",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bug-song clip in circle likely, new still art characters (yellow/brown vs blue/orange)"
+ },
+ {
+  "a": "0DWx2FhjSxE",
+  "b": "ZSSk_HeGsRM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "draw-and-color series, different songs (Peek A Boo vs Boo Boo)"
+ }
+]

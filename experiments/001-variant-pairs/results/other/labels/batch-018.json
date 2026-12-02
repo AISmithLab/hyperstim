@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5UIvxLD-4wY",
+  "b": "Yy-ecQwpCPo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "shorts series with the same storytelling father framing; Yusuf vs Musa, different content"
+ },
+ {
+  "a": "zxYjA2ZmR8Q",
+  "b": "UEa09pRumR4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same Prophet Muhammad stories series template, different story and scenes"
+ },
+ {
+  "a": "m_AIhNSLN5U",
+  "b": "zxYjA2ZmR8Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and style, Camel Seller vs Treatment of the Poor, different scenes"
+ },
+ {
+  "a": "CzPx4kywIbE",
+  "b": "8SEXZ43B0JI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Part 1 vs Part 2 of Ammar Ibn Yasir story; same style, different scenes"
+ },
+ {
+  "a": "HUeh1Gm9zwc",
+  "b": "0ldpZZYrdqE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same family-stories series with father-son framing; Khadija vs Fatima, different scenes"
+ },
+ {
+  "a": "ghz8JR3M4QE",
+  "b": "HUeh1Gm9zwc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same family-stories series with father-son framing; Ali vs Khadija, different scenes"
+ },
+ {
+  "a": "XJzuEIn2CVQ",
+  "b": "MHUJNn_MBLM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same family-stories series template; Fatima vs Imam Hassan, different scenes"
+ },
+ {
+  "a": "QgUfwSPsmoc",
+  "b": "U2MKoxtvCII",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same prophet stories series template; Hud vs Sulaiman, different scenes"
+ },
+ {
+  "a": "oI5p9JTUye4",
+  "b": "rGbzcz7tnz0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same prophet stories series template; Shammil vs Yahya, different scenes"
+ },
+ {
+  "a": "rGbzcz7tnz0",
+  "b": "J-fOJKnU3o8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same prophet stories series template; Yahya vs Isa, different scenes"
+ }
+]

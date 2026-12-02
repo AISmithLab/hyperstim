@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fTRb0S_sQ50",
+  "b": "pepzUOTzslI",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Same Baa Baa song and Super Sheep character, but different scenes and animation in all frames"
+ },
+ {
+  "a": "ok68VJkFKdE",
+  "b": "Qty6ujqQ36M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Finger Family series template; numbers vs letters, different content"
+ },
+ {
+  "a": "HtP06LN4VcA",
+  "b": "NdIPsK1LdBM",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "B is a long Wheels on the Bus compilation; may contain A's number bus clip, not seen in frames"
+ },
+ {
+  "a": "OLs6UKL2rxY",
+  "b": "5ch1QCK_oOc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC song series with same outro; train vs ice cream themes, different animation"
+ },
+ {
+  "a": "LGuRBeQHUlk",
+  "b": "JGvQLSUWOVE",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "B is a 15-minute compilation; may include A's Old MacDonald clip, frames show other songs"
+ },
+ {
+  "a": "yHWLZAi1yEQ",
+  "b": "ok68VJkFKdE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Finger Family series; duck vs numbers, different content"
+ },
+ {
+  "a": "XaSDmI1ejx0",
+  "b": "JUYZKOqVdwg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Both ABC alphabet songs, different animation and characters"
+ },
+ {
+  "a": "thMa3_r6mpM",
+  "b": "tg1qs3g7Png",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "B is a 28-minute compilation possibly including A's Humpty Dumpty; frames show other songs"
+ },
+ {
+  "a": "engdpcPQqEM",
+  "b": "R8PToxQHV6k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wheels on the Bus series, jungle safari vs colors, different animation"
+ },
+ {
+  "a": "LcSe2leka1Q",
+  "b": "Hf4CJbqhQ1A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Wheels on the Bus series; B is a long compilation mostly 3D, no shared frames"
+ }
+]

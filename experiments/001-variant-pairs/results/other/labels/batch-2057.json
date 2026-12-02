@@ -1,0 +1,72 @@
+[
+ {
+  "a": "EJc4Dr7TrPE",
+  "b": "9E_f4_1z4ZE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different karaoke songs (kittens vs piggy) on the same channel karaoke template"
+ },
+ {
+  "a": "8SxseV37DmA",
+  "b": "MbyZrMyTpAA",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs: car song vs spider song, different characters"
+ },
+ {
+  "a": "MbyZrMyTpAA",
+  "b": "yIQOq15swtQ",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "spider song vs car song, different animation"
+ },
+ {
+  "a": "jRIYFuoaXXQ",
+  "b": "2feFbzWQ3GM",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "ducks in car song vs spider song, different animation"
+ },
+ {
+  "a": "nz0AqsvossA",
+  "b": "GFOLpf2h6ME",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "kittens song vs ducks song, different animation"
+ },
+ {
+  "a": "-dE3dDzMtrI",
+  "b": "2feFbzWQ3GM",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "ducks song vs spider song, different animation"
+ },
+ {
+  "a": "wT9sLUEW5KE",
+  "b": "4o3-tFunado",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "3D chicks song vs 2D ducks song"
+ },
+ {
+  "a": "jRIYFuoaXXQ",
+  "b": "8SxseV37DmA",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "ducks song vs car song, different animation"
+ },
+ {
+  "a": "zJ0N3QN_l6o",
+  "b": "Ubx0CgBCRzM",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "baby shark finger family with live presenter vs 3D duck family song"
+ },
+ {
+  "a": "kD78Za3MqYM",
+  "b": "vUcVe_1QBo4",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "live presenter dinosaur song vs 2D monkeys on the bed song"
+ }
+]

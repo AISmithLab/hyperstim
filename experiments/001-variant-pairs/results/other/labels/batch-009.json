@@ -1,0 +1,10 @@
+[
+ {"a": "RNGHknFWDJM", "b": "kNmQCcjd0ys", "label": "same-template", "confidence": 0.8, "note": "Making Stuff series episodes with shared robot host and logo; different factory footage (bread vs chocolate truffles)"},
+ {"a": "1P1PonQ7SMQ", "b": "sPSAW2ALfQQ", "label": "same-template", "confidence": 0.8, "note": "Making Stuff series episodes with shared robot host and logo; different factory footage (harmonicas vs rain boots)"},
+ {"a": "C_nPIx8HYMI", "b": "1P1PonQ7SMQ", "label": "same-template", "confidence": 0.8, "note": "Making Stuff series episodes with shared robot host and logo; different factory footage (gelato vs harmonicas)"},
+ {"a": "1P1PonQ7SMQ", "b": "A_1nNfo9rp0", "label": "same-template", "confidence": 0.8, "note": "Making Stuff series episodes with shared robot host and logo; different factory footage (harmonicas vs art pencils)"},
+ {"a": "9X8Ytetmxjw", "b": "1P1PonQ7SMQ", "label": "same-template", "confidence": 0.8, "note": "Making Stuff series episodes with shared robot host and logo; different factory footage (stickers vs harmonicas)"},
+ {"a": "75ZS8YRbc4Q", "b": "1P1PonQ7SMQ", "label": "same-template", "confidence": 0.8, "note": "Making Stuff series episodes with shared robot host and logo; different factory footage (coins vs harmonicas)"},
+ {"a": "3eQ5XZZTTRA", "b": "1P1PonQ7SMQ", "label": "same-template", "confidence": 0.8, "note": "Making Stuff series episodes with shared robot host and logo; different factory footage (art puzzles vs harmonicas)"},
+ {"a": "3eQ5XZZTTRA", "b": "kNmQCcjd0ys", "label": "same-template", "confidence": 0.8, "note": "Making Stuff series episodes with shared robot host and logo; different factory footage (art puzzles vs chocolate truffles)"}
+]

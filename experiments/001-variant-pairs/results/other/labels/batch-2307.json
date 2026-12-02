@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZVxmwyxdMyM",
+  "b": "pGDaBmcwvjw",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different crafts"
+ },
+ {
+  "a": "w2WRqzRZWmE",
+  "b": "ZYefnk2jSWo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "OMAtTSabAXg",
+  "b": "wjv_e5LTsJM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "o85ThRDaHUg",
+  "b": "muUTpOxMwkQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "pxM2J72BeZc",
+  "b": "PxMMLGBUdNA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "esUPZ3EnmyM",
+  "b": "tlsGSy6qLIY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same scissors-on-head shot and presenter; later shots differ, borderline"
+ },
+ {
+  "a": "lvU64TK_k_o",
+  "b": "ub7BqP7zKsw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "_HLFEh8H1EM",
+  "b": "dd_ZkINz-jA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same hat-on-girl shots at start and end, middle patched"
+ },
+ {
+  "a": "x5h_yEfwgDc",
+  "b": "KF8x0d-73F4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same bunny box shots, B shorter with different ending"
+ },
+ {
+  "a": "LsJMA6Wu-3Y",
+  "b": "-o6TBUDGe-8",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different crafts"
+ }
+]

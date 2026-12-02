@@ -1,0 +1,16 @@
+[
+ {
+  "a": "xWpCv8AvdvA",
+  "b": "_-I22DdxgnU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger family series: baby vs cousin, different color and character"
+ },
+ {
+  "a": "BcybCuNgQlM",
+  "b": "MgyLqrLdqZE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Phonics series, letter F vs letter L"
+ }
+]

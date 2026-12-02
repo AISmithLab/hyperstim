@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HvgdavcjTwE",
+  "b": "WU1nvG25Vio",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; new title"
+ },
+ {
+  "a": "vwYyu4GNSpw",
+  "b": "yUX2ZEDSS9A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; new title"
+ },
+ {
+  "a": "IeJ0nFyiceQ",
+  "b": "6QPzX9vMTvU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same song and characters, same shots (girl with carrot, strawberry) but in different order; B adds boy shot"
+ },
+ {
+  "a": "yUX2ZEDSS9A",
+  "b": "ZYA2n0UyauQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same farm series template and transitions; A animals with girl, B shearing animals with boy"
+ },
+ {
+  "a": "liUewFAXaLc",
+  "b": "6P3cewaqBnI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames and length; different thumbnail only"
+ },
+ {
+  "a": "rQ6Db7fVEpg",
+  "b": "yDlMpFuFMxM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames and length; different thumbnail only"
+ },
+ {
+  "a": "_TNUWr8KOZo",
+  "b": "ioPCCpJnJzs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same apology song title, different animation: garden with girl vs dog indoors"
+ },
+ {
+  "a": "4gK1bKunM_0",
+  "b": "5eZ6EmMUYL0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length"
+ },
+ {
+  "a": "B5Gjcp2VCZQ",
+  "b": "XNsPBZfk3u8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shearing animation and length; one shot differs (flamingo thought bubble at 1/4)"
+ },
+ {
+  "a": "ye8dE0ql2hA",
+  "b": "Nd5Hdu91A3M",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same baboon animation; giraffe shot redrawn with savanna background instead of water"
+ }
+]

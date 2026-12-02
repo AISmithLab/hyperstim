@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jDvHinRqU9o",
+  "b": "9j4Y5EYlJwg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Yoga Pose Universe series; different pose (fish vs spider), different footage"
+ },
+ {
+  "a": "KklxDrvluIY",
+  "b": "O5xvy1LBFWA",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same sung Let It Go footage; A 24s longer with added ice-palace scenes"
+ },
+ {
+  "a": "amfIVSmNHl8",
+  "b": "GZs3eP8HYV4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same squirrel nurse footage and set; frames shifted, likely trimmed or reordered"
+ },
+ {
+  "a": "pQU9ItxbqgM",
+  "b": "2mfrq_5kqWI",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same Sorting Hat footage, frames match; B 2s longer"
+ },
+ {
+  "a": "duII2nW-y80",
+  "b": "5ywq_dsrMMA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same squirrel sun salutation footage; B 6s longer, frames reordered, extra down-dog shot"
+ },
+ {
+  "a": "6YBlYQ6z0_A",
+  "b": "NAvAZRSh6dw",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same witch pose footage; B 18s longer with added garden pose scene, A ends with end card"
+ },
+ {
+  "a": "t2p4chAYG8A",
+  "b": "cgwc32XHPMo",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "Christmas yoga close-ups in same set; A has burned-in captions, B none; expressions differ, unsure same take"
+ },
+ {
+  "a": "WIL3-alehvg",
+  "b": "N1MFTaQz6uE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same title and length; all frames match"
+ },
+ {
+  "a": "Fe2CmpibLSE",
+  "b": "4hea0bT-nvE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same tree pose footage; A has captions, B 12s longer and frames shifted"
+ },
+ {
+  "a": "ti0651Z1ZIM",
+  "b": "7tKv1dF77dI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Wild Things footage and length; A adds an orange crown overlay in some shots"
+ }
+]

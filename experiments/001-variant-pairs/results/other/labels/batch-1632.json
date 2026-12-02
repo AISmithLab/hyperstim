@@ -1,0 +1,12 @@
+[
+{"a":"zLq4B6siJPE","b":"ysGmiDYZN5o","label":"same-template","confidence":0.55,"note":"Are You Sleeping song vs finger family compilation; same characters, no shared shots seen"},
+{"a":"M2nsGtnD7c0","b":"ysGmiDYZN5o","label":"shared-segments","confidence":0.75,"note":"B (623 s) compilation; its 1/2 and 3/4 frames match A's ball-pit and overalls shots exactly"},
+{"a":"xMiALOrGtj0","b":"ysGmiDYZN5o","label":"same-template","confidence":0.5,"note":"two ~10-min 'Baby Finger' compilations with same title; no shared frames seen, different songs"},
+{"a":"ysGmiDYZN5o","b":"XFgFOz3-fUk","label":"same-template","confidence":0.5,"note":"compilation vs Mommy Finger balloon song; no shared shots seen"},
+{"a":"zLq4B6siJPE","b":"xMiALOrGtj0","label":"shared-segments","confidence":0.65,"note":"B compilation; its 1/2 frame matches A's 3/4 dinner-table shot; rest differs"},
+{"a":"M2nsGtnD7c0","b":"xMiALOrGtj0","label":"same-template","confidence":0.5,"note":"Here You Are song vs finger family compilation; no shared shots seen"},
+{"a":"ysGmiDYZN5o","b":"q3DUVqevof0","label":"shared-segments","confidence":0.6,"note":"two ~10-min compilations; same beach balloon shot at 1/4, then different songs"},
+{"a":"XFgFOz3-fUk","b":"q3DUVqevof0","label":"same-template","confidence":0.5,"note":"Mommy Finger balloon song vs compilation; no shared shots seen"},
+{"a":"vV1Ikdz-CG4","b":"fWRCrmS2izo","label":"same-template","confidence":0.5,"note":"surprise eggs compilations; different shots in all frames"},
+{"a":"q3DUVqevof0","b":"aYkd3ENKQlE","label":"shared-segments","confidence":0.65,"note":"both compilations; same beach balloon shot at 1/4, B then other songs (water balloons, bus)"}
+]

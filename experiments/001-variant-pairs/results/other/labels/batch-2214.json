@@ -1,0 +1,72 @@
+[
+ {
+  "a": "O7DMsMSryCk",
+  "b": "xFPEWTmzJn8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames throughout, only title changed"
+ },
+ {
+  "a": "mzz3tA1otxc",
+  "b": "_sUUVHKIymw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, new thumbnail and date"
+ },
+ {
+  "a": "gGdw0Tx-o0A",
+  "b": "wzxexy1o1qQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "mostly same shots; 1/4 frame differs (boy vs mom shot), story vs song version"
+ },
+ {
+  "a": "rTNJDXpp6t4",
+  "b": "V-S5i06YGfs",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, small timing offset; story vs song title"
+ },
+ {
+  "a": "GSnRN7Wg60U",
+  "b": "YC0ZUVk03Ug",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "GHMndZ9vUSs",
+  "b": "BMKEyXHQSvI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "LWAlQCCSe5g",
+  "b": "_dnrIy6mbSw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "UXZSevOu2RQ",
+  "b": "6wfiwx42r9Y",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots; berries bowl black vs pink in one shot, tiny detail change"
+ },
+ {
+  "a": "9_-DgEcANBU",
+  "b": "wREdjR5AEm8",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same animation, B zoomed/cropped in tighter"
+ },
+ {
+  "a": "teky0HXYlM8",
+  "b": "YiYYwIXv9Mg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, title changed"
+ }
+]

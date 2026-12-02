@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uHYkyceT7Y0",
+  "b": "DoXAWQfSsek",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, hashtags differ in title"
+ },
+ {
+  "a": "7ERKmhBNq8o",
+  "b": "RArvz-NyPkM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, title casing differs"
+ },
+ {
+  "a": "6AvFusuhdHw",
+  "b": "mGpFPi-txeM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same chalk/egg footage, slightly different cut and text, 3s shorter"
+ },
+ {
+  "a": "qO8d6wkx9rg",
+  "b": "-jGD-tQRxMg",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same freeze dance footage, background recolored purple vs dark night, length differs"
+ },
+ {
+  "a": "_uw1Rb3VqeM",
+  "b": "_2sYaSW-aAs",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same program, different cut; B shorter"
+ },
+ {
+  "a": "zC44AJlJPho",
+  "b": "lyHccWe7xoo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different video, same channel style"
+ },
+ {
+  "a": "KbDlv4U0qqY",
+  "b": "_bZGO8JIaas",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Turkey dance; B longer thanksgiving video, other kids footage"
+ },
+ {
+  "a": "KbDlv4U0qqY",
+  "b": "qbUtKApXGsI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different videos, same channel style"
+ },
+ {
+  "a": "AK9tT6NABms",
+  "b": "z-J_nK62afA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different video, same channel style"
+ },
+ {
+  "a": "jQDQdf8aQCA",
+  "b": "Uh7kF2aqJWM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different video, same channel style"
+ }
+]

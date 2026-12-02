@@ -1,0 +1,72 @@
+[
+ {
+  "a": "itQxlzkHrcE",
+  "b": "8F9RGIJcS8U",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage at 1/4 and 1/2, 3/4 shows different animal clip (manta vs narwhal); segments swapped, same length"
+ },
+ {
+  "a": "GGcxCEBTMA8",
+  "b": "8F9RGIJcS8U",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage at 1/4 and 1/2, 3/4 differs (manatee vs narwhal); segments swapped, same length"
+ },
+ {
+  "a": "JXMDU-4YLL8",
+  "b": "8QbzBsqjIfs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bug photos and style, same length, but different bugs at each point; reordered or swapped shots"
+ },
+ {
+  "a": "Nb7RP5xSqrY",
+  "b": "8oyPJRYrwvg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical, only thumbnail differs"
+ },
+ {
+  "a": "9DEJFayTbdA",
+  "b": "B-knleftwj4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical, only thumbnail differs"
+ },
+ {
+  "a": "qtPTblO3Chk",
+  "b": "B-knleftwj4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same truck slides and style, same length, but different trucks at each point; reordered"
+ },
+ {
+  "a": "pwhIAZdl2uY",
+  "b": "B-knleftwj4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical, only thumbnail differs"
+ },
+ {
+  "a": "oUCn6JDQ6Qg",
+  "b": "B-knleftwj4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same truck slides and style, same length, but different trucks at each point; reordered"
+ },
+ {
+  "a": "B-knleftwj4",
+  "b": "oG1IvOr8BXk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same truck slides and style, same length, but different trucks at each point; reordered"
+ },
+ {
+  "a": "i_ssXi1ci6g",
+  "b": "B-knleftwj4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same truck slides and style, same length, but different trucks at each point; reordered"
+ }
+]

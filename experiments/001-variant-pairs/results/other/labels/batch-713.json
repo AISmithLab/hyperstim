@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TC8QR6lgxeU",
+  "b": "TOhpbpE8Xqs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "XMHQo-54ris",
+  "b": "8uPEE0lyvY0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail differs"
+ },
+ {
+  "a": "iqlg7s9HD00",
+  "b": "uR--9UxWAxE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "iqlg7s9HD00",
+  "b": "nCT7vU-PZao",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "nCT7vU-PZao",
+  "b": "uR--9UxWAxE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "htWr9py9s7E",
+  "b": "-WUnM8j8QAM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 identical; at 1/4 A shows logo bumper, B a garden shot"
+ },
+ {
+  "a": "cqqaF3hml3Q",
+  "b": "hhJ98l8Bkz8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bike animation, frames at 1/2 and 3/4 show different shots, possibly reordered"
+ },
+ {
+  "a": "AXqNG8IeOUU",
+  "b": "qs57MlVBj-U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same vegetables song; one shot differs (violinist vs dancing vegetables with black bars)"
+ },
+ {
+  "a": "bLeKRr8TaTo",
+  "b": "5vC9qaqsO0g",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 identical; 3/4 scene redrawn as picnic, new sharing ending"
+ },
+ {
+  "a": "_R3wXfISBiU",
+  "b": "nz1F25nSj0c",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail differs"
+ }
+]

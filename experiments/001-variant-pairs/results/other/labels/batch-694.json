@@ -1,0 +1,72 @@
+[
+ {
+  "a": "iI-q3QQ-Ghs",
+  "b": "7tmJc9Th8TI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same panda short; frames match, one frame at a slightly different moment"
+ },
+ {
+  "a": "AxUGV5swdxQ",
+  "b": "RysFzMhYPo0",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "Same footage; A has word captions (ant, apple), B has none"
+ },
+ {
+  "a": "Wo333wyo5Ec",
+  "b": "x4tXPgCRQLQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Humpty Dumpty characters and style, but 1/2 and 3/4 frames show different scenes"
+ },
+ {
+  "a": "8LjmCv6BPFY",
+  "b": "qtsYu8BqabY",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "All frames identical; only title differs"
+ },
+ {
+  "a": "AxUGV5swdxQ",
+  "b": "bdDnyxPM-co",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "Same footage; A has word captions (ant, apple), B has none"
+ },
+ {
+  "a": "KOwQbQIQd9k",
+  "b": "aD2CA2dSJQE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Frames identical; only thumbnail differs (uppercase vs lowercase title)"
+ },
+ {
+  "a": "aD2CA2dSJQE",
+  "b": "zJcRxkf1zxA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "All frames identical; only thumbnail differs"
+ },
+ {
+  "a": "jNbWnwx6_f4",
+  "b": "hwBfoBIfNbU",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same finger family song, different characters and animation (family vs penguins)"
+ },
+ {
+  "a": "wX8S0QNJQ5s",
+  "b": "I_O8yeQ1tAc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same cake finger family footage at 1/2 and 3/4; 1/4 shows a different scene (title card vs cake table)"
+ },
+ {
+  "a": "hwBfoBIfNbU",
+  "b": "rLc4CgfFbLs",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Finger family song, penguin vs dog version; different animation"
+ }
+]

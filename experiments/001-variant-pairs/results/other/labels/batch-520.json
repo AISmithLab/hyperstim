@@ -1,0 +1,37 @@
+[
+ {
+  "a": "DvctJenVtH8",
+  "b": "_UgVZAbSEL0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Miles From Tomorrowland episode clips; same series template"
+ },
+ {
+  "a": "FyCtUFHRLpo",
+  "b": "GwB4bnOh-9Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Roadster Racers episode clips; same series template"
+ },
+ {
+  "a": "FyCtUFHRLpo",
+  "b": "EtF0n799m-A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Roadster Racers episode clips; same series template"
+ },
+ {
+  "a": "f4ZPBtOXV1U",
+  "b": "ZhFkBcqL-uU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different T.O.T.S. songs; same characters, different content"
+ },
+ {
+  "a": "tEeHHj1-hXo",
+  "b": "XRwphKKtMCA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Roadster Racers episode clips (Honey Bee Scouts vs jungle)"
+ }
+]

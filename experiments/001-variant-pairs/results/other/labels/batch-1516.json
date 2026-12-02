@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Vp83TGe-g_E",
+  "b": "f2_-oC2sk2I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (Happy Face vs My Happy Song) in the same draw-and-color Noodle & Pals frame"
+ },
+ {
+  "a": "ma9l52VIo4g",
+  "b": "GyLDp39KMxc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Follow Me song; source video seems shown inside a circle over different still frame art; unclear if same footage"
+ },
+ {
+  "a": "yZojYnwdAnU",
+  "b": "ZZbm1cNO5tA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger Family land animals vs sea animals, same template, different content"
+ },
+ {
+  "a": "BjrgyLTQAPc",
+  "b": "lqlqnzChhXk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery rhymes in the same reaction-frame template"
+ },
+ {
+  "a": "TmQkaZtvxZY",
+  "b": "TcbltG5GQQY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song; source animation shown in a circle over different frame art (night zoo vs owl); unclear if same footage"
+ },
+ {
+  "a": "Sfr6nAN8sV0",
+  "b": "nEsBn6L502Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different letters (R vs T) of the ABC series template"
+ },
+ {
+  "a": "6dxc8_Fh6LI",
+  "b": "nEsBn6L502Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different letters (N vs T) of the ABC series template"
+ },
+ {
+  "a": "A6VL-MMmbWg",
+  "b": "C81PjGBMrCE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different letters (E vs I) of the ABC series template"
+ },
+ {
+  "a": "VJAQk3_-KQA",
+  "b": "Z-aNE8fZwCQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different CoComelon dance songs in the same frame template"
+ },
+ {
+  "a": "8u5Q9K_TMIk",
+  "b": "6dxc8_Fh6LI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different letters (D vs N) of the ABC series template"
+ }
+]

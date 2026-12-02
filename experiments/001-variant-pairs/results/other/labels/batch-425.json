@@ -1,0 +1,16 @@
+[
+ {
+  "a": "Zoc06FOwYZY",
+  "b": "K1RrauLpi34",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same ABC G template; A shows goat shot and different face pasted on vine kid, B giraffe; shots swapped"
+ },
+ {
+  "a": "2ufDVoASyHs",
+  "b": "K1RrauLpi34",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, thumbnail and title"
+ }
+]

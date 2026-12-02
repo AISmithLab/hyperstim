@@ -1,0 +1,72 @@
+[
+ {
+  "a": "crMLwWft_Uo",
+  "b": "94uGBb19nXk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different D Billions songs with the same 3D characters; different scenes"
+ },
+ {
+  "a": "pcQrFx7Lzaw",
+  "b": "tN4O2fvl84I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same channel characters, different songs and scenes (wooden dolls vs night monsters)"
+ },
+ {
+  "a": "cxZgeWvLp3Y",
+  "b": "z2CB-smCvYY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song; 1/4 shot identical, other frames different shots (Baby DB version), share unclear"
+ },
+ {
+  "a": "hb-S94xlXGM",
+  "b": "z2CB-smCvYY",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same live-action footage at 1/4 and 3/4, 1/2 shot swapped for a night-city shot; Baby DB added"
+ },
+ {
+  "a": "hb-S94xlXGM",
+  "b": "pkMVt5T_4Bc",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "same shots and poses with beaver, new backgrounds (night village, sky with fence instead of palm beach)"
+ },
+ {
+  "a": "pcQrFx7Lzaw",
+  "b": "jruo3dw787c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs with the same characters; wooden dolls vs fashion/cowboy outfits"
+ },
+ {
+  "a": "uUH3E0419oo",
+  "b": "d_fB34OQTA0",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same animal song and set style, but different performances and poses; Mini DB version"
+ },
+ {
+  "a": "d6Ps9LaDHZk",
+  "b": "kZI7GOlz-UA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs (monster vs washing) with the same new-heroes characters"
+ },
+ {
+  "a": "tArIo9f1SNA",
+  "b": "41nyuGQNxc8",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same potty song, puppet version with different footage"
+ },
+ {
+  "a": "9p9QFRoX4sM",
+  "b": "FKQfI5k_N8M",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "similar food song titles but different 3D animation and characters in every frame"
+ }
+]

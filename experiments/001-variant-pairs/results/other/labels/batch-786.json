@@ -1,0 +1,72 @@
+[
+ {
+  "a": "P6A2Okoz-Xw",
+  "b": "Pmv-00hELJU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "both short cuts of the Sky Song; share the dinos-on-cloud shot, otherwise different parts"
+ },
+ {
+  "a": "N6kHjCl6jNw",
+  "b": "rCL2XsaShVs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song remade; different characters and scenes, same thumbnail"
+ },
+ {
+  "a": "r1KEQSW_q08",
+  "b": "nQF9upxv8XI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans episodes, different songs (sky vs space)"
+ },
+ {
+  "a": "uOlHQHFTZ6Q",
+  "b": "p4wCSLLI2ys",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Christmas version: same car ending with snow and Santa hats, umbrella with elf hat; other frames differ, check"
+ },
+ {
+  "a": "m7vaRbRSWts",
+  "b": "G51aQ49P9Eg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans episodes, angry vs jealous songs, different scenes"
+ },
+ {
+  "a": "U2I2SZOfaLI",
+  "b": "GCku7IUxPuQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Johny Johny variants; different story and scenes (grandparents version)"
+ },
+ {
+  "a": "DJhSNM_SFCo",
+  "b": "BiSJ3VOme78",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "two Seat belt song shorts showing different shots"
+ },
+ {
+  "a": "zvQOKufvs-8",
+  "b": "U2I2SZOfaLI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Johny Johny variants, ice cream vs confetti story; different scenes"
+ },
+ {
+  "a": "LzwL4uVg6GU",
+  "b": "_uLGoC4jbrg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, different games"
+ },
+ {
+  "a": "H7gPKguOvro",
+  "b": "2yqJayTkigo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans episodes, potty vs gardening songs"
+ }
+]

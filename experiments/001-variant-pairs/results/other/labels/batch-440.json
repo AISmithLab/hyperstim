@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4xs-HERTgbs",
+  "b": "-Dvu0YUbYpE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same 'where is' series characters, different content"
+ },
+ {
+  "a": "TpHntxNc4hM",
+  "b": "new5xVbxrXw",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a compilation starting with or including A"
+ },
+ {
+  "a": "FWNU7qA9naw",
+  "b": "4xs-HERTgbs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series format, different episodes"
+ },
+ {
+  "a": "otZvb94LFiE",
+  "b": "ERAQXZzwpjA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "ice cream thief theme in both, different animation"
+ },
+ {
+  "a": "7sN182cMMKA",
+  "b": "Xh6vh0xU_PE",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is an 8-minute compilation including A"
+ },
+ {
+  "a": "pJ3mmZ636Pk",
+  "b": "LJIlOS46e-8",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is an 8-minute compilation including A"
+ },
+ {
+  "a": "THK4KiAtRF0",
+  "b": "q4YgxUa0ZJ4",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is an 8-minute compilation including A"
+ },
+ {
+  "a": "tMQNrrImtsM",
+  "b": "V0Z872o-7vQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "police uniform theme, different animation"
+ },
+ {
+  "a": "Vr0ObIN4aLA",
+  "b": "eriqdjgEBcI",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a 10-minute compilation including A"
+ },
+ {
+  "a": "89ApPke9Vpg",
+  "b": "ZeSfvCeoC8s",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same sharing theme, different animation"
+ }
+]

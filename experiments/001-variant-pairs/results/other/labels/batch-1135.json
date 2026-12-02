@@ -1,0 +1,72 @@
+[
+ {
+  "a": "EXuQWk1hjms",
+  "b": "EqQmeo5namo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Shake Rumble toy-battle series; Avengers vs Avengers-Justice League, different footage"
+ },
+ {
+  "a": "EXuQWk1hjms",
+  "b": "XbuhXznyZ-w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Shake Rumble series; different battle footage and ring"
+ },
+ {
+  "a": "EXuQWk1hjms",
+  "b": "3DyhOEeBLKk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Shake Rumble series; Spider-Man vs Avengers, different footage"
+ },
+ {
+  "a": "EXuQWk1hjms",
+  "b": "l1V6HjH_W-c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Shake Rumble series; WWE vs Avengers figures, different footage"
+ },
+ {
+  "a": "OhM507Iz1kI",
+  "b": "u4mbkDMcEkc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Play-Doh surprise egg series; different eggs (Vision vs Thanos)"
+ },
+ {
+  "a": "p_yi9IRLMwk",
+  "b": "VlGxdYnIKLc",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "identical length but different eggs and different frames (Mario vs Batman/Spider-Man)"
+ },
+ {
+  "a": "uuC7zXPtKio",
+  "b": "nW2WuQDQ1uM",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same length, same Ant-Man egg set, B titled KidCity Classic; frames don't align, may be reordered"
+ },
+ {
+  "a": "S8JJPKbntlc",
+  "b": "fSk-QbZB2Zs",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same Ninja Turtles rumble footage, near-identical thumbnail; B adds ROUND 1 text overlay"
+ },
+ {
+  "a": "MOwlVun6HHQ",
+  "b": "u4mbkDMcEkc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Thanos egg and Spider-Man toy pack, lengths 781 vs 792; frames don't align, B has end screen"
+ },
+ {
+  "a": "uLl45IL7gso",
+  "b": "aNgXOHvTtyg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Justice League rumble; mystery minis vs Imaginext figures, different footage"
+ }
+]

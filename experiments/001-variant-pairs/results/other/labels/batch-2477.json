@@ -1,0 +1,72 @@
+[
+ {
+  "a": "R_MysuSkPNw",
+  "b": "dKr5LwlvMRM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same craft series, different content"
+ },
+ {
+  "a": "A_dUjUVk3os",
+  "b": "OINpK1B71hY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, some shared clip"
+ },
+ {
+  "a": "g2-o5qw3Ruc",
+  "b": "s71ou0RbiP4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same sand-detective scene and shots, holiday decorations and Santa hat added"
+ },
+ {
+  "a": "DP5prnk6Eic",
+  "b": "eOrlFlfizjQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different toy videos"
+ },
+ {
+  "a": "A_dUjUVk3os",
+  "b": "oIojZm_GEAQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different drawings"
+ },
+ {
+  "a": "2PW4HKoUdGs",
+  "b": "CSgnY4z-EP4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy reviews, different robots"
+ },
+ {
+  "a": "OINpK1B71hY",
+  "b": "oIojZm_GEAQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different drawings"
+ },
+ {
+  "a": "dKr5LwlvMRM",
+  "b": "QGGr4CYGWds",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different crafts"
+ },
+ {
+  "a": "R_MysuSkPNw",
+  "b": "QGGr4CYGWds",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different crafts"
+ },
+ {
+  "a": "anu3vzAXbb4",
+  "b": "CSgnY4z-EP4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy reviews, different robots"
+ }
+]

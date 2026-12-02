@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-lbNSs7-Xb4",
+  "b": "7LMuDdHYyHY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, all three frames identical; only thumbnail differs"
+ },
+ {
+  "a": "s5FmQKwCZNc",
+  "b": "EbrdgBGGRbI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episode 1 vs episode 8 of the same series; different content"
+ },
+ {
+  "a": "ZxSs--Ii70g",
+  "b": "aCv3w0TsVCM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "episode 1 vs episode 8 of the same series; different content"
+ },
+ {
+  "a": "-9WsziQEtus",
+  "b": "Dy5fQRbjcw0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode title and length; 1/2 frame identical, 1/4 shot differs; likely recut, unchanged look"
+ },
+ {
+  "a": "-9WsziQEtus",
+  "b": "DgfSMNfb4FQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode title and length; 1/2 frame identical, other shots differ; likely recut, unchanged look"
+ },
+ {
+  "a": "Tz3ip_HJ6jY",
+  "b": "4bgofu2QfIQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode, tea-party shot matches, other frames differ; 2 s shorter, possibly recut"
+ },
+ {
+  "a": "JiTDa8Hmf-o",
+  "b": "4jOWz2j2kmI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same episode, 1/4, 1/2, 3/4 frames identical; new thumbnail"
+ },
+ {
+  "a": "9Px-O8-8fkM",
+  "b": "z9BZHv8uMfE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, 3/4 frame identical, earlier shots differ; about 8 s shorter, recut"
+ },
+ {
+  "a": "9Px-O8-8fkM",
+  "b": "rHQHLqNFhh8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, 3/4 frame identical, earlier shots differ; about 9 s shorter, recut"
+ },
+ {
+  "a": "9Px-O8-8fkM",
+  "b": "KaIw_dud2Gc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, 3/4 frame identical, earlier shots differ; about 10 s shorter, recut"
+ }
+]

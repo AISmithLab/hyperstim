@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kc7nyIsiyTU",
+  "b": "PDSMQp6Hmnw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Candy Prescription episode, identical frames; only thumbnail differs"
+ },
+ {
+  "a": "Mr3_qseSZSQ",
+  "b": "pLsOynzS-jk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Magic Tricks episode, identical frames"
+ },
+ {
+  "a": "pLsOynzS-jk",
+  "b": "PDSMQp6Hmnw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Om Nom Stories episodes (Magic Tricks vs Candy Prescription)"
+ },
+ {
+  "a": "6bZlTQ3agGg",
+  "b": "errevtM_vWc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Strange Delivery episode, identical frames; thumbnail differs"
+ },
+ {
+  "a": "f2aNTDrloNQ",
+  "b": "aSU3kqu3O1s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Shiny Shoes short, identical frames; new title"
+ },
+ {
+  "a": "FbVojnTtPkY",
+  "b": "errevtM_vWc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Strange Delivery episode, identical frames"
+ },
+ {
+  "a": "NgbSdflmTWw",
+  "b": "l8GAkFcfteU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Arts and Crafts episode, identical frames; thumbnail differs"
+ },
+ {
+  "a": "l8GAkFcfteU",
+  "b": "Vn5ffkt-n4s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Arts and Crafts episode, identical frames; thumbnail differs"
+ },
+ {
+  "a": "fJmOwBeDRy4",
+  "b": "l8GAkFcfteU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Arts and Crafts episode, identical frames; thumbnail differs"
+ },
+ {
+  "a": "dRriZOCAvek",
+  "b": "312jBbBucq0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Oddbods dance short; 1/2 and 3/4 identical, 1/4 shows a disco ball shot instead of dancing"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "Rf8X5Z-pu3E",
+  "b": "aqtgJjxABio",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Clumsy baby truck vs dummy quiz; different scenes."
+ },
+ {
+  "a": "BxEJjKVhuI4",
+  "b": "aqtgJjxABio",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Hands-on craft vs animated truck short."
+ },
+ {
+  "a": "U2B5bEtIy24",
+  "b": "Qt9jRUrmYns",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Gecko shorts; different scenes (rain vs rainbow paint)."
+ },
+ {
+  "a": "xkIkOQbLgRs",
+  "b": "n4mN3eddhlE",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Magnet tile challenge vs bounce-house candy challenge."
+ }
+]

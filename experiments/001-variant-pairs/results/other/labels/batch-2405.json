@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2l2wkWgkTAk",
+  "b": "_9YwcWFSjzw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs, same show"
+ },
+ {
+  "a": "D6zUruyHhHM",
+  "b": "ANO6kzhSUXk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "sgtvqsOaJ_w",
+  "b": "9Yb_qvHp0DM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, stickers added, some shots differ"
+ },
+ {
+  "a": "ANO6kzhSUXk",
+  "b": "__Y6xpTCKkQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "rzUFrCGNR0k",
+  "b": "Mhl4JdfK6zs",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same clip, text overlay added in one shot"
+ },
+ {
+  "a": "7c9uobzQGKc",
+  "b": "3KAqrxxOPTw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, one shot swapped, new title card"
+ },
+ {
+  "a": "4DiYjiDxmtg",
+  "b": "3EZ8DkkUJqM",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same word-search video, tiny detail differs"
+ },
+ {
+  "a": "D6zUruyHhHM",
+  "b": "__Y6xpTCKkQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "D6zUruyHhHM",
+  "b": "_6F7TScJ0rs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "T_9zTYXJtJ4",
+  "b": "0NzrsEFD980",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, reordered, new thumbnail color"
+ }
+]

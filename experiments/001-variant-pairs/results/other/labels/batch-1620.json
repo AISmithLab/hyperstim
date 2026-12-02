@@ -1,0 +1,37 @@
+[
+ {
+  "a": "Kc0LVRqBNyM",
+  "b": "RFWgNIiDepA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Juicebox mystery shorts: same mascot and sunburst template, different text"
+ },
+ {
+  "a": "hb2l2GxqkqE",
+  "b": "Z3DCwYhEtXc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Juicebox saint/Mary story shorts, different content and footage"
+ },
+ {
+  "a": "EIDpc3q2kbY",
+  "b": "fKamB8dXCjA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "prayer card template with mascot, different prayer and colors"
+ },
+ {
+  "a": "EIDpc3q2kbY",
+  "b": "ywfn9BPUw0U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "prayer card template with mascot, different prayer and colors"
+ },
+ {
+  "a": "-oDBEQMFZ3o",
+  "b": "mt0D6xCX-88",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "saint story shorts with priest and kids, different stories"
+ }
+]

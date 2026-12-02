@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5TDqmT3QWnY",
+  "b": "FBTRrEySy9g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "Gf9tpNKs_Lg",
+  "b": "6jiBCNoY-18",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "some shared shots, one twice as long"
+ },
+ {
+  "a": "6jiBCNoY-18",
+  "b": "zGqLtucEzqg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared Egyptian shot, different lengths"
+ },
+ {
+  "a": "K3UddaRIBQA",
+  "b": "ONp-1fHp0a0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared Adam and Eve shots, different lengths"
+ },
+ {
+  "a": "Qgcuu-qsYFE",
+  "b": "FBTRrEySy9g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "gJU_2a-GZFs",
+  "b": "FBTRrEySy9g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "gJU_2a-GZFs",
+  "b": "5TDqmT3QWnY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared Adam and Eve shots, different lengths"
+ },
+ {
+  "a": "wna2OoUZWig",
+  "b": "FBTRrEySy9g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "Qgcuu-qsYFE",
+  "b": "5TDqmT3QWnY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "wna2OoUZWig",
+  "b": "5TDqmT3QWnY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ }
+]

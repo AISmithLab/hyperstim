@@ -1,0 +1,37 @@
+[
+ {
+  "a": "HE4YLt9AnwE",
+  "b": "dBJ6frgHbKg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Zig & Sharko short clips"
+ },
+ {
+  "a": "WsaiboXuP00",
+  "b": "dBJ6frgHbKg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Zig & Sharko short clips"
+ },
+ {
+  "a": "TcnxNIWEls0",
+  "b": "WsaiboXuP00",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Zig & Sharko short clips"
+ },
+ {
+  "a": "dUuFdqAOh0A",
+  "b": "cOl-CWvV12I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Zig & Sharko short clips"
+ },
+ {
+  "a": "v6n7E2f4vmo",
+  "b": "cOl-CWvV12I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Zig & Sharko short clips"
+ }
+]

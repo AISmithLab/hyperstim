@@ -1,0 +1,51 @@
+[
+ {
+  "a": "t-Vw_U2eOQg",
+  "b": "GQ4BLU_MkIQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "soccer workout episodes, different sets and drills"
+ },
+ {
+  "a": "M_olsgvGlWM",
+  "b": "KzwOeNAAhh4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Christmas workout episodes, different song, outfit and backgrounds"
+ },
+ {
+  "a": "YJPOFXbsiMA",
+  "b": "QREImIp91_E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "brain-break series, Encanto vs Mario Party themes, different content"
+ },
+ {
+  "a": "Nqv_5zB-cec",
+  "b": "NkZfGCTCm-c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "brain-break series, Bluey vs Baby Shark themes"
+ },
+ {
+  "a": "pT5Cd-JNDAY",
+  "b": "Bg877iD8uLw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Mario workout part 1 vs part 2, different scenes"
+ },
+ {
+  "a": "XxcmlfiA26Y",
+  "b": "QREImIp91_E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "brain-break series, Pokemon winter vs Mario Party"
+ },
+ {
+  "a": "YJPOFXbsiMA",
+  "b": "XxcmlfiA26Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "brain-break series, Encanto vs Pokemon winter"
+ }
+]

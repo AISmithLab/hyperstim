@@ -1,0 +1,72 @@
+[
+ {
+  "a": "EcaXd1dLDf0",
+  "b": "j-nbuFUenUU",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "Same topic (organs), different footage and people"
+ },
+ {
+  "a": "SDMncb70IiY",
+  "b": "hLlsMqe67m0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same live-action footage, frames match; 3 s shorter, so trimmed"
+ },
+ {
+  "a": "u3VghhBzi0A",
+  "b": "fBOCdEmI5gc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same footage of leaf painting and girl; 4 s shorter, trimmed"
+ },
+ {
+  "a": "uWgKGF__aE4",
+  "b": "O4JdAmxrfac",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same footage, 3 s shorter; one late shot differs, trimmed or reordered"
+ },
+ {
+  "a": "EXSKxMhJ5VU",
+  "b": "YtA_rVfafYM",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Both paper phone crafts, different footage, people and phone design"
+ },
+ {
+  "a": "SkcTiwvm7C8",
+  "b": "J-K-rKtjiP8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same paper-feet footage, 5 s shorter, trimmed"
+ },
+ {
+  "a": "fTK-Yw7VCvA",
+  "b": "_RJ0Yn8m7jM",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different lessons (fractions vs division), different footage"
+ },
+ {
+  "a": "fTK-Yw7VCvA",
+  "b": "-_xYjXotrAk",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Fractions vs emotions, different footage"
+ },
+ {
+  "a": "fTK-Yw7VCvA",
+  "b": "gYUBV-aaEBg",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Fractions vs counting, different footage"
+ },
+ {
+  "a": "jZJ8stvHgPc",
+  "b": "xOkfz5D0jw4",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Paper plate shark vs fruit snacks, different footage"
+ }
+]

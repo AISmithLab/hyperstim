@@ -1,0 +1,72 @@
+[
+ {
+  "a": "S_WJ1G1Cj-k",
+  "b": "Brx91EIuI4k",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames throughout, only title changed"
+ },
+ {
+  "a": "TOQb8jcQa-8",
+  "b": "5Dqx7jiEefk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song and title, thumbnail redrawn; all frames show different shots and captions"
+ },
+ {
+  "a": "FRWuN8qxNYg",
+  "b": "TQTd1TEY99w",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same shots and poses in all frames, new title"
+ },
+ {
+  "a": "9w2H6ZnRlUY",
+  "b": "3d1bqIl42ok",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same thumbnail and mid shot, but 1/4 and 3/4 show different shots; possibly reordered"
+ },
+ {
+  "a": "IzgihJ9wf6U",
+  "b": "9w2H6ZnRlUY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical, new title"
+ },
+ {
+  "a": "ivMMxwTjNLk",
+  "b": "C7FdjoYcm7s",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical, new title"
+ },
+ {
+  "a": "qHa6vSD6a3g",
+  "b": "QYlDPgLsLe0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same puzzle frames throughout, new title"
+ },
+ {
+  "a": "V9t7Ja2RXSI",
+  "b": "apj5iGUGKek",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots; 3/4 frame slightly different moment of the foam scene"
+ },
+ {
+  "a": "0UXa2NflmBM",
+  "b": "0NQ_Qahw8xM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same craft frames throughout, new title"
+ },
+ {
+  "a": "jaHC_eIKd9U",
+  "b": "FroL3sx1zUw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical, new title"
+ }
+]

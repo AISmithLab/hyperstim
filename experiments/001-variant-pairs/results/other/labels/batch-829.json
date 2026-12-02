@@ -1,0 +1,72 @@
+[
+ {
+  "a": "KhBQrlRtoag",
+  "b": "6B_nZbwv1H0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Zootopia app gameplay footage; 60 s vs 46 s, likely a shorter cut of the same ad"
+ },
+ {
+  "a": "tVGWtq5eGxk",
+  "b": "vDb_DQqMEWY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Frozen app ad footage; 46 s vs 60 s, cut to a different length"
+ },
+ {
+  "a": "ryHjLZsnsQU",
+  "b": "XA4yF0cE6ls",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "NASA + Lingokids unit series, same intro card, different game content"
+ },
+ {
+  "a": "T3I75CjQhCQ",
+  "b": "MD1uQYlxCyc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same pumpkin drawing short, frames match at all positions; only title differs"
+ },
+ {
+  "a": "R6hM_ealzJY",
+  "b": "_gjYguJdEm0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing shorts series template; horse vs birthday cake"
+ },
+ {
+  "a": "vjCCwbKWEMc",
+  "b": "_gjYguJdEm0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing shorts series template; baby vs birthday cake"
+ },
+ {
+  "a": "gkVXklc0CMs",
+  "b": "M683YHPrm-Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing shorts series template; boat vs sunflower"
+ },
+ {
+  "a": "bYBm8a-Aue8",
+  "b": "86NEMYQSbPs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "matching game series, different words and background color"
+ },
+ {
+  "a": "Blh3RbaM8vM",
+  "b": "zzEJg7ZlfGU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "NASA + Lingokids unit series; rocket tracing vs earth puzzle"
+ },
+ {
+  "a": "zT5NK65mVbo",
+  "b": "13xp0eZHZMk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Disney app ad, shares the Mickey phone shot; B swaps in sparkle and Elsa shots, A ends on app card"
+ }
+]

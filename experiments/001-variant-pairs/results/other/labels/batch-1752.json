@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wU6eCiQNxHo",
+  "b": "lweDUEQyaK8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same footage in all frames, same length; only title changed"
+ },
+ {
+  "a": "jSqvOYJun7A",
+  "b": "pJwFjdOQnVo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; new title"
+ },
+ {
+  "a": "UlgOOlRMayY",
+  "b": "c8U6Uqk0HTk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; new title"
+ },
+ {
+  "a": "WjM2lib9fGc",
+  "b": "koZgR88XJtA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage and length, but B shows a horse close-up at 1/4 and a cow sticker overlay; shots swapped/added"
+ },
+ {
+  "a": "SuJpO2SEbX4",
+  "b": "i5ktQomoN2Q",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage, B 3 s shorter; frames slightly shifted, looks trimmed"
+ },
+ {
+  "a": "OamSDo5eGY4",
+  "b": "5un1Mxp_4go",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length"
+ },
+ {
+  "a": "59DN6xH_s_0",
+  "b": "yK3o530fYPc",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same footage and length; 3/4 frame nearly the same moment"
+ },
+ {
+  "a": "9DOSteMvfqw",
+  "b": "05SQSOs6e6E",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same thumbnail and length, but B's 1/2 and 3/4 frames show different shots (paw-print backdrop); reordered or swapped shots"
+ },
+ {
+  "a": "3ZOwLmhE92k",
+  "b": "oTNL951kR3g",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage and length; B adds a carousel sticker and frames show different moments"
+ },
+ {
+  "a": "jSqvOYJun7A",
+  "b": "KbBtxTlLdTI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage and length; only a small difference (sunglasses/sticker on face at 3/4)"
+ }
+]

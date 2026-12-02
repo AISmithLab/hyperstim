@@ -1,0 +1,10 @@
+[
+ {"a": "TwE0vKaYvqk", "b": "rZ0C1Xu6fvs", "label": "same-template", "confidence": 0.6, "note": "same channel characters and toothbrush theme, but different scenes (bathroom family vs baby on stairs, toothbrush monster)"},
+ {"a": "heZt0v6uWtU", "b": "quzlZOUA_pE", "label": "re-upload", "confidence": 0.7, "note": "same frames at 1/4, 1/2, 3/4 (mice at door, rat with camera, mouse hole); only the thumbnail differs"},
+ {"a": "IEhULZ4bpUs", "b": "d17antW0v5Q", "label": "re-edit", "confidence": 0.55, "note": "same boy-eating-cake and teeth shots; 3/4 differs (purple germ shot vs red monster close-up), maybe a swapped shot"},
+ {"a": "2WtO1IBMYxg", "b": "CxfhkKS07_U", "label": "same-song", "confidence": 0.7, "note": "same Santa Mouse song title, different animation: snowy outdoor scenes vs close-ups and feast table"},
+ {"a": "vHIvH75PXcs", "b": "AHU84SIg650", "label": "re-edit", "confidence": 0.6, "note": "same backyard dog and orange kids shots; granny bath shot replaced by boy shower shot, B shorter"},
+ {"a": "CDyzeMNMpQo", "b": "wWpTfPa2iAo", "label": "same-song", "confidence": 0.55, "note": "same title and characters, but frames differ: candies and two kids vs granny on bench and in tree"},
+ {"a": "r13EBSM5v6s", "b": "y09rZSmTvzE", "label": "same-template", "confidence": 0.9, "note": "different advent calendar days (12 vs 15), different crafts on same set"},
+ {"a": "AS5g-mr8Owc", "b": "kU2z1aN4L8E", "label": "same-template", "confidence": 0.7, "note": "frog experiment start vs follow-up update; different footage of the same toy"}
+]

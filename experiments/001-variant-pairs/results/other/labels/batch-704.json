@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Pc9GfMy43SM",
+  "b": "lB6OuNoZ8AY",
+  "label": "re-edit",
+  "confidence": 0.75,
+  "note": "same race footage, alternate ending (Ending A vs B)"
+ },
+ {
+  "a": "csoNheXi7FM",
+  "b": "wroQYCXWxqs",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "brain break shorts share the Minecraft/Mario segment, rest differ"
+ },
+ {
+  "a": "wroQYCXWxqs",
+  "b": "4wGa7FsYx94",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "share the brain breaks segment, rest differ"
+ },
+ {
+  "a": "CxlZLVEYwuI",
+  "b": "zNIxewdwZog",
+  "label": "re-edit",
+  "confidence": 0.75,
+  "note": "same race footage, alternate ending (Ending 1 vs 2)"
+ },
+ {
+  "a": "uMV33TNeFXQ",
+  "b": "QCmAcF_r_6U",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "floor is lava dinosaur series, different scenes"
+ },
+ {
+  "a": "2CtNedRwy6U",
+  "b": "DuCFeXRquUU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilation vs maze short from the same brain-break set; frames shown differ"
+ },
+ {
+  "a": "cZaeE5KSsF0",
+  "b": "QCmAcF_r_6U",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "floor is lava series, different scenes"
+ },
+ {
+  "a": "csoNheXi7FM",
+  "b": "4wGa7FsYx94",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "share the brain breaks segment, rest differ"
+ },
+ {
+  "a": "cZaeE5KSsF0",
+  "b": "HlImCQ0F6l8",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "floor is lava series, different game"
+ },
+ {
+  "a": "uMV33TNeFXQ",
+  "b": "cZaeE5KSsF0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "floor is lava dinosaur series, different scenes"
+ }
+]

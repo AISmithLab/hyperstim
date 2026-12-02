@@ -1,0 +1,72 @@
+[
+ {
+  "a": "m4SkvAw5kMk",
+  "b": "-rovKiN9SbY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "KHkJw-ZwJCM",
+  "b": "xyM7luSFReU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "y9Nqnkr6ARA",
+  "b": "KHkJw-ZwJCM",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same A-G letters, same apple footage at 1/4; letter shots redrawn on ocean theme instead of plain 2D"
+ },
+ {
+  "a": "tTiSnPhcIPM",
+  "b": "xyM7luSFReU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same G-O letters, same lion footage at 3/4; letter shots redrawn on ocean theme"
+ },
+ {
+  "a": "tTiSnPhcIPM",
+  "b": "KHkJw-ZwJCM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "m4SkvAw5kMk",
+  "b": "xyM7luSFReU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "y9Nqnkr6ARA",
+  "b": "t4H5dWfjAOQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "QgkuLv21AyY",
+  "b": "g0jZVCYF6H4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same AI Peppa-style story, same length; different shots at sampled positions, different subtitle text"
+ },
+ {
+  "a": "jxMspQZJRcg",
+  "b": "xyM7luSFReU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "3gjkFnQtPEc",
+  "b": "-rovKiN9SbY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "Qw8IXktj0sQ",
+  "b": "C6n_OtBBwXs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "3C14rsBjR_Y",
+  "b": "oMcL6WY6EiQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames and length; 1/4 frame a nearby moment (chick vs water pistol), likely sampling offset"
+ },
+ {
+  "a": "h8oob8_79EE",
+  "b": "oMcL6WY6EiQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and length"
+ },
+ {
+  "a": "oMcL6WY6EiQ",
+  "b": "KK86nIWB2iM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ }
+]

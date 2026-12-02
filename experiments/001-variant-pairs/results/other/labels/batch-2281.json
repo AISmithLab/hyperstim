@@ -1,0 +1,23 @@
+[
+ {
+  "a": "9_C7PrVjV4o",
+  "b": "bUBJKbDFL8k",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length, middle frame identical, other frames differ: recut or reordered"
+ },
+ {
+  "a": "EVs5Z5ROTVo",
+  "b": "_f4Lu-aXavc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, only thumbnail differs"
+ },
+ {
+  "a": "Y2uXiHEkwbo",
+  "b": "_f4Lu-aXavc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, only thumbnail differs"
+ }
+]

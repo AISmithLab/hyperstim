@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ertu6ipM7eU",
+  "b": "1WG9of9cDyk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs (La cucaracha vs My little donkey) in the same karaoke series"
+ },
+ {
+  "a": "ICqlR0-hxjE",
+  "b": "mpDtav_sy9A",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same shorts frames, same length, new title only"
+ },
+ {
+  "a": "D4P4TqH5EaQ",
+  "b": "hmSE00wsRaY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, new title"
+ },
+ {
+  "a": "4pr9kxRXHUI",
+  "b": "GFvsdTA6E-k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length but different shots at each point; maybe reordered cut or different animation"
+ },
+ {
+  "a": "i0V097hRHFs",
+  "b": "1-gOO1N8R7c",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "7BRdo0IIEAQ",
+  "b": "Hf2hOu5tfyU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "oMcL6WY6EiQ",
+  "b": "GYYuut4FRtw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "h7e4SUBCwcM",
+  "b": "PAh_ZmJBON4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "Qw8IXktj0sQ",
+  "b": "Rzys8iHCQzw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "TYEskoYg17s",
+  "b": "h7e4SUBCwcM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ }
+]

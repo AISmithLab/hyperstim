@@ -1,0 +1,72 @@
+[
+ {
+  "a": "vNYKhEWMue4",
+  "b": "xyM7luSFReU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range"
+ },
+ {
+  "a": "xrQ5PzjfkQo",
+  "b": "BVm3lYguxuo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range"
+ },
+ {
+  "a": "feAu2ZfM1ag",
+  "b": "LcRD2EA0Xew",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range, different themes"
+ },
+ {
+  "a": "49kBSBLU-4A",
+  "b": "tTiSnPhcIPM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range"
+ },
+ {
+  "a": "jxMspQZJRcg",
+  "b": "BVm3lYguxuo",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same O-Y range, different theme art, different letters at each frame (orange/queen vs parrot/rabbit)"
+ },
+ {
+  "a": "GY_mRQ2eq38",
+  "b": "vNYKhEWMue4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same A-G range, space vs 2D art, different objects and timing"
+ },
+ {
+  "a": "GY_mRQ2eq38",
+  "b": "nvbIN3i8jeQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same A-G range, space vs winter art, different objects and timing"
+ },
+ {
+  "a": "GY_mRQ2eq38",
+  "b": "m9qr2jPuZJA",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same A-G range and letter timing (B, E at same points), same card layout, all art redrawn, objects differ (baby/ball, elephant/egg)"
+ },
+ {
+  "a": "GY_mRQ2eq38",
+  "b": "l4Z5rn3wuSw",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same A-G range, space vs birthday art, letters only partly aligned"
+ },
+ {
+  "a": "l4Z5rn3wuSw",
+  "b": "KHkJw-ZwJCM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same A-G range, birthday vs ocean art, different objects and timing"
+ }
+]

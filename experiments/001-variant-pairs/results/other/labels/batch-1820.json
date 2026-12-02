@@ -1,0 +1,51 @@
+[
+ {
+  "a": "kW-cw_CtnXU",
+  "b": "IAPCr5iiZFU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same New Year song scenes and lyrics, B a few seconds longer; part 1 vs part 2 cut"
+ },
+ {
+  "a": "lPefyENpwk0",
+  "b": "wG1wuEdqlLA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same vehicle cards, B longer with added vehicles like scooter"
+ },
+ {
+  "a": "m4SkvAw5kMk",
+  "b": "xrQ5PzjfkQo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "farm phonics series, A-G vs G-O letters"
+ },
+ {
+  "a": "YY96YamXbPM",
+  "b": "tTiSnPhcIPM",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same G-O phonics song, letter cards drawn in another style, timing differs; slideshow-like"
+ },
+ {
+  "a": "xrQ5PzjfkQo",
+  "b": "-rovKiN9SbY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "phonics series, farm G-O vs ocean O-Y"
+ },
+ {
+  "a": "xrQ5PzjfkQo",
+  "b": "KHkJw-ZwJCM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "phonics series, farm G-O vs ocean A-G"
+ },
+ {
+  "a": "xrQ5PzjfkQo",
+  "b": "3gjkFnQtPEc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "phonics series, G-O vs Y-Z plus revision"
+ }
+]

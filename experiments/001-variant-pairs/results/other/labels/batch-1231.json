@@ -1,0 +1,12 @@
+[
+{"a":"QSaWPYb6_6k","b":"tBZkjjWdrsM","label":"re-edit","confidence":0.6,"note":"same 3D animation; B adds an ASL signer inset over the picture"},
+{"a":"5MNx9F_uY7A","b":"kfiumGoVCcc","label":"re-upload","confidence":0.5,"note":"same vertical card and animation look, frames partly differ; small frames hard to judge"},
+{"a":"K0NERg1I-oI","b":"xVQplSsCHYg","label":"captions","confidence":0.8,"note":"same animation; B adds lyrics text and a sing-along label"},
+{"a":"2SWTC-iE6ds","b":"Y2FRRNq2KGQ","label":"same-template","confidence":0.8,"note":"Bible Verses series episodes, same card and characters, different verses"},
+{"a":"bN8stV18TD8","b":"4Dlnla3_Rbw","label":"re-edit","confidence":0.6,"note":"same 3D shots (car, plane, heart boat); A framed in a vertical title card, B full frame"},
+{"a":"NogZ9Xi8nLw","b":"2SWTC-iE6ds","label":"same-template","confidence":0.75,"note":"Bible Verses series episodes, same card and characters, different verses"},
+{"a":"ArBp03DxYaI","b":"39byZ5RsM-Q","label":"re-upload","confidence":0.6,"note":"frames look identical; only card title text shortened"},
+{"a":"OyU0k7npH2U","b":"h5RlOoXSQyg","label":"re-skin","confidence":0.55,"note":"same song, 2D vs 3D render with similar character poses; shots partly differ"},
+{"a":"iSzzw4LaytI","b":"0y5sHVc2J1k","label":"re-skin","confidence":0.6,"note":"2D vs 3D version; similar layout and ending wordmark shot, new render"},
+{"a":"nY5WdW5Z4rY","b":"qQkHRRx9Ccg","label":"re-skin","confidence":0.5,"note":"2D vs 3D ark song, same length; shot match unclear"}
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "a": "tqMKfF8DD4Q",
+  "b": "lYf5y2Qvem4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Times Table song series: same title card and end screen, different number, scenes and song"
+ },
+ {
+  "a": "lYf5y2Qvem4",
+  "b": "h1diG4j45Vk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Times Table song series: same title card and end screen, different number, scenes and song"
+ }
+]

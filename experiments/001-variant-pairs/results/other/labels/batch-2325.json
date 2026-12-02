@@ -1,0 +1,16 @@
+[
+ {
+  "a": "a7oKTDzKyC0",
+  "b": "BZA8dgN10jU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same scenes (woman with cube, girl at table) but shots differ"
+ },
+ {
+  "a": "FT_osdNh-Jc",
+  "b": "fTK-Yw7VCvA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ }
+]

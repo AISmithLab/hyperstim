@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_OW_LJjmuTU",
+  "b": "8Ebz2Fm73cc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Bingo short footage for first frames; last shot differs (dog vs field with lyrics)"
+ },
+ {
+  "a": "wHEbO7jAW30",
+  "b": "87HW_Vxx8JU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same live-action video, same frames and length; new title and thumbnail"
+ },
+ {
+  "a": "Kars37ovX70",
+  "b": "RVjwHt420a0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "two different songs from the Dove self-esteem series, same set and cast"
+ },
+ {
+  "a": "jTlfkYEIe6M",
+  "b": "4Y5LTB1LfXE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage early; later shot has new background color; B 15 s longer"
+ },
+ {
+  "a": "hUtvfNj-wDY",
+  "b": "a1XnBObXcHE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same excavator song footage, shots reordered or added; similar length"
+ },
+ {
+  "a": "PWKV4sJtPdY",
+  "b": "mzJ5uQkfawE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same dinosaur short; first shots identical, last shot differs"
+ },
+ {
+  "a": "qYLViIOXhJM",
+  "b": "adjUr_ArgNA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different songs from Blippi's Treehouse series"
+ },
+ {
+  "a": "PuhyZyjmMv4",
+  "b": "gnJ7yfYWHIA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Halloween countdown footage; one shot differs with countdown numbers added"
+ },
+ {
+  "a": "VWu8MzTXfSg",
+  "b": "mp0e8GlZBGQ",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "same close-up footage at all frames; B 13 s longer, likely added opening"
+ },
+ {
+  "a": "JDx9EbWI6C0",
+  "b": "5bNYm_uYa50",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "fire truck song: cartoon animation vs live-action video"
+ }
+]

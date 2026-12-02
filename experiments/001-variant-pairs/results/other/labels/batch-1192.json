@@ -1,0 +1,72 @@
+[
+ {
+  "a": "w1Bf29lo0XY",
+  "b": "gm2JdR-_yck",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames in all four images"
+ },
+ {
+  "a": "0obNJplbohM",
+  "b": "6QECPjizCmg",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same shots and poses, jerseys redrawn with a flag/star design on the players"
+ },
+ {
+  "a": "U8_WXVDrt64",
+  "b": "qak4B8dpRY4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "KGPK6FmPS10",
+  "b": "-aa7IhM7CXs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "8v0ndxJynn0",
+  "b": "pWOrLwfg0Hs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "sEq9d96TtWs",
+  "b": "h4-RbCtZya4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "freestyle challenge series, different players and footage"
+ },
+ {
+  "a": "8zHLjt9kZCg",
+  "b": "5HfqmrZppuI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "freestyle challenge series, different contestants"
+ },
+ {
+  "a": "Zux91R1saIc",
+  "b": "-r-UDSAa-Is",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same CoComelon soccer clip, frames at other moments; maybe reordered shots"
+ },
+ {
+  "a": "jbtW-qD4S6o",
+  "b": "fHLGZz2-RGE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "-aa7IhM7CXs",
+  "b": "V2USHHDhESI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ }
+]

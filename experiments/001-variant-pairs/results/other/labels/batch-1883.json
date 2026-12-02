@@ -1,0 +1,16 @@
+[
+ {
+  "a": "RgmtLDd02Xk",
+  "b": "vGSu1wWVCtM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Pingu episodes, same series"
+ },
+ {
+  "a": "qkTIomx7NSY",
+  "b": "IxR0SXDLERM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Pingu episodes, same series"
+ }
+]

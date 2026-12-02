@@ -1,0 +1,72 @@
+[
+ {
+  "a": "o2KoOmbS0Ao",
+  "b": "J6OZjt1Husc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different craft each, same host style"
+ },
+ {
+  "a": "X2dj0aSntSo",
+  "b": "LIoGCvN-EwA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different crafts"
+ },
+ {
+  "a": "Mujc59z6tF8",
+  "b": "yg0XEdF3a1k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content"
+ },
+ {
+  "a": "NKAeS5qa-dU",
+  "b": "eNKXsH-jw-E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different crafts"
+ },
+ {
+  "a": "rzertqtWgxE",
+  "b": "WWKWLnQKatQ",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ },
+ {
+  "a": "WyXsH3Lv_gY",
+  "b": "udKjgBAj66Y",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different learning content"
+ },
+ {
+  "a": "_JjtK0vyjTI",
+  "b": "k98ndMQLpjw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different crafts"
+ },
+ {
+  "a": "uMQcBxH04i4",
+  "b": "a09tyHJ7b98",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ },
+ {
+  "a": "o2KoOmbS0Ao",
+  "b": "cv6B8zdg17I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different crafts"
+ },
+ {
+  "a": "ir62xKID8vY",
+  "b": "KXAcFpmCBoY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same layout, red vs orange"
+ }
+]

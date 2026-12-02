@@ -1,0 +1,30 @@
+[
+ {
+  "a": "43t9PY_OP4g",
+  "b": "RX6mwWR_KXE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same toy-battle show, different episodes"
+ },
+ {
+  "a": "svH08A0itMk",
+  "b": "Q-P0ppVOhLM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "series parts, different content"
+ },
+ {
+  "a": "Q-P0ppVOhLM",
+  "b": "SIB85HuO1GE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "series parts, different content"
+ },
+ {
+  "a": "aYubEFf_pfo",
+  "b": "mnlD44x7uUo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different box fort battles"
+ }
+]

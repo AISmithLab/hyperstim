@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ydLib29xMlA",
+  "b": "YBx5DOROFi4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same dance clips recut, new colors and captions; some practice shots differ"
+ },
+ {
+  "a": "UeQ5trZ_OGE",
+  "b": "kTiyNHj9EnY",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same witch bat-pose footage, new purple background vs green"
+ },
+ {
+  "a": "fhDfv9vDK8g",
+  "b": "wMRW119mWsA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Inside Out workout, different emotion"
+ },
+ {
+  "a": "nDXAte36YCk",
+  "b": "wVzWBiUnhm4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Christmas shorts, different footage"
+ },
+ {
+  "a": "hA5mhXUDtGA",
+  "b": "3G2Igv-yd1A",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different Nike clips"
+ },
+ {
+  "a": "jeCqhavZKTI",
+  "b": "RLegO8YmUjc",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different poses and settings"
+ },
+ {
+  "a": "c19Xh9ZNFu4",
+  "b": "X4IhfwGGZHQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same walk format, different footage"
+ },
+ {
+  "a": "jnozFMhU-jQ",
+  "b": "qhdoAG11vmo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Beach day shorts, different footage"
+ },
+ {
+  "a": "7WrSg4Wy0Ts",
+  "b": "EAJCFVYvLsg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Challenge shorts, different content"
+ },
+ {
+  "a": "NoCrp1g-6hs",
+  "b": "YEDYhlTcGE0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same toyland backdrop, different content"
+ }
+]

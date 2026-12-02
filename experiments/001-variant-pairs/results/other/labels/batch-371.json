@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0y65UIUiBZc",
+  "b": "_gmZ7bbZEEc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Farm Explorers episodes, same characters and frame, different songs"
+ },
+ {
+  "a": "cjhjT_zjZe0",
+  "b": "_gmZ7bbZEEc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Farm Explorers episodes, same characters and frame, different songs"
+ },
+ {
+  "a": "dUjFoZr7xLQ",
+  "b": "qj_tk3PiLgA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same series title, different mother and baby interviewed"
+ },
+ {
+  "a": "s5AYD5qHlN4",
+  "b": "Hvl1S9fPFho",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same assembly footage; 1/4 shows a different shot and caption, rest identical"
+ },
+ {
+  "a": "dv9ej7Za7SQ",
+  "b": "LsYIVPtqIOY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Ocean Explorers episodes, same characters, different content"
+ },
+ {
+  "a": "_gmZ7bbZEEc",
+  "b": "6MpaZx24w-E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Farm Explorers episodes, same characters and frame, different songs"
+ },
+ {
+  "a": "0rxHpdhKYos",
+  "b": "_gmZ7bbZEEc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Farm Explorers episodes, same characters and frame, different songs"
+ },
+ {
+  "a": "LsYIVPtqIOY",
+  "b": "F6WoOjSMur4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Ocean Explorers episodes, same characters, different content"
+ },
+ {
+  "a": "F6WoOjSMur4",
+  "b": "TST-7oD5qBc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Ocean Explorers episodes, same characters, different content"
+ },
+ {
+  "a": "LsYIVPtqIOY",
+  "b": "TST-7oD5qBc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Ocean Explorers episodes; shared boat shot, otherwise different content"
+ }
+]

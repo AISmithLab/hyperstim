@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yS8dGH9Psuk",
+  "b": "Y0S6C7TINIg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same D Billions characters, different songs: robot dance vs mummy story, different sets and animation"
+ },
+ {
+  "a": "dZd7T2kXqtc",
+  "b": "nhxf9x-aloE",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is a 15+ min compilation starting with A's Pop Legend song"
+ },
+ {
+  "a": "_QNbbE5hb5U",
+  "b": "yS8dGH9Psuk",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same robot stage, robots and moves; B 'with Mini DB' seems to swap adult performers for kids; frames differ, needs measuring"
+ },
+ {
+  "a": "oOsY2LEc9ck",
+  "b": "paW5WyZG_DY",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "Both wake-up alarm clock theme, different animation, characters and sets"
+ },
+ {
+  "a": "yjLpywOUh7U",
+  "b": "G_m6PTcbeDQ",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is a 9 min compilation starting with A's Pajamas Party song"
+ },
+ {
+  "a": "i_71esxp52c",
+  "b": "FNs4bAEg5_Y",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is an 8+ min compilation starting with A's Copycat episode"
+ },
+ {
+  "a": "e9FDQsDvhZE",
+  "b": "S_w51-2TnGw",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is an 8+ min compilation starting with A's Knitted Toys song"
+ },
+ {
+  "a": "OI1AGaHbXtc",
+  "b": "sHMLE5M0Qgc",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is a 9+ min compilation starting with A's Halloween Monsters song"
+ },
+ {
+  "a": "bxLa-9gp3Hc",
+  "b": "TBtfjAHhP6M",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Different songs: witch/secrets box vs gift box with Baby DB"
+ },
+ {
+  "a": "8cpEDwcFKRc",
+  "b": "5NbRrO2hVWc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Christmas puzzle Shorts format with Baby DB, different scenes and characters in the frames"
+ }
+]

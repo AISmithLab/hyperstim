@@ -1,0 +1,16 @@
+[
+ {
+  "a": "9XgV2gYMcWs",
+  "b": "xS-vGUxGH0w",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same 17 s length; only title and hashtags differ."
+ },
+ {
+  "a": "ifVjD9dBl1c",
+  "b": "83owZk7vgdU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Elf on a Shelf vs standing elf: different drawings, same tutorial format."
+ }
+]

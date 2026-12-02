@@ -1,0 +1,15 @@
+[
+ {"a": "6LONCX44OfA", "b": "45Jc8XnuglA", "label": "re-edit", "confidence": 0.6, "note": "same length and same frames at 1/4 and 3/4; middle shot swapped (street tram footage vs tram on white)"},
+ {"a": "45Jc8XnuglA", "b": "5tpPhlSi0g8", "label": "re-edit", "confidence": 0.6, "note": "same length, same freight and end frames; middle tram shot swapped for street footage, label text changed"},
+ {"a": "4WucZNJFQCE", "b": "zUXqP8alExM", "label": "re-edit", "confidence": 0.4, "note": "same length and style, but different animals at each frame; maybe reordered, maybe different content"},
+ {"a": "4by-dXIgy6c", "b": "B-knleftwj4", "label": "re-edit", "confidence": 0.45, "note": "same length and template, different trucks at each frame; possibly reordered segments"},
+ {"a": "4sZh-AuKeDM", "b": "jQwM-yaYVHg", "label": "re-edit", "confidence": 0.5, "note": "same length, identical frame at 1/2, other frames differ; likely reordered or swapped clips"},
+ {"a": "WCar1lJxWSI", "b": "5tpPhlSi0g8", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical, only thumbnail differs"},
+ {"a": "5vn2fIRNyko", "b": "B-knleftwj4", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical, only thumbnail differs"},
+ {"a": "6LONCX44OfA", "b": "WCar1lJxWSI", "label": "captions", "confidence": 0.55, "note": "same frames; on-screen label text changed (FREIGHT vs FREIGHT / CARGO TRAIN)"},
+ {"a": "7zpzQeK3W2c", "b": "WCar1lJxWSI", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical, only thumbnail differs"},
+ {"a": "wCgV7hyVtA8", "b": "8F9RGIJcS8U", "label": "re-edit", "confidence": 0.6, "note": "same length, identical frames at 1/4 and 1/2; 3/4 differs (manatee vs underwater narwhal footage)"},
+ {"a": "WCar1lJxWSI", "b": "D9aF7EhQXzQ", "label": "re-edit", "confidence": 0.6, "note": "same length, freight and end frames same; middle street footage swapped for tram on white"},
+ {"a": "WCar1lJxWSI", "b": "F5JeA5woRco", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical, only thumbnail differs"},
+ {"a": "WCar1lJxWSI", "b": "xnuUj1JObkw", "label": "re-edit", "confidence": 0.6, "note": "same length, freight and end frames same; middle street footage swapped for tram on white"}
+]

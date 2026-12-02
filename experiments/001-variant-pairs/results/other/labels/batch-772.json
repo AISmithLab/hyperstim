@@ -1,0 +1,12 @@
+[
+{"a": "_dMFseRZn4M", "b": "o7aeobB-h-M", "label": "captions", "confidence": 0.7, "note": "Karaoke vs lyrics version: same Hercules footage and frame, lyric text highlighting differs; small timing offset"},
+{"a": "aNA3ph_45bI", "b": "jc9zWV_yfpI", "label": "re-upload", "confidence": 0.6, "note": "Sing-along vs karaoke version; frames identical, only thumbnail label differs (audio likely instrumental)"},
+{"a": "MiGbYv5u1Xk", "b": "gF5wptsV_wg", "label": "re-upload", "confidence": 0.6, "note": "Instrumental vs sing-along version; frames identical, only thumbnail label differs"},
+{"a": "HCMPIXoXUy8", "b": "6k_nZVZN2JU", "label": "re-upload", "confidence": 0.6, "note": "Sing-along vs karaoke version; frames identical including end card, only thumbnail label differs"},
+{"a": "2fTSI8s2VpY", "b": "35CteWCpRY8", "label": "captions", "confidence": 0.65, "note": "Lyrics vs karaoke version: same animation, different lyric text; small timing offset shifts the 1/4 frame"},
+{"a": "IRsunTlvAao", "b": "8oo1o3rFcOA", "label": "captions", "confidence": 0.7, "note": "Lyrics vs karaoke version: same Pocahontas footage and frame, lyric text styling differs"},
+{"a": "jSj2afpkJqg", "b": "nhNjtwIcdlc", "label": "captions", "confidence": 0.65, "note": "Karaoke vs sing-along: same Little Mermaid footage, lyric text differs; timing offset shifts 1/4 frame"},
+{"a": "bxHnzxoKmnU", "b": "I6DkADo4icM", "label": "captions", "confidence": 0.7, "note": "Karaoke romaji vs sing-along: same backgrounds and characters, lyric text differs slightly"},
+{"a": "EKwiScBQZPk", "b": "XlEU8aYyIpM", "label": "captions", "confidence": 0.55, "note": "Karaoke vs sing-along: same template and characters, lyric boxes; timing differs, frames don't align well"},
+{"a": "FA4JC5u9utE", "b": "L0YlGk01SVY", "label": "captions", "confidence": 0.7, "note": "Karaoke vs lyrics version: same Frozen 2 footage and frame, lyric text differs; new title card"}
+]

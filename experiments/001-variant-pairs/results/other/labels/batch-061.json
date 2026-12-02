@@ -1,0 +1,184 @@
+[
+ {
+  "a": "LzSwV4lHJOY",
+  "b": "0fGfIBRAyWQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same toothbrush finger family song; different characters, rooms and shots"
+ },
+ {
+  "a": "H2S2r-MQ4t0",
+  "b": "bEYiaCzljyo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same balloon finger family song; different scenes and shots"
+ },
+ {
+  "a": "btFWEIJ4G9c",
+  "b": "INycbc5sVV4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same toothbrush song; different characters, rooms and shots"
+ },
+ {
+  "a": "SIQUUS3UzdU",
+  "b": "zLhZDv4-PP0",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same egg farm layout (paint dispensers, big egg centered); new dispenser, sky and egg looks; egg colors at frames differ"
+ },
+ {
+  "a": "zLhZDv4-PP0",
+  "b": "TfUDgJ87fHI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same egg farm layout (paint dispensers, big egg centered); new dispenser, sky and egg looks; egg colors at frames differ"
+ },
+ {
+  "a": "GWzAIpl8iKc",
+  "b": "77v8PEOwfhU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same colors song on the farm; different shots (treasure chest or duck scenes vs paint dispensers)"
+ },
+ {
+  "a": "4_Za8aOFghA",
+  "b": "on74iOXv1gQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same squish ball machine scenes and shots; machine and table recolored, poses differ slightly"
+ },
+ {
+  "a": "sn9wkBv1pGc",
+  "b": "TfUDgJ87fHI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same egg farm layout (paint dispensers, big egg centered); new dispenser, sky and egg looks; egg colors at frames differ"
+ },
+ {
+  "a": "SIQUUS3UzdU",
+  "b": "sn9wkBv1pGc",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same egg farm layout (paint dispensers, big egg centered); new dispenser, sky and egg looks; egg colors at frames differ"
+ },
+ {
+  "a": "Xfnqwyn9IOI",
+  "b": "TfUDgJ87fHI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same colors song; one version has eggs in nests and black-roof barn, different shots"
+ },
+ {
+  "a": "LL0c6W9LTOE",
+  "b": "zLhZDv4-PP0",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same egg farm layout (paint dispensers, big egg centered); new dispenser, sky and egg looks; egg colors at frames differ"
+ },
+ {
+  "a": "cX2Bg7ZVCe4",
+  "b": "LL0c6W9LTOE",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same egg farm layout (paint dispensers, big egg centered); new dispenser, sky and egg looks; egg colors at frames differ"
+ },
+ {
+  "a": "XKO4vXaIeTc",
+  "b": "bEYiaCzljyo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same balloon finger family song; different scenes and shots"
+ },
+ {
+  "a": "cX2Bg7ZVCe4",
+  "b": "SIQUUS3UzdU",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same egg farm layout (paint dispensers, big egg centered); new dispenser, sky and egg looks; egg colors at frames differ"
+ },
+ {
+  "a": "LL0c6W9LTOE",
+  "b": "Xfnqwyn9IOI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same colors song; one version has eggs in nests and black-roof barn, different shots"
+ },
+ {
+  "a": "LL0c6W9LTOE",
+  "b": "TfUDgJ87fHI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same egg farm layout (paint dispensers, big egg centered); new dispenser, sky and egg looks; egg colors at frames differ"
+ },
+ {
+  "a": "SIQUUS3UzdU",
+  "b": "LL0c6W9LTOE",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same egg farm layout (paint dispensers, big egg centered); new dispenser, sky and egg looks; egg colors at frames differ"
+ },
+ {
+  "a": "zLhZDv4-PP0",
+  "b": "Xfnqwyn9IOI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same colors song; one version has eggs in nests and black-roof barn, different shots"
+ },
+ {
+  "a": "LL0c6W9LTOE",
+  "b": "GWzAIpl8iKc",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same colors song on the farm; different shots (treasure chest or duck scenes vs paint dispensers)"
+ },
+ {
+  "a": "SIQUUS3UzdU",
+  "b": "Xfnqwyn9IOI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same colors song; one version has eggs in nests and black-roof barn, different shots"
+ },
+ {
+  "a": "cX2Bg7ZVCe4",
+  "b": "TfUDgJ87fHI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same egg farm layout (paint dispensers, big egg centered); new dispenser, sky and egg looks; egg colors at frames differ"
+ },
+ {
+  "a": "cX2Bg7ZVCe4",
+  "b": "sn9wkBv1pGc",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same egg farm layout (paint dispensers, big egg centered); new dispenser, sky and egg looks; egg colors at frames differ"
+ },
+ {
+  "a": "77v8PEOwfhU",
+  "b": "Xfnqwyn9IOI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same colors song; one version has eggs in nests and black-roof barn, different shots"
+ },
+ {
+  "a": "77v8PEOwfhU",
+  "b": "sn9wkBv1pGc",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same colors song on the farm; different shots (treasure chest or duck scenes vs paint dispensers)"
+ },
+ {
+  "a": "LL0c6W9LTOE",
+  "b": "77v8PEOwfhU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same colors song on the farm; different shots (treasure chest or duck scenes vs paint dispensers)"
+ },
+ {
+  "a": "GWzAIpl8iKc",
+  "b": "zLhZDv4-PP0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same colors song on the farm; different shots (treasure chest or duck scenes vs paint dispensers)"
+ }
+]

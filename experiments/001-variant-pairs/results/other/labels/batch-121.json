@@ -1,0 +1,114 @@
+[
+ {
+  "a": "R9zGSjG7ORQ",
+  "b": "GplwzJ7m2-g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "gdcmVF54TyE",
+  "b": "R9zGSjG7ORQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "R9zGSjG7ORQ",
+  "b": "Ve6q59G1KbM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "gdcmVF54TyE",
+  "b": "Ve6q59G1KbM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "0a5bNzkzyM4",
+  "b": "gdcmVF54TyE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "0a5bNzkzyM4",
+  "b": "Ve6q59G1KbM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "3PjO_98T9H0",
+  "b": "quM-sQ7GDS0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "0a5bNzkzyM4",
+  "b": "GplwzJ7m2-g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "3PjO_98T9H0",
+  "b": "gdcmVF54TyE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "3PjO_98T9H0",
+  "b": "GplwzJ7m2-g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "quM-sQ7GDS0",
+  "b": "GplwzJ7m2-g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "quM-sQ7GDS0",
+  "b": "Ve6q59G1KbM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same O-R episode re-published, same length; 1/4 and 1/2 frames match, 3/4 frame differs (cut or reordered?)"
+ },
+ {
+  "a": "3PjO_98T9H0",
+  "b": "Ve6q59G1KbM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "quM-sQ7GDS0",
+  "b": "R9zGSjG7ORQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "quM-sQ7GDS0",
+  "b": "gdcmVF54TyE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ },
+ {
+  "a": "3PjO_98T9H0",
+  "b": "0a5bNzkzyM4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learn with Dino episodes on shared set and characters; different letters/topic and scenes"
+ }
+]

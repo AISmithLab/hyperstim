@@ -1,0 +1,30 @@
+[
+ {
+  "a": "WfFGP8pyPcU",
+  "b": "uAhuTFGMdQY",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "A is a two-song compilation; its sampled frames don't show B's shots, may hold a different If You're Happy cut"
+ },
+ {
+  "a": "HQ5_LGxFGtY",
+  "b": "lVVcLLXuRk0",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation: baby with gift and park bench vs playroom kids and teacher"
+ },
+ {
+  "a": "HQ5_LGxFGtY",
+  "b": "uAhuTFGMdQY",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation and characters"
+ },
+ {
+  "a": "566IDYcEoSc",
+  "b": "2k2JimtFhvA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "two compilations sharing the Johny Johny segment (same 'Telling lies?' shot), other songs differ"
+ }
+]

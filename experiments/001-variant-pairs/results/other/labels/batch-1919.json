@@ -1,0 +1,72 @@
+[
+ {
+  "a": "lMQcwNZVUO8",
+  "b": "ZanHgPprl-0",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Learn It vs Sing It versions: same kids, classroom scenes vs stage scenes, different animation"
+ },
+ {
+  "a": "JOQD--a225k",
+  "b": "T1oz_d0-HtE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "two Treetop Family songs, same characters and style, different content"
+ },
+ {
+  "a": "klDHM_sxYxs",
+  "b": "oZa415bNvSA",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, cartoon jars vs live puppets, different footage"
+ },
+ {
+  "a": "cm-6n4ChZ78",
+  "b": "wmy1KpoM-R8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "10 Little series: sailboats vs tractors, different content"
+ },
+ {
+  "a": "YtvthuV1UvU",
+  "b": "WryZ9558MMk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "two different craft shorts on the same format"
+ },
+ {
+  "a": "frN3nvhIHUk",
+  "b": "YCf-PGu55Nc",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, cartoon kids vs puppets; food cards similar but mostly different footage"
+ },
+ {
+  "a": "-88_sHRaCaE",
+  "b": "YtvthuV1UvU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "two different craft shorts on the same format"
+ },
+ {
+  "a": "32ysrBC6B6k",
+  "b": "dNBC8jQFgHo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "two different puppet hello songs, same puppets, different scenes"
+ },
+ {
+  "a": "-88_sHRaCaE",
+  "b": "cusyp6ys-Wg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "two different craft shorts on the same format"
+ },
+ {
+  "a": "GzrjwOQpAl0",
+  "b": "9UasekNr8KI",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, claymation 2014 vs new puppet animation 2024, different shots"
+ }
+]

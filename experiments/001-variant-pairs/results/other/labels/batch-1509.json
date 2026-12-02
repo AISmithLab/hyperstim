@@ -1,0 +1,12 @@
+[
+{"a":"5ExTudXYaOU","b":"-gWIPMJoM3E","label":"same-template","confidence":0.7,"note":"same acapella frame template with puppet over still art; different songs (bath routine vs getting dressed)"},
+{"a":"s07ectY2whQ","b":"eKNmBd2uP9E","label":"same-template","confidence":0.6,"note":"same ABC layout template; uppercase review vs lowercase phonics, different words and pictures"},
+{"a":"Om7ckSemwLw","b":"-gWIPMJoM3E","label":"re-edit","confidence":0.55,"note":"same song video likely shown in circle over different still art (puzzle vs bedroom); circle frames not clearly matching"},
+{"a":"BjrgyLTQAPc","b":"LfzQmOhd9i0","label":"same-template","confidence":0.7,"note":"same circle-over-art template; different songs and characters"},
+{"a":"lkg57tdfbfc","b":"11dA4hdaGWI","label":"same-template","confidence":0.75,"note":"draw and color series; different songs (Hickory Dickory Dock vs Bingo)"},
+{"a":"DY8teJggsXo","b":"_xHX7vwPL5Y","label":"same-template","confidence":0.7,"note":"same circle-over-art template; different songs (Fox vs Big and Small)"},
+{"a":"hC1ZUteVzjQ","b":"1QKhmrXH7Ro","label":"re-edit","confidence":0.5,"note":"same song in circle over new still art; circle moments differ, unclear if same source video"},
+{"a":"BhAhKQ34fQk","b":"a69Ff2jWoYg","label":"same-template","confidence":0.75,"note":"alphabet series; letter A vs letter B/C, different content"},
+{"a":"GmYFI-HBRXI","b":"m9hQDfjpkdU","label":"same-template","confidence":0.75,"note":"same letter song layout; O words vs q words"},
+{"a":"H2dmkM-itoI","b":"30qa1LSXccs","label":"same-song","confidence":0.6,"note":"Finger Family vs shapes version; different source animation and still art"}
+]

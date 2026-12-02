@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2nY1ZrjVDmI",
+  "b": "ZJaQ22zaaOM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Guess the Eggs part 1 vs part 2: same series, different content"
+ },
+ {
+  "a": "TakEMK2RCcA",
+  "b": "v--_uIbRsRE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "SjaUFO3FtGk",
+  "b": "c6mcL4-yXN4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "gqrwWqWekBE",
+  "b": "G8yAG1X0l30",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, different thumbnail"
+ },
+ {
+  "a": "B6ORx6iwD2o",
+  "b": "CMBB05MqkjU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same elephant animation; frame at 1/2 shows a different shot, rest matches"
+ },
+ {
+  "a": "xSAjBhgemKQ",
+  "b": "21WQWLSnHZM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "XNsPBZfk3u8",
+  "b": "bVvhAyZ8Z34",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "B5Gjcp2VCZQ",
+  "b": "bVvhAyZ8Z34",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same animation; some shots swapped (goat instead of pink bird, horse close-up), rest identical"
+ },
+ {
+  "a": "2nY1ZrjVDmI",
+  "b": "C7dOtXNLa4g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Guess the Eggs part 1 vs part 3: same series, different content"
+ },
+ {
+  "a": "-va0-2Ki8BU",
+  "b": "IeJ0nFyiceQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, different thumbnail"
+ }
+]

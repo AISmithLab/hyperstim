@@ -1,0 +1,72 @@
+[
+ {
+  "a": "JTMKkzw-kfI",
+  "b": "9rlype9Vbho",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same intro card, different content"
+ },
+ {
+  "a": "9hhrS1DzFS8",
+  "b": "GMVAwOZ6yCM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Johnny Johnny footage, shots in different order, different title card"
+ },
+ {
+  "a": "9rlype9Vbho",
+  "b": "lS2SkMal43Q",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Johnny footage, shots ordered differently"
+ },
+ {
+  "a": "JTMKkzw-kfI",
+  "b": "lS2SkMal43Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same intro card, different content"
+ },
+ {
+  "a": "y2ZkG9HqTnQ",
+  "b": "Y95zEWQf-tc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Johnny footage, different shots at sample points"
+ },
+ {
+  "a": "pdVJIN5t3Ds",
+  "b": "9hhrS1DzFS8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Johnny footage, different order, thumbnail differs"
+ },
+ {
+  "a": "pdVJIN5t3Ds",
+  "b": "GMVAwOZ6yCM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, only thumbnail differs"
+ },
+ {
+  "a": "cwhVzfJKLZk",
+  "b": "y2ZkG9HqTnQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Johnny footage, title card at different point"
+ },
+ {
+  "a": "rzNvnD_h7TQ",
+  "b": "JTMKkzw-kfI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same intro card, different content"
+ },
+ {
+  "a": "OtZKiWN8JTE",
+  "b": "6mNfwoIwBzM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same intro card, different content"
+ }
+]

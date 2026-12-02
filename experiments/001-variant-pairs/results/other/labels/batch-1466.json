@@ -1,0 +1,51 @@
+[
+ {
+  "a": "LIY8eV3Vu9E",
+  "b": "6VQip5MI5d8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "A is Johny Johny with balloons; B is a candy-themed compilation of four songs"
+ },
+ {
+  "a": "yV6GCxwJfP8",
+  "b": "R5JWcL0mfC0",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same ducks and studio footage; B is longer with an added colors section"
+ },
+ {
+  "a": "wzWmsSqokPI",
+  "b": "PckDYwhglP0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "two 20-minute compilations sharing some segments (cow on moon, girl)"
+ },
+ {
+  "a": "VcF76iWHrPA",
+  "b": "R5JWcL0mfC0",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "same ducks footage; B is twice as long with added studio and colors parts"
+ },
+ {
+  "a": "Jvl3sTvKqOw",
+  "b": "1Gg-y2tqy_s",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Incy Wincy travel series: same studio and spider animation, different city and song"
+ },
+ {
+  "a": "7EMT-9qMEfE",
+  "b": "i5cb1RTOevw",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "compilations sharing segments (faces song); B is longer"
+ },
+ {
+  "a": "7EMT-9qMEfE",
+  "b": "PckDYwhglP0",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "compilations with the same characters; possibly shared songs"
+ }
+]

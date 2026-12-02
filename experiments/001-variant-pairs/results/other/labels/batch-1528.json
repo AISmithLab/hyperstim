@@ -1,0 +1,10 @@
+[
+ {"a": "SkI1aIlqrT4", "b": "r9vedCGmL9w", "label": "re-upload", "confidence": 0.6, "note": "Same title and length; same kid shot with same caption; B frames all the same shot, likely same video"},
+ {"a": "XfbN-lAsqBs", "b": "fgm3G_7_XmM", "label": "captions", "confidence": 0.5, "note": "Same title, length, thumbnail and mid shot; lyric text appears on different frames, 1/4 shot differs; may be captions or timing"},
+ {"a": "b0Ou6aNOGcc", "b": "GfgWU3rgJ94", "label": "same-template", "confidence": 0.9, "note": "Different Gecko's Garage episodes (ice cream truck vs helicopter) sharing intro and set"},
+ {"a": "te_jWbc9MmY", "b": "h-3vsFHgq0o", "label": "re-edit", "confidence": 0.55, "note": "Same short layout and banner; thumb, 1/2, 3/4 identical, 1/4 shows a different shot (cat in car)"},
+ {"a": "S37-hYh7vLM", "b": "2yX2jXr0bt0", "label": "same-template", "confidence": 0.9, "note": "Different episodes (mummy truck vs birthday baby truck), same series intro and characters"},
+ {"a": "1bSZgW8GV8Q", "b": "NPapeA6biGE", "label": "re-upload", "confidence": 0.6, "note": "Same 21 s short; thumb, 1/4, 1/2 identical; 3/4 nearby moment of same scene"},
+ {"a": "UStUxOXMYI4", "b": "yugtK1T9MEU", "label": "same-template", "confidence": 0.8, "note": "Different monster truck episodes (orange stuck truck vs blue restyled), same series template"},
+ {"a": "Latag8DTOD8", "b": "gHcW1ot2P9A", "label": "re-upload", "confidence": 0.65, "note": "Same title minus BRAND NEW, same length; intro and 1/2 identical, 3/4 differs, maybe timing"}
+]

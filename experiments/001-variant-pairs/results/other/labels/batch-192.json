@@ -1,0 +1,135 @@
+[
+ {
+  "a": "zK8G79lmlRY",
+  "b": "Qm-UWnv0gwk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same drawing footage and length, but B reaches end screen by 3/4; coloring section cut or sped differently"
+ },
+ {
+  "a": "mhpXrrSBmyI",
+  "b": "Qm-UWnv0gwk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same drawing footage and length, but B reaches end screen by 3/4; coloring section cut or sped differently"
+ },
+ {
+  "a": "kfgyZhXYhFc",
+  "b": "wwbLHcIWkuA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Squishy dinosaur footage, but order differs: B shows outline at 3/4 while A shows end screen"
+ },
+ {
+  "a": "mFkYtD23tKs",
+  "b": "Qm-UWnv0gwk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same drawing footage and length, but B reaches end screen by 3/4; coloring section cut or sped differently"
+ },
+ {
+  "a": "44EgboIoOPY",
+  "b": "yhh5TiZsad0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "dDQjB4E0K6U",
+  "b": "0ssH-Uy7nTU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "W1sMHefADyk",
+  "b": "0ssH-Uy7nTU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "xwtmK0iHZg0",
+  "b": "biWqxNqmwiw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "fmbv4wUV7x4",
+  "b": "243zV3kXyP0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "D07_acbA8_8",
+  "b": "hlzwJ-c2-Hg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "W1sMHefADyk",
+  "b": "qNP9zGimiJM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "dDQjB4E0K6U",
+  "b": "qNP9zGimiJM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "D07_acbA8_8",
+  "b": "yOz6ut14l7g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "IYP6rsa0n_g",
+  "b": "dDQjB4E0K6U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "sc_PgmIU-M4",
+  "b": "W1sMHefADyk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same drawing frames; only the end card differs (Chiki Doodle vs Chiki Art)"
+ },
+ {
+  "a": "oUjIni4l_0I",
+  "b": "W1sMHefADyk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "sc_PgmIU-M4",
+  "b": "dDQjB4E0K6U",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same drawing frames; only the end card differs (Chiki Doodle vs Chiki Art)"
+ },
+ {
+  "a": "oUjIni4l_0I",
+  "b": "dDQjB4E0K6U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "IYP6rsa0n_g",
+  "b": "W1sMHefADyk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title changed"
+ }
+]

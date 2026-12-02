@@ -1,0 +1,58 @@
+[
+ {
+  "a": "vyt2OT0tj8A",
+  "b": "bIowDutpbPc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two planet shorts on same template; stage with microphone vs spaceship, different content"
+ },
+ {
+  "a": "JVgzovEHH5k",
+  "b": "zWrnJFDJ-gY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Mars sports balls short vs long sports balls video; golf shot may be included"
+ },
+ {
+  "a": "0zoO3vIRS2s",
+  "b": "bIowDutpbPc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two planet shorts on same template; Sun/Uranus vs spaceship scenes"
+ },
+ {
+  "a": "W5j5XZt3v0s",
+  "b": "iRh0zi7JaXU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Christmas planet song short vs long Space Christmas video; may share song segment"
+ },
+ {
+  "a": "oVyJFTmeYLs",
+  "b": "EVOJ6ueFqts",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "vertical short cut from long planet sports video; soccer/golf shots"
+ },
+ {
+  "a": "be0UUz1N_48",
+  "b": "W5j5XZt3v0s",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "2020 Christmas planet song short vs 2022 long Christmas compilation; may include it"
+ },
+ {
+  "a": "bIowDutpbPc",
+  "b": "bm4V5iXQ_IU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two planet shorts on same template; spaceship vs track and stage scenes"
+ },
+ {
+  "a": "s1Xo6h0kYHU",
+  "b": "zWrnJFDJ-gY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "older sports balls short vs long sports balls video; possibly shared shots"
+ }
+]

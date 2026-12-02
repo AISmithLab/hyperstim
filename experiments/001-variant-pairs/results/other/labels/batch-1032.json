@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0-I19TELljc",
+  "b": "4RvVo0rSwUc",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode and length; 3/4 frame matches, other sampled frames differ"
+ },
+ {
+  "a": "guEy6_hqpRY",
+  "b": "0PyRSnHBZwE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; 1/4 and 3/4 scenes match"
+ },
+ {
+  "a": "Yt38QJCsvCk",
+  "b": "0PyRSnHBZwE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; 1/4 and 3/4 scenes match"
+ },
+ {
+  "a": "0v4_6ElNhME",
+  "b": "J4_05ls74qU",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode title and length; sampled frames all differ, maybe sampling offset"
+ },
+ {
+  "a": "3x4zJG2hcLI",
+  "b": "srYc8CV-D1E",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode and length; 1/2 and 3/4 frames match"
+ },
+ {
+  "a": "zPLMgKnEaoA",
+  "b": "45GsN0lNbzs",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same episode and length; 1/4 and 1/2 frames match"
+ },
+ {
+  "a": "_sO4DcLEy-0",
+  "b": "65W9dhUzRZE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; 1/2 frame matches, B adds a Super Why opening title thumbnail"
+ },
+ {
+  "a": "TB1nlWgS3HU",
+  "b": "7UYIFPUzv50",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same episode and length; all frames match"
+ },
+ {
+  "a": "D-aOlaPr_S4",
+  "b": "P6UWZhM0xJc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode and length; 1/4 and 1/2 frames match"
+ },
+ {
+  "a": "vYa-2oYpLfk",
+  "b": "GSUFgRTYRuI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; 1/4 and 1/2 scenes match"
+ }
+]

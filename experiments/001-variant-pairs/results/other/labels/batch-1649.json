@@ -1,0 +1,7 @@
+[
+ {"a": "7b11M79iGok", "b": "HGBWO7bMrBM", "label": "re-edit", "confidence": 0.55, "note": "same pig-on-cart and pig-in-swing shots at 1/4 and 3/4; middle/thumb shots differ; possibly cut differently"},
+ {"a": "exFxY9gDlFk", "b": "MxdYe2eLmrM", "label": "re-edit", "confidence": 0.55, "note": "same duck and carrot-kite shots with same lyrics at 1/4 and 3/4; other shots differ (cat vs bunny)"},
+ {"a": "4LJVqwfMQI0", "b": "h2pmob2jvUc", "label": "re-upload", "confidence": 0.4, "note": "same title and thumbnail; B frames all show the thumbnail image, so little to compare"},
+ {"a": "qh4Re8YOnT0", "b": "V5kJl088uLE", "label": "re-upload", "confidence": 0.6, "note": "lyrics vs karaoke version; frames and on-screen lyrics look identical, only KARAOKE tag on thumbnail"},
+ {"a": "hGQUNUwqTsE", "b": "FtxvWbHZnE8", "label": "same-song", "confidence": 0.5, "note": "same song and characters, mostly different shots; cat-in-car shot similar but different background"}
+]

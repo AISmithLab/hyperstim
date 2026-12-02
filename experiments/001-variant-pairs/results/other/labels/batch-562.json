@@ -1,0 +1,72 @@
+[
+ {
+  "a": "GSra0AjuCLc",
+  "b": "-tt0N5UPqrc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "K8Y1Ut2Jd5s",
+  "b": "XPKcCa193Mo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "yw5gP_5FCi8",
+  "b": "sN0ABSv-vjU",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same finger-family short, bear and background recolored blue to yellow"
+ },
+ {
+  "a": "kBFGgskfP6s",
+  "b": "9dBbtLa_Rus",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical"
+ },
+ {
+  "a": "bjxbnSrbfGw",
+  "b": "9dBbtLa_Rus",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical"
+ },
+ {
+  "a": "x_kT-sFVaKo",
+  "b": "-dJ4q9Zlo9Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical incl. end card; title differs"
+ },
+ {
+  "a": "O_PT4YYHB-s",
+  "b": "igRt1hvOVhk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Baby Shark, different lengths and mostly different shots"
+ },
+ {
+  "a": "gwaWQJXm2EY",
+  "b": "YcyfQdPfaFk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, but frames show different fruit characters"
+ },
+ {
+  "a": "-dJ4q9Zlo9Y",
+  "b": "iLnAL1nS7ro",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is an 18s fire-truck cut sharing the bus footage of the 37s A"
+ },
+ {
+  "a": "CCczFTDnRuc",
+  "b": "cAFgJI2c7-4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical"
+ }
+]

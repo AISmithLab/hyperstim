@@ -1,0 +1,65 @@
+[
+ {
+  "a": "4imvS3qpNPg",
+  "b": "YNTtURuRvBU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "YNTtURuRvBU",
+  "b": "6IsWrygWSL4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "cd5Q8vovMrY",
+  "b": "YNTtURuRvBU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "bf89kc6koUI",
+  "b": "YNTtURuRvBU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "NMybj_fDfWA",
+  "b": "0GQxY3Ebr2E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "NMybj_fDfWA",
+  "b": "HFlv7JjTOXI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "NMybj_fDfWA",
+  "b": "tNa062R48gc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "-1kEfNsZw0M",
+  "b": "HFlv7JjTOXI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "-1kEfNsZw0M",
+  "b": "0GQxY3Ebr2E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ }
+]

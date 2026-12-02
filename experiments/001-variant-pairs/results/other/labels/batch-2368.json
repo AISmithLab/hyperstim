@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NqJRs4CvM6M",
+  "b": "9BJxHJGhKaM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "9qmSlZiEGy4",
+  "b": "i70eI28UEBk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "NqJRs4CvM6M",
+  "b": "9qmSlZiEGy4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "PE8YTzs8M3Q",
+  "b": "9qmSlZiEGy4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "hzFOPGiAA9o",
+  "b": "H1vFZ-Gv1T8",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same Ben and Holly scenes, B grey color grade"
+ },
+ {
+  "a": "o0O1lhoCdxc",
+  "b": "9qmSlZiEGy4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "8VtIT07kTxc",
+  "b": "i70eI28UEBk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "rknGp5gxTW4",
+  "b": "9qmSlZiEGy4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "PE8YTzs8M3Q",
+  "b": "i70eI28UEBk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "K0dkrA2zSOM",
+  "b": "h3Q4iEboqcg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same clay shots reordered, new intro card"
+ }
+]

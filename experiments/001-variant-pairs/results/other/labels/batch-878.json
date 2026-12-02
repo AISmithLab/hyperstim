@@ -1,0 +1,72 @@
+[
+ {
+  "a": "EEWYWnnZ8t4",
+  "b": "YUVtbHc8PYU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC Pirates letter shorts on a shared template and intro; different letter content"
+ },
+ {
+  "a": "YUVtbHc8PYU",
+  "b": "ARueQFSmhWk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC Pirates letter shorts on a shared template and intro; different letter content"
+ },
+ {
+  "a": "EEWYWnnZ8t4",
+  "b": "ARueQFSmhWk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC Pirates letter shorts on a shared template and intro; different letter content"
+ },
+ {
+  "a": "zfQgYoAkPc8",
+  "b": "EunzuYfyEbw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC Pirates letter shorts on a shared template and intro; different letter content"
+ },
+ {
+  "a": "TmXyw-p5k14",
+  "b": "ARueQFSmhWk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC Pirates letter shorts on a shared template and intro; different letter content"
+ },
+ {
+  "a": "YUVtbHc8PYU",
+  "b": "TmXyw-p5k14",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC Pirates letter shorts on a shared template and intro; different letter content"
+ },
+ {
+  "a": "muGxmZ7KOmA",
+  "b": "EUDfED45Rxw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC Pirates letter shorts on a shared template and intro; different letter content"
+ },
+ {
+  "a": "TmXyw-p5k14",
+  "b": "EUDfED45Rxw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC Pirates letter shorts on a shared template and intro; different letter content"
+ },
+ {
+  "a": "7fnfTHeFoMo",
+  "b": "IlKT_87cStE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Finley's Factory episodes; same set and intro, different vehicle"
+ },
+ {
+  "a": "muGxmZ7KOmA",
+  "b": "TmXyw-p5k14",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC Pirates letter shorts on a shared template and intro; different letter content"
+ }
+]

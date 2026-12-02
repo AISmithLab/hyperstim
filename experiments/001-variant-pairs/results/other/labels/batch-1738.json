@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NJDdJ46Ic84",
+  "b": "uLBMacIWyik",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "Ufn3SALwBFw",
+  "b": "KjT8B3t4oog",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "body/face parts games, different shots"
+ },
+ {
+  "a": "dAXV1szgrDg",
+  "b": "-2asPS_Cp7E",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "body-part games, different shots"
+ },
+ {
+  "a": "o1YNa3BjMd4",
+  "b": "YnlFictaaQs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "both color games, different animation"
+ },
+ {
+  "a": "uLBMacIWyik",
+  "b": "UOSZFxMU5wQ",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "uLBMacIWyik",
+  "b": "pn6xpEHjLQY",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "dAXV1szgrDg",
+  "b": "pn6xpEHjLQY",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "Ufn3SALwBFw",
+  "b": "jT3nelnowx0",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "CHLUMJ1wd04",
+  "b": "o1YNa3BjMd4",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "b_mrQzGh28s",
+  "b": "jT3nelnowx0",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ }
+]

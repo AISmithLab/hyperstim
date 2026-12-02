@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YR8q9HPpliM",
+  "b": "2QTCCcRbVSU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Kids Wiki series: witches vs trolls, same intro style, different content"
+ },
+ {
+  "a": "_LfY3JMIOD0",
+  "b": "BGIzMur6gt8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Nikki science series, same lab set and characters; lava lamp vs elephant toothpaste"
+ },
+ {
+  "a": "_LfY3JMIOD0",
+  "b": "tJAZiUIv8qU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Nikki science series, same lab set; lava lamp vs pumpkin volcano, different shots"
+ },
+ {
+  "a": "I4J-LSPjB7k",
+  "b": "fVRsQctHGNA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Nikki science series, same set; cloud in a bottle vs color changing flowers"
+ },
+ {
+  "a": "cYHJ6BoMs9M",
+  "b": "t3Zhv--klvA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Alphabet song part 1 vs part 2: same frog and lizard characters, different letters and scenes"
+ },
+ {
+  "a": "dVkdroh9KKg",
+  "b": "eI6vS_QVupY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Nikki's Wiki series: cartoons vs dogs, same host character, different content"
+ },
+ {
+  "a": "Zg64Mx_ie1E",
+  "b": "K8gU048po8A",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Nikki Show series: ice cream vs rainbow, same template, different content"
+ },
+ {
+  "a": "fVRsQctHGNA",
+  "b": "zYPoQlWqodQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Nikki science series: color flowers vs s'mores, different scenes"
+ },
+ {
+  "a": "ASVU5SvbSYo",
+  "b": "fVRsQctHGNA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Nikki science series: unicorn slime vs color flowers, same set, different content"
+ },
+ {
+  "a": "oi797VmQJpA",
+  "b": "dVkdroh9KKg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Nikki's Wiki series: jungle safari vs cartoons, different content"
+ }
+]

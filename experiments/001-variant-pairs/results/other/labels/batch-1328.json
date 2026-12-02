@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kuSD0jDfzIA",
+  "b": "Y3VSaurEubg",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Despicable Me 3: revolution scene vs jail scene; different footage"
+ },
+ {
+  "a": "hiL5H_YCwmc",
+  "b": "oE3DY-jaaIE",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Angry Birds 2: different scenes of the same film, no shared footage seen"
+ },
+ {
+  "a": "EP7bq4bd-Sc",
+  "b": "xujdglIby9U",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Kung Fu Panda 4: different scenes of the same film, no shared footage seen"
+ },
+ {
+  "a": "L2XgAUlOJ3A",
+  "b": "NQ8IcN0Opr4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same American Idol scene, same thumbnail and shots; B 25 s longer with extra shots and 4K network banner"
+ },
+ {
+  "a": "kuSD0jDfzIA",
+  "b": "NQ8IcN0Opr4",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Despicable Me 3: revolution scene vs American Idol scene"
+ },
+ {
+  "a": "dI-3c32sGZ0",
+  "b": "LlyP2h4k58A",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Kung Fu Panda 3: jade zombies vs palace battle; different scenes of the same film, no shared footage seen"
+ },
+ {
+  "a": "NXv5qngUEzo",
+  "b": "xujdglIby9U",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Kung Fu Panda 4: different scenes of the same film, no shared footage seen"
+ },
+ {
+  "a": "LlyP2h4k58A",
+  "b": "Zp6qeuhzEmw",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Kung Fu Panda 3: different scenes of the same film, no shared footage seen"
+ },
+ {
+  "a": "dI-3c32sGZ0",
+  "b": "Zp6qeuhzEmw",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Kung Fu Panda 3: different scenes of the same film, no shared footage seen"
+ },
+ {
+  "a": "HPZxC2Z_xUQ",
+  "b": "jzFVJYmBaEM",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Smurfs Lost Village: different scenes of the same film, no shared footage seen"
+ }
+]

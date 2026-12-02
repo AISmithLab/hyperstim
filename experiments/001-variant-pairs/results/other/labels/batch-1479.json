@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QgbqC97egDs",
+  "b": "QXwxbuyt_r0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Neo's World episodes, Halloween hospital vs dentist; same characters, different content"
+ },
+ {
+  "a": "QgbqC97egDs",
+  "b": "x0096PNMGbY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Neo's World episodes, Halloween vs baby care; different content"
+ },
+ {
+  "a": "MJ3GX4j7gQc",
+  "b": "rLr_xT0MVpk",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Play-safe songs series, different characters and scenes"
+ },
+ {
+  "a": "0qeWK9QOo2U",
+  "b": "xBtAuj2GYf0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Neo's World police episodes, different content"
+ },
+ {
+  "a": "szjfqBvgrzc",
+  "b": "Ec4aGLiw7q4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same length, frames identical at all three points; only title and thumbnail changed"
+ },
+ {
+  "a": "VyM1uF66emQ",
+  "b": "0T-I0Do6rOo",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Bath song, different animation (kittens vs unicorn and panda)"
+ },
+ {
+  "a": "z-j5pe966_M",
+  "b": "All2ZGkkTKo",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Monster car series with Trouble Maker, different stories"
+ },
+ {
+  "a": "2lexnCgORDY",
+  "b": "x0096PNMGbY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Neo's World episodes, ambulance vs baby care"
+ },
+ {
+  "a": "ZWkzY2gDcPs",
+  "b": "ROAPp8GP8hk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Panda drawing-board episodes, sailboat vs carrot"
+ },
+ {
+  "a": "JGG9JIGEM9k",
+  "b": "mbcGm117ABw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Ice cream color songs, completely different animation and characters"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "JSx4AQSWF8c",
+  "b": "wgUnbXGw3uI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout, new title"
+ },
+ {
+  "a": "Gjp9g9F-9Tc",
+  "b": "cZ6NtLHfgOY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout, new title"
+ },
+ {
+  "a": "esP9bPxKya8",
+  "b": "KgdJ0OSU93c",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout, new title"
+ },
+ {
+  "a": "hRz7XOgI7zE",
+  "b": "8KLYIG1R1eU",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same thumb, 1/2 and 3/4 frames; 1/4 frame a different moment, maybe slight timing shift"
+ },
+ {
+  "a": "fw70Z9cn7RM",
+  "b": "0nR-aDjlJUw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and lyrics, same title"
+ },
+ {
+  "a": "yhDqgj-JrTk",
+  "b": "H3fpPpgzKGs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout, new title"
+ },
+ {
+  "a": "5IPOBc2BSUQ",
+  "b": "_vUHf2FzawQ",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "identical frames at all positions; A 13 s longer, likely extra end card"
+ },
+ {
+  "a": "1CMkInEh0ZM",
+  "b": "tO6m22joSg0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout"
+ },
+ {
+  "a": "tw3RuPftaFI",
+  "b": "LkBZkG0gcvo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout, new title"
+ },
+ {
+  "a": "HabS9yXaFtE",
+  "b": "CDtkiSPimUM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Morphle toy episodes, same length"
+ }
+]

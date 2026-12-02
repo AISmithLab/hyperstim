@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Aoixr19jIKs",
+  "b": "vrzBGogmeXs",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Same emoji animation; most frames identical, B's angry section redrawn red with fire emojis"
+ },
+ {
+  "a": "aIKuudlzs44",
+  "b": "BqV4gCKOHFg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Farm Animal Series episodes about chicks, different animation"
+ },
+ {
+  "a": "4s3nhFnl0aM",
+  "b": "aIKuudlzs44",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Farm Animal Series episodes, different songs and animation"
+ },
+ {
+  "a": "gSIAuK2fLMQ",
+  "b": "kf0hisJE_BY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Sharing shorts with same characters, pizza vs car content"
+ },
+ {
+  "a": "NKEKYkn6NVM",
+  "b": "-5cakyw-JKs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same monkeys song layout; pink two-monkey shot looks shared, other shots differ in color and number"
+ },
+ {
+  "a": "rGywq5FG8oo",
+  "b": "vrzBGogmeXs",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Both about Lia being angry, mostly different animation"
+ },
+ {
+  "a": "TJ5KTM7r5Zo",
+  "b": "dimtyaG3A-0",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same wash-the-car shot structure, police car swapped for garbage truck; unclear how much motion is shared"
+ },
+ {
+  "a": "Ggw785ZfGZc",
+  "b": "ODobsSqKX6c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Itchy song story and characters, frames at different moments; possibly a recut"
+ },
+ {
+  "a": "Cnk0Bn_L4ek",
+  "b": "4UPfUcJEiTc",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Long jobs finger family compilation contains the short's crossing scene"
+ },
+ {
+  "a": "KeJ95smsBpI",
+  "b": "lNiUOcW430w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Factory shorts sharing the opening machine shot, donuts vs lollipops"
+ }
+]

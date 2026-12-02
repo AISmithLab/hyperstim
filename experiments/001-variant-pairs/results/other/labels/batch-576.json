@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4KuNfIZUQik",
+  "b": "VQHJHw0aY7k",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same sick-baby song, different animation and scenes"
+ },
+ {
+  "a": "uGG1xsI8eVg",
+  "b": "cyWxBqZAsLc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same duck short set; shared walking shot, other shots from different verses / duck colors"
+ },
+ {
+  "a": "uGG1xsI8eVg",
+  "b": "K2yWegN_7ac",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same duck short set and shots, different verse excerpts; close-ups differ"
+ },
+ {
+  "a": "JBLaZqKhCQs",
+  "b": "-48SscaAB58",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same bus song, different shots and characters"
+ },
+ {
+  "a": "fD9PkXXaVM8",
+  "b": "LEDzy9WR1vA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "shared kitchen dad shot; other parts show living room scenes not in A"
+ },
+ {
+  "a": "8ur3yRA0ErE",
+  "b": "RVnZtUuG5II",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is 12-minute compilation containing the Muffin Man video"
+ },
+ {
+  "a": "FTXKIkEfepY",
+  "b": "fD9PkXXaVM8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Johny Johny song, different animation"
+ },
+ {
+  "a": "DX6P63Slkv0",
+  "b": "YysYUKQOI_8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "animal sound shorts on same farm template, pig vs sheep"
+ },
+ {
+  "a": "cyWxBqZAsLc",
+  "b": "K2yWegN_7ac",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same duck short shots (water, red duck on leaf), different cuts"
+ },
+ {
+  "a": "wF79jlwq5wY",
+  "b": "4KuNfIZUQik",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same sick-baby song, different animation"
+ }
+]

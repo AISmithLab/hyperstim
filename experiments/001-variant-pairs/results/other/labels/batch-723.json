@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4Yx4MnsHdFc",
+  "b": "O_PT4YYHB-s",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same shark shot recolored red vs pink and same boat shot; B much longer"
+ },
+ {
+  "a": "ACW-R4LqOMg",
+  "b": "kAEhWgPPcpI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Finger family shorts: lollipops vs balloons, different art"
+ },
+ {
+  "a": "k7lUNkofsH8",
+  "b": "aWdbaUcMG6Q",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same opening shot; B shorter with different later shots"
+ },
+ {
+  "a": "diAo16AOnMo",
+  "b": "EPXT7twQMm8",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same song, 2D Kids Camp vs 3D farmer animation"
+ },
+ {
+  "a": "ACW-R4LqOMg",
+  "b": "BLekRfYAaHw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Finger family shorts: lollipops vs balloons, different art"
+ },
+ {
+  "a": "cOOVJfN_TLM",
+  "b": "YoeNTBGNWe0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Balloon finger family shorts, different shots and focus color"
+ },
+ {
+  "a": "hMRWxKWCvNk",
+  "b": "Pz7hTSNrRo8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same where-are-you balloon layout, balloon recolored blue vs red; shots may differ"
+ },
+ {
+  "a": "YDqVdV4ehCk",
+  "b": "EPXT7twQMm8",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Same song, 3D baby vs 3D farmer animation"
+ },
+ {
+  "a": "cOOVJfN_TLM",
+  "b": "QC766RdtqnQ",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Balloon finger family shorts, different shots and focus color"
+ },
+ {
+  "a": "gwaWQJXm2EY",
+  "b": "KLcSxbgYUnQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same fruit song, different art style and layout"
+ }
+]

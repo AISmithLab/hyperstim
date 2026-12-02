@@ -1,0 +1,12 @@
+[
+ {"a": "m9tNgU_OvIc", "b": "Bgob9KaOWKc", "label": "dub", "confidence": 0.85, "note": "same frames; Indonesian/Malay title vs English title, language versions"},
+ {"a": "M55mgyU7EXs", "b": "pylvy8QmdaA", "label": "dub", "confidence": 0.5, "note": "identical frames and title; day-apart posting pattern suggests Malay vs Indonesian versions, else re-upload"},
+ {"a": "_Sr5yHDnn-A", "b": "o4rwPBu4hR4", "label": "re-upload", "confidence": 0.85, "note": "identical frames, captions and title"},
+ {"a": "3RJ9MUIlJk8", "b": "1CW-DV6oQU8", "label": "same-template", "confidence": 0.7, "note": "different Teen Titans Go episodes, same characters and series"},
+ {"a": "MrHWjYg1rG8", "b": "2gRGINHDzQw", "label": "dub", "confidence": 0.65, "note": "same trailer; A has Indonesian subtitles, B none; language versions posted minutes apart"},
+ {"a": "2gRGINHDzQw", "b": "LJURZY2-Hxo", "label": "dub", "confidence": 0.5, "note": "same trailer, frames identical; likely separate language versions posted minutes apart"},
+ {"a": "rXY5CUL_KyY", "b": "FKLFYJcFL00", "label": "re-upload", "confidence": 0.85, "note": "identical frames and subtitles; title differs only by emoji and channel tag"},
+ {"a": "MrHWjYg1rG8", "b": "LJURZY2-Hxo", "label": "dub", "confidence": 0.65, "note": "same trailer; A has Indonesian subtitles, B none; language versions"},
+ {"a": "_q1jtGlgEl8", "b": "Cc9n9SMGOzs", "label": "dub", "confidence": 0.65, "note": "identical frames; Malay vs Indonesian titles, regional language versions"},
+ {"a": "qHJYQ1BBlpU", "b": "A6XCIgi410g", "label": "dub", "confidence": 0.85, "note": "same episode clip; English vs Indonesian title"}
+]

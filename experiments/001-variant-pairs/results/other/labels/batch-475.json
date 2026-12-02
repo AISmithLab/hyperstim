@@ -1,0 +1,23 @@
+[
+ {
+  "a": "QZhTneH4HkA",
+  "b": "vFEMnnFp30c",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation and setting"
+ },
+ {
+  "a": "w6lLzWfNCLQ",
+  "b": "mowbsly92VM",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same pond animation; A has lyrics, B none visible; framing slightly differs"
+ },
+ {
+  "a": "w6lLzWfNCLQ",
+  "b": "q9bxLVmOqp0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same channel pond set, different song (frogs vs ducks) and scenes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "j4eje7QIvl8",
+  "b": "jyN-02cEg5E",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Two Woody Woodpecker shorts from different episodes; different shots and characters"
+ },
+ {
+  "a": "vr8eILuitzU",
+  "b": "AOVN7H41CJ8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Chilly Willy compilation, same title and length; frames identical, thumbnail differs"
+ },
+ {
+  "a": "h0TcY0Biu34",
+  "b": "C41QRCQvwAQ",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Same title and length but sampled frames differ; likely same episode, frames taken at other moments"
+ },
+ {
+  "a": "h0TcY0Biu34",
+  "b": "ccD-V6rSuS0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same episode, same length; all three frames identical, only thumbnail and title emoji differ"
+ },
+ {
+  "a": "fihjJJa8eHQ",
+  "b": "axsucTs7gMk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different Woody shorts: Winnie and taxi vs fox at a picnic"
+ },
+ {
+  "a": "vAQM2NiO_j8",
+  "b": "4Adk7twODFQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different Woody shorts: scout babysitting vs woodpecker trap"
+ },
+ {
+  "a": "dqXEna5MaBw",
+  "b": "pBcqZqU5YSE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length, one identical frame (icicle man) at 3/4; other frames differ, may be recut from same episode"
+ },
+ {
+  "a": "9LpWXuiMQEA",
+  "b": "kG51GZEZ1s8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same compilation title and length; 3/4 identical, 1/4 and 1/2 differ, segments maybe reordered"
+ },
+ {
+  "a": "kUa80vIbTco",
+  "b": "pMQDXYDgBFU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different Woody shorts: horse thief vs press/horse rider scenes"
+ },
+ {
+  "a": "p0BieSRaTR0",
+  "b": "pu9Ie5WkE8U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different Woody shorts: queen/trumpet scenes vs barber scenes"
+ }
+]

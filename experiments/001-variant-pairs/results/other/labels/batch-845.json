@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0Qcz8upOVL4",
+  "b": "rKk-s4KfQUY",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Part 2: similar shots (bus interior, kids at windows) with bus colors and kids swapped; needs measuring"
+ },
+ {
+  "a": "sMPX05mqxRw",
+  "b": "K3XTRqJKMeY",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Part 2 of Classics: similar shots with yellow/purple bus swapped and kids changed; needs measuring"
+ },
+ {
+  "a": "aTvxMP8Wo9M",
+  "b": "Bb9g3GeQwos",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Jobs Song, different animation (new classroom and teacher scenes)"
+ },
+ {
+  "a": "2XkjavBZfXs",
+  "b": "QjRzFyXKiPs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames at all positions"
+ },
+ {
+  "a": "EBH1Z1Arw5M",
+  "b": "9E-zl8Na-64",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, same on-screen lyrics"
+ },
+ {
+  "a": "wXJ1EVs1Nw0",
+  "b": "tiBXK1qW1lI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames at all positions"
+ },
+ {
+  "a": "-c1uxVXVueY",
+  "b": "nEit5SxXHdE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Johny Johny series parts, different story and scenes"
+ },
+ {
+  "a": "aIsDoBXYc0Y",
+  "b": "dzXOg_8Qneo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter tracing series, different letters"
+ },
+ {
+  "a": "wYP3yQv_BbI",
+  "b": "aVqTVbFN7vk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames at all positions"
+ },
+ {
+  "a": "WsXgYl54uVQ",
+  "b": "cNlVH5-jH1Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans feelings series, different songs and scenes"
+ }
+]

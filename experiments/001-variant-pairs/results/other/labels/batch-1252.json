@@ -1,0 +1,23 @@
+[
+ {
+  "a": "mabcdr-XLf0",
+  "b": "2XFRmtnVqGA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Oscar's Oasis episodes"
+ },
+ {
+  "a": "V2YvTXV3hAA",
+  "b": "2XFRmtnVqGA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Oscar's Oasis episodes"
+ },
+ {
+  "a": "V2YvTXV3hAA",
+  "b": "qw5tow5V6Ts",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Oscar's Oasis episodes"
+ }
+]

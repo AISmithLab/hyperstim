@@ -1,0 +1,65 @@
+[
+ {
+  "a": "U2s3xv32VNM",
+  "b": "vwzme39DGa4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames at 1/2 and 3/4; 1/4 shows a different finger (yellow vs green), likely a small offset; new thumbnail"
+ },
+ {
+  "a": "U2s3xv32VNM",
+  "b": "ns5zW6wbhCo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames at 1/2 and 3/4; 1/4 shows a different finger (yellow vs green), likely a small offset; new thumbnail"
+ },
+ {
+  "a": "b4GW1MTUiDw",
+  "b": "Tul8Yxicp2k",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical thumbnail and frames, same length and title"
+ },
+ {
+  "a": "V10oZngGqnA",
+  "b": "zDe5Cxgoy0A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical thumbnail and frames, same length and title"
+ },
+ {
+  "a": "h8oob8_79EE",
+  "b": "KK86nIWB2iM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical thumbnail and frames, same length and title"
+ },
+ {
+  "a": "hdvV4xTSKkg",
+  "b": "TKC64mefiBE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical thumbnail and frames, same length and title"
+ },
+ {
+  "a": "TeulpEgR0VM",
+  "b": "5URyjEg3EK0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same thumb, 1/4 and 1/2 frames; 3/4 shows a dinosaur instead of an elephant, maybe a swapped shot"
+ },
+ {
+  "a": "DS8LPOVLVZQ",
+  "b": "YsL1w83jBgw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames and length, only the title changed"
+ },
+ {
+  "a": "oWnazVMabl8",
+  "b": "nF7Dli-sqw0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length, same characters and props, but different frames at each point; maybe reordered shots"
+ }
+]

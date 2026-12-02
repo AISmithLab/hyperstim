@@ -1,0 +1,72 @@
+[
+ {
+  "a": "dwLVLQ9dLfU",
+  "b": "6jMfSQpsqqw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shares the T-rex opening shot only"
+ },
+ {
+  "a": "cCU_L-PN1Lk",
+  "b": "erBXapO_6UM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "ioFk4cJk_Xg",
+  "b": "LCEYIjRHCx8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same ranger footage, shorter cut"
+ },
+ {
+  "a": "M_17Uesbfs0",
+  "b": "fay0KWZWWnw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "_oYx9d1JWgY",
+  "b": "aEADGLy3MkY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "uhpLzZ1XdaI",
+  "b": "9hYo1v4S9Q4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "KuAtDi2N06w",
+  "b": "6wY9wHxwdkA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "KTqIzZbhclQ",
+  "b": "aEADGLy3MkY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "Jwt2mahsGGE",
+  "b": "QHXlBLJy6tY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "66LV6fRF19U",
+  "b": "Q_xOAzgxOr0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ }
+]

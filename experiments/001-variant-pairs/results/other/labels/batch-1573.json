@@ -1,0 +1,10 @@
+[
+{"a":"zXG2SJpOQeU","b":"nEdE721ek4c","label":"same-template","confidence":0.7,"note":"Finger family series: jobs version vs emoji version (longer compilation); different content, same kids and format"},
+{"a":"493NigyHWBg","b":"5WDFYuCmBgY","label":"same-song","confidence":0.6,"note":"Same 'go away' song pattern, wolf mask vs dino costume; frames show different live-action shots"},
+{"a":"493NigyHWBg","b":"EGTBS7S0kzg","label":"shared-segments","confidence":0.8,"note":"B is a 15+ min compilation starting with A, same thumbnail; other songs added"},
+{"a":"FBLfr87IFyw","b":"Fbsmc2H3w7U","label":"shared-segments","confidence":0.85,"note":"B is 8+ min compilation; its 1/4 frame matches A's opening shot, then other songs"},
+{"a":"Hlajl22dSo8","b":"zt7w_w8cgQc","label":"shared-segments","confidence":0.8,"note":"B is 12+ min compilation led by A, same thumbnail; other songs added"},
+{"a":"BXPw0JcFBMU","b":"f4QiO1j_Anc","label":"shared-segments","confidence":0.8,"note":"B is 11+ min compilation led by A, mirrored thumbnail; other songs added"},
+{"a":"cspufd_hmYk","b":"wgaLHdrAU8E","label":"shared-segments","confidence":0.85,"note":"B is 11+ min compilation; its 1/4 frame matches A's duck wheel shot, then other songs"},
+{"a":"zXG2SJpOQeU","b":"mmDosPj-jOw","label":"shared-segments","confidence":0.85,"note":"B is 10+ min compilation; its 1/4 frame matches A's finger family shot, then other songs"}
+]

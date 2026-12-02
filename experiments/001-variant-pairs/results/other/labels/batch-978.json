@@ -1,0 +1,16 @@
+[
+ {
+  "a": "VUCms5fsXTk",
+  "b": "exVnlaazAk4",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "both Baby Shark songs, different footage"
+ },
+ {
+  "a": "VMzQWWUfmKw",
+  "b": "VXrV8eF6sWU",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "'No more...' series, same host, different footage"
+ }
+]

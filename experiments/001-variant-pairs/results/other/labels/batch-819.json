@@ -1,0 +1,23 @@
+[
+ {
+  "a": "e9FDQsDvhZE",
+  "b": "KZf5xIX3UCc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same characters as toys, different song: knitted toys in a room vs clowns at a circus"
+ },
+ {
+  "a": "8cpEDwcFKRc",
+  "b": "qZV9uvgWdjU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Christmas puzzle Shorts format, different puzzles and scenes in the frames"
+ },
+ {
+  "a": "_QNbbE5hb5U",
+  "b": "e9FDQsDvhZE",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Similar copy-the-dance idea with performers beside a toy, but robots on stage vs knitted dolls in a room; poses only loosely alike"
+ }
+]

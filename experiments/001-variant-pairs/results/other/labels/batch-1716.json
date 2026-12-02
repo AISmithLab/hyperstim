@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DARlpr6PyiQ",
+  "b": "xa5n-7ymuBs",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same trailer footage; one has 'In Cinemas' release text overlay, other without"
+ },
+ {
+  "a": "ySWWdB9P4Lo",
+  "b": "UC6MJNB_vMI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical shorts; only title differs"
+ },
+ {
+  "a": "XncqsRm8zTY",
+  "b": "oE0Iq4unlu0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "different movie promo clips sharing some footage at the end"
+ },
+ {
+  "a": "XGOgvc6yiCo",
+  "b": "Ry_nuOKdOuI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only title differs"
+ },
+ {
+  "a": "EQpwL5n0blg",
+  "b": "_ybb9QBvTIk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Mother's vs Father's Day episodes, different animation on a shared format"
+ },
+ {
+  "a": "q9n8APhZUfk",
+  "b": "tjbcG3Y_xws",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames; only title differs"
+ },
+ {
+  "a": "mMqllnIAI0I",
+  "b": "ei_XISVxDhE",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same dance layout and motion, character swapped (Bora vs Brody)"
+ },
+ {
+  "a": "xXso_TSrL5c",
+  "b": "DJD-nv1DLuE",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different animation and scenes"
+ },
+ {
+  "a": "yvQR8zkKC34",
+  "b": "TL4-ler-qfY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "app promo videos with different footage, same title"
+ },
+ {
+  "a": "GyKbh1Oi5Fs",
+  "b": "OaQA9ZG8z_c",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same boo-boo footage with dad, shots cut or ordered differently"
+ }
+]

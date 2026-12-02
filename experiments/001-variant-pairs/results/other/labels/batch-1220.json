@@ -1,0 +1,51 @@
+[
+ {
+  "a": "A4AP3rsCtoE",
+  "b": "fwUcvycyFL0",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Different songs and animation"
+ },
+ {
+  "a": "ifeIHLoe7QQ",
+  "b": "2SVB_jVZ6_M",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "Same street shot with bus recolored red to blue; other frames differ, share unclear"
+ },
+ {
+  "a": "hsFflKLxRFM",
+  "b": "A2kjZ-5LykU",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Different songs and animation"
+ },
+ {
+  "a": "6utIBODMbvY",
+  "b": "g2p0iHQoy9I",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Different songs and animation"
+ },
+ {
+  "a": "A2kjZ-5LykU",
+  "b": "gmbEmWUXsxw",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Different songs and animation"
+ },
+ {
+  "a": "vvVMPfy-5Lg",
+  "b": "A2kjZ-5LykU",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Different songs and animation"
+ },
+ {
+  "a": "fEI1QvwfGrM",
+  "b": "uU28xfunzDo",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Different songs and animation"
+ }
+]

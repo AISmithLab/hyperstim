@@ -1,0 +1,93 @@
+[
+ {
+  "a": "2G7uU5hPo1U",
+  "b": "7fqHrHyXjgY",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same song and most shots (strongman, clown); 1/4 shows a different shot with different lyrics; new title"
+ },
+ {
+  "a": "TVT-b-2baeE",
+  "b": "AFHXWyYcN78",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same animation (Napkin Man, ostrich, crocodile) reframed vertically inside a blurred dark border; order unclear"
+ },
+ {
+  "a": "RWgWP1kcybA",
+  "b": "vbo81bvK_bM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail and title changed"
+ },
+ {
+  "a": "RbVgHZHJQTw",
+  "b": "u0TU7fWgxzk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Napkin Man series, different songs and scenes"
+ },
+ {
+  "a": "hweoPMKj51U",
+  "b": "RWgWP1kcybA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Napkin Man series, different songs and scenes"
+ },
+ {
+  "a": "yKbByB_CR9o",
+  "b": "CAruwq-ANM0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Napkin Man series, different songs and scenes"
+ },
+ {
+  "a": "4pp2pP5YeIo",
+  "b": "G6v-rYWzJYw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Daniel Tiger sing-alongs share an opening treehouse shot, otherwise different scenes"
+ },
+ {
+  "a": "4X-kR1xlYxU",
+  "b": "gI-Qc8N-D0c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Karma's World songs, different scenes"
+ },
+ {
+  "a": "TVT-b-2baeE",
+  "b": "DhzRNoZk56c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same animation as A reframed vertically inside a blurred dark border, same day upload"
+ },
+ {
+  "a": "2G7uU5hPo1U",
+  "b": "SFLGzIThPrs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Napkin Man series, different songs and scenes"
+ },
+ {
+  "a": "2G7uU5hPo1U",
+  "b": "hFc20s1Z_EY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Napkin Man series, different songs and scenes"
+ },
+ {
+  "a": "yKbByB_CR9o",
+  "b": "DhzRNoZk56c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Napkin Man series, different songs; B is a vertical reframe of another episode"
+ },
+ {
+  "a": "7fqHrHyXjgY",
+  "b": "hFc20s1Z_EY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Napkin Man series, different songs and scenes"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "JnJ_WHOJypU",
+  "b": "p6yuvph8UCA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Live-action toy video, same title; 1/2 frame identical, thumbnail near-identical, 3/4 differs; likely trimmed/recut copy"
+ },
+ {
+  "a": "uZvqF68xGIU",
+  "b": "NQx7FmWJZ-Y",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Different play-doh videos: numbers cutters vs Christmas cookie cutters; no shared footage"
+ },
+ {
+  "a": "npqZcBByX_8",
+  "b": "1cbp2SOvWhw",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same smiley play-foam footage at 1/2; B is about half as long, a shorter cut"
+ },
+ {
+  "a": "6YUIMJ5na-I",
+  "b": "jtQHHliRURg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Body-paint finger family series; different finger puppets (superheroes vs Frozen) and different footage"
+ },
+ {
+  "a": "tfICv-4d6-c",
+  "b": "7iYbjCyeYAQ",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same cups-and-balls surprise format, different toys and footage"
+ },
+ {
+  "a": "ARkTDkgy2zA",
+  "b": "jtQHHliRURg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Body-paint finger family series; Disney princesses vs Frozen, different footage"
+ },
+ {
+  "a": "p6yuvph8UCA",
+  "b": "Df1zxKuD-VY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Squishy balls and microwave surprise format, but different footage and toys"
+ }
+]

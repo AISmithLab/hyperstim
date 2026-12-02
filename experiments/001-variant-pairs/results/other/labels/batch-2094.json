@@ -1,0 +1,12 @@
+[
+{"a":"ETHEpwVQIsg","b":"UfdjJSoiGeM","label":"re-upload","confidence":0.85,"note":"same live-action short, frames identical; new title"},
+{"a":"aq5s8sMvo30","b":"grmWvtabjMA","label":"same-template","confidence":0.7,"note":"counting shorts series: trees in jungle set vs toy cars in a room, different footage"},
+{"a":"BuyKI3UVjdo","b":"AmdlGh_lhPw","label":"re-upload","confidence":0.75,"note":"same unboxing footage; only new thumbnail and title"},
+{"a":"9DOSteMvfqw","b":"f_XzjTnfKas","label":"re-upload","confidence":0.85,"note":"same vet check-up footage, frames identical"},
+{"a":"x886L2ZpmgU","b":"HTvgnrfmLPo","label":"re-upload","confidence":0.85,"note":"same toy slide footage incl. Bye card, frames identical"},
+{"a":"x886L2ZpmgU","b":"8s13XXjTShc","label":"re-edit","confidence":0.55,"note":"same set and some same shots, but reordered with Bye card early and a new standing shot; unsure"},
+{"a":"J3ZAZWXTq54","b":"tyISqiQn_ig","label":"re-upload","confidence":0.7,"note":"same tunnel spinning footage with star halo; frames match, one moment slightly off"},
+{"a":"grmWvtabjMA","b":"0n9rQsNSgGI","label":"re-upload","confidence":0.75,"note":"same toy car counting footage; only a small logo watermark added"},
+{"a":"Vbozp1dq0BQ","b":"Gc1SA9tot0U","label":"same-template","confidence":0.7,"note":"magic trick series with same guest and set; dice cards vs cups trick, different footage"},
+{"a":"EshwpTt_VVM","b":"C1gCElI-FjE","label":"re-edit","confidence":0.55,"note":"same paper craft footage; animated Meekah ending clip differs (standing vs jumping)"}
+]

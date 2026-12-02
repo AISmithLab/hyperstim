@@ -1,0 +1,72 @@
+[
+ {
+  "a": "X0mIjjsNT_E",
+  "b": "3mP2WbKXK98",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "short episode inside a long compilation"
+ },
+ {
+  "a": "oIscZ_H4cKk",
+  "b": "9alom55rSoc",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "short episode inside a long compilation"
+ },
+ {
+  "a": "kmFnTJkoHUo",
+  "b": "oIscZ_H4cKk",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "long compilation contains the short episode"
+ },
+ {
+  "a": "3pQwPuaAOfg",
+  "b": "k7RkpTexhLc",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "longer video with other episodes; shared Christmas episode"
+ },
+ {
+  "a": "bVHy2b4mcQ0",
+  "b": "opsv-WqdRkE",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "long compilation contains the tennis episode"
+ },
+ {
+  "a": "4maTiamk0uM",
+  "b": "kmFnTJkoHUo",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "short episode inside a long compilation"
+ },
+ {
+  "a": "4maTiamk0uM",
+  "b": "9alom55rSoc",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "short episode inside a long compilation"
+ },
+ {
+  "a": "_VseN7dtWIE",
+  "b": "0rbBmuxuQ_U",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "seashell episode included in a longer compilation"
+ },
+ {
+  "a": "k5t9Pqou3G4",
+  "b": "JU6fQ8gb2aQ",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "long compilation contains the safety episode"
+ },
+ {
+  "a": "eJii5de1DFc",
+  "b": "zrLyJMybNks",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "long compilation contains the fireworks episode"
+ }
+]

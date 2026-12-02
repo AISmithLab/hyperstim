@@ -1,0 +1,23 @@
+[
+ {
+  "a": "R5G16UxAgog",
+  "b": "51m_GH1cjBQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Yoga Pose Universe episodes: same intro and template, different pose"
+ },
+ {
+  "a": "w7oUt5jUTNU",
+  "b": "R5G16UxAgog",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Yoga Pose Universe episodes: same intro and template, different pose"
+ },
+ {
+  "a": "Gy76WZnEJRU",
+  "b": "WKQS6YWAmRc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Yoga Pose Universe episodes: same intro and template, different pose"
+ }
+]

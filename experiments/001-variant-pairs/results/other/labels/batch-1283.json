@@ -1,0 +1,72 @@
+[
+ {
+  "a": "90D_hv1t_60",
+  "b": "5xaMWl6uZp0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Share the elf shot; B is shorter with different ABC and family content"
+ },
+ {
+  "a": "xsTpqSASnGQ",
+  "b": "AYb--T8_vag",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Christmas friends song; mostly different characters and shots"
+ },
+ {
+  "a": "qsHqHPiV2Co",
+  "b": "fQfxR8a1ACQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same 12s counting layout; sharks replaced by sheep? poses unclear, needs measuring"
+ },
+ {
+  "a": "UluvBQ_IlqI",
+  "b": "R0vgSne0jE8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same shapes song and length; different shape layouts and backgrounds in frames"
+ },
+ {
+  "a": "qsHqHPiV2Co",
+  "b": "VyZ9rizUUfk",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Counting shorts; fish vs numbers on hill, different length and animation"
+ },
+ {
+  "a": "K4ilo-B5hvA",
+  "b": "8JiZaCaXKXQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Finger family song; plain vs Christmas version with different animation"
+ },
+ {
+  "a": "xp6G4F1lvWQ",
+  "b": "pR8xPqVjF9o",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Ten little vehicles format; buses vs cars, different animation"
+ },
+ {
+  "a": "YxAExd1yBEo",
+  "b": "9Kb2Aes9rTI",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "15-minute compilations sharing the pink bus segment; other parts differ"
+ },
+ {
+  "a": "YxAExd1yBEo",
+  "b": "0fqg1W3bkKg",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "Compilations sharing bus and Now I know my ABCs clam shots"
+ },
+ {
+  "a": "rInBQ6H16JE",
+  "b": "S1IUX7RVZq4",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Compilations sharing the bus and three sharks shots; rest differs"
+ }
+]

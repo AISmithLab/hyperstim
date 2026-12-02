@@ -1,0 +1,58 @@
+[
+ {
+  "a": "67NW3EisYww",
+  "b": "FQucD59629w",
+  "label": "captions",
+  "confidence": 0.85,
+  "note": "same measurement song animation; lyrics version adds on-screen lyrics"
+ },
+ {
+  "a": "g585DLMUNjU",
+  "b": "aHp-3O3Y5J0",
+  "label": "captions",
+  "confidence": 0.85,
+  "note": "same Math Dance animation; lyrics version adds on-screen lyrics"
+ },
+ {
+  "a": "AcYO9XReDw4",
+  "b": "FIGCzIivO4I",
+  "label": "captions",
+  "confidence": 0.8,
+  "note": "same pattern song animation; lyrics version adds on-screen Spanish lyrics"
+ },
+ {
+  "a": "J11zwNquYto",
+  "b": "4oSlgmZbxM8",
+  "label": "captions",
+  "confidence": 0.85,
+  "note": "same counting song animation; lyrics version adds on-screen Spanish lyrics"
+ },
+ {
+  "a": "S3v3ule4AQE",
+  "b": "2hhY_qCjo3s",
+  "label": "captions",
+  "confidence": 0.85,
+  "note": "same measuring song animation; lyrics version adds on-screen Spanish lyrics"
+ },
+ {
+  "a": "FqvKj5-LRHQ",
+  "b": "AcYO9XReDw4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs (shapes vs patterns) in one series template"
+ },
+ {
+  "a": "wiDT65J6b0A",
+  "b": "fc7YX8tcBWg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different paper-plate crafts (rain cloud vs pizza) in one series format"
+ },
+ {
+  "a": "FqvKj5-LRHQ",
+  "b": "wAPGH3tNapw",
+  "label": "captions",
+  "confidence": 0.85,
+  "note": "same shapes song animation; lyrics version adds on-screen Spanish lyrics"
+ }
+]

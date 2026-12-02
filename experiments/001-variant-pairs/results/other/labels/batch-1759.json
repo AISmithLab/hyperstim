@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YEgrX8_HpEU",
+  "b": "3ZOwLmhE92k",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same footage in all frames; only title changed"
+ },
+ {
+  "a": "YiaVIqRE6DM",
+  "b": "brY0cvIHPY0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same drink challenge shoot, frames show different moments and an added teapot graphic; possibly reordered"
+ },
+ {
+  "a": "YW2lp1fhn6I",
+  "b": "lsbfLSR2La0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "mqMZjoXKuyU",
+  "b": "ydJ-0oCzMhI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only thumbnail and title differ"
+ },
+ {
+  "a": "U-sHEmc3n6U",
+  "b": "8s13XXjTShc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage at 1/4 and 1/2; A ends with Bye bubble and car graphics, B shows other shot"
+ },
+ {
+  "a": "IHb0f3uGrMU",
+  "b": "VhTy2h330qI",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same ball pit shoot and length; A has word captions, B none; frames at slightly different moments"
+ },
+ {
+  "a": "1J2gIneB8Vs",
+  "b": "8D2lMhtTk5k",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames including Cars text"
+ },
+ {
+  "a": "YW2lp1fhn6I",
+  "b": "NbeTLmvthPw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "spf6vW9eJ0c",
+  "b": "TQTdi5tljvI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "W8o23UGwncI",
+  "b": "BySM746dP3M",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same toy bike shoot and length, some shots differ (B on another car), number 8 shot shared"
+ }
+]

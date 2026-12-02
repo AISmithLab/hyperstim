@@ -1,0 +1,37 @@
+[
+ {
+  "a": "SOZD_czKi3w",
+  "b": "lGSbjoW2k7Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; same length; nothing visibly changed"
+ },
+ {
+  "a": "kqAp55vPmuY",
+  "b": "CwMm-7bdY3g",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same shots, tiny timing offset; nothing visibly changed"
+ },
+ {
+  "a": "2RYhmq6lfXg",
+  "b": "4TCGRyg4tJA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Baby Shark short and length, but B shows different shark shots at 1/4 and 3/4; verses maybe reordered or swapped"
+ },
+ {
+  "a": "Jgg1OwqEGHc",
+  "b": "4M0dwMntiiU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; same length; nothing visibly changed"
+ },
+ {
+  "a": "SOZD_czKi3w",
+  "b": "4TCGRyg4tJA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Baby Shark short and length, but B shows different shark shots at 1/4 and 3/4; verses maybe reordered or swapped"
+ }
+]

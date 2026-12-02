@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zH5FE1nCIpw",
+  "b": "jz0Pr2cgp90",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Consecutive parts of one episode; different scenes."
+ },
+ {
+  "a": "95-wk19JHms",
+  "b": "IO2robNvIEQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different episode clips of the same series."
+ },
+ {
+  "a": "RtSAYqI9pOM",
+  "b": "cr8RPang6tA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same title, but no frames shared; different scenes shown."
+ },
+ {
+  "a": "O8n2Sx3umY0",
+  "b": "vRvuRCNK6a8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different episode clips of the same series."
+ },
+ {
+  "a": "R5uVIuKXIG8",
+  "b": "g_YZ18KPiis",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episode clips of the same series."
+ },
+ {
+  "a": "0HMmpAMcTkg",
+  "b": "5MiGiHfjuFQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Consecutive parts of one episode; different scenes."
+ },
+ {
+  "a": "45vNMC06u38",
+  "b": "T4atvFT1SKE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different episode clips of the same series."
+ },
+ {
+  "a": "Q6A_0I0iXoc",
+  "b": "NKpWmAbL3TM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Consecutive parts of one episode; different scenes."
+ },
+ {
+  "a": "q0KTPLRYa2Y",
+  "b": "_l7hCtRc2Xg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same title; frames at 1/4, 1/2, 3/4 identical, only thumbnail differs."
+ },
+ {
+  "a": "VqgVknnHmD4",
+  "b": "VISjjya8BfE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different episode clips of the same series."
+ }
+]

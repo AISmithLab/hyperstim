@@ -1,0 +1,72 @@
+[
+ {
+  "a": "SE7DPk3odAo",
+  "b": "7NfW79BwVoA",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "different finger-family verses from one set: daddy verse with bear vs baby verse with bee"
+ },
+ {
+  "a": "buUKTRL_OKw",
+  "b": "0qErwW3NUqA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same red-haired girl shots and look; 3/4 shot swapped (cow robot vs girl)"
+ },
+ {
+  "a": "CMcvSmwuAmQ",
+  "b": "qohs9Xls2yw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same girl dance footage and look, shots in different order"
+ },
+ {
+  "a": "XzwlIYXO1RA",
+  "b": "Bb1nUZUkECM",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same dino and bath shots, look unchanged; 3/4 bear robot vs bee shot"
+ },
+ {
+  "a": "7qHq4kf9LJQ",
+  "b": "4bd7xKa8Zsk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same boy and set, greeting in Spanish vs French; different shots"
+ },
+ {
+  "a": "lUKrryDFM20",
+  "b": "Y2QyonAMgXY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same boy and bunny robot footage, look unchanged; shots reordered, skull shot only in A"
+ },
+ {
+  "a": "rFSsjYI76S0",
+  "b": "A8QT1NpiVgY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same bus and elephant shots, look unchanged; other shots swapped"
+ },
+ {
+  "a": "VKlF7X6kzFs",
+  "b": "qyEwwSF2jiI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same girl and tooth shots, look unchanged; A adds boy shots at start"
+ },
+ {
+  "a": "l4U_IkIB0b0",
+  "b": "BjXdZ4MwSPY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same farmer boy footage and look; animal shots swapped"
+ },
+ {
+  "a": "tVahuutzzSk",
+  "b": "OEPH2ZTX8js",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same boy knock knock footage and look; 1/4 and 3/4 shots swapped (kitchen, bunny vs robot, dinosaur)"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TiiP-PFkV_A",
+  "b": "25HUugbqssI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Shake Rumble tourney matches 4 and 6; same set, different matches"
+ },
+ {
+  "a": "3DyhOEeBLKk",
+  "b": "XbuhXznyZ-w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Shake Rumble Spider-Man vs Avengers episodes; same ring, different toys"
+ },
+ {
+  "a": "OhM507Iz1kI",
+  "b": "MOwlVun6HHQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Play-Doh surprise egg episodes; same format, different eggs and toys"
+ },
+ {
+  "a": "EqQmeo5namo",
+  "b": "XbuhXznyZ-w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Shake Rumble Avengers vs Justice League and Avengers with Antman; different footage"
+ },
+ {
+  "a": "S8JJPKbntlc",
+  "b": "uLl45IL7gso",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Shake Rumble Ninja Turtles vs Justice League; same ring, different toys"
+ },
+ {
+  "a": "S8JJPKbntlc",
+  "b": "XbuhXznyZ-w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Shake Rumble Ninja Turtles vs Avengers; same ring, different toys"
+ },
+ {
+  "a": "uLl45IL7gso",
+  "b": "XbuhXznyZ-w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Shake Rumble Justice League vs Avengers; same ring, different toys"
+ },
+ {
+  "a": "cm9e_uPjjAM",
+  "b": "uLl45IL7gso",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Shake Rumble WWE vs Justice League; same ring, different toys"
+ },
+ {
+  "a": "cm9e_uPjjAM",
+  "b": "l1V6HjH_W-c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "WWE Shake Rumble and its rematch; same ring, different footage"
+ },
+ {
+  "a": "OhM507Iz1kI",
+  "b": "uuC7zXPtKio",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Play-Doh surprise egg episodes; same format, different eggs and toys"
+ }
+]

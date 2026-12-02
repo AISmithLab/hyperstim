@@ -1,0 +1,16 @@
+[
+ {
+  "a": "sh_apREYIjE",
+  "b": "GfgWU3rgJ94",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different Gecko episodes (ice cream truck vs helicopter), shared intro"
+ },
+ {
+  "a": "Mh10I_fvJwg",
+  "b": "-JafgFNN0Vg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same title, length, thumb and 1/4 frame; 1/2 and 3/4 differ, maybe reordered"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mmzZJsjhELo",
+  "b": "QIX1XvNnnSc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames throughout, only title changed"
+ },
+ {
+  "a": "dL24NJbqdM4",
+  "b": "iXnUKjI7xN8",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B 57s cut shares opening shots of A 161s Christmas box video"
+ },
+ {
+  "a": "d7afDSHfR9w",
+  "b": "1W1lYz_Mmz8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same footage at all sampled points; new thumbnail with text"
+ },
+ {
+  "a": "d7afDSHfR9w",
+  "b": "WxAXPrXQNkA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same water beads format, different contents (sea creatures vs bugs)"
+ },
+ {
+  "a": "pivZHEVaSxE",
+  "b": "ipjvE1Tj5gI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same footage at all sampled points, new title"
+ },
+ {
+  "a": "YiaVIqRE6DM",
+  "b": "nblWwr0baeU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same drink challenge session; 1/2 frame matches, other frames differ; maybe recut"
+ },
+ {
+  "a": "Ntl2xGW0AZQ",
+  "b": "1z86HwUdoqY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same slide session, same length; some frames match, 1/4 and 3/4 differ; maybe recut"
+ },
+ {
+  "a": "wVcQShKG88k",
+  "b": "iIhQ06LI0wM",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B adds balloon pop segment to the car sink-or-float footage"
+ },
+ {
+  "a": "brY0cvIHPY0",
+  "b": "nblWwr0baeU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same drink challenge session; A thumbnail card appears in B, other frames differ"
+ },
+ {
+  "a": "6OKBEvjiA5g",
+  "b": "C2ZVVC0zpms",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same peekaboo footage at all sampled points, new thumbnail"
+ }
+]

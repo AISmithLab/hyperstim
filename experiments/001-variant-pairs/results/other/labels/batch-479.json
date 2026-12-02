@@ -1,0 +1,58 @@
+[
+ {
+  "a": "EtF0n799m-A",
+  "b": "4hMxHR_4tYA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template (intro, characters), different episode content"
+ },
+ {
+  "a": "ZoUWLj79WNw",
+  "b": "CjjXJdNFDG4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song and animation, same length; frames at 1/4-1/2 show different moments, likely cut or shifted differently"
+ },
+ {
+  "a": "ZoUWLj79WNw",
+  "b": "Ho3-TSJ8lDk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song and animation, same length; frames at 1/4-1/2 show different moments, likely cut or shifted differently"
+ },
+ {
+  "a": "ZoUWLj79WNw",
+  "b": "PjdNdX9grjM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; only thumbnail/title differ"
+ },
+ {
+  "a": "ZoUWLj79WNw",
+  "b": "Y7Ai5XRHjkE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; only thumbnail/title differ"
+ },
+ {
+  "a": "lgieGFa5cJc",
+  "b": "3aWSuMqGZqQ",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "frames identical; title says Mama instead of Paapa, maybe audio only"
+ },
+ {
+  "a": "wb9Mn3Y66fA",
+  "b": "R6UQj7kVQik",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail/title differ"
+ },
+ {
+  "a": "8KC7l9XApr8",
+  "b": "lgieGFa5cJc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail/title differ"
+ }
+]

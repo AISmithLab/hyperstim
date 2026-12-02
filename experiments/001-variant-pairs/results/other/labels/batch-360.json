@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ETxzk6GStxk",
+  "b": "c57rgJd-MWQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, same title"
+ },
+ {
+  "a": "eLz1oddASMc",
+  "b": "BSUbI9HWpfI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, new title"
+ },
+ {
+  "a": "r3KH5lhts8k",
+  "b": "fJ495xnc5fg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, new title"
+ },
+ {
+  "a": "ePj0Jy3CxB0",
+  "b": "6j3QZV-pGQ4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames incl. lyrics, new title"
+ },
+ {
+  "a": "x__NrYqQ43Q",
+  "b": "ZFx1LbPR4MU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length and thumbnail but different scenes at 1/4, 1/2, 3/4; maybe reordered"
+ },
+ {
+  "a": "y7IZDLKq_vE",
+  "b": "oCOPGSfKQGg",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, new title"
+ },
+ {
+  "a": "wFng5-IijBc",
+  "b": "JhYLh4BNALY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, frames at 1/2 and 3/4 show different moments and captions; maybe cut differently"
+ },
+ {
+  "a": "P0bvJx4NbI4",
+  "b": "H8hyx5QQxZU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, frames 1/2 and 3/4 differ, B shows a caption; maybe re-cut"
+ },
+ {
+  "a": "QZq_1zBwjzo",
+  "b": "tJZP4y3BQms",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, new title"
+ },
+ {
+  "a": "xG9MQsyaBB4",
+  "b": "wPvfJIAezjI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, new title"
+ }
+]

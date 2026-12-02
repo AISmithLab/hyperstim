@@ -1,0 +1,72 @@
+[
+ {
+  "a": "miUpGBpigNk",
+  "b": "lrs3_i523yw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same live footage; different cartoon sticker overlays added in some shots"
+ },
+ {
+  "a": "oFALbBmzSLY",
+  "b": "RfyrIm_sznk",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same footage; B adds a 'Musical Chairs' title text overlay, music-note graphics shifted"
+ },
+ {
+  "a": "NeJ36USww2M",
+  "b": "ujiwhlj98Jw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same footage, frames identical; new title"
+ },
+ {
+  "a": "snd4I5Pfr2M",
+  "b": "UzaeU9OVQBI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same inflatable octopus footage, shots ordered or cut differently"
+ },
+ {
+  "a": "C5-OWPpYFeI",
+  "b": "xSIJQUbgg3U",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same footage, frames identical; new title"
+ },
+ {
+  "a": "NZDeh9KkQdA",
+  "b": "_z_py4Z_N7A",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same footage, frames identical"
+ },
+ {
+  "a": "c_gGeFOqNuU",
+  "b": "swRe4rtanV4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same footage, frames identical; new title"
+ },
+ {
+  "a": "X1389wk48hU",
+  "b": "3PA5iBm2snw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same footage, frames identical; new thumbnail and title"
+ },
+ {
+  "a": "47FmOD1hO3g",
+  "b": "XcGyrhL4J4Q",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same footage, frames identical; new title"
+ },
+ {
+  "a": "cUsv5h9QM84",
+  "b": "hM2DnoKmp2U",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same cake footage; 3/4 frame and thumbnail differ, possibly recut"
+ }
+]

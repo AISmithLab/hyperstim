@@ -1,0 +1,23 @@
+[
+ {
+  "a": "Yipx8wN4mV8",
+  "b": "x9rQ5YuwqVA",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Twinkle Twinkle space rocket vs pirate ship episode"
+ },
+ {
+  "a": "bTVWWP6IiVU",
+  "b": "Tu03tOBLf8Y",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Both clips of Cody's spy song episode; different shots seen, no clear shared footage"
+ },
+ {
+  "a": "JpGanORY2jA",
+  "b": "OiMsTdf3pEE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two Little Angel episodes, different songs (yellow bowl vs ambulance)"
+ }
+]

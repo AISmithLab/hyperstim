@@ -1,0 +1,72 @@
+[
+ {
+  "a": "d5dGY2mIDEE",
+  "b": "5RKCnD6ftS0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "15-minute drawing compilations, no shared frames seen"
+ },
+ {
+  "a": "63_nACuVNKs",
+  "b": "fQPB09CZr14",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "ABC compilations sharing the pink bus song segment"
+ },
+ {
+  "a": "SHrQZ5hp9ug",
+  "b": "63_nACuVNKs",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "ABC compilations sharing piano and pink bus segments"
+ },
+ {
+  "a": "ya0faqYZUfo",
+  "b": "H4d6fiPqeRI",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "number compilations sharing the monster band segment"
+ },
+ {
+  "a": "shJQMi79fRI",
+  "b": "Jt3fP3owWfc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "shape/number compilations, no shared frames seen"
+ },
+ {
+  "a": "plssIesoQO0",
+  "b": "Jt3fP3owWfc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "shape/number compilations, no shared frames seen"
+ },
+ {
+  "a": "fZha1Ye0k5Q",
+  "b": "LGuvB2BYAtw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "ABC vs shape compilations, no shared frames seen"
+ },
+ {
+  "a": "ya0faqYZUfo",
+  "b": "UMgXduRA7TQ",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "number compilations sharing band and color-blob segments"
+ },
+ {
+  "a": "hHcGptONE5M",
+  "b": "O-QmHcLmVVs",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "number compilations, no shared frames seen"
+ },
+ {
+  "a": "dhDIhjCIyDI",
+  "b": "fQfxR8a1ACQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "counting shorts, different numbers and animation"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mDVzTil8LSY",
+  "b": "AxtQeFB2MfA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "vcNF_VfPyNg",
+  "b": "33IfGmyWqYY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "aUkAhLezjHU",
+  "b": "AxtQeFB2MfA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "AxtQeFB2MfA",
+  "b": "33IfGmyWqYY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "3hEvSkffR70",
+  "b": "33IfGmyWqYY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "gN-HHYrErBU",
+  "b": "AxtQeFB2MfA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "aUkAhLezjHU",
+  "b": "vcNF_VfPyNg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "3hEvSkffR70",
+  "b": "lo5rbh6qGXo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "lo5rbh6qGXo",
+  "b": "33IfGmyWqYY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "mDVzTil8LSY",
+  "b": "3hEvSkffR70",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ }
+]

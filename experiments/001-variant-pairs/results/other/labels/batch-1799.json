@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ju_3UrVE3f4",
+  "b": "mTka_n8BRlI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 frames identical, same length; 1/4 shows a live-action craft shot vs an animated shot: possibly a swapped segment"
+ },
+ {
+  "a": "Nw_L75J5_R0",
+  "b": "hKWVpYz67DM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all three frames identical, same length; only thumbnail and title differ"
+ },
+ {
+  "a": "Iv-_KGOkUNo",
+  "b": "1anP80WJQV0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; only thumbnail and title differ"
+ },
+ {
+  "a": "ukZeeXdniHY",
+  "b": "BgtFGI1GZTk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "short; all frames identical, only title differs"
+ },
+ {
+  "a": "pmpFgx4HT_A",
+  "b": "ukZeeXdniHY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "short; all frames identical, only title differs"
+ },
+ {
+  "a": "1YHpZmcOCyE",
+  "b": "hBiptSKHF0g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "short; frames identical, 3/4 almost same; only title differs"
+ },
+ {
+  "a": "P_CfcRSMwks",
+  "b": "xIPwklookXU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Blippi short; all frames identical, only title differs"
+ },
+ {
+  "a": "VuJTYmkyq30",
+  "b": "hBiptSKHF0g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "short; frames identical, 3/4 almost same; only title differs"
+ },
+ {
+  "a": "Sw4rMoXM9Hc",
+  "b": "JXbd-jD3T98",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short and thumbnail, 1/2 identical; 1/4 and 3/4 show different shots of the same scene: maybe a different cut"
+ },
+ {
+  "a": "hKWVpYz67DM",
+  "b": "IEUswtTTP2o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all three frames identical, same length; only thumbnail and title differ"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "u2CQROJN89U",
+  "b": "bq3I5jlI3Gw",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Baby Shark again but new animation: bubbles on black instead of coral reef scene"
+ },
+ {
+  "a": "NlyWATjNv98",
+  "b": "VK5knJThoMc",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "'New' Old MacDonald: different characters and scenes, no shared shots"
+ },
+ {
+  "a": "vX1o4qsuQxQ",
+  "b": "zNYR0pBcXsk",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Bingo with different characters and letter layouts; no shared shots visible"
+ },
+ {
+  "a": "-JA3o7Kbiqg",
+  "b": "9FaHhM3gI1U",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Five Little Ducks redone: new scene with more characters, longer; shots differ"
+ },
+ {
+  "a": "hTdzqfE0iLg",
+  "b": "QoBQEkFZQzY",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a 11-min compilation opening with A's Skidamarink song"
+ },
+ {
+  "a": "SecSG9S8xHQ",
+  "b": "RWOc-wuN76Q",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Itsy Bitsy Spider with different scenes (slide, train); no clear shared shots"
+ },
+ {
+  "a": "Q4lv5DemHoI",
+  "b": "R-XxTK3Dd3w",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same length and same bed set and camera layout; eggs replaced by fruits and animals; unsure if same animation"
+ },
+ {
+  "a": "ve5elI6X6Lo",
+  "b": "4bC6F3zeXKk",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B is an 11-min compilation starting with the Tickle Tickle song"
+ },
+ {
+  "a": "ITl5uHPGCQY",
+  "b": "nEBR1NVAzyA",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Rain Rain Go Away with new veggie characters and umbrella scenes; shots differ"
+ },
+ {
+  "a": "nCwqctnq16E",
+  "b": "iwbWwSD7_Ng",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 13-min compilation opening with A's Humpty Dumpty animation"
+ }
+]

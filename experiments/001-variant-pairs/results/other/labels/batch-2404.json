@@ -1,0 +1,72 @@
+[
+ {
+  "a": "t2eZZ6IsXcg",
+  "b": "ew5V-lJakcc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout and timing, Halloween Stitch theme, new colors"
+ },
+ {
+  "a": "BhM3ootpbCY",
+  "b": "s7joFn0ZP0M",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same series, different content"
+ },
+ {
+  "a": "WG33BZ9gcRQ",
+  "b": "5cY2dV25oek",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same card layout, new colors and rhythm notes"
+ },
+ {
+  "a": "UBEvKnonho4",
+  "b": "coqhwrsXX6o",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "same layout, autumn leaves replaced by spring flowers, new colors"
+ },
+ {
+  "a": "BhM3ootpbCY",
+  "b": "Ch0xrDmJfRs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different content"
+ },
+ {
+  "a": "mMampmjE5PE",
+  "b": "amuvkLztxAg",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout, Aladdin characters instead of Lion King"
+ },
+ {
+  "a": "7BQXvw4hKEk",
+  "b": "WJskfI8rezw",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout, Lion King characters instead of Lilo and Stitch"
+ },
+ {
+  "a": "xmSyoHXDPN4",
+  "b": "Z-yrEaZeOTo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "jcizN_Yl-Hs",
+  "b": "ZAHd41BhgMA",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same layout, Christmas Stitch re-theme"
+ },
+ {
+  "a": "bKPMU9XNZ68",
+  "b": "m3oLvb5BEpM",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout, Minion instead of Yoda, new colors"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FDZcWPeDdt8",
+  "b": "wuxR3quTfQA",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "both Wheels on the Bus shorts, different CoComelon scenes cropped vertically"
+ },
+ {
+  "a": "PQwotnuL1Bo",
+  "b": "wuxR3quTfQA",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Blippi live-action bus vs CoComelon animated bus clip"
+ },
+ {
+  "a": "o-UxGRVDG_I",
+  "b": "Hyka7ARm544",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Old MacDonald CoComelon farm vs hands doing a puzzle"
+ },
+ {
+  "a": "4Au1BVx9Gmg",
+  "b": "NBX2WCA_eds",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "If You're Happy, different compilation vs bubbles episode"
+ },
+ {
+  "a": "wuxR3quTfQA",
+  "b": "QpKhKAtNWKk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "CoComelon animated bus vs live-action presenter with toy bus"
+ },
+ {
+  "a": "JpGanORY2jA",
+  "b": "PkjdI9Tgf0Q",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Angel shorts, different episodes (yellow bowl vs bake off)"
+ },
+ {
+  "a": "OtkUAi1QX7Q",
+  "b": "ygbX-JYaWpU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Nina's play-pretend bus vs animal bus version"
+ },
+ {
+  "a": "1c4uTlJnnjw",
+  "b": "q8UA0PXjTOI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Blippi Wheels on the Bus vs CoComelon bus compilation"
+ },
+ {
+  "a": "o_5iYq1LUJ8",
+  "b": "Yd81pcSQ4HI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Blippi ball pit shorts, different shots, shared end card"
+ },
+ {
+  "a": "kbMMTixebRE",
+  "b": "ygbX-JYaWpU",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "bear bus episode may be inside the animal bus compilation; frames differ"
+ }
+]

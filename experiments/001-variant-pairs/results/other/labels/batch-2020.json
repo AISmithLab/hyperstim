@@ -1,0 +1,16 @@
+[
+ {
+  "a": "gi_ZyQlOv-A",
+  "b": "WlBsARZHXvM",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Cake, mixer and fruit playset series; different mixer and footage in all frames"
+ },
+ {
+  "a": "g36G2o08984",
+  "b": "EshyvqP3GVE",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Slime mixing series; different slime set and tub, different footage"
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {"a": "kGUEXX63Hvc", "b": "2o1XXKI-f9Y", "label": "same-template", "confidence": 0.7, "note": "Endless Numbers app playthroughs, different counting scenes and lengths"},
+ {"a": "Rru1I2pPjN8", "b": "2o1XXKI-f9Y", "label": "same-template", "confidence": 0.75, "note": "Endless Numbers app playthroughs, different numbers and scenes"},
+ {"a": "tFE1OF9wHc8", "b": "cVBnnZptDzw", "label": "shared-segments", "confidence": 0.6, "note": "long Hey Duggee app compilation includes hair badge game; short video is only the hair game"},
+ {"a": "n-iw3AJNIqY", "b": "VZ2djyEbXQU", "label": "shared-segments", "confidence": 0.6, "note": "longer app video includes the hair badge game shown in the short clip"},
+ {"a": "asosOWJ9iRU", "b": "YbRY3uIGhS0", "label": "same-template", "confidence": 0.6, "note": "same app intro basket scene, later frames show different counting scenes"},
+ {"a": "SPG1fzqgEjo", "b": "VZ2djyEbXQU", "label": "shared-segments", "confidence": 0.6, "note": "long Hey Duggee app compilation includes the hair game; short clip is only the hair game"},
+ {"a": "CwPThRW-DhY", "b": "2o1XXKI-f9Y", "label": "shared-segments", "confidence": 0.55, "note": "long playthrough contains the same number 14 car scene as the short video"},
+ {"a": "TohbzVsWgXU", "b": "POwiL2vG2bE", "label": "same-template", "confidence": 0.85, "note": "same drawing tutorial format, Peppa vs Daddy Pig drawn"},
+ {"a": "xJrUJ-jy50E", "b": "qmzCTOaRcdg", "label": "same-song", "confidence": 0.6, "note": "same Wheels on the Bus thumbnail; B is longer compilation with different animation"},
+ {"a": "3zDBrHwb1bI", "b": "2o1XXKI-f9Y", "label": "same-template", "confidence": 0.65, "note": "Endless Numbers playthroughs with different scenes; long one may share some footage"}
+]

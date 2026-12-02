@@ -1,0 +1,16 @@
+[
+ {
+  "a": "vPVgMZhDQtE",
+  "b": "aIWDIoSs0bg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Easter vs Christmas finger family; different shots, sets and poses."
+ },
+ {
+  "a": "ERx6VRm7Rn4",
+  "b": "aIWDIoSs0bg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Emoji vs Christmas finger family; different performers, shots and sets."
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a":"bUIhw1vHKSA","b":"4zaWAz8dd3Q","label":"same-song","confidence":0.6,"note":"same song; orange bus vs teal bus, different scenes and lyrics verses (bridge, ducks)"},
+{"a":"Km8bci_pjd0","b":"bUIhw1vHKSA","label":"same-song","confidence":0.6,"note":"same song; purple bus with repair garage vs orange bus, different scenes"},
+{"a":"-9_UiFNcX-E","b":"LZdBXmvFvyg","label":"re-edit","confidence":0.5,"note":"same toy-play video and length; 1/2 and end identical, 1/4 shows a different shot; new thumbnail"},
+{"a":"zIizcYgmeM8","b":"tyZBQ6fAb4o","label":"re-upload","confidence":0.75,"note":"frames identical; only title (Blippi vs Happy) and thumbnail differ, lyrics may differ in audio"},
+{"a":"wwQYjwuG29Y","b":"pOYV4RIO8wc","label":"same-template","confidence":0.85,"note":"different songs in JJ's Fantasy Animals karaoke series"},
+{"a":"PgM3rMQpB-o","b":"LLOVlL02Mjk","label":"same-template","confidence":0.85,"note":"Kii and Yii episodes, different games (capture the flag vs tic-tac-toe)"},
+{"a":"j-gqw-SYqBA","b":"BG6smubNKas","label":"re-edit","confidence":0.5,"note":"same song and length; shared couch scene, but frames at 1/4 and 1/2 differ (logo vs close-up), maybe reordered"},
+{"a":"mSSXF4s5RnM","b":"tXIQ0KdloxM","label":"same-template","confidence":0.85,"note":"different songs (beach vs Humpty Dumpty) in same animal series"},
+{"a":"7TQHMFGaSp4","b":"s0H0SMuvZGc","label":"re-upload","confidence":0.85,"note":"frames identical incl. captions; only thumbnail and end card logo differ"},
+{"a":"-mqTd0T9nLE","b":"oBo8CqiGL6M","label":"re-edit","confidence":0.5,"note":"same toy-play video and length; 1/2 and end identical, 1/4 shows a different shot and lyric line"}
+]

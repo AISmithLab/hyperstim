@@ -1,0 +1,58 @@
+[
+ {
+  "a": "KbL6m58OOxw",
+  "b": "o7oJRI3cUhw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; title changed"
+ },
+ {
+  "a": "OqWuGEMZC1o",
+  "b": "YIGqhONqtjo",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; title changed"
+ },
+ {
+  "a": "YIGqhONqtjo",
+  "b": "h8bBJ2B51Eo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same duck shot, but hand and cow shots where A has sheep and end card; shots reordered or swapped"
+ },
+ {
+  "a": "Ax9ZgEvVN70",
+  "b": "OxmLV8jszkg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots; 1/4 frame eyes open vs narrowed, likely small timing shift"
+ },
+ {
+  "a": "a7gZCO2r29k",
+  "b": "A_l5GS866KQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; title changed"
+ },
+ {
+  "a": "u5_nCAx7iQY",
+  "b": "ecfWz5D7URw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 1/2 identical; 3/4 bedroom scene replaced by purple pond scene; new thumbnail"
+ },
+ {
+  "a": "cnCysZHVZhQ",
+  "b": "ecfWz5D7URw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 1/2 identical; 3/4 bedroom scene replaced by purple pond scene; new thumbnail"
+ },
+ {
+  "a": "u5_nCAx7iQY",
+  "b": "cnCysZHVZhQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; only thumbnail and title differ"
+ }
+]

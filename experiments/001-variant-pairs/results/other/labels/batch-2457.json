@@ -1,0 +1,37 @@
+[
+ {
+  "a": "8EgrX04vZxU",
+  "b": "jJoveeRpIsE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes, same live-action series"
+ },
+ {
+  "a": "OrSyectRs8A",
+  "b": "u3i2ZMSyyyM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes, same live-action series"
+ },
+ {
+  "a": "qp_pslWJbbI",
+  "b": "OrSyectRs8A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes, same live-action series"
+ },
+ {
+  "a": "gB-nBvMgW1c",
+  "b": "yZdz00P1nrw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes, same live-action series"
+ },
+ {
+  "a": "3z3qJtEmFKg",
+  "b": "8EgrX04vZxU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes, same live-action series"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "GfgWU3rgJ94",
+  "b": "1AYPvcGAXxA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Gecko's Garage episodes on the same series template"
+ },
+ {
+  "a": "jSP9NmDmQ0w",
+  "b": "BTvvwKzKBUI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Both Gecko close-ups at same length, but poses and scenes differ; Halloween short looks like different content"
+ },
+ {
+  "a": "MG-IfW3sp1w",
+  "b": "uoBLMQe_DOQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical"
+ },
+ {
+  "a": "GbtDX1kOVyE",
+  "b": "U06fT3EYyDM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different episodes, shared intro card"
+ },
+ {
+  "a": "QCbQWqAD1cY",
+  "b": "qP7ic9DBXGk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different episodes of the same series"
+ },
+ {
+  "a": "aE9hSCSu__g",
+  "b": "x4ibx_uNtQc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same footage and look; close-up and scaffold shots appear in swapped order"
+ },
+ {
+  "a": "QCbQWqAD1cY",
+  "b": "CaQSR21OPCY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different episodes of the same series"
+ },
+ {
+  "a": "3BFTTc2xMM4",
+  "b": "h9T0nW_Oh5c",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different episodes of the same series"
+ },
+ {
+  "a": "xj-yc4E2uEI",
+  "b": "sUhbSAXtcog",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames and title"
+ },
+ {
+  "a": "-slh0JXgGMw",
+  "b": "tS6sZQDJ9YY",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same robot-room layout and sad blue robot shot; bedroom redecorated as school desk room; one shot differs"
+ }
+]

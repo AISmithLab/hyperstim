@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jGqBNF9SZBI",
+  "b": "_i7fqmc4h9M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Safety song series, same characters, different scenes"
+ },
+ {
+  "a": "dPTcQMj08Ko",
+  "b": "bqasYfGRXjo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Funny kids songs series, same characters, different content"
+ },
+ {
+  "a": "LnwugrMKams",
+  "b": "EiMO8WvMgrc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Where Is My Nose vs Mouth; same characters, different scenes"
+ },
+ {
+  "a": "EiMO8WvMgrc",
+  "b": "axq47tUYKxs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Where Is My Mouth vs Color; same series, different scenes"
+ },
+ {
+  "a": "2H_NgV6vevA",
+  "b": "cIp6Gf-AWNo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dad's Away vs Mom's Away; same characters, different animation"
+ },
+ {
+  "a": "6RT4pBSPYYU",
+  "b": "HeezxSxD-fs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Peek A Boo vs Boo Boo song; same characters, different scenes"
+ },
+ {
+  "a": "AiHbqqAEelI",
+  "b": "9ZtYyeE7ngg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Scabs vs Bruises songs; same series, different scenes"
+ },
+ {
+  "a": "VZaBrNg0JvM",
+  "b": "btXssodLfms",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Paper craft shorts with same setup, different character (kitty vs koala)"
+ },
+ {
+  "a": "LnwugrMKams",
+  "b": "ML-cUxf3Qc0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a 12-minute compilation led by the Nose song; frames shown are other songs"
+ },
+ {
+  "a": "Moy4CvSYFuk",
+  "b": "_U-qznzCVOc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "No No vs No Sleep songs; same characters, different scenes"
+ }
+]

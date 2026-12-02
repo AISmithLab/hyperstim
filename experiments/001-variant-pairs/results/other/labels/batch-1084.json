@@ -1,0 +1,72 @@
+[
+ {
+  "a": "tkk0chrwDHs",
+  "b": "hae539wYuWY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "frames identical despite 'Halloween version' title; only thumbnail visibly differs"
+ },
+ {
+  "a": "5YYFGpwYQ68",
+  "b": "jgcPnAf5puk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "6x13ieFNF_s",
+  "b": "LU1LlGkZcLg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "knock knock shorts on same set, different performers and joke"
+ },
+ {
+  "a": "oDTJHtRYuDA",
+  "b": "XfMQ_3ZDErI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different jokes, different performers and sets"
+ },
+ {
+  "a": "5YYFGpwYQ68",
+  "b": "lYg1QPmCi1w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same set and performers in swapped places, different joke"
+ },
+ {
+  "a": "Re88QwZIGtk",
+  "b": "_inn4T6Ldv0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "silly shorts with name cards; different performers and clips"
+ },
+ {
+  "a": "TjQVlTpUkMg",
+  "b": "desiblfqrtA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different knock knock jokes, different set and performers"
+ },
+ {
+  "a": "6x13ieFNF_s",
+  "b": "tXUBI-ph1zg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different performers, same set, different joke"
+ },
+ {
+  "a": "PHNP-7r5988",
+  "b": "bn5rCRMsQqo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same performers but different backgrounds and routines"
+ },
+ {
+  "a": "oDTJHtRYuDA",
+  "b": "-yFK1h26gtc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different performers; Christmas set vs rainbow set"
+ }
+]

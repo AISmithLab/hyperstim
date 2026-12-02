@@ -1,0 +1,12 @@
+[
+ {"a": "8SOVufH9e2s", "b": "FwyiDR5QRnM", "label": "re-upload", "confidence": 0.8, "note": "Karaoke vs lyrics version; frames identical, only thumbnail subtitle differs (audio likely differs)"},
+ {"a": "UUstUgCPFD0", "b": "RzFp-sGOjwI", "label": "same-song", "confidence": 0.85, "note": "same song; A is hand-drawn whiteboard animation, B uses film clips"},
+ {"a": "j6TgVfoXIUI", "b": "Dov98r3Tdv0", "label": "re-upload", "confidence": 0.8, "note": "Karaoke vs sing-along; frames identical, only thumbnail label differs"},
+ {"a": "snyUyErGVN0", "b": "VbKRJBIDUmU", "label": "re-upload", "confidence": 0.8, "note": "Lyrics vs karaoke; frames identical, thumbnail adds KARAOKE"},
+ {"a": "UUstUgCPFD0", "b": "1DinZhsBEeQ", "label": "same-song", "confidence": 0.85, "note": "same song; A is hand-drawn whiteboard animation, B uses film clips"},
+ {"a": "ydM3ajNb2A8", "b": "sHygH9DwqY0", "label": "re-edit", "confidence": 0.5, "note": "same film footage with lyrics; frames at 1/4 and 1/2 differ, cut or timing may differ, lyric styling differs"},
+ {"a": "rh3ZY6sme1Y", "b": "lOa4OHaRAqo", "label": "re-edit", "confidence": 0.55, "note": "same shots, but kids group and speech-bubble shots appear in swapped order"},
+ {"a": "tXejIJYcCkk", "b": "WupuuweeNbA", "label": "re-upload", "confidence": 0.55, "note": "same film footage and lyrics; 3/4 frame differs likely from 7 s offset"},
+ {"a": "pqlssdrY1lk", "b": "X9UCsC33RX0", "label": "captions", "confidence": 0.5, "note": "same animation; lyric text style differs (in-scene vs bottom bar), 1/2 frame offset"},
+ {"a": "GB9Go4e80J8", "b": "nFtPYz_ZTDc", "label": "re-upload", "confidence": 0.5, "note": "same film footage and lyrics; 1/2 frame differs, maybe timing offset or cut"}
+]

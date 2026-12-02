@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5vn2fIRNyko",
+  "b": "MBHPS01lMz0",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same template and length, but all sampled trucks differ (livestock/mining vs tanker/transporter); maybe offset or reordered"
+ },
+ {
+  "a": "9DEJFayTbdA",
+  "b": "MBHPS01lMz0",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same template and length, but all sampled trucks differ (livestock/mining vs tanker/transporter); maybe offset or reordered"
+ },
+ {
+  "a": "ogdzUgNXyHU",
+  "b": "AJwSCdvAUt4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same slideshow footage at 1/2 and 3/4; one segment near 1/4 differs; new thumbnail. Likely re-cut"
+ },
+ {
+  "a": "SalYCjhvkbo",
+  "b": "AJwSCdvAUt4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same slideshow footage at 1/2 and 3/4; one segment near 1/4 differs; new thumbnail. Likely re-cut"
+ },
+ {
+  "a": "LLscS_7Gvds",
+  "b": "AJwSCdvAUt4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same slideshow footage at 1/2 and 3/4; one segment near 1/4 differs; new thumbnail. Likely re-cut"
+ },
+ {
+  "a": "ErPWGbgZvIg",
+  "b": "MBHPS01lMz0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same presenter-and-confetti template, same length; mail truck shot shared at 3/4, other trucks differ; maybe reordered"
+ },
+ {
+  "a": "Gv2cChdf7U8",
+  "b": "MBHPS01lMz0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same presenter-and-confetti template, same length; mail truck shot shared at 3/4, other trucks differ; maybe reordered"
+ },
+ {
+  "a": "H3Sf3u_MhPE",
+  "b": "MBHPS01lMz0",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same template and length, but all sampled trucks differ (livestock/mining vs tanker/transporter); maybe offset or reordered"
+ },
+ {
+  "a": "LLscS_7Gvds",
+  "b": "bMQVyw5gcos",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same slideshow footage at 1/2 and 3/4; one segment near 1/4 differs; new thumbnail. Likely re-cut"
+ },
+ {
+  "a": "LLscS_7Gvds",
+  "b": "WPYEgOkalaY",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same slideshow footage at 1/2 and 3/4; one segment near 1/4 differs; new thumbnail. Likely re-cut"
+ }
+]

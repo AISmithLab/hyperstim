@@ -1,0 +1,72 @@
+[
+ {
+  "a": "q6n0WqXMc7E",
+  "b": "uHhHJU6oMbA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same frog animation and signs; some shots differ (close-up at 1/4), likely re-cut"
+ },
+ {
+  "a": "9Q1u3XeRuBM",
+  "b": "mWED7SLd3g0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same bear set and characters; redesigned title card; shots appear at different points, maybe reordered"
+ },
+ {
+  "a": "fKD58fudmT4",
+  "b": "duoipu7ZSRM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and shots; verses appear in different order with captions"
+ },
+ {
+  "a": "AVcRXDjeEGg",
+  "b": "Z64M_4Xn84g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "What If series episodes, same characters, different topics"
+ },
+ {
+  "a": "ODgceBgfeoU",
+  "b": "Z64M_4Xn84g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "What If series episodes, same characters, different topics"
+ },
+ {
+  "a": "IQA7YrQsJ1c",
+  "b": "ZcmXfR3kaIo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different parts (4 vs 6) of same vertical story series"
+ },
+ {
+  "a": "NpNBRgB6JUQ",
+  "b": "ABnwWOdk5Uc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different parts (5 vs 7) of same vertical story series"
+ },
+ {
+  "a": "BTKv0X__5vM",
+  "b": "GoM-QwvWCtc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "What If series episodes, same characters, different topics"
+ },
+ {
+  "a": "zwn-AM2JtOY",
+  "b": "UQ0h91GILrY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different parts (2 vs 5) of same vertical story series"
+ },
+ {
+  "a": "wFS8-QcFx7U",
+  "b": "CWiKNnoOSHk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "What If series episodes, same characters, different topics"
+ }
+]

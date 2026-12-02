@@ -1,0 +1,72 @@
+[
+ {
+  "a": "S36VGRuusE8",
+  "b": "nBCk4qPn-mQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Paper Puppet Playhouse series, different stories"
+ },
+ {
+  "a": "rBq-dvJNS4Q",
+  "b": "nBCk4qPn-mQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Paper Puppet Playhouse series, different stories"
+ },
+ {
+  "a": "rXEzx6XFa-A",
+  "b": "S36VGRuusE8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Paper Puppet Playhouse series, different stories"
+ },
+ {
+  "a": "rXEzx6XFa-A",
+  "b": "nBCk4qPn-mQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Paper Puppet Playhouse series, different stories"
+ },
+ {
+  "a": "Yov-ZbyVlzs",
+  "b": "nBCk4qPn-mQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Paper Puppet Playhouse series, different stories"
+ },
+ {
+  "a": "fUy6a3GetJk",
+  "b": "304LaQQRgv8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Read with Caitie series, different books"
+ },
+ {
+  "a": "F0-tgrrjfgs",
+  "b": "IP2b_FbQ5MM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Read with Caitie series, different books"
+ },
+ {
+  "a": "VNeCLxTiyE0",
+  "b": "eadWllbtJyo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Read with Caitie series, different books"
+ },
+ {
+  "a": "GqllxwauJE8",
+  "b": "URLtSq1oslM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Read with Caitie series, different books"
+ },
+ {
+  "a": "kRo7SS-sYrg",
+  "b": "GqllxwauJE8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Read with Caitie series, different books"
+ }
+]

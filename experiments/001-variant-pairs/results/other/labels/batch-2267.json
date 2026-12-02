@@ -1,0 +1,72 @@
+[
+ {
+  "a": "IXQx4M32mQQ",
+  "b": "ETgEi9wRHII",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "xY1i4AMKaKo",
+  "b": "G4O93ZwGUgM",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "rYhxiA1YUIo",
+  "b": "b4N_t5jON1Q",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "IXQx4M32mQQ",
+  "b": "Y8FMKyAUAUc",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "YgKcQWXoNHw",
+  "b": "65PuARXizyM",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "YgKcQWXoNHw",
+  "b": "ETgEi9wRHII",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "IXQx4M32mQQ",
+  "b": "rYhxiA1YUIo",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "Y8FMKyAUAUc",
+  "b": "rYhxiA1YUIo",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "NWX2_gExa58",
+  "b": "R_oxOtv_LPY",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "YG_I-ryZFl0",
+  "b": "Et7FRkrmhzw",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ }
+]

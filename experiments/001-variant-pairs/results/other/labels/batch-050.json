@@ -1,0 +1,100 @@
+[
+ {
+  "a": "b-JYQ2FQHVc",
+  "b": "gMVShjeCMBw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "unboxing series, same intro style, different eggs and toys opened"
+ },
+ {
+  "a": "B-d7tYYOFyw",
+  "b": "bx9yKedsgu4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "animated egg nest template, different toys and frames"
+ },
+ {
+  "a": "evcw70lScM4",
+  "b": "1D6P_pdokPA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same opening shot of toy set, different egg unboxing footage"
+ },
+ {
+  "a": "kSqu0T8OCBs",
+  "b": "dEJLu8_Pn5Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Play-Doh egg series, different set and toys"
+ },
+ {
+  "a": "Fnuirz0DJYk",
+  "b": "gMVShjeCMBw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "SpongeBob eggs series, different eggs and footage"
+ },
+ {
+  "a": "nZcRcCJ_Ppo",
+  "b": "8l1Wg3vPu34",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Play-Doh egg series, different colors, set and toys"
+ },
+ {
+  "a": "rdGBqJS9QnY",
+  "b": "J0llzZgr21Q",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Hello Kitty eggs, same product, different footage and thumbnails"
+ },
+ {
+  "a": "evcw70lScM4",
+  "b": "uL2hgpQaf_I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same opening shot of toy set, different egg unboxing footage"
+ },
+ {
+  "a": "gvW2RNUSjk8",
+  "b": "dVvXbsrDbkA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Kinder egg series, different footage"
+ },
+ {
+  "a": "8l1Wg3vPu34",
+  "b": "FXrbMnJnu8k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Play-Doh egg series, different sets and toys"
+ },
+ {
+  "a": "nRSIVPSLusM",
+  "b": "kSqu0T8OCBs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Play-Doh egg series, different toys"
+ },
+ {
+  "a": "8l1Wg3vPu34",
+  "b": "dEJLu8_Pn5Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Play-Doh egg series, different sets and toys"
+ },
+ {
+  "a": "b-JYQ2FQHVc",
+  "b": "iu-q1f7fguI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same thumbnail style, different eggs and toys"
+ },
+ {
+  "a": "FXrbMnJnu8k",
+  "b": "nRSIVPSLusM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Play-Doh egg series, different backgrounds and toys"
+ }
+]

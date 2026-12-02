@@ -1,0 +1,12 @@
+[
+ {"a": "sJlp7OMZ74M", "b": "tsVtN3aKUpU", "label": "re-upload", "confidence": 0.85, "note": "All four frames identical; only the title differs."},
+ {"a": "_r842yNotcY", "b": "DhJZ4TJ9QCs", "label": "re-upload", "confidence": 0.85, "note": "Same thumbnail and identical frames at 1/4, 1/2, 3/4; retitled."},
+ {"a": "qdxnN9JH0C0", "b": "NaZ20YZWSog", "label": "same-template", "confidence": 0.7, "note": "Same thumbnail and characters, but all frames show different scenes and lengths differ; different episodes."},
+ {"a": "aD80L15X4Bc", "b": "3BRBWnrMANA", "label": "re-upload", "confidence": 0.8, "note": "Same thumbnail and same shots at each point (tiny timing differences); retitled."},
+ {"a": "u8G7YD-4at4", "b": "TuhYtwMmR9o", "label": "re-upload", "confidence": 0.85, "note": "Identical frames throughout; only title differs."},
+ {"a": "-g2874ll-jk", "b": "mDncRaUdmP4", "label": "re-upload", "confidence": 0.85, "note": "Identical frames and length; retitled."},
+ {"a": "ShbYSnrcMZQ", "b": "mDncRaUdmP4", "label": "re-upload", "confidence": 0.8, "note": "Same shots at every point, only slight timing differences; retitled."},
+ {"a": "8oFSzdjju8s", "b": "p00xtw0c6tk", "label": "re-edit", "confidence": 0.55, "note": "Same opening and middle shots; 1/4 night shot framed differently, 3/4 Santa-sack shot replaces door scene. Possibly cut differently."},
+ {"a": "2H5mCrfEVXg", "b": "O4iVYI_f3fs", "label": "re-upload", "confidence": 0.9, "note": "All frames identical; same length, shorter title."},
+ {"a": "Kzkusu0eZk8", "b": "kkWu44k24GI", "label": "re-skin", "confidence": 0.55, "note": "Same girl poses; eating shots get new backgrounds (bananas, tomatoes, balloons instead of plain red); one shot unchanged. Unsure share."}
+]

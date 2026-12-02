@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7O62FQ56LLY",
+  "b": "IFGXPAYJN-8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode, same length; new thumbnail; frames mostly match"
+ },
+ {
+  "a": "6mcgPeTgKYw",
+  "b": "yeeHqA_tmIQ",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same Short, same frames"
+ },
+ {
+  "a": "ImppYmjCIwo",
+  "b": "7uzS9wmWny4",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode; B 4s shorter, likely trimmed; frames match closely"
+ },
+ {
+  "a": "NIw09NyPK28",
+  "b": "JBfWR3EVb64",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same Short and length; frames at slightly different moments"
+ },
+ {
+  "a": "kS-EzaALdfA",
+  "b": "a_5adeaICSM",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same Short and length; frames at slightly different moments"
+ },
+ {
+  "a": "8PZorpetmRY",
+  "b": "l6InT7E8f0w",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Short; frames match with small offset"
+ },
+ {
+  "a": "9Aa3aws5IxQ",
+  "b": "YYOmGpnb5Uw",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same Short; frames match with small offset"
+ },
+ {
+  "a": "V8IpMxdjKGE",
+  "b": "BDyuIVGsF6o",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same Short, same frames"
+ },
+ {
+  "a": "_4PzpFe5qYw",
+  "b": "T5RtUqWNTCg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Short; frames match with small offset"
+ },
+ {
+  "a": "8XS-diR88pU",
+  "b": "FRWvxp-ABA4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Short; frames match with small offset"
+ }
+]

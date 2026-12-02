@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8lRFxZBDa-Y",
+  "b": "I84gcYFVGg4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Frames identical; only title and publish date differ."
+ },
+ {
+  "a": "D6f8hHRZsPU",
+  "b": "FnTnM2Ycl4Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Finger family template: sea animals vs bugs, different content."
+ },
+ {
+  "a": "-m2u6FV71fI",
+  "b": "69ngkKiTTnA",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All four frames identical (balloon B, bear); only title differs."
+ },
+ {
+  "a": "WYnAn0h-xjY",
+  "b": "jp7BOozO3SQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical; only the thumbnail changed (ice-cream truck added)."
+ },
+ {
+  "a": "cSSwzbHh9TU",
+  "b": "-m2u6FV71fI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All four frames identical; only title differs."
+ },
+ {
+  "a": "Fbz54RxxBBg",
+  "b": "DJJhfrcG2bk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same short, same length; first three frames identical, 3/4 frame shows conductor in A but house in B."
+ },
+ {
+  "a": "JPY23bFP-aU",
+  "b": "GbbZhFRg6DU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song and shots at 1/4 and 1/2; 3/4 frame differs (crowd vs catcher), new thumbnail; may be timing only."
+ },
+ {
+  "a": "FnTnM2Ycl4Q",
+  "b": "1i0zuXAL-TM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Finger family template: bugs vs pet dogs, different content."
+ },
+ {
+  "a": "hlCUPwhgyu8",
+  "b": "oHPVkpfTMEE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Finger family template: vehicles vs sea animals, different content."
+ },
+ {
+  "a": "8sOiP35JGXA",
+  "b": "D6f8hHRZsPU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Finger family template: cakes vs sea animals, different content."
+ }
+]

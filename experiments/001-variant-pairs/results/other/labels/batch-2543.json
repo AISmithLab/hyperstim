@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2aIgPSlmX98",
+  "b": "16TyrBSiZHE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same title, different animation"
+ },
+ {
+  "a": "Ob7RPIBF138",
+  "b": "9hhrS1DzFS8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different song"
+ },
+ {
+  "a": "Ob7RPIBF138",
+  "b": "GMVAwOZ6yCM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same mother and baby shots shared, reordered; measure"
+ },
+ {
+  "a": "iUqdlncQbL0",
+  "b": "ZBSBji1l6aY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different song"
+ },
+ {
+  "a": "rzNvnD_h7TQ",
+  "b": "9rlype9Vbho",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different song"
+ },
+ {
+  "a": "obxkPfiumhs",
+  "b": "Pj_qxOPiO0E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different song"
+ },
+ {
+  "a": "9rlype9Vbho",
+  "b": "XJB-FjD6RJc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different song"
+ },
+ {
+  "a": "cwhVzfJKLZk",
+  "b": "9rlype9Vbho",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared Yes Mama shots in different order; measure"
+ },
+ {
+  "a": "rzNvnD_h7TQ",
+  "b": "lS2SkMal43Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different song"
+ },
+ {
+  "a": "2aIgPSlmX98",
+  "b": "y2ZkG9HqTnQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different song"
+ }
+]

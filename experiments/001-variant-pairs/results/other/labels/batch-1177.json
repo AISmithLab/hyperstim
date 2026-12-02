@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ewLuW9yt2iw",
+  "b": "qX8BOmUsYpw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same sorter game, different animal level"
+ },
+ {
+  "a": "cLU1wi6AQhM",
+  "b": "5bgKNAPs7zQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same Happy Glass game, different levels played"
+ },
+ {
+  "a": "x_V0Ni6hMUY",
+  "b": "kJSJRlPFSnY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same Boffo's Breakfast game, different recipe played"
+ },
+ {
+  "a": "ZVA1qRRdrW0",
+  "b": "qX8BOmUsYpw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same sorter game, sea/sky vs ground/sky levels"
+ },
+ {
+  "a": "9feS-wgue7k",
+  "b": "8PH1WZDsvuA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Talking Tom gameplay, different outfits"
+ },
+ {
+  "a": "4-c2c7vE61g",
+  "b": "T0-5iyYHdIw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Subway Surfers gameplay with different characters and outfits"
+ },
+ {
+  "a": "G3e0YR3QQgk",
+  "b": "_SNHMDrnnWo",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Two different Wild Kratts games"
+ },
+ {
+  "a": "2lJPhRcER8k",
+  "b": "kJSJRlPFSnY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same Boffo's Breakfast game, different recipe played"
+ },
+ {
+  "a": "Dmdre1GwiOY",
+  "b": "-oRGq_nGZk4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Mosaic puzzle game, different pictures"
+ },
+ {
+  "a": "dKsWFFBQ8_8",
+  "b": "AANKospMJDA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Funny Food 2 gameplay, different characters dressed"
+ }
+]

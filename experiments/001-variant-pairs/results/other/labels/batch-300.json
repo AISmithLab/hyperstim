@@ -1,0 +1,51 @@
+[
+ {
+  "a": "ufg4ZvG7P5A",
+  "b": "HwRjqvYAUjQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same counting song; A has varied scenes, B mostly static number grid"
+ },
+ {
+  "a": "l0EU3GhTj4M",
+  "b": "zmBtGfryF2M",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "colors song with photos, different photos and title cards"
+ },
+ {
+  "a": "KUBw_NVY_-Q",
+  "b": "w7CQ7_-akO0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC and numbers song, different fonts, layout and background"
+ },
+ {
+  "a": "ufg4ZvG7P5A",
+  "b": "hQ1LKwPPj4A",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same counting song; A has varied scenes, B mostly static number grid"
+ },
+ {
+  "a": "w7CQ7_-akO0",
+  "b": "NJApL5rZDNk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC and counting song, bubble letters vs plush characters"
+ },
+ {
+  "a": "rHDGtoFk3M8",
+  "b": "2Q2dHaMwR3k",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC and numbers song, different characters and stage background"
+ },
+ {
+  "a": "oaIqQplpPdE",
+  "b": "meCqgNtwD4I",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same alphabet grid layout and ABCD cluster, letters redesigned darker"
+ }
+]

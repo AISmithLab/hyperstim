@@ -1,0 +1,72 @@
+[
+ {
+  "a": "bLCGdPt-99I",
+  "b": "7rPMdBVzfi8",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same ABC song animation and layout; rhino swapped for hippo, green background turned teal"
+ },
+ {
+  "a": "kQrs1_WGPNo",
+  "b": "sCPwjUEi5hA",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "frames look identical despite different destinations in titles; same length"
+ },
+ {
+  "a": "bLCGdPt-99I",
+  "b": "JrCwOpH5qfc",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "same ABC song animation and layout; rhino swapped for zebra, green background turned yellow"
+ },
+ {
+  "a": "7rPMdBVzfi8",
+  "b": "JrCwOpH5qfc",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "same ABC song animation and layout; hippo swapped for zebra, teal background turned yellow"
+ },
+ {
+  "a": "Ue-rP10Gtv8",
+  "b": "f7PWPg_szRA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "parts of one Shape Street short series, same set, different scenes and captions"
+ },
+ {
+  "a": "1eIaWMKHHes",
+  "b": "pbB6Yai6ki0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same sailor song set and counting scenes, different captions and shots; may share segments"
+ },
+ {
+  "a": "IlvqLoOBKak",
+  "b": "KsNaDkGikXo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Zeze Zebra episodes, different stories and animation"
+ },
+ {
+  "a": "nu6OQ_odwyc",
+  "b": "ddc_6MI3D7g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Zeze Zebra episodes, different stories and animation"
+ },
+ {
+  "a": "wuRE0eTp6pM",
+  "b": "DrsJwso08t4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Twinkle Twinkle shorts on one moon set, different shots and captions"
+ },
+ {
+  "a": "eS3vDhfiKr8",
+  "b": "xLy-JTveFso",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Twinkle Twinkle shorts, same series, different shots and captions"
+ }
+]

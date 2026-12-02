@@ -1,0 +1,51 @@
+[
+ {
+  "a": "engdpcPQqEM",
+  "b": "fYKMAXlG8G0",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same bus song, same length; jungle look vs alphabet look, bus side shot shared, timing unclear"
+ },
+ {
+  "a": "Hm0wSGuO5fE",
+  "b": "HtP06LN4VcA",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "road shot with bus shared at 1/4 with new background; B adds number cards"
+ },
+ {
+  "a": "fYKMAXlG8G0",
+  "b": "HtP06LN4VcA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "alphabet bus vs numbers bus; little visibly shared"
+ },
+ {
+  "a": "Hm0wSGuO5fE",
+  "b": "fYKMAXlG8G0",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "same length; bus close-up and side shots match, candy land background vs alphabet letters"
+ },
+ {
+  "a": "engdpcPQqEM",
+  "b": "Hm0wSGuO5fE",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same length bus song; jungle vs candy look, shots possibly shifted"
+ },
+ {
+  "a": "yHWLZAi1yEQ",
+  "b": "f35kD4jG8xo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family, duck characters in jungle vs crayons on white; similar hand poses"
+ },
+ {
+  "a": "engdpcPQqEM",
+  "b": "HtP06LN4VcA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "jungle bus vs numbers bus; no clearly shared shot"
+ }
+]

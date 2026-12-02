@@ -1,0 +1,72 @@
+[
+ {
+  "a": "irA4Rqc2Flw",
+  "b": "QmMK5S-o_wY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "CKR0DVY00eQ",
+  "b": "38mn4NDksqM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "WLKzXjPcbuY",
+  "b": "FSVld_Iaelo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "38mn4NDksqM",
+  "b": "5bgYHmzuP24",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "FSVld_Iaelo",
+  "b": "HtBteHasVAw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "EQI538JnqYU",
+  "b": "XxMVb5Mqfx4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "yhd7fiXebzI",
+  "b": "5bgYHmzuP24",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "ApHIBWDe4lI",
+  "b": "5bgYHmzuP24",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "38mn4NDksqM",
+  "b": "ApHIBWDe4lI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "mh3HzB02aHE",
+  "b": "WEgEO4E7RhM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different princess shorts, same characters"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9AeV5AytdU0",
+  "b": "jgA5DNUlQcs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations; same Johny Johny crib shot appears in both, different color-learning intros (Ram Sam Sam vs marble run)"
+ },
+ {
+  "a": "r2kNBcY1FQ8",
+  "b": "oMUC6lawmLI",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "same gumball intro and Johny Johny segment; A adds Wheels on the Bus"
+ },
+ {
+  "a": "ZOSLLWUVTFw",
+  "b": "jgA5DNUlQcs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "both color-learning compilations with ball pits; Johny Johny segment likely shared, different intros"
+ },
+ {
+  "a": "8J1Np9-BHf0",
+  "b": "wS-v33miLKU",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Johny Johny shots identical; B shorter with jungle-animal intro, A longer compilation"
+ },
+ {
+  "a": "8J1Np9-BHf0",
+  "b": "vVioXhBuFJc",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "same Johny Johny shots; B adds surprise-egg segment"
+ },
+ {
+  "a": "8J1Np9-BHf0",
+  "b": "OTT4kfNa79Q",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "same Johny Johny shots; B adds animal/car segment"
+ },
+ {
+  "a": "jmUOVj5LBhI",
+  "b": "QIZtQR5_4Vg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Johny Johny + Wheels on the Bus compilations; B adds Baby Shark, shares some footage"
+ },
+ {
+  "a": "QIZtQR5_4Vg",
+  "b": "bc1szir16k4",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "same Johny Johny opening shots; different Wheels on the Bus version (red bus) in B"
+ },
+ {
+  "a": "HNTHgQiZNm4",
+  "b": "HQ5_LGxFGtY",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, completely different animation and characters"
+ },
+ {
+  "a": "NHJbVdRbLqs",
+  "b": "9vvpX0A0dVQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Johny Johny with Christmas decorations on the crib set vs plain set with balloons intro; no matching shot visible"
+ }
+]

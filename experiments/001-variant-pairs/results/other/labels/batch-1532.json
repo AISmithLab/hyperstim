@@ -1,0 +1,16 @@
+[
+ {
+  "a": "IEtrMQT5E84",
+  "b": "peBpp9-g8p0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody shorts: crow/smoke house vs sheriff"
+ },
+ {
+  "a": "peBpp9-g8p0",
+  "b": "V8PhphhsOPI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody shorts: sheriff vs crow"
+ }
+]

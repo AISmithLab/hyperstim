@@ -1,0 +1,37 @@
+[
+ {
+  "a": "lhWxLiKUj5k",
+  "b": "7sUVgF5GEms",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Farm Animal Series episodes"
+ },
+ {
+  "a": "tgSIqpdcDpk",
+  "b": "KcrqfCAQcD8",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "two different clips from Despicable Me 4"
+ },
+ {
+  "a": "gagIAj4e0zc",
+  "b": "BJ1PyjWO9cM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Trailer 2 frames identical to the first trailer at 1/4, 1/2, 3/4; new thumbnail"
+ },
+ {
+  "a": "akF3S4NA__8",
+  "b": "UwoHuSH1WZY",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "trailer vs film clip; no shared frames visible"
+ },
+ {
+  "a": "8swOUj3kIW4",
+  "b": "Fu1Zt3UrMOM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "two trailer cuts sharing lasagna and restaurant shots; B adds actor footage"
+ }
+]

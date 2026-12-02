@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MmQmRFIRFw0",
+  "b": "-_Bh9m4wkP4",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same lesson, Chinese vs Korean"
+ },
+ {
+  "a": "UBDpNxQd5v4",
+  "b": "ikr3oblSYRA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "chant series, A-F vs G-L, different letters"
+ },
+ {
+  "a": "UR9MO5W6Drk",
+  "b": "sX2aKagTgI4",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same lesson, French vs Korean"
+ },
+ {
+  "a": "82yAgMjJqL0",
+  "b": "Q-aPx-XsVzY",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same lesson, French vs Chinese"
+ },
+ {
+  "a": "Q-aPx-XsVzY",
+  "b": "HlDpr3Tu198",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "same lesson, Chinese vs English"
+ },
+ {
+  "a": "MmQmRFIRFw0",
+  "b": "bDSCmbOhmbk",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same lesson, Chinese vs Spanish"
+ },
+ {
+  "a": "l4FaJDHJf0E",
+  "b": "9IvIJiyHMYc",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same lesson, Chinese vs Spanish"
+ },
+ {
+  "a": "8UsTEwxMUao",
+  "b": "r4G4VIobcDE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "phonics series, letter r vs letter w"
+ },
+ {
+  "a": "OgngF6_Jy6U",
+  "b": "2LO3_qNfUgo",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same lesson, Chinese vs Korean"
+ },
+ {
+  "a": "FkQ4UZrXngE",
+  "b": "OgngF6_Jy6U",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same lesson, French vs Chinese"
+ }
+]

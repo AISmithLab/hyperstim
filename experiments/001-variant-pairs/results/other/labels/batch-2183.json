@@ -1,0 +1,72 @@
+[
+ {
+  "a": "l2uZkdSeZhc",
+  "b": "3J4tPkPIhgM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, superhero A-G vs circus G-N"
+ },
+ {
+  "a": "m4SkvAw5kMk",
+  "b": "cu4U5vAd-5E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, farm A-G vs music band G-O"
+ },
+ {
+  "a": "tTiSnPhcIPM",
+  "b": "m9qr2jPuZJA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, 2D G-O vs music band A-G"
+ },
+ {
+  "a": "tTiSnPhcIPM",
+  "b": "jntLoX9ngaM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "2D alphabet series, G-O vs Y-Z revision"
+ },
+ {
+  "a": "jllC5_PclnU",
+  "b": "feAu2ZfM1ag",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same G-N song, toy box vs superhero cards; I ice cream at 1/4 and lion clip at 3/4 in both"
+ },
+ {
+  "a": "UankpCV2Yys",
+  "b": "5ZKm1c7ryZo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Kitchen alphabet series, A-G vs H-N"
+ },
+ {
+  "a": "49kBSBLU-4A",
+  "b": "cu4U5vAd-5E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, winter O-Y vs music band G-O"
+ },
+ {
+  "a": "KHkJw-ZwJCM",
+  "b": "-0qGl8bOcUs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Ocean alphabet series, A-G vs Y-Z revision"
+ },
+ {
+  "a": "m9qr2jPuZJA",
+  "b": "xyM7luSFReU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, music band A-G vs ocean G-O"
+ },
+ {
+  "a": "tTiSnPhcIPM",
+  "b": "m4SkvAw5kMk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, 2D G-O vs farm A-G"
+ }
+]

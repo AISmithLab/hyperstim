@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9pYlLbF5hFM",
+  "b": "gaE-ARc7ySU",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same shots and poses, near-identical length; thumbnail differs, B adds sparkles in one frame"
+ },
+ {
+  "a": "4MtDan-77qg",
+  "b": "a4C_h4HI6SA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "RPCk25RI77g",
+  "b": "p-a3UuAo__M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "3viYoYQuFsI",
+  "b": "y9vNkBBaOvg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe series episodes; different pose, animal and background"
+ },
+ {
+  "a": "51m_GH1cjBQ",
+  "b": "NOFZ6kSJdLc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe series episodes; crab vs eagle pose, different scenery"
+ },
+ {
+  "a": "inzAxPXM-3c",
+  "b": "N-4jIlTjwjo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same camel pose footage; B adds 'Pause Jaime' challenge caption and app ad end card, longer"
+ },
+ {
+  "a": "Ksw5ce3aNaU",
+  "b": "a5f3OPnxxAk",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "Same seated listening-game footage; A has burned-in captions, B none; 61 vs 54 s"
+ },
+ {
+  "a": "XG_uLsHaaV4",
+  "b": "vNdhAvbHAE0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same Magic Museum set and host, different poses in the frames"
+ },
+ {
+  "a": "t2p4chAYG8A",
+  "b": "pXYmHfXGDNE",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "Same host in Santa hat, A captioned talking, B hands together; unclear if same footage"
+ },
+ {
+  "a": "cd31OLh6hyw",
+  "b": "45RSPhzDfZw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same Sonic intro talk shots; B longer (60 vs 48 s) with a different pose segment"
+ }
+]

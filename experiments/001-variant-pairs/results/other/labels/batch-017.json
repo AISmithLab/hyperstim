@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Q62WTspT2Jw",
+  "b": "6XIqgFJBGfM",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Buckle Up promo shorts; costumed Gracie outside the house vs in a car, different live footage"
+ },
+ {
+  "a": "YiljjLHv1ng",
+  "b": "VhIpJBteIIs",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Veggie Dance remix promos; different clips (2Rare and Gracie vs a framed animation scene)"
+ },
+ {
+  "a": "04usy_EQhRM",
+  "b": "R5LlsENSagQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two Kiya paid-ad shorts with the same family and show clips, different content"
+ },
+ {
+  "a": "5bAQjmGB5TM",
+  "b": "WmuQkoZT_7A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing-and-coloring shorts on one template, letter A vs letter D"
+ },
+ {
+  "a": "hiqOz2YnXew",
+  "b": "ZDvv0zD-Kdk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Veggie Dance Chopped Beets: veggie visualizer (slowed) vs Gracie animation clip"
+ },
+ {
+  "a": "QDPyyrtmtrw",
+  "b": "eaLMmMubFWY",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "short cut from the full Bear Hunt video, framed vertical clip"
+ },
+ {
+  "a": "SE-V86_zHhU",
+  "b": "0o6rWHDrmZE",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "short cut of the picnic scene from the full You Are My Sunshine video"
+ },
+ {
+  "a": "nqYRGyMM0e8",
+  "b": "6XIqgFJBGfM",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Buckle Up: animated video clip vs live costumed Gracie in a car"
+ },
+ {
+  "a": "nqYRGyMM0e8",
+  "b": "Q62WTspT2Jw",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Buckle Up: animated video clip vs live costumed Gracie outside the house"
+ },
+ {
+  "a": "TgHS9bkcm6Q",
+  "b": "HdI0XRxh-Og",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "short cut from the full Skidamarink video, framed vertical clip"
+ }
+]

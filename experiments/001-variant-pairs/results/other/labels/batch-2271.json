@@ -1,0 +1,23 @@
+[
+ {
+  "a": "Qhm1yViw5n4",
+  "b": "rmaiU5RhvSA",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same show, different songs"
+ },
+ {
+  "a": "CkEfsogVYpM",
+  "b": "WU15KduxTRw",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same show, different songs"
+ },
+ {
+  "a": "jrc4lZV03eY",
+  "b": "0VTgryk7Ohk",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same show, different songs"
+ }
+]

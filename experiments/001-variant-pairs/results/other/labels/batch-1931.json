@@ -1,0 +1,58 @@
+[
+ {
+  "a": "gN-HHYrErBU",
+  "b": "lo5rbh6qGXo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same pop-the-balloon format and intro, different toys (sea creatures vs vehicles)"
+ },
+ {
+  "a": "mDVzTil8LSY",
+  "b": "lo5rbh6qGXo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same vehicle sink-or-float footage, B recut with Sink or Float caption and different shots"
+ },
+ {
+  "a": "mDVzTil8LSY",
+  "b": "gN-HHYrErBU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same pop-the-balloon format and intro, different toys"
+ },
+ {
+  "a": "9GogWzmTO10",
+  "b": "fMuP5wfVUWE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same Halloween floor-is-lava footage, B adds emoji effects and a candy ending shot"
+ },
+ {
+  "a": "YfUAUlg-AVg",
+  "b": "9yOoDMnLplc",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Dinosaur song; A cartoon dinos, B Roblox Blippi; little shared footage visible"
+ },
+ {
+  "a": "hroyI9duibM",
+  "b": "013GJiJkNL8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same pool safety footage, B adds emoji stickers; frames shifted"
+ },
+ {
+  "a": "vcNF_VfPyNg",
+  "b": "3hEvSkffR70",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same pop-the-balloon format, Christmas vs dinosaur toys"
+ },
+ {
+  "a": "YgQkbTmrB0M",
+  "b": "YOMxV-XF2fo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Ice Cream Truck song, identical frames; new title and thumbnail"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "IbQOCFSBtBg",
+  "b": "wswfkimGUiw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same toy line unboxing, different filming and setup"
+ },
+ {
+  "a": "Ifx3c1J3_BA",
+  "b": "vB36uw25AT0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same toy line unboxing, different footage"
+ },
+ {
+  "a": "wsF-m-CR0-M",
+  "b": "UrbQGdOzTwg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "live-action toy video; 1/4 and 1/2 frames nearly identical, 3/4 similar; lengths close, title adds toys"
+ },
+ {
+  "a": "tDbTtZ9ZZFo",
+  "b": "9jTEj5vRKeQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Spanish color-learning series, different toys and footage"
+ },
+ {
+  "a": "MWygRQ3EeTY",
+  "b": "5VUA7Shro6Q",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same toy line, hands-only vs child at table, different footage"
+ },
+ {
+  "a": "z4MCaTh6iBI",
+  "b": "azno36Wl6Tk",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B much longer; its 3/4 kitchen-table scene resembles A's; rest different"
+ },
+ {
+  "a": "ic4QVAGkLPY",
+  "b": "q2bxm50_0to",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Peppa toy play series, different sets and footage"
+ },
+ {
+  "a": "CTulgsLcjeY",
+  "b": "KlTLc13iaDA",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "live toy play vs 2D Paw Patrol animation"
+ },
+ {
+  "a": "Zsg9-mo6WuE",
+  "b": "F1Rl_KpjbjQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "surprise-egg videos, different footage"
+ },
+ {
+  "a": "GAw21UCAwhw",
+  "b": "lV4diiXcQhA",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "B longer (adds animal names); A's letter-case shot appears in B, other frames differ"
+ }
+]

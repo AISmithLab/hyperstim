@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rxYf4eJUwXY",
+  "b": "FvwQDig1aSI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "Fy24nIRUqtI",
+  "b": "nQbtgl6doYw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "jVe5Cx4d8-g",
+  "b": "FzIjj54LQxM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "G34EdAp0sQk",
+  "b": "zfOYvWp4KiA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same flower ABC song and thumbnail, different letters/flower footage at every frame"
+ },
+ {
+  "a": "TAyUix5TlC4",
+  "b": "GDi3e5ZJLgY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "QY2VEJ8gj_Q",
+  "b": "GDvzCaSfezk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "GHvkBlFTu4U",
+  "b": "Z9lI3DwKpBs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "P7BFPOGY0kQ",
+  "b": "H2KBBoXnTJs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same vegetable ABC song and thumbnail, different letters/footage at every frame"
+ },
+ {
+  "a": "zPCntBpUXvU",
+  "b": "IGrYhxwoBIQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "IGrYhxwoBIQ",
+  "b": "_H4rmSt5SSI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; letter A pose at 1/4 slightly different moment"
+ }
+]

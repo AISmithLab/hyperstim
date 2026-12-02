@@ -1,0 +1,30 @@
+[
+ {
+  "a": "mggvyjOGntM",
+  "b": "zTe2E-n9kHM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at thumb, 1/4, 1/2, 3/4; only title differs"
+ },
+ {
+  "a": "XNzRLdsyWSA",
+  "b": "mggvyjOGntM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at thumb, 1/4, 1/2, 3/4; only title differs"
+ },
+ {
+  "a": "QcgKXrTFwjM",
+  "b": "yw_IpYDhJtM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same puzzle footage and length; at 1/4 A shows finished puzzle, B scattered sticks; likely reordered cut"
+ },
+ {
+  "a": "fzxFy77wWQU",
+  "b": "EgJr-3__VMk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at thumb, 1/4, 1/2, 3/4; only title differs"
+ }
+]

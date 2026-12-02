@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hEwSkWGTag8",
+  "b": "-1LvlbnDIk8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "hEwSkWGTag8",
+  "b": "FWOdqrz2LPg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "BIYNgzljStM",
+  "b": "p0O013Xj7Qk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "TV2NdA1SN3E",
+  "b": "p0O013Xj7Qk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "UDQj7hHmpeY",
+  "b": "l7aIGmtygAM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Smurfs' Village game update ads on one template: racing vs Christmas update, different footage"
+ },
+ {
+  "a": "-nwQ3eD6hSQ",
+  "b": "p0O013Xj7Qk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "kL2kEhBfKXM",
+  "b": "0RHuJj5HlEs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same teaser, same title, identical frames, published 30 seconds apart"
+ },
+ {
+  "a": "Rd1C8jnAhzo",
+  "b": "p0O013Xj7Qk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "KH2H5kS3yzc",
+  "b": "BIYNgzljStM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "yikLaaFUpRI",
+  "b": "KH2H5kS3yzc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ }
+]

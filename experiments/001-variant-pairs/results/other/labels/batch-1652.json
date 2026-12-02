@@ -1,0 +1,16 @@
+[
+ {
+  "a": "BD0BRT0zndg",
+  "b": "LfojR9uIz1k",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "police CRT vs dino car shorts; different shots"
+ },
+ {
+  "a": "LfojR9uIz1k",
+  "b": "kIlBlsbR_7g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "dino car vs dino bones; different shots on shorts template"
+ }
+]

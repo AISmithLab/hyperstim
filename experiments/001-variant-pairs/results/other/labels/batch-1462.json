@@ -1,0 +1,44 @@
+[
+ {
+  "a": "t3FevssK_Tw",
+  "b": "3NjD0otxD0k",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "B adds a long live studio puppet opening; same horse animation shot after"
+ },
+ {
+  "a": "i5cb1RTOevw",
+  "b": "CRArKOxl5pE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same 25-min compilation, all frames identical; only thumbnail and title differ"
+ },
+ {
+  "a": "DlZzyXxG3To",
+  "b": "Qy5AB7PmuTc",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "different live studio openings (cat vs violin); A's long opening, farm animation likely shared"
+ },
+ {
+  "a": "mVktEUKBAfQ",
+  "b": "1tZuYmcIHTI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "20-min vs 25-min compilation of same songs; girl shot shared, others differ"
+ },
+ {
+  "a": "eUq7DYlw70A",
+  "b": "1tZuYmcIHTI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "15-min vs 25-min compilation of same songs, different order"
+ },
+ {
+  "a": "WWM0L6aAi1A",
+  "b": "1tZuYmcIHTI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "10-min vs 25-min compilation of same songs, different order"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4IeIq7inoJA",
+  "b": "HgAhYlCJlew",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Emperor's New Clothes shorts parts 2 and 3; shared castle intro, different story scenes"
+ },
+ {
+  "a": "ml5iJKRLrFs",
+  "b": "ASt_OkDyhqg",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same Halloween finger family song and intro, Dracula vs pumpkin characters in different scenes"
+ },
+ {
+  "a": "HgAhYlCJlew",
+  "b": "zitG2SLc8Rg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Emperor's New Clothes parts 3 and 5; same castle intro and characters, different scenes"
+ },
+ {
+  "a": "WM98jM4u3Cw",
+  "b": "U26wnYshJ2E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Riddle of the Mirror story reposted as Part 1, same length; mirror shots shared, later frames differ (boy added)"
+ },
+ {
+  "a": "l8MUCxn9238",
+  "b": "YI-Bbl1xDLo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Tom Sawyer parts 2 and 6; same aunt character and set, different scenes"
+ },
+ {
+  "a": "vOdCpVZ8NtQ",
+  "b": "oCz5H9D3vZQ",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "finger family song with Tia & Tofu vs lion family; different animation"
+ },
+ {
+  "a": "e7g3Xq3sGto",
+  "b": "V9p-NnfkEVI",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Riddle of the Mirror Part 2 reposted, same length; B frames all one close-up, A shows other close-ups"
+ },
+ {
+  "a": "f-utsXY3U70",
+  "b": "gNBNyydOzAA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Tom Sawyer parts 3 and 4; same characters, different scenes"
+ },
+ {
+  "a": "T1er_-U6mOI",
+  "b": "f-utsXY3U70",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Tom Sawyer parts 1 and 3; same characters, different scenes"
+ },
+ {
+  "a": "4IeIq7inoJA",
+  "b": "zitG2SLc8Rg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Emperor's New Clothes parts 2 and 5; shared castle intro, different scenes"
+ }
+]

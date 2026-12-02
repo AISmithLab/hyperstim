@@ -1,0 +1,72 @@
+[
+ {
+  "a": "OFwEIOMoINI",
+  "b": "f1H5YcPvwjM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at all positions; new title"
+ },
+ {
+  "a": "j1i3m5O05LY",
+  "b": "BEH5oLgY_xU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at all positions; new title"
+ },
+ {
+  "a": "rVUue7wa5Uo",
+  "b": "RjmifRUxhlk",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same fish shot at thumb and 1/2; 1/4 and 3/4 differ (bird/lion vs tree/balloon outro)"
+ },
+ {
+  "a": "ikDCZNgeOlI",
+  "b": "dxamaIB9Dfc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at all positions; new title"
+ },
+ {
+  "a": "Dh3LSMCnKcQ",
+  "b": "FsE9ssu8_jQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at all positions; new title"
+ },
+ {
+  "a": "yyM1s_lv_uc",
+  "b": "RyyoFhu30Jc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames at all positions; new thumbnail"
+ },
+ {
+  "a": "NsxfdceivaY",
+  "b": "RALrxHs8CBQ",
+  "label": "new-intro",
+  "confidence": 0.45,
+  "note": "same egg scenes slightly offset; B 3 s longer, maybe longer intro"
+ },
+ {
+  "a": "VeMT-adRFQA",
+  "b": "Js1JShl9F2k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same scenes at thumb to 1/2; B shows logo outro at 3/4, seasons vs weather"
+ },
+ {
+  "a": "MPIMTtHmZHM",
+  "b": "oJFj-hXu36g",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same paper animation scenes at different positions; same title and length"
+ },
+ {
+  "a": "-texnfxG2Uc",
+  "b": "2FAnm7v1JTg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at all positions; new title"
+ }
+]

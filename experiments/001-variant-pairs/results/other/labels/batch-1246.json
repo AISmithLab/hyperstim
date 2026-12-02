@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FOaeV-Wi2V0",
+  "b": "oWDHjVswW-Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "How-to-draw series: different characters drawn, same format"
+ },
+ {
+  "a": "tq0x21NE460",
+  "b": "oWDHjVswW-Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "How-to-draw series with tablet intro; Mum Bandit vs Muffin Cone"
+ },
+ {
+  "a": "mG0DyoxGwmE",
+  "b": "281vk7YZeb4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "How-to-draw series; Sleepytime Bingo vs Fairy Bingo"
+ },
+ {
+  "a": "qi8WE77ZIrU",
+  "b": "bErXtvPEfM8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Toy pretend-play episodes, different stories"
+ },
+ {
+  "a": "dkeOChOdbKQ",
+  "b": "YPdT3WLFWsw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Christmas craft videos, different crafts"
+ },
+ {
+  "a": "281vk7YZeb4",
+  "b": "9gDjcohTllw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Both Bingo drawing videos, different drawings and formats"
+ },
+ {
+  "a": "G4ngXVKL2nM",
+  "b": "GNM55E45I3I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Magazine reviews of different issues"
+ },
+ {
+  "a": "ayd6AZfVmsI",
+  "b": "281vk7YZeb4",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Toy counting advent video vs drawing video; only channel intro shared"
+ },
+ {
+  "a": "8vR0nLe_Ow4",
+  "b": "hfNSua2bsGg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "DIY craft series on green mat; grannies craft vs coloring"
+ },
+ {
+  "a": "-QX4m-ri4Uk",
+  "b": "vGHhOmTeotI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Puzzle/guess-the-scene games, different puzzles"
+ }
+]

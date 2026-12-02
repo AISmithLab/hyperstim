@@ -1,0 +1,72 @@
+[
+ {
+  "a": "J0_4hkfR7WE",
+  "b": "EYu9GO1oaRE",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same old-lady cartoon scenes, B composites Vicky over them and adds playroom parts; longer"
+ },
+ {
+  "a": "T61EpSFEVMM",
+  "b": "okFRiBdbbzM",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same playroom series format, different city intro and different animated part"
+ },
+ {
+  "a": "064wlXQ52Gk",
+  "b": "tRJUegO0jYU",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "Same soldiers-on-hill animation with Vicky; B adds a longer jungle/Vicky opening"
+ },
+ {
+  "a": "BOsTYqiQIKQ",
+  "b": "TSbhPtTpPfQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same Humpty title, but B is a colours lesson in the playroom; different content"
+ },
+ {
+  "a": "T61EpSFEVMM",
+  "b": "2drNSUPXJN8",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same playroom series format, different city intro and different animated part"
+ },
+ {
+  "a": "jVW4C-K5BTQ",
+  "b": "mUrpWQX7ABo",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "B contains A's number-block and ten scenes plus an added colours segment; twice as long"
+ },
+ {
+  "a": "T61EpSFEVMM",
+  "b": "FE7pKEDFyz0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same playroom series format, different city intro and farm animation in B"
+ },
+ {
+  "a": "T61EpSFEVMM",
+  "b": "-19RFYJa4r4",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same playroom series format, different city intro and different animated part"
+ },
+ {
+  "a": "Y6XAlTAaKo8",
+  "b": "nRx8gOWBC7s",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same song; A cartoon scenes, B playroom with puppet and jungle spider; little shared"
+ },
+ {
+  "a": "0Lm1zMe4dEk",
+  "b": "JQT_zefTenA",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Same cartoon-room scenes; B adds violin intro and number overlays, much longer"
+ }
+]

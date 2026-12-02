@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cMVmVS-_uXk",
+  "b": "c-w-gduHwQ0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different giveaway days"
+ },
+ {
+  "a": "DjwaaJtJef8",
+  "b": "c-w-gduHwQ0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different giveaway days"
+ },
+ {
+  "a": "cMVmVS-_uXk",
+  "b": "O41Apy_q21k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different giveaway days"
+ },
+ {
+  "a": "DjwaaJtJef8",
+  "b": "0oGmRVlRoDY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different giveaway days"
+ },
+ {
+  "a": "c-w-gduHwQ0",
+  "b": "-isG8Q5QuPA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different giveaway days"
+ },
+ {
+  "a": "cMVmVS-_uXk",
+  "b": "DjwaaJtJef8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different giveaway days"
+ },
+ {
+  "a": "0oGmRVlRoDY",
+  "b": "O41Apy_q21k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different giveaway days"
+ },
+ {
+  "a": "EFWY_Xy4ncw",
+  "b": "GN6oE5Hxo18",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different giveaway days"
+ },
+ {
+  "a": "QF879DPfxJU",
+  "b": "2lFUfNE8NtE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different giveaway days"
+ },
+ {
+  "a": "UJE6Qdi-0Gs",
+  "b": "DjwaaJtJef8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different giveaway days"
+ }
+]

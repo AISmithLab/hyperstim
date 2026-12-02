@@ -1,0 +1,72 @@
+[
+ {
+  "a": "OGHanq_q3Aw",
+  "b": "i3Dxo4BvvO8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation, one shot differs"
+ },
+ {
+  "a": "AEYCIrAGoOM",
+  "b": "3ZpBCvOctMQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different length and shots"
+ },
+ {
+  "a": "_z5sz_omF2o",
+  "b": "tpnm0iLZiQA",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same pie-table scene with cats redrawn as animals, otherwise different"
+ },
+ {
+  "a": "y3iG6rPCCLE",
+  "b": "GLQKvtNWoVo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "bEOHY6ieyz8",
+  "b": "gTfVap5F2kM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "different baby shark animation"
+ },
+ {
+  "a": "eMup6JYo6G4",
+  "b": "rs298L3y700",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different songs"
+ },
+ {
+  "a": "bUxIRWb26SA",
+  "b": "QTw1SRuqxUs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different songs"
+ },
+ {
+  "a": "6brT0Ro68lQ",
+  "b": "zATFFLW8JFU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different songs"
+ },
+ {
+  "a": "sdZwRwkPNlA",
+  "b": "Bjv-8yDCLJk",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared Ring the Bells footage, long compilation"
+ },
+ {
+  "a": "bUxIRWb26SA",
+  "b": "Se3q_LGu0So",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared bus shots, intro and other shots differ"
+ }
+]

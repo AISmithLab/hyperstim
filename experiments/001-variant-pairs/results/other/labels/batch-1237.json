@@ -1,0 +1,23 @@
+[
+ {
+  "a": "G_NhtXcThvA",
+  "b": "IRd-GteFaUY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "devotional episodes, different stories"
+ },
+ {
+  "a": "pqKdKwzXwvM",
+  "b": "IRd-GteFaUY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "devotional episodes, different stories"
+ },
+ {
+  "a": "v2pbZzx2w8k",
+  "b": "IRd-GteFaUY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "devotional episodes, different stories"
+ }
+]

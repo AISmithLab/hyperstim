@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7i3hZ_7o7OU",
+  "b": "9vhRGGuuhJ4",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames at all three points; title says 2D, new thumbnail only"
+ },
+ {
+  "a": "bw6CDDXON9g",
+  "b": "NrXP5saSrvM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same short animal footage but different shots at each point; may be reordered or recut"
+ },
+ {
+  "a": "akArVgIX_FA",
+  "b": "2rsH8sCB_mM",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same finger-family footage; older version has big animal name text, newer adds logo; check"
+ },
+ {
+  "a": "xQZFnor_uKo",
+  "b": "pqPRH6TUeS0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "first half frames identical; 3/4 shows new fire-truck segment; vehicles swapped in"
+ },
+ {
+  "a": "fjCWsYH3QHA",
+  "b": "IzIHXQcAVDA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames throughout; new thumbnail only"
+ },
+ {
+  "a": "ICQF4K8rhuM",
+  "b": "GbbZhFRg6DU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames at all points; new thumbnail"
+ },
+ {
+  "a": "gEJSRTr142Y",
+  "b": "2bQJmn2Hmgo",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same letter-train frames; different thumbnail"
+ },
+ {
+  "a": "zFeeeRgHCUg",
+  "b": "K1RrauLpi34",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same jungle footage; lowercase vs uppercase text, different child face, different animals shown"
+ },
+ {
+  "a": "fjCWsYH3QHA",
+  "b": "nTX7M7eIsBo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same ice-cream truck footage; text case changed, different child face, no pillarbox"
+ },
+ {
+  "a": "5APfFrOfdOc",
+  "b": "hmAdG838gGg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "finger family series; jobs vs fruits, different content"
+ }
+]

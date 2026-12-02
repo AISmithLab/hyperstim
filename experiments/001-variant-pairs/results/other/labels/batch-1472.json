@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5zs5ltJGXk4",
+  "b": "7kai-mQ6gZY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same video and length; panda logo watermark added, frames slightly shifted"
+ },
+ {
+  "a": "eDfTg8WFgrA",
+  "b": "NzBm6fbAj1I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different vehicle stories, same BabyBus characters"
+ },
+ {
+  "a": "vkMocMRQgcU",
+  "b": "7kai-mQ6gZY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "earthquake song vs earthquake story, different animation, same characters"
+ },
+ {
+  "a": "stQGtrxXg4w",
+  "b": "bm9xyyfAS4I",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same train animation, shots at different times/order, 8s shorter, logo added"
+ },
+ {
+  "a": "a_qJIhSayGw",
+  "b": "8Yt5w_sPaG0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Sheriff Labrador shorts, different safety stories"
+ },
+ {
+  "a": "tAi0MsFZN2s",
+  "b": "7Fga9fwE9kI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs, same BabyBus characters"
+ },
+ {
+  "a": "uoGl8JSDnDw",
+  "b": "n_-GoyEUnhE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Baby Kitten food episodes, different content"
+ },
+ {
+  "a": "RrltcQeoLso",
+  "b": "8Yt5w_sPaG0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Sheriff Labrador good-habit shorts, different stories"
+ },
+ {
+  "a": "MzmB9C3fokc",
+  "b": "rhjlH-dZEwI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different good-habit songs, same characters"
+ },
+ {
+  "a": "565-doPNvGk",
+  "b": "cHM5bpIv5l4",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "popcorn shorts with near-same thumbnail; A frames show subscribe screen, B different shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ore5vJVJyPI",
+  "b": "dFiM-IQ_49Y",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same channel format and characters, different scenes and content"
+ },
+ {
+  "a": "YJSNu7PQVyg",
+  "b": "dFiM-IQ_49Y",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same channel format and characters, different scenes and content"
+ },
+ {
+  "a": "nI3d6bWOSno",
+  "b": "fOoDMVh-1wo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same channel format and characters, different scenes and content"
+ },
+ {
+  "a": "3i_rLsg_rQE",
+  "b": "gnpB-LddpEs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same channel format and characters, different scenes and content"
+ },
+ {
+  "a": "HiQAXm1aqCE",
+  "b": "1qfQ6Ud2CW0",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same yellow robot poses and layout; small robot swapped (blue to white/pink), plate replaced by heart box; verify"
+ },
+ {
+  "a": "1qfQ6Ud2CW0",
+  "b": "Zk93XmGSRes",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "healthy-habits theme on same characters, different scenes"
+ },
+ {
+  "a": "mqTQU-dp0Dk",
+  "b": "CjjHBakJ5Jg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 frame identical (gray robot on purple splash), other shots reordered or swapped; different ending scene"
+ },
+ {
+  "a": "zBvie-zaiBM",
+  "b": "tGHUFCn1Pys",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same channel format and characters, different scenes and content"
+ },
+ {
+  "a": "KmzN3nDPuEE",
+  "b": "wPnRxdCtook",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same channel format and characters, different scenes and content"
+ },
+ {
+  "a": "ItjeEH4WEu0",
+  "b": "A0bihKDg58w",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same channel format and characters, different scenes and content"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "lHvMnN7a-ng",
+  "b": "jdmRsDQYu-0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same looping Cinderella illustration reused per part, different story part (5 vs 3); B zoomed in, retitled"
+ },
+ {
+  "a": "J95QLHvhDx8",
+  "b": "WeCf4wSYeZk",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "Same part 12, same teal art, ghost loop and end card; only slight frame offsets"
+ },
+ {
+  "a": "oxexk7He3K8",
+  "b": "RaAPaEcYm_k",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same part 14, same art, ghost positions and title end card; nothing visibly changed"
+ },
+ {
+  "a": "CimZzvvlvTM",
+  "b": "jdmRsDQYu-0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same looping Cinderella illustration reused per part, different story part (9 vs 3); B zoomed in, retitled"
+ },
+ {
+  "a": "aJetwEFG-fM",
+  "b": "jdmRsDQYu-0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same looping Cinderella illustration reused per part, different story part (2 vs 3); B zoomed in, retitled"
+ },
+ {
+  "a": "-K1gdDzOiwI",
+  "b": "Rxu2H-TkDdc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same storybook loop (boy, ghost, haunted house), different story part (11 vs 3); B recolored purple with blue ghost"
+ },
+ {
+  "a": "-K1gdDzOiwI",
+  "b": "3kxO3iq8Bt0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same storybook loop (boy, ghost, haunted house), different story part (11 vs 2); B green tint, ghost placed differently"
+ },
+ {
+  "a": "zReJETYA6CA",
+  "b": "-YBnnQWAZEU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same storybook loop (boy, ghost, haunted house), different story part (16 vs 13); B yellow-green regrade, different layout"
+ },
+ {
+  "a": "eHovukU7IO4",
+  "b": "-YBnnQWAZEU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same storybook loop (boy, ghost, haunted house), different story part (4 vs 13); B same ghost loop but yellow-green regrade"
+ },
+ {
+  "a": "_LLw4ixcVio",
+  "b": "-YBnnQWAZEU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same storybook loop (boy, ghost, haunted house), different story part (17 vs 13); B same ghost loop but yellow-green regrade"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "n2G8vbQFjI0",
+  "b": "6hEGbuiAcAU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same Ozzie World Cup Record partner template, different partner content and footage"
+ },
+ {
+  "a": "eK_sObywC9g",
+  "b": "ailibLRAHKA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Original vs rap version of the song; same set and presenter but different book pages and takes"
+ },
+ {
+  "a": "JFmKwX2q-tQ",
+  "b": "-xLadwe5lfU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Original vs rap version; same set and presenter, different recording and pages"
+ },
+ {
+  "a": "FtY8-U07WEI",
+  "b": "wYCD5688_gY",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Both promo shorts for Kidz Viz shirts in same shop; some shared shoot footage, mostly different shots"
+ },
+ {
+  "a": "pyE9CiLUvf4",
+  "b": "q1RErW808MY",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Same shoot with Callum Ah Chee; frames show different cuts (close shots vs wide field shots)"
+ },
+ {
+  "a": "k60m7ASFg5k",
+  "b": "Pggg30C7K5w",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same song and thumbnail; B much longer lyrics version, frames show different shots"
+ },
+ {
+  "a": "Lq7fp2FxyoA",
+  "b": "J4_loHdHga8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same Harmony Day set; B is a 59s short cut from the 470s video"
+ },
+ {
+  "a": "7TKX0Cx9Y8o",
+  "b": "qAUrUkOxOuk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Animal facts series template; tigers vs snakes, different content"
+ },
+ {
+  "a": "sfSMt-US4lE",
+  "b": "UIRSKMXF0_U",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Both about lion and dragon dancing; different footage (performance vs training)"
+ },
+ {
+  "a": "bwHqSNPS0NI",
+  "b": "_5Q0KEBxeWw",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Diwali songs with different AI-style animation and lengths"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MH4BR7XKlNk",
+  "b": "8A75Mr_m7I4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "phonics chant series, same template and monsters, different word families"
+ },
+ {
+  "a": "ctOAiJJJy9s",
+  "b": "eXmZpJ5iru8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "phonics chant series, same template, different long-a words"
+ },
+ {
+  "a": "HAKQ08g4Dvc",
+  "b": "1iVo0WNGvnQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "sight words chant series, same purple template and monsters, different word sets"
+ },
+ {
+  "a": "QpRuMWBYTn8",
+  "b": "HAKQ08g4Dvc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "sight words chant series, same purple template and monsters, different word sets"
+ },
+ {
+  "a": "YJxYD9cPqJI",
+  "b": "1iVo0WNGvnQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "sight words chant series, same purple template and monsters, different word sets"
+ },
+ {
+  "a": "_ljDNrfcYJs",
+  "b": "HAKQ08g4Dvc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "sight words chant series, same purple template and monsters, different word sets"
+ },
+ {
+  "a": "DIgJZbbsz-4",
+  "b": "kOa8FPJmLW0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "vowel teams series, same template, different vowel pairs and words"
+ },
+ {
+  "a": "YJxYD9cPqJI",
+  "b": "wVYrymsydOo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "sight words chant series, same purple template and monsters, different word sets"
+ },
+ {
+  "a": "YJxYD9cPqJI",
+  "b": "HAKQ08g4Dvc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "sight words chant series, same purple template and monsters, different word sets"
+ },
+ {
+  "a": "QpRuMWBYTn8",
+  "b": "1iVo0WNGvnQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "sight words chant series, same purple template and monsters, different word sets"
+ }
+]

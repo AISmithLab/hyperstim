@@ -1,0 +1,37 @@
+[
+ {
+  "a": "icE0tsq-lQg",
+  "b": "-dE3dDzMtrI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames at all positions; B 8s longer, likely longer end"
+ },
+ {
+  "a": "icE0tsq-lQg",
+  "b": "WB0r_GcssfE",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same car and mother duck shots; B adds lyrics at top, 1/4 shows a different shot, 7s longer"
+ },
+ {
+  "a": "Yk4MnszyfYQ",
+  "b": "Z9XAwXwEd80",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different songs (finger song vs spider song) with the same 3D animal characters"
+ },
+ {
+  "a": "icE0tsq-lQg",
+  "b": "1SE7sNqFKSU",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same car and mother duck shots; B adds lyrics at top, 1/4 shows a different shot, 7s longer"
+ },
+ {
+  "a": "Yk4MnszyfYQ",
+  "b": "MbyZrMyTpAA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different songs (finger song vs spider song) with the same 3D animal characters"
+ }
+]

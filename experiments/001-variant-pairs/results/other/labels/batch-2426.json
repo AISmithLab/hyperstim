@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Rc5BSIkZ_mw",
+  "b": "4YJa_-1qrUo",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different clips"
+ },
+ {
+  "a": "93dlm6htVVg",
+  "b": "wdhVg2qQdKU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same fashion show format, different outfits"
+ },
+ {
+  "a": "mb1DpE3Xmbs",
+  "b": "d2jiY9W7z50",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series format, different theme"
+ },
+ {
+  "a": "A7VxqYAZwtk",
+  "b": "KargXlRay2c",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different clips"
+ },
+ {
+  "a": "61JS9NyAqjk",
+  "b": "NIyBNpThrsI",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "long class vs short sharing snow-scene dance shots"
+ },
+ {
+  "a": "93dlm6htVVg",
+  "b": "bzvGkbticfs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same fashion show format, different outfits"
+ },
+ {
+  "a": "Y9JjimNU4oU",
+  "b": "oA8MNAkIeDs",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different clips"
+ },
+ {
+  "a": "7nTiKBDK2VE",
+  "b": "BZsu9TcugPA",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different clips"
+ },
+ {
+  "a": "ZtuEQ2Tgg6Q",
+  "b": "yjrGvuZi63k",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same set and elf, different move"
+ },
+ {
+  "a": "mY5opeFpnng",
+  "b": "ag8RJQJupfs",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different clips"
+ }
+]

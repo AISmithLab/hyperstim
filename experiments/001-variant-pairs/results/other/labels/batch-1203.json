@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9cVVM6JCMIA",
+  "b": "Cna6nO4Vi1U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length; 1/4 and 3/4 shots match, 1/2 shot differs (beach player vs white-kit runner); may be chosen-frame artifact"
+ },
+ {
+  "a": "zT5XcJr1YFE",
+  "b": "ddYCrl5K9FI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series shorts, same length, no shared shots visible; B a goal-moments compilation"
+ },
+ {
+  "a": "EoEcusDf-ZM",
+  "b": "ZbxjQ2NUlBs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "two different best-of compilations (locations vs technology), no shared shots"
+ },
+ {
+  "a": "IQe56rM-GMs",
+  "b": "1lobBJMWslA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length; 3/4 celebration shot matches, A's thumb dive kick appears at B's 1/2; other frames differ"
+ },
+ {
+  "a": "L-qkHv0r_Sc",
+  "b": "R4DBNfVoI8I",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length; 1/4 and 3/4 shots match, 1/2 differs; likely same clip, maybe reordered"
+ },
+ {
+  "a": "3xlgudfkZJQ",
+  "b": "eQmTkySsvvc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length spy clip; 3/4 El Matador goggles shot similar, other frames differ"
+ },
+ {
+  "a": "bfNsKcD3wlY",
+  "b": "vqSR0QtTqIk",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same Lia trick card template; real-footage clips differ, 12 s vs 15 s"
+ },
+ {
+  "a": "PVHirKjBFvk",
+  "b": "TMJ7Hpn9apE",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "two villain-moments compilations, different frames visible, lengths differ"
+ },
+ {
+  "a": "vJyMNZosX9U",
+  "b": "yQFzGQ-t5us",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same short; kick, dad and duo shots match; only thumbnail differs"
+ },
+ {
+  "a": "FpHffkyG7Wo",
+  "b": "8x0LysoeHK4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "best tricks compilations; 1/2 header shot matches, others differ, 81 s vs 78 s"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZyqhKBNwbIc",
+  "b": "g55c83BrzSg",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus parts with different animation"
+ },
+ {
+  "a": "R2bE0C8HUKc",
+  "b": "LKQLgPlXePo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same slime-bus shots, frames slightly offset; possibly minor cut differences"
+ },
+ {
+  "a": "Ej7MsdboEI0",
+  "b": "zymwH9eOQss",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only thumbnail adds a heart"
+ },
+ {
+  "a": "bAJ1Hkon0Vc",
+  "b": "JIFgeys7Ryg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same snowball shots and look but in different order; indoor shot missing in B"
+ },
+ {
+  "a": "9RF65FkNx2M",
+  "b": "5VEvgDsEn1o",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical"
+ },
+ {
+  "a": "6NVAhFs7W5A",
+  "b": "AOZu4Ug3GYU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Mother's Day episodes with the same characters"
+ },
+ {
+  "a": "9RF65FkNx2M",
+  "b": "279g1vN76fI",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Balloon shots identical; one shot's foam-covered vehicle redrawn red to green"
+ },
+ {
+  "a": "5VEvgDsEn1o",
+  "b": "279g1vN76fI",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Balloon shots identical; one shot's foam-covered vehicle redrawn red to green"
+ },
+ {
+  "a": "h1xl1qgjsxA",
+  "b": "4sROHyLfPc8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical"
+ },
+ {
+  "a": "9MJnq6SY8dw",
+  "b": "4PMY050j0sc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail shot and sports field; other frames differ, maybe reordered or new shots"
+ }
+]

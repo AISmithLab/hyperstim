@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0XtWc4O8TGs",
+  "b": "uTpu0-YU8uI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical"
+ },
+ {
+  "a": "cN6X1rAn1Ho",
+  "b": "6DJ_V_phcqg",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same shots; 3/4 background differs (dots vs rays), maybe timing or redrawn"
+ },
+ {
+  "a": "VChPllmHaLQ",
+  "b": "6DJ_V_phcqg",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same shots; 3/4 background differs (dots vs rays), maybe timing or redrawn"
+ },
+ {
+  "a": "1TF8i_vjtyU",
+  "b": "1KqtvjGElt8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "all frames identical"
+ },
+ {
+  "a": "-h2P34UXs3o",
+  "b": "KyFPBkURuyQ",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "three frames identical; 3/4 frame differs, likely timing"
+ },
+ {
+  "a": "fFN2BYiz1zY",
+  "b": "8Cs5Xy_QEXM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 1/2 differ slightly (ribbon effect, other bathroom shot), rest same"
+ },
+ {
+  "a": "HfCIgRnnI8Q",
+  "b": "8Cs5Xy_QEXM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length; 1/2 shot differs (cat in bathroom vs three cats), rest same"
+ },
+ {
+  "a": "FvvYclU8iGQ",
+  "b": "KyFPBkURuyQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "all frames identical"
+ },
+ {
+  "a": "G9qw-vv1DvE",
+  "b": "ubMT78eP0F0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots; 3/4 ice cream swirl effect differs, likely timing"
+ },
+ {
+  "a": "G_zL1q7vxu8",
+  "b": "KyFPBkURuyQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "all frames identical"
+ }
+]

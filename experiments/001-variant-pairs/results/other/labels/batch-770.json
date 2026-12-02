@@ -1,0 +1,12 @@
+[
+ {"a": "1DinZhsBEeQ", "b": "RzFp-sGOjwI", "label": "re-upload", "confidence": 0.85, "note": "lyrics vs karaoke; frames and lyric text identical, only thumbnail tag differs (likely audio-only change)"},
+ {"a": "3vSYsJgdjE4", "b": "k8g3UtS1_h8", "label": "re-edit", "confidence": 0.5, "note": "same intro and end card; middle frame shows a different scene and lyric, maybe re-timed or reordered"},
+ {"a": "QvCOKWHw9mI", "b": "zP_wHOjIrKY", "label": "re-upload", "confidence": 0.85, "note": "karaoke vs sing-along; all frames identical, only thumbnail tag differs"},
+ {"a": "v4u5PSUfhlE", "b": "3vSYsJgdjE4", "label": "re-edit", "confidence": 0.5, "note": "same intro and end card; middle frame differs in scene and lyric, maybe re-timed or reordered"},
+ {"a": "v4u5PSUfhlE", "b": "k8g3UtS1_h8", "label": "captions", "confidence": 0.55, "note": "same scenes; lyric text differs in wording and style at the middle frame"},
+ {"a": "PEcmlspxo_c", "b": "fBtSGNhPrWA", "label": "re-upload", "confidence": 0.7, "note": "karaoke vs sing-along; same footage and lyrics, 2 s length difference shifts the 3/4 frame"},
+ {"a": "7r28hOBWNl8", "b": "EoQ_af8rbq0", "label": "re-upload", "confidence": 0.85, "note": "karaoke vs vocal version; frames and lyric text identical"},
+ {"a": "FXB1ixdLWac", "b": "3TR2RoTyqFY", "label": "re-upload", "confidence": 0.8, "note": "lyrics vs karaoke; same frames and lyrics, tiny text timing difference"},
+ {"a": "EYb2QfjKe_4", "b": "xP0tUtoX-cM", "label": "re-upload", "confidence": 0.8, "note": "sing-along vs karaoke; frames and lyric text identical, only thumbnail tag differs"},
+ {"a": "fSab1MlaMkQ", "b": "fkgy0ptqNWs", "label": "re-upload", "confidence": 0.65, "note": "lyrics vs karaoke; same frames, lyric line timing slightly differs at 3/4"}
+]

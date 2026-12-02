@@ -1,0 +1,12 @@
+[
+{"a":"LzGeKJzY5_w","b":"uRhXOzVoOWA","label":"same-template","confidence":0.7,"note":"Ready Jet Go episodes clips, same characters, different scenes"},
+{"a":"kxMJHtp7oo8","b":"I3UvTXEsrPU","label":"same-template","confidence":0.7,"note":"Ready Jet Go clips, same characters, different content"},
+{"a":"H9fMrLGtpTM","b":"geLPhIprhTI","label":"same-template","confidence":0.7,"note":"Daniel Tiger songs, different songs and scenes"},
+{"a":"dzVXxGx7k1k","b":"zJIPEsQLRO4","label":"same-template","confidence":0.65,"note":"Ready Jet Go clips from Bortron 7 story, different scenes"},
+{"a":"rncO2KweXrg","b":"k7arwPm8Qgg","label":"same-template","confidence":0.7,"note":"Get Moving series, shared animated intro, different live-action exercises"},
+{"a":"vUbaZwgRTsA","b":"jRSbxzEshZA","label":"captions","confidence":0.65,"note":"same Odd Squad song footage, sing-along lyrics added and sing-along title card"},
+{"a":"Zx92MUYdtgU","b":"Cl8htSCicmc","label":"same-template","confidence":0.6,"note":"two Daniel Tiger sharing songs, different scenes"},
+{"a":"tenDxb9gEzA","b":"8b6Z5PMU5I4","label":"new-intro","confidence":0.75,"note":"same Word World clip, only the PBS KIDS bumper differs"},
+{"a":"Tto6wLqQ1MY","b":"W7ulm7a2tqI","label":"re-upload","confidence":0.8,"note":"same Donkey Hodie short, frames identical, new title"},
+{"a":"PIESJ_cYPjo","b":"3fr2TtZClqU","label":"shared-segments","confidence":0.5,"note":"Nature Cat clips share a band song shot, other scenes differ"}
+]

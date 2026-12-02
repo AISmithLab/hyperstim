@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FDh-j5zQIaQ",
+  "b": "lF-O-CSrDns",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same short; 1/4 and 3/4 frames identical, 1/2 shows a different shot; new thumbnail"
+ },
+ {
+  "a": "_5Kqt9GToc8",
+  "b": "C3eSnSDUr6k",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Supa Strikas shorts, different scenes"
+ },
+ {
+  "a": "U8_WXVDrt64",
+  "b": "O6u93KMPAu8",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same dribbling footage; A is a tight vertical crop, B shows the wide frame over a blurred background"
+ },
+ {
+  "a": "2Tn_MEusEsU",
+  "b": "NUEsXas5DWs",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "both ice-mountain clips; B shows only wide mountain shots, A has Rasta climbing; maybe one shared shot"
+ },
+ {
+  "a": "kN3bn3aQ0yA",
+  "b": "ngcQ-a0ebOw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same 'Guess the Player' intro template, different players; B much longer"
+ },
+ {
+  "a": "Q_u8Dymgahs",
+  "b": "zG8ov6HbTtw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only thumbnail and title changed"
+ },
+ {
+  "a": "8tO23Oh8_vY",
+  "b": "tqzE5pqB8rM",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "similar match scenes and goalkeeper, but frames differ; perhaps cut from the same episode"
+ },
+ {
+  "a": "toxL-2D5pBk",
+  "b": "KGPK6FmPS10",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different shorts with the same team characters; no matching frames"
+ },
+ {
+  "a": "wYQwbiN802I",
+  "b": "1a_eSIQBTUo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two different road-safety ads in the same style"
+ },
+ {
+  "a": "qak4B8dpRY4",
+  "b": "O6u93KMPAu8",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same dribbling footage; A is a tight vertical crop, B shows the wide frame over a blurred background"
+ }
+]

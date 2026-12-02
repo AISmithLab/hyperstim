@@ -1,0 +1,23 @@
+[
+ {
+  "a": "Awx9av7kXxU",
+  "b": "_3gpCbfHfFY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg unboxing series; different egg, figure and backdrop, different footage"
+ },
+ {
+  "a": "QYvctao5s_c",
+  "b": "_3gpCbfHfFY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg unboxing series; different egg, figure and backdrop, different footage"
+ },
+ {
+  "a": "u_kuPXpSwgE",
+  "b": "_3gpCbfHfFY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg unboxing series; different egg, figure and backdrop, different footage"
+ }
+]

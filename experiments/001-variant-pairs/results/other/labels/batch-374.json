@@ -1,0 +1,65 @@
+[
+ {
+  "a": "B8-xR_osmIQ",
+  "b": "jvcBSOMlyjo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same clay characters, different scenes (sand pile vs beach)"
+ },
+ {
+  "a": "2gLY8ksg8gk",
+  "b": "DMRV6n90HMw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different footage"
+ },
+ {
+  "a": "Awx9av7kXxU",
+  "b": "w5csVPXVS2c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different footage"
+ },
+ {
+  "a": "w5csVPXVS2c",
+  "b": "QYvctao5s_c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different footage"
+ },
+ {
+  "a": "u_kuPXpSwgE",
+  "b": "QYvctao5s_c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different footage"
+ },
+ {
+  "a": "w5csVPXVS2c",
+  "b": "DMRV6n90HMw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different footage"
+ },
+ {
+  "a": "2gLY8ksg8gk",
+  "b": "QYvctao5s_c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different footage"
+ },
+ {
+  "a": "2gLY8ksg8gk",
+  "b": "Awx9av7kXxU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different footage"
+ },
+ {
+  "a": "2gLY8ksg8gk",
+  "b": "u_kuPXpSwgE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different footage"
+ }
+]

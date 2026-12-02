@@ -1,0 +1,72 @@
+[
+ {
+  "a": "S9V5HrXfuc4",
+  "b": "CHIKVIsqEk4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "yaDqsS-fzGY",
+  "b": "fer04i203us",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at all positions; new thumbnail only"
+ },
+ {
+  "a": "ZBp-sa_t9bw",
+  "b": "JS2GA39OvdY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same characters and style, different songs and scenes"
+ },
+ {
+  "a": "HKX_fsngDOk",
+  "b": "-wvSYoNrytM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "one shared shot (sofa, shiny smile); other frames differ, logo gone; could be different animation"
+ },
+ {
+  "a": "OhwE9M74Vto",
+  "b": "PJkXnyPVvms",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "YM4VFkfXnvo",
+  "b": "_p6nlkyQB84",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song and characters, different shots at every position"
+ },
+ {
+  "a": "A9Y5-wzTNrA",
+  "b": "2kLCL4GOeAs",
+  "label": "captions",
+  "confidence": 0.75,
+  "note": "same shots; B adds lyric captions; 6 s longer"
+ },
+ {
+  "a": "GnW_EluRZyQ",
+  "b": "GDvu1X2PZFM",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots; 3/4 frame a slightly different moment; Christmas title only"
+ },
+ {
+  "a": "_p6nlkyQB84",
+  "b": "3tuiDUHA_IM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 1/2 identical, 3/4 a different shot and lyric; new thumbnail"
+ },
+ {
+  "a": "IHOtiab_G5Q",
+  "b": "JV5qWE-aVok",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ }
+]

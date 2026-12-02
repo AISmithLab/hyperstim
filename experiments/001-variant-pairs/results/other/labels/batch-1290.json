@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_WVK0I1_dqg",
+  "b": "DAayhl6JDn4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learning Time with Timmy episodes, different songs (Jingle Bells vs Meet Osbourne)"
+ },
+ {
+  "a": "zC2oN-H5i30",
+  "b": "J7HHudRI-BI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "thumbnail and all three frames identical; only title changed"
+ },
+ {
+  "a": "B-NhHkmVYB0",
+  "b": "xAG76Kafz44",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "thumbnail and all three frames identical; only title changed"
+ },
+ {
+  "a": "NErzLaft1v0",
+  "b": "tUXuK3fufnQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "thumbnail and all three frames identical; only title changed"
+ },
+ {
+  "a": "wdnW4Sy7tGY",
+  "b": "tldhUyofwrs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "thumbnail and all three frames identical; only title changed"
+ },
+ {
+  "a": "h-Ijj4_qOzY",
+  "b": "8_aGwwVwLsY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short; thumb, 1/4, 1/2 identical, 3/4 shows a different shot (farmer vs sheep with rope)"
+ },
+ {
+  "a": "EyKpfvwBZFM",
+  "b": "uW8_lGFHEIw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bounce short footage, frames at 1/4 and 3/4 differ; possibly cut differently"
+ },
+ {
+  "a": "SGX0H_m0Ov4",
+  "b": "K2jZAyoOizo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same hockey footage; 1/2 identical, 1/4 and 3/4 show different shots of same episode"
+ },
+ {
+  "a": "-iWss0DEikg",
+  "b": "CKRIc0Yu-uI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "thumbnail and all three frames identical; only title changed"
+ },
+ {
+  "a": "Op3DZwMYtbw",
+  "b": "K2jZAyoOizo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same hockey footage; 1/2 identical, 1/4 and 3/4 show different shots of same episode"
+ }
+]

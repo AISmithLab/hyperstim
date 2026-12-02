@@ -1,0 +1,16 @@
+[
+ {
+  "a": "xyM7luSFReU",
+  "b": "-0qGl8bOcUs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "ocean phonics series, G-O vs Y-Z plus revision; different letters"
+ },
+ {
+  "a": "3gjkFnQtPEc",
+  "b": "-0qGl8bOcUs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Y-Z revision episodes, farm vs ocean theme; different letters and art"
+ }
+]

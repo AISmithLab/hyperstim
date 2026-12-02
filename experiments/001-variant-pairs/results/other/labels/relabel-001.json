@@ -1,0 +1,12 @@
+[
+ {"a": "ujz5a3_4t4I", "b": "P3Srp7hDpoE", "label": "re-skin", "confidence": 0.5, "note": "captions/intro only: all frames identical; B adds on-screen lyric captions"},
+ {"a": "HjwoRTvv6cg", "b": "Lfbkdtl9xys", "label": "re-skin", "confidence": 0.5, "note": "captions/intro only: same pirate ship animation, B adds lyric captions; 1/2 frame shows a different moment"},
+ {"a": "TroQZpI2IF4", "b": "zE0J68nQz_8", "label": "re-skin", "confidence": 0.5, "note": "1/2 identical, B adds lyric captions; 3/4 shows a different shot (car with ball vs trailer)"},
+ {"a": "9NMXLiGObnc", "b": "zE0J68nQz_8", "label": "re-skin", "confidence": 0.5, "note": "1/2 identical, B adds lyric captions; 3/4 differs (bunnies flying vs car with ball)"},
+ {"a": "3WLsx3ZwRSU", "b": "os2d_reSAec", "label": "re-skin", "confidence": 0.5, "note": "1/4 bedroom shot identical; 3/4 differs (robot nurse vs bunnies on bed); same length"},
+ {"a": "9ZVPBKgLWDo", "b": "h4clWomuLWM", "label": "re-skin", "confidence": 0.5, "note": "captions/intro only: 1/2 and 3/4 identical candy stage; B replaces sing-along title card with a park scene"},
+ {"a": "gRkjtOEPLus", "b": "Ef_beslEJjc", "label": "re-skin", "confidence": 0.5, "note": "captions/intro only: all frames identical; B adds on-screen lyric captions"},
+ {"a": "kFjQD5ywj8k", "b": "P3Srp7hDpoE", "label": "re-skin", "confidence": 0.5, "note": "captions/intro only: all frames identical; B adds on-screen lyric captions"},
+ {"a": "UxDuUMgsRS4", "b": "h4clWomuLWM", "label": "re-skin", "confidence": 0.5, "note": "captions/intro only: 1/2 and 3/4 identical candy stage; B replaces sing-along title card with a park scene"},
+ {"a": "YiljjLHv1ng", "b": "VhIpJBteIIs", "label": "same-song", "confidence": 0.5, "note": "two promo shorts for the same remix; different footage (static poster vs park animation clips)"}
+]

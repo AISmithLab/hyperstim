@@ -1,0 +1,37 @@
+[
+ {
+  "a": "FfLJ3Y0xM0Y",
+  "b": "moT6hZjJDAg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dolls channel, different story"
+ },
+ {
+  "a": "JYHHmro3wlQ",
+  "b": "_ByjluZTXMA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dolls channel, different story"
+ },
+ {
+  "a": "-QJD94fiEGs",
+  "b": "aUXRj039RY0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dolls channel, different story"
+ },
+ {
+  "a": "SlJ5VmiPxFo",
+  "b": "w1jrTh8bgMY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dolls channel, different story"
+ },
+ {
+  "a": "cQN3vhvgMWY",
+  "b": "_zMf64GC6Uo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dolls channel, different story"
+ }
+]

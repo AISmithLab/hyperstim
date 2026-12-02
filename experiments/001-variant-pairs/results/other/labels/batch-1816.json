@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2PgJhpwYx9k",
+  "b": "AOrOo_fXlpQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different toy-unboxing episode on the same set; different footage"
+ },
+ {
+  "a": "SQBNc1jTZew",
+  "b": "F_5pEbe1RAs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different toy-unboxing episode on the same set; different footage"
+ },
+ {
+  "a": "_uR8nGs2XiA",
+  "b": "K1jzyehmPhU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different toy-unboxing episode on the same set; different footage"
+ },
+ {
+  "a": "MuCUdclalaU",
+  "b": "cMAsFnD6jaA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different toy-unboxing episode on the same set; different footage"
+ },
+ {
+  "a": "P1JXsq5NCnk",
+  "b": "OrgBt-RovIQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different toy-unboxing episode on the same set; different footage"
+ },
+ {
+  "a": "x_nCO5An0cs",
+  "b": "rfQffJ_OPyM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different toy-unboxing episode on the same set; different footage"
+ },
+ {
+  "a": "Xs9IerxS4og",
+  "b": "ytaMifTw-yM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different toy-unboxing episode on the same set; different footage"
+ },
+ {
+  "a": "_SyDZaK3WDs",
+  "b": "7GJN5aSSxFk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different toy-unboxing episode on the same set; different footage"
+ },
+ {
+  "a": "7GJN5aSSxFk",
+  "b": "K1jzyehmPhU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different toy-unboxing episode on the same set; different footage"
+ },
+ {
+  "a": "vPQ72s7ZMnI",
+  "b": "z4cCu0AoAt8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different toy-unboxing episode on the same set; different footage"
+ }
+]

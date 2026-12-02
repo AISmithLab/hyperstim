@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LuGCkcxGIzs",
+  "b": "0jgspajQT4s",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "two shorts cut from the same Dragon Dreams episode; bear scene may overlap, other shots differ"
+ },
+ {
+  "a": "md2wD4IoAJU",
+  "b": "odyloQUarZc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts from the Rana & Riv series; different episodes or parts, different shots"
+ },
+ {
+  "a": "2_NdeMR9m_g",
+  "b": "IyHB0Payq9c",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two shorts from different parts of the Ugly Duckling story; different shots"
+ },
+ {
+  "a": "md2wD4IoAJU",
+  "b": "gLBc3w_1vLE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts from the Rana & Riv series; different episodes or parts, different shots"
+ },
+ {
+  "a": "md2wD4IoAJU",
+  "b": "0jgspajQT4s",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts from the Rana & Riv series; different episodes or parts, different shots"
+ },
+ {
+  "a": "md2wD4IoAJU",
+  "b": "idQW73loHGs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts from the Rana & Riv series; different episodes or parts, different shots"
+ },
+ {
+  "a": "mtkPoRoKe1M",
+  "b": "21coeE2wYbo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts from the Rana & Riv series; different episodes or parts, different shots"
+ },
+ {
+  "a": "idQW73loHGs",
+  "b": "gLBc3w_1vLE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts from the Rana & Riv series; different episodes or parts, different shots"
+ },
+ {
+  "a": "gLBc3w_1vLE",
+  "b": "aGlXN03k-n4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two shorts from different parts of the same Dhole episode; different shots"
+ },
+ {
+  "a": "21coeE2wYbo",
+  "b": "odyloQUarZc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts from the Rana & Riv series; different episodes or parts, different shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pVCGNGRHak4",
+  "b": "39FXO1f2AtY",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Five Little Monkeys over different still art; circled clips look like different Pinkfong versions (#2)"
+ },
+ {
+  "a": "CpP6OoE4Z7I",
+  "b": "J-dR-lwi6A8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Pinkfong Monkey Banana clips in circle (gorilla shot in both) over new still art; length differs"
+ },
+ {
+  "a": "fWjGfimcE8Q",
+  "b": "KUQxKzFwhrQ",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "LooLoo finger family in circle over new still art; circled scenes look different"
+ },
+ {
+  "a": "6dxc8_Fh6LI",
+  "b": "GmYFI-HBRXI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Super Simple ABCs letter N vs O, same card layout, different content"
+ },
+ {
+  "a": "wT-meAPbdcg",
+  "b": "a-CZ8B6AZ28",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Make A Circle in circle over new still art; circled ring-of-characters shots may match"
+ },
+ {
+  "a": "3I-y12LLH-k",
+  "b": "051paAcU3Mo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter G vs L cards, same layout, different content"
+ },
+ {
+  "a": "UDsBrKzdlps",
+  "b": "1RasR00DbPA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same CoComelon tooth-brushing clip in circle over new still art; maybe a different version (#2)"
+ },
+ {
+  "a": "H7di1G1cq4Y",
+  "b": "a69Ff2jWoYg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "alphabet series, letter B vs C content, different scenes"
+ },
+ {
+  "a": "X2FAT4muRmE",
+  "b": "8Y8CLJFpfn0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "draw and color series, different duck songs and drawings"
+ },
+ {
+  "a": "uMc1eobvXAM",
+  "b": "cM5muVuxjH0",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same shark/starfish shapes and tile grid; pale coloring-page colors vs full color, new purple background"
+ }
+]

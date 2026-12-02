@@ -1,0 +1,16 @@
+[
+ {
+  "a": "HOXV--Z_u4c",
+  "b": "l5dT5Se4TEc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same sharing theme, different animation and scenes"
+ },
+ {
+  "a": "K966W-l1a3U",
+  "b": "JrQxIYvCTLY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "both about strangers at door, but different scenes and characters"
+ }
+]

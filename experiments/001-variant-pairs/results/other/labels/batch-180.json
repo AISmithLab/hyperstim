@@ -1,0 +1,128 @@
+[
+ {
+  "a": "gdZRWSchfPo",
+  "b": "oPPwYceBUQE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same-length compilations (1284 s) of the same story set; Pinocchio segment appears at different positions, likely reordered"
+ },
+ {
+  "a": "w9cKYN2Bcc4",
+  "b": "oPPwYceBUQE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same-length compilations (1284 s); Snow White segment shifted, likely same stories reordered"
+ },
+ {
+  "a": "63mc6WNyYCc",
+  "b": "7Lq5nzVGSqE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "both Heidi-led compilations, different stories at sampled frames, lengths differ slightly"
+ },
+ {
+  "a": "XUgc8qPoZ-Q",
+  "b": "67p5Gt-33c0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Thumbelina compilations with different follow-on stories; lengths differ"
+ },
+ {
+  "a": "XUgc8qPoZ-Q",
+  "b": "RzpTaQ71nvE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Thumbelina compilations with different follow-on stories; lengths differ"
+ },
+ {
+  "a": "XUgc8qPoZ-Q",
+  "b": "gGc0Gh61bgs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Thumbelina compilations with different follow-on stories; lengths differ"
+ },
+ {
+  "a": "-HmmiOnlUSU",
+  "b": "0T8x6p5Msi4",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same length, 1/4 and 1/2 frames identical, 3/4 near-identical; Grinch renamed in title, new thumbnail"
+ },
+ {
+  "a": "3DKipecF8MA",
+  "b": "oPPwYceBUQE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same-length compilations (1284 s); Snow White segment at different positions, likely reordered"
+ },
+ {
+  "a": "HWcqOVykcpE",
+  "b": "knKxLJzdn1w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same-length compilations (1285 s); Snow White and Anna segments shift position, likely reordered"
+ },
+ {
+  "a": "aMc5Mk8iNvo",
+  "b": "R_V6ga-HB8M",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same-length compilations (1287 s); no matching frames sampled, possibly same stories reordered"
+ },
+ {
+  "a": "knKxLJzdn1w",
+  "b": "R_V6ga-HB8M",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations sharing some stories (Snow White, troll), lengths differ by 2 s"
+ },
+ {
+  "a": "82fhcav7ezE",
+  "b": "w9cKYN2Bcc4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Frozen-led compilations, Snow White segment shared, different order; lengths 1285 vs 1284"
+ },
+ {
+  "a": "82fhcav7ezE",
+  "b": "oPPwYceBUQE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations sharing the Snow White segment; lengths 1285 vs 1284"
+ },
+ {
+  "a": "82fhcav7ezE",
+  "b": "gdZRWSchfPo",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations of similar stories, no frames matched; lengths 1285 vs 1284"
+ },
+ {
+  "a": "HWcqOVykcpE",
+  "b": "oPPwYceBUQE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations sharing stories, different order; lengths 1285 vs 1284"
+ },
+ {
+  "a": "HWcqOVykcpE",
+  "b": "R_V6ga-HB8M",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations sharing the troll segment, different order; lengths 1285 vs 1287"
+ },
+ {
+  "a": "R_V6ga-HB8M",
+  "b": "XvcmiB645n8",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Cinderella vs Heidi compilations, different stories in sampled frames"
+ },
+ {
+  "a": "Utok1JbQ4xs",
+  "b": "R_V6ga-HB8M",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Heidi vs Cinderella compilations, different stories in sampled frames"
+ }
+]

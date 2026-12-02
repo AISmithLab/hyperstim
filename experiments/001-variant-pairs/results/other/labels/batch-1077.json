@@ -1,0 +1,7 @@
+[
+{"a":"oBo8CqiGL6M","b":"l4SjFTqMn98","label":"re-edit","confidence":0.5,"note":"same toy-play footage at 1/2; B has a Moonbug intro card at 1/4 and later different shot at 3/4"},
+{"a":"oDrrReinVnU","b":"h1wguSn9re8","label":"same-song","confidence":0.65,"note":"same song; red bus vs purple bus, different scenes"},
+{"a":"tVQQwHBSr9A","b":"Fu1uqVB2rIk","label":"same-song","confidence":0.6,"note":"same song; blue bus vs teal bus, different scenes (bridge, ducks)"},
+{"a":"tVQQwHBSr9A","b":"h1wguSn9re8","label":"same-song","confidence":0.6,"note":"same song; blue bus vs purple bus with garage, different scenes"},
+{"a":"QkHP7D43QXE","b":"tVQQwHBSr9A","label":"same-song","confidence":0.6,"note":"same song; pink bus (washing) vs blue bus, different scenes"}
+]

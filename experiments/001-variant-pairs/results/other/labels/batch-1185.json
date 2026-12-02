@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WisJm4-24J4",
+  "b": "3xlgudfkZJQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage in 3 frames; 3/4 frame a different Matador shot, possibly re-cut"
+ },
+ {
+  "a": "TOQabW4oJKg",
+  "b": "3ccAcX9r2co",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage mostly; 1/4 frame differs (ice slide vs general), possibly re-cut"
+ },
+ {
+  "a": "QFjUNh2dZ7Y",
+  "b": "OoPZY6dGmWg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage in most frames; 3/4 frame differs (phone call vs tied-up man)"
+ },
+ {
+  "a": "V3z27vwuCag",
+  "b": "s8O1aW6F4aw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "oXbkULEVE8o",
+  "b": "kJoxy8R_cv4",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same thumbnail, Twisting Tiger clips; all sampled frames differ, likely different cuts"
+ },
+ {
+  "a": "3xlgudfkZJQ",
+  "b": "NO62bDt5x_M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "9UktVtujtdI",
+  "b": "ix0Lst9yziM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "pbhWxyAj-8o",
+  "b": "UVqvUJGdk5A",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage except 1/4 frame: closeup vs wide shot of white suit, maybe re-cut"
+ },
+ {
+  "a": "PVHirKjBFvk",
+  "b": "Ghm8ZZEIkeo",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "villain-moments compilations, same thumbnail, different clips"
+ },
+ {
+  "a": "WisJm4-24J4",
+  "b": "NO62bDt5x_M",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage in 3 frames; 3/4 frame a different Matador shot"
+ }
+]

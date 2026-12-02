@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ayodunH1JX0",
+  "b": "azLkkYQ9g_k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing-class series template, different subject drawn"
+ },
+ {
+  "a": "QW9teqv2eFw",
+  "b": "azLkkYQ9g_k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing-class series template, different subject drawn"
+ },
+ {
+  "a": "ayodunH1JX0",
+  "b": "QW9teqv2eFw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing-class series template, different subject drawn"
+ },
+ {
+  "a": "QW9teqv2eFw",
+  "b": "X2EB51aKE-k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing-class series template, different subject drawn"
+ },
+ {
+  "a": "ayodunH1JX0",
+  "b": "X2EB51aKE-k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing-class series template, different subject drawn"
+ },
+ {
+  "a": "4AzD_PNQuzU",
+  "b": "o0wN2a8P6HI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series template, same presenter and set, different letter and words"
+ },
+ {
+  "a": "4AzD_PNQuzU",
+  "b": "diYFX1_oZyw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series template, same presenter and set, different letter and words"
+ },
+ {
+  "a": "4AzD_PNQuzU",
+  "b": "7y-4XQCoV-g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series template, same presenter and set, different letter and words"
+ },
+ {
+  "a": "lOE-2Bnk6BU",
+  "b": "5oVUSl7uGGk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series template, same presenter and set, different letter and words"
+ },
+ {
+  "a": "5oVUSl7uGGk",
+  "b": "h5SRPNSobC0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series template, same presenter and set, different letter and words"
+ }
+]

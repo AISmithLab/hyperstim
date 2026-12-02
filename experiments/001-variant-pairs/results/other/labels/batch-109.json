@@ -1,0 +1,100 @@
+[
+ {
+  "a": "jQwM-yaYVHg",
+  "b": "D_0wFB_uUck",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same footage and length; one shot at 3/4 swapped (cracked earth vs tornado), new thumbnail"
+ },
+ {
+  "a": "ogdzUgNXyHU",
+  "b": "Dq0FmT9i54E",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "same footage and length; shot at 1/4 differs (roller coaster vs transition), new thumbnail"
+ },
+ {
+  "a": "SalYCjhvkbo",
+  "b": "Dq0FmT9i54E",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same frames at 1/2 and 3/4, 1/4 differs (blank vs transition), new thumbnail"
+ },
+ {
+  "a": "LLscS_7Gvds",
+  "b": "Dq0FmT9i54E",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same frames at 1/2 and 3/4, 1/4 differs (blank vs transition), new thumbnail"
+ },
+ {
+  "a": "G3QoKbJvWPA",
+  "b": "w5Yi0R4MVuw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "GGcxCEBTMA8",
+  "b": "fPQcfLHI7sk",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "same footage and length; shot at 3/4 differs (manatee vs manta ray), new thumbnail"
+ },
+ {
+  "a": "xoJUZZXLaPU",
+  "b": "HTZNBi_tU_Q",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "pOtGP0hqYKg",
+  "b": "HTZNBi_tU_Q",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "nBZIb1SP-zk",
+  "b": "HTZNBi_tU_Q",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "HTZNBi_tU_Q",
+  "b": "k20oZVWrsGo",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "identical frames and length; caption 'So' vs 'Soft' is just timing; thumbnail differs"
+ },
+ {
+  "a": "LLscS_7Gvds",
+  "b": "nCtCkZfxF3g",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "same footage and length; shot at 1/4 differs (blank vs roller coaster), new thumbnail"
+ },
+ {
+  "a": "SalYCjhvkbo",
+  "b": "nCtCkZfxF3g",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "same footage and length; shot at 1/4 differs (blank vs roller coaster), new thumbnail"
+ },
+ {
+  "a": "wCgV7hyVtA8",
+  "b": "fPQcfLHI7sk",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "same footage and length; shot at 3/4 differs (manatee vs manta ray), new thumbnail"
+ },
+ {
+  "a": "itQxlzkHrcE",
+  "b": "fPQcfLHI7sk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and length; only thumbnail differs"
+ }
+]

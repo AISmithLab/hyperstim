@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FidBG_Uj84s",
+  "b": "ZoX496zT8tQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same tea-strainer idea, reshot with a different girl and set"
+ },
+ {
+  "a": "da-CYV6-mXs",
+  "b": "Gd4JtO3ivEQ",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Same series format, different craft and kid"
+ },
+ {
+  "a": "LYMVSdzNV4Q",
+  "b": "yXn339mt-MI",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Same format, different craft"
+ },
+ {
+  "a": "sHnUi96mtO8",
+  "b": "3kkRo5AEn_U",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different content"
+ },
+ {
+  "a": "6XsSOkjwiBc",
+  "b": "_7sbDXyb5F0",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content"
+ },
+ {
+  "a": "wXYx64lfs-o",
+  "b": "d-g8sKSIwUU",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Same series format, different lesson"
+ },
+ {
+  "a": "rd4b1_NVeKw",
+  "b": "d-g8sKSIwUU",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Same series format, different lesson"
+ },
+ {
+  "a": "xGyqutvRznk",
+  "b": "-87EvOjRWbA",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Same series format, different craft"
+ },
+ {
+  "a": "elnUyl9HRaI",
+  "b": "0UPxW07r54Q",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Same format, different color activity"
+ },
+ {
+  "a": "Gyg7hMfFD30",
+  "b": "UPbRy42J3Sw",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Same format, different lesson"
+ }
+]

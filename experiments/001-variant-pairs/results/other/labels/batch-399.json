@@ -1,0 +1,51 @@
+[
+ {
+  "a": "2rsH8sCB_mM",
+  "b": "5VHd1m_8Qfw",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Finger family template, same 116 s timing and title shot; farm vs wild animal puppets; measure"
+ },
+ {
+  "a": "x_2EdlKmU9Q",
+  "b": "2rsH8sCB_mM",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Finger family template, same 116 s timing; wild vs farm animal puppets, same hand layout; measure"
+ },
+ {
+  "a": "KRPIa79xPGE",
+  "b": "2rsH8sCB_mM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same finger family song and 116 s template; shape puppets vs farm animals, different scenes"
+ },
+ {
+  "a": "x_2EdlKmU9Q",
+  "b": "RazbQ8NkSjs",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Finger family template, same timing; wild vs farm animal puppets; measure"
+ },
+ {
+  "a": "5VHd1m_8Qfw",
+  "b": "RazbQ8NkSjs",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Finger family template, same timing and title shot; wild vs farm animals; measure"
+ },
+ {
+  "a": "2rsH8sCB_mM",
+  "b": "I_O8yeQ1tAc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same finger family song and template; cake puppets vs farm animals, different scenes"
+ },
+ {
+  "a": "YuXTBMTJQTI",
+  "b": "d-0_GQHgb_M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Messages From Miles shorts, different rules; different shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "F4tHL8reNCs",
+  "b": "8b0DWKYaGvQ",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song, different animation and baby model"
+ },
+ {
+  "a": "oIzxBo0uaI0",
+  "b": "qm6LmmNjq_E",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song, different animation and sets"
+ },
+ {
+  "a": "UVZON2XkHTI",
+  "b": "rX2rC-Ag8Zg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Long Baby Shark compilation with Johny shares the family shark dance scenes of the shorter video"
+ },
+ {
+  "a": "8tex6TX0NSY",
+  "b": "Ki4KmqmeXc8",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Different color songs (dogs vs ducks), both append a Johny Johny segment"
+ },
+ {
+  "a": "UW8Zv9WO9ko",
+  "b": "M77u1n7xzUM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different songs, same series characters and sets"
+ },
+ {
+  "a": "nPbzmgPWCsY",
+  "b": "Ee1oyg3qE98",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same bus shots and captions; Johny Johny part and opening swapped (balloons vs safety version)"
+ },
+ {
+  "a": "lVVcLLXuRk0",
+  "b": "m2fyEVsowJQ",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "14 s short cut from the full song video"
+ },
+ {
+  "a": "vHEmf54bEa4",
+  "b": "rnguXTipwm8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Longer B adds Boo Boo Song; may reuse marble run Johny Johny part"
+ },
+ {
+  "a": "rb8bmZxycG4",
+  "b": "kLOfkcPVqeE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different songs, same series characters and sets"
+ },
+ {
+  "a": "Fniwu3eTn20",
+  "b": "-__LVrssb_4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Wheels on the Bus shots; different surprise-egg intro and Johny Johny added"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ziU66469uz8",
+  "b": "uW6vBozSvl8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sago Mini songs, same characters and style"
+ },
+ {
+  "a": "twZ9AdklVC0",
+  "b": "2romcfVVmRI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mermaid High episodes"
+ },
+ {
+  "a": "_QG2jGt94Eg",
+  "b": "XyTnIRvWMrU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mermaid High episodes"
+ },
+ {
+  "a": "ziU66469uz8",
+  "b": "H11hM5cqG_Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sago Mini songs, same characters and style"
+ },
+ {
+  "a": "Z-CQTjGYvZM",
+  "b": "6JKerCAxxCk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same Paw Patrol short, identical frames; title case changed"
+ },
+ {
+  "a": "FtB9yPOXtIw",
+  "b": "HQt5gW7uZXY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same Rubble short, identical frames; new title"
+ },
+ {
+  "a": "l70413rz6HI",
+  "b": "XyTnIRvWMrU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mermaid High episodes"
+ },
+ {
+  "a": "KmFDBT66luc",
+  "b": "VuonrZmn48U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mighty Express Minis episodes"
+ },
+ {
+  "a": "mMw-qNL6ivs",
+  "b": "6avQDDDVKtc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mighty Express Minis episodes"
+ },
+ {
+  "a": "crJ4EsAH0Xk",
+  "b": "DEdMti6DKLg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same Paw Patrol short, frames match; title case changed"
+ }
+]

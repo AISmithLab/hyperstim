@@ -1,0 +1,72 @@
+[
+ {
+  "a": "SFNLsJxlRrw",
+  "b": "5Zpa8hhiCGo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi Learns format; shared dog-intro frames at 1/4 and 3/4, different main content (dance vs indoor playground)"
+ },
+ {
+  "a": "KITZZGl8l4c",
+  "b": "5M8GEmWmBBc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Emmie series; different songs, A is a 10-minute compilation, no shared frames"
+ },
+ {
+  "a": "5M8GEmWmBBc",
+  "b": "euKK_bb76xc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Emmie series; mermaid song vs dance competition compilation, no shared frames"
+ },
+ {
+  "a": "_OIAbtfvcbE",
+  "b": "9qhUBGIPRzA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "CoComelon JJ series; bedtime song vs exercise song, different animation"
+ },
+ {
+  "a": "w2wW49mOeXU",
+  "b": "6eN4d_yqqZw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi slime shorts; different slime footage"
+ },
+ {
+  "a": "6eN4d_yqqZw",
+  "b": "2qtoWX6gLGk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi shorts; blue slime vs toy doctor, different footage"
+ },
+ {
+  "a": "oNYNiARRQzU",
+  "b": "95f3vVAFYCw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Emmie series; birthday song vs friendship spelling compilation, different animation"
+ },
+ {
+  "a": "q1yH7jhzoJQ",
+  "b": "B1spPsL2BQE",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "live Blippi emergency vehicles vs animated vehicle emotions short"
+ },
+ {
+  "a": "4GpbbB-zH7o",
+  "b": "SEwDIwZ0x-g",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "ABC vehicles short vs guess-the-vehicle short, different animation"
+ },
+ {
+  "a": "Hyt8ARuIV1k",
+  "b": "hLjlCo4n0eU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Ten in the Bed; B compilation frames show a different animation, may hold a different version of the song"
+ }
+]

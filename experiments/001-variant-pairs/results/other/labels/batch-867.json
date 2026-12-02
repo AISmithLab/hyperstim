@@ -1,0 +1,72 @@
+[
+ {
+  "a": "S5aNINDQbjM",
+  "b": "ijXG9UFrwU4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four frames identical; only the title changed"
+ },
+ {
+  "a": "KquPmBXvRw8",
+  "b": "MEFLpWvs_rU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, new thumbnail and title"
+ },
+ {
+  "a": "7UBuyLn7mkw",
+  "b": "Wuav6ZmLOZQ",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same dancing balls machine frames, tiny timing differences, new title"
+ },
+ {
+  "a": "nkriGh4mzU8",
+  "b": "N-IQyZTgDZ0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and end screen; only the title changed"
+ },
+ {
+  "a": "fJPdZh-4Kxc",
+  "b": "2pvYNNYQ6no",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only the title changed"
+ },
+ {
+  "a": "dOKF4YITk7s",
+  "b": "WrzX2wtqmFg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same cake pop frames and end screen; new title"
+ },
+ {
+  "a": "IxOs-0KUoe4",
+  "b": "gcpt9kVaS3Y",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same hearts/stars machine frames, slight timing shift; title suggests audio may differ"
+ },
+ {
+  "a": "F1rXTPED0vA",
+  "b": "VFAJZhlTB1w",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Jingle Bells, entirely different animation and characters"
+ },
+ {
+  "a": "zApRn-V8Uw4",
+  "b": "yaoAZhqV-dw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only the title changed"
+ },
+ {
+  "a": "QtgsfjHjVWw",
+  "b": "e_8xiB78kQY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only the title changed"
+ }
+]

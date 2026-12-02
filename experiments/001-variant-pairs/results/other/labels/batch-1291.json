@@ -1,0 +1,72 @@
+[
+ {
+  "a": "phZarP278rM",
+  "b": "H1yI5e0fuQE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "no-instruments version; 1/4 and 1/2 identical, 3/4 shot changed (instrument shot replaced)"
+ },
+ {
+  "a": "orKEd9VBNIA",
+  "b": "VTWpiq30RrI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same opening shot at 1/4; later frames differ, B reaches end card earlier"
+ },
+ {
+  "a": "3fddxVmJL7o",
+  "b": "L81TG7xGazo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "shorts on same caption template, different stories (turtle vs Mimi)"
+ },
+ {
+  "a": "WsJ5V5Z4LWQ",
+  "b": "LWRvYY7vGd4",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same short template; share one grandma shot, otherwise different scenes"
+ },
+ {
+  "a": "VMl9w07tWXE",
+  "b": "7nmAF8TjDzE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "30 Days Ramadan episodes, different topics"
+ },
+ {
+  "a": "w6xyQSuUPLw",
+  "b": "fx2QideeJZc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "shorts on same caption template, different content"
+ },
+ {
+  "a": "NDYSgzVp9cM",
+  "b": "7nmAF8TjDzE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "30 Days Ramadan episodes, different topics"
+ },
+ {
+  "a": "ZSbK8h-9q9w",
+  "b": "h1ji6SIbSbc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in same series"
+ },
+ {
+  "a": "fjjFIcTGM-Y",
+  "b": "hbg-adlRe-s",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same Bilal story, frames show different shots; new caption card layout"
+ },
+ {
+  "a": "wuLuZpigvUM",
+  "b": "x3xYaVmq5NI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ }
+]

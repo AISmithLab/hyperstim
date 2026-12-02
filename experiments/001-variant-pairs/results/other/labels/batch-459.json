@@ -1,0 +1,37 @@
+[
+ {
+  "a": "iXssEZrqo7k",
+  "b": "bAJM_bU8FEk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song and set; one shared shot (girl at table), other shots differ; mostly different cut."
+ },
+ {
+  "a": "4zrUrjd577w",
+  "b": "A_VH_a-R_ys",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same spelling-feelings template, different emotion words."
+ },
+ {
+  "a": "NwYizKXdl38",
+  "b": "A_VH_a-R_ys",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same spelling-feelings template, different emotion words."
+ },
+ {
+  "a": "4zrUrjd577w",
+  "b": "HdyNsBB8Lac",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same spelling-feelings template, different emotion words."
+ },
+ {
+  "a": "NwYizKXdl38",
+  "b": "HdyNsBB8Lac",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same spelling-feelings template, different emotion words."
+ }
+]

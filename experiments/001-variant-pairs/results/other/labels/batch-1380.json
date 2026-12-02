@@ -1,0 +1,12 @@
+[
+ {"a": "TaT2qJXpUBQ", "b": "vf7p5e2U7-g", "label": "re-edit", "confidence": 0.5, "note": "same episode, same length, same look; frames at 1/4, 3/4 show different moments (one shared shot), segments may be moved"},
+ {"a": "USDiqAlZHMU", "b": "oTuvSdJUM9Q", "label": "re-edit", "confidence": 0.5, "note": "same episode, same length, same look; only 3/4 frame matches, others differ, maybe reordered parts"},
+ {"a": "YqAPt7iPs6Q", "b": "Wxus0uz1ahM", "label": "re-edit", "confidence": 0.5, "note": "same episode, same length, same look; 1/2 frame identical, 1/4 and 3/4 differ, maybe reordered parts"},
+ {"a": "YqAPt7iPs6Q", "b": "oVWksvQ9vB0", "label": "re-edit", "confidence": 0.5, "note": "same episode, same length, same look; 1/2 frame identical, 1/4 and 3/4 differ, maybe reordered parts"},
+ {"a": "roVJyog1dng", "b": "eMSqMlM2w5U", "label": "re-edit", "confidence": 0.5, "note": "same episode, same length, same look; 1/2 frame identical, 1/4 and 3/4 differ, maybe reordered parts"},
+ {"a": "jEz6_3lM0Tg", "b": "fEw5CvD6zmA", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical, same length; only thumbnail differs"},
+ {"a": "gqQBj7rZC_Y", "b": "fluNiPtS4G4", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical, same length; only thumbnail differs"},
+ {"a": "g9aRZwMcoNA", "b": "gqQBj7rZC_Y", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical, same length; only thumbnail differs"},
+ {"a": "gqQBj7rZC_Y", "b": "mfneLdgGcrI", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical, same length; only thumbnail differs"},
+ {"a": "iM5ysjTBkVU", "b": "qeMotdIaZAo", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical, same length and title; only thumbnail differs"}
+]

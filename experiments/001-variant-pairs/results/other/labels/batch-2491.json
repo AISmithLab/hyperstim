@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-x4g6z4DEeY",
+  "b": "DtNwqtEjbhM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same style"
+ },
+ {
+  "a": "XteLVj3x7FE",
+  "b": "D3lsMOJjAkY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same style"
+ },
+ {
+  "a": "r7vHYe6vNy0",
+  "b": "mSGOQT1qUVg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same style"
+ },
+ {
+  "a": "r7vHYe6vNy0",
+  "b": "4DdVCA9YJok",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same style"
+ },
+ {
+  "a": "_rwki3IPIYQ",
+  "b": "0OLzp0FIrto",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same style"
+ },
+ {
+  "a": "_rwki3IPIYQ",
+  "b": "TvKgaVWcfSg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same style"
+ },
+ {
+  "a": "TvKgaVWcfSg",
+  "b": "bXgrkPkNr8I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same style"
+ },
+ {
+  "a": "-x4g6z4DEeY",
+  "b": "oLasCudHtu0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same style"
+ },
+ {
+  "a": "-x4g6z4DEeY",
+  "b": "0OLzp0FIrto",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same style"
+ },
+ {
+  "a": "oLasCudHtu0",
+  "b": "0OLzp0FIrto",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same style"
+ }
+]

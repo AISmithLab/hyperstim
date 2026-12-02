@@ -1,0 +1,72 @@
+[
+ {
+  "a": "AMHkh-4X2qw",
+  "b": "aAvb6SPzYUo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ },
+ {
+  "a": "TONsXtwWT34",
+  "b": "2JxpqcOwVpI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ },
+ {
+  "a": "o_keg5AgClE",
+  "b": "IWuitqJTTMg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Go Buster episodes: same bus character and style, different story and scenes"
+ },
+ {
+  "a": "FD7QnzB9KFM",
+  "b": "YzE8YaeepJA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, garage trucks version vs Bobby bus version; different animation"
+ },
+ {
+  "a": "YzE8YaeepJA",
+  "b": "yR6ibfD-Do4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, Bobby bus version vs construction trucks version; different animation"
+ },
+ {
+  "a": "X0hFtuUcWsw",
+  "b": "44PaIc4ZC4g",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Christmas Bobby bus vs school bus; same tune, different shots"
+ },
+ {
+  "a": "1vR5UtFmEK0",
+  "b": "CkvUC0AJiR0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different vehicles and scenes in all frames"
+ },
+ {
+  "a": "X0hFtuUcWsw",
+  "b": "mt9X-Wduxks",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Christmas Bobby bus at night vs purple Bobby by day; same tune, no clearly matching shots"
+ },
+ {
+  "a": "pcQPIhEvMGE",
+  "b": "hkk7thM447o",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ },
+ {
+  "a": "2JxpqcOwVpI",
+  "b": "uDTMzMA5Rgs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ }
+]

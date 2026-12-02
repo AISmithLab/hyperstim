@@ -1,0 +1,51 @@
+[
+ {
+  "a": "ChuOpt7tRCk",
+  "b": "EPXT7twQMm8",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Old MacDonald, different 3D animation and characters"
+ },
+ {
+  "a": "4Yx4MnsHdFc",
+  "b": "_AP7mwBU47E",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Baby Shark, same characters but different shots; B much longer"
+ },
+ {
+  "a": "UAqkCGEGsUs",
+  "b": "AECHYc_WHgg",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation (3D kids vs 2D cow)"
+ },
+ {
+  "a": "iVJ-Mtafg0U",
+  "b": "K3eGDmkEw74",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same chef footage at 1/4 and end card, different shot at 1/2; same length"
+ },
+ {
+  "a": "ChuOpt7tRCk",
+  "b": "diAo16AOnMo",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Old MacDonald, different animation and characters"
+ },
+ {
+  "a": "gG7KznH9fwA",
+  "b": "_TFu9d9Ds9w",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Deck the Halls, different scenes and characters"
+ },
+ {
+  "a": "hMRWxKWCvNk",
+  "b": "9svU4n6gtz4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "finger-family balloon template, blue balloon vs green; maybe same animation recolored, maybe different verse"
+ }
+]

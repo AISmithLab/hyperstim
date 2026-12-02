@@ -1,0 +1,72 @@
+[
+ {
+  "a": "iUML2PIKA7o",
+  "b": "bNJsaQc2XLk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in all four positions; only title changed, 1 s shorter"
+ },
+ {
+  "a": "mgSlD31XVXs",
+  "b": "MEgsrbcZBLg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "two holiday shorts with the same frame border, different scenes (sledding vs ice skating)"
+ },
+ {
+  "a": "q0f9sAGX_Hk",
+  "b": "uOOJblC0o9E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Caillou shorts, different scenes and content"
+ },
+ {
+  "a": "buekDTn30k0",
+  "b": "PPfRQnK3Pjc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same shots at matching positions, title without #shorts; 1 s shorter"
+ },
+ {
+  "a": "7OqJe_yPwWs",
+  "b": "SGasKyNNUlw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Caillou shorts, different episodes and shots"
+ },
+ {
+  "a": "tytEzyk220w",
+  "b": "PmhNaA0EJik",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode footage (cookie jar shot) at different positions; A ends on an end card, B trimmed differently"
+ },
+ {
+  "a": "NsTSVYhjLp0",
+  "b": "xVVMh-a7f9U",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Caillou shorts, different stories (dentist vs train)"
+ },
+ {
+  "a": "ajjiYtk2Ev4",
+  "b": "OgeoxgG6K1A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames in all four positions, re-posted two years later"
+ },
+ {
+  "a": "DZnv96ZPOjA",
+  "b": "5lPNs3W7lmI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames in all four positions, 1 s shorter"
+ },
+ {
+  "a": "ihDSHN7kPJQ",
+  "b": "PmhNaA0EJik",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Caillou episodes in the same compilation format with end card"
+ }
+]

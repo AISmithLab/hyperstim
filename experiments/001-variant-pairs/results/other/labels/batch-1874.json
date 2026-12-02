@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9QQpTJ2rpg0",
+  "b": "FgNFNP7ZYA8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different exoplanets on the same talking-planet template"
+ },
+ {
+  "a": "Utb4gruKItM",
+  "b": "T7PvLeluI9g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different countries on the same map template"
+ },
+ {
+  "a": "LJktwIxAW2I",
+  "b": "TQiDAlyAmMQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different planet songs in one series"
+ },
+ {
+  "a": "ZfBpbRULkOA",
+  "b": "w_AK_Fy0h7A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different planets on the same template"
+ },
+ {
+  "a": "f0Rgx2E3TTQ",
+  "b": "T7PvLeluI9g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different countries on the same map template"
+ },
+ {
+  "a": "zMCDl1Asm_c",
+  "b": "TQiDAlyAmMQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different planet songs in one series"
+ },
+ {
+  "a": "3dbtCuhyUnc",
+  "b": "RH2uzsncX2s",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "part 1 and part 2 about the same object on one shorts template"
+ },
+ {
+  "a": "91MdYnJzzzI",
+  "b": "AjLeSPS3PMk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different states on the same counties template"
+ },
+ {
+  "a": "OBMyLjfoJEc",
+  "b": "FgNFNP7ZYA8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different exoplanets on the same talking-planet template"
+ },
+ {
+  "a": "GFWiXN9E3CQ",
+  "b": "T7PvLeluI9g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different countries on the same map template"
+ }
+]

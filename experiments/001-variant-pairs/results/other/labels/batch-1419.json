@@ -1,0 +1,12 @@
+[
+ {"a": "9IRCU5HJr7s", "b": "W7fsEFWYrqg", "label": "re-upload", "confidence": 0.6, "note": "same footage, same length; 1/4 frame differs slightly (Slick pulling vs fallen), likely small timing shift"},
+ {"a": "9IRCU5HJr7s", "b": "tl4Cs4zccZI", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, only title changed"},
+ {"a": "2k6FdX2tcAU", "b": "ECSPUGNVvPA", "label": "re-edit", "confidence": 0.5, "note": "same footage; 1/4 and 3/4 show different moments (Pogo close-up vs Pogo with hammer), maybe shots trimmed or shifted"},
+ {"a": "YIO8_7BSBpI", "b": "W7fsEFWYrqg", "label": "re-edit", "confidence": 0.5, "note": "same footage; A has logo watermark and Pogo close-up at 3/4 where B shows Pogo holding hammer"},
+ {"a": "tl4Cs4zccZI", "b": "W7fsEFWYrqg", "label": "re-upload", "confidence": 0.6, "note": "same footage, same length; 1/4 frame differs slightly (Slick pulling vs fallen), likely small timing shift"},
+ {"a": "Pd1vPIXWkUE", "b": "ALWi5dPHD98", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, only title changed"},
+ {"a": "yhBjWYao_4Q", "b": "ALWi5dPHD98", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, only title changed"},
+ {"a": "h_wxgQo6M0g", "b": "0_dFr8WI-Cw", "label": "re-upload", "confidence": 0.85, "note": "same frames, tiny timing offset, only title changed"},
+ {"a": "9Ea99if8gBI", "b": "VIqDKvZnBjU", "label": "re-upload", "confidence": 0.75, "note": "same footage and caption box; frames at slightly different moments, no visible look change"},
+ {"a": "CWk5dB9r0-I", "b": "T0r0-aQvKFw", "label": "re-upload", "confidence": 0.75, "note": "same footage, frames a moment apart; title drops Christmas, no visible look change"}
+]

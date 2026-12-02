@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NGvi6eUmYd4",
+  "b": "RHwKY2_cW9E",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "5bWqJ53r7M0",
+  "b": "GgIUCW-6Otw",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "5bWqJ53r7M0",
+  "b": "nBBNFoOsxLg",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "sAyTBnIXsyY",
+  "b": "3vI74ITt6-Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Giggle Wiggle series: shared chorus segment with the girl, different song and dancers otherwise"
+ },
+ {
+  "a": "rD23ODvU444",
+  "b": "2wMYu30uiow",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Giggle Wiggle series: shared chorus segment with the girl, different song and dancers otherwise"
+ },
+ {
+  "a": "NGvi6eUmYd4",
+  "b": "7tMX8EWxg4o",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "O1_sCUPDNlM",
+  "b": "2wMYu30uiow",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Giggle Wiggle series: shared chorus segment with the girl, different song and dancers otherwise"
+ },
+ {
+  "a": "2wMYu30uiow",
+  "b": "sAyTBnIXsyY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Giggle Wiggle series: shared chorus segment with the girl, different song and dancers otherwise"
+ },
+ {
+  "a": "dTrVL9XODSQ",
+  "b": "mPhKGjwRDGY",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "7tMX8EWxg4o",
+  "b": "xG2-hkKmr3k",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ }
+]

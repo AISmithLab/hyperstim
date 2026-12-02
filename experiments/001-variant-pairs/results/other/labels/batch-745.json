@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yhs0rhXzTGg",
+  "b": "-x6ubjwmq30",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames at 1/4, 1/2, 3/4; only title and thumbnail differ"
+ },
+ {
+  "a": "VIgPeXt-g7M",
+  "b": "2MAcIZw0L-0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames with same lyrics; only thumbnail and title differ"
+ },
+ {
+  "a": "OV86ItfWEng",
+  "b": "qz8DkH41qts",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "-KQa9DXYgEE",
+  "b": "jFV6jwgdqmg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same Baby John pool/mermaid characters and set, different shots and story"
+ },
+ {
+  "a": "bV1wdeJIg3k",
+  "b": "ZrlUpK-DFGk",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "hDfdAudZe0E",
+  "b": "qz8DkH41qts",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "OV86ItfWEng",
+  "b": "ZrlUpK-DFGk",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "apMSj8UgldI",
+  "b": "sMEXBwlvxZw",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "5jm0BaVB0j0",
+  "b": "tsIkc_GB7gE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "bV1wdeJIg3k",
+  "b": "5jm0BaVB0j0",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "C8DYqCFk3zs",
+  "b": "m7mWFxJhGOk",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same shots; A shows lyric captions, B (Vevo) none seen; B 8s longer"
+ },
+ {
+  "a": "tzVvTmeKb1w",
+  "b": "roY0u-gRct8",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same shots at offsets; B shows lyric captions, A none seen; A 6s longer"
+ },
+ {
+  "a": "Ny7iCsUlwp8",
+  "b": "diQHObsRNSI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same song and length; 3/4 shot same poses with new museum background, other frames differ; may be a remake"
+ },
+ {
+  "a": "Fcm_mO66vbs",
+  "b": "38VhWQFOMvk",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, same length"
+ },
+ {
+  "a": "sUATc25MHjE",
+  "b": "RSG-YfMePNo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same captioned shots at small offsets; B 2s longer"
+ },
+ {
+  "a": "Ethsw52y3kY",
+  "b": "hnOFKZqbGwI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots at offsets; B 9s longer, maybe extra intro or outro"
+ },
+ {
+  "a": "TWNkYFMWUT4",
+  "b": "wUlSu6BfU9g",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same footage; A has caption bar, B none; B adds big letter text"
+ },
+ {
+  "a": "JX8fmG5Ze-E",
+  "b": "bC1PBHglwDU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, same length"
+ },
+ {
+  "a": "A8qnfltMSGE",
+  "b": "uxEf-5dV1aQ",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same footage; A has captions, B none; B 13s longer, maybe also re-cut"
+ },
+ {
+  "a": "3bKVCy01Hhs",
+  "b": "v5E6w78QAbA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song and length; 1/2 shot shared, other frames differ (bedroom vs cookies); maybe re-cut"
+ }
+]

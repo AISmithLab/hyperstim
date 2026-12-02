@@ -1,0 +1,23 @@
+[
+ {
+  "a": "vjCCwbKWEMc",
+  "b": "R6hM_ealzJY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing shorts series template; baby vs horse"
+ },
+ {
+  "a": "Blh3RbaM8vM",
+  "b": "XA4yF0cE6ls",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "NASA + Lingokids unit series; rocket tracing vs space facts"
+ },
+ {
+  "a": "ryHjLZsnsQU",
+  "b": "gcxbOcdKdlg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "NASA + Lingokids unit series; letter digging vs runner game"
+ }
+]

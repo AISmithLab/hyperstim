@@ -1,0 +1,16 @@
+[
+ {
+  "a": "OWHDNQqMUew",
+  "b": "LnSssVJ7V-k",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same animation frame for frame; title differs"
+ },
+ {
+  "a": "jXhOxKbiPb0",
+  "b": "AbXnFS225z4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames, same title"
+ }
+]

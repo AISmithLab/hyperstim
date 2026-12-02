@@ -1,0 +1,240 @@
+[
+ {
+  "a": "cts1qPmjWJM",
+  "b": "juoHErLJFwE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "q4cFtjiMnGs",
+  "b": "juoHErLJFwE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "JZ43CsSg3Hg",
+  "b": "cts1qPmjWJM",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share back turn clip, other clips differ"
+ },
+ {
+  "a": "UkolR0EfjrA",
+  "b": "cts1qPmjWJM",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share arm crossover and back turn clip, other clips differ"
+ },
+ {
+  "a": "zA2bQWeeXkM",
+  "b": "cts1qPmjWJM",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share arm circle clip, other clips differ"
+ },
+ {
+  "a": "hUNChr3TGLg",
+  "b": "AW-sI4ulLqc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "MmnxU94QIl0",
+  "b": "_Q9wc5F0sYg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share burpees clip, other clips differ"
+ },
+ {
+  "a": "5L-suBK-i6I",
+  "b": "4rr3xRhQhAg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share arm crossover/back turn clip, other clips differ"
+ },
+ {
+  "a": "MmnxU94QIl0",
+  "b": "I3Y9uJl9kvY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share burpees clip, other clips differ"
+ },
+ {
+  "a": "4rr3xRhQhAg",
+  "b": "JZ43CsSg3Hg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share back turn clip, other clips differ"
+ },
+ {
+  "a": "UkolR0EfjrA",
+  "b": "juoHErLJFwE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "VLBG-CiJjGc",
+  "b": "PYRPPtY6g7k",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "MmnxU94QIl0",
+  "b": "VLBG-CiJjGc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share burpees clip, other clips differ"
+ },
+ {
+  "a": "N8di7WvNBIs",
+  "b": "hUNChr3TGLg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share burpees clip, other clips differ"
+ },
+ {
+  "a": "hUNChr3TGLg",
+  "b": "cts1qPmjWJM",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share arm crossover and back turn clip, other clips differ"
+ },
+ {
+  "a": "MmnxU94QIl0",
+  "b": "N8di7WvNBIs",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share burpees clip, other clips differ"
+ },
+ {
+  "a": "4rr3xRhQhAg",
+  "b": "_Q9wc5F0sYg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share burpees clip, other clips differ"
+ },
+ {
+  "a": "4rr3xRhQhAg",
+  "b": "PYRPPtY6g7k",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "_Q9wc5F0sYg",
+  "b": "u5LB3J3l4qE",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share burpees clip, other clips differ"
+ },
+ {
+  "a": "4rr3xRhQhAg",
+  "b": "VLBG-CiJjGc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share burpees clip, other clips differ"
+ },
+ {
+  "a": "VLBG-CiJjGc",
+  "b": "juoHErLJFwE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "N8di7WvNBIs",
+  "b": "cts1qPmjWJM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "_Q9wc5F0sYg",
+  "b": "juoHErLJFwE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "cts1qPmjWJM",
+  "b": "VLBG-CiJjGc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "JZ43CsSg3Hg",
+  "b": "VLBG-CiJjGc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "u5LB3J3l4qE",
+  "b": "juoHErLJFwE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "_Q9wc5F0sYg",
+  "b": "cts1qPmjWJM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "MmnxU94QIl0",
+  "b": "4rr3xRhQhAg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share back turn and burpees clip, other clips differ"
+ },
+ {
+  "a": "N8di7WvNBIs",
+  "b": "juoHErLJFwE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "u5LB3J3l4qE",
+  "b": "I3Y9uJl9kvY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share burpees clip, other clips differ"
+ },
+ {
+  "a": "MmnxU94QIl0",
+  "b": "juoHErLJFwE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "_Q9wc5F0sYg",
+  "b": "q4cFtjiMnGs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "JZ43CsSg3Hg",
+  "b": "N8di7WvNBIs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same exercise series template (character, park set, labels), different exercise clips"
+ },
+ {
+  "a": "4rr3xRhQhAg",
+  "b": "u5LB3J3l4qE",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Both compilations from one exercise clip library; share back turn and burpees clip, other clips differ"
+ }
+]

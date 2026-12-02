@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hDJ0KNdjVl4",
+  "b": "0jjirdLrE2M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Vegetable names slideshow, different parts and vegetables"
+ },
+ {
+  "a": "S_leLhYONZ8",
+  "b": "miepZnM8GIU",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Fruit names slideshow, redesigned title card and border; ending order differs"
+ },
+ {
+  "a": "d2b1WR65sy4",
+  "b": "gUH9o_W05gY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same marigold drawing, frames at different drawing stages; possibly different take"
+ },
+ {
+  "a": "PCoy04bays8",
+  "b": "6QdUY1d_UJc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Vehicle names template, different vehicles"
+ },
+ {
+  "a": "vxh-p83ey3E",
+  "b": "9n3ku7GwP9U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Fruit names template, different fruits"
+ },
+ {
+  "a": "hDJ0KNdjVl4",
+  "b": "qmmMXcyNJ0s",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Vegetable names slideshow, different parts"
+ },
+ {
+  "a": "miepZnM8GIU",
+  "b": "gE8SLZr0JzM",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same fruit slideshow (kiwi, jujube identical); B 5s longer with new opening card"
+ },
+ {
+  "a": "Ag_RqmMoJAQ",
+  "b": "YEkp9aB_lio",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes names template, different shapes and card design"
+ },
+ {
+  "a": "J29NxjeAsOg",
+  "b": "jsGRGhBibHY",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same colour names short, identical frames; thumbnail differs"
+ },
+ {
+  "a": "aseJGCTCM1I",
+  "b": "AsUnMfVU2HA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Drawing tutorials on shared template, car vs apple"
+ }
+]

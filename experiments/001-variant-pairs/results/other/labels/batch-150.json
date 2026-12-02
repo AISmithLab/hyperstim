@@ -1,0 +1,7 @@
+[
+{"a": "SY7pfIDdt7M", "b": "puIfRT8A8Gs", "label": "same-song", "confidence": 0.5, "note": "same Aladdin story and title, frames show different scenes; likely different parts of one long story"},
+{"a": "BBSJ9SWvOn0", "b": "vtbWfCEe5MI", "label": "same-song", "confidence": 0.5, "note": "same Pinocchio story and title, no shared shots in frames; likely different parts"},
+{"a": "Mzjn85Qja4c", "b": "zoY6f-hiUQo", "label": "shared-segments", "confidence": 0.5, "note": "one identical shot (two women at window), other frames differ; likely overlapping cuts of a long video"},
+{"a": "GDY-kpx2XWI", "b": "1jmOtnv0IZU", "label": "shared-segments", "confidence": 0.4, "note": "two Goldilocks compilations with different partner stories; Goldilocks shots differ in frames"},
+{"a": "ZpCGLGPmUo0", "b": "w8yxnYxqDBU", "label": "same-song", "confidence": 0.5, "note": "same mouse and lion story; rabbit shots vs lion shots, mouse shot in different setting"}
+]

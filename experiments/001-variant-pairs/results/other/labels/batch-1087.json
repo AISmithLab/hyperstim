@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QkUmXFqYJ8U",
+  "b": "C68qBET_XMA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same episode and length; thumb, 1/2, 3/4 identical, 1/4 frame differs (different shot), maybe shots swapped or slight offset"
+ },
+ {
+  "a": "CkczCKGZBk8",
+  "b": "f_1Lzp4mFro",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same episode and length; thumb, 1/4, 1/2 identical, 3/4 shows different shot; possibly cut differently or timing offset"
+ },
+ {
+  "a": "RSc7ctu_nlM",
+  "b": "zpqmF24SjaU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same episode, same length, all four frames identical"
+ },
+ {
+  "a": "wJekjS5MucM",
+  "b": "Ch2s2KZPlkw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different TooToo Boy episodes (piano vs cooking) on the shared shorts frame template"
+ },
+ {
+  "a": "ex7IalePbYI",
+  "b": "VQkFHai9Mjk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes (carousel vs dog training) on the shared shorts template"
+ },
+ {
+  "a": "ragiCjSmClU",
+  "b": "ZjQ32jYo-y8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes (beach vs basketball), shared shorts template"
+ },
+ {
+  "a": "ZjQ32jYo-y8",
+  "b": "cl_oprR7rBU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes (basketball vs sand castle), shared shorts template"
+ },
+ {
+  "a": "3T8ZaLkdjlo",
+  "b": "wnqqocxFb1k",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Headphones episode, same length, all frames identical"
+ },
+ {
+  "a": "NIDO8KwuUR0",
+  "b": "l4kxqmdKEqE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Kung Fu episode, same length, all frames identical; only title changed"
+ },
+ {
+  "a": "Vh1l1YHwaEs",
+  "b": "E4Q08nWIrQg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Demu Gola Christmas episodes; share series title card, rest different animation"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "XnYVfezcOnU",
+  "b": "enBbCo2nbak",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different books, same read-aloud style"
+ },
+ {
+  "a": "MC2FM0IazHc",
+  "b": "suey8kKryh8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different books, same read-aloud style"
+ },
+ {
+  "a": "CFvW-0WgBwI",
+  "b": "HTF4EJA2vao",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different books, same read-aloud style"
+ },
+ {
+  "a": "7iglURYqqDw",
+  "b": "kbkRkrE2Y78",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different books, same read-aloud style"
+ },
+ {
+  "a": "0pzW3yeRlQs",
+  "b": "yQvjpL6iRws",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different books, same read-aloud style"
+ },
+ {
+  "a": "9GN7eaffwVc",
+  "b": "_DuMrPP5VP0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different books, same read-aloud style"
+ },
+ {
+  "a": "p5VSQV5fs8g",
+  "b": "Rv0ZoyGkgsY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different books, same read-aloud style"
+ }
+]

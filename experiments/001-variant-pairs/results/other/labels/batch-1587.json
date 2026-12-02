@@ -1,0 +1,23 @@
+[
+ {
+  "a": "Q36sbcHi-tc",
+  "b": "v1tusAVEIp4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Lola the cow animation and cow close-up; one shot swaps the guest animal (cat with guitar vs duck)"
+ },
+ {
+  "a": "fYGIn0jexOg",
+  "b": "v1tusAVEIp4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Lola the cow animation and cow close-up; one shot swaps the guest animal (bunny vs duck)"
+ },
+ {
+  "a": "fYGIn0jexOg",
+  "b": "Q36sbcHi-tc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Lola the cow animation and cow close-up; one shot swaps the guest animal (bunny vs cat with guitar)"
+ }
+]

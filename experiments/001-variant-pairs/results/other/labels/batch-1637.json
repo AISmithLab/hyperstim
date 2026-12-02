@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rD23ODvU444",
+  "b": "sAyTBnIXsyY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Giggle Wiggle series: shared chorus segment with the girl, different song and dancers otherwise"
+ },
+ {
+  "a": "cD7nPo5XjzE",
+  "b": "RHwKY2_cW9E",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "5bWqJ53r7M0",
+  "b": "RHwKY2_cW9E",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "5bWqJ53r7M0",
+  "b": "7tMX8EWxg4o",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "GgIUCW-6Otw",
+  "b": "xG2-hkKmr3k",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "O1_sCUPDNlM",
+  "b": "rD23ODvU444",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Giggle Wiggle series: shared chorus segment with the girl, different song and dancers otherwise"
+ },
+ {
+  "a": "NGvi6eUmYd4",
+  "b": "5bWqJ53r7M0",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "mPhKGjwRDGY",
+  "b": "NyazEcz5Mfs",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "654NqVSnv5M",
+  "b": "QdHaVwvb_IU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song in vertical Shorts, different shots (frog/boat/submarine vs frog prince/fish)"
+ },
+ {
+  "a": "nBBNFoOsxLg",
+  "b": "7tMX8EWxg4o",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a":"J3hXy6SMYs0","b":"f6jLpxei9ao","label":"re-upload","confidence":0.85,"note":"all four images identical, same title and length"},
+{"a":"nXcLUyxP6mo","b":"LNWq8oTdk6Q","label":"same-song","confidence":0.55,"note":"same thumbnail and song; frames show different footage and grid layouts at each point"},
+{"a":"LjywpjPT88w","b":"N26CHMllz3c","label":"re-upload","confidence":0.85,"note":"all four images identical"},
+{"a":"zGpxLYXUHhU","b":"NEH7NZYF5HE","label":"re-upload","confidence":0.85,"note":"all four images identical"},
+{"a":"NksSkhbsL8E","b":"h9mjCl6epw0","label":"re-upload","confidence":0.85,"note":"all four images identical"},
+{"a":"_ZTfl8WnmOM","b":"OAvItfHPgYo","label":"same-song","confidence":0.5,"note":"same thumbnail and song; frames show different letters, birds and footage at each point"},
+{"a":"PqpKuNR8txw","b":"rdXCfbtJ26c","label":"re-upload","confidence":0.85,"note":"all four images identical"},
+{"a":"QKbSFufUMnk","b":"Sp8vtFlR9J0","label":"re-edit","confidence":0.55,"note":"same footage; grid frames match but one point shows single-letter shot instead of grid"},
+{"a":"s9-ceJdqdY4","b":"SNhYDGSwbYI","label":"same-song","confidence":0.55,"note":"same thumbnail and song; different footage and layouts at 1/4, 1/2, 3/4"},
+{"a":"TEfno6GYpXY","b":"ucDqhn_LCqY","label":"re-upload","confidence":0.85,"note":"all four images identical"}
+]

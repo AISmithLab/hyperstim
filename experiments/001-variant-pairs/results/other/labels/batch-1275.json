@@ -1,0 +1,65 @@
+[
+ {
+  "a": "2XN5ZGh8C9w",
+  "b": "QDPWVBVX92E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different shorts in the same vertical header template; no shared frames"
+ },
+ {
+  "a": "st0pD2ZpVHU",
+  "b": "woVbVVIuBks",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Colour of Voices songs"
+ },
+ {
+  "a": "07Z00hzmVwY",
+  "b": "fDO7iidM8n8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a 535s compilation likely containing the kite song A"
+ },
+ {
+  "a": "VifVVAlOL8I",
+  "b": "USkiTUB5TD4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Bonni songs, shared kitchen set"
+ },
+ {
+  "a": "KhG-AcPbWTQ",
+  "b": "4H8xsMcwDbk",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B is a longer remix compilation; A stage frog shot appears in B"
+ },
+ {
+  "a": "9yTA8K39llY",
+  "b": "yW33Dmqx24s",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Christmas story, same length and sets; frames at same times differ"
+ },
+ {
+  "a": "S4UcKazFWv8",
+  "b": "VifVVAlOL8I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Bonni songs"
+ },
+ {
+  "a": "gw8i4H0v33k",
+  "b": "yW33Dmqx24s",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Bonni episodes"
+ },
+ {
+  "a": "WqHreXLAdqE",
+  "b": "VifVVAlOL8I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Bonni songs"
+ }
+]

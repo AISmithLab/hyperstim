@@ -1,0 +1,58 @@
+[
+ {
+  "a": "7d5M9_5h6Ts",
+  "b": "uV-LLuwo_pY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song and length, red vs yellow bus; sampled frames show different shots"
+ },
+ {
+  "a": "oVvsLMLdgBk",
+  "b": "fwUcvycyFL0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different song, same LBB characters and style"
+ },
+ {
+  "a": "tqjalJqir5s",
+  "b": "u08A48VWV3c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different song, same LBB characters and style"
+ },
+ {
+  "a": "xsYWsYPA4fE",
+  "b": "tqjalJqir5s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different song, same LBB characters and style"
+ },
+ {
+  "a": "oVvsLMLdgBk",
+  "b": "xsYWsYPA4fE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different song, same LBB characters and style"
+ },
+ {
+  "a": "oVvsLMLdgBk",
+  "b": "WPIyYWUTqXs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different song, same LBB characters and style"
+ },
+ {
+  "a": "eFOu-RPXxi4",
+  "b": "as3XtPDW78Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different song, same LBB characters and style"
+ },
+ {
+  "a": "as3XtPDW78Y",
+  "b": "u08A48VWV3c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different song, same LBB characters and style"
+ }
+]

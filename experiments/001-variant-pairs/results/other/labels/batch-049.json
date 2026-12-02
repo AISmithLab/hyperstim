@@ -1,0 +1,121 @@
+[
+ {
+  "a": "rR7dH1tbh4o",
+  "b": "FXgv6Nff7KI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "PWwI5Jq-CO8",
+  "b": "QD-dYQ6K-uA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "CtGWLtY1DUs",
+  "b": "e1eT8UN0Eqc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "mpVMUoE59Kg",
+  "b": "9rC-C-rbLu4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "iu-q1f7fguI",
+  "b": "IE3qKf4ycsg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "iu-q1f7fguI",
+  "b": "m60fDHpMlVY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "ofPJ9hSj4eE",
+  "b": "wP8Esg8kiN0",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same color bus garage animation, same length; frames look nearly identical, maybe minor changes"
+ },
+ {
+  "a": "FJBiovXUVws",
+  "b": "--ahsPV014k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "B-d7tYYOFyw",
+  "b": "9wlv35X-xDc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same sun and nest scene, same length; different toys appear, possibly same animation with swapped objects"
+ },
+ {
+  "a": "m60fDHpMlVY",
+  "b": "IE3qKf4ycsg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "H8VfKV2sUxc",
+  "b": "uJAjxVYKZ7s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "nspbU8XcgY4",
+  "b": "f3mh3pyR_iw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "uJAjxVYKZ7s",
+  "b": "9BiCQaHWHIc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "nspbU8XcgY4",
+  "b": "B08DxkXcmSw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "wT87PNSakM0",
+  "b": "9BiCQaHWHIc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "H8VfKV2sUxc",
+  "b": "wT87PNSakM0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ },
+ {
+  "a": "mpVMUoE59Kg",
+  "b": "9BiCQaHWHIc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different unboxing footage of different eggs and toys; same channel format"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "v2pbZzx2w8k",
+  "b": "pqKdKwzXwvM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "5 Min Family Devotional episodes, different stories"
+ },
+ {
+  "a": "pqKdKwzXwvM",
+  "b": "94gp4bhOUsk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "5 Min Family Devotional episodes, different stories"
+ },
+ {
+  "a": "ARU6Ij-MBs0",
+  "b": "yV2IsHW-wh4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cocoa Talk episodes, different guests"
+ },
+ {
+  "a": "KymtfHAo25w",
+  "b": "yV2IsHW-wh4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cocoa Talk episodes, different guests"
+ }
+]

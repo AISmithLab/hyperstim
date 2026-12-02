@@ -1,0 +1,23 @@
+[
+ {
+  "a": "WuG2JYp-hg0",
+  "b": "GhhKFxEKi2w",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same captions; only thumbnail and title changed"
+ },
+ {
+  "a": "aaXpASnolWQ",
+  "b": "ZSI3-Py6gTA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical; only thumbnail and title changed"
+ },
+ {
+  "a": "aaXpASnolWQ",
+  "b": "ox7RLzjilmQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical; only thumbnail and title changed"
+ }
+]

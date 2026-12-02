@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5JWQQRWc6CQ",
+  "b": "THyJK7RF14E",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same A-Z grid layout with Christmas-decorated letters; B less than half A's length"
+ },
+ {
+  "a": "aE0mhdCagl4",
+  "b": "uqQk4DdJvFQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same column and grid layouts, letters redrawn as furry 3D monsters; poses uncertain"
+ },
+ {
+  "a": "Rl8GE-hH7hs",
+  "b": "R2kBYvyHHHc",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same letter and number animation, stage curtains swapped for starfield; mid frames differ"
+ },
+ {
+  "a": "iF4XPCZQJX8",
+  "b": "Re8z-gXJjs4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "shape-letters ABC; lowercase shapes vs squares, different animation"
+ },
+ {
+  "a": "r6cblzC6FeA",
+  "b": "dweqNiT-VZ4",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "similar A-Z grid but different letter characters; laser background"
+ },
+ {
+  "a": "2SrSeabaQ-w",
+  "b": "Aus7p1cGdYE",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "ABC song; candy world vs stage and rainbow, different animation"
+ },
+ {
+  "a": "6E0PKSK3jHk",
+  "b": "6o_PHvQoPpU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "A-Z characters song, different letter designs and shots"
+ },
+ {
+  "a": "l0EU3GhTj4M",
+  "b": "shUBRAQy8QM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "colors song; letters and live footage vs photo grid and party clips"
+ },
+ {
+  "a": "-5crXVEGplU",
+  "b": "noYEa98Ka8k",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same letter poses and grids, gray background to starfield, letter colors in different order"
+ },
+ {
+  "a": "XR1dPAFPQ7c",
+  "b": "5lBN0QVqUz4",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC shorts; stage curtain letters vs lowercase columns"
+ }
+]

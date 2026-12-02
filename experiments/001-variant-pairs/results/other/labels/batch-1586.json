@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YsVa0Z2ppAA",
+  "b": "Nyq60uS3YBE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same paper axolotl craft footage, shorter cut (33s vs 25s) with different shots at the sampled points"
+ },
+ {
+  "a": "GBHM6WAsfW0",
+  "b": "_ejh_EaxE6w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same face-parts footage; A has big word captions and effects, B shows other shots (eyes drawing) without them"
+ },
+ {
+  "a": "dw0yi86c2qA",
+  "b": "s0cE5EkSJMs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same opposites lesson shots (happy, brave, clean); frames mostly match, one pose differs, labels shift"
+ },
+ {
+  "a": "mq2BpdVbW3o",
+  "b": "6WUizYH3L6Q",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same counting footage and teacher shots; one sampled shot differs (girl with glasses vs teacher reading)"
+ },
+ {
+  "a": "_RJ0Yn8m7jM",
+  "b": "B9CTK_JrQtA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same popcorn division footage, shorter cut (46s vs 42s); same shots slightly shifted"
+ },
+ {
+  "a": "xTATZjioiXg",
+  "b": "XM5_-IlDgBA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same locks footage, shorter cut (59s vs 49s); same girls and shots"
+ },
+ {
+  "a": "uWC_g4dVNOo",
+  "b": "QK08kR4lz7Q",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same scissors footage, frames match; thumbnail slightly different"
+ },
+ {
+  "a": "_hb9i1jKG0M",
+  "b": "Z1_W-N83apc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same mermaid tail footage; one sampled shot differs (doll close-up vs girl standing)"
+ },
+ {
+  "a": "F58aEQrLABM",
+  "b": "Xqer0d-xLxk",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same DIY markers footage, sampled frames match"
+ },
+ {
+  "a": "YtA_rVfafYM",
+  "b": "KMpe2WUFjKc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same paper phone footage, shorter cut (49s vs 41s)"
+ }
+]

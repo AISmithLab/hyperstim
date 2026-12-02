@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-MZy8FqUw9c",
+  "b": "RbBxQvmyGdM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 3/4 identical; kitchen shot at 1/2 has mom holding baby vs standing"
+ },
+ {
+  "a": "Z-a2ILVX4Yc",
+  "b": "Lov5xoAbyuM",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same length and thumbnail layout, redrawn darker look; shots show different rooms, unclear if same animation"
+ },
+ {
+  "a": "CnRK9giGyBE",
+  "b": "hhZZg11_Xfg",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same song and bus, night version with clown driver instead of farmer; similar driving shot"
+ },
+ {
+  "a": "_Fof-VjQo6A",
+  "b": "othlTOpMgR0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "thumbnail, 1/4, 1/2 identical; 7 s longer, 3/4 shot differs"
+ },
+ {
+  "a": "80uLLKtohFg",
+  "b": "y1Vb7rGsuBk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different animation (farm vs party)"
+ },
+ {
+  "a": "z3YGQOBlRDw",
+  "b": "rdme9VjZ1vw",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "night recolor, redrawn thumbnail; dad on log shot matches, other shots differ"
+ },
+ {
+  "a": "emvMGJgMdQQ",
+  "b": "Z-a2ILVX4Yc",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same good-manners song; different shots, A has lyrics"
+ },
+ {
+  "a": "p5T0hZoIpqs",
+  "b": "1uAbGUGEIU0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, monkeys on farm instead of bed; different animation"
+ },
+ {
+  "a": "0s1zjYvS0-8",
+  "b": "30MmwHtoJ48",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "4K redraw: child on cloud and bed shots match in layout, new colors and look"
+ },
+ {
+  "a": "9N28dNvOu2A",
+  "b": "tfS_E2yJnes",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "train song sequel, different animals and shots"
+ }
+]

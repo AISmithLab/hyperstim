@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LUHgZQ5l9gE",
+  "b": "h5slaReLZmQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "shorts with same characters, different songs"
+ },
+ {
+  "a": "WKPMAt2dFHM",
+  "b": "EmcAVP7iN4w",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "single song vs 11-min compilation; no shared frames visible"
+ },
+ {
+  "a": "PC6TUaqpHWM",
+  "b": "j0T1N77JeXc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "shorts with same characters, different songs"
+ },
+ {
+  "a": "LcFpHbZqEvU",
+  "b": "yBeL5n31Nac",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "bus shorts, different shots"
+ },
+ {
+  "a": "Zj6fPxgkzZ4",
+  "b": "eaP4f3b2DbA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "shorts with same characters, different songs"
+ },
+ {
+  "a": "hKa6bWGvwOY",
+  "b": "LUHgZQ5l9gE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "shorts with same characters, different songs"
+ },
+ {
+  "a": "_TljxQVE2d4",
+  "b": "m6h6uWIffyY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "bus song verses, different shots"
+ },
+ {
+  "a": "vFEMnnFp30c",
+  "b": "x0fIxRDYsh8",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "song vs compilation; same 1/4 frame and thumbnail art"
+ },
+ {
+  "a": "rWOw-6xKe80",
+  "b": "rdZyGW2Bifc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different characters and shots"
+ },
+ {
+  "a": "PohOBPJmUEw",
+  "b": "SfnkM7Pr8Ww",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "bus song verses, different shots"
+ }
+]

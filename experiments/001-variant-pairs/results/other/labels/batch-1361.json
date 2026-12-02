@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-M4LA4gsT70",
+  "b": "yXCYO_jQnXk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical (same intro, shots, end screen); only the year in the title differs."
+ },
+ {
+  "a": "P2MQqmNXKvk",
+  "b": "IucaU4j0ypM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Chicky series episodes: shared intro card and character, different scenes and gags."
+ },
+ {
+  "a": "llbV2egdtes",
+  "b": "fxO1wUCLYNI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Chicky series episodes: shared intro card and character, different scenes and gags."
+ },
+ {
+  "a": "P2MQqmNXKvk",
+  "b": "NZ_5zxI4MSA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Chicky series episodes: shared intro card and character, different scenes and gags."
+ },
+ {
+  "a": "llbV2egdtes",
+  "b": "DXLsvPJ_ghs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Chicky series episodes: shared intro card and character, different scenes and gags."
+ },
+ {
+  "a": "G0SCJ_ZWY_I",
+  "b": "Fn10MRNpE7Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Chicky series episodes: shared intro card and character, different scenes and gags."
+ },
+ {
+  "a": "FjDHophg5QU",
+  "b": "DXLsvPJ_ghs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Chicky series episodes: shared intro card and character, different scenes and gags."
+ },
+ {
+  "a": "llbV2egdtes",
+  "b": "rq2Mkbol4UQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Chicky series episodes: shared intro card and character, different scenes and gags."
+ },
+ {
+  "a": "WV_pFBysQmU",
+  "b": "8pr7MduwY-Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Chicky episodes with similar thumbnail pose; shared intro, but the scenes differ (teal room vs dark floor)."
+ },
+ {
+  "a": "fxO1wUCLYNI",
+  "b": "OnvRPFX3ILI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Chicky series episodes: shared intro card and character, different scenes and gags."
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CCwMO9tYuLk",
+  "b": "VeYG7ygGj3I",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same snowflake drawing footage likely; B letterboxed with finished art inserted, A has title card; cut differently."
+ },
+ {
+  "a": "ZRRj4ookRow",
+  "b": "83owZk7vgdU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same elf drawing, likely same footage; B letterboxed, shows coloring stage and finished art at different points."
+ },
+ {
+  "a": "JS1_3usDSuM",
+  "b": "IdqGc4iugsA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same Baby Yoda drawing footage; A has title header overlay, B letterboxed with finished art inserted."
+ },
+ {
+  "a": "VM_gk7Pe25w",
+  "b": "AOqS15oKVH4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different snowman drawings (plain snowman vs Frosty with broom); same drawing-tutorial format."
+ },
+ {
+  "a": "SUVqrWyD6pY",
+  "b": "UUtcy7FoLL4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different gnome drawings (Christmas gift vs Valentine heart), separate recordings."
+ },
+ {
+  "a": "fuQYAVm6hVc",
+  "b": "ZAnxvf_1_PA",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Grinch hand vs Grinch face: different drawings, same tutorial format."
+ },
+ {
+  "a": "lCiZN1KwoP0",
+  "b": "mL6WIyn0MU0",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Outline drawing footage looks shared; A adds red-background painting, B colored differently and mostly outline; different lengths."
+ },
+ {
+  "a": "0sh-MbTmCWI",
+  "b": "3041SSZ7YEE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same airplane drawing, same length; A opens with title card, B letterboxed without it; likely same footage recut."
+ },
+ {
+  "a": "XzXGrZWi6wM",
+  "b": "8SKFi2wQliI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different self portraits (name letters vs zentangle background); same tutorial format."
+ },
+ {
+  "a": "DAQoi8id9ic",
+  "b": "Y021P7aaJdI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Leprechaun feet vs leprechaun hat: different drawings, same title-card template."
+ }
+]

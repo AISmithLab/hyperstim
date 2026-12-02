@@ -1,0 +1,37 @@
+[
+ {
+  "a": "uviZqlTFSPE",
+  "b": "G_NhtXcThvA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same devotional series, different episode content"
+ },
+ {
+  "a": "Sr6XSlVIrGI",
+  "b": "IRd-GteFaUY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same devotional series, different episode content"
+ },
+ {
+  "a": "Sr6XSlVIrGI",
+  "b": "G_NhtXcThvA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same devotional series, different episode content"
+ },
+ {
+  "a": "DvRtDQzDnSo",
+  "b": "NJ75zFuAblM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Fruit of the Spirit series, same characters, different episode"
+ },
+ {
+  "a": "DvRtDQzDnSo",
+  "b": "CA0gsawHwmk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same devotional series, different episode content"
+ }
+]

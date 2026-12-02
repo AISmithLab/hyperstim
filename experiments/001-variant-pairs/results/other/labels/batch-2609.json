@@ -1,0 +1,72 @@
+[
+ {
+  "a": "dpKtrav8f8Y",
+  "b": "4jTDwYPqWpk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "xwDF_VKESV4",
+  "b": "QinNZrqIQHA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "yBWZGhUaoXQ",
+  "b": "sEsNUUj3BrA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "hL9ITbJLieU",
+  "b": "eMHb8mgCW2U",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same galaxy-track shot at 3/4, other shots differ; James vs Thomas"
+ },
+ {
+  "a": "XZHXp1xTUKM",
+  "b": "S8lHP63x3Rk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "similar opening shot, other shots differ"
+ },
+ {
+  "a": "kJBgGAEFG0o",
+  "b": "75I4-DOVIAQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "_hROmLHCo90",
+  "b": "LVssfv4Cesk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "q15RQ1otPi4",
+  "b": "qF49RC7QHaY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "ssUrHeouHUs",
+  "b": "7U3fkjMU8cY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "NtY719a02mg",
+  "b": "7DxhVuZZsNc",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different games"
+ }
+]

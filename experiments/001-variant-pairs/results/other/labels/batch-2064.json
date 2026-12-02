@@ -1,0 +1,23 @@
+[
+ {
+  "a": "1TNoPFAnviY",
+  "b": "NMM3osLwLoQ",
+  "label": "captions",
+  "confidence": 0.8,
+  "note": "karaoke version: same animation with lyric text added; frames match at 1/2 and 3/4"
+ },
+ {
+  "a": "8p66CSX1B1w",
+  "b": "UBXONyBKeQk",
+  "label": "captions",
+  "confidence": 0.75,
+  "note": "karaoke version: same puppet footage with lyrics overlaid; same length"
+ },
+ {
+  "a": "4sQ0GFtc6mw",
+  "b": "_wDujXc76JY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs in one series with shared title-card style and channel template"
+ }
+]

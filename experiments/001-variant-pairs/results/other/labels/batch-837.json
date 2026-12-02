@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BN8V0G1jY8Q",
+  "b": "PtL_l_wvJtE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "letter hunt game series, different scene (house vs aquarium)"
+ },
+ {
+  "a": "pVCaEu5Q5xE",
+  "b": "6Lw2OpRBJ5U",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same Moana short, same frames; only side padding differs (blurred fill vs black bars)"
+ },
+ {
+  "a": "WamEZm7yzDY",
+  "b": "xUSjm2JeYbw",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same Frozen short, same frames; only side padding differs (blurred fill vs black bars)"
+ },
+ {
+  "a": "LpKN9HB51mE",
+  "b": "FRErtTbqLUc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Game of the Week promo template, different game"
+ },
+ {
+  "a": "LpKN9HB51mE",
+  "b": "1h5lfNXGgck",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Game of the Week promo template, different game"
+ },
+ {
+  "a": "bYnbo4Lr1N4",
+  "b": "zbImjgMcgLI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Game of the Week promo template, different game"
+ },
+ {
+  "a": "3kHtgSDVMKk",
+  "b": "M683YHPrm-Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "step-by-step drawing series, different subject"
+ },
+ {
+  "a": "u34RtGGZk1w",
+  "b": "NzAG3NeH7FQ",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same Spider-Man app ad frames; B 15 s longer, maybe longer end screen"
+ },
+ {
+  "a": "gkVXklc0CMs",
+  "b": "3kHtgSDVMKk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "step-by-step drawing series, different subject"
+ },
+ {
+  "a": "CIy9Ygad9Yo",
+  "b": "P5OUg3CSYo8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same letter-collecting game format, different level, words and backdrop"
+ }
+]

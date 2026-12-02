@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4PNK7L60dTg",
+  "b": "t5V8TEIYu5U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, only thumbnail differs"
+ },
+ {
+  "a": "WSPeiNBsiHI",
+  "b": "4yNgIlSitAA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Pingu episodes, same series"
+ },
+ {
+  "a": "QbP97q_pro4",
+  "b": "JVLYVzmMvgo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length; 3/4 frame matches but 1/4 and 1/2 show different shots, maybe reordered"
+ },
+ {
+  "a": "15xiSHVxv6I",
+  "b": "hIiPZkPRo_k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Pingu episodes, same series"
+ },
+ {
+  "a": "15xiSHVxv6I",
+  "b": "PpXzTx1Z_CM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Pingu episodes, same series"
+ },
+ {
+  "a": "v08LG98cYvM",
+  "b": "wxsE8tGXEG0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode title, 1 s shorter; frames show different moments of the same episode, maybe cut differently"
+ },
+ {
+  "a": "v08LG98cYvM",
+  "b": "Fe2YOXfwYas",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode title, 1 s shorter; frames show different moments of the same episode, maybe cut differently"
+ },
+ {
+  "a": "v08LG98cYvM",
+  "b": "4jVB96fgVFc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode title, 1 s shorter; frames show different moments of the same episode, maybe cut differently"
+ },
+ {
+  "a": "e8bh4wm3emU",
+  "b": "RgmtLDd02Xk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Pingu episodes, same series"
+ },
+ {
+  "a": "qkTIomx7NSY",
+  "b": "OwUkHDnToXk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Pingu episodes, same series"
+ }
+]

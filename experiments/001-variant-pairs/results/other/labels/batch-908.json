@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1HqZm9udktw",
+  "b": "LB4q4JcFryM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same mommy lollipop look and shots, 12 s each; frames at 1/4-3/4 land on different shots, timing or order differs"
+ },
+ {
+  "a": "EA2Q4CyQti8",
+  "b": "hnE69MEUOVs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same daddy lollipop shots and look; shot order at 1/4 and 1/2 differs (hand vs lollipop)"
+ },
+ {
+  "a": "EA2Q4CyQti8",
+  "b": "_jhEAERN2OE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same lollipop finger-family template; daddy purple vs baby orange on blue, 27 vs 17 s"
+ },
+ {
+  "a": "GHXqS31MtEs",
+  "b": "d052D8Eyv6A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length"
+ },
+ {
+  "a": "zxIhU475Zww",
+  "b": "2K5FVl0Sjqw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same candy-tree cartoon; vertical short crop with candy border vs horizontal; check overlap"
+ },
+ {
+  "a": "z9z04LpCgLg",
+  "b": "J8CdI0Ap5ns",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same ball game toy; B 13 s with purple border, pink balls only, A 36 s"
+ },
+ {
+  "a": "1HqZm9udktw",
+  "b": "mq_BpZYJHxs",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same shot layout and timing; mommy green on pink vs sister red on lime; maybe just another verse"
+ },
+ {
+  "a": "Ov647IOeAUg",
+  "b": "hnE69MEUOVs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same daddy lollipop shots and look; lollipop and hand shots in different order"
+ },
+ {
+  "a": "rB7_RBX7vis",
+  "b": "SCxjhBlmcTE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length"
+ },
+ {
+  "a": "5RO1jNJcWas",
+  "b": "0n6g43hL20k",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Merry Christmas song; different drawings and scenes, B with more rhymes"
+ }
+]

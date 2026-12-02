@@ -1,0 +1,107 @@
+[
+ {
+  "a": "IZewivJBxoA",
+  "b": "NxCzccC19gc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Tayo toy color videos, different footage and scenes"
+ },
+ {
+  "a": "Njie0b_NG7U",
+  "b": "Tnqw19XWMcU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Gemma presenter series; shapes vs colors, different content"
+ },
+ {
+  "a": "GCnVOxoIV04",
+  "b": "VRuBTN9D9Yc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "helicopter vs monster trucks: counting series template, different vehicle and different animation layout"
+ },
+ {
+  "a": "TuWTNz_YHig",
+  "b": "QoBGqtGBMLI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "pink fire truck vs race car: counting series template, different vehicle and different animation layout"
+ },
+ {
+  "a": "VRuBTN9D9Yc",
+  "b": "6KWs5pZ9V5A",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "monster trucks vs rubber duck trucks; different animation, shared end screen"
+ },
+ {
+  "a": "J60rc_DKEQo",
+  "b": "7j5TLJ5Ax-o",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "monster truck toy series, different toys and footage"
+ },
+ {
+  "a": "yoXM4Ejg_1A",
+  "b": "eg1L3ZoL02s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "street sweeper vs taxi: counting series template, different vehicle and different animation layout"
+ },
+ {
+  "a": "4vSZlwaSFZ4",
+  "b": "uAMFzDOg4-Q",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same thumbnail, toy car color videos; frames show different footage"
+ },
+ {
+  "a": "5J9tgu5-KdE",
+  "b": "xKzRQ3G90gs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "police car toy series episodes, different footage"
+ },
+ {
+  "a": "uAMFzDOg4-Q",
+  "b": "7bFTDQQFroM",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "similar thumbnail, toy car color videos; frames show different footage"
+ },
+ {
+  "a": "QoBGqtGBMLI",
+  "b": "vmWvMYNP_II",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "race car vs garbage truck: counting series template, different vehicle and different animation layout"
+ },
+ {
+  "a": "htVUfH7MgWk",
+  "b": "QoBGqtGBMLI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "space ships vs race car: counting series template, different vehicle and different animation layout"
+ },
+ {
+  "a": "QoBGqtGBMLI",
+  "b": "yoXM4Ejg_1A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "race car vs street sweeper: counting series template, different vehicle and different animation layout"
+ },
+ {
+  "a": "VRuBTN9D9Yc",
+  "b": "eg1L3ZoL02s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "monster truck vs taxi: counting series template, different vehicle and different animation layout"
+ },
+ {
+  "a": "yoXM4Ejg_1A",
+  "b": "VRuBTN9D9Yc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "street sweeper vs monster truck: counting series template, different vehicle and different animation layout"
+ }
+]

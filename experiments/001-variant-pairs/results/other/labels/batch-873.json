@@ -1,0 +1,23 @@
+[
+ {
+  "a": "QtgsfjHjVWw",
+  "b": "UGigEm9I8BU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "cwewQjClW60",
+  "b": "e_8xiB78kQY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "UGigEm9I8BU",
+  "b": "e_8xiB78kQY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ }
+]

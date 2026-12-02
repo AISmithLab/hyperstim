@@ -1,0 +1,51 @@
+[
+ {
+  "a": "Sf7lRiUumhw",
+  "b": "XqAe5-lLJL0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different episodes of the series; no shared shots seen."
+ },
+ {
+  "a": "mSzw_SeKGMQ",
+  "b": "-YTNhNnCvJE",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Duncan episodes; different scenes, no shared shots."
+ },
+ {
+  "a": "WxYgxFB1d3Y",
+  "b": "4AIclUwJrtY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different shorts from the series; no shared shots."
+ },
+ {
+  "a": "evRM-nzu5Lw",
+  "b": "VcO_nZMe6s8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same magic-trick staging and Harold poses; different character pulled from hat (penguin/Chef vs Beardo). May reuse Harold animation."
+ },
+ {
+  "a": "JCnpzA2paEE",
+  "b": "hoKNqUalgmo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Arts and crafts table set in both, but different characters and shots."
+ },
+ {
+  "a": "Sf7lRiUumhw",
+  "b": "xakKJ4m6Bgc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different episodes; no shared shots."
+ },
+ {
+  "a": "TYQMqxlIPyA",
+  "b": "evRM-nzu5Lw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same title and magic-trick staging; Harold top-hat shot shared, but hat reveals differ (girl vs penguin/Chef)."
+ }
+]

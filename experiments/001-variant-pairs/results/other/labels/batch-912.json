@@ -1,0 +1,72 @@
+[
+ {
+  "a": "bXqj0DLwVaM",
+  "b": "2TFmakNDSps",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "yoga with animals series: rainforest vs nocturnal theme, different poses"
+ },
+ {
+  "a": "ffc0YEUbYYc",
+  "b": "I8M5wQoC2xo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "amphibians vs underwater episode, different poses and facts"
+ },
+ {
+  "a": "lP2t7fVCGi4",
+  "b": "I8M5wQoC2xo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "jungle vs underwater episode, different poses"
+ },
+ {
+  "a": "t8IjU4E96pc",
+  "b": "Nc3JjJyJgLM",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same title and thumbnail, same intro; A shows poses, B fun-fact cards at same points; maybe re-edit"
+ },
+ {
+  "a": "goC8X-ZD32A",
+  "b": "cYrisHR6vDQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "asana series shared intro, standing vs seated poses"
+ },
+ {
+  "a": "OIUr5q9zfoY",
+  "b": "s3xNlojLZes",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "underwater yoga vs alphabet yoga song"
+ },
+ {
+  "a": "n1LxTdQkDls",
+  "b": "KZFqhUAJjvw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "pose of the week series: cobra vs bow pose"
+ },
+ {
+  "a": "2zQOOyNVHeA",
+  "b": "ChrFSlV5oXg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "partner yoga, same length; underwater theme with different poses (starfish, turtle vs dog, boat)"
+ },
+ {
+  "a": "tF8YElOat6g",
+  "b": "wOmoPcLM6S8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "yoga and objects series, different poses (jack in box, float vs kite, clock)"
+ },
+ {
+  "a": "oDPOHMFcFsA",
+  "b": "A2CjvqsptiU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same freeze dance song and length; animals stomping vs cartoon characters kick/punch/jump"
+ }
+]

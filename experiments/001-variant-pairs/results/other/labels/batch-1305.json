@@ -1,0 +1,72 @@
+[
+ {
+  "a": "beaUUPPUT2Y",
+  "b": "OGVbUgqp7LQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes, letter E vs K, different performer and footage"
+ },
+ {
+  "a": "HysVxhemAe4",
+  "b": "-TV4QpjgCE4",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Zee vs Zed versions; different outfits, poses and word cards, separately filmed"
+ },
+ {
+  "a": "NtUSMBzacQ0",
+  "b": "OGVbUgqp7LQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes, letter H vs K"
+ },
+ {
+  "a": "RJPNEH5kNH8",
+  "b": "XC6wQQHo8uU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "ABC song US vs UK Zed version; same set and performers, some similar shots, Zed parts likely swapped"
+ },
+ {
+  "a": "beaUUPPUT2Y",
+  "b": "6KXX6fCKWes",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes, letter E vs J"
+ },
+ {
+  "a": "PA47cP88ySw",
+  "b": "MbUIYnDZZ-M",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes, letter V vs W"
+ },
+ {
+  "a": "qE5HEeoVGb0",
+  "b": "NKAookrRV4s",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes, letter N vs Q"
+ },
+ {
+  "a": "6KXX6fCKWes",
+  "b": "OGVbUgqp7LQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes, letter J vs K"
+ },
+ {
+  "a": "NtUSMBzacQ0",
+  "b": "6KXX6fCKWes",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes, letter H vs J"
+ },
+ {
+  "a": "il92IEfcQ_M",
+  "b": "FLIFdsactc8",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus Halloween vs Christmas, separately filmed with new costumes and sets"
+ }
+]

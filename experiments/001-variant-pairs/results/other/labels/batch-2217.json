@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qYLViIOXhJM",
+  "b": "FoEJpKul_eY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Treehouse episodes"
+ },
+ {
+  "a": "N6c71foUK6w",
+  "b": "yc1CTs_5lDg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Treehouse episodes, speed vs pets"
+ },
+ {
+  "a": "a5yyqnsNSNM",
+  "b": "yc1CTs_5lDg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Treehouse episodes, dinosaur vs pets"
+ },
+ {
+  "a": "a5yyqnsNSNM",
+  "b": "qYLViIOXhJM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Treehouse episodes"
+ },
+ {
+  "a": "MiU1jmwRM4Y",
+  "b": "hUtvfNj-wDY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same excavator footage, B adds framed overlay shots"
+ },
+ {
+  "a": "IqjmkSt_EO4",
+  "b": "uUHlzPfMDSo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Halloween party song, mostly different scenes and bumpers"
+ },
+ {
+  "a": "ZOBOQ6LvmpU",
+  "b": "BmCVKtFtqOA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Treehouse episodes"
+ },
+ {
+  "a": "FoEJpKul_eY",
+  "b": "adjUr_ArgNA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Treehouse episodes, train vs recycling"
+ },
+ {
+  "a": "qCp0JqEGUDQ",
+  "b": "zrWYiHX-O-E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Treehouse episodes, nighttime vs train"
+ },
+ {
+  "a": "FoEJpKul_eY",
+  "b": "BmCVKtFtqOA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Treehouse episodes, train vs dino"
+ }
+]

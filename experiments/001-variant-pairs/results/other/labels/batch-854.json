@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FDZcWPeDdt8",
+  "b": "0OHzmHG6DNU",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; CoComelon 3D animation vs cartoon bus animation"
+ },
+ {
+  "a": "5gyuB62a1vk",
+  "b": "yjCSoxbKINA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Ice Cream song; dad-only shots vs baby and dad scenes, mostly different"
+ },
+ {
+  "a": "zbKK46mlR6M",
+  "b": "e1aleUYN4UY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, different stories"
+ },
+ {
+  "a": "GqlOcY6rLEw",
+  "b": "e1aleUYN4UY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, different stories"
+ },
+ {
+  "a": "5petctOwk1Y",
+  "b": "GqlOcY6rLEw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, bubbles vs construction play"
+ },
+ {
+  "a": "LHvWQyNv7J4",
+  "b": "GqlOcY6rLEw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, lollipop vs construction play"
+ },
+ {
+  "a": "5petctOwk1Y",
+  "b": "zbKK46mlR6M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, bubbles vs cookie story"
+ },
+ {
+  "a": "gRbtP1oqFKU",
+  "b": "GqlOcY6rLEw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, candy colors vs construction play"
+ },
+ {
+  "a": "EgU5iHmIcC8",
+  "b": "zbKK46mlR6M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, swimming games vs cookie story"
+ },
+ {
+  "a": "EgU5iHmIcC8",
+  "b": "GqlOcY6rLEw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, swimming games vs construction play"
+ }
+]

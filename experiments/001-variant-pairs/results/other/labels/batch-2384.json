@@ -1,0 +1,72 @@
+[
+ {
+  "a": "XE8UvB-f2VE",
+  "b": "hyvApbIqbes",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same title, different frames"
+ },
+ {
+  "a": "JJSvbJvI5hU",
+  "b": "pSK0Wj1Pt9k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "vpYHBPKw0Y0",
+  "b": "p4W4aeR4z4k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "g-bdi7kiH84",
+  "b": "BlV3SAknW8E",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same episode title, different shots, shared end card"
+ },
+ {
+  "a": "XE8UvB-f2VE",
+  "b": "WmxbKIgjVpk",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different content"
+ },
+ {
+  "a": "TA3RAAfciVo",
+  "b": "BlV3SAknW8E",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same episode title, different shots, shared end card"
+ },
+ {
+  "a": "YOWByFAJw0w",
+  "b": "H2Fk3NGsbN8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "t-1PiPkFU_Y",
+  "b": "sM5f5obaQLc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Bean-with-shovel shot, other shots differ; B longer"
+ },
+ {
+  "a": "pSK0Wj1Pt9k",
+  "b": "d52rCE6smwk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "rpu7e3UZbNo",
+  "b": "pSK0Wj1Pt9k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ }
+]

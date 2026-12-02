@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-MjVZVCe1uk",
+  "b": "ePAhfVp5cOg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at 1/4, 1/2, 3/4 and same length; only the title changed"
+ },
+ {
+  "a": "0xJltKlCxko",
+  "b": "JFYYM33T9a0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and length, published same day; only title and thumbnail text differ"
+ },
+ {
+  "a": "4bhPcSGMP7g",
+  "b": "4NyjUF7N4ew",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Times Table song series: same title card and end screen, different number, scenes and song"
+ },
+ {
+  "a": "tqMKfF8DD4Q",
+  "b": "4NyjUF7N4ew",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Times Table song series: same title card and end screen, different number, scenes and song"
+ },
+ {
+  "a": "tqMKfF8DD4Q",
+  "b": "h1diG4j45Vk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Times Table song series: same title card and end screen, different number, scenes and song"
+ },
+ {
+  "a": "lYf5y2Qvem4",
+  "b": "4NyjUF7N4ew",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Times Table song series: same title card and end screen, different number, scenes and song"
+ },
+ {
+  "a": "h1diG4j45Vk",
+  "b": "UfvIlQNlBH4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Times Table song series: same title card and end screen, different number, scenes and song"
+ },
+ {
+  "a": "4NyjUF7N4ew",
+  "b": "UfvIlQNlBH4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Times Table song series: same title card and end screen, different number, scenes and song"
+ },
+ {
+  "a": "tqMKfF8DD4Q",
+  "b": "4bhPcSGMP7g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Times Table song series: same title card and end screen, different number, scenes and song"
+ },
+ {
+  "a": "4bhPcSGMP7g",
+  "b": "h1diG4j45Vk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Times Table song series: same title card and end screen, different number, scenes and song"
+ }
+]

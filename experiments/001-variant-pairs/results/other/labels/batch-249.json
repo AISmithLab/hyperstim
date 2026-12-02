@@ -1,0 +1,44 @@
+[
+ {
+  "a": "IsU_B5Ik9sI",
+  "b": "2kTKvd5yJa8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and layout in all four images; only upload date differs"
+ },
+ {
+  "a": "2ptiLjVOvGA",
+  "b": "51Kjg3ewGPo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and layout in all four images; only upload date differs"
+ },
+ {
+  "a": "7ZwxmgqBTXo",
+  "b": "51Kjg3ewGPo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and layout in all four images; only upload date differs"
+ },
+ {
+  "a": "IsU_B5Ik9sI",
+  "b": "8i8VVkqsnzg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and layout in all four images; only upload date differs"
+ },
+ {
+  "a": "IsU_B5Ik9sI",
+  "b": "EcwKuulVWAE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and layout in all four images; only upload date differs"
+ },
+ {
+  "a": "IsU_B5Ik9sI",
+  "b": "MUDi3apNkZg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same birds ABC song and thumbnail, but B uses a different layout and different bird clips"
+ }
+]

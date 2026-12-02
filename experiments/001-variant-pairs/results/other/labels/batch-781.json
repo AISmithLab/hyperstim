@@ -1,0 +1,12 @@
+[
+{"a":"esE6ijdaGbo","b":"1WsAWoZ0KSo","label":"new-intro","confidence":0.55,"note":"same ball-pit ABC animation; old version has FunZone intro card and end screen, new one 26s shorter without them"},
+{"a":"CVYAJjFTeQs","b":"vU_zkmUOo_w","label":"new-intro","confidence":0.55,"note":"same dolphin-slide numbers animation; old has FunZone intro card and end screen, new one 29s shorter without them"},
+{"a":"vZV8U9kWnFo","b":"5hv09cIgw_0","label":"same-template","confidence":0.8,"note":"different songs (Chubby Cheeks vs Are You Sleeping), same characters and style"},
+{"a":"y4K-QblyCus","b":"9nwCDTiyy6U","label":"re-skin","confidence":0.5,"note":"same shots at same fractions though 24s shorter; possibly sped-up copy or trimmed re-upload"},
+{"a":"k2wzV0RKic4","b":"Oh-tsn2ye5M","label":"same-song","confidence":0.8,"note":"same song, different animation (dino babies vs family bedroom)"},
+{"a":"b-S6VHhO0I4","b":"5mZkowIU6SQ","label":"same-song","confidence":0.75,"note":"Baa Baa Black Sheep, different animation and characters"},
+{"a":"-STx7Vd7g-Y","b":"_YSbjTKJnOQ","label":"same-song","confidence":0.5,"note":"same song, frames mostly differ; one Eggsie group shot similar; new version 25s shorter"},
+{"a":"6EYcOaBGlKE","b":"kIMJ4GRATPY","label":"same-song","confidence":0.5,"note":"same song and thumbnail; frames differ, old has long end screen; may share footage"},
+{"a":"IC_NLeKIZHA","b":"_uLGoC4jbrg","label":"same-template","confidence":0.8,"note":"Baby Taku challenge shorts, archery vs football"},
+{"a":"iUuLmyOT40U","b":"LLMVzhhJnvE","label":"re-edit","confidence":0.5,"note":"same-song shorts; Eggsie close-up shared, other shots differ (dino/globe vs sun/orange dino); different cuts?"}
+]

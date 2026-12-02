@@ -1,0 +1,12 @@
+[
+{"a":"TroQZpI2IF4","b":"zE0J68nQz_8","label":"re-edit","confidence":0.55,"note":"same 3D footage and look; 3/4 shot differs at same length, B adds lyrics; shots likely reordered"},
+{"a":"9NMXLiGObnc","b":"zE0J68nQz_8","label":"re-edit","confidence":0.55,"note":"same footage and look at 1/2; different shot at 3/4, B adds lyrics; same length"},
+{"a":"3WLsx3ZwRSU","b":"os2d_reSAec","label":"re-edit","confidence":0.55,"note":"same look, same 1/4 and 1/2; 3/4 robot lab shot vs bedroom shot; same length"},
+{"a":"9NMXLiGObnc","b":"TroQZpI2IF4","label":"re-edit","confidence":0.55,"note":"same look and 1/2 shot; different shot at 3/4; same length"},
+{"a":"b5ZvvN63JZQ","b":"nfRACHPmUpo","label":"re-edit","confidence":0.5,"note":"same look and set, but different shots at 1/2 and 3/4; same length; could be different animation"},
+{"a":"9HSNjfbBOLE","b":"os2d_reSAec","label":"re-edit","confidence":0.55,"note":"same look, same 1/4 and 1/2; 3/4 robot lab shot vs bedroom shot; same length"},
+{"a":"fxYxZDptvcc","b":"7QxqrPCsfFA","label":"re-skin","confidence":0.75,"note":"same tracing grid, hand and timing; numbers drawn in colors instead of black"},
+{"a":"vmepqeBP-7M","b":"ghk7r4LkdP0","label":"re-edit","confidence":0.6,"note":"same look; 3/4 shot same, 1/2 shot differs; same length"},
+{"a":"cWiF7MrVxUU","b":"4y_ffwsDw90","label":"re-edit","confidence":0.65,"note":"same look; 1/2 and 3/4 identical, 1/4 shot differs; same length"},
+{"a":"Dpqb56S0q6Y","b":"hUQfmYTPT5s","label":"re-edit","confidence":0.6,"note":"same look; 1/4 and 1/2 identical, 3/4 bucket vs sea shot; same length"}
+]

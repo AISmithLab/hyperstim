@@ -1,0 +1,23 @@
+[
+ {
+  "a": "pheXG4BhhYA",
+  "b": "yqc5_w1JUd0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Finger Family song and characters; sampled shots differ (Pato/car vs Nina/Elly/bird), A has karaoke lyrics, B much shorter"
+ },
+ {
+  "a": "63rivuvm--Y",
+  "b": "yqc5_w1JUd0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Finger Family song and set; sampled shots differ (Pato, car, Elly ballet vs Nina, Elly, bird); B much shorter"
+ },
+ {
+  "a": "63rivuvm--Y",
+  "b": "wOtGLBpWIuo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Finger Family song; sampled shots differ (Pato, car, Elly ballet vs Pocoyo waving, group with Elly); B shorter"
+ }
+]

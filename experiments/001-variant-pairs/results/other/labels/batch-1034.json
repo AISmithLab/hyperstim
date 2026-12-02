@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gWq18WGoxcw",
+  "b": "j0QJjt4BEFc",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same 50s live countdown cards (We're starting, Clap); A vertical, B wide with added sunflowers; 3/4 card differs"
+ },
+ {
+  "a": "_LGBI3lAgM4",
+  "b": "N9AKScsZCL8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "counting game on same template; different fruits and footage"
+ },
+ {
+  "a": "4S-R28-BtIc",
+  "b": "cFXJ2QxZxkI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same counting layout (apple column); B swaps some objects for Christmas snowmen, pumpkins, stars"
+ },
+ {
+  "a": "tOCgtWo9NGc",
+  "b": "c5rz4sNDuuA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "fruit dance party series; different shots"
+ },
+ {
+  "a": "76UjvQ5nur8",
+  "b": "8ylglwPZY_o",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "dancing fruit series; blueberries and peppers vs cherries, different footage"
+ },
+ {
+  "a": "gumkWuk7gtA",
+  "b": "cFXJ2QxZxkI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same count layout; pumpkins match, B drops numbers and swaps some objects for Christmas snowmen and stars"
+ },
+ {
+  "a": "h7NnXGPY0y0",
+  "b": "EV2r8zTCQLQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "fruit dance party series; different shots"
+ },
+ {
+  "a": "uLDlQQFgCiU",
+  "b": "kpaCclBoktM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "fruit and veggie party series; shared character assets, different shots"
+ },
+ {
+  "a": "sD5m83GvmOM",
+  "b": "xXqrhjx8kQ4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "avocado cumbia dance series; shared assets, different shots"
+ },
+ {
+  "a": "kpaCclBoktM",
+  "b": "PSCZEp1rjsQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "summer fruit party series; shared assets, different shots"
+ }
+]

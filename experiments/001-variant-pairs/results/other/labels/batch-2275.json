@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WIV91Jhati4",
+  "b": "8HiM9fgDnwA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Bluey episode highlights on the same channel."
+ },
+ {
+  "a": "F-ddx3-ta-s",
+  "b": "Nz9yNKz2JmY",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same Turtleboy highlight; B has new title text on thumbnail and a different end card only."
+ },
+ {
+  "a": "gubJS4nFRVU",
+  "b": "WIV91Jhati4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Bluey highlights, same channel."
+ },
+ {
+  "a": "gubJS4nFRVU",
+  "b": "NNqwUnVf4Lc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Bluey highlights."
+ },
+ {
+  "a": "4IsrKSJ25yE",
+  "b": "LjPEnf1phNQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Bluey minisodes."
+ },
+ {
+  "a": "9DRBU9u0v_g",
+  "b": "s5hTkYSLweQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Bluey highlights."
+ },
+ {
+  "a": "gubJS4nFRVU",
+  "b": "qqiABzTRv-Y",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Bluey highlights."
+ },
+ {
+  "a": "F-ddx3-ta-s",
+  "b": "XgMjCEvq7mw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Bluey highlights."
+ },
+ {
+  "a": "gO_Xa5O0XsU",
+  "b": "Dc2yWIujVVU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Bluey minisodes."
+ },
+ {
+  "a": "gubJS4nFRVU",
+  "b": "E-e_lRf6JSE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Bluey highlights."
+ }
+]

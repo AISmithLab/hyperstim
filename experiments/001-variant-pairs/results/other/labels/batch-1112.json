@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Wq-SyzL_yfI",
+  "b": "_GOyl4fl5co",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Same title words and 57 s length, both show the mirror and girl shots; sampled frames differ, so unclear if identical"
+ },
+ {
+  "a": "XXMy_UrBc9s",
+  "b": "OrGKUHYb014",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Alphabet Journey episodes K-O vs P-T, shared intro and end screen, different letters"
+ },
+ {
+  "a": "kWDDwyTtCZ0",
+  "b": "XXMy_UrBc9s",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Alphabet Journey episodes A-E vs K-O, shared intro and end screen, different content"
+ },
+ {
+  "a": "vOdCpVZ8NtQ",
+  "b": "jpPq9NvrDKI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Finger Family song with different characters (Tia & Tofu vs fish), shared channel template"
+ },
+ {
+  "a": "tBalsf8Kpx8",
+  "b": "cJtd_hx9ONQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Part 1 vs Part 2 of same Diwali story, same characters, different scenes"
+ },
+ {
+  "a": "4yNIIep2fXI",
+  "b": "1hLP6eGkH5M",
+  "label": "re-upload",
+  "confidence": 0.45,
+  "note": "Same title and 56 s length, retitled re-post likely, but sampled frames show different shots"
+ },
+ {
+  "a": "HgAhYlCJlew",
+  "b": "n6oPCCQ041c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Part 3 vs Part 6 of same story, same characters and set, different scenes"
+ },
+ {
+  "a": "zitG2SLc8Rg",
+  "b": "n6oPCCQ041c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Part 5 vs Part 6 of same story, shared castle and king shots, different content"
+ },
+ {
+  "a": "md7IBES0aFQ",
+  "b": "U8e-NBAAXT8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Part 3 vs Part 4 of Snow White shorts, shared castle shot, different scenes"
+ },
+ {
+  "a": "TLTdQwVcIeE",
+  "b": "9kEeLLAyyn8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Part 2 vs Part 3 of same story, same characters, different scenes"
+ }
+]

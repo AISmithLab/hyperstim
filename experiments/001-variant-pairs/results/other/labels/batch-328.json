@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Zq66nvsRQMw",
+  "b": "BiSXkuLNhIo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same red-curtain stage and marching letter crowds, but different letters and shots at each point"
+ },
+ {
+  "a": "dGn1Vg_QeNw",
+  "b": "RkH1p4aLbh8",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Both show A-Z character grids, but stage scenes vs neon background, different lengths and mid-video shots"
+ },
+ {
+  "a": "EVl3vy64vTY",
+  "b": "teIM-jU9MoM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Both A-Z letter-name songs, different characters and animation throughout"
+ },
+ {
+  "a": "QFSxpfxY81o",
+  "b": "teIM-jU9MoM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Both A-Z letter-name songs, different characters and animation throughout"
+ },
+ {
+  "a": "yaYhvttJ-9I",
+  "b": "Zq66nvsRQMw",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same curtain stage setting, but grid of letters vs marching letter crowds; different shots"
+ },
+ {
+  "a": "glR4S6qBNsc",
+  "b": "teIM-jU9MoM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Both alphabet letter-name songs, different characters and animation"
+ },
+ {
+  "a": "93kbWUZ2E60",
+  "b": "0Ixsb4yNZBo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same starry black background with A-Z grid, but different character designs and shots; lengths 60 vs 81 s"
+ },
+ {
+  "a": "x6ESzI0tWSU",
+  "b": "sFxBSj0kE8A",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Both ABC songs; block letters in space vs cartoon letters on stage, different shots"
+ },
+ {
+  "a": "nTiPsmYL9dg",
+  "b": "Rl8GE-hH7hs",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same length and similar layouts (lowercase grid, 1-10 rows on stage); B uppercase letters, starry background; 3/4 frames differ"
+ },
+ {
+  "a": "RvsIEn__h-c",
+  "b": "EHEQEr6PDZk",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Both dark-background alphabet shorts, donut letters vs other characters, different shots"
+ }
+]

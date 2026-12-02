@@ -1,0 +1,9 @@
+[
+ {"a": "4S-R28-BtIc", "b": "kJMl8MsxM40", "label": "same-template", "confidence": 0.55, "note": "Same counting template with columns of objects; Halloween version counts different objects (mushrooms, carrots, bats); no clearly shared shots"},
+ {"a": "uLDlQQFgCiU", "b": "xXqrhjx8kQ4", "label": "same-template", "confidence": 0.75, "note": "Same fruit-family glow characters on black, different arrangements and scenes"},
+ {"a": "xXqrhjx8kQ4", "b": "OoyqJN65F1k", "label": "same-template", "confidence": 0.75, "note": "Same fruit-family series style, different scenes and characters in every frame"},
+ {"a": "5HdfaZri6qE", "b": "WMwdwu2dWE0", "label": "same-template", "confidence": 0.7, "note": "Vertical short vs long video, same fruit characters, different scenes"},
+ {"a": "QO_v39S71ao", "b": "Jh7pLKgQUOw", "label": "same-template", "confidence": 0.75, "note": "Two vertical fruit dance shorts, different fruits and scenes"},
+ {"a": "QO_v39S71ao", "b": "xXqrhjx8kQ4", "label": "same-template", "confidence": 0.7, "note": "Vertical short vs long dance video, same series characters, no shared shots visible"},
+ {"a": "QO_v39S71ao", "b": "yjP7mD_vHnM", "label": "same-template", "confidence": 0.75, "note": "Two vertical fruit dance shorts, different scenes and fruits"}
+]

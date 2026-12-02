@@ -1,0 +1,23 @@
+[
+ {
+  "a": "Tlnda9fNt8Q",
+  "b": "3LFW1XMbD_k",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Both Baby Shark reaction-style overlays but different source videos (Hide and Seek vs Submarine); new still art"
+ },
+ {
+  "a": "AoUfVYDKrwE",
+  "b": "Vi0w62YQ0J8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "500 Ducks clip in a circle over new still art; B adds puzzle overlay; inner video likely same"
+ },
+ {
+  "a": "AdzaDvry1Ig",
+  "b": "-I6b7Xk6CrI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same Sick Song (Cody) video in a circle; new background art (family vs Cody face)"
+ }
+]

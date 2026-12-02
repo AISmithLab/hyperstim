@@ -1,0 +1,72 @@
+[
+ {
+  "a": "oZxvCWdmouM",
+  "b": "EY02l973tDk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same teaser; B looks like a vertical cropped version, frames show different moments"
+ },
+ {
+  "a": "NnEvFnJXtrs",
+  "b": "uW6vBozSvl8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Sago Mini Friends songs on the same style and characters"
+ },
+ {
+  "a": "cwcDKYQ2WvI",
+  "b": "jkZrfOFArV8",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Humpty Dumpty both; different live-action footage and setting"
+ },
+ {
+  "a": "nPC9RrAmu04",
+  "b": "Zyc2e68FoP8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; only title changed"
+ },
+ {
+  "a": "5cK0bJYwrmw",
+  "b": "1y1E_afQiJM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; only title changed"
+ },
+ {
+  "a": "uW6vBozSvl8",
+  "b": "j4PkLj5iQm0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Sago Mini Friends songs on the same template"
+ },
+ {
+  "a": "xgMg_ItOz-E",
+  "b": "1Hga1-_9g84",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; title casing changed"
+ },
+ {
+  "a": "HwxuGjygkKI",
+  "b": "Dye-wF90hTc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; title casing changed"
+ },
+ {
+  "a": "X8lqHxNO6uA",
+  "b": "KPf5mfFJsBU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; title casing changed"
+ },
+ {
+  "a": "QO2SLz0p4og",
+  "b": "U4BtAJMnmhI",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "Same clip and length; later frames show slightly different moments, possibly small cut change"
+ }
+]

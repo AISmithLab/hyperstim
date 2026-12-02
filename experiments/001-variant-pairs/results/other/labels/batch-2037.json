@@ -1,0 +1,30 @@
+[
+ {
+  "a": "wUaxMOMHi98",
+  "b": "8Q3twVR--Vw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Hickory Dickory Dock shorts; squirrel in tree vs cat with balloons, different scenes on shared clock template"
+ },
+ {
+  "a": "8Q3twVR--Vw",
+  "b": "dPWZfMRclK4",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "cat with balloons vs pig on trampoline, different gags on shared clock template"
+ },
+ {
+  "a": "adaVzDmVtgw",
+  "b": "dPWZfMRclK4",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "elephant with ladder vs pig on trampoline, different actions on shared clock template"
+ },
+ {
+  "a": "8Q3twVR--Vw",
+  "b": "adaVzDmVtgw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "cat with balloons vs elephant with ladder, different actions on shared clock template"
+ }
+]

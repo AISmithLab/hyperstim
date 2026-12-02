@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZA8rBOthRsw",
+  "b": "O2k0mnJA6AU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same Peppa pig drawing short; only side padding differs (black vs blurred)"
+ },
+ {
+  "a": "WicElakGcUY",
+  "b": "5Xa-LXPOPzs",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same dot-figure drawing footage, frames match; only padding differs"
+ },
+ {
+  "a": "8Vp4NS2SRfw",
+  "b": "R1Vil0D6-9g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same slime short, frames identical"
+ },
+ {
+  "a": "BwiqfhsJ6WQ",
+  "b": "Oai_aUytA9g",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same sunflower drawing footage; only padding differs"
+ },
+ {
+  "a": "Zg9eRFHLLx0",
+  "b": "MeXrdN3hS8E",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same mermaid pencil craft, frames identical"
+ },
+ {
+  "a": "TSZfnQ1U_2o",
+  "b": "hrhT1uS1Ov0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same bottle project; A ends \"to be continued\", B shows later steps; looks like parts 1 and 2"
+ },
+ {
+  "a": "CWaP9H_10HQ",
+  "b": "VQu0O8xOHws",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same AirPods painting footage; B shorter with one different shot"
+ },
+ {
+  "a": "Hy0lJ-vTY9o",
+  "b": "BdzJvbr4zVw",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B (12s) is a short cut of A (25s) bottle art footage"
+ },
+ {
+  "a": "wZvoUh_qa84",
+  "b": "QV_BIfiFO1w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same pink bottle painting footage; B shorter cut"
+ },
+ {
+  "a": "BUpVWH854pY",
+  "b": "Hr4oFn75z8Y",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "dot mandala series, different mandalas and colors"
+ }
+]

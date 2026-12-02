@@ -1,0 +1,12 @@
+[
+{"a":"6KT8OpaU7xs","b":"qyhxYbiGd64","label":"re-upload","confidence":0.85,"note":"same short, all frames identical; only title changed"},
+{"a":"clliIKsYfNA","b":"oAl7JkbHOjc","label":"re-edit","confidence":0.5,"note":"same dance short and length; 3/4 shot matches but 1/4 shows different shot (blonde girl vs Cleo); possibly shots swapped"},
+{"a":"B4_0XrasYko","b":"0WJFMN3uy4w","label":"same-song","confidence":0.65,"note":"same song and thumbnail, same scene sequence (mirror, eating, bus) but different animation and sets in each frame"},
+{"a":"2indzcvm5Rc","b":"AMvkxESPglQ","label":"captions","confidence":0.75,"note":"same animation and intro; A karaoke version adds lyrics on screen"},
+{"a":"XtghNn7qtfA","b":"gApwUglb6SY","label":"re-edit","confidence":0.5,"note":"same bunnies short and length; 1/4 and 3/4 bunny shots appear swapped or differ"},
+{"a":"62hg5pcHImk","b":"PdzUU-erc6A","label":"re-edit","confidence":0.5,"note":"same title and length, same swimming scenes, but mid frames show different shots (crab, diving board); maybe cut differently"},
+{"a":"Gd1nTKJJRis","b":"iwTmzKs5TOI","label":"re-upload","confidence":0.85,"note":"same frames throughout; only thumbnail and title differ"},
+{"a":"-SZpDfQari8","b":"oEpefi41mGA","label":"re-edit","confidence":0.5,"note":"same Christmas short and length; one shot shared, others differ (shots reordered or replaced?)"},
+{"a":"2itHPHupXgE","b":"Yn6HkXPLXGA","label":"re-upload","confidence":0.85,"note":"same short, all frames identical"},
+{"a":"8Km62I3SySA","b":"k2DrloW_0RQ","label":"re-edit","confidence":0.55,"note":"same hand-washing short; 1/2 and 3/4 match, 1/4 shows a different shot (monster vs Cuquin)"}
+]

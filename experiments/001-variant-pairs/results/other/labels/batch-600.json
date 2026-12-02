@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TBeKM_sS_Sw",
+  "b": "3j34LwXbJnE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail differs"
+ },
+ {
+  "a": "5Cti8HNBLDk",
+  "b": "W9Zvm-Jn0Sc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail differs"
+ },
+ {
+  "a": "FWhBqRNqveQ",
+  "b": "TrPLlyjBZtE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail differs"
+ },
+ {
+  "a": "jy5JkOQc6mY",
+  "b": "7iy7AgLfjeQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same short, same thumbnail; 1/4 and 3/4 show other shots of same scenes (bear vs monkey, duck in bubble); maybe recut"
+ },
+ {
+  "a": "5Cti8HNBLDk",
+  "b": "NuoDdTAgcQc",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "same song; B adds watermelon logo intro, A ends on end card instead; same middle shot"
+ },
+ {
+  "a": "NuoDdTAgcQc",
+  "b": "A1qMuE_MGvw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail differs"
+ },
+ {
+  "a": "A1qMuE_MGvw",
+  "b": "W9Zvm-Jn0Sc",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "same song; A has watermelon logo intro, B none and end card instead; same middle shot"
+ },
+ {
+  "a": "r-VFr5GS76M",
+  "b": "jjY6JmRzIto",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots, slightly different moments at 1/4 and 3/4; maybe retimed or recut; title changed"
+ },
+ {
+  "a": "dk-OMeZKNp0",
+  "b": "JAyrOlBBiAg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only thumbnail differs"
+ },
+ {
+  "a": "CuwvYdVKQXw",
+  "b": "H_y7HkJpzyY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only thumbnail differs"
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {"a": "ZjrFKvFCJBc", "b": "zD2ZSSuFamQ", "label": "re-skin", "confidence": 0.55, "note": "same 4-letter grids and sea footage at 1/4 and 1/2; letter tiles white instead of beach, new caption style; 3/4 differs"},
+ {"a": "ZjrFKvFCJBc", "b": "fMrHT5hqk-M", "label": "same-song", "confidence": 0.5, "note": "same sea animals ABC song and footage pool; B shows single full-screen letters, A shows 4-letter grids"},
+ {"a": "yCZ2HQoloOE", "b": "lEfVwyaGo5M", "label": "re-upload", "confidence": 0.8, "note": "all frames match: same grid, orange, rambutan shots, same look"},
+ {"a": "z9g8VO16hMM", "b": "7x2Nt5z8bko", "label": "re-upload", "confidence": 0.85, "note": "all frames identical"},
+ {"a": "RR5AciuJC60", "b": "vWQpiQUR_o4", "label": "same-template", "confidence": 0.6, "note": "same vehicles ABC template, different vehicles per letter (Jeep vs Jet, Light rail vs Locomotive) and different footage"},
+ {"a": "8RORJ0zNEms", "b": "vWQpiQUR_o4", "label": "same-template", "confidence": 0.6, "note": "same vehicles ABC template, different frames and footage"},
+ {"a": "ObByM0nGnoM", "b": "COBCeNl3kmU", "label": "same-template", "confidence": 0.55, "note": "same thumbnail and template; different footage and letters at each point, Lifeboat vs Locomotive"},
+ {"a": "cnMiuytOOVw", "b": "OXWgZfw-XV8", "label": "re-upload", "confidence": 0.8, "note": "all frames match: ambulance, garbage truck, road roller, zeppelin/yacht"},
+ {"a": "Owed9ZFdck8", "b": "XheIuxKT4cQ", "label": "re-edit", "confidence": 0.55, "note": "same look, same lorry and excavator shots at 1/2 and 3/4; B has a 4-letter grid at 1/4 where A shows single E"},
+ {"a": "RR5AciuJC60", "b": "iMB09c0RYf0", "label": "same-template", "confidence": 0.6, "note": "same vehicles ABC template, different vehicles and footage"},
+ {"a": "iMB09c0RYf0", "b": "vWQpiQUR_o4", "label": "same-template", "confidence": 0.6, "note": "same vehicles ABC template and excavator thumbnail, different frames and footage"}
+]

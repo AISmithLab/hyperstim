@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FAK0gcQp1SM",
+  "b": "lF4MG9p7RwE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shorts footage; one inserted card swapped (HuffPost graphic vs quote clip)"
+ },
+ {
+  "a": "OTvZgQeppSk",
+  "b": "BtIsoVMmDqI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same length, frames identical"
+ },
+ {
+  "a": "ox6KRwo56kw",
+  "b": "ql74h5Ww2Ns",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same length, frames match; slightly different moments"
+ },
+ {
+  "a": "TXHniFwJIic",
+  "b": "UgNbF7LehUI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same museum yoga footage, B 10s shorter, frames partly differ"
+ },
+ {
+  "a": "0SqQwDrq3Yg",
+  "b": "R5G16UxAgog",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe series, different poses"
+ },
+ {
+  "a": "p-a3UuAo__M",
+  "b": "RZZB6CEqQ6w",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same length, frames identical"
+ },
+ {
+  "a": "ooORhR_WXG0",
+  "b": "5USVvLneqxo",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same host and outfit, different new-year stories and shots"
+ },
+ {
+  "a": "B04osDtHpnU",
+  "b": "C0hWhdPCGyA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same Mary Poppins footage, B longer with different shots"
+ },
+ {
+  "a": "Ksw5ce3aNaU",
+  "b": "NPxzyVaH3i8",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same footage; A has on-screen word captions, B none; A 6s longer"
+ },
+ {
+  "a": "bpuL1TPq-c8",
+  "b": "M8PflqTXQc8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same host and set, different topics and overlays"
+ }
+]

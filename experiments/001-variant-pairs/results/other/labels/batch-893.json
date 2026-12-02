@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0JGj6Pk9vLs",
+  "b": "cQ740flKF1M",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same Ten on the Shelf animation, frames match; thumbnail slightly differs"
+ },
+ {
+  "a": "CqUao0TFaUw",
+  "b": "CwIiW6W-o6M",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "dES_V6GdhpU",
+  "b": "_jhEAERN2OE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "daddy verse (27s) vs baby verse (17s) on shared template"
+ },
+ {
+  "a": "CqUao0TFaUw",
+  "b": "NfoolX8Az_0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "UGigEm9I8BU",
+  "b": "0JGj6Pk9vLs",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same Ten on the Shelf animation, frames match; thumbnail slightly differs"
+ },
+ {
+  "a": "fyJRabsyDyI",
+  "b": "2zRpsUsGzzc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same toy and ball layout; different background (space vs dots) and ball colors, lengths differ; needs measuring"
+ },
+ {
+  "a": "7xuK58x2Vws",
+  "b": "HynGQgybqHc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "brother verse (28s) vs baby verse (17s) on shared template"
+ },
+ {
+  "a": "CqUao0TFaUw",
+  "b": "hnE69MEUOVs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "NfoolX8Az_0",
+  "b": "JsHjDoIEst4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "brother verse (28s) vs baby verse (17s) on shared template"
+ },
+ {
+  "a": "HynGQgybqHc",
+  "b": "YgowRaiKHRM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same baby lollipop animation, frames identical; only title/thumbnail differ"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6vaT013ZkRo",
+  "b": "PE8YTzs8M3Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Peppa episodes"
+ },
+ {
+  "a": "6vaT013ZkRo",
+  "b": "NqJRs4CvM6M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Peppa episodes"
+ },
+ {
+  "a": "6vaT013ZkRo",
+  "b": "MNN2Ec5UIQU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Peppa episodes"
+ },
+ {
+  "a": "8VtIT07kTxc",
+  "b": "ll1d1EEKm80",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Peppa episodes"
+ },
+ {
+  "a": "dizcZgpbfs8",
+  "b": "8VtIT07kTxc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Peppa episodes"
+ },
+ {
+  "a": "zN-U9naezjg",
+  "b": "9BJxHJGhKaM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Peppa episodes"
+ },
+ {
+  "a": "XxYyszcl_zk",
+  "b": "9BJxHJGhKaM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Peppa episodes"
+ },
+ {
+  "a": "JLEJJ7I1eCs",
+  "b": "9BJxHJGhKaM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Peppa episodes"
+ },
+ {
+  "a": "9fXFDFhOr_o",
+  "b": "_MlKNX9eX-I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Ben and Holly episodes"
+ },
+ {
+  "a": "yqqj2oN1kEw",
+  "b": "9qmSlZiEGy4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Peppa episodes"
+ }
+]

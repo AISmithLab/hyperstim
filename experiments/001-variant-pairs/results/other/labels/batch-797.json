@@ -1,0 +1,12 @@
+[
+{"a":"cxZgeWvLp3Y","b":"hb-S94xlXGM","label":"same-song","confidence":0.6,"note":"same song and beach set, re-shot with Mini DB kids; beaver shots may be shared"},
+{"a":"rE3YXEsX2gM","b":"cUXHL1Y2DLA","label":"re-skin","confidence":0.6,"note":"same swaddled-baby layout and shots; 3D characters replaced by live kids' faces"},
+{"a":"zBspdmHXoK0","b":"ybk0MD9S6fc","label":"same-song","confidence":0.65,"note":"same song and market set, re-shot with Mini DB kids"},
+{"a":"MQtUVTu6MYM","b":"_QNbbE5hb5U","label":"same-song","confidence":0.5,"note":"same dance song; monkey animation vs robot characters with live performers"},
+{"a":"qjRIGcej1XU","b":"7lHyl8P-RVc","label":"same-song","confidence":0.65,"note":"same song and backdrops, re-shot with Mini DB kids"},
+{"a":"75SCoj6Q9C8","b":"11DrvUQN31o","label":"re-skin","confidence":0.75,"note":"same shots (red car, broken eggs, rainbow egg), 3D render redrawn in 2D"},
+{"a":"jruo3dw787c","b":"bpvrhRTlmf4","label":"same-template","confidence":0.6,"note":"same series dance format; trendy outfits vs monster theme, different content"},
+{"a":"BM_875pr5Us","b":"93ydsUgKlaw","label":"same-song","confidence":0.65,"note":"same song, re-shot with Mini DB kids on similar backdrops"},
+{"a":"6YPVPQrPyVY","b":"Q57eeKSTyl4","label":"re-skin","confidence":0.5,"note":"same performer and song; new backgrounds and puppets added, unclear if same footage"},
+{"a":"Llk7R0qvf_M","b":"xujHllXMkiI","label":"same-song","confidence":0.6,"note":"same song; live action with 3D beaver vs fully animated Baby DB version"}
+]

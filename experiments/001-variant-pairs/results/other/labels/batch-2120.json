@@ -1,0 +1,72 @@
+[
+ {
+  "a": "vp2LXp5l5hw",
+  "b": "IGIWnixVD0g",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same Short, same frames"
+ },
+ {
+  "a": "u3jTyCLFSsI",
+  "b": "Bt8ZQNZv1Sw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same Short, same frames"
+ },
+ {
+  "a": "V2ZKzbFW-Ow",
+  "b": "P9dtpBSs8YA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Short and length; frames at slightly different moments"
+ },
+ {
+  "a": "V61gMKHYHPA",
+  "b": "UACqvFQjF-I",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same episode; B adds sing-along subtitles; 3/4 frame differs slightly"
+ },
+ {
+  "a": "87K8G5cUDLM",
+  "b": "tsQ0jFACW28",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same Short, same frames"
+ },
+ {
+  "a": "9NfCxZ2EGeQ",
+  "b": "YEsL6m6aW3g",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same app ad Short, identical frames"
+ },
+ {
+  "a": "RzV305322Ls",
+  "b": "9NfCxZ2EGeQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same app ad Short, identical frames"
+ },
+ {
+  "a": "RzV305322Ls",
+  "b": "YEsL6m6aW3g",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same app ad Short, identical frames"
+ },
+ {
+  "a": "Z-XBpQpsJog",
+  "b": "-gFFKkw8egY",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same Short, same frames"
+ },
+ {
+  "a": "lN1ofDQ4j_k",
+  "b": "VNfz_ZMst2I",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same Short and length; 1/4 frame differs, maybe offset or reorder"
+ }
+]

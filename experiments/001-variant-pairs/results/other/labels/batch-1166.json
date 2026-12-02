@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8Qc9UHhuDlg",
+  "b": "nLcwHdIa2-s",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title and length but different shots; B matches another George doctor short"
+ },
+ {
+  "a": "2r8XqiPt32A",
+  "b": "Jt9X13aCjtM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "R1kp-N71hYQ",
+  "b": "j_Br2HFV5ko",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "xh7syiwalr8",
+  "b": "ES-_i60z-Vs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "2r8XqiPt32A",
+  "b": "ARaGupmkbvc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "kFDbOgCxwVw",
+  "b": "BTR-ZxKAE4U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "XHKvo8fxBq4",
+  "b": "Eq9JGzG-Gp0",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "both bear-visit clips likely cut from the same episode, different shots in frames"
+ },
+ {
+  "a": "9FukLyC34nE",
+  "b": "FY6GX8SoNLU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "both bike/helmet scenes but different shots and story"
+ },
+ {
+  "a": "L0bjGR47SJA",
+  "b": "8ZIe0AUeA6k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "BcWfmFqUCLQ",
+  "b": "SA90KGEFhJw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail and title differ"
+ }
+]

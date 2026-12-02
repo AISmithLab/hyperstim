@@ -1,0 +1,72 @@
+[
+ {
+  "a": "scYFOVBT5kU",
+  "b": "yYrhGs9fCQ0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action series episodes; same hallway game, different clothing and filming"
+ },
+ {
+  "a": "ze2B5VKK4jo",
+  "b": "Ppr8dWcWrnA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action challenge episodes; different costume, setup and footage"
+ },
+ {
+  "a": "5eecjh3iTO0",
+  "b": "YRuR8LKXeUk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action episodes on same sofa set; different clothes and footage"
+ },
+ {
+  "a": "wZWXuPUC98U",
+  "b": "934x6s3Px3w",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action episodes on same sofa set; different clothes and footage"
+ },
+ {
+  "a": "wZWXuPUC98U",
+  "b": "K6MGuV2k5Qg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action episodes on same sofa set; different clothes and footage"
+ },
+ {
+  "a": "wZWXuPUC98U",
+  "b": "vYAIGylbB5U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action episodes on same sofa set; different clothes and footage"
+ },
+ {
+  "a": "e-6xVr64K38",
+  "b": "1S3ZYe6KrpA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "cup tower episodes; different room, clothes and footage"
+ },
+ {
+  "a": "4L-tyKp0HKU",
+  "b": "YRuR8LKXeUk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action episodes on same sofa set; different clothes and footage"
+ },
+ {
+  "a": "BlCsn-ChWtc",
+  "b": "e6sbC5VcMB8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "challenge episodes; different wig color and footage"
+ },
+ {
+  "a": "ZaGxbqSqdgA",
+  "b": "6Etx1pRpQ0k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "challenge episodes; different wig and footage"
+ }
+]

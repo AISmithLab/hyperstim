@@ -1,0 +1,51 @@
+[
+ {
+  "a": "INzdzJwhQLE",
+  "b": "PEqvZtMpk6A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length"
+ },
+ {
+  "a": "fpJEafR2yf4",
+  "b": "dSWQUzuGbPw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same finger-family shots, 3/4 frame differs (hand vs girl sweeping); possibly reordered"
+ },
+ {
+  "a": "wF79jlwq5wY",
+  "b": "VQHJHw0aY7k",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Same story of sick baby, different characters and animation"
+ },
+ {
+  "a": "U0GpYLUs9_I",
+  "b": "QfefWCP1KZc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length"
+ },
+ {
+  "a": "LcFpHbZqEvU",
+  "b": "-nIkwhWElr4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same boy character shots partly shared, other shots differ (road mat vs girl); same length"
+ },
+ {
+  "a": "Wvw49cMVkOM",
+  "b": "1NnUZhn0pqk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Duck-kid song series, similar set and purple duck; different counting song"
+ },
+ {
+  "a": "2YeRAWWcIvM",
+  "b": "QfefWCP1KZc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length"
+ }
+]

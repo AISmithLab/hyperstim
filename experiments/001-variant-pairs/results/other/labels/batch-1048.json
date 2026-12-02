@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xp-2PW0Telw",
+  "b": "nhFg9UOGn3U",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "glowing shapes on dark stars background; different shapes and animation"
+ },
+ {
+  "a": "tv5x6N9YvFg",
+  "b": "z-ptr03EJ1o",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "fruit family dance series, different shots and fruits"
+ },
+ {
+  "a": "sD5m83GvmOM",
+  "b": "TXTaIKG4Xls",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "both cumbia, same length; different shots of fruit family"
+ },
+ {
+  "a": "TXTaIKG4Xls",
+  "b": "6R6BuDKELxU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "fruit family dance series, different content"
+ },
+ {
+  "a": "U2lioHoTngw",
+  "b": "JSUz99rPjrg",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "sunflower row shots appear in both; B adds bees and daisies; share unclear"
+ },
+ {
+  "a": "sD5m83GvmOM",
+  "b": "8wGJA8NeHqo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "both cumbia songs; different fruit and veggie shots, different lengths"
+ },
+ {
+  "a": "aTUHK-HMDCo",
+  "b": "PSCZEp1rjsQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "fruit family dance series, different shots"
+ },
+ {
+  "a": "QO_v39S71ao",
+  "b": "5HdfaZri6qE",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "short with pineapple center in similar layouts; B heart theme, strawberries instead of avocado; unclear"
+ },
+ {
+  "a": "AYbsMOOb3yc",
+  "b": "WMwdwu2dWE0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "fruit family dance series, different shots"
+ },
+ {
+  "a": "djAE_zwigBU",
+  "b": "5HdfaZri6qE",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "fruit family shorts, pineapple shots but different moments and props"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NS23xW73tT4",
+  "b": "cW5muVaoK4I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same shapes-lesson template and character, square vs rectangle content"
+ },
+ {
+  "a": "xHnZ2kqzcgw",
+  "b": "hoqKaka83l8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "ySgDV1NUBYQ",
+  "b": "u8GYZaQRjmE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "axVzsjTUAZc",
+  "b": "O-mVLiPnx5U",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, only title differs"
+ },
+ {
+  "a": "gBBgrbDWYc8",
+  "b": "dES_V6GdhpU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "4bNnePWBr6Q",
+  "b": "CwIiW6W-o6M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "gBBgrbDWYc8",
+  "b": "hnE69MEUOVs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Daddy lollipop footage, lollipop and hand shots at different times; possibly reordered"
+ },
+ {
+  "a": "RE96G9RzsvU",
+  "b": "QMH8_oVXoYk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "5CoEOJGUa6c",
+  "b": "nN7A4Ib6kGM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; A thumbnail adds PINK text"
+ },
+ {
+  "a": "J3clCraG8L8",
+  "b": "-aQtCoJb2H0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ }
+]

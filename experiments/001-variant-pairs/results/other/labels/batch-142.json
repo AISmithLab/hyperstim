@@ -1,0 +1,11 @@
+[
+{"a":"bylWycw2RbA","b":"aVxNYmE9Myw","label":"re-upload","confidence":0.85,"note":"same frames throughout, same length; only title changed"},
+{"a":"WgpYgaOVysE","b":"JyVEB7g5ahM","label":"re-upload","confidence":0.75,"note":"same frames and length; 3/4 frame slightly different moment, no visible change in look"},
+{"a":"nE-B_Wv7A1c","b":"eL2bbiT0fDM","label":"re-upload","confidence":0.85,"note":"identical frames, same length; new title"},
+{"a":"duWFvYFzWWI","b":"byUC4HLqigY","label":"re-upload","confidence":0.8,"note":"same frames and length a year apart; new title"},
+{"a":"fkYuMseV2eI","b":"YHAJXNaJ6BY","label":"re-upload","confidence":0.65,"note":"same thumbnail and length; frames at slightly different moments of same craft footage, no visible new look"},
+{"a":"NtqWpLfDC_c","b":"muElAkclR8o","label":"re-upload","confidence":0.8,"note":"same frames and length, two days apart; new title"},
+{"a":"HwkX24DXHDk","b":"XRiPwNERees","label":"re-upload","confidence":0.85,"note":"identical frames, same length; new title"},
+{"a":"WRoLbrNFyfc","b":"JfAygd-3Iuk","label":"re-upload","confidence":0.75,"note":"same footage and length; 3/4 frame slightly different moment"},
+{"a":"-VaqqoLwMoI","b":"yDdU5fbPF_4","label":"re-upload","confidence":0.9,"note":"identical frames and title, uploaded two minutes apart"}
+]

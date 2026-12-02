@@ -1,0 +1,72 @@
+[
+ {
+  "a": "nLynwG1j1H0",
+  "b": "VSG1_7ZMhRY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same title and length; 3/4 frame identical, other frames same scenes at slightly different moments"
+ },
+ {
+  "a": "Vb081stptHU",
+  "b": "xNnVPCtwum0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same title and length; 1/4 and 1/2 identical, 3/4 differs (maybe frame timing); new thumbnail"
+ },
+ {
+  "a": "e3oQbO9Bz0M",
+  "b": "VmUqPmOYIY4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same title and length; frames identical, new thumbnail"
+ },
+ {
+  "a": "W-i8zsZPYhY",
+  "b": "tslOcoHWB4I",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same title and length; 1/4 and 3/4 identical, 1/2 differs"
+ },
+ {
+  "a": "qnK8Rxf-KmE",
+  "b": "baSbTqh17EI",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same title and length; 1/2 and 3/4 identical incl. end screen, new thumbnail"
+ },
+ {
+  "a": "gYg7VC4gKxI",
+  "b": "rkCdlAeUaYo",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same title and length; frames show same scenes at different moments"
+ },
+ {
+  "a": "yJbgbfYv10w",
+  "b": "hwM8zd_8jt8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same title and length; 1/2 and 3/4 identical, new thumbnail"
+ },
+ {
+  "a": "qnK8Rxf-KmE",
+  "b": "oIHz-8T8XPY",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same length; 1/2 and 3/4 identical incl. end screen, new thumbnail"
+ },
+ {
+  "a": "OxPgMqfe5Ew",
+  "b": "RvyO9BrG4wk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "vertical shorts cut from different Caillou episodes"
+ },
+ {
+  "a": "7OqJe_yPwWs",
+  "b": "22L6sX7Qc5c",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "vertical shorts cut from different Caillou episodes"
+ }
+]

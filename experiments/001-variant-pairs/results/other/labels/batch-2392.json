@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kox0ovyZ2wY",
+  "b": "iJoYCYYeE64",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "nv81Iynxlcw",
+  "b": "PmoRpC1GwpQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "7_rA6FQCCig",
+  "b": "LY8AGZPw1H0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "gyUV1iYvno0",
+  "b": "ZRJcg4dUc5s",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "nv81Iynxlcw",
+  "b": "oI5FhrYMgVc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "n2Gq9HXOskw",
+  "b": "Q3gwvRRwmQA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "qGWy-w7IfCo",
+  "b": "zv-MAgzkJnE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "mr0QZKLRmCU",
+  "b": "RAPQPl6EYt0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same Trolls event, some shared footage"
+ },
+ {
+  "a": "5QZOzk00H58",
+  "b": "VfwSCEG9vXU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "S1dwrjt_Ui0",
+  "b": "4YlOvT8ssXA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ }
+]

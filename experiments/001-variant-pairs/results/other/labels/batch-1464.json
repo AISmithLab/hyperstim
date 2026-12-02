@@ -1,0 +1,58 @@
+[
+ {
+  "a": "i2wOxSk413g",
+  "b": "uUwzOU2FwXo",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Johny Johny learn-colors variants; similar baby poses, slime vs ball pit props"
+ },
+ {
+  "a": "HI5upQGIqmY",
+  "b": "8JANkT69mGY",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same Johny Johny door scene; B has Halloween lollipop and gumball props, A balls plus Baby Shark"
+ },
+ {
+  "a": "HI5upQGIqmY",
+  "b": "oMUC6lawmLI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same Johny Johny door scene; props changed from balls to gumball machine; A adds Baby Shark"
+ },
+ {
+  "a": "HI5upQGIqmY",
+  "b": "2R5sDG10dEg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "both include the Johny Johny door scene; B adds Halloween Finger Family, A Baby Shark"
+ },
+ {
+  "a": "oMzmrp5Kdo0",
+  "b": "HI5upQGIqmY",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Johny Johny with lollipops vs balls; same door and crib scenes, different props"
+ },
+ {
+  "a": "-ccCPcujnys",
+  "b": "7mPZXMkqFL8",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation styles"
+ },
+ {
+  "a": "HI5upQGIqmY",
+  "b": "zdZJYzy7sJY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "both include the Johny Johny door scene; B is mostly Bingo with dogs"
+ },
+ {
+  "a": "HI5upQGIqmY",
+  "b": "FU3PjbuAGkI",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "both include the Johny Johny door scene; B is mostly Five Little Ducks with balls"
+ }
+]

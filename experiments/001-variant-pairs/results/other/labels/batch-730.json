@@ -1,0 +1,72 @@
+[
+ {
+  "a": "q9bxLVmOqp0",
+  "b": "bXcF5NSXPV8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs; B is a 12-minute compilation with the channel's same characters"
+ },
+ {
+  "a": "Pbw7JoHvSPQ",
+  "b": "OJr659rQhlI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "animal-sound shorts on one template: cow vs dog"
+ },
+ {
+  "a": "LUHgZQ5l9gE",
+  "b": "842bSuA-ppU",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "alphabet song, different characters and shots"
+ },
+ {
+  "a": "rWOw-6xKe80",
+  "b": "N0evu6tq3PM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different shots: boy in rain vs baby and parents"
+ },
+ {
+  "a": "hAR-64lP18I",
+  "b": "jia_dr9dJlA",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song and characters, mostly different shots"
+ },
+ {
+  "a": "rdZyGW2Bifc",
+  "b": "9xHW0mtuKZM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song; one shared window shot, other frames differ"
+ },
+ {
+  "a": "tQ102Q9ANHY",
+  "b": "Uf6ECPOhNhA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different characters and animals shown"
+ },
+ {
+  "a": "bmgi1hKxlE4",
+  "b": "N2UkGUXaKZQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "five little ducks theme; different child, different shots"
+ },
+ {
+  "a": "YyHgv5acdrM",
+  "b": "lWeEsmN910A",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "finger family episodes: mommy vs brother, shared set"
+ },
+ {
+  "a": "GhkHiC5R0G4",
+  "b": "fmpl1F0jU2c",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different animation: strawberry vs sun/flower scenes"
+ }
+]

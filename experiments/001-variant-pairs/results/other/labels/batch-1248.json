@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qHRLFvN4M_0",
+  "b": "S6O6xl2xvWQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Subscriber celebration montages, same length, one shared shot, other clips differ"
+ },
+ {
+  "a": "kW-sqBaL2Es",
+  "b": "nXdsAMB-xX8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Shorts clips of the series (duck vs egg gags)"
+ },
+ {
+  "a": "HxxfnxOIzdo",
+  "b": "a1BZK2VsOj0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same episode, same length, identical frames; only title changed"
+ },
+ {
+  "a": "WYZmvL5bYW0",
+  "b": "LwdEzbBDafA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Short, identical frames, new title"
+ },
+ {
+  "a": "uES9rJDiX_M",
+  "b": "LRhgQhRk4RQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Identical frames; 19 s shorter, likely trimmed end card/intro"
+ },
+ {
+  "a": "G9-JB2Wb_1E",
+  "b": "4ceMoV47unw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length, thumbnail and 3/4 frame match, middle frames differ; possibly reordered"
+ },
+ {
+  "a": "hSIe43ktNbs",
+  "b": "BZtos1om7X4",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same episode, 23 s shorter, frames match with small offset"
+ },
+ {
+  "a": "RQi-8EGccuI",
+  "b": "hTnHk_JsPBM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same episode, 23 s shorter, frames match"
+ },
+ {
+  "a": "W31P-7rni2s",
+  "b": "zPaonlYvJX8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same episode, 24 s shorter, frames match"
+ },
+ {
+  "a": "5aq2-mXbmvk",
+  "b": "eFZan-35fjI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same episode, 19 s shorter; frames similar with offset, likely trimmed intro/end"
+ }
+]

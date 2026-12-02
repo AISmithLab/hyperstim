@@ -1,0 +1,72 @@
+[
+ {
+  "a": "PY5TENLkhag",
+  "b": "xTmDFuHz_N8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same template, different tune"
+ },
+ {
+  "a": "MB6Y63fTbks",
+  "b": "Pom0ANIR124",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template, different activity"
+ },
+ {
+  "a": "FnrGrJQ363w",
+  "b": "CMUy1qZ5GOs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same template, different content"
+ },
+ {
+  "a": "jcizN_Yl-Hs",
+  "b": "amuvkLztxAg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same beat template, different characters and tune"
+ },
+ {
+  "a": "jcizN_Yl-Hs",
+  "b": "XriFtAQvLf4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same beat template, different characters and tune"
+ },
+ {
+  "a": "mzDQPbi2hJo",
+  "b": "aDw4oTlRjrY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song, different animation"
+ },
+ {
+  "a": "amuvkLztxAg",
+  "b": "jKDN7yCPpuc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same beat template, different characters"
+ },
+ {
+  "a": "bKPMU9XNZ68",
+  "b": "t2eZZ6IsXcg",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same call-and-response layout and shots order, Yoda vs Stitch art; lengths differ"
+ },
+ {
+  "a": "_f4QbRRbTH0",
+  "b": "Ex7A2KxdxyU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same template, different themes"
+ },
+ {
+  "a": "mMampmjE5PE",
+  "b": "-O-7ZvrcORI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same beat template, different characters"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "z-zdcUOdXIg",
+  "b": "EcaXd1dLDf0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same channel format, different content"
+ },
+ {
+  "a": "8frCn_xCt6Y",
+  "b": "Q0hL48z---w",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same title, different footage and kids"
+ },
+ {
+  "a": "XEmCNxZph6c",
+  "b": "LVoNWfMTEss",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different content"
+ },
+ {
+  "a": "a7oKTDzKyC0",
+  "b": "exTR74oLD58",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "WowCube series, different lesson"
+ },
+ {
+  "a": "fCGS6Y0ET3A",
+  "b": "jZJ8stvHgPc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "paper craft series, different craft"
+ },
+ {
+  "a": "s-Zw6HmTdvo",
+  "b": "-l2VNTXw6qM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "math lesson series, different props"
+ },
+ {
+  "a": "KV94mawm4_Q",
+  "b": "0MzGmnCXHgk",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "same recycling topic, different footage"
+ },
+ {
+  "a": "muUTpOxMwkQ",
+  "b": "cclhVvW79Yg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same watermelon fan footage (wig, glasses shots), some shots swapped"
+ },
+ {
+  "a": "GBHM6WAsfW0",
+  "b": "vtms9S9xTNo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same presenter format, different topic"
+ },
+ {
+  "a": "STiZMQKxEv4",
+  "b": "KigjT-qAIAg",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "emotions topic, different footage"
+ }
+]

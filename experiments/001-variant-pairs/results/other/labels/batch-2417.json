@@ -1,0 +1,72 @@
+[
+ {
+  "a": "PhbpD_My2xM",
+  "b": "bzPckhX1BsE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same slime-letter template, different letter"
+ },
+ {
+  "a": "uJME7FIE4i0",
+  "b": "bzPckhX1BsE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same slime-letter template, different letter"
+ },
+ {
+  "a": "PhbpD_My2xM",
+  "b": "uJME7FIE4i0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same slime-letter template, different letter"
+ },
+ {
+  "a": "hgsj67_vSuk",
+  "b": "uJME7FIE4i0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same slime-letter template, different letter"
+ },
+ {
+  "a": "PhbpD_My2xM",
+  "b": "PvzS5JE7dz0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same slime-letter template, different letter"
+ },
+ {
+  "a": "RX3jclnYkRI",
+  "b": "uJME7FIE4i0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same slime-letter template, different letter"
+ },
+ {
+  "a": "RX3jclnYkRI",
+  "b": "bzPckhX1BsE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same slime-letter template, different letter"
+ },
+ {
+  "a": "eWmMGUP_7rc",
+  "b": "4DRlLqiQ9ZY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same slime-letter template, different letter"
+ },
+ {
+  "a": "PvzS5JE7dz0",
+  "b": "bzPckhX1BsE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same slime-letter template, different letter"
+ },
+ {
+  "a": "hgsj67_vSuk",
+  "b": "PhbpD_My2xM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same slime-letter template, different letter"
+ }
+]

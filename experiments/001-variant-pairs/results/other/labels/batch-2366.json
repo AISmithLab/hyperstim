@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0X1GryTun7U",
+  "b": "yzjIT_NN8cA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different video, same series"
+ },
+ {
+  "a": "KTqIzZbhclQ",
+  "b": "_ADZ7D9d7RU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different video, same series"
+ },
+ {
+  "a": "bhrpxqVgeSU",
+  "b": "RrBjN-pDtVk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different video, same series"
+ },
+ {
+  "a": "s5ta93Kv5nc",
+  "b": "e5PJT36Z_Qc",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different shorts"
+ },
+ {
+  "a": "u4MFhaMqzmk",
+  "b": "YTsq66tfJhU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different video, same series"
+ },
+ {
+  "a": "yEIlNW-5DGk",
+  "b": "8t7ffQ3VXEc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different video, same series"
+ },
+ {
+  "a": "BvgZXdMnsX8",
+  "b": "PqYFuZ0KFOY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a 55s cut of same song footage"
+ },
+ {
+  "a": "sdIZqE26Ob0",
+  "b": "e5PJT36Z_Qc",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different shorts"
+ },
+ {
+  "a": "9hYo1v4S9Q4",
+  "b": "-TQacyeMmT8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different video, same series"
+ },
+ {
+  "a": "T0zaXYVsOxs",
+  "b": "cVJ-7oRDPdk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different video, same series"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LfzQmOhd9i0",
+  "b": "5cXgfPw4qEE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same channel frame template with inset; different songs (Robot Song vs Lucy Locket)"
+ },
+ {
+  "a": "RWvVK1PYUW0",
+  "b": "K9EZiO8AGKw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same video in a frame/circle over new still art: re-edit (framing rule). same song; A shows source animation in small inset over still art, B draw-and-color intro then full-frame; shared footage uncle"
+ },
+ {
+  "a": "EO8aTv4U82c",
+  "b": "v-9RSegtfzA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same video in a frame/circle over new still art: re-edit (framing rule). same song, new brighter background frame; inset moments differ, unclear if same animation underneath"
+ },
+ {
+  "a": "sJGHlf07R1E",
+  "b": "LfzQmOhd9i0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same channel inset template; different songs (Shapes vs Robot)"
+ },
+ {
+  "a": "VLGLd-1HTXA",
+  "b": "HfCtts52Zo0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same video in a frame/circle over new still art: re-edit (framing rule). same song, near-same length; A inset over still art, B puzzle overlay on full-frame video; likely same source footage"
+ },
+ {
+  "a": "1rzMcFjwGmo",
+  "b": "qX3yx-o7sA8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series template; letter J vs letter H"
+ },
+ {
+  "a": "6yw4m3zRtHQ",
+  "b": "CBzZ5721GoU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song; A frames show only puzzle still, B draw-and-color animation; can't see shared shots"
+ },
+ {
+  "a": "fjUx-UzW0U8",
+  "b": "kWpa4zuuawM",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same video in a frame/circle over new still art: re-edit (framing rule). inset shows same source animation moments; background frame redrawn brighter, new colors"
+ },
+ {
+  "a": "Dgwwatjrzdc",
+  "b": "MTnemDDnVLY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series; letter D vs letter F, different content"
+ },
+ {
+  "a": "RshCKvYZicQ",
+  "b": "KbUy4M-IGCg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same video in a frame/circle over new still art: re-edit (framing rule). same song and length; inset of source video over different background art (3D-labelled); inset match unclear"
+ }
+]

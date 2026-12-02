@@ -1,0 +1,16 @@
+[
+ {
+  "a": "kzMFmqm1n_A",
+  "b": "imOHBrIku_g",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; new thumbnail and title"
+ },
+ {
+  "a": "M92oNnAenik",
+  "b": "0tYitFenx2U",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song and style, different shots (tiger, parrots, ant vs elephant, monkey)"
+ }
+]

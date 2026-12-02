@@ -1,0 +1,58 @@
+[
+ {
+  "a": "YEFNkMc6ZyQ",
+  "b": "aplkVfReuiA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "My Happy Song sung high vs low; separate live-action takes."
+ },
+ {
+  "a": "b_3ZBMame88",
+  "b": "C7WKxJHOyPE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Caitie's Questions shorts; different kids and questions."
+ },
+ {
+  "a": "EdD45vZYMDM",
+  "b": "jmDPpjUmPEs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Caitie's Questions shorts; different kids and questions."
+ },
+ {
+  "a": "nwTW0Du4XiA",
+  "b": "IQqsmUmuFw8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Ball pit puppet episodes, alphabet vs action words; different shots."
+ },
+ {
+  "a": "nwTW0Du4XiA",
+  "b": "x0-2mwvdWQQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Both ball pit alphabet episodes, same length, but all frames differ."
+ },
+ {
+  "a": "EdD45vZYMDM",
+  "b": "C7WKxJHOyPE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Caitie's Questions shorts; different kids and questions, shared end card."
+ },
+ {
+  "a": "ELsOG0hvYVY",
+  "b": "nwTW0Du4XiA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Ball pit puppet episodes, colors vs alphabet; different shots."
+ },
+ {
+  "a": "jmDPpjUmPEs",
+  "b": "C7WKxJHOyPE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Caitie's Questions shorts; different kids and questions."
+ }
+]

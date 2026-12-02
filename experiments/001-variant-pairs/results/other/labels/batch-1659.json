@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UGAJazdY6XY",
+  "b": "1iEhj5kuPAE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Good habits series, different song (grow tall vs clean up)"
+ },
+ {
+  "a": "qTpQ0snNlUY",
+  "b": "HJS_kEM1cOY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Rescue vehicle shorts, different scenes and characters"
+ },
+ {
+  "a": "ehFTucql4HU",
+  "b": "C43n7NJ6cNk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Battle format, dinosaurs vs beetles, different animation"
+ },
+ {
+  "a": "LfojR9uIz1k",
+  "b": "Us0Itrv9SUs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Dino Car shorts, different scenes and vehicles"
+ },
+ {
+  "a": "8EyqfJ7AZGU",
+  "b": "xbQjRygOsgE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same characters, shots song vs alien song, different animation"
+ },
+ {
+  "a": "7SzniCdmI2c",
+  "b": "8AAlBPwmbqk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Ultimate dinosaurs song; split-screen shot shared, other frames differ"
+ },
+ {
+  "a": "z3LqZXwuPJU",
+  "b": "_-DsNWJ-Dug",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "T-rex shorts, different backgrounds and shots"
+ },
+ {
+  "a": "fCmPJudJnw4",
+  "b": "k1J7FjP_F84",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dino Car shorts, different scenes"
+ },
+ {
+  "a": "UGAJazdY6XY",
+  "b": "T9qPZ4ytJMQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Good habits series, grow tall vs eat everything"
+ },
+ {
+  "a": "LfojR9uIz1k",
+  "b": "HJS_kEM1cOY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Vehicle shorts, dino car vs fire truck, different animation"
+ }
+]

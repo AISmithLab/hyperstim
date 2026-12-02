@@ -1,0 +1,58 @@
+[
+ {
+  "a": "GbRc2dxiTew",
+  "b": "eVFZ3uc7NEs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at all positions"
+ },
+ {
+  "a": "ACW-R4LqOMg",
+  "b": "XO8sMWAtdaU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout and pose at 1/2, lollipop green in A vs blue in B; title card only in B"
+ },
+ {
+  "a": "EVoDAKnLtOc",
+  "b": "XO8sMWAtdaU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 shows a different shot"
+ },
+ {
+  "a": "ChuOpt7tRCk",
+  "b": "CceHkhv9fRs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 shows a different shot"
+ },
+ {
+  "a": "guEzVTBrhwU",
+  "b": "eyD83S8zKX4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at all positions"
+ },
+ {
+  "a": "9ScGyA-GF90",
+  "b": "mcKNrHxu5Lc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same character shots, 1/4 and 3/4 differ in shot or background"
+ },
+ {
+  "a": "8KC7l9XApr8",
+  "b": "3aWSuMqGZqQ",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames at all positions; title Papa vs Mama, maybe audio only"
+ },
+ {
+  "a": "CceHkhv9fRs",
+  "b": "YDqVdV4ehCk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at all positions"
+ }
+]

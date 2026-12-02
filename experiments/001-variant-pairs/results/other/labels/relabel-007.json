@@ -1,0 +1,12 @@
+[
+{"a":"Cw1-19kt4wg","b":"zU-oxiXjZeQ","label":"re-skin","confidence":0.55,"note":"Old MacDonald part identical; continents shots redrawn, flat 2D map vs 3D globe scenes"},
+{"a":"Cw1-19kt4wg","b":"WlAoVu4MfrI","label":"re-skin","confidence":0.55,"note":"Old MacDonald part identical; continents shots redrawn, flat 2D map vs 3D globe scenes"},
+{"a":"wlWaqWhOxvY","b":"3uznSMBbGuw","label":"re-edit","confidence":0.5,"note":"same look and same bus shot at 1/2; other shots differ (queen vs kids with cat); same length"},
+{"a":"ngvQ41KdhgY","b":"4uEcD5kFeD0","label":"same-song","confidence":0.5,"note":"same chorus shot of characters; verses show different foods and trays"},
+{"a":"ngvQ41KdhgY","b":"_xjUR-yfN60","label":"same-song","confidence":0.5,"note":"same chorus shot of characters; verses show different foods (tacos vs toast, burritos)"},
+{"a":"ngvQ41KdhgY","b":"cBbSKwzKDig","label":"same-song","confidence":0.5,"note":"same chorus shot of characters; verses show different foods (tacos vs toast, burritos)"},
+{"a":"ngvQ41KdhgY","b":"jrXkEwUfgN8","label":"same-song","confidence":0.5,"note":"same chorus shot of characters; verses show different foods (tacos vs toast, burritos)"},
+{"a":"ilAVK4L6EqQ","b":"YFB9jjQIe10","label":"re-edit","confidence":0.6,"note":"same look; 1/4 and 3/4 identical, 1/2 dino vs helicopter shot"},
+{"a":"ilAVK4L6EqQ","b":"d04ziGXX2sI","label":"re-edit","confidence":0.6,"note":"same look; 1/4 and 3/4 identical, 1/2 dino vs helicopter shot"},
+{"a":"E9wbTpCtlYA","b":"jrXkEwUfgN8","label":"re-edit","confidence":0.55,"note":"same look; toast and chorus shots match, 3/4 sandwich vs burrito verse"}
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "a": "8WrkiaGtWpQ",
+  "b": "v80f8CHSQQk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same baby character, different scenes (chocolate vs porridge)"
+ },
+ {
+  "a": "u84Aj7xn3YQ",
+  "b": "o7ImgPMxyvg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same cat-song characters, different scenes (cat food vs litter)"
+ },
+ {
+  "a": "u84Aj7xn3YQ",
+  "b": "5qUnL8oEvXw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same cat-song characters, different scenes"
+ },
+ {
+  "a": "u84Aj7xn3YQ",
+  "b": "hTS6Mcu3c8Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same series, different scenes (car, pet carrier vs cat food)"
+ },
+ {
+  "a": "j7FeIZU1_6M",
+  "b": "nRZ-IJ98w88",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Hacky Smacky song; monster shot shared with recolored clouds, other shots differ"
+ },
+ {
+  "a": "FPub8mf4dyQ",
+  "b": "u84Aj7xn3YQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same cat-song series, different scenes (pet store vs cat food)"
+ },
+ {
+  "a": "u84Aj7xn3YQ",
+  "b": "T8THAryspuw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same cat-song series, different scenes (litter, spaceship)"
+ },
+ {
+  "a": "u84Aj7xn3YQ",
+  "b": "btHi4fNyu9w",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same series, different scenes (baby, litter, tiger)"
+ },
+ {
+  "a": "kt_fYLN0vj4",
+  "b": "GDqxs0L_zts",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Summer mouse series, different scenes (beach vs car trip)"
+ }
+]

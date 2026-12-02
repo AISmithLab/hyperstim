@@ -1,0 +1,72 @@
+[
+ {
+  "a": "m0vEnYfuaxc",
+  "b": "IgQH6EQtAFQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters, different play content"
+ },
+ {
+  "a": "itZ8JgBeQhs",
+  "b": "f6IKcrdy1FM",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same thumbnail and opening, later episodes differ"
+ },
+ {
+  "a": "cSg7JN3Pp7g",
+  "b": "oOV0WrMo4Wo",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters, different toy content"
+ },
+ {
+  "a": "WoRquUIdn3w",
+  "b": "QljpnETX1VI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters, different toy content"
+ },
+ {
+  "a": "WoRquUIdn3w",
+  "b": "9q0j7jAYBko",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters, different toy content"
+ },
+ {
+  "a": "cYyGFM-TaN8",
+  "b": "5qwE6QwQf8I",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters, different stroller content"
+ },
+ {
+  "a": "yxVOG6Kfpto",
+  "b": "04oT3PnGPds",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters, different toy content"
+ },
+ {
+  "a": "3HQBV_8iHac",
+  "b": "-WzuTTMBLdQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters, different content"
+ },
+ {
+  "a": "nD-Bz9YRlkM",
+  "b": "gxQrysmaeLE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters, different toy content"
+ },
+ {
+  "a": "7w1c7FLL87g",
+  "b": "wwA0g26-B-Q",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "compilations sharing some shots, different lengths"
+ }
+]

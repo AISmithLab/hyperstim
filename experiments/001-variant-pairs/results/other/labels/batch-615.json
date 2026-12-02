@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aaXpASnolWQ",
+  "b": "BjzovSPxUW4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same intro and swing scene; 3/4 shows parents vs mouse, new thumbnail"
+ },
+ {
+  "a": "D_ITpuWD-ig",
+  "b": "VNAB0MZI1iI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "go8x0fvPfWU",
+  "b": "JjunVo2VwVg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dog songs with JJ and puppy"
+ },
+ {
+  "a": "QC3HQEsUiUw",
+  "b": "JjunVo2VwVg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dog songs with JJ and puppy"
+ },
+ {
+  "a": "2AeCBQwn4uo",
+  "b": "cxvORHCTGQU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "bKSd-YSvwV8",
+  "b": "U6-POYeiKAE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "pP_R56ioHFI",
+  "b": "wnef9ukYoAw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same ant scenes, but logo bumper at 1/4 in A only; shots shifted"
+ },
+ {
+  "a": "YanYDTGkLH8",
+  "b": "Fr0fPkP6om8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same farmer scene; B has logo bumper at 1/4, other JJ shot at 1/2"
+ },
+ {
+  "a": "ojcoR1Z-DOg",
+  "b": "RuKam-3RyuU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "ojcoR1Z-DOg",
+  "b": "uA8fkHNo3HU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ }
+]

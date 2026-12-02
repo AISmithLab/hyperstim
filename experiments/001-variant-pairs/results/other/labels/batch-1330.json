@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NR4Dks-K9Gg",
+  "b": "cL5SuFLlirY",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 12-min playlist; red bus 'Here to help' shot from A appears in B"
+ },
+ {
+  "a": "JM_r1OO_Rlo",
+  "b": "q8XDchOuORQ",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is a 17-min compilation opening with A's excavator song (same shots)"
+ },
+ {
+  "a": "OTa7UyINtuM",
+  "b": "NR4Dks-K9Gg",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "color-the-vehicle songs: compilation A vs bus lost color song; no shared frames seen"
+ },
+ {
+  "a": "0iDoEkHQvhs",
+  "b": "mi8K_h2BCZ4",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a 14-min compilation titled as A; red toy car shot similar, rest differs"
+ },
+ {
+  "a": "YPg7A9OhExM",
+  "b": "gKW41O7Wy2E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "bus lost wheel compilation vs bus lost teeth song; same characters, different content"
+ },
+ {
+  "a": "_ijCLYcj1BA",
+  "b": "8wBBcU7zLfc",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a 22-min compilation titled as A's baby sibling song"
+ },
+ {
+  "a": "jjrHeooCOGM",
+  "b": "ZpxJGwu9EXQ",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is an 11-min compilation led by A's slime song; similar slime scenes"
+ },
+ {
+  "a": "9IRsHBR8VO8",
+  "b": "-Y0gCZDXInA",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a 22-min compilation titled as A's lost wheel song"
+ },
+ {
+  "a": "VANgmBerT20",
+  "b": "WFZG1mXQjzs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "ambulance lost wheel song vs Halloween bus compilation; same series, no shared frames seen"
+ },
+ {
+  "a": "vkuicM9uHG8",
+  "b": "9HNll8QCusc",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is A's police car lost wheel song plus more songs (9 min)"
+ }
+]

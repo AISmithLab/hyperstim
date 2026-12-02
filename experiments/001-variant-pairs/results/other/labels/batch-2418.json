@@ -1,0 +1,72 @@
+[
+ {
+  "a": "m3oLvb5BEpM",
+  "b": "wmlyiE98gQg",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same call-and-response layout, minion swapped for autumn squirrel, new colors"
+ },
+ {
+  "a": "WJskfI8rezw",
+  "b": "_cUIiiS0kJ4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different content"
+ },
+ {
+  "a": "FnrGrJQ363w",
+  "b": "BuKIhKIB4uo",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different characters, same series style"
+ },
+ {
+  "a": "Bn3uYCc_l3s",
+  "b": "yeUlF_FMUV4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series"
+ },
+ {
+  "a": "PY5TENLkhag",
+  "b": "yeUlF_FMUV4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series"
+ },
+ {
+  "a": "CMUy1qZ5GOs",
+  "b": "BuKIhKIB4uo",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout and poses, different child and pink vs autumn look"
+ },
+ {
+  "a": "Sp4XnuJSVxc",
+  "b": "amuvkLztxAg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series"
+ },
+ {
+  "a": "zReGVTT2LYk",
+  "b": "2ukeoZYqhzA",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "different seasonal rhythm videos"
+ },
+ {
+  "a": "FnrGrJQ363w",
+  "b": "XnFn79EUsmI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different themes"
+ },
+ {
+  "a": "TJ5ZQR4qmmM",
+  "b": "xGIc6anYDuk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series"
+ }
+]

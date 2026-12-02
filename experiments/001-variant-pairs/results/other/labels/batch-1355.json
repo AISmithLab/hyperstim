@@ -1,0 +1,65 @@
+[
+ {
+  "a": "3Iv80xA_rmY",
+  "b": "iZjgflDdQfQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Stories of Saints series, different episodes"
+ },
+ {
+  "a": "3MXa37TvX98",
+  "b": "Uf9PhhSxqyE",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "Same Abraham short; B adds on-screen captions, same face and tower shots"
+ },
+ {
+  "a": "-aTIo7Fc-Gw",
+  "b": "rqNZ60cwdkM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Parables series, same kid characters, different parables"
+ },
+ {
+  "a": "xLqlaO0_ocE",
+  "b": "lLmBXO_Mnm4",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Same Esther shots (girl face, stage); B is a shorter cut with different captions"
+ },
+ {
+  "a": "gfg14zyCN7c",
+  "b": "a-miwkOy4X4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Creation short; B shorter with captions, frames show different moments, unclear overlap"
+ },
+ {
+  "a": "JFqy_X52B5Y",
+  "b": "JMDQFcdo-Eo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Bible shorts series, different stories"
+ },
+ {
+  "a": "vuj1gdogB4k",
+  "b": "aUPLgfX86Cg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Bible shorts series, different stories"
+ },
+ {
+  "a": "roPrPPXJJ7k",
+  "b": "6cnBGeE2OSQ",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Noah short republished with captions; one similar Noah face shot, other frames differ"
+ },
+ {
+  "a": "6puj-JEfDbk",
+  "b": "BMTyOOdI88s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Bible shorts series, different stories"
+ }
+]

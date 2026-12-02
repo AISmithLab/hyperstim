@@ -1,0 +1,12 @@
+[
+{"a": "0bEE_0IcaAE", "b": "ZSwiDgE-3KU", "label": "re-edit", "confidence": 0.6, "note": "Live-action short, same footage at 1/4 and 1/2; 3/4 shows a different shot (girl in bed with lamp vs bunny close-up)"},
+{"a": "sUJ0dEotyUo", "b": "qtpXxEDzu1c", "label": "re-upload", "confidence": 0.8, "note": "Same thumbnail and identical frames at all positions; only the title differs"},
+{"a": "k6X6SwG4JHc", "b": "GY6Vk4_GJ8c", "label": "re-edit", "confidence": 0.65, "note": "Same footage at 1/2 and 3/4; 1/4 swaps the balloon glasses shot for a bubbles glasses shot"},
+{"a": "V96mMhpBZNc", "b": "nE8Op24Uq4s", "label": "re-edit", "confidence": 0.55, "note": "Same footage at 1/4 and 3/4; 1/2 shows a slightly different moment (slime hands), maybe a cut or timing shift"},
+{"a": "rv7wbm1hRMw", "b": "Z1_W-N83apc", "label": "re-edit", "confidence": 0.6, "note": "Same footage at 1/2 and 3/4; 1/4 shows a different shot (girl standing vs doll close-up)"},
+{"a": "od76jq0BkJE", "b": "4IHY19BfRUM", "label": "re-edit", "confidence": 0.55, "note": "Same thumbnail and 1/2 frame; 1/4 and 3/4 show different shots of the same bear box game shoot"},
+{"a": "Yr1k46oLZuI", "b": "TlyWyC3c_Rw", "label": "re-edit", "confidence": 0.55, "note": "Same 3/4 frame and set; 1/4 and 1/2 show different moments of the same shoot, likely recut"},
+{"a": "_ejh_EaxE6w", "b": "F_CueM3j5NM", "label": "same-template", "confidence": 0.55, "note": "Same presenter and set for face parts; A uses drawn eyes and makeup lips, B cardboard face parts; no shared frames seen"},
+{"a": "SISpMtX22i0", "b": "MTq4BDnatX8", "label": "re-edit", "confidence": 0.6, "note": "Same footage at 1/4 and 1/2; 3/4 shows a different shot of the girl at the desk"},
+{"a": "SISpMtX22i0", "b": "B7m9iMx5k9k", "label": "re-edit", "confidence": 0.6, "note": "New thumbnail; same footage at 1/4 and 1/2; 3/4 shows a different shot of the girl at the desk"}
+]

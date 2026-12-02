@@ -1,0 +1,16 @@
+[
+ {
+  "a": "xSAjBhgemKQ",
+  "b": "c0Sp3LTEM2w",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same ant song; A ants at socket and jam toast, B car/bowl/hair dryer shots"
+ },
+ {
+  "a": "clCc4_2DKsU",
+  "b": "Nd5Hdu91A3M",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same baboon, crocodile, giraffe shots at different positions; possibly reordered or different intro"
+ }
+]

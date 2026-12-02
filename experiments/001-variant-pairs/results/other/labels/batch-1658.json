@@ -1,0 +1,16 @@
+[
+ {
+  "a": "5rxxOs1_TkY",
+  "b": "zAzvVXNBgVM",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different dinosaur shorts, no shared shots"
+ },
+ {
+  "a": "BD0BRT0zndg",
+  "b": "5rxxOs1_TkY",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Police car short vs dinosaur rescue short, nothing shared"
+ }
+]

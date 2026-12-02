@@ -1,0 +1,72 @@
+[
+ {
+  "a": "h6FFJ-Nm7TU",
+  "b": "0D_LdwAOoRA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same bath song shorts; the frames show different shots (dad with cup vs hand on head), no clear shared footage"
+ },
+ {
+  "a": "bTVWWP6IiVU",
+  "b": "67EH3wKQucQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same spy song shorts; A shows kids in sunglasses, B parents reading a note; no clear shared shots"
+ },
+ {
+  "a": "BmTud7-ALD8",
+  "b": "01wlDVW5BX8",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Real toy bus play vs animated Halloween bus ride with costumed kids"
+ },
+ {
+  "a": "x9rQ5YuwqVA",
+  "b": "L0k5lzsXB6Y",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Pirate ship episode vs sick-day doctor episode; different content"
+ },
+ {
+  "a": "gFLEyaUxlFE",
+  "b": "6LCHchXmFbc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same Apples and Bananas song; A on a boat with monkey, B on a beach with cat; different shots"
+ },
+ {
+  "a": "L0k5lzsXB6Y",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Sick-day animation vs popsicle live-action hand footage"
+ },
+ {
+  "a": "5gyuB62a1vk",
+  "b": "K3X0LfQm12s",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "CoComelon dad ice cream song vs Oddbods ice cream clip; different shows"
+ },
+ {
+  "a": "1c4uTlJnnjw",
+  "b": "4hSM5vOOAO0",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus: Blippi/Meekah live action vs CoComelon animated compilation"
+ },
+ {
+  "a": "JpGanORY2jA",
+  "b": "e1aleUYN4UY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two Little Angel episodes, same baby characters, different songs"
+ },
+ {
+  "a": "JpGanORY2jA",
+  "b": "5petctOwk1Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two Little Angel episodes, same baby characters, different songs (yellow bowl vs bubbles)"
+ }
+]

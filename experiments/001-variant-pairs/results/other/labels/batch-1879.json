@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Kq2TCDfb8fk",
+  "b": "fy2BK6k5rnE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode clip; first half identical, 3/4 frame shows a different scene, maybe cut differently"
+ },
+ {
+  "a": "IxR0SXDLERM",
+  "b": "OwUkHDnToXk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "HL1VQf6aekM",
+  "b": "wTaQKzQorws",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode clip, same pillarboxed frames; 1/2 frame likely a timing offset; new thumbnail"
+ },
+ {
+  "a": "AigFZNkHqdU",
+  "b": "Kfg2VKST87Y",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same Moon Adventure clip, same shots; small timing offsets; new thumbnail"
+ },
+ {
+  "a": "72DZtah0vRw",
+  "b": "rioMWp1CAwo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "rlsX9S4WZes",
+  "b": "IxR0SXDLERM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "IxR0SXDLERM",
+  "b": "2drKqJWWTMk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "2drKqJWWTMk",
+  "b": "u98LhTvh37A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "rioMWp1CAwo",
+  "b": "2EW5paR5-lk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes on the same series template"
+ },
+ {
+  "a": "u98LhTvh37A",
+  "b": "wKPk9hl2ND4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, 1/4 identical but 1/2 and 3/4 show different scenes; maybe a different cut of the episode"
+ }
+]

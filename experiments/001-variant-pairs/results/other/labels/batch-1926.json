@@ -1,0 +1,12 @@
+[
+{"a":"fJmOwBeDRy4","b":"NgbSdflmTWw","label":"re-upload","confidence":0.85,"note":"identical frames; only title changed (Om Nom Stories)"},
+{"a":"NgbSdflmTWw","b":"Vn5ffkt-n4s","label":"re-upload","confidence":0.85,"note":"identical frames and length"},
+{"a":"Om48cIfYEnE","b":"WqdAyEwJKOk","label":"re-edit","confidence":0.55,"note":"same episode; at 3/4 a cereal-bowl shot replaced by a spaghetti-nest shot, rest identical"},
+{"a":"Om48cIfYEnE","b":"Tn7EwE580SI","label":"re-upload","confidence":0.85,"note":"identical frames; only title changed"},
+{"a":"Tn7EwE580SI","b":"WqdAyEwJKOk","label":"re-edit","confidence":0.55,"note":"same episode; at 3/4 a cereal-bowl shot replaced by a spaghetti-nest shot, rest identical"},
+{"a":"fJmOwBeDRy4","b":"Vn5ffkt-n4s","label":"re-upload","confidence":0.85,"note":"identical frames; only title changed"},
+{"a":"vga26JOE7uc","b":"aG1nz2bHoyk","label":"re-upload","confidence":0.85,"note":"identical frames; only title changed"},
+{"a":"tX5P-hZKulk","b":"sUBcvLsNobg","label":"re-upload","confidence":0.85,"note":"identical frames; only title changed"},
+{"a":"jzWOh_SweHI","b":"P3lWu4HLqvA","label":"re-upload","confidence":0.8,"note":"identical frames and length; new title"},
+{"a":"tX5P-hZKulk","b":"CSBB9RLP9qU","label":"re-upload","confidence":0.85,"note":"identical frames; only title changed"}
+]

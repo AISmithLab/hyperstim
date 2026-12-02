@@ -1,0 +1,72 @@
+[
+ {
+  "a": "g3Jg-k6MYOA",
+  "b": "LIlkngIR-uY",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Same drawing footage; vertical short drops the title text and adds letterbox bars"
+ },
+ {
+  "a": "L8grqCs-nlE",
+  "b": "7RABy7NJv7w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Matisse drawing footage but frames show different moments; title text removed in short"
+ },
+ {
+  "a": "951Fu5h5zHw",
+  "b": "x4R9Kw98yd8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same op art cube drawing footage, reframed with bars"
+ },
+ {
+  "a": "D9ON9XtuVOc",
+  "b": "NtakbsakCR0",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Same menorah drawing footage; short lacks the title text"
+ },
+ {
+  "a": "hRC0QYEMQVE",
+  "b": "9vTepQxpqSE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same Elphaba drawing footage in all frames"
+ },
+ {
+  "a": "IOlfEpGEpDE",
+  "b": "rF4LD8hIGHU",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "Same self-portrait footage; A has a title text overlay throughout, B does not"
+ },
+ {
+  "a": "3fsSQheh_tg",
+  "b": "gpLlJf_GSw0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same igloo drawing footage and title"
+ },
+ {
+  "a": "AOqS15oKVH4",
+  "b": "EVG5_-Kc6is",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same snowman drawing footage; 3/4 frame differs (colored vs sketch), maybe cut differently"
+ },
+ {
+  "a": "ra4RNE01tTQ",
+  "b": "6QULfuML_Fo",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "Same Harriet Tubman drawing footage; A adds title text overlay"
+ },
+ {
+  "a": "-6UgUhdSOmE",
+  "b": "FoLiXZViR-Y",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same snowy city painting footage, reframed; title text dropped"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a":"qx-FhyQjnpE","b":"AzHtjRMHb4Q","label":"same-template","confidence":0.8,"note":"Pocoyo counting songs, birds in nest vs aliens on bed; different animation"},
+{"a":"qx-FhyQjnpE","b":"DD9IQUMop2c","label":"same-template","confidence":0.8,"note":"birds song vs monkeys on bed; different animation"},
+{"a":"DD9IQUMop2c","b":"AzHtjRMHb4Q","label":"same-song","confidence":0.55,"note":"both jumping-on-bed counting songs; monkeys vs aliens, visible shots differ (doctor phone shots only in aliens)"},
+{"a":"b4_-hXluqJU","b":"QrsKBrWjtEQ","label":"same-template","confidence":0.8,"note":"aliens on bed vs ducks song; different animation"},
+{"a":"RkLxGluoQ50","b":"b4_-hXluqJU","label":"same-template","confidence":0.8,"note":"ducks song vs aliens song; different animation"},
+{"a":"gQpAwxBt5eY","b":"qx-FhyQjnpE","label":"same-template","confidence":0.8,"note":"aliens song vs birds song; different animation"},
+{"a":"QrsKBrWjtEQ","b":"AzHtjRMHb4Q","label":"same-template","confidence":0.8,"note":"ducks song vs aliens song; different animation"},
+{"a":"R3SnsHR9RZ8","b":"7GHPVaS_PRc","label":"same-template","confidence":0.7,"note":"Ten in the Bed shorts, different number segments"},
+{"a":"qx-FhyQjnpE","b":"QrsKBrWjtEQ","label":"same-template","confidence":0.8,"note":"birds song vs ducks song; different animation"},
+{"a":"QmMK5S-o_wY","b":"38mn4NDksqM","label":"same-template","confidence":0.75,"note":"Princess Jill episodes, different songs and scenes"}
+]

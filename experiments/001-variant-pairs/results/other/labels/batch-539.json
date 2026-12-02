@@ -1,0 +1,10 @@
+[{"a":"wnmpc2-egeg","b":"mSvX6ypfMbA","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"29dKJx4_enE","b":"mSvX6ypfMbA","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"YdZGVCNtUhI","b":"Jc0Z0tsAFuY","label":"unrelated","confidence":0.5,"note":"different toys in frames; long compilation could hold some shared clips"},
+{"a":"mSvX6ypfMbA","b":"DigUy6r4JK0","label":"shared-segments","confidence":0.4,"note":"same title, B a long compilation; A's animal letters not seen in B frames"},
+{"a":"Jc0Z0tsAFuY","b":"mSvX6ypfMbA","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"_4r5hEoNRzg","b":"4GAcHdUhK7M","label":"shared-segments","confidence":0.4,"note":"same title, similar shape sorter toys but different clips in frames"},
+{"a":"BihhMsr4CCk","b":"_4r5hEoNRzg","label":"shared-segments","confidence":0.4,"note":"same title, similar shape sorter toys but different clips in frames"},
+{"a":"bH-mLFSMF94","b":"mSvX6ypfMbA","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"Jc0Z0tsAFuY","b":"DigUy6r4JK0","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"VX8h5Uhz5pQ","b":"mSvX6ypfMbA","label":"unrelated","confidence":0.6,"note":"different toys in all frames"}]

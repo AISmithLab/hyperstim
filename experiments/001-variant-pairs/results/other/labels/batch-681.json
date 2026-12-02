@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-ykHEQcd2Hg",
+  "b": "w8YzrAQA_y4",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "sick song with different characters and shots"
+ },
+ {
+  "a": "uiUuaAtKcy4",
+  "b": "N2UkGUXaKZQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "duck series on shared set, different shots"
+ },
+ {
+  "a": "xIdcLOD5J2Y",
+  "b": "8MiqzrwwKZA",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "share mom-with-baby and lying-baby shots, B has other shots like toy car"
+ },
+ {
+  "a": "dlBgKOFk57A",
+  "b": "7H6B-5QE7kk",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "compilation vs wheels on the bus with animals; may contain it"
+ },
+ {
+  "a": "yaeeade3Fk4",
+  "b": "PB3coMIYd2M",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family compilation vs a different finger family animation"
+ },
+ {
+  "a": "wRTZruVcqpo",
+  "b": "yaeeade3Fk4",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "finger family single vs compilation; frames differ, compilation may include it"
+ },
+ {
+  "a": "4mCvJRZmz_I",
+  "b": "Wvw49cMVkOM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "duck series on shared set and character, different content"
+ },
+ {
+  "a": "yBeL5n31Nac",
+  "b": "Di6cg7z73jk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "bus song shorts with different animation"
+ },
+ {
+  "a": "q9bxLVmOqp0",
+  "b": "Vr4ZYq13R1I",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "frogs single vs frogs compilation; frames differ"
+ },
+ {
+  "a": "jGsRpyxDk6Q",
+  "b": "-ykHEQcd2Hg",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "sick-themed shorts on shared characters, different content"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Awx9av7kXxU",
+  "b": "QYvctao5s_c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different backdrop and footage"
+ },
+ {
+  "a": "JnwXRz9OvyQ",
+  "b": "10WAzT7LBaI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different eggs unboxed, different footage"
+ },
+ {
+  "a": "CKM9cRx-mo4",
+  "b": "9aP_E6XEkLg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same clay sand scene and shots, frames in different order; may be re-upload with reordered parts"
+ },
+ {
+  "a": "sbjLal12sCY",
+  "b": "DMRV6n90HMw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different backdrop"
+ },
+ {
+  "a": "sbjLal12sCY",
+  "b": "3IRmgGOM-g0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different backdrop"
+ },
+ {
+  "a": "DMRV6n90HMw",
+  "b": "3IRmgGOM-g0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same backdrop but different eggs and figures unboxed"
+ },
+ {
+  "a": "FhG1Y8Kh32U",
+  "b": "cZp3eHvdBRE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different backdrop"
+ },
+ {
+  "a": "DhD6QLG9WUY",
+  "b": "Yzfv6c563LA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same clay scene frames at each position, only title changed"
+ },
+ {
+  "a": "2gLY8ksg8gk",
+  "b": "w5csVPXVS2c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different backdrop"
+ },
+ {
+  "a": "kHY8t0mdqyo",
+  "b": "r-A4ZGBD5Z8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different egg unboxing, different setting"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "INEv8XMaay0",
+  "b": "MwhBq-xR6Gk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "NZ8lCErGJ7I",
+  "b": "4xjiiQAfvCE",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "extended version of the same song, much longer"
+ },
+ {
+  "a": "EVDX3TV9FMg",
+  "b": "tbnIwzUxOIA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different biographies, same template"
+ },
+ {
+  "a": "U36T4F35B44",
+  "b": "AmJ0rijwdPo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "timers, same template"
+ },
+ {
+  "a": "EVDX3TV9FMg",
+  "b": "i9XyhcjjkyI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different biographies"
+ },
+ {
+  "a": "hQnTjWo21Ak",
+  "b": "3gEmSa0esDs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different states"
+ },
+ {
+  "a": "EvmAIpWTNMc",
+  "b": "8_aCOnRF6RU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different math lessons"
+ },
+ {
+  "a": "menrlElqF_o",
+  "b": "CY7kcL1l1T8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "ABC song, shared bike shot, different length and character"
+ },
+ {
+  "a": "IpJAX3wMB1U",
+  "b": "2UZu5mlfyNU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different regions"
+ },
+ {
+  "a": "t7etNRVGXag",
+  "b": "OZHen61iV_c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different states"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-iWss0DEikg",
+  "b": "JvqNnJ6NPF0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical thumbnail and frames, same length; retitled re-post"
+ },
+ {
+  "a": "1Iu7hyLbz8c",
+  "b": "uW8_lGFHEIw",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same thumbnail and length; 1/4 and 3/4 frames differ, likely sampling of fast cuts"
+ },
+ {
+  "a": "bw_vITLZOxI",
+  "b": "8_aGwwVwLsY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same thumbnail, same frames except 3/4, same length; retitled re-post"
+ },
+ {
+  "a": "ulCw6XVMBSs",
+  "b": "AHHf67rfsig",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same thumbnail and length; some frames differ, likely sampling of fast cuts"
+ },
+ {
+  "a": "a-GSV_o0U_o",
+  "b": "a4dFBhR4qHo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same thumbnail, 1/4, 1/2 match, 3/4 differs; same length"
+ },
+ {
+  "a": "NErzLaft1v0",
+  "b": "aBqVocF8ClM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; retitled re-post"
+ },
+ {
+  "a": "DidgT-8Wrlo",
+  "b": "xPVe2SkQoY8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy character intros, Timmy vs Apricot, different content"
+ },
+ {
+  "a": "YJqBVqB0aj4",
+  "b": "6FzCQFXbftw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; retitled re-post"
+ },
+ {
+  "a": "CHLrH2WiuX8",
+  "b": "6FWEPL2kXK4",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames and length; retitled re-post"
+ },
+ {
+  "a": "aBKsSKvI-MU",
+  "b": "BAPPLUfd5XQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail, 1/4 and 3/4 frames show different shots, length 59 vs 60 s; may be recut"
+ }
+]

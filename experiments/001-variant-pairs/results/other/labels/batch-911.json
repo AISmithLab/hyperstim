@@ -1,0 +1,23 @@
+[
+ {
+  "a": "EA2Q4CyQti8",
+  "b": "CwIiW6W-o6M",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same shot layout and timing, lollipop recolored (purple daddy vs teal brother) and background; maybe just next verse of series"
+ },
+ {
+  "a": "CqUao0TFaUw",
+  "b": "Ov647IOeAUg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same lollipop finger family template, different featured finger/character and length (baby 17s vs daddy 27s)"
+ },
+ {
+  "a": "EA2Q4CyQti8",
+  "b": "HynGQgybqHc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same lollipop finger family template, different featured finger/character and length (daddy 27s vs baby 17s)"
+ }
+]

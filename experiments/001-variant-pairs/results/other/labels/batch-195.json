@@ -1,0 +1,177 @@
+[
+ {
+  "a": "ZG63MxMztss",
+  "b": "1D0lU4vuZIg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "U4O2fVtVicQ",
+  "b": "1D0lU4vuZIg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "Qln0G33Lyyo",
+  "b": "1D0lU4vuZIg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "H1ZVy1uW3ZU",
+  "b": "1D0lU4vuZIg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "EHKsN6wa0oE",
+  "b": "1D0lU4vuZIg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "3bXm6VtaPSM",
+  "b": "1D0lU4vuZIg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "w6QRNLFHbOw",
+  "b": "3bXm6VtaPSM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "cocfpalycNQ",
+  "b": "3bXm6VtaPSM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "ZG63MxMztss",
+  "b": "3bXm6VtaPSM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "3bXm6VtaPSM",
+  "b": "U4O2fVtVicQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "Qln0G33Lyyo",
+  "b": "3bXm6VtaPSM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "H1ZVy1uW3ZU",
+  "b": "3bXm6VtaPSM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "EHKsN6wa0oE",
+  "b": "3bXm6VtaPSM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "EHKsN6wa0oE",
+  "b": "w6QRNLFHbOw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "EHKsN6wa0oE",
+  "b": "cocfpalycNQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "EHKsN6wa0oE",
+  "b": "ZG63MxMztss",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "EHKsN6wa0oE",
+  "b": "U4O2fVtVicQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "EHKsN6wa0oE",
+  "b": "Qln0G33Lyyo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "EHKsN6wa0oE",
+  "b": "H1ZVy1uW3ZU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "w6QRNLFHbOw",
+  "b": "H1ZVy1uW3ZU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "H1ZVy1uW3ZU",
+  "b": "cocfpalycNQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "H1ZVy1uW3ZU",
+  "b": "ZG63MxMztss",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "H1ZVy1uW3ZU",
+  "b": "U4O2fVtVicQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "H1ZVy1uW3ZU",
+  "b": "Qln0G33Lyyo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ },
+ {
+  "a": "w6QRNLFHbOw",
+  "b": "Qln0G33Lyyo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC shorts series template: same baby and set, different letter and object"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "3TWUxm3T4ek",
+  "b": "erBRNqw_ld8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and one identical kitchen shot; other frames differ, B 16 s longer; maybe re-cut with added shots"
+ },
+ {
+  "a": "jpWXHFlLS1k",
+  "b": "n6IJP5xKQ3k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and kitchen set; frames show different shots (balloons vs family lines); may be re-cut, needs measuring"
+ },
+ {
+  "a": "sa2aXVYLKog",
+  "b": "OSSufX_iB44",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Bingo song with same characters, but different shots and different lyric captions; looks like a new animation"
+ },
+ {
+  "a": "D1mWnkdgNbg",
+  "b": "wR52ycEuEA8",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "Same thumbnail and set, B 5 s shorter, no lyrics visible in B; frames offset so unclear; needs measuring"
+ },
+ {
+  "a": "MNvzEhdCiAM",
+  "b": "nAAbT1Au1UE",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and set, B 5 s shorter, both captioned; frames show different moments, unclear"
+ },
+ {
+  "a": "bQX9o-Z3GiU",
+  "b": "EkmIZofgGtk",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Itsy Bitsy Spider: A low-poly spider scenes, B Spider-Man costume with girl; different animation"
+ },
+ {
+  "a": "xDn3k-5hWpw",
+  "b": "PdQwMru2FEE",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "Same thumbnail, identical mid frame with same caption, B 5 s shorter; likely intro trimmed"
+ },
+ {
+  "a": "xDn3k-5hWpw",
+  "b": "yPhfWl3AEwI",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "Same thumbnail, identical mid frame with same caption, B 5 s shorter; likely intro trimmed"
+ },
+ {
+  "a": "gBcROSZw1pM",
+  "b": "kD02m3Nah6Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames (hippo, panda, tiger with bears), same length; only thumbnail differs"
+ },
+ {
+  "a": "McxdvsmCssc",
+  "b": "y6bH-m0MOnM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same characters and similar shots (blackboard, boy and girl), board lettering differs, crib shot added; 9 s shorter"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {"a": "LaKzYhQqNNE", "b": "7ULFfW-f7EY", "label": "captions", "confidence": 0.65, "note": "identical frames except A shows a 'Float' text overlay that B lacks"},
+ {"a": "uQElrQlX2gg", "b": "poqYJu2cD7M", "label": "re-upload", "confidence": 0.8, "note": "same length and identical frames; only title differs"},
+ {"a": "P5uBw6tl_eQ", "b": "R9etVry0jRU", "label": "same-template", "confidence": 0.85, "note": "two Orphle episodes sharing the magic transition shot; different stories"},
+ {"a": "C0lb6kuWy-s", "b": "4o2WMTCW8Dk", "label": "same-template", "confidence": 0.6, "note": "same Ring-a-Tangs puppets and Halloween set, different song and different bubble-scene layout"}
+]

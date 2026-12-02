@@ -1,0 +1,51 @@
+[
+ {
+  "a": "9msNoC7mD6k",
+  "b": "-Dvu0YUbYpE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same 'where is' series format, different content"
+ },
+ {
+  "a": "tMQNrrImtsM",
+  "b": "gq-XPlENAwg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "police uniform theme, different animation"
+ },
+ {
+  "a": "JdCjsqqXgMI",
+  "b": "-Dvu0YUbYpE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series characters, different content"
+ },
+ {
+  "a": "FWNU7qA9naw",
+  "b": "JdCjsqqXgMI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series characters, different content"
+ },
+ {
+  "a": "FWNU7qA9naw",
+  "b": "8VkYmZcEGl0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series characters, different content"
+ },
+ {
+  "a": "FWNU7qA9naw",
+  "b": "-Dvu0YUbYpE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series characters, different content"
+ },
+ {
+  "a": "1963RaqNaXg",
+  "b": "-Dvu0YUbYpE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series characters, different content"
+ }
+]

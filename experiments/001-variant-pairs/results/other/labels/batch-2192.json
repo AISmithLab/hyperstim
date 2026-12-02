@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_5aAHGSciW8",
+  "b": "8We1AAHTTe0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same juice-cart footage and look; B is 9s shorter with shots cut/reordered."
+ },
+ {
+  "a": "6nWqfa34YjE",
+  "b": "1DY3grLpO5U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same opening table scene; middle and end shots differ (impact card, strawberry girl vs yo-yo)."
+ },
+ {
+  "a": "Mv1EoIRI52I",
+  "b": "WYUhzTgKCrc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same face-parts song frames throughout; only title changed."
+ },
+ {
+  "a": "N3M8FPMCkCI",
+  "b": "YiYYwIXv9Mg",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same gumball color layout and poses; characters redrawn (boy to dino, girl to purple girl), colors changed."
+ },
+ {
+  "a": "woxSw2S6o9Q",
+  "b": "keiySblD_tA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same hand-washing shots; B swaps in a red-hair girl 'water and dry' shot."
+ },
+ {
+  "a": "AoBzJ8VOnL0",
+  "b": "_Ab98DRjP8o",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same opening and scream shot; later shots differ (score screen, ice cube vs other scenes)."
+ },
+ {
+  "a": "29AXowKJ9t0",
+  "b": "WO3pfwoSrUM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same kindergarten morning shots; end shot differs (classroom vs kitchen table)."
+ },
+ {
+  "a": "AHTPj5YIxOk",
+  "b": "dRumsd-tsBw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same farm stand, face and cat-dino shots; length differs by 1s."
+ },
+ {
+  "a": "Btx5o9d8sAM",
+  "b": "Y02MFNtJqvk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same monkey and mouse shots; B adds a fruit-bowl shot."
+ },
+ {
+  "a": "FvLA9_FfZj0",
+  "b": "xFPEWTmzJn8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same popcorn stand, dog and girl shots in different order."
+ }
+]

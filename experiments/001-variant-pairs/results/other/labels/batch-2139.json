@@ -1,0 +1,72 @@
+[
+ {
+  "a": "87K8G5cUDLM",
+  "b": "WtnWf75cyrc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same 15s short, same thumb and 2 of 3 frames; 1/4 shot differs (boy vs girl with baby)"
+ },
+ {
+  "a": "vQt08ni4Gy4",
+  "b": "WtnWf75cyrc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same 15s short; 1/4 shot differs (boy with glasses vs girl with baby), rest identical"
+ },
+ {
+  "a": "lqDSFgkA6cw",
+  "b": "j6M2dt-HSTQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same 25s duck short; 1/2 same, 1/4 and 3/4 shots differ, thumbnail pose differs"
+ },
+ {
+  "a": "m_zCktaawUY",
+  "b": "3jqC7a7h3Cc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same 26s potty short; thumb, 1/4, 3/4 same; 1/2 shot differs"
+ },
+ {
+  "a": "vQt08ni4Gy4",
+  "b": "87K8G5cUDLM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same title and length"
+ },
+ {
+  "a": "8lNUbGxaJ50",
+  "b": "WvVDEPUxwvo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same title and length"
+ },
+ {
+  "a": "kv5jEXlfWgo",
+  "b": "uU4FEYLytPk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same title and length"
+ },
+ {
+  "a": "vQt08ni4Gy4",
+  "b": "tsQ0jFACW28",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same title and length"
+ },
+ {
+  "a": "sb8ZJYTqzpc",
+  "b": "hK_aJxsxsu8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same 22s short; 1/2 same, 1/4 differs (baby scene vs close-up), 3/4 slightly different moment"
+ },
+ {
+  "a": "awx3EYB-jBI",
+  "b": "K0app4wV_ug",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same title and length"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4V8rXo5dLg8",
+  "b": "RjmifRUxhlk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only title differs"
+ },
+ {
+  "a": "KBRdtYXZmLw",
+  "b": "8hYsVPE5S90",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length; new thumbnail and title"
+ },
+ {
+  "a": "FthyxL_xme0",
+  "b": "8iNSR_6NfwU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "tRmZNmazKtw",
+  "b": "FthyxL_xme0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "MFybpFSBNvA",
+  "b": "yyM1s_lv_uc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length, 1/2 and 3/4 identical, 1/4 shot differs (fries vs apple); possibly reordered shots"
+ },
+ {
+  "a": "xraioCvLf90",
+  "b": "cnCysZHVZhQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, 1/2 identical, 1/4 and 3/4 shots differ; maybe reordered or swapped segments"
+ },
+ {
+  "a": "P-YSAV8IHZo",
+  "b": "SvAA7qXG46E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, duck shot with different text, 1/4 differs (sheep vs binoculars); same end card"
+ },
+ {
+  "a": "rVUue7wa5Uo",
+  "b": "4V8rXo5dLg8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, fish shot same, 1/4 and 3/4 differ (bird, lion vs end card)"
+ },
+ {
+  "a": "a7gZCO2r29k",
+  "b": "IQ3nSGZBjKA",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length; new title"
+ },
+ {
+  "a": "8wA3wSz8pXs",
+  "b": "qH69-_4jkhw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length; new title"
+ }
+]

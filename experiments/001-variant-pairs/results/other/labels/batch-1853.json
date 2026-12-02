@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-BOoEeRXeTY",
+  "b": "P2PX-mv6Uuc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "challenge series episodes, same set and kids, different game"
+ },
+ {
+  "a": "mG3RPRgklFc",
+  "b": "Wn7GZoANr54",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "doll moral story series with same presenter intro, different story"
+ },
+ {
+  "a": "Wn7GZoANr54",
+  "b": "iEeiri-zL5Q",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "doll moral story series with same presenter intro, different story"
+ },
+ {
+  "a": "Wn7GZoANr54",
+  "b": "LsQSi5WkjNQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "doll moral story series with same presenter intro, different story"
+ },
+ {
+  "a": "utEgoHFKjAg",
+  "b": "Wn7GZoANr54",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "doll moral story series with same presenter intro, different story"
+ },
+ {
+  "a": "4AV2OBzgqD0",
+  "b": "Wn7GZoANr54",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "doll moral story series with same presenter intro, different story"
+ },
+ {
+  "a": "94EOwcclSd8",
+  "b": "YquCxZgeWyE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "pretend play series with same kids, different toy set"
+ },
+ {
+  "a": "b0pXXACsl2E",
+  "b": "K_SjQaquEhY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "doll moral story series, different story"
+ },
+ {
+  "a": "0_4AA0aVosM",
+  "b": "-VT41K1UdaQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two ice cream pretend play videos, different footage throughout"
+ },
+ {
+  "a": "K_SjQaquEhY",
+  "b": "Wn7GZoANr54",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "doll moral story series, different story"
+ }
+]

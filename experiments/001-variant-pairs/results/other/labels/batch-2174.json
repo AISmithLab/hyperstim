@@ -1,0 +1,72 @@
+[
+ {
+  "a": "k6Uf-F_tk_A",
+  "b": "YM6i9d1DJHE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series template, different content: phonics practice series, different letter groups and colors"
+ },
+ {
+  "a": "ZUJ7qN8vSkM",
+  "b": "YM6i9d1DJHE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series template, different content: phonics practice series, different letter groups"
+ },
+ {
+  "a": "GtN8163ftaM",
+  "b": "Nb7PsAv7fIg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series template, different content: tutorial series, different letters and outfits"
+ },
+ {
+  "a": "ZUJ7qN8vSkM",
+  "b": "k6Uf-F_tk_A",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series template, different content: phonics practice series, different letter groups"
+ },
+ {
+  "a": "-rHKBLfSnO4",
+  "b": "P4jDB7fiU6Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series template, different content: tutorial series, different letters"
+ },
+ {
+  "a": "Hq4SRaTe61c",
+  "b": "WTPAleUdX8o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series template, different content: tutorial series, different letters"
+ },
+ {
+  "a": "YM6i9d1DJHE",
+  "b": "3kMAq7kcZpg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series template, different content: phonics practice series, different letter groups"
+ },
+ {
+  "a": "dcyq-KZt1UM",
+  "b": "7YlYvXtzDA4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series template, different content: tutorial series, different letters, different recording"
+ },
+ {
+  "a": "2yXQwiC7qnU",
+  "b": "WTPAleUdX8o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series template, different content: tutorial series, different letters"
+ },
+ {
+  "a": "bz4_livwXaY",
+  "b": "WTPAleUdX8o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series template, different content: tutorial series, different letters"
+ }
+]

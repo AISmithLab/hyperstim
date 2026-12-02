@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Mvd6OA36tFA",
+  "b": "dDzLFxEbeI8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail differs"
+ },
+ {
+  "a": "8Km62I3SySA",
+  "b": "VXbwHSBWYTg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 same scene, 1/4 shot differs; possibly recut or offset"
+ },
+ {
+  "a": "3C14rsBjR_Y",
+  "b": "KK86nIWB2iM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 match, 1/4 shows a different beach shot; possibly recut"
+ },
+ {
+  "a": "GYYuut4FRtw",
+  "b": "KK86nIWB2iM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "oS867nQu9Z4",
+  "b": "okXVHShOKFg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same thumbnail and 1/4 shot; 1/2 and 3/4 shots differ; possibly recut"
+ },
+ {
+  "a": "0PJVgEm_hYU",
+  "b": "vwzme39DGa4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "ns5zW6wbhCo",
+  "b": "vwzme39DGa4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "vwzme39DGa4",
+  "b": "Jgg1OwqEGHc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "-PO5i8VduCA",
+  "b": "wKRWBcz_2fg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 shot differs (cow vs worm at castle)"
+ },
+ {
+  "a": "AwEQ3PC-jwI",
+  "b": "dDzLFxEbeI8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames; thumbnail and title slightly differ"
+ }
+]

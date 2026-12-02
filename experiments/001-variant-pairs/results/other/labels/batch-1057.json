@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CFSvlDG4xxg",
+  "b": "yAO7iqoJBdY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "popsicles vs ice cream on black with sun; different shots"
+ },
+ {
+  "a": "puIIfEAqFUk",
+  "b": "ALABBL2tirs",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "vertical short vs landscape version of the same welcome cards (Clap, Welcome); some cards differ"
+ },
+ {
+  "a": "yAO7iqoJBdY",
+  "b": "6ycS6f7jLv8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "ice cream dance template, different shots"
+ },
+ {
+  "a": "yjP7mD_vHnM",
+  "b": "Jh7pLKgQUOw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "fruit family shorts, different fruits and song"
+ },
+ {
+  "a": "CFSvlDG4xxg",
+  "b": "6ycS6f7jLv8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "popsicle vs ice cream dance, different shots"
+ },
+ {
+  "a": "kJMl8MsxM40",
+  "b": "cFXJ2QxZxkI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "count 1-10 short: Halloween objects vs Christmas objects, maybe same layout and timing"
+ },
+ {
+  "a": "zCPLHvtyhEA",
+  "b": "QyqtfbtvSjE",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "avocado dance short redone for Halloween: pirate hat, bats, bones; similar avocado poses"
+ },
+ {
+  "a": "OoyqJN65F1k",
+  "b": "PSCZEp1rjsQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same fruit-character template, different song and shots"
+ },
+ {
+  "a": "vdmib1EJAYU",
+  "b": "WMwdwu2dWE0",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "fruit dance redone with hearts; similar fruits, shots not clearly matching"
+ },
+ {
+  "a": "xXqrhjx8kQ4",
+  "b": "vdmib1EJAYU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same fruit-character template, different song and shots"
+ }
+]

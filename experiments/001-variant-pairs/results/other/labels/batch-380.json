@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QieESKcLqI8",
+  "b": "GFP9fCRYSCo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "UnBungalievable shorts series: shared intro card and end screen, different segments"
+ },
+ {
+  "a": "I7ObjiJrBxE",
+  "b": "GFP9fCRYSCo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "UnBungalievable shorts series: shared intro card and end screen, different segments"
+ },
+ {
+  "a": "I7ObjiJrBxE",
+  "b": "QieESKcLqI8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "UnBungalievable series: shared intro and end screen; different episode titles and middle content"
+ },
+ {
+  "a": "HlI2iqU10lc",
+  "b": "7KBfCeTF15k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Find Tom game, easy vs medium level, different rounds and clips"
+ },
+ {
+  "a": "0X6-no4cwS4",
+  "b": "HgSmmwV20ZA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "UnBungalievable shorts series, different segments"
+ },
+ {
+  "a": "QieESKcLqI8",
+  "b": "b6gJCZkF-uA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "UnBungalievable shorts series, different segments"
+ },
+ {
+  "a": "bs_Pe7j7ZlU",
+  "b": "mWtfQy6OKpw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Spot the difference game, medium vs hard level, different rounds"
+ },
+ {
+  "a": "5GgHg9t13vo",
+  "b": "PugE_5O6Lfw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same live-action ad footage; A is a vertical 9:16 reframe with blurred pillarbox, B widescreen"
+ },
+ {
+  "a": "VoaSsmrM510",
+  "b": "0JskBQFg89w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "PJ Masks 2-minute clips, different episodes"
+ },
+ {
+  "a": "D-_I9xiT064",
+  "b": "sAxx8GH8MOc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Doc McStuffins Pet Rescue shorts, different episodes"
+ }
+]

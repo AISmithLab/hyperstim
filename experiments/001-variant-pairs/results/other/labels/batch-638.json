@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MLnbwfsFZSE",
+  "b": "ZaPHtPUaYVk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage and length, but frames at some positions show different scenes; likely parts reordered"
+ },
+ {
+  "a": "VNAB0MZI1iI",
+  "b": "edN99sLTbHM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "lxOpx0tRS-M",
+  "b": "-uH_54ahc0E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song and footage set, same length, all frames show different moments; parts reordered"
+ },
+ {
+  "a": "H6hC6sU4eoo",
+  "b": "-uH_54ahc0E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage and length, but frames at some positions show different scenes; likely parts reordered"
+ },
+ {
+  "a": "NvcMujXApsw",
+  "b": "pK_VrKAxqps",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage, same length, different scenes at each position; parts reordered"
+ },
+ {
+  "a": "lxOpx0tRS-M",
+  "b": "GyaD7PfgXP0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song footage, same length, different scenes at each position; parts reordered"
+ },
+ {
+  "a": "177RgDA5zM4",
+  "b": "VNfQ_cOAGa4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage and length, but frames at some positions show different scenes; likely parts reordered"
+ },
+ {
+  "a": "aaXpASnolWQ",
+  "b": "Nm6X3rBvXv8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage and length, but frames at some positions show different scenes; likely parts reordered"
+ },
+ {
+  "a": "yUdxpHVPsCU",
+  "b": "wnef9ukYoAw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same ant animation and length; 1/4 frame shows logo intro in A, ant in B; shifted or reordered"
+ },
+ {
+  "a": "0bnozujCm5Y",
+  "b": "O4AV9wHasQc",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames, slight difference at 1/4 only"
+ }
+]

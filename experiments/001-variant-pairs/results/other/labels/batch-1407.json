@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1yl-4IfVapc",
+  "b": "uPJ3OYSwlL8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Coloring shorts series, same template, different character (Johny vs Zigaloo)"
+ },
+ {
+  "a": "-p69wxmmkOg",
+  "b": "eD148l8Clsk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same title and length, all frames identical"
+ },
+ {
+  "a": "6NhJo3asKqg",
+  "b": "S4a-xu06-LY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Daddy Shark shot at 3/4; other frames differ, balloon segments added"
+ },
+ {
+  "a": "B5yehhCgL1I",
+  "b": "DNc5hNXQ8Pg",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Same song, B is a new stage dance animation"
+ },
+ {
+  "a": "Dqg0vFQSaDY",
+  "b": "J1JACpEXtQQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs, same characters and style"
+ },
+ {
+  "a": "a0Yx8Jea9nE",
+  "b": "566IDYcEoSc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Grandpa-at-door shot shared; B adds Five Little Ducks section and captions"
+ },
+ {
+  "a": "8JANkT69mGY",
+  "b": "9vvpX0A0dVQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same crib thumbnail pose, Halloween vs Christmas decor; frames show different moments"
+ },
+ {
+  "a": "m_eHSJgRhrc",
+  "b": "KWW_b41JOxY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same kindergarten scenes and characters; B 4s longer with logo card, frames shifted"
+ },
+ {
+  "a": "Ja4186X5jsQ",
+  "b": "KWW_b41JOxY",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Same song, 2019 outdoor garden animation vs indoor kindergarten animation"
+ },
+ {
+  "a": "8JANkT69mGY",
+  "b": "LIY8eV3Vu9E",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same grandpa-at-door shot, B adds balloons, slime and candy props"
+ }
+]

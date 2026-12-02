@@ -1,0 +1,16 @@
+[
+ {
+  "a": "kQFlyuh8jYE",
+  "b": "KNWu1iVFRSQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical playdoh shape frames; only title differs"
+ },
+ {
+  "a": "JvOe6ADIfgI",
+  "b": "ddUewkSY590",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same popsicle-stick puzzle setup, but a different picture on the puzzle (face vs lollipop)"
+ }
+]

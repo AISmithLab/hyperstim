@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QWsiz__B1aI",
+  "b": "HJNVwggBD6M",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different episodes of one 3D series, same characters and end screen"
+ },
+ {
+  "a": "WKXXoPXQHjk",
+  "b": "mMFBkxWT3SM",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different songs in the same series, shared end screen only"
+ },
+ {
+  "a": "fjdr6ceoIaw",
+  "b": "SPujf6rrSJY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same get-dressed song for snowy vs rainy day; frames show different animation"
+ },
+ {
+  "a": "BcBIFAIwnLk",
+  "b": "P_1OuRZ-wUQ",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same ants song remade; no shared shots in the frames"
+ },
+ {
+  "a": "stpkm0T8uZM",
+  "b": "Fy6rYNmwItc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different episodes, same characters and end screen"
+ },
+ {
+  "a": "BLnxMRR0FDM",
+  "b": "Z15sYGYspmY",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different dino-friend episodes; same characters, different content"
+ },
+ {
+  "a": "WKXXoPXQHjk",
+  "b": "dpzgakw5rYs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "boo-boo song in both; frames show different animation"
+ },
+ {
+  "a": "2IA1WXpFbmI",
+  "b": "JodVG5aXqb8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short and longer birthday short share the opening shot; B is longer with added scenes"
+ },
+ {
+  "a": "1itfhRRlvUY",
+  "b": "WVbowNrXaeA",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different alphabet episodes, same characters and end screen"
+ },
+ {
+  "a": "rSwLBN4E9fg",
+  "b": "WujOHlXL8uQ",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "both episodes contain the same party-table segment; rest differs"
+ }
+]

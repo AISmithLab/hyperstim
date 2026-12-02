@@ -1,0 +1,51 @@
+[
+ {
+  "a": "Tl19TKYez_I",
+  "b": "e7HZbGXe1eU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ },
+ {
+  "a": "e7HZbGXe1eU",
+  "b": "1Gg-y2tqy_s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ },
+ {
+  "a": "Tl19TKYez_I",
+  "b": "1Gg-y2tqy_s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ },
+ {
+  "a": "-19RFYJa4r4",
+  "b": "Tl19TKYez_I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ },
+ {
+  "a": "-19RFYJa4r4",
+  "b": "e7HZbGXe1eU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ },
+ {
+  "a": "okFRiBdbbzM",
+  "b": "Tl19TKYez_I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ },
+ {
+  "a": "okFRiBdbbzM",
+  "b": "e7HZbGXe1eU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ }
+]

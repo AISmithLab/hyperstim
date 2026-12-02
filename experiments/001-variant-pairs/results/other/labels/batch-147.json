@@ -1,0 +1,10 @@
+[
+ {"a": "t2FMNDk0pXM", "b": "47zLTWrbzuk", "label": "same-template", "confidence": 0.85, "note": "same whiteboard ten-frame lesson format, addition vs subtraction problems"},
+ {"a": "o5xqINdzp4Y", "b": "V4SCxQqoFPQ", "label": "same-template", "confidence": 0.75, "note": "same bird subtraction short template, different problem (3-2 vs 5-3) and bird count"},
+ {"a": "wviJBXsoDeI", "b": "08Dr9x5Ba7Y", "label": "same-template", "confidence": 0.8, "note": "same cat-teacher times table short, different table (11 vs 12)"},
+ {"a": "N17BrpKdwqM", "b": "08Dr9x5Ba7Y", "label": "same-template", "confidence": 0.8, "note": "same cat-teacher times table short, different table (9 vs 12)"},
+ {"a": "EVIcs84gZgg", "b": "GDWJf2xY2tE", "label": "same-template", "confidence": 0.8, "note": "same school bus find-the-mistake template, different equations"},
+ {"a": "BsrKpA75Hwc", "b": "N17BrpKdwqM", "label": "same-template", "confidence": 0.8, "note": "same cat-teacher times table short, different table (7 vs 9)"},
+ {"a": "vk2DkmArVAg", "b": "4b_AiLpFncA", "label": "same-template", "confidence": 0.8, "note": "same addition quiz template, different sum (8+6 vs 9+7)"},
+ {"a": "4b_AiLpFncA", "b": "AHmaQlUPJZ8", "label": "same-template", "confidence": 0.8, "note": "same addition quiz template, different sum (9+7 vs 8+8)"}
+]

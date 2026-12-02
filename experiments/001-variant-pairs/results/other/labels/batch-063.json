@@ -1,0 +1,21 @@
+[
+{"a":"cX2Bg7ZVCe4","b":"8c2BeMOdRHw","label":"re-skin","confidence":0.65,"note":"same dispenser, big egg and egg-row shots; daytime farm vs night space background"},
+{"a":"btFWEIJ4G9c","b":"OKraQ5_aOBQ","label":"re-skin","confidence":0.5,"note":"same toothbrush song and length; different bathrooms and mostly different shots; unsure how much is shared"},
+{"a":"8c2BeMOdRHw","b":"SIQUUS3UzdU","label":"re-skin","confidence":0.6,"note":"same dispenser and big egg compositions; night space vs daytime farm background, egg colors shifted"},
+{"a":"mSoosSDVJ7M","b":"palxBWnAaqA","label":"re-skin","confidence":0.6,"note":"same monkeys, ball and hoop-ring shots; new objects (footballs, ring stack), some shots differ"},
+{"a":"8c2BeMOdRHw","b":"zLhZDv4-PP0","label":"re-skin","confidence":0.55,"note":"same dispenser shot and big egg layout; night vs day farm, pastel colors, added color text"},
+{"a":"cA2iyAsm628","b":"x19cbOAxTWI","label":"same-song","confidence":0.55,"note":"same lollipop finger family song, different settings and shots"},
+{"a":"Iqh3NnvyUWY","b":"mh4Fo-sK7Ds","label":"re-skin","confidence":0.55,"note":"same hammer and three-egg shots; background changed (barn, fence), shark shot missing in B"},
+{"a":"8c2BeMOdRHw","b":"LL0c6W9LTOE","label":"re-skin","confidence":0.65,"note":"same dispenser, big yellow egg and barn shots; night space vs daytime farm, added color text"},
+{"a":"ThO5CVdhPPk","b":"OzHqytDIomg","label":"re-skin","confidence":0.55,"note":"same cave set and egg-row shot; B adds duck characters, other shots differ"},
+{"a":"c87tIevv9dE","b":"_euYC2JgO04","label":"re-skin","confidence":0.5,"note":"same girl shot with fairy wings and new background; popsicles vs lollipops; other shots differ"},
+{"a":"8c2BeMOdRHw","b":"Xfnqwyn9IOI","label":"same-song","confidence":0.6,"note":"same colorful eggs song, different farm animation without dispenser shots"},
+{"a":"8c2BeMOdRHw","b":"TfUDgJ87fHI","label":"re-skin","confidence":0.65,"note":"same dispenser, big egg and egg-row shots; night space vs sunny farm background"},
+{"a":"OKraQ5_aOBQ","b":"INycbc5sVV4","label":"re-skin","confidence":0.6,"note":"same finger toothbrush and mouth close-up shots; different kids and bathroom"},
+{"a":"8c2BeMOdRHw","b":"sn9wkBv1pGc","label":"re-skin","confidence":0.6,"note":"same dispenser and big egg layouts; night space vs pastel daytime farm"},
+{"a":"8c2BeMOdRHw","b":"77v8PEOwfhU","label":"re-skin","confidence":0.5,"note":"big egg and barn shots match; B adds treasure chest scene, daytime farm; partly different"},
+{"a":"pdqNH1FIzuo","b":"OzHqytDIomg","label":"re-skin","confidence":0.55,"note":"same hammer, bowl and duck shots; street lamps vs torches, rainbow scene only in A"},
+{"a":"mSoosSDVJ7M","b":"0C0PraSoJIQ","label":"same-song","confidence":0.5,"note":"same color monkeys song; B has eggs with legs and kids, mostly different shots"},
+{"a":"pdqNH1FIzuo","b":"ThO5CVdhPPk","label":"re-skin","confidence":0.55,"note":"same cave egg-row and hammer shots; street lamps vs torches, duck and rainbow added in A"},
+{"a":"ThO5CVdhPPk","b":"jCQk5SgNuqY","label":"re-skin","confidence":0.65,"note":"same numbered eggs and hammer shots in cave; B adds chicks and paint splats"}
+]

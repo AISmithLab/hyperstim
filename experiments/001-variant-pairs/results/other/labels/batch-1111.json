@@ -1,0 +1,65 @@
+[
+ {
+  "a": "jBPKA6gkbgk",
+  "b": "iqc6Xi7cv5M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Learn Animal Sound series, different animals; shared template and characters"
+ },
+ {
+  "a": "T1er_-U6mOI",
+  "b": "gNBNyydOzAA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Tom Sawyer parts 1 and 4; same characters, different scenes"
+ },
+ {
+  "a": "jBPKA6gkbgk",
+  "b": "-C9LJuHFWRc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Animal Sound series, dog/cat/pig vs cat/donkey/cock; shared Animal Land intro and end screen"
+ },
+ {
+  "a": "r2Kp74t-VAU",
+  "b": "iqc6Xi7cv5M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Animal Sound series, different animals and scenes; shared template"
+ },
+ {
+  "a": "9fvGQyUHKis",
+  "b": "iqc6Xi7cv5M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Animal Sound series, horse/duck/cow vs donkey/cat/cock; different scenes"
+ },
+ {
+  "a": "iqc6Xi7cv5M",
+  "b": "T0GmoVARNQg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Animal Sound series, different animals; same characters, different scenes"
+ },
+ {
+  "a": "U26wnYshJ2E",
+  "b": "V9p-NnfkEVI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Riddle of the Mirror parts 1 and 2; same characters, different scenes"
+ },
+ {
+  "a": "WM98jM4u3Cw",
+  "b": "V9p-NnfkEVI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Riddle of the Mirror part 1 vs part 2; same characters, different scenes"
+ },
+ {
+  "a": "f-utsXY3U70",
+  "b": "YI-Bbl1xDLo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Tom Sawyer parts 3 and 6; same aunt character and set, different scenes"
+ }
+]

@@ -1,0 +1,492 @@
+[
+ {
+  "a": "gZoQmEZBs70",
+  "b": "fH3A0Nv5LzA",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same vertical alphabet-grid layout and letter poses, new background and lighting; later shots differ, unclear share"
+ },
+ {
+  "a": "KLwUwYw9V7M",
+  "b": "8oyX4f2Pte8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "ghWgJa57WM4",
+  "b": "pItvtnn0_Us",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "NX7lF6KBNeg",
+  "b": "fH3A0Nv5LzA",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same vertical alphabet-grid layout and letter poses, new background and lighting; later shots differ, unclear share"
+ },
+ {
+  "a": "glR4S6qBNsc",
+  "b": "s9Qg-LvndKA",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "PZqVxcJSWUo",
+  "b": "hQ1LKwPPj4A",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "CsYTwjpGJ7E",
+  "b": "ijOaLyw0Ufw",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "6koIOUiZ-Eg",
+  "b": "EHEQEr6PDZk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "LG0_GjWARgM",
+  "b": "MPGX3PFXpOY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "s9Qg-LvndKA",
+  "b": "EVl3vy64vTY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "BWkZQFy-Cvg",
+  "b": "KUBw_NVY_-Q",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "gZoQmEZBs70",
+  "b": "NX7lF6KBNeg",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same vertical alphabet-grid layout and letter poses, new background and lighting; later shots differ, unclear share"
+ },
+ {
+  "a": "BIJhHm5FaC8",
+  "b": "3mFOuEm7Vqw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames throughout; thumbnail differs slightly"
+ },
+ {
+  "a": "3pUHp9Q1YB8",
+  "b": "TGo_71Y1Mmk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "TGo_71Y1Mmk",
+  "b": "SdL0RLMfkPs",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "JHoGJTL5YKM",
+  "b": "CsYTwjpGJ7E",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "zb0W12oDNEg",
+  "b": "EVl3vy64vTY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "Ooy0j-tnpdE",
+  "b": "JHoGJTL5YKM",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "A2TETN95RWc",
+  "b": "YUUeiDATVWY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "1zpBu_UhbJM",
+  "b": "A2TETN95RWc",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "DxMo4GrlcCE",
+  "b": "EVl3vy64vTY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "YsVqSiqD3E0",
+  "b": "CsYTwjpGJ7E",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "NX7lF6KBNeg",
+  "b": "0Ixsb4yNZBo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "z8HnjULkuuw",
+  "b": "w2Pb6fHhxdE",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "CKX28iIZLiY",
+  "b": "TGo_71Y1Mmk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "0Ixsb4yNZBo",
+  "b": "6koIOUiZ-Eg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "1zpBu_UhbJM",
+  "b": "ijOaLyw0Ufw",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "QFSxpfxY81o",
+  "b": "s9Qg-LvndKA",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "YsVqSiqD3E0",
+  "b": "YUUeiDATVWY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "QHHXoEt1-OI",
+  "b": "th5nB_EJbsU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "o3X0H3wyyuM",
+  "b": "oNBQiU2mdr4",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "-Zxs-DxxKfA",
+  "b": "th5nB_EJbsU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "QFSxpfxY81o",
+  "b": "zb0W12oDNEg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "glR4S6qBNsc",
+  "b": "zb0W12oDNEg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "nBscIhw1FCA",
+  "b": "CsYTwjpGJ7E",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "gZoQmEZBs70",
+  "b": "0Ixsb4yNZBo",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same vertical alphabet-grid layout and letter poses, new background and lighting; later shots differ, unclear share"
+ },
+ {
+  "a": "KUBw_NVY_-Q",
+  "b": "mjsntAlfXNc",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "gVdGKzYvaCY",
+  "b": "8Oq0xcLU8uU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "rHDGtoFk3M8",
+  "b": "KUBw_NVY_-Q",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "uUh6LEuRrdo",
+  "b": "4J0iDkHAKAI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shape-letter shots, B longer with reordered sections"
+ },
+ {
+  "a": "M1bFnr8ewZ0",
+  "b": "gZoQmEZBs70",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same vertical alphabet-grid layout and letter poses, new background and lighting; later shots differ, unclear share"
+ },
+ {
+  "a": "rHDGtoFk3M8",
+  "b": "mjsntAlfXNc",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "ITZpW6u5_-w",
+  "b": "KGpQdMnif0E",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "o3X0H3wyyuM",
+  "b": "KUBw_NVY_-Q",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "F39TooPXiMc",
+  "b": "MpZIQEY_nN0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "8Oq0xcLU8uU",
+  "b": "MpZIQEY_nN0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "sU160q4mpqo",
+  "b": "A2TETN95RWc",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "rHDGtoFk3M8",
+  "b": "NJApL5rZDNk",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "KUBw_NVY_-Q",
+  "b": "86XY3atsNFg",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "LG0_GjWARgM",
+  "b": "UQlnDT3rJ9Y",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "mjsntAlfXNc",
+  "b": "SrH0Pq7wuXU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "mjsntAlfXNc",
+  "b": "86XY3atsNFg",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "6koIOUiZ-Eg",
+  "b": "fH3A0Nv5LzA",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same vertical alphabet-grid layout and letter poses, new background and lighting; later shots differ, unclear share"
+ },
+ {
+  "a": "zSLXK2-KUpc",
+  "b": "th5nB_EJbsU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "7H0x2as2eP0",
+  "b": "Ooy0j-tnpdE",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "vSFmJ2LCEw0",
+  "b": "EHEQEr6PDZk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "o3X0H3wyyuM",
+  "b": "BWkZQFy-Cvg",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "gZoQmEZBs70",
+  "b": "8YhN1Ib8TY8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same vertical alphabet-grid layout and letter poses, new background and lighting; later shots differ, unclear share"
+ },
+ {
+  "a": "M1bFnr8ewZ0",
+  "b": "2SusLNO5xNM",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "NJApL5rZDNk",
+  "b": "86XY3atsNFg",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "oNBQiU2mdr4",
+  "b": "86XY3atsNFg",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "mjsntAlfXNc",
+  "b": "NJApL5rZDNk",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "m_gWtUmn18Y",
+  "b": "sIHF8WfdEBU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "XTkbQiBoebI",
+  "b": "ghWgJa57WM4",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "KUBw_NVY_-Q",
+  "b": "SrH0Pq7wuXU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "6koIOUiZ-Eg",
+  "b": "vSFmJ2LCEw0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "vJP3osQtMXs",
+  "b": "sU160q4mpqo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ },
+ {
+  "a": "8YhN1Ib8TY8",
+  "b": "5uRgNJukYuA",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same vertical alphabet-grid layout and letter poses, new background and lighting; later shots differ, unclear share"
+ },
+ {
+  "a": "o3X0H3wyyuM",
+  "b": "mjsntAlfXNc",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC or ABC-and-numbers song with a different animation"
+ },
+ {
+  "a": "_rKuX7TVEtg",
+  "b": "ghWgJa57WM4",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character series on a shared template (letter grids on black), different letters and shots"
+ }
+]

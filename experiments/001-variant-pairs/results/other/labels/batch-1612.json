@@ -1,0 +1,72 @@
+[
+ {
+  "a": "E707W0Bt4RQ",
+  "b": "WErT9nc2Ces",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same cradle animation and lyrics; small timing offset at 3/4"
+ },
+ {
+  "a": "1SE7sNqFKSU",
+  "b": "WB0r_GcssfE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same duck animation and lyrics at all points; small timing offset"
+ },
+ {
+  "a": "h36tBvzUdoo",
+  "b": "n-F2ythun7g",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "lyrics vs karaoke versions; identical frames, only a karaoke badge on the thumbnail (audio differs)"
+ },
+ {
+  "a": "zLIsInAstH8",
+  "b": "iJzzvWavzvg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage of the song, but frames at 1/4 and 3/4 show different shots; maybe reordered or offset"
+ },
+ {
+  "a": "FJekAciJZHo",
+  "b": "7b11M79iGok",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same pig animation at 1/2 and 3/4; different shot at 1/4 (pig close-up vs pigs in cart)"
+ },
+ {
+  "a": "rt6MQ8D-tKw",
+  "b": "YRzc8iF7vcs",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "karaoke vs lyrics versions; same frames, lyrics shown in both"
+ },
+ {
+  "a": "GxNQ_a6EiKs",
+  "b": "dYchA4KHuRA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same color song; only the shared triangle shot matches, other shots differ"
+ },
+ {
+  "a": "V0MPL01DSQc",
+  "b": "9E_f4_1z4ZE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "lyrics vs karaoke versions; identical frames"
+ },
+ {
+  "a": "gbWWZGTDSCY",
+  "b": "IpmtzrpUBio",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same Yankee Doodle footage; A shows a logo card at 1/4, B teepee shots at 1/4 and 3/4"
+ },
+ {
+  "a": "Xr5wtkxbAcc",
+  "b": "85MeW4k_UIg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "lyrics vs karaoke versions; same scenes, small timing offset"
+ }
+]

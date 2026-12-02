@@ -1,0 +1,170 @@
+[
+ {
+  "a": "yP3oeN-23Sc",
+  "b": "4Olk87Efnjk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "x1mHieLXaHA",
+  "b": "p2Upbxq2h0s",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "9HlF6GDP2_M",
+  "b": "yP3oeN-23Sc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "d-51ohXHyl8",
+  "b": "jMPqVqgM5BM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "zPCe1K4Vl7E",
+  "b": "kn-5Vg1UQwg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "p2Upbxq2h0s",
+  "b": "wZezQASh3to",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "zPCe1K4Vl7E",
+  "b": "wZezQASh3to",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "YVcZewRTluM",
+  "b": "QsCWzH9ch6k",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same uppercase ABC tracing activity, filmed again with different markers and footage"
+ },
+ {
+  "a": "bpuIJ9tq100",
+  "b": "QsCWzH9ch6k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "lowercase vs uppercase alphabet tracing, same format"
+ },
+ {
+  "a": "p2Upbxq2h0s",
+  "b": "iz6ecwmtdNk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "p2Upbxq2h0s",
+  "b": "zPCe1K4Vl7E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "x1mHieLXaHA",
+  "b": "wZezQASh3to",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "S25j_NDYn0o",
+  "b": "iz6ecwmtdNk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "zPCe1K4Vl7E",
+  "b": "QJ0trwNNo6M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "d-51ohXHyl8",
+  "b": "iz6ecwmtdNk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "kn-5Vg1UQwg",
+  "b": "iz6ecwmtdNk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "kn-5Vg1UQwg",
+  "b": "QJ0trwNNo6M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "bpuIJ9tq100",
+  "b": "YVcZewRTluM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "lowercase vs uppercase alphabet tracing, same format"
+ },
+ {
+  "a": "jMPqVqgM5BM",
+  "b": "iz6ecwmtdNk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "9HlF6GDP2_M",
+  "b": "4Olk87Efnjk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "zvoyeOL1uRg",
+  "b": "QsCWzH9ch6k",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same uppercase ABC tracing activity, filmed again with different markers and footage"
+ },
+ {
+  "a": "QJ0trwNNo6M",
+  "b": "d-51ohXHyl8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "x1mHieLXaHA",
+  "b": "d-51ohXHyl8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ },
+ {
+  "a": "QJ0trwNNo6M",
+  "b": "S25j_NDYn0o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live-action coloring video, same format, different set of fruits drawn"
+ }
+]

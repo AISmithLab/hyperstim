@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6s5tVQFGuuk",
+  "b": "dVxW6xi_N_M",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same episode-compilation title and length, but sampled frames all differ; possibly episodes reordered, unclear"
+ },
+ {
+  "a": "6s5tVQFGuuk",
+  "b": "Lw4x8HWmUn0",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same episode-compilation title and length, but sampled frames all differ; possibly episodes reordered, unclear"
+ },
+ {
+  "a": "cq7WZs973GE",
+  "b": "EQgIaG2oFiQ",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "same 'Bath' compilation title, similar length, but no sampled frames match; possibly reordered episodes"
+ },
+ {
+  "a": "aumU6VkPtqo",
+  "b": "TZTIkzAMvnY",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "same 'Bedtime' compilation title, similar thumbnails, but sampled frames differ; possibly reordered episodes"
+ },
+ {
+  "a": "dnCIbDeDTy0",
+  "b": "kSEP9CJTwdM",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "different episode compilations of the same series; may share some episodes"
+ },
+ {
+  "a": "gMwcTAsCi1o",
+  "b": "dqpkROgD-Tg",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "different episode compilations; may share episodes (tractor, slide scenes recur in channel)"
+ },
+ {
+  "a": "iIPMskjhb4U",
+  "b": "-fnfnr6N4fA",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "'Dog' compilation vs 'Bus and Dog'; likely share the Dog episode, rest different"
+ },
+ {
+  "a": "MW-3dQ38Wy0",
+  "b": "0nCO8oyRv0c",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "'Library & Puppets' vs 'Puppets' compilation; likely share the Puppets episode, rest different"
+ },
+ {
+  "a": "REga42ff4tg",
+  "b": "63XIjxeuR5Q",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "'Harvest' vs 'Harvest and Playhouse'; same circus tent shot at 3/4, other frames differ"
+ },
+ {
+  "a": "u1etP-7ebhM",
+  "b": "6gYtbj5Gui8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "two Christmas compilations of episodes; may share some episodes, sampled frames differ"
+ }
+]

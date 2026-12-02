@@ -1,0 +1,44 @@
+[
+ {
+  "a": "BIYNgzljStM",
+  "b": "Rd1C8jnAhzo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "kLF2NNOsVbw",
+  "b": "TV2NdA1SN3E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "TV2NdA1SN3E",
+  "b": "Rd1C8jnAhzo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "yikLaaFUpRI",
+  "b": "kLF2NNOsVbw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "yikLaaFUpRI",
+  "b": "-nwQ3eD6hSQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "iNk_QJbutUg",
+  "b": "l7aIGmtygAM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "two Smurfs' Village game update ads on one template; different scenes (spring blossoms vs winter snow)"
+ }
+]

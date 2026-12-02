@@ -1,0 +1,23 @@
+[
+ {
+  "a": "dEIuRVyId2Y",
+  "b": "d1II2vGBYGY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames at 1/4, 1/2, 3/4 (logo, boy by tree, birds hatching); only title and thumbnail differ"
+ },
+ {
+  "a": "m_Ez_diK1LE",
+  "b": "d1II2vGBYGY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames at all three points; only title and thumbnail differ"
+ },
+ {
+  "a": "7ePyZJIIxis",
+  "b": "d1II2vGBYGY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames at all three points despite Nest vs Newt titles; only title and thumbnail differ"
+ }
+]

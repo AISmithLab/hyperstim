@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HcRcRYOcQ0Q",
+  "b": "BrhuMBzLvkQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "TDxEBt4F3tA",
+  "b": "u8mswfLdDs0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "5vs-QnwNceE",
+  "b": "kJ4oRzmQ_kg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage and length; B adds a corner logo and shows trampoline shots earlier, shots reordered or recut"
+ },
+ {
+  "a": "AfVt57_oNP8",
+  "b": "sQZN-v0O8qc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same slide footage and length; three frames match, midpoint shot differs, maybe recut or shifted"
+ },
+ {
+  "a": "AfVt57_oNP8",
+  "b": "caiSGiFarm8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same slide footage and length; three frames match, midpoint shot differs, maybe recut or shifted"
+ },
+ {
+  "a": "J_P8X_GxSek",
+  "b": "tqoQUyi9LhI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "JsIafOXRyOE",
+  "b": "lJm3Rqv7L_c",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "adJQ5y46EN4",
+  "b": "nWuh_CMpzOI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail redesigned with BOWLING text"
+ },
+ {
+  "a": "QUo3EMif7gI",
+  "b": "8ZmqXpvqclQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "gf9Jyl4KXbA",
+  "b": "KDOqd-Kn0_E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same obstacle course footage and length, but frames show different moments; possibly reordered shots"
+ }
+]

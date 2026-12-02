@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Fa5CGkM63Q8",
+  "b": "wIYJbCkHl3Y",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same title and length; new thumbnail; 1/4 and 3/4 frames identical, 1/2 frame shows a different shot; likely patched/reordered"
+ },
+ {
+  "a": "Oy2InGkOGcM",
+  "b": "ZUjlYwqUajI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Sheriff Labrador shorts; no shared shots"
+ },
+ {
+  "a": "HXQVIyeusL4",
+  "b": "TG4cV1Lfz-A",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Sheriff Labrador shorts (bath vs line up); no shared shots"
+ },
+ {
+  "a": "7lLmpPM0avY",
+  "b": "bcWC350ygbY",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same topic and length; A is 2D, B is 3D render; frames do not clearly match, so measure"
+ },
+ {
+  "a": "ok5rGUdC4Qc",
+  "b": "0IwDRVr-6Nk",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Live-action plush travel short vs animated chase short"
+ },
+ {
+  "a": "FQcfakAw87w",
+  "b": "JcgZ14zrp2Y",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different good-habits shorts; no shared shots"
+ },
+ {
+  "a": "xnK2S-NwOTI",
+  "b": "zLry_LPeCBo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different good-habits shorts; no shared shots"
+ },
+ {
+  "a": "wKZk7LIVztA",
+  "b": "lA6ONFMTdwE",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Both traffic safety with Sheriff Labrador, different animation and length"
+ },
+ {
+  "a": "xnK2S-NwOTI",
+  "b": "VissE4Zm0K8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different good-habits shorts; no shared shots"
+ },
+ {
+  "a": "IN8aCvdjp3I",
+  "b": "JrQxIYvCTLY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Both stranger safety, different animation and characters"
+ }
+]

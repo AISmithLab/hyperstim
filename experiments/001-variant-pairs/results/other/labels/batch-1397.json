@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QyKRK2Fwz5Q",
+  "b": "ay6pD4Vf-fg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; title case only"
+ },
+ {
+  "a": "K2mdjUh2VdI",
+  "b": "sngjWY7WZZ0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "yHlrWreMKKA",
+  "b": "OXZ0cQvOsjQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and length; 3/4 a nearby moment"
+ },
+ {
+  "a": "sLESILdcCb8",
+  "b": "YitoSZe3wDg",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song; A animated plus star costume kid, B live-action kids in desert"
+ },
+ {
+  "a": "zLN1zN41DxM",
+  "b": "uW6vBozSvl8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sago Mini songs, same series"
+ },
+ {
+  "a": "ic4uaRAvj9k",
+  "b": "KFgVYpApUBw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "coKCqPjvvoA",
+  "b": "vdy3b0-9Bgg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mighty Express episodes"
+ },
+ {
+  "a": "KJzWXhi41IU",
+  "b": "2urPAqK9tSU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different character intros of Mermaid High"
+ },
+ {
+  "a": "a19evfc1EQ0",
+  "b": "0aQ0fB1_R-g",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same episode footage, B 10 s shorter; 1/2 and 3/4 frames match, maybe trimmed"
+ },
+ {
+  "a": "jBfJOpI1OBg",
+  "b": "2romcfVVmRI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Mermaid High episodes, no shared frames"
+ }
+]

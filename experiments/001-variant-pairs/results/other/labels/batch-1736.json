@@ -1,0 +1,12 @@
+[
+ {"a": "CHLUMJ1wd04", "b": "b_mrQzGh28s", "label": "re-edit", "confidence": 0.55, "note": "most frames identical; mummy shot differs (mirrored layout, question mark, other pose); thumbnail nearly same"},
+ {"a": "KjT8B3t4oog", "b": "jT3nelnowx0", "label": "same-template", "confidence": 0.6, "note": "body parts game vs elevator safety; same characters and vertical format, different content"},
+ {"a": "dAXV1szgrDg", "b": "uLBMacIWyik", "label": "re-skin", "confidence": 0.55, "note": "same body puzzle game, same length; backgrounds redrawn (green to blue rays, beach to garden); some poses differ"},
+ {"a": "Ufn3SALwBFw", "b": "uLBMacIWyik", "label": "same-template", "confidence": 0.6, "note": "face parts vs body puzzle; same characters and backgrounds, different content and length"},
+ {"a": "jISbZI7VqWQ", "b": "jT3nelnowx0", "label": "same-template", "confidence": 0.6, "note": "different safety rules shorts with same characters; no shared frames"},
+ {"a": "5lfevB0epkg", "b": "jx1SANDWq-k", "label": "same-template", "confidence": 0.6, "note": "both body puzzle games but different layout, character and shots"},
+ {"a": "-2asPS_Cp7E", "b": "vhXaUnGBN40", "label": "same-template", "confidence": 0.55, "note": "body parts game vs prepositions hide and seek; same characters, different content"},
+ {"a": "0yDSglfhp98", "b": "vhXaUnGBN40", "label": "same-template", "confidence": 0.55, "note": "drawing a pig vs prepositions; same characters, different content"},
+ {"a": "QqNDy4EuR7k", "b": "2CHMOsX1WYc", "label": "shared-segments", "confidence": 0.6, "note": "B is a 21-minute compilation likely containing the escalator song; no matching frames seen"},
+ {"a": "fGRvCxVTg0E", "b": "wHqMLzcoc4s", "label": "shared-segments", "confidence": 0.8, "note": "B is a long compilation; B's midpoint frame matches A's stroller shot"}
+]

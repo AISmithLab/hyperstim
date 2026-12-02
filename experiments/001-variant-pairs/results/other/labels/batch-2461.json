@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6r7gUxGnuNc",
+  "b": "IuRLG8uSfsA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same show, different episodes"
+ },
+ {
+  "a": "6_JrlFqKYto",
+  "b": "c1saVWuZRuc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, some shots differ"
+ },
+ {
+  "a": "USwtES6BKOg",
+  "b": "Rnr6B3W2OeQ",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same short"
+ },
+ {
+  "a": "6_JrlFqKYto",
+  "b": "crz-ZKEEsdQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, some shots differ"
+ },
+ {
+  "a": "__2FktxmwPU",
+  "b": "PFr_XTORpBI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, one shot differs"
+ },
+ {
+  "a": "58P6ysAA5wE",
+  "b": "IuRLG8uSfsA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same show, different episodes"
+ },
+ {
+  "a": "c1saVWuZRuc",
+  "b": "crz-ZKEEsdQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "jP9I8isCGeg",
+  "b": "Lbh3eyBKLv8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "some shared shots, others differ"
+ },
+ {
+  "a": "YNvbR-lqEEo",
+  "b": "PRGXLjvrSMg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same show, different content"
+ },
+ {
+  "a": "uLpMj0o9_ms",
+  "b": "yfLcl2_igZU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, one shot differs"
+ }
+]

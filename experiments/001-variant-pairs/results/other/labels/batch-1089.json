@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UT_Qr6SwKmI",
+  "b": "tWd6bsuvFds",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Gup S close-up episodes on one template, different vehicle and footage"
+ },
+ {
+  "a": "tb6TIhHyNGw",
+  "b": "lU6csOkK_M8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Creature Report episodes: shared intro and outro, different creature in the middle"
+ },
+ {
+  "a": "tb6TIhHyNGw",
+  "b": "lX4et_l1j58",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Creature Report episodes: shared intro and outro, different creature in the middle"
+ },
+ {
+  "a": "tb6TIhHyNGw",
+  "b": "qLRkIBWTszc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Creature Report episodes: shared intro and outro, different creature in the middle"
+ },
+ {
+  "a": "cXQV3UoVO1k",
+  "b": "WzH2TxqC-KM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Creature Report episodes: shared intro and outro, different creature in the middle"
+ },
+ {
+  "a": "lX4et_l1j58",
+  "b": "n9bRb2obH-8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Creature Report episodes: shared intro and outro, different creature in the middle"
+ },
+ {
+  "a": "cXQV3UoVO1k",
+  "b": "ZJx7Npmi2n0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Creature Report episodes: shared intro and outro, different creature in the middle"
+ },
+ {
+  "a": "n9bRb2obH-8",
+  "b": "kPNtt_XYgnw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Creature Report episodes: shared intro and outro, different creature in the middle"
+ },
+ {
+  "a": "wWOfY3-Rx4s",
+  "b": "GEUOngsbFp4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Creature Report letter compilations, shared template, different creatures"
+ },
+ {
+  "a": "N9Xj75SXBL4",
+  "b": "CXpd4RZ5XUQ",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same trailer, same frames; only 3/4 frame and end date card differ"
+ }
+]

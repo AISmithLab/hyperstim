@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xZSTL39XmdA",
+  "b": "RLkwEqf_pD0",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "Vertical short cut from the long counting song, same art"
+ },
+ {
+  "a": "rRMKPzuotFs",
+  "b": "povqzkcV5mU",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Different fraction songs and animation, same channel style"
+ },
+ {
+  "a": "qULfup9kBz8",
+  "b": "-Cb1sOqwXfI",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "Vertical short cut from the long months song, same penguin art"
+ },
+ {
+  "a": "UJY1_fzzM6Y",
+  "b": "DjNPLbYednI",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Vertical short cut from the 4 times table rap"
+ },
+ {
+  "a": "Be4j6lJpFTQ",
+  "b": "udfqj6u-Pzg",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "Vertical short cut from the long counting to 20 song"
+ },
+ {
+  "a": "MaVgBjVh4b8",
+  "b": "h6RNkQ7lU8Y",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length, uploaded minutes apart; 1/2 and 3/4 identical, 1/4 shot differs, thumbnail text changed"
+ },
+ {
+  "a": "Pjvd7KziiVo",
+  "b": "cRrbAoZ7Slc",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "Vertical short cut from the long number lines song"
+ },
+ {
+  "a": "PABb8HhmteM",
+  "b": "p9AxbcO4Kp4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different times-table songs with the same live-action rapper format"
+ },
+ {
+  "a": "zlNaIPnOZoY",
+  "b": "DjNPLbYednI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different times-table raps (6 vs 4), similar dance format"
+ },
+ {
+  "a": "UJY1_fzzM6Y",
+  "b": "zlNaIPnOZoY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different times-table raps (4 vs 6), similar dance format"
+ }
+]

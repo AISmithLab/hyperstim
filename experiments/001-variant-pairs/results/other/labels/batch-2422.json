@@ -1,0 +1,65 @@
+[
+ {
+  "a": "VOs3EYcu3NE",
+  "b": "xBViZSrdNJo",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same counting log scene, redrawn frogs and surroundings"
+ },
+ {
+  "a": "aUrBjBs9TDE",
+  "b": "ETjp6VS2kRk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, mouse vs bird"
+ },
+ {
+  "a": "0dhBHyO9WZ8",
+  "b": "63EaVNaCusw",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different animation styles"
+ },
+ {
+  "a": "i3AVZg3t5BA",
+  "b": "7mR6zTyIrMc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series"
+ },
+ {
+  "a": "Kd3tg2ycsec",
+  "b": "7xF720tuLHw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series"
+ },
+ {
+  "a": "WjwDmQpJ0nQ",
+  "b": "Ij3ddqy5I1Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series"
+ },
+ {
+  "a": "wKdTC7pfbQw",
+  "b": "S8jL1Bwn9TI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series"
+ },
+ {
+  "a": "rivJSMWu8tg",
+  "b": "atF6jf7nL8M",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series"
+ },
+ {
+  "a": "qPvzl5c7sEQ",
+  "b": "g1z1paCzBs8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series"
+ }
+]

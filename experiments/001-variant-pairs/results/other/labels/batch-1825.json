@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TXfuI8kR9aM",
+  "b": "KzAaxx2L4B0",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same classroom ABC template; B much shorter, different letters at sampled frames, maybe a cut"
+ },
+ {
+  "a": "aOo0O5pEkp8",
+  "b": "jA_9sB-1bkc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Johny Johny shots and door scenes; slightly different length and on-screen words, maybe recut"
+ },
+ {
+  "a": "xrQ5PzjfkQo",
+  "b": "sq63NlERy0I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "farm phonics series, different letter ranges"
+ },
+ {
+  "a": "nvbIN3i8jeQ",
+  "b": "49kBSBLU-4A",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "winter phonics series, different letter ranges"
+ },
+ {
+  "a": "m9qr2jPuZJA",
+  "b": "BVm3lYguxuo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "music band phonics series, different letter ranges"
+ },
+ {
+  "a": "l4Z5rn3wuSw",
+  "b": "AllDlR5OOIg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "birthday phonics series, different letter ranges"
+ },
+ {
+  "a": "-rovKiN9SbY",
+  "b": "-0qGl8bOcUs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "ocean phonics series, O-Y vs Y-Z plus revision; different letters"
+ },
+ {
+  "a": "sq63NlERy0I",
+  "b": "3gjkFnQtPEc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "farm O-Y vs Y-Z revision; PQRST card shot appears in both, revision may reuse parts"
+ },
+ {
+  "a": "EVGjtnWMlaM",
+  "b": "0yKcPVS1XMg",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "same colored bus animation; B twice as long with more colors"
+ },
+ {
+  "a": "IqixCw-Th0w",
+  "b": "RyGC_PRZzJo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "AI Peppa bedtime stories, different stories and scenes"
+ }
+]

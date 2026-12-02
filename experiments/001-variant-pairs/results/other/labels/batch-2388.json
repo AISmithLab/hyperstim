@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2LNkeVSt6cU",
+  "b": "3NW_YU1vfzo",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, same shots, B 9s longer, title differs"
+ },
+ {
+  "a": "pSK0Wj1Pt9k",
+  "b": "1c9MRtMMzbE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series template, different content"
+ },
+ {
+  "a": "JJSvbJvI5hU",
+  "b": "1c9MRtMMzbE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series template, different content"
+ },
+ {
+  "a": "cCXnf5lnfjU",
+  "b": "rF5UKXNgMeA",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different episodes"
+ },
+ {
+  "a": "JJSvbJvI5hU",
+  "b": "WMf9Cm7kEw4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series template, different content"
+ },
+ {
+  "a": "Qgr2D0C4yv4",
+  "b": "ik3QOUxYmGU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series template, different content"
+ },
+ {
+  "a": "WMf9Cm7kEw4",
+  "b": "d52rCE6smwk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series template, different content"
+ },
+ {
+  "a": "KJMlt3Eo_fk",
+  "b": "Raf_zB7_EhM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "some shared shots (bald man), others differ"
+ },
+ {
+  "a": "rpu7e3UZbNo",
+  "b": "WMf9Cm7kEw4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series template, different content"
+ },
+ {
+  "a": "yXuPT1mxFHk",
+  "b": "BVH_mjtzKLY",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same office footage, some shots swapped"
+ }
+]

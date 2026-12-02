@@ -1,0 +1,72 @@
+[
+ {
+  "a": "B4fkDHXFMVU",
+  "b": "LO8MMFRrklg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lab set, different experiment"
+ },
+ {
+  "a": "iQvHKgQ8NyU",
+  "b": "B4fkDHXFMVU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lab set, different experiment"
+ },
+ {
+  "a": "B4fkDHXFMVU",
+  "b": "DePCa2Kbog4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lab set, different experiment"
+ },
+ {
+  "a": "iQvHKgQ8NyU",
+  "b": "LO8MMFRrklg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lab set, different experiment"
+ },
+ {
+  "a": "iLrXGXXB37s",
+  "b": "B4fkDHXFMVU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lab set, different experiment"
+ },
+ {
+  "a": "yXDMjOuom8c",
+  "b": "B4fkDHXFMVU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lab set, different experiment"
+ },
+ {
+  "a": "iQvHKgQ8NyU",
+  "b": "DePCa2Kbog4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lab set, different experiment"
+ },
+ {
+  "a": "GAoJM8I1if0",
+  "b": "B4fkDHXFMVU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lab set, different experiment"
+ },
+ {
+  "a": "GAoJM8I1if0",
+  "b": "iQvHKgQ8NyU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lab set, different experiment"
+ },
+ {
+  "a": "3rxlQ_LRIzg",
+  "b": "rV6hq4WLy3M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lab set, different experiment"
+ }
+]

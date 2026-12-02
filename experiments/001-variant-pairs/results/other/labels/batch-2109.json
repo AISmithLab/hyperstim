@@ -1,0 +1,72 @@
+[
+ {
+  "a": "tLB-_RyJabY",
+  "b": "PqkaOVuXbJU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same captioned footage in 1/2 and 3/4; 1/4 differs; B 3s shorter"
+ },
+ {
+  "a": "-cXVrXHHQ_A",
+  "b": "uxEf-5dV1aQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; A all-animated, B live kids with robot"
+ },
+ {
+  "a": "Ny7iCsUlwp8",
+  "b": "9AO1D8svh14",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Lingokids songs, same characters"
+ },
+ {
+  "a": "uxEf-5dV1aQ",
+  "b": "xDTUTSRmozc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; A live kids with robot, B all-animated"
+ },
+ {
+  "a": "A8qnfltMSGE",
+  "b": "-cXVrXHHQ_A",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; A live kids with robot, B all-animated"
+ },
+ {
+  "a": "A8qnfltMSGE",
+  "b": "xDTUTSRmozc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; A live kids with robot, B all-animated"
+ },
+ {
+  "a": "52m-NY7bAbo",
+  "b": "3bKVCy01Hhs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Lingokids songs, same characters"
+ },
+ {
+  "a": "maJT0O-si3o",
+  "b": "ueMsUEdDLcI",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song; different animation style and bus"
+ },
+ {
+  "a": "maJT0O-si3o",
+  "b": "pJba_6M3Suc",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song; different animation style and bus"
+ },
+ {
+  "a": "qhSFM_8_7Cc",
+  "b": "pJba_6M3Suc",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song; different animation style and bus"
+ }
+]

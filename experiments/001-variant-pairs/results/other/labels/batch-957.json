@@ -1,0 +1,72 @@
+[
+ {
+  "a": "acql_IYEflo",
+  "b": "kqdK7gIZe18",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "sped-up copy: same jungle and monkey shots, shorter (91 vs 106 s), title says Speeding Up"
+ },
+ {
+  "a": "rLmMowzI6-U",
+  "b": "44mI_5LGVwc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, but B is a freeze-dance version with different set and shots"
+ },
+ {
+  "a": "TrwqhYXEwxA",
+  "b": "uiyCT5sYdKc",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B is a 280 s video containing the T-Rex song shots plus other content"
+ },
+ {
+  "a": "qDyjByXD_yI",
+  "b": "MzQ19DYOP3g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same host and style, different songs (sea vs car)"
+ },
+ {
+  "a": "oazGKeCG30I",
+  "b": "1boB9--55go",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "sped-up shark song shares coral and mirror shots; B adds doctor scenes; measure"
+ },
+ {
+  "a": "C3prEyr_0Hw",
+  "b": "exVnlaazAk4",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "two shark shorts, different footage"
+ },
+ {
+  "a": "dwM5LQveHyU",
+  "b": "MzQ19DYOP3g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same host and style, different songs (buses vs car)"
+ },
+ {
+  "a": "qx8cw0PLDGc",
+  "b": "Wrg6HYGt0MU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "both bee-sting doctor songs, different sets and shots, B twice as long"
+ },
+ {
+  "a": "6J2_Vmr3w5s",
+  "b": "TK-uVnQogiw",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a vertical short cut from the good morning song"
+ },
+ {
+  "a": "3sgWUESB9fg",
+  "b": "axqoyTJBseo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "two head-shoulders shorts with different footage (kitchen vs face close-up)"
+ }
+]

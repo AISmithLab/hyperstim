@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jEck5K_uMT4",
+  "b": "2hNoCE3jjbU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; one middle shot swapped (milk carton)"
+ },
+ {
+  "a": "422eH6XI8CA",
+  "b": "Pe_ru4EXWT4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "Sjr-HUTK7IM",
+  "b": "4AVqiEvcilk",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same animation; top text caption only in A"
+ },
+ {
+  "a": "5MJWhlabCCQ",
+  "b": "_5OYidv_X7g",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; tiny detail differs (cat in corner of one shot)"
+ },
+ {
+  "a": "6besNeyFrXs",
+  "b": "NCfckyi1KG0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; one shot swapped"
+ },
+ {
+  "a": "D8mwoqv7gO0",
+  "b": "H7JFRUjtneA",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "Ko9tZwdSsLQ",
+  "b": "_u0xjqFeWKs",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "PuOoUNpENIo",
+  "b": "tWD83dBDSMM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; one shot swapped (beach girl vs mermaids)"
+ },
+ {
+  "a": "ntKOWU4hRmo",
+  "b": "fy44OZmOfMg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; ending shot differs"
+ },
+ {
+  "a": "5MJWhlabCCQ",
+  "b": "RwjmN863_Mk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; tiny detail differs (cat in corner, expression)"
+ }
+]

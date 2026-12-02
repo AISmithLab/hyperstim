@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_MVD7wodqck",
+  "b": "3m1-PzcTwzY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same stock clips (smile, eat) in a different order; captions differ"
+ },
+ {
+  "a": "G-5HNr_oAy4",
+  "b": "wjLXOwxtdtE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same vegetable photos, reordered, label box restyled white to yellow"
+ },
+ {
+  "a": "-M1a_-GEzts",
+  "b": "Wo-Tg4EInnc",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same tortoise drawing; short vertical cut of the long tutorial"
+ },
+ {
+  "a": "EYGpV8mbbPg",
+  "b": "VZS0bDp8bRU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same rocket drawing; short vertical version vs long tutorial"
+ },
+ {
+  "a": "RFsSOV7kKjY",
+  "b": "FTDg_rD_S7g",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same animal list, some same photos (chimpanzee), reordered with restyled captions"
+ },
+ {
+  "a": "9NcBvZMt88w",
+  "b": "aseJGCTCM1I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawings (slide vs car) on the channel's template"
+ },
+ {
+  "a": "rPkVr8Hirk4",
+  "b": "aseJGCTCM1I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawings (burger vs car) on the channel's template"
+ },
+ {
+  "a": "vjO17BWVeF0",
+  "b": "QtmBW-DNVJE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same juice-cup drawing footage, different pacing or cut"
+ },
+ {
+  "a": "L_AN0eUBQdQ",
+  "b": "-jvVeWixLP4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same fruit photos (baby with banana), reordered, label style changed"
+ },
+ {
+  "a": "0ua54VMNF4I",
+  "b": "y0OqJ3Ggk_c",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same body-parts list, different illustrations and design"
+ }
+]

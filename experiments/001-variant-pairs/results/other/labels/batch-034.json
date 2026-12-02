@@ -1,0 +1,12 @@
+[
+ {"a": "rmeoz5IfpWQ", "b": "HB4t-KME6zM", "label": "re-upload", "confidence": 0.85, "note": "all four frames identical, 168s vs 166s, new title"},
+ {"a": "rNZLWCc_pOk", "b": "kkMgF01OJ1k", "label": "re-upload", "confidence": 0.75, "note": "all four frames identical, 145s vs 143s"},
+ {"a": "rNZLWCc_pOk", "b": "thuNlhTw9Cw", "label": "re-skin", "confidence": 0.65, "note": "thumb, 1/4, 3/4 identical; middle shot same poses but bathroom set and combs instead of bedroom and hats"},
+ {"a": "ME4rZZcEcp0", "b": "CwItxtXD4d8", "label": "re-upload", "confidence": 0.6, "note": "same shots throughout, small pose and bubble differences likely timing; 155s vs 157s"},
+ {"a": "ME4rZZcEcp0", "b": "vuSWIqmcNSg", "label": "re-upload", "confidence": 0.6, "note": "same shots throughout, small pose and splash differences likely timing; 155s vs 153s"},
+ {"a": "2pea6KWuPAE", "b": "NAAq8ji4KKw", "label": "re-skin", "confidence": 0.5, "note": "same thumb and bus shot, but 1/4 and 3/4 differ; dance party version may redraw shots, unclear share"},
+ {"a": "rqOTOKRKVRI", "b": "9fVDN0wRSJk", "label": "re-upload", "confidence": 0.6, "note": "same shots in all frames; middle shot shows slightly different background (tree), maybe timing or small change"},
+ {"a": "v5hfF8MPgSk", "b": "SUBAjKw6dMc", "label": "re-upload", "confidence": 0.6, "note": "thumb, 1/4, 1/2 identical; 3/4 cloud vs cloud and sun, possibly timing offset or changed verse"},
+ {"a": "v5hfF8MPgSk", "b": "r4MNl60nmts", "label": "re-upload", "confidence": 0.55, "note": "same shots; 1/4 frame mid-transition in B, 3/4 cloud vs cloud and sun, likely timing or changed verse"},
+ {"a": "A-BJkBTt6oE", "b": "g8vuRtMQWW8", "label": "re-skin", "confidence": 0.5, "note": "same thumb and 3/4 cake shot; 1/4 and 1/2 differ but same kitchen set; dance version, share unclear"}
+]

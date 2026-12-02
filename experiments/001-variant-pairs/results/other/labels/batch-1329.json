@@ -1,0 +1,16 @@
+[
+ {
+  "a": "EP7bq4bd-Sc",
+  "b": "NXv5qngUEzo",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Kung Fu Panda 4: different scenes of the same film, no shared footage seen"
+ },
+ {
+  "a": "NQ8IcN0Opr4",
+  "b": "Y3VSaurEubg",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Despicable Me 3: American Idol vs jail scene"
+ }
+]

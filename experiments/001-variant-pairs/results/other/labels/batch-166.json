@@ -1,0 +1,93 @@
+[
+ {
+  "a": "cnSuCMqDiDE",
+  "b": "ReWkfroOFfs",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same Where Are You finger song, different animation (family vs buses)"
+ },
+ {
+  "a": "4pL5SbX3JGg",
+  "b": "v1vp9YYujdk",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "haircut song, different animation"
+ },
+ {
+  "a": "4pL5SbX3JGg",
+  "b": "OFPfyJhG5yQ",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "haircut song, different animation"
+ },
+ {
+  "a": "8X2yLH1_erc",
+  "b": "ReWkfroOFfs",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same Where Are You finger song, different animation (beach vs buses)"
+ },
+ {
+  "a": "_PyZaLjAzzA",
+  "b": "uC_P4RkfGgU",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "surprise eggs song, different scenes (forest vs farm)"
+ },
+ {
+  "a": "ACAqAlYDBek",
+  "b": "iKr9MwDJEMA",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Here You Are song, different animation"
+ },
+ {
+  "a": "hZeIE4tf8kk",
+  "b": "iKr9MwDJEMA",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Here You Are song, different animation"
+ },
+ {
+  "a": "_PyZaLjAzzA",
+  "b": "Q7Zms8TOgsU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different surprise eggs songs, shared channel intro"
+ },
+ {
+  "a": "EVp2U8nhM9c",
+  "b": "BYY1aHNJewI",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Ten in the Bed, different animation"
+ },
+ {
+  "a": "4pL5SbX3JGg",
+  "b": "YfvgM4WhCSM",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "haircut song, different animation; B is long compilation-length"
+ },
+ {
+  "a": "YfvgM4WhCSM",
+  "b": "v1vp9YYujdk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "haircut song, different animation"
+ },
+ {
+  "a": "EVp2U8nhM9c",
+  "b": "_PyZaLjAzzA",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "different songs, shared channel intro"
+ },
+ {
+  "a": "YfvgM4WhCSM",
+  "b": "OFPfyJhG5yQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "haircut song, different animation"
+ }
+]

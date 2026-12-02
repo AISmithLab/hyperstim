@@ -1,0 +1,72 @@
+[
+ {
+  "a": "VADKp0cwjfw",
+  "b": "lh1BBkR49iY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same 60 s short, same frames; new title"
+ },
+ {
+  "a": "19s0N_QaXyg",
+  "b": "sJdEwZYH01Q",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same footage and length; renamed from Easter to Rocky the Rabbit"
+ },
+ {
+  "a": "ePHA4M1CnHQ",
+  "b": "sdYIPciB36Q",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same short, identical frames; new title"
+ },
+ {
+  "a": "41vihGiPupM",
+  "b": "Mj7D1qTVj4Q",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same talking footage with different caption style and text; B 26 s longer with app end promo"
+ },
+ {
+  "a": "kuQHDIIsO8U",
+  "b": "y9vNkBBaOvg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe series, different poses and animals"
+ },
+ {
+  "a": "XG_uLsHaaV4",
+  "b": "UgNbF7LehUI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same 50 s footage, identical frames"
+ },
+ {
+  "a": "nWzNSz_CQEo",
+  "b": "BHQM4NI1oY4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage and poses; B 10 s longer, some shots added"
+ },
+ {
+  "a": "RIu6AYPwMe4",
+  "b": "gdmD4xWdP_I",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe series, lizard vs dolphin pose"
+ },
+ {
+  "a": "ufRZ0Y6F2F4",
+  "b": "TIcsa6jjV_Q",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage and length; close-up and pose shots at swapped positions"
+ },
+ {
+  "a": "Kokt44qHf8A",
+  "b": "w7qGshsFgcU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same 59 s footage, identical frames; new title"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wH3aD5erUnM",
+  "b": "g6unCuCQ_TM",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same finger-counting theme, but monkey vs boy and different shots at 1/4 and 3/4"
+ },
+ {
+  "a": "j8jucpiWoM8",
+  "b": "txoXeIByKdo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series template, different fruit-learning content and characters"
+ },
+ {
+  "a": "iagg6FuvxvY",
+  "b": "bZRiamnplg4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "toy house vs toy vehicles, different content"
+ },
+ {
+  "a": "7hNzt-IzKqU",
+  "b": "hli2mZUPY5Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "racing car toy vs other learning activities, different shots"
+ },
+ {
+  "a": "K6FoWDiw1_8",
+  "b": "O6aOTW4UnjY",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same puzzle layout and shots: yellow fish puzzle becomes blue fish, boy on car becomes girl; may be a different model"
+ },
+ {
+  "a": "2NTfccWJoug",
+  "b": "jHyk-tvcZDI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same puzzle-assembly template, frog puzzle vs zebra puzzle, similar poses but different toy"
+ },
+ {
+  "a": "5YxeTrFKSCE",
+  "b": "1YepSL83zrY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "dog toy vs caterpillar toy, different content"
+ },
+ {
+  "a": "Xw47KThr2ZQ",
+  "b": "5_dHUI3YOPo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "street vehicles theme, different toys and shots"
+ },
+ {
+  "a": "5_dHUI3YOPo",
+  "b": "ukGsehpDtDo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "street vehicles theme, different characters and toys"
+ },
+ {
+  "a": "iE6Xqa_-sO8",
+  "b": "jTBg2CYr5Hw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames at 1/4, 1/2, 3/4 (girl, elephant puzzle); only thumbnail differs"
+ }
+]

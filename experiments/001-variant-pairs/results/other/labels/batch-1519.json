@@ -1,0 +1,37 @@
+[
+ {
+  "a": "9QoEHC3uhEY",
+  "b": "8S_M7kP9_X8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody cartoon clips (dog with pump vs shovel treasure)"
+ },
+ {
+  "a": "pekSK6np1ZE",
+  "b": "7Q8aVNnCRUk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody cartoon clips (wedding vs spa/alligator)"
+ },
+ {
+  "a": "OERqIAVEt6U",
+  "b": "8S_M7kP9_X8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody cartoon clips (dog treasure hunt vs shovel treasure)"
+ },
+ {
+  "a": "IKqS4T7N1LE",
+  "b": "8S_M7kP9_X8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody cartoon clips (dog treasure hunt vs shovel treasure)"
+ },
+ {
+  "a": "7Q8aVNnCRUk",
+  "b": "Y6upATa9Pw4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody cartoon clips (spa alligator vs astronaut)"
+ }
+]

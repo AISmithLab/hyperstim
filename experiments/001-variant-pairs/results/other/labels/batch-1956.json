@@ -1,0 +1,44 @@
+[
+ {
+  "a": "2wB4rJ4NdhY",
+  "b": "X15WGId-n-s",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same toy footage (identical midpoint shot), cut differently, B has an animated bumper"
+ },
+ {
+  "a": "Mgtt028vvDk",
+  "b": "iE7cQD24nIw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "marble-maze footage shared, shots reordered and trimmed"
+ },
+ {
+  "a": "d9b_ssqU8Rs",
+  "b": "WbHCSS1maoI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Jello Star Wars footage, same title, slightly different cut and end screen"
+ },
+ {
+  "a": "Fh4bE_ZQTVs",
+  "b": "nbb63qiQsSw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Peppa classroom lessons (counting vs shapes)"
+ },
+ {
+  "a": "KdMI3KUUv74",
+  "b": "zYGohcMu_Zc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Cookie Monster gumball setup and length; frames similar but not identical"
+ },
+ {
+  "a": "y_ai2nxJy1Y",
+  "b": "geLgr32zNnY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Tayo bus footage at start, rest differs; possibly re-cut"
+ }
+]

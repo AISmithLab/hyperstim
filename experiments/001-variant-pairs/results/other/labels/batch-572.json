@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pGrHeddoH3s",
+  "b": "jGUQUPcoq3c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; ballerina vs cowgirl dance, different content"
+ },
+ {
+  "a": "WLKzXjPcbuY",
+  "b": "HtBteHasVAw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Baby John episodes; superhero vs carnival games, different content"
+ },
+ {
+  "a": "1BTMAxMZQ08",
+  "b": "bkmZdbKuMPM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; marching parade vs birthday party, different content"
+ },
+ {
+  "a": "QmMK5S-o_wY",
+  "b": "gyciMIMMWuc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Jill episodes; makeup salon vs spa party, different content"
+ },
+ {
+  "a": "yQnBhEj9w4s",
+  "b": "jGUQUPcoq3c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; ballet vs cowgirl dance, different content"
+ },
+ {
+  "a": "1BTMAxMZQ08",
+  "b": "WEgEO4E7RhM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; parade vs dollhouse with dad, different content"
+ },
+ {
+  "a": "4hiwnrof2wc",
+  "b": "1BTMAxMZQ08",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; princess party vs parade, different content"
+ },
+ {
+  "a": "1BTMAxMZQ08",
+  "b": "fQfNEwG5yw0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; parade vs dress-up, different content"
+ },
+ {
+  "a": "yQnBhEj9w4s",
+  "b": "mh3HzB02aHE",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "shorts series; ballet vs parade, different content"
+ },
+ {
+  "a": "QmMK5S-o_wY",
+  "b": "yhd7fiXebzI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Jill episodes; makeup salon vs Wheels on the Bus party, different content"
+ }
+]

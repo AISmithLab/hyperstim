@@ -1,0 +1,44 @@
+[
+ {
+  "a": "9xtQN6Nu5CY",
+  "b": "giAvK0cEBes",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "circle-time lessons, same host and classroom set; color monsters vs rainbow, different content"
+ },
+ {
+  "a": "ZIHDCLlaEWI",
+  "b": "uWRlluP-WCA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "circle-time lessons on one template; Little Red Hen vs Gingerbread Man, different songs and story"
+ },
+ {
+  "a": "KnUJbwmD4YY",
+  "b": "-8mkGMLjQ4o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same host and set; Three Little Pigs vs Billy Goats Gruff, different story"
+ },
+ {
+  "a": "3lYIyHNL5ps",
+  "b": "-8mkGMLjQ4o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same host and set; Goldilocks vs Billy Goats Gruff, different story"
+ },
+ {
+  "a": "3dJgWyLrGyk",
+  "b": "TRwW2PksFUs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "pumpkin lessons on one template; both include the same guest song clip, otherwise different content"
+ },
+ {
+  "a": "KnUJbwmD4YY",
+  "b": "3lYIyHNL5ps",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same host and set; Three Little Pigs vs Goldilocks, different story"
+ }
+]

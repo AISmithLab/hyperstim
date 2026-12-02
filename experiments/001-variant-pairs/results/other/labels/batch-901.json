@@ -1,0 +1,72 @@
+[
+ {
+  "a": "E6BbohYqjZc",
+  "b": "9ODUw4Y0A5I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "times tables practice series on one template; different multiplication table"
+ },
+ {
+  "a": "Atrwsaho3Ho",
+  "b": "9ODUw4Y0A5I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "times tables practice series on one template; different multiplication table"
+ },
+ {
+  "a": "Atrwsaho3Ho",
+  "b": "E6BbohYqjZc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "times tables practice series on one template; different multiplication table"
+ },
+ {
+  "a": "XUbS7qCJsDk",
+  "b": "EF3OOV3zFSQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "times tables practice series on one template; different multiplication table"
+ },
+ {
+  "a": "XUbS7qCJsDk",
+  "b": "9ODUw4Y0A5I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "times tables practice series on one template; different multiplication table"
+ },
+ {
+  "a": "EF3OOV3zFSQ",
+  "b": "9ODUw4Y0A5I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "times tables practice series on one template; different multiplication table"
+ },
+ {
+  "a": "XUbS7qCJsDk",
+  "b": "Atrwsaho3Ho",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "times tables practice series on one template; different multiplication table"
+ },
+ {
+  "a": "EF3OOV3zFSQ",
+  "b": "Atrwsaho3Ho",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "times tables practice series on one template; different multiplication table"
+ },
+ {
+  "a": "XUbS7qCJsDk",
+  "b": "E6BbohYqjZc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "times tables practice series on one template; different multiplication table"
+ },
+ {
+  "a": "EF3OOV3zFSQ",
+  "b": "E6BbohYqjZc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "times tables practice series on one template; different multiplication table"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {"a": "WT8nnn6xfno", "b": "uqXvCtzfjjw", "label": "re-upload", "confidence": 0.85, "note": "frames at 1/4, 1/2, 3/4 identical; only thumbnail and title changed"},
+ {"a": "FuRIy2iIS5k", "b": "_kMLDchgnE8", "label": "re-skin", "confidence": 0.5, "note": "same short, 1/2 and 3/4 identical; 1/4 shot replaced (sheep vs robot bunny with car)"},
+ {"a": "g8W0HENi968", "b": "F2NNVL7r3Yk", "label": "re-upload", "confidence": 0.85, "note": "same thumbnail and identical frames; only title changed"},
+ {"a": "zagQTBifY5A", "b": "ZYF7iOr7-TI", "label": "re-skin", "confidence": 0.45, "note": "1/2 and 3/4 identical; 1/4 shows a different verse character; new Halloween thumbnail"}
+]

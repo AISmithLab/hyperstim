@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aWPhHguzbRo",
+  "b": "Gq6LxW6_TC0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical live-action frames and length, only the title changed"
+ },
+ {
+  "a": "Aj9jDZYbXHk",
+  "b": "Yx4AkPyK9NM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "CoComelon Animal Time episodes, different stories"
+ },
+ {
+  "a": "Aj9jDZYbXHk",
+  "b": "Ywm84wRigGk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "CoComelon Animal Time episodes, different stories"
+ },
+ {
+  "a": "Ed0ZWJeboms",
+  "b": "hvZfwY22VHE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior original songs, different content"
+ },
+ {
+  "a": "uV2wdd39ZCM",
+  "b": "QNKZOqBzzhE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Lego Duplo episodes, different content"
+ },
+ {
+  "a": "ukohMbBvSxU",
+  "b": "H7SqNudg-Rs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior original songs, different content"
+ },
+ {
+  "a": "KdoIOnzoaCo",
+  "b": "iaphXzgtuxc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior original songs, different content"
+ },
+ {
+  "a": "Aj9jDZYbXHk",
+  "b": "PlhILJqXd7E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "CoComelon Animal Time episodes, different stories"
+ },
+ {
+  "a": "8KyiTsa0G7A",
+  "b": "aRzE8IkPD9U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior original songs, different content"
+ },
+ {
+  "a": "__mLQqz3MoA",
+  "b": "-obT59OGlVA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Emmie's Wonder Wardrobe mermaid episodes, different scenes; shared wardrobe set"
+ }
+]

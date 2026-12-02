@@ -1,0 +1,44 @@
+[
+ {
+  "a": "o_OuzTWUG5s",
+  "b": "_OZjAYLSBFc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length bird slideshow; no shared frame at 1/4-3/4 (eagle/duck/turkey vs peacock/pigeon/canary), likely same clips reordered"
+ },
+ {
+  "a": "nq8iFCSUrMY",
+  "b": "_OZjAYLSBFc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length bird slideshow; no shared frame at 1/4-3/4 (eagle/duck/turkey vs peacock/pigeon/canary), likely same clips reordered"
+ },
+ {
+  "a": "wCgV7hyVtA8",
+  "b": "fxhS87diRXY",
+  "label": "re-edit",
+  "confidence": 0.62,
+  "note": "Same slideshow clips; turtle and orca shots identical, 3/4 shows a different animal, segments reordered"
+ },
+ {
+  "a": "itQxlzkHrcE",
+  "b": "fxhS87diRXY",
+  "label": "re-edit",
+  "confidence": 0.62,
+  "note": "Same slideshow clips; turtle and orca shots identical, 3/4 shows a different animal, segments reordered"
+ },
+ {
+  "a": "0AMPLXt3iU8",
+  "b": "MDO7b4pwT5k",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 frames identical; A's 1/4 frame missing, thumbnail differs"
+ },
+ {
+  "a": "fPQcfLHI7sk",
+  "b": "FzXgd0DfUOw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same-length sea animal slideshow; same turtle shot at 1/4, later frames show different animals, clips likely reordered"
+ }
+]

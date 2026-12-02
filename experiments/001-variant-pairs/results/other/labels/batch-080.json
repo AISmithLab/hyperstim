@@ -1,0 +1,12 @@
+[
+ {"a": "UQlnDT3rJ9Y", "b": "MPGX3PFXpOY", "label": "same-template", "confidence": 0.6, "note": "same alphabet-character sets template; uppercase only vs uppercase and lowercase, different shots in frames"},
+ {"a": "o3X0H3wyyuM", "b": "rHDGtoFk3M8", "label": "re-skin", "confidence": 0.55, "note": "same curtain stage and letter/number layout, plain letters replaced by alphabet characters; frames not aligned, needs measuring"},
+ {"a": "1zpBu_UhbJM", "b": "CsYTwjpGJ7E", "label": "re-skin", "confidence": 0.6, "note": "same letter-grid layout and colors per letter, starry background added, some lowercase swapped for uppercase"},
+ {"a": "3mFOuEm7Vqw", "b": "2aZ5ak0c3xU", "label": "same-song", "confidence": 0.7, "note": "same color song and labels, different stock footage for each color"},
+ {"a": "rCMwFxsRfbA", "b": "KqbOpi_U9NM", "label": "same-song", "confidence": 0.55, "note": "same ABC song on curtain stage, frames show different shots and character scenes"},
+ {"a": "BIJhHm5FaC8", "b": "2aZ5ak0c3xU", "label": "same-song", "confidence": 0.7, "note": "same color song and labels, different stock footage for each color"},
+ {"a": "TxkiA2W5exM", "b": "xxFbGq32kv4", "label": "re-skin", "confidence": 0.55, "note": "same letter-grid layout, plush textured letters and starry background; letter order at frames differs somewhat"},
+ {"a": "gVdGKzYvaCY", "b": "MpZIQEY_nN0", "label": "same-song", "confidence": 0.5, "note": "same alphabet characters and space background, different arrangements in frames"},
+ {"a": "w2Pb6fHhxdE", "b": "zmBtGfryF2M", "label": "same-song", "confidence": 0.65, "note": "same color song, different footage and lengths"},
+ {"a": "m_gWtUmn18Y", "b": "8Oq0xcLU8uU", "label": "same-song", "confidence": 0.5, "note": "same ABC song and opening grid layout, 3D toy letters, but frames show different shots"}
+]

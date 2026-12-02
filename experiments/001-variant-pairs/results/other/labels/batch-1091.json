@@ -1,0 +1,72 @@
+[
+ {
+  "a": "571Mo_12m5U",
+  "b": "s9U_OfwM-JI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Gecko's Garage episodes, shared characters and intro card, different scenes"
+ },
+ {
+  "a": "gnKuzGClOzc",
+  "b": "R_ZhlXC4up8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Gecko's Garage episodes, shared characters and intro card, different scenes"
+ },
+ {
+  "a": "gwG-JKXyuqA",
+  "b": "O9Jsw4QN_bg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Gecko's Garage episodes, shared characters and intro card, different scenes"
+ },
+ {
+  "a": "gwG-JKXyuqA",
+  "b": "oAOHwkzKmsk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Gecko's Garage episodes, shared characters and intro card, different scenes"
+ },
+ {
+  "a": "-DC6K6p0Uss",
+  "b": "7P_yTd3k-cc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Gecko's Garage episodes, shared characters and intro card, different scenes"
+ },
+ {
+  "a": "gwG-JKXyuqA",
+  "b": "fcEOq76JVVo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Gecko's Garage episodes, shared characters and intro card, different scenes"
+ },
+ {
+  "a": "U08-fqYANk4",
+  "b": "MYWYIfrfsAE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Morphle episodes, different stories and scenes"
+ },
+ {
+  "a": "o8lgH-HfUrE",
+  "b": "tAD3izh1XVM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Gecko's Garage episodes, shared characters and intro card, different scenes"
+ },
+ {
+  "a": "RuC5UTHlTPg",
+  "b": "s9U_OfwM-JI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Gecko's Garage episodes, shared characters and intro card, different scenes"
+ },
+ {
+  "a": "JJTOBnK1h7w",
+  "b": "AX2udcF5FmI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Gecko's Garage episodes, shared characters and intro card, different scenes"
+ }
+]

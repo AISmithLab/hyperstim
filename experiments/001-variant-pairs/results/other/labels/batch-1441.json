@@ -1,0 +1,72 @@
+[
+ {
+  "a": "j1BPMkfXdP0",
+  "b": "mlBKuh5FQF8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same length; only title changed"
+ },
+ {
+  "a": "oCbCQBcRou8",
+  "b": "YPU9E08jvj4",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same title and length; visible frames identical"
+ },
+ {
+  "a": "R8xMs-dEU0A",
+  "b": "lxvDOnoYVUE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same title and length; visible frames identical"
+ },
+ {
+  "a": "XpGnPiNXgpA",
+  "b": "uZwqpn-aaQM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Day-in-the-life series, different character and content"
+ },
+ {
+  "a": "R8xMs-dEU0A",
+  "b": "9-SG0pZZz3U",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same title and length; visible frames identical"
+ },
+ {
+  "a": "TdgFL_6Hj-E",
+  "b": "r-kcHIvKUlo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same title and length"
+ },
+ {
+  "a": "jcef15eG6Oo",
+  "b": "mlBKuh5FQF8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same title and length"
+ },
+ {
+  "a": "vT5OXb2uPiY",
+  "b": "3wup-g2-_8Q",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "3wup-g2-_8Q",
+  "b": "TbBqDNsZsng",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same craft footage; 1/4 frame shows a different cutout, rest identical"
+ },
+ {
+  "a": "knN4qJT1xGA",
+  "b": "6J0ssHYg9o8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same opening shots; different ending (no mole), same length"
+ }
+]

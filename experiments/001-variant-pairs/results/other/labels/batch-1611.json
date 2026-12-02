@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_9ZyjGrhW_w",
+  "b": "GfNv4-qDAH8",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same animation and shots; B adds a text banner across the top of every frame"
+ },
+ {
+  "a": "typ_gYIAAgY",
+  "b": "MQzbpl4kVY4",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same scenes and characters, frames land on slightly different moments; no visible change"
+ },
+ {
+  "a": "TXV4jzwcwhQ",
+  "b": "TuhYtwMmR9o",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 identical; at 1/4 A shows the boy close-up, B the popcorn bowl shot; maybe shots reordered"
+ },
+ {
+  "a": "u8G7YD-4at4",
+  "b": "TXV4jzwcwhQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 identical; at 1/4 A shows the popcorn bowl, B the boy close-up; maybe shots reordered"
+ },
+ {
+  "a": "u89sztJDNr8",
+  "b": "_ekuGopqftQ",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots throughout, small timing offset; no visible change"
+ },
+ {
+  "a": "gQc_9AKRgpk",
+  "b": "nkzXqN4MawY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots at 1/2 and 3/4; B adds a top text banner and a different shot at 1/4"
+ },
+ {
+  "a": "WgxHPyXmsC0",
+  "b": "uccwMHfSEsQ",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames at 1/4, 1/2, 3/4; only the thumbnail differs"
+ },
+ {
+  "a": "DIKRqVqb12I",
+  "b": "IGC4YAN7WhA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same lost-tail story and characters, panda costume vs sheep costume; different shots"
+ },
+ {
+  "a": "WRhdeKZPt_4",
+  "b": "bGjcPM9kCns",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Christmas puzzle shots; B has a gift-box shot at 1/4 and a different snow scene at 3/4"
+ },
+ {
+  "a": "BgR2WLaSFeQ",
+  "b": "fjIcRZUExu4",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "shared thumbnail only; A shows a pink pig story, B blue cat characters"
+ }
+]

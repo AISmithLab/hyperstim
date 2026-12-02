@@ -1,0 +1,16 @@
+[
+ {
+  "a": "u8GYZaQRjmE",
+  "b": "d4GjotoG4qs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, only thumbnail changed"
+ },
+ {
+  "a": "EW4m4EASdi8",
+  "b": "jyid5J223Gk",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "A is 12 s cut of the 27 s lollipop finger family"
+ }
+]

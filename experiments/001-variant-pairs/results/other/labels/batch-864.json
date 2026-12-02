@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5SSeT36Ii58",
+  "b": "gRbtP1oqFKU",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Different Little Angel songs: ocean swim vs candy/colors"
+ },
+ {
+  "a": "1c4uTlJnnjw",
+  "b": "0tYsXm5JTmA",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus: Blippi live action vs CoComelon compilation"
+ },
+ {
+  "a": "PQwotnuL1Bo",
+  "b": "QpKhKAtNWKk",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus: Blippi live-action vs presenter with toy bus"
+ },
+ {
+  "a": "lrEcD5DbXNY",
+  "b": "0tYsXm5JTmA",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Bus song vs 13-min Play Version compilation; may include it, frames show other scenes"
+ },
+ {
+  "a": "5SSeT36Ii58",
+  "b": "GqlOcY6rLEw",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Different Little Angel songs: ocean swim vs construction play"
+ },
+ {
+  "a": "EgU5iHmIcC8",
+  "b": "5SSeT36Ii58",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Different swimming shorts: whistle/pool games vs ocean swim lyric card"
+ },
+ {
+  "a": "5XUGyyaF2C4",
+  "b": "BHZp6YdWvWk",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Bath/pool mom and baby vs family baby scene"
+ },
+ {
+  "a": "BHZp6YdWvWk",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Baby family scene vs popsicle hands"
+ },
+ {
+  "a": "Y3PbV6PaTk8",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Old MacDonald farm stage vs Halloween house drawing"
+ },
+ {
+  "a": "QpKhKAtNWKk",
+  "b": "0OHzmHG6DNU",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus: live presenter with toy bus vs animated orange bus"
+ }
+]

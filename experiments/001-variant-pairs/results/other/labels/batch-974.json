@@ -1,0 +1,30 @@
+[
+ {
+  "a": "hFBk3jvUKr0",
+  "b": "5Xtd_mTZ8W8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Phonics song series, different words and animation"
+ },
+ {
+  "a": "BnaF9N_SiMo",
+  "b": "FBf2IbukQhg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same Spongebob phonics template, different words"
+ },
+ {
+  "a": "BnaF9N_SiMo",
+  "b": "3FgeQW1d2DM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same Spongebob phonics template, different words"
+ },
+ {
+  "a": "-H2bckaVdvA",
+  "b": "nSmfWCT311Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Phonics song series, cat vs crab, different animation"
+ }
+]

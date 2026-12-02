@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wY1ouuELcsc",
+  "b": "zUvTK7S0lwQ",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same shapes dance song and end host shot; kids dance footage at 1/4 and 1/2 differs between editions."
+ },
+ {
+  "a": "dcUzIlDhfkE",
+  "b": "6VJYEYFo8mY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same shapes dance song and end host shot; kids dance footage at 1/4 and 1/2 differs between editions."
+ },
+ {
+  "a": "IAefHOu66M0",
+  "b": "Tq_xhS08MiE",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Identical presenter footage at 1/4 and 1/2; only the drawn Mumfie character in the splat painting reveal is swapped."
+ },
+ {
+  "a": "SeDyQimOCEA",
+  "b": "Tq_xhS08MiE",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Identical presenter footage at 1/4 and 1/2; only the drawn Mumfie character in the splat painting reveal is swapped."
+ },
+ {
+  "a": "-Bch9K78yhk",
+  "b": "Tq_xhS08MiE",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Identical presenter footage at 1/4 and 1/2; only the drawn Mumfie character in the splat painting reveal is swapped."
+ },
+ {
+  "a": "-Bch9K78yhk",
+  "b": "MSwaFbJBU3Q",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Identical presenter footage at 1/4 and 1/2; only the drawn Mumfie character in the splat painting reveal is swapped."
+ },
+ {
+  "a": "SeDyQimOCEA",
+  "b": "IAefHOu66M0",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Identical presenter footage at 1/4 and 1/2; only the drawn Mumfie character in the splat painting reveal is swapped."
+ },
+ {
+  "a": "SeDyQimOCEA",
+  "b": "MSwaFbJBU3Q",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Identical presenter footage at 1/4 and 1/2; only the drawn Mumfie character in the splat painting reveal is swapped."
+ },
+ {
+  "a": "SeDyQimOCEA",
+  "b": "-Bch9K78yhk",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Identical presenter footage at 1/4 and 1/2; only the drawn Mumfie character in the splat painting reveal is swapped."
+ },
+ {
+  "a": "-Bch9K78yhk",
+  "b": "IAefHOu66M0",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Identical presenter footage at 1/4 and 1/2; only the drawn Mumfie character in the splat painting reveal is swapped."
+ }
+]

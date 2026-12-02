@@ -1,0 +1,226 @@
+[
+ {
+  "a": "uFixDSESG38",
+  "b": "aUoDhZjHmyc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "s9ahcadguRw",
+  "b": "s68bAmmxJZc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "50 Birds 50 States series, different state and bird rapper"
+ },
+ {
+  "a": "JCHAZF1xusc",
+  "b": "EIzMu8thcKk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "dpyH1DrZEbQ",
+  "b": "u8KatF820kA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "7oJgqOc14Rg",
+  "b": "H6HB0dZydxg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "EIzMu8thcKk",
+  "b": "zQFt35TqlqU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "uPPkie3t-YA",
+  "b": "7I3oh_cgN2Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "ZgZGahSviRE",
+  "b": "aUoDhZjHmyc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "JCHAZF1xusc",
+  "b": "hB6Ey8fL3cM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "IFvInaD41dY",
+  "b": "fZNcmt54Fdk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same title and length; B looks like a vertical reformat with different kids at each position; same lion-reaction footage, possibly recut"
+ },
+ {
+  "a": "ZgZGahSviRE",
+  "b": "dpyH1DrZEbQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "7I3oh_cgN2Q",
+  "b": "u8KatF820kA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "JCHAZF1xusc",
+  "b": "aVie36hVQck",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "dpyH1DrZEbQ",
+  "b": "aUoDhZjHmyc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "aUoDhZjHmyc",
+  "b": "u8KatF820kA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "uFixDSESG38",
+  "b": "u8KatF820kA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "EIzMu8thcKk",
+  "b": "hB6Ey8fL3cM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "uFixDSESG38",
+  "b": "uPPkie3t-YA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "ZgZGahSviRE",
+  "b": "uPPkie3t-YA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "uFixDSESG38",
+  "b": "-SOFavN9xQA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "EIzMu8thcKk",
+  "b": "aVie36hVQck",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "ZgZGahSviRE",
+  "b": "uFixDSESG38",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "uPPkie3t-YA",
+  "b": "aUoDhZjHmyc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "aUoDhZjHmyc",
+  "b": "-SOFavN9xQA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "JCHAZF1xusc",
+  "b": "EqEtriuN-0g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "JCHAZF1xusc",
+  "b": "zQFt35TqlqU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "uFixDSESG38",
+  "b": "dpyH1DrZEbQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "dpyH1DrZEbQ",
+  "b": "7I3oh_cgN2Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "uPPkie3t-YA",
+  "b": "dpyH1DrZEbQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "EqEtriuN-0g",
+  "b": "zQFt35TqlqU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "EIzMu8thcKk",
+  "b": "EqEtriuN-0g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ },
+ {
+  "a": "dpyH1DrZEbQ",
+  "b": "-SOFavN9xQA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Just Joking series episodes: shared intro and card template, different jokes"
+ }
+]

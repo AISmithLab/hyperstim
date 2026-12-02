@@ -1,0 +1,149 @@
+[
+ {
+  "a": "U8uflQQYB08",
+  "b": "uKw91EoFajg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same song title and length, but different scenes and characters in all frames"
+ },
+ {
+  "a": "U8uflQQYB08",
+  "b": "ACAqAlYDBek",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different songs (Are You Sleeping vs Here You Are) on the channel's shared intro"
+ },
+ {
+  "a": "4iycU3dulp4",
+  "b": "_ySQbP4AbPc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Finger family songs, different animation (kitchen vs shark/beach)"
+ },
+ {
+  "a": "9C3OyDVgtpY",
+  "b": "LAyL_HUdP0E",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a long compilation; its 1/4 frame is A's 1/2 shot exactly"
+ },
+ {
+  "a": "U8uflQQYB08",
+  "b": "sdPxwnT3PLs",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B is a 10-minute compilation opening with A's curtain/dad shot"
+ },
+ {
+  "a": "Beg4QSIvUS4",
+  "b": "O55QuX7f2JM",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus, garden version vs animal version; different animation"
+ },
+ {
+  "a": "2A2yaBs2XqA",
+  "b": "NnJKCLhfCZ0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Old MacDonald; B is a long compilation with a different animation of the song"
+ },
+ {
+  "a": "jfnhB8-9O3U",
+  "b": "HY1y8ctoY2s",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Who's at the Door; B is a longer stranger-danger version with different scenes"
+ },
+ {
+  "a": "hZeIE4tf8kk",
+  "b": "U8uflQQYB08",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different songs on the shared intro and characters"
+ },
+ {
+  "a": "8X2yLH1_erc",
+  "b": "AUBR69cBS0U",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Finger family songs; B is a long compilation, different scenes"
+ },
+ {
+  "a": "ThcQ05WmYPk",
+  "b": "4iycU3dulp4",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same color finger-family lyrics, but different scenes and poses"
+ },
+ {
+  "a": "cnSuCMqDiDE",
+  "b": "U8uflQQYB08",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different songs, same characters and intro"
+ },
+ {
+  "a": "cnSuCMqDiDE",
+  "b": "AUBR69cBS0U",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Finger family; B is a compilation with different animation"
+ },
+ {
+  "a": "4iycU3dulp4",
+  "b": "WIrV_5Xqq6M",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same 'It is yellow' lyrics, different animation and settings"
+ },
+ {
+  "a": "ReWkfroOFfs",
+  "b": "AUBR69cBS0U",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Bus color finger song vs finger family compilation; different scenes"
+ },
+ {
+  "a": "hZeIE4tf8kk",
+  "b": "uKw91EoFajg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different songs, same characters and intro"
+ },
+ {
+  "a": "ThcQ05WmYPk",
+  "b": "_ySQbP4AbPc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Finger family vs shark finger family; different animation"
+ },
+ {
+  "a": "oKNvuaVNiFk",
+  "b": "_ySQbP4AbPc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Pool finger family vs shark finger family; different animation"
+ },
+ {
+  "a": "4iycU3dulp4",
+  "b": "oKNvuaVNiFk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Finger family versions, different animation"
+ },
+ {
+  "a": "_ySQbP4AbPc",
+  "b": "WIrV_5Xqq6M",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Shark finger family vs newborn finger family; different animation"
+ },
+ {
+  "a": "uKw91EoFajg",
+  "b": "ACAqAlYDBek",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different songs; shared intro and characters"
+ }
+]

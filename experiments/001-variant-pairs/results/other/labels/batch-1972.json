@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ksvM5TF6yvM",
+  "b": "xpcDcjxqSB4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same wrong-color sea vehicles toy play; B is much longer and seems to include A's palette scenes plus more"
+ },
+ {
+  "a": "PAWySss7PHE",
+  "b": "MH_awljnpus",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same Paw Patrol color-learning series, different toys and scenes (B adds cats)"
+ },
+ {
+  "a": "TjftC41ci58",
+  "b": "I7uZes3zstU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same channel color-learning format, different toys (vehicles vs toy school)"
+ },
+ {
+  "a": "SSc6rEFSs_U",
+  "b": "23WMnC_81_4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same Doc McStuffins blind-bag setup, different figures opened; possibly same session"
+ },
+ {
+  "a": "T264IIVj3aI",
+  "b": "AJQwR0LoAn4",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same counting-cars footage with identical captioned shots; B is much longer with added parts"
+ },
+ {
+  "a": "IbQOCFSBtBg",
+  "b": "OStnhHl7sFc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Care Bears blind bags, different series opened; B adds channel intro"
+ },
+ {
+  "a": "syqRQpyx-Xw",
+  "b": "SNcORuN0D4A",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same Sofia toy setup, one shared shot of the figure set; other frames differ, different lengths"
+ },
+ {
+  "a": "TJ5prLRlaM0",
+  "b": "--ssOzZ3mPQ",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same castle playset scenes in both; B is a shorter cut of the long A"
+ },
+ {
+  "a": "qdmdLH0m1Ts",
+  "b": "940bRb4PMns",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Transforming robot vehicle-name series, different robots shown in each"
+ },
+ {
+  "a": "u-tQsSeydbU",
+  "b": "qdmdLH0m1Ts",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Transforming robot series; A long compilation with different robots than B"
+ }
+]

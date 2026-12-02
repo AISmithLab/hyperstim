@@ -1,0 +1,72 @@
+[
+ {
+  "a": "r2kNBcY1FQ8",
+  "b": "ZiP8It1Sxp4",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same songs; B Halloween costumes and decorations; frames don't match directly"
+ },
+ {
+  "a": "r2kNBcY1FQ8",
+  "b": "sAs1EWt6eLk",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same Wheels on the Bus shot recolored (blue bus vs pink bus); B adds fruits and marble props"
+ },
+ {
+  "a": "nPbzmgPWCsY",
+  "b": "FKhDBzFdPcs",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same 'Open and shut' bus shot, yellow bus recolored blue; different props"
+ },
+ {
+  "a": "vHEmf54bEa4",
+  "b": "LIY8eV3Vu9E",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same Johny Johny papa shots; balloons and balls vs slime and balloons"
+ },
+ {
+  "a": "i2wOxSk413g",
+  "b": "sAs1EWt6eLk",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Johny Johny variants; B adds Wheels on the Bus"
+ },
+ {
+  "a": "vHEmf54bEa4",
+  "b": "9AeV5AytdU0",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B adds A Ram Sam Sam; may share Johny Johny footage"
+ },
+ {
+  "a": "YxuyOB2rOzY",
+  "b": "LIY8eV3Vu9E",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same Johny Johny shots; balloons vs slime and balloons props"
+ },
+ {
+  "a": "a0Yx8Jea9nE",
+  "b": "b90SArFvW-E",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same Johny Johny sing-along shots; B adds Baby Shark dance"
+ },
+ {
+  "a": "2R5sDG10dEg",
+  "b": "LIY8eV3Vu9E",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Johny Johny base; Halloween props vs slime and balloons"
+ },
+ {
+  "a": "aY3WYLvRBFU",
+  "b": "oIzxBo0uaI0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs on the same LooLoo pond set and characters"
+ }
+]

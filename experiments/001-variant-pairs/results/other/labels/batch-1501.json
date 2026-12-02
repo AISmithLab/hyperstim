@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QNrv28IIodw",
+  "b": "fsYWF7tuX3Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different clip compilations of the same series; no shared frames visible"
+ },
+ {
+  "a": "ZJ0PhWs4sY8",
+  "b": "fsYWF7tuX3Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jealousy clips #1 vs #3; different clips, same series template"
+ },
+ {
+  "a": "4EHE48Vpl7o",
+  "b": "DHR_3McI6RI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "100% Zig clips #3 vs #4; different clips, same title-card template"
+ },
+ {
+  "a": "sdzLR_NKqP8",
+  "b": "rsTf9fj-VqM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Short, identical frames at all positions; only title changed"
+ },
+ {
+  "a": "ZJ0PhWs4sY8",
+  "b": "BtWs1cVRDCk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jealousy clips #1 vs #2; different clips, same series template"
+ },
+ {
+  "a": "KwrMQudS1Zg",
+  "b": "fWcN9PiaKOc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different Shorts of the series; Marina appears in both but different shots and scenes"
+ },
+ {
+  "a": "qOsg4XtrkXY",
+  "b": "phEea9bittU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Short, identical frames; title shortened"
+ },
+ {
+  "a": "-QaU9Uhn3rE",
+  "b": "phEea9bittU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same Short, identical frames; 3/4 frame a moment apart, likely timing only"
+ },
+ {
+  "a": "9TiUZMAmOEA",
+  "b": "3-tORsW7AqU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Short, identical frames; new title"
+ },
+ {
+  "a": "gbUHUx_fayU",
+  "b": "gBpKKadTmA0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Short, identical frames; new title"
+ }
+]

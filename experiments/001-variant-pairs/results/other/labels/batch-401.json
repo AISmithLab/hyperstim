@@ -1,0 +1,72 @@
+[
+ {
+  "a": "tosX3yYHTCE",
+  "b": "2AeCBQwn4uo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same frames at all positions; only thumbnail differs"
+ },
+ {
+  "a": "PjdNdX9grjM",
+  "b": "3KG3VuOQvl4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage and length, but different lyric line at 1/4 and 1/2; possibly reordered; measure"
+ },
+ {
+  "a": "Ho3-TSJ8lDk",
+  "b": "3KG3VuOQvl4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only thumbnail differs"
+ },
+ {
+  "a": "J6RvyRukBUk",
+  "b": "Ho3-TSJ8lDk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage and length, different shots at 1/4 and 1/2; possibly reordered; measure"
+ },
+ {
+  "a": "J6RvyRukBUk",
+  "b": "Y7Ai5XRHjkE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same 1/4 frame, different lyric line at 1/2; same length; may be reordered or offset"
+ },
+ {
+  "a": "J6RvyRukBUk",
+  "b": "PjdNdX9grjM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same 1/4 frame, different lyric line at 1/2; same length; may be reordered or offset"
+ },
+ {
+  "a": "Y7Ai5XRHjkE",
+  "b": "3KG3VuOQvl4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage and length, different shots at 1/4 and 1/2; possibly reordered; measure"
+ },
+ {
+  "a": "3KG3VuOQvl4",
+  "b": "CjjXJdNFDG4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage and length, different shots at 1/4 and 1/2; possibly reordered; measure"
+ },
+ {
+  "a": "uTFpypPilKU",
+  "b": "aVjIOW8GyBM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only thumbnail differs"
+ },
+ {
+  "a": "6GW5PSRnOFY",
+  "b": "QGovX2SQ5A0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only thumbnail differs"
+ }
+]

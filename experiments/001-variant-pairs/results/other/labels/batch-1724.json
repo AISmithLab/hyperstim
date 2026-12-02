@@ -1,0 +1,72 @@
+[
+ {
+  "a": "dxKVpfdoHUw",
+  "b": "qPnjaA7GWpY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Word on Beat game, different word sets"
+ },
+ {
+  "a": "qPnjaA7GWpY",
+  "b": "zCK8bPmneSc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Word on Beat game, different word sets"
+ },
+ {
+  "a": "ru6q2mtqN9g",
+  "b": "DuHbiGC7NDs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same presenter footage format, different color and objects to spy"
+ },
+ {
+  "a": "sUtQmrozkGE",
+  "b": "4lZ8R3rc-Cc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "I Spy format, different color; B has other shots"
+ },
+ {
+  "a": "dxKVpfdoHUw",
+  "b": "zCK8bPmneSc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Word on Beat game, different word sets"
+ },
+ {
+  "a": "pCpYz61muzY",
+  "b": "ppQRH9knQ10",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same dinosaur drawing, same frames and length; only title changed"
+ },
+ {
+  "a": "9J2069AtQek",
+  "b": "swzIqKLc1Ec",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Drawing shorts, different subjects"
+ },
+ {
+  "a": "9bXC-NCtr24",
+  "b": "ppQRH9knQ10",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Drawing shorts, different subjects"
+ },
+ {
+  "a": "UC7r8e0myrk",
+  "b": "swzIqKLc1Ec",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Drawing shorts, different subjects"
+ },
+ {
+  "a": "k7nxapSw94Y",
+  "b": "swzIqKLc1Ec",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Drawing shorts, different subjects"
+ }
+]

@@ -1,0 +1,18 @@
+[
+{"a":"4J0iDkHAKAI","b":"CJZce_v0Q8k","label":"re-skin","confidence":0.6,"note":"same shape-built letters and layout, navy background instead of black, lowercase added"},
+{"a":"7H0x2as2eP0","b":"DxMo4GrlcCE","label":"same-template","confidence":0.7,"note":"capital vs lowercase letters on same grid template, different letters"},
+{"a":"M9VVU8a-Cps","b":"dKEI7YvHZjo","label":"re-skin","confidence":0.6,"note":"same shapes ABC short, cream background instead of dark, same length"},
+{"a":"CKX28iIZLiY","b":"HbXLrt0WmcA","label":"re-skin","confidence":0.55,"note":"alphabet characters build letters, superhero costumes in B; frames at different moments"},
+{"a":"MDd1RlT_nkU","b":"5DOuPiHbj3w","label":"same-template","confidence":0.8,"note":"A-L vs M-Z halves of same series, same glowing template"},
+{"a":"CJZce_v0Q8k","b":"xWJiC_gQg_8","label":"re-skin","confidence":0.6,"note":"same shape letters and motion, black background instead of navy"},
+{"a":"d359Ij2BrVU","b":"Aus7p1cGdYE","label":"same-song","confidence":0.5,"note":"same ABC song and intro card, different scenes"},
+{"a":"1zpBu_UhbJM","b":"nBscIhw1FCA","label":"same-template","confidence":0.8,"note":"a-l vs m-z lowercase letters, same grid template"},
+{"a":"mobQnJnHTcc","b":"CuAvIARqJHk","label":"re-skin","confidence":0.55,"note":"same alphabet character grid layout, characters given costumes in B"},
+{"a":"CJbtctl_SF4","b":"dpR0El3pE5g","label":"re-edit","confidence":0.5,"note":"same title and length, similar alphabet grids, frames at different moments"},
+{"a":"Wa68NBtD3JM","b":"HbXLrt0WmcA","label":"re-skin","confidence":0.7,"note":"same shots (A with arrow, ABC song card), letters in superhero costumes, red curtain background"},
+{"a":"glR4S6qBNsc","b":"EVl3vy64vTY","label":"same-song","confidence":0.5,"note":"same alphabet song, mostly different letter designs and layout"},
+{"a":"glR4S6qBNsc","b":"DxMo4GrlcCE","label":"same-song","confidence":0.5,"note":"both lowercase alphabet songs, different letter designs"},
+{"a":"vJP3osQtMXs","b":"7H0x2as2eP0","label":"same-song","confidence":0.5,"note":"both capital letter songs, different letter characters"},
+{"a":"glR4S6qBNsc","b":"QFSxpfxY81o","label":"shared-segments","confidence":0.5,"note":"green j grid looks shared, other frames differ; B adds uppercase"},
+{"a":"vJP3osQtMXs","b":"FHKjr2srKyE","label":"same-song","confidence":0.5,"note":"same alphabet song, different letter animation"}
+]

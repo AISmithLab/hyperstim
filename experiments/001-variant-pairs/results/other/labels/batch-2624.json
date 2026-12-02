@@ -1,0 +1,16 @@
+[
+ {
+  "a": "EVU0ykOp5pI",
+  "b": "H5lB5EXKYiY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same channel craft format, different crafts"
+ },
+ {
+  "a": "T8_83cHOYjI",
+  "b": "OJGs2zUluBQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same channel craft format, different crafts"
+ }
+]

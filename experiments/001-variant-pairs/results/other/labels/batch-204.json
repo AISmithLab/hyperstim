@@ -1,0 +1,86 @@
+[
+ {
+  "a": "0im4JiRafDM",
+  "b": "fEG2Qh8hF5A",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Baby Don't Cry sequel; different performers, sets and shots"
+ },
+ {
+  "a": "qI8P-OypdOk",
+  "b": "An9VnuL2Cug",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same song and set design, different performer (blue vs red wig) and different shots"
+ },
+ {
+  "a": "zSuBFzgD6Yw",
+  "b": "7maJ0bsxNDQ",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B is split-screen mashup; boy's shots from A appear beside other performers"
+ },
+ {
+  "a": "ZuaBmbDcL_E",
+  "b": "waJtcNU5VRw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Funny Face / Draw Me theme; different performers, sets and shots"
+ },
+ {
+  "a": "7maJ0bsxNDQ",
+  "b": "An9VnuL2Cug",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "A is split-screen mashup; red-wig woman's bathroom shots from B appear in A"
+ },
+ {
+  "a": "5HLuOwxUE1g",
+  "b": "nXmL_5ZiPzE",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same song title; different performers and sets (doctor scenes in B)"
+ },
+ {
+  "a": "pDkTqsIZG5c",
+  "b": "KrHk4Ory74I",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same game song; different farm scenes and performers"
+ },
+ {
+  "a": "ZuaBmbDcL_E",
+  "b": "lRFDNKdwL14",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different songs, same channel cast and style"
+ },
+ {
+  "a": "ayaPAuO7xSQ",
+  "b": "JG8OgbMWgbE",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "same compositions (thumbnail, cereal thumbs-up, backpack), realistic girl redone as 3D cartoon"
+ },
+ {
+  "a": "JoHoIRnudVA",
+  "b": "ntw7UnxVBaE",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same song; different performers, sets and shots"
+ },
+ {
+  "a": "VG6g84JIunE",
+  "b": "waJtcNU5VRw",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Draw Me song; different performers and sets"
+ },
+ {
+  "a": "AwsC_NN34pU",
+  "b": "waJtcNU5VRw",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Funny Face / Draw Me song; different footage"
+ }
+]

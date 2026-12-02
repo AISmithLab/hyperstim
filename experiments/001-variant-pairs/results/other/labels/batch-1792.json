@@ -1,0 +1,16 @@
+[
+ {
+  "a": "pcFckBZEjRo",
+  "b": "440oo4zx8-Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Orphle episodes on the shared series template (same characters, room, burst transition)"
+ },
+ {
+  "a": "HxNB64V-okA",
+  "b": "440oo4zx8-Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Orphle episodes on the shared series template (same characters, room, burst transition)"
+ }
+]

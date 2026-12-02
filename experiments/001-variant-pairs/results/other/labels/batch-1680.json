@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pNElQTbLkbI",
+  "b": "-AE5SPxSJHQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; new title and thumbnail only"
+ },
+ {
+  "a": "2tQa3RQHVaQ",
+  "b": "khR_WZHovT4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same 36 s short; one frame matches, other shots differ; maybe recut from same footage"
+ },
+ {
+  "a": "IsN6dxPlnt4",
+  "b": "qzUYdqikaPc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; new thumbnail only"
+ },
+ {
+  "a": "Qk-kssa8v6E",
+  "b": "fer04i203us",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Different songs (dinosaur dance vs baby shark) on shared channel characters"
+ },
+ {
+  "a": "EMpR4bXtEdU",
+  "b": "YQfNAbpi3M0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; same short re-posted"
+ },
+ {
+  "a": "FG0AJQ23YYA",
+  "b": "G0uDB8xKg_0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; new thumbnail and title"
+ },
+ {
+  "a": "h_8liSXmOFU",
+  "b": "QcK56l4Oci8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length; 1/2 and 3/4 frames identical, 1/4 shows a different shot"
+ },
+ {
+  "a": "pqfc6-dPgt8",
+  "b": "IgR4ru68h_c",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 frame identical, 1/4 and 3/4 show other shots of same song; maybe reordered"
+ },
+ {
+  "a": "i1sMpjIw8PI",
+  "b": "KpbkCPqzgFY",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different songs on same character template"
+ },
+ {
+  "a": "s6fsET-gVVw",
+  "b": "dycZEi5o_HI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length and song; 3/4 frame similar, other frames different shots; B adds lyrics"
+ }
+]

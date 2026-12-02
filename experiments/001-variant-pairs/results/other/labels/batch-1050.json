@@ -1,0 +1,30 @@
+[
+ {
+  "a": "nRgp_r_yWjY",
+  "b": "geKlPSOWoAc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Caillou episodes; same series characters and style, different stories"
+ },
+ {
+  "a": "nRgp_r_yWjY",
+  "b": "MqPJaeiT8Mw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Caillou episodes; same series characters and style, different stories"
+ },
+ {
+  "a": "nRgp_r_yWjY",
+  "b": "BsZ_1tbSOAA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Caillou episodes; same series characters and style, different stories"
+ },
+ {
+  "a": "RPPb811ydxA",
+  "b": "nRgp_r_yWjY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Caillou episodes; same series characters and style, different stories"
+ }
+]

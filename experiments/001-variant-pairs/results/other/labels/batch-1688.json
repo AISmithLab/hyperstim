@@ -1,0 +1,72 @@
+[
+ {
+  "a": "VzWFrQ7CN4A",
+  "b": "mC9k2FY72jU",
+  "label": "re-skin",
+  "confidence": 0.8,
+  "note": "Same animation, poses and layout; bus recolored black vs blue"
+ },
+ {
+  "a": "t1DKpjtqBhg",
+  "b": "zuIe7gxiDYM",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "Same lesson clip in Mandarin vs Korean"
+ },
+ {
+  "a": "_wCxRn35jwA",
+  "b": "23iiNZLDUV0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same letter shots and layouts, alphabet sung backwards vs forwards; order reversed"
+ },
+ {
+  "a": "VzWFrQ7CN4A",
+  "b": "eAM8H1HtcvU",
+  "label": "re-skin",
+  "confidence": 0.8,
+  "note": "Same animation and poses; bus recolored black vs purple"
+ },
+ {
+  "a": "d1rWLr9FWXo",
+  "b": "92R0OYiiEzU",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "Same lesson clip in Korean vs Spanish"
+ },
+ {
+  "a": "SqoHNJFhFAU",
+  "b": "eAM8H1HtcvU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same bus animation recolored green vs purple; older HD cut with different thumb, caption and end screen"
+ },
+ {
+  "a": "R0xmS_k27W0",
+  "b": "y07kUkafxos",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "Same animation and poses; bus recolored brown vs white; end screen in B"
+ },
+ {
+  "a": "L0ZnLBr6YT0",
+  "b": "y07kUkafxos",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "Same animation; bus recolored red vs white; both end with subscribe screen"
+ },
+ {
+  "a": "L0ZnLBr6YT0",
+  "b": "R0xmS_k27W0",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same bus animation recolored red vs brown; older HD cut with end screen"
+ },
+ {
+  "a": "eAM8H1HtcvU",
+  "b": "R0xmS_k27W0",
+  "label": "re-skin",
+  "confidence": 0.8,
+  "note": "Same animation and poses; bus recolored purple vs brown"
+ }
+]

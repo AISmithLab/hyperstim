@@ -1,0 +1,16 @@
+[
+ {
+  "a": "9kbtCat3J94",
+  "b": "73UuQaBXUlM",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same subject (ice cream cone drawing), different drawing and footage"
+ },
+ {
+  "a": "EVG5_-Kc6is",
+  "b": "6Dm0kq7WtRk",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "both snowman drawing tutorials, different drawings and footage"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "x3IHvH679Vw",
+  "b": "uPTK2Ixatxk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different crafts, same host format"
+ },
+ {
+  "a": "J3gnUM0Io7Q",
+  "b": "6zNcB4QDf8M",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different content"
+ },
+ {
+  "a": "qTjO8jQS4Mg",
+  "b": "8ukudgP9b4Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different crafts"
+ },
+ {
+  "a": "ir62xKID8vY",
+  "b": "GLHzyjnYkso",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same color-song template"
+ },
+ {
+  "a": "qtpXxEDzu1c",
+  "b": "RrZleB-DxgY",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ },
+ {
+  "a": "78hcmUAKy5s",
+  "b": "cqLdSIEGHqA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "frames look identical in four shots; B 8s shorter, pen added in thumbnail"
+ },
+ {
+  "a": "6OLg41DASC4",
+  "b": "u7rjfY7c_HQ",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different content"
+ },
+ {
+  "a": "r6JjTd0BAQ8",
+  "b": "XEAccvzoSnE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames at all points, only thumbnail differs"
+ },
+ {
+  "a": "IrxiJeAstaA",
+  "b": "teGwu6259z0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same host format, different topics"
+ },
+ {
+  "a": "xMhIOh5wfn8",
+  "b": "aT4k5-2W5O0",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ }
+]

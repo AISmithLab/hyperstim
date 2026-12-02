@@ -1,0 +1,37 @@
+[
+ {
+  "a": "VYnMoRxS_CM",
+  "b": "NEkMK9GdPiI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "NEkMK9GdPiI",
+  "b": "qbtQmb-qcSc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames except one end-card/logo frame; otherwise unchanged"
+ },
+ {
+  "a": "MqkAUjjgTlI",
+  "b": "NEkMK9GdPiI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "QrhDMu3CJaU",
+  "b": "M_FNpq6lR9E",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "M_FNpq6lR9E",
+  "b": "zXKaliHU6v8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ }
+]

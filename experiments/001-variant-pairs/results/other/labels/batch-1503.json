@@ -1,0 +1,5 @@
+[
+ {"a": "6yw4m3zRtHQ", "b": "6hDX45DZCdU", "label": "same-template", "confidence": 0.75, "note": "Same 'Do you like' puzzle template and layout, different character and foods; different songs"},
+ {"a": "ZSSk_HeGsRM", "b": "8FI8BAoJICk", "label": "same-template", "confidence": 0.8, "note": "Same draw-and-color CoComelon series format, different songs (Boo Boo vs Baby Shark Submarine)"},
+ {"a": "90KjP60WLNY", "b": "AfpD6j3sKPY", "label": "re-upload", "confidence": 0.75, "note": "Same owl O card and inset frames at same points, same length; only title changed"}
+]

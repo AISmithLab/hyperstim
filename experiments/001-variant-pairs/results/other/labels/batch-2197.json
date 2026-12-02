@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fjBBjjcRBO4",
+  "b": "wwMtciUnEvU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same ad series card and shoot; different takes per episode."
+ },
+ {
+  "a": "X8L056X2tSU",
+  "b": "8h1hswcSiis",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same Nastya app promo opening and room shot; other shots differ (coloring vs toys, outfits vs quizzes)."
+ },
+ {
+  "a": "q843vsz7FDY",
+  "b": "wwMtciUnEvU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same ad series card and shoot; different takes per episode."
+ },
+ {
+  "a": "fjBBjjcRBO4",
+  "b": "q843vsz7FDY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same ad series card and shoot; different takes per episode."
+ },
+ {
+  "a": "-G0PS2KLnS8",
+  "b": "wwMtciUnEvU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same ad series card and shoot; different takes per episode."
+ },
+ {
+  "a": "-G0PS2KLnS8",
+  "b": "fjBBjjcRBO4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same ad series card and shoot; different takes per episode."
+ },
+ {
+  "a": "-G0PS2KLnS8",
+  "b": "q843vsz7FDY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same ad series card and shoot; different takes per episode."
+ },
+ {
+  "a": "qFNlJQI3Ok0",
+  "b": "7j5FQ-PQxOY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Alphabet series, different letters and art."
+ },
+ {
+  "a": "asKPono8vMA",
+  "b": "5NXEo3CgUCM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same ad series card and shoot; different takes per episode."
+ },
+ {
+  "a": "WOb60OcSsgU",
+  "b": "hJ7mT4PcoTY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same ad series card and shoot; B shows a worksheet shot."
+ }
+]

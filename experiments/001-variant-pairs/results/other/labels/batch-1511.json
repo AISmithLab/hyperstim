@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uZYipxF_sXU",
+  "b": "utAEm5XkIFQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the Bus, different source clip (green bus vs purple bus) in circle over different still art"
+ },
+ {
+  "a": "jgZfIV0PIYE",
+  "b": "a6NnlK07CtU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Noodle & Pals songs on the same draw-and-color template"
+ },
+ {
+  "a": "gF4Ci34DNTc",
+  "b": "L1F54W-U5jo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Noodle & Pals songs, same draw-and-color series"
+ },
+ {
+  "a": "Cm3xLmuloxc",
+  "b": "Q6rLaEEABs4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Noodle & Pals clip in circle over new still art; inset possibly same video, too small to confirm"
+ },
+ {
+  "a": "8u5Q9K_TMIk",
+  "b": "1rzMcFjwGmo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different letters (D vs J) on the same ABC template"
+ },
+ {
+  "a": "9850Z-kX8Z4",
+  "b": "21Job8_do_g",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song and length, but cartoon characters vs puppets inside the cutout shape"
+ },
+ {
+  "a": "Dt1anYPV77c",
+  "b": "cDjHjI9_CI8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger Family cake vs insects version, same hand template, different content"
+ },
+ {
+  "a": "3I-y12LLH-k",
+  "b": "GmYFI-HBRXI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different letters (G vs O) on the same ABC template"
+ },
+ {
+  "a": "zr1YbcG6fNQ",
+  "b": "0ztzSWAoxLs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song and length, clip in circle over new still art; inset frogs may differ, needs measuring"
+ },
+ {
+  "a": "UqxAgNt3fX8",
+  "b": "y_KDHNXFf7c",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length, likely same Mr. Sun clip in circle (kids, ice cream) over new still art"
+ }
+]

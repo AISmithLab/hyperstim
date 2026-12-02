@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DDcbahhlpts",
+  "b": "pYwBOYgCffs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Om Nom New Neighbors episodes, different stories"
+ },
+ {
+  "a": "rV1dlN-dbJQ",
+  "b": "efb5O901oUw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical trailer frames and length"
+ },
+ {
+  "a": "9wWevTN2PZI",
+  "b": "zV47SbAyxCo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cut the Rope 2 episodes, shared intro, different stories"
+ },
+ {
+  "a": "CUpsdYSD5R0",
+  "b": "pLmA9aJqvQM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cut the Rope Magic episodes, different stories"
+ },
+ {
+  "a": "pLmA9aJqvQM",
+  "b": "auXJnmkWKOI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cut the Rope Magic episodes, shared intro, different stories"
+ },
+ {
+  "a": "jjyzXlU6A5Y",
+  "b": "Mks8eZT3qsY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song with lyrics; squirrel shot shared but other frames differ, version 2 may recut shots"
+ },
+ {
+  "a": "pLmA9aJqvQM",
+  "b": "00ok0Okqa34",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cut the Rope Magic episodes, different stories"
+ },
+ {
+  "a": "Mq4sd5OKYxU",
+  "b": "cSQiBIUg4fM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cut the Rope 2 episodes, different stories"
+ },
+ {
+  "a": "iGN0coyLn8Y",
+  "b": "zV47SbAyxCo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cut the Rope 2 episodes, shared intro, different stories"
+ },
+ {
+  "a": "pLmA9aJqvQM",
+  "b": "bDf6duDw8L0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cut the Rope Magic episodes, shared intro, different stories"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "a": "uQr4_pQ92JI",
+  "b": "qwAHP6VRByM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same footage, same length; title changed"
+ },
+ {
+  "a": "uQr4_pQ92JI",
+  "b": "KOw-9cdJ96A",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same footage, near same length; title changed"
+ },
+ {
+  "a": "hENgAvvLeGo",
+  "b": "SQZu1TClI_I",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song and characters; pumpkin shot shared, B adds lyrics captions, other shots differ"
+ },
+ {
+  "a": "prVtq1wTCW4",
+  "b": "6M8VFsPjyW4",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same shapes song, different animation and characters"
+ },
+ {
+  "a": "8f_S0MLELIs",
+  "b": "HkG3z_Y5QhA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same horse cart shots, but one shot swapped to a different character/setting"
+ },
+ {
+  "a": "-vs7iOT3xI0",
+  "b": "BcybCuNgQlM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "phonics series template, letter C vs letter F"
+ },
+ {
+  "a": "7dp85CPXxSw",
+  "b": "Ecxk1MmnTzU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "phonics series template, letter K vs letter M"
+ },
+ {
+  "a": "7QOTYt2SeqE",
+  "b": "iVqrREcbR3s",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same ant-marching footage with different number overlay; one later shot differs"
+ }
+]

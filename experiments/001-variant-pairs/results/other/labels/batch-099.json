@@ -1,0 +1,93 @@
+[
+ {
+  "a": "RC-oBZLxDfU",
+  "b": "JblyPzLzKx8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode, 1/2 identical but other frames differ; segments likely reordered or swapped"
+ },
+ {
+  "a": "Kkrj9aRvCUU",
+  "b": "L5dwSOSlRFw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same title and length"
+ },
+ {
+  "a": "NG2_5qIgDOo",
+  "b": "PUPgCwC6ApA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 1/2 identical, 3/4 differs; possibly different extra segment or ordering"
+ },
+ {
+  "a": "R3THKMt-LSU",
+  "b": "zkFshsAKZ-M",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode, 1/2 identical, 1/4 and 3/4 differ; segments likely swapped"
+ },
+ {
+  "a": "n91vvLSzG6s",
+  "b": "TE_durpgxsY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode, 1/2 identical, 1/4 and 3/4 differ; segments likely swapped"
+ },
+ {
+  "a": "U8vMJ-wmukw",
+  "b": "UDKKZcCHmHE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, new thumbnail only"
+ },
+ {
+  "a": "W_AZ4xdY7hE",
+  "b": "hZr3HyHnKWA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 identical, 1/2 and 3/4 differ; extra segments rearranged"
+ },
+ {
+  "a": "W_AZ4xdY7hE",
+  "b": "YY0iZynSdJ8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 identical, 1/2 and 3/4 differ; extra segments rearranged"
+ },
+ {
+  "a": "YxNuZczks_Y",
+  "b": "zi2bqyYnxB8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 identical, 1/4 and 3/4 differ; segments swapped or added from other episodes"
+ },
+ {
+  "a": "YxNuZczks_Y",
+  "b": "mgw3YXb56cA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 identical, 1/4 and 3/4 differ; segments swapped or added from other episodes"
+ },
+ {
+  "a": "0SMBSRRHn9c",
+  "b": "UDKKZcCHmHE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, new thumbnail only"
+ },
+ {
+  "a": "EnabXyOVmMA",
+  "b": "UDKKZcCHmHE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, new thumbnail only"
+ },
+ {
+  "a": "2vIZE6dXyuk",
+  "b": "TE_durpgxsY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode, 1/2 identical, other frames differ; segments swapped"
+ }
+]

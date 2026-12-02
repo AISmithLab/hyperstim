@@ -1,0 +1,16 @@
+[
+ {
+  "a": "lOXbsxz8yos",
+  "b": "_E7nxWDaoIA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Blippi Wonders episodes, shared intro, different content"
+ },
+ {
+  "a": "Lvr9yUw5En8",
+  "b": "NxOjl9bYN7w",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Toy music video series, fire truck song vs theme song"
+ }
+]

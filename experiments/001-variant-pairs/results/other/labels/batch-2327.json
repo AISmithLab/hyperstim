@@ -1,0 +1,30 @@
+[
+ {
+  "a": "Sjr-HUTK7IM",
+  "b": "C_0jY8smU3E",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "same animation, on-screen text added in A"
+ },
+ {
+  "a": "C_0jY8smU3E",
+  "b": "LA5pw_BJ9Pc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "7DBZ0LMEArk",
+  "b": "8F-CjKG5ljk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "XzV97X4nsDw",
+  "b": "cOKBFj8abiI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "long compilation vs short with same thumbnail"
+ }
+]

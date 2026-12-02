@@ -1,0 +1,12 @@
+[
+{"a":"sLmgo7qQYRI","b":"nz0AqsvossA","label":"unrelated","confidence":0.9,"note":"soldiers song vs kittens song, different animation"},
+{"a":"l7ssLGcZ04w","b":"nz0AqsvossA","label":"unrelated","confidence":0.9,"note":"soldiers song vs kittens song, different animation"},
+{"a":"FtxvWbHZnE8","b":"5lFikjpQQJM","label":"same-song","confidence":0.5,"note":"same bunnies song and characters; shots mostly differ (jumping vs dancing, phone call, bedtime); lyrics changed"},
+{"a":"STflXSWShFM","b":"kD78Za3MqYM","label":"unrelated","confidence":0.75,"note":"animated monkeys on bed vs live-action dinosaur dance video; similar tune only"},
+{"a":"nxiBBIxThyI","b":"l7ssLGcZ04w","label":"re-edit","confidence":0.55,"note":"same soldiers footage and length, shots in different order"},
+{"a":"nxiBBIxThyI","b":"hNp0B3h-OLU","label":"re-edit","confidence":0.55,"note":"same soldiers footage and length, shots reordered"},
+{"a":"jRIYFuoaXXQ","b":"Z9XAwXwEd80","label":"unrelated","confidence":0.9,"note":"ducks song 2D vs spider song 3D"},
+{"a":"jRIYFuoaXXQ","b":"4o3-tFunado","label":"same-song","confidence":0.75,"note":"Five Little Ducks, different animation (car race vs pond)"},
+{"a":"jRIYFuoaXXQ","b":"MbyZrMyTpAA","label":"unrelated","confidence":0.9,"note":"ducks song vs spider song, different animation"},
+{"a":"EJc4Dr7TrPE","b":"V0MPL01DSQc","label":"unrelated","confidence":0.85,"note":"different songs and characters (kittens vs pigs) on the same karaoke channel"}
+]

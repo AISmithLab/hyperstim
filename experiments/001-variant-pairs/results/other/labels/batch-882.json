@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fyJRabsyDyI",
+  "b": "Wuav6ZmLOZQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ball machine shots; background black->orange, ball colors changed; 42s vs 60s"
+ },
+ {
+  "a": "cQ740flKF1M",
+  "b": "cwewQjClW60",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title differs"
+ },
+ {
+  "a": "UGigEm9I8BU",
+  "b": "cQ740flKF1M",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title differs"
+ },
+ {
+  "a": "0MSIM9NO7Nk",
+  "b": "4bNnePWBr6Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "lollipop finger family: yellow lollipop/blue bg vs cyan/orange; 17s vs 28s"
+ },
+ {
+  "a": "0MSIM9NO7Nk",
+  "b": "NfoolX8Az_0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "lollipop finger family: yellow lollipop/blue bg vs cyan/orange; 17s vs 28s"
+ },
+ {
+  "a": "UGigEm9I8BU",
+  "b": "k4ywRGsLXAk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title differs"
+ },
+ {
+  "a": "k4ywRGsLXAk",
+  "b": "cQ740flKF1M",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title differs"
+ },
+ {
+  "a": "0MSIM9NO7Nk",
+  "b": "a2Q86gWsHdY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "lollipop finger family: yellow lollipop/blue bg vs cyan/orange; 17s vs 28s"
+ },
+ {
+  "a": "cQ740flKF1M",
+  "b": "e_8xiB78kQY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title differs"
+ },
+ {
+  "a": "QtgsfjHjVWw",
+  "b": "k4ywRGsLXAk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title differs"
+ }
+]

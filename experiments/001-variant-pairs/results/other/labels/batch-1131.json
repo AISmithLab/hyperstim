@@ -1,0 +1,23 @@
+[
+ {
+  "a": "ck77cJijYUQ",
+  "b": "lI6P3Q1R9T0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Emmie episodes, shared characters"
+ },
+ {
+  "a": "ck77cJijYUQ",
+  "b": "u-d6i8KGVaA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Emmie episodes, shared intro"
+ },
+ {
+  "a": "4kNmwxouwGY",
+  "b": "ck77cJijYUQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Emmie episodes, shared intro"
+ }
+]

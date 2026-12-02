@@ -1,0 +1,9 @@
+[
+{"a":"1WsAWoZ0KSo","b":"vU_zkmUOo_w","label":"same-template","confidence":0.8,"note":"ball-pit show series, alphabet vs numbers episode"},
+{"a":"esE6ijdaGbo","b":"CVYAJjFTeQs","label":"same-template","confidence":0.8,"note":"same FunZone intro, alphabet vs numbers episode"},
+{"a":"Oqv4ZXdPkrg","b":"LLMVzhhJnvE","label":"same-song","confidence":0.6,"note":"same-song shorts, different shots (car, dino vs sun, orange dino); Eggsie close-up in both"},
+{"a":"W7581MqrkO8","b":"iUuLmyOT40U","label":"same-song","confidence":0.6,"note":"same-song shorts, different shots (swing, sun, blue dino vs dino tree, globe)"},
+{"a":"W7581MqrkO8","b":"LLMVzhhJnvE","label":"same-song","confidence":0.6,"note":"same-song shorts, sun shot in both but different poses; other shots differ"},
+{"a":"_YSbjTKJnOQ","b":"vZV8U9kWnFo","label":"same-template","confidence":0.8,"note":"different songs (Rain Rain vs Chubby Cheeks), same characters and style"},
+{"a":"Oqv4ZXdPkrg","b":"iUuLmyOT40U","label":"re-edit","confidence":0.5,"note":"same-song shorts; dino-tree and Eggsie shots shared, cars vs globe shots differ; possibly reordered cut"}
+]

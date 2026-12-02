@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gX5H7g0ZKs4",
+  "b": "X80e0TlXsJE",
+  "label": "dub",
+  "confidence": 0.6,
+  "note": "Same animation, language order swapped (Spanish first), lyrics subtitles in B"
+ },
+ {
+  "a": "6AiuqMcP39A",
+  "b": "p2a11YZWrPw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same Canticos characters, different songs"
+ },
+ {
+  "a": "W1JqtXTs94w",
+  "b": "i48Lojx6roY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames, same length; only title differs"
+ },
+ {
+  "a": "u0M3kXNZoHg",
+  "b": "OKcxa5C2TGM",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "Same 3D Los Pollitos animation, different language version"
+ },
+ {
+  "a": "SeET6h77Xq4",
+  "b": "OKcxa5C2TGM",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "Same 3D Los Pollitos animation, different language version"
+ },
+ {
+  "a": "SeET6h77Xq4",
+  "b": "hqgDTxrQHCA",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "Same 3D Los Pollitos animation, different language version"
+ },
+ {
+  "a": "hqgDTxrQHCA",
+  "b": "OKcxa5C2TGM",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "Same 3D Los Pollitos animation, different language version"
+ },
+ {
+  "a": "u0M3kXNZoHg",
+  "b": "hqgDTxrQHCA",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "Same 3D Los Pollitos animation, different language version"
+ },
+ {
+  "a": "SeET6h77Xq4",
+  "b": "u0M3kXNZoHg",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "Same 3D Los Pollitos animation, different language version"
+ },
+ {
+  "a": "e893D8mevTk",
+  "b": "4Y6UjI2Bb-Y",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "Same 3D Los Pollitos animation, different language version"
+ }
+]

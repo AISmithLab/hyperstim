@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-ZraK4-yvY4",
+  "b": "YZpGzKVtcRM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same episode and length; 1/2 and 3/4 identical but 1/4 frame shows a different shot; maybe shots reordered or timing offset."
+ },
+ {
+  "a": "0VNQyIpYwR8",
+  "b": "eY0gKn_-hvY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames at all positions; only thumbnail differs."
+ },
+ {
+  "a": "17q6KeoHo34",
+  "b": "Q9am2QyFZIY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only thumbnail differs."
+ },
+ {
+  "a": "ZXTP5AV130w",
+  "b": "1Ga4rprtadU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only thumbnail differs."
+ },
+ {
+  "a": "3kEG8_BSaAo",
+  "b": "HhITAaRO2uE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same compilation length; 1/2 and 3/4 identical, 1/4 shows a different segment; segments possibly reordered."
+ },
+ {
+  "a": "5A4HZxVQ0h0",
+  "b": "3kEG8_BSaAo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only thumbnail differs."
+ },
+ {
+  "a": "6xit-aVkVJ8",
+  "b": "hO3sGd9jOfM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same episode and length; 1/2 frame shows a nearby moment of same scene; likely same video."
+ },
+ {
+  "a": "HQhXT1Nhasc",
+  "b": "9SjtSwLg5-M",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length compilation; 1/2 and 3/4 identical, 1/4 shows different segment; segments possibly reordered."
+ },
+ {
+  "a": "9UemQo5mA7w",
+  "b": "ihDSHN7kPJQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only thumbnail differs."
+ },
+ {
+  "a": "Al85XqlQ9gc",
+  "b": "cv9w50CrW0A",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same footage and length, but end card appears at 1/4 in A and at 3/4 in B; segments reordered."
+ }
+]

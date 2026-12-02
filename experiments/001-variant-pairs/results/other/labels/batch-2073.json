@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jWT1t2eR-30",
+  "b": "poYTWeq0ZmA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "WsKaDeyasm4",
+  "b": "Qk-kssa8v6E",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "different dance songs (potty vs dinosaur) with the same characters; no shared shots seen"
+ },
+ {
+  "a": "ZWcneSMT5Xg",
+  "b": "2HOo5_Oi58o",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "ZWcneSMT5Xg",
+  "b": "jWT1t2eR-30",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "woZv5cvaDsQ",
+  "b": "jWT1t2eR-30",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "2HOo5_Oi58o",
+  "b": "yYjrSsPBP54",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "ZWcneSMT5Xg",
+  "b": "yHVoxgkaLcE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "DYriq5E6Ozg",
+  "b": "Tsz2YRnqED8",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "animated Christmas lollipop short vs live-action toddler on slides"
+ },
+ {
+  "a": "tP5rHeUA2L4",
+  "b": "Tsz2YRnqED8",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "animated Christmas lollipop short vs live-action toddler on slides"
+ },
+ {
+  "a": "fsBJkwSlJVw",
+  "b": "Qk-kssa8v6E",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "shark dance vs dinosaur dance, similar dance-song format with parents dancing, but different scenes and costumes; no shared shots"
+ }
+]

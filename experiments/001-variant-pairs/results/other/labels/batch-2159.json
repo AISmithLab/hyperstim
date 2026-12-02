@@ -1,0 +1,72 @@
+[
+ {
+  "a": "K3oUigdOs9M",
+  "b": "MJhB3d1312U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song, same thumbnail and length; 3/4 frame matches but 1/4 and 1/2 show different shots and lyric lines; maybe recut"
+ },
+ {
+  "a": "QWtFQMVdOkk",
+  "b": "dubNiKUZcFs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Bubiloons episodes sharing the intro and characters"
+ },
+ {
+  "a": "hypYuyA8TX0",
+  "b": "hXXbyV1eO2Q",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same app promo; thumb, 1/4, 1/2 identical; at 3/4 A shows a download card, B more gameplay"
+ },
+ {
+  "a": "Cdf5E1dy0TI",
+  "b": "FL_tiYr-L3U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Bubiloons episodes sharing the intro and characters"
+ },
+ {
+  "a": "Ql5gW8de2Ow",
+  "b": "KCD1Oxij6Wc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Bubiloons episodes sharing the intro and characters"
+ },
+ {
+  "a": "Cdf5E1dy0TI",
+  "b": "dubNiKUZcFs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Bubiloons episodes sharing the intro and characters"
+ },
+ {
+  "a": "Ql5gW8de2Ow",
+  "b": "SV19fzh5s4Y",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Bubiloons episodes sharing the intro and characters"
+ },
+ {
+  "a": "c4NxYfX25bI",
+  "b": "8vY02X3cqM0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different My Little Cry Babies songs, same characters and style"
+ },
+ {
+  "a": "QWtFQMVdOkk",
+  "b": "_1pU8TFBWXs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Bubiloons episodes sharing the intro and characters"
+ },
+ {
+  "a": "dubNiKUZcFs",
+  "b": "kK3w7kNoWyE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Bubiloons episodes; B has a different opening"
+ }
+]

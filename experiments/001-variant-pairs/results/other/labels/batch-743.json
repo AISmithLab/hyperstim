@@ -1,0 +1,12 @@
+[
+{"a": "LCiXWjUVVKg", "b": "QGXGZ7rUqjg", "label": "re-edit", "confidence": 0.5, "note": "thumb, 1/4, 1/2 identical; 3/4 differs (oranges vs JJ dancing), possibly a swapped shot"},
+{"a": "1rTiYds_b0o", "b": "3ev05Tk1PYo", "label": "same-template", "confidence": 0.7, "note": "Little Angel play-pretend episodes, different scenes (beach mermaids vs dress-up at home)"},
+{"a": "PwM9rO3dpDM", "b": "Wa-_brQaXng", "label": "re-upload", "confidence": 0.85, "note": "all frames identical, only title changed"},
+{"a": "X9N7tHeSjCY", "b": "JCAzcC2b0Jc", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, new title"},
+{"a": "BjOr7q6fVgE", "b": "tJjMVFZeSPI", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, new title"},
+{"a": "CUArpBpEHXY", "b": "m9LdDSeQI9s", "label": "same-template", "confidence": 0.8, "note": "Let's Go Sanrio episodes, same characters, different scenes"},
+{"a": "B-MLo-DULLA", "b": "tSRUVDmWfwQ", "label": "re-upload", "confidence": 0.85, "note": "all frames identical, title reordered"},
+{"a": "V35f7wFrgTY", "b": "xkwwZq4TaOo", "label": "re-upload", "confidence": 0.85, "note": "all frames identical, new title"},
+{"a": "n2-yQoScz58", "b": "0-6HAk4OMX8", "label": "re-edit", "confidence": 0.5, "note": "1/4 and 1/2 identical; 3/4 differs (helmet in car vs arms raised), thumbnail differs"},
+{"a": "YV9BOshbrvQ", "b": "_VRh8hMEUOU", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, hashtags changed"}
+]

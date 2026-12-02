@@ -1,0 +1,72 @@
+[
+ {
+  "a": "KwH4--r7Yic",
+  "b": "dneaCjzvR1s",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "WqHreXLAdqE",
+  "b": "KhG-AcPbWTQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "5GOHTTy8n_k",
+  "b": "KhG-AcPbWTQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "WqHreXLAdqE",
+  "b": "S4UcKazFWv8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "VifVVAlOL8I",
+  "b": "KhG-AcPbWTQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "06UdMV8US2s",
+  "b": "WqHreXLAdqE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "S4UcKazFWv8",
+  "b": "KhG-AcPbWTQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "06UdMV8US2s",
+  "b": "S4UcKazFWv8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "dneaCjzvR1s",
+  "b": "USkiTUB5TD4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template and characters, different song or letter"
+ },
+ {
+  "a": "06UdMV8US2s",
+  "b": "KhG-AcPbWTQ",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Both titled Chu Ech Con; same song, clearly different animation and scenes"
+ }
+]

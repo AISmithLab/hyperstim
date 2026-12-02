@@ -1,0 +1,72 @@
+[
+ {
+  "a": "RLIRL0gF2mk",
+  "b": "JnTpr-Hdhyk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "KcRXK_DdEqU",
+  "b": "MZ_V3Z-3rZs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "XzaFqQp6OXg",
+  "b": "0fZK5QSHGTo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "Mx8-aiO7Z6s",
+  "b": "hBn8OKABBqo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "7xRRZq4dX20",
+  "b": "n7PUwENdjpc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "OR6SGafyI8Q",
+  "b": "9CZ6kuzWjYg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "lVMPGmm_cpI",
+  "b": "xkCAa1nfMSc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "deTwvL5W4y4",
+  "b": "cSnQ2MZoXlY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same snowman shot and UI in both; other shots differ"
+ },
+ {
+  "a": "ChBLEAhQLZ8",
+  "b": "-hKXIqzuv-A",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "fZMCwvaWCLc",
+  "b": "OWF2voUFjCE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ }
+]

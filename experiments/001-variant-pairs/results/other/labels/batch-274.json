@@ -1,0 +1,58 @@
+[
+ {
+  "a": "R0yemN-67Vc",
+  "b": "mpolVCbSg6o",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "rain rain go away, elephant robot vs boy character; different shots"
+ },
+ {
+  "a": "R0yemN-67Vc",
+  "b": "s5ZbxWRB2tw",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "rain rain go away, elephant robot vs boy character; different shots"
+ },
+ {
+  "a": "V3VRstuRLxg",
+  "b": "U11VAvHmOV0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same short series; A girl and robot, B girl and bee"
+ },
+ {
+  "a": "R0yemN-67Vc",
+  "b": "moJSLGoa0KY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same elephant-in-rain footage, shots in different order; 3/4 shot from back"
+ },
+ {
+  "a": "iPEYyfRW18k",
+  "b": "VOqBQrbWozY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B 26s shares orange cow shot of A 9s, adds bath and bee shots"
+ },
+ {
+  "a": "RPUYhPWxnZ8",
+  "b": "iPEYyfRW18k",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "A bath with bunny and shark, B girl and orange cow; different shots"
+ },
+ {
+  "a": "HZ9ds_41L_M",
+  "b": "VOqBQrbWozY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all three frames identical; only thumbnail differs"
+ },
+ {
+  "a": "IeDdD7ATYGA",
+  "b": "-oMT11AltgI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same shots of girl and bee at all positions; thumbnail differs"
+ }
+]

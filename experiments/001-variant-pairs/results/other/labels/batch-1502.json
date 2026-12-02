@@ -1,0 +1,37 @@
+[
+ {
+  "a": "51DHDxLKfZo",
+  "b": "phEea9bittU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same Short, identical frames; 3/4 frame a moment apart, likely timing only"
+ },
+ {
+  "a": "nHNc1sthvzA",
+  "b": "phEea9bittU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same Short; A has a small Shorts watermark in the corner, otherwise identical"
+ },
+ {
+  "a": "BtWs1cVRDCk",
+  "b": "fsYWF7tuX3Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jealousy clips #2 vs #3; different clips, same series template"
+ },
+ {
+  "a": "QNrv28IIodw",
+  "b": "bR2Fx6-GkBA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "100% Sharko clips #3 vs #4; different clips, same template"
+ },
+ {
+  "a": "4EHE48Vpl7o",
+  "b": "QNrv28IIodw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "100% Zig vs 100% Sharko compilations; different clips"
+ }
+]

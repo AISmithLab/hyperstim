@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wpnBBPxIBZo",
+  "b": "XNWbsdqYQ1M",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same intro and format; uppercase alphabet vs lowercase alphabet"
+ },
+ {
+  "a": "qReofSEYAgU",
+  "b": "r8nVQskH3Ws",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "letter-writing series on one template; different letters"
+ },
+ {
+  "a": "zarc9ddHbpU",
+  "b": "qReofSEYAgU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "letter-writing series on one template; different letters"
+ },
+ {
+  "a": "zarc9ddHbpU",
+  "b": "g8BnHP4a1lM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "letter-writing series on one template; different letters"
+ },
+ {
+  "a": "ejFXRt6GgNA",
+  "b": "4nUEpynAzwg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames; only thumbnail differs, US 'Zee' vs UK 'Zed' pronunciation"
+ },
+ {
+  "a": "HI4R-wmlSf8",
+  "b": "j9a09vmBNDU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "letter-writing series on one template; different letters"
+ },
+ {
+  "a": "6SBExgUTJ84",
+  "b": "5OGoJOe0Tu0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "letter-writing series on one template; different letters"
+ },
+ {
+  "a": "dqTTmI5L6-k",
+  "b": "_hiteJQv9yc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "letter-writing series on one template; different letters"
+ },
+ {
+  "a": "zarc9ddHbpU",
+  "b": "V7T3p4yg5D8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "letter-writing series on one template; different letters"
+ },
+ {
+  "a": "zarc9ddHbpU",
+  "b": "j9a09vmBNDU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "letter-writing series on one template; different letters"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pbVTMDa6h2c",
+  "b": "ILGnMX72iR0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "quiz shorts on one template; different question (40% of 250 vs sqrt 125) on every frame"
+ },
+ {
+  "a": "gya3AG0EFhs",
+  "b": "KHjMQiU9ZLM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "quiz shorts on one template and background; different question (1000/25 vs 25% of 400)"
+ },
+ {
+  "a": "-7P1dvbNyzo",
+  "b": "kMDf4P9b2fg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "quiz shorts template; different question (sqrt 144 vs 12x12)"
+ },
+ {
+  "a": "pbVTMDa6h2c",
+  "b": "YceKpSp9CVE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "quiz shorts template; different question (40% of 250 vs 6x9)"
+ },
+ {
+  "a": "jEoYgo2r6-Y",
+  "b": "0yntdH8eVXM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "long math quiz template with Einstein intro; different questions and colors throughout"
+ },
+ {
+  "a": "d4Yj6072_IA",
+  "b": "P55Ev7mKpbQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same quiz template and intro; different question sets"
+ },
+ {
+  "a": "mdTRsoq0RP8",
+  "b": "eTQ3pTWC-v0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same quiz template; different questions, different end cards"
+ },
+ {
+  "a": "jEoYgo2r6-Y",
+  "b": "fHZgIm_taAs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same quiz template; different questions and intro art"
+ },
+ {
+  "a": "AU7gld2Qu88",
+  "b": "Mmez8R53CCU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same addition quiz template; different questions"
+ },
+ {
+  "a": "XqS8qZz6pWk",
+  "b": "EuSXRXWhCno",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same addition quiz template; different questions"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Sa_zH0RXfvk",
+  "b": "q66PesWESnQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treetop Family series, same characters and style, different songs."
+ },
+ {
+  "a": "BIgQ0UQIkqo",
+  "b": "tuguGv649Do",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Peekaboo cat song series; playground vs Halloween scenes, different hiding places and backgrounds, no identical shots seen."
+ },
+ {
+  "a": "5oYKonYBujg",
+  "b": "_6HzoUcx3eo",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Same song, completely different animation and characters."
+ },
+ {
+  "a": "frN3nvhIHUk",
+  "b": "13mftBvRmvM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Do You Like series on shared template, different foods and kids."
+ },
+ {
+  "a": "2jQZLlGYVlI",
+  "b": "LzMdmivzDtk",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Different songs in shorts format: roly poly roll vs ladybug and bumblebee."
+ },
+ {
+  "a": "VaARSaHa5GA",
+  "b": "bqhInQRrc08",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treetop Family series, same characters, different songs."
+ },
+ {
+  "a": "B0LscFd2vRk",
+  "b": "H9gu4brdC8k",
+  "label": "same-song",
+  "confidence": 0.9,
+  "note": "Same song; cartoon monsters vs puppet video, different footage."
+ },
+ {
+  "a": "wmy1KpoM-R8",
+  "b": "dXoxuEkoZTs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "10 Little series in clay style; tractors vs bicycles, different content."
+ },
+ {
+  "a": "Mfb--R1fhtQ",
+  "b": "13mftBvRmvM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Do You Like series on shared template, different foods and kids."
+ },
+ {
+  "a": "wmy1KpoM-R8",
+  "b": "g64qCr3Y_QU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "10 Little series in clay style; tractors vs buses, different content."
+ }
+]

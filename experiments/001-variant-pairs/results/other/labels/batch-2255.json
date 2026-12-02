@@ -1,0 +1,23 @@
+[
+ {
+  "a": "Eg2sCYGjSWs",
+  "b": "YC0ZUVk03Ug",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames, title differs"
+ },
+ {
+  "a": "Eg2sCYGjSWs",
+  "b": "9RNVoz4PmC0",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames, title differs"
+ },
+ {
+  "a": "a1Hv5Vv-hJU",
+  "b": "BbOL-fb2SoI",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared characters and some shots, B different content"
+ }
+]

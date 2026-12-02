@@ -1,0 +1,72 @@
+[
+ {
+  "a": "N1jO7AsGdQY",
+  "b": "36w7Qkor4iM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail, one identical mirror shot at 1/4; other frames show different song segments, medley clips likely reordered or swapped"
+ },
+ {
+  "a": "GaMLLeEzWkA",
+  "b": "6pPxfjSvdtY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail, same pie scene at different moment; other frames from different segments; medley possibly recut"
+ },
+ {
+  "a": "XIdtc4oCMWI",
+  "b": "6xD3f7K2aj4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and identical cow shot at 1/4; later frames differ (mirror clip vs beach), segments swapped"
+ },
+ {
+  "a": "Wvpucqg6t3w",
+  "b": "7QzP03TXOOo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail, identical shot at 1/4; later frames show different segments, medley possibly recut"
+ },
+ {
+  "a": "ARK3wq7IieU",
+  "b": "w6lZwShnO_4",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "Same thumbnail but no shared frames seen; different segments at all positions"
+ },
+ {
+  "a": "BFRiF80d4Oc",
+  "b": "ldUG8qrMJEU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail, identical kitchen shot at 1/4; later frames differ, segments swapped"
+ },
+ {
+  "a": "EgQB6XG224s",
+  "b": "yy0XH6yUll8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail, same chair-with-toys scene, other frames differ; medley recut"
+ },
+ {
+  "a": "EgQB6XG224s",
+  "b": "Zc7JKmpVyxg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail, identical shot at 1/2; 1/4 and 3/4 from other segments"
+ },
+ {
+  "a": "Jt7GrMSq1Tg",
+  "b": "yAFAUYkkcL4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail, identical shot at 1/2 with caption; other frames differ, segments swapped"
+ },
+ {
+  "a": "MowOpS4Ql_o",
+  "b": "yy0XH6yUll8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail, same chair scene at 1/2; other frames from different segments"
+ }
+]

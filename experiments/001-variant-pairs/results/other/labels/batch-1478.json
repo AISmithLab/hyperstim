@@ -1,0 +1,51 @@
+[
+ {
+  "a": "74AgBLmgAFQ",
+  "b": "sAs1EWt6eLk",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Different-length colors compilations; one bus shot shared but recolored blue vs pink; other frames differ"
+ },
+ {
+  "a": "a0Yx8Jea9nE",
+  "b": "p2o5IZqs8RU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Johny Johny sing-along vs Ten in the Bed + Johny medley; grandpa shot shared, rest different"
+ },
+ {
+  "a": "aO90PYZl31o",
+  "b": "Hb_hNk4LqxI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same thumbnail and near-equal length; same songs and shots but in a different order; unclear how much is shared"
+ },
+ {
+  "a": "Dqg0vFQSaDY",
+  "b": "_ih26wK3wkg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (chicken vs boat) with the same LooLoo characters"
+ },
+ {
+  "a": "sAs1EWt6eLk",
+  "b": "VIDkkHkcJx4",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "192 s colors medley vs 769 s compilation; similar song segments, different shots in frames"
+ },
+ {
+  "a": "hN23iDwgWdw",
+  "b": "nPbzmgPWCsY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Magic box vs balloons color medleys of the same songs; grandpa and bus shots similar, themes differ"
+ },
+ {
+  "a": "kpd0mUEjQ44",
+  "b": "XRyn8sZcXAY",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Wheels on the Bus, two entirely different animations and characters"
+ }
+]

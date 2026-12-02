@@ -1,0 +1,23 @@
+[
+ {
+  "a": "IWuitqJTTMg",
+  "b": "zSXGjEtVCVU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ },
+ {
+  "a": "_vIn5HKYXNc",
+  "b": "f4daqvel3ew",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same rainbow finger family video, frames identical, new title and thumbnail"
+ },
+ {
+  "a": "yECdZPXNK0I",
+  "b": "2JxpqcOwVpI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ }
+]

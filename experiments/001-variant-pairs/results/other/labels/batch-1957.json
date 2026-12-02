@@ -1,0 +1,44 @@
+[
+ {
+  "a": "EntN45ic2lQ",
+  "b": "Tv4zoIr5s4Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length; only title changed"
+ },
+ {
+  "a": "CcKL23YZ74A",
+  "b": "lFw8MuVZA_0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length; only title changed"
+ },
+ {
+  "a": "nkZX0LtVeDM",
+  "b": "OoBkgD8SURI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Om Nom Stories episodes, shared intro, different stories"
+ },
+ {
+  "a": "RF0r2mGI9_k",
+  "b": "OoBkgD8SURI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Om Nom Stories episodes, shared intro, different stories"
+ },
+ {
+  "a": "3MqwLBfsqLs",
+  "b": "5DaYMkWqbs0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same 8 s clip, same title, published seconds apart"
+ },
+ {
+  "a": "vvLHSQYWIXc",
+  "b": "vW4fTZBNxdM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length; only title changed"
+ }
+]

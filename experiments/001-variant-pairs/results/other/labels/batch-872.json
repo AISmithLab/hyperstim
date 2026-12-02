@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UGigEm9I8BU",
+  "b": "cwewQjClW60",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "EAdBtEGfJe4",
+  "b": "v0xDeW8luj0",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same thumbnail and shots; 1/4 frame slightly different moment"
+ },
+ {
+  "a": "w_NqEIcvvy4",
+  "b": "LkTnUBR3v4c",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "UCMJgeVcBpg",
+  "b": "My4MWovWYWM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Finger Family, same length but different scenes in all frames"
+ },
+ {
+  "a": "40VIxllTPr0",
+  "b": "bYkQxQezBrI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "sbPoOK7l5Mk",
+  "b": "XQWFlPfC6uQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "CZ5qNWJF_50",
+  "b": "JLLbp9-la_A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "66PiMhRXLvI",
+  "b": "A5jR0A38Hpo",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same duck shots and end card; thumbnails differ"
+ },
+ {
+  "a": "3momRBUZWXY",
+  "b": "OXRjDKZbmuQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same characters and smoothie shots, but 1/4 and 3/4 frames differ; maybe reordered"
+ },
+ {
+  "a": "ImIt84N7b5o",
+  "b": "AGDC6HsoaMw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ }
+]

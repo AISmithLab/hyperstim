@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BsqWfEJFOLY",
+  "b": "YptnJrH4YsM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "hTS6Mcu3c8Y",
+  "b": "5qUnL8oEvXw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same cat toilet song and length, different scenes in all frames"
+ },
+ {
+  "a": "m-SeL66z4-U",
+  "b": "_TNUWr8KOZo",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "apology song, indoor dog scenes vs yard scenes, different animation"
+ },
+ {
+  "a": "jhDCalDNImk",
+  "b": "oc4ktZhyMM4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shares ice-cream cart shots; B adds polar bear close-ups, 4 s longer, shots reordered"
+ },
+ {
+  "a": "m-SeL66z4-U",
+  "b": "c9J0zTZ5BtE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same characters, length; dog-and-boy shot shared, door and dog close-up shots differ or reordered"
+ },
+ {
+  "a": "0SfSDljrBIA",
+  "b": "iNdoAru67ks",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "guess-the-egg template, crocodile vs bee hatching"
+ },
+ {
+  "a": "zqkhW5v7rBs",
+  "b": "TakEMK2RCcA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "guess-the-egg template, caterpillar vs dragon"
+ },
+ {
+  "a": "QBNMmNHsnvs",
+  "b": "RipY0DUm73k",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "tidy-up song, different scenes and characters"
+ },
+ {
+  "a": "ioPCCpJnJzs",
+  "b": "xBQvLx6XADA",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "apology song, dog scenes vs yard scenes"
+ },
+ {
+  "a": "EfXUd_qHWAI",
+  "b": "Cbv6_XzbQJE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same mom and baby bath shots and length; some shots differ or reordered"
+ }
+]

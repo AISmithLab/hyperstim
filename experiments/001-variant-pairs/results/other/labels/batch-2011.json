@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mq0ZB36R-LA",
+  "b": "uHq-clj57BU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same newborn scenes (grandma in chair, kids), redone with night lighting and new pajamas; B twice as long"
+ },
+ {
+  "a": "DK_AjcFMifE",
+  "b": "p5T0hZoIpqs",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation (bedroom with doctor vs playground and garden)"
+ },
+ {
+  "a": "5VN6LjRW7LU",
+  "b": "RbBxQvmyGdM",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Catch-the-treat finger family series; different shots and family scenes in the frames"
+ },
+ {
+  "a": "-mD5EhJ8M7o",
+  "b": "y-mzDmFdY0s",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different version (nighttime toys vs farm pigs)"
+ },
+ {
+  "a": "oSNdO4E_yXo",
+  "b": "-X_yCnl8pE8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B longer (333 vs 170) shares the farmer-with-sack shot, adds market scenes"
+ },
+ {
+  "a": "UpqVkcLKYoI",
+  "b": "eUVOZlVYfTE",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a compilation starting with the ice cream song"
+ },
+ {
+  "a": "p5T0hZoIpqs",
+  "b": "2NzquC72ObY",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation (playground monkeys vs farm animals)"
+ },
+ {
+  "a": "-mD5EhJ8M7o",
+  "b": "b3bRyiCnTEo",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different version (nighttime vs scary storm)"
+ },
+ {
+  "a": "AGRTFuP7m2s",
+  "b": "oSNdO4E_yXo",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation (picnic vs farm pond)"
+ },
+ {
+  "a": "UPFo2S_8Rpo",
+  "b": "KxciLAIGmkk",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "two different shorts with the same baby on a farm"
+ }
+]

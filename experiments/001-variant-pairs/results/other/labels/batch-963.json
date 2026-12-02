@@ -1,0 +1,44 @@
+[
+ {
+  "a": "8Cc4CkJbNSQ",
+  "b": "Dxi7cN7HAzs",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "two compilations sharing octopus doctor and shark segments; lengths 609 vs 466 s"
+ },
+ {
+  "a": "fpgs6d2ik7c",
+  "b": "FXkdMUGsMME",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "boo boo song on the same clinic set; animated sharks in A, plush shark in B, different shots"
+ },
+ {
+  "a": "7kEEicTHBIU",
+  "b": "Dxi7cN7HAzs",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "two compilations sharing octopus and shark segments; 544 vs 466 s"
+ },
+ {
+  "a": "8Cc4CkJbNSQ",
+  "b": "7kEEicTHBIU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "two compilations with identical octopus doctor segments; 609 vs 544 s"
+ },
+ {
+  "a": "BP_dloewyeQ",
+  "b": "8Cc4CkJbNSQ",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "compilations sharing the octopus doctor segment; A also has outdoor hand footage"
+ },
+ {
+  "a": "cKD-RqcBd9c",
+  "b": "xO_OmSVtiQY",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "long compilations; B shares octopus and hand segments, A shows farm footage; Baby Shark likely in both"
+ }
+]

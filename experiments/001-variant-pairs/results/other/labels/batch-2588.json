@@ -1,0 +1,72 @@
+[
+ {
+  "a": "is2bn6_tALA",
+  "b": "5xoftl5u8HE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different books"
+ },
+ {
+  "a": "OyK37TbcetQ",
+  "b": "oPP5S5mAW3o",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same read-aloud, vertical letterbox version, shorter"
+ },
+ {
+  "a": "f-XaH6DvEtw",
+  "b": "kbE0LXQ_PmI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different books"
+ },
+ {
+  "a": "GshF74Z6MKg",
+  "b": "z_d_CjCyjUM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different books"
+ },
+ {
+  "a": "JZQ3Or84G9U",
+  "b": "zSnvPXL2Kp0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same book Madeline, different video"
+ },
+ {
+  "a": "VuR9PcfcWjw",
+  "b": "feWgXH65t4w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different books"
+ },
+ {
+  "a": "e78RFp6O7w0",
+  "b": "lOSmLWHSOLo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different author readings"
+ },
+ {
+  "a": "aTS3D0DdvBw",
+  "b": "vXh-U2DqyqI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different author readings"
+ },
+ {
+  "a": "uZwK3eWwEUQ",
+  "b": "6jytXlhoWgY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different books"
+ },
+ {
+  "a": "GafVffqmBp0",
+  "b": "6jytXlhoWgY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different books"
+ }
+]

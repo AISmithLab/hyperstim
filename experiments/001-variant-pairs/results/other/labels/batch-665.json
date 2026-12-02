@@ -1,0 +1,72 @@
+[
+ {
+  "a": "PohOBPJmUEw",
+  "b": "ziQFhrYkuIA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "bus song series, same bus set; wipers vs cat verse, different shots"
+ },
+ {
+  "a": "BCvabKmPIhM",
+  "b": "vnadh8gYqyg",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "compilation vs single; shared monkey characters in thumbnail, frames not matching"
+ },
+ {
+  "a": "RJllgmD5PO0",
+  "b": "NU1NXhRmXVU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots and poses in all frames; B 1 s shorter"
+ },
+ {
+  "a": "-26WqQLXdr0",
+  "b": "sHf8WMTUeM8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "compilation vs single; B is a different animation (pink bedroom) of the song"
+ },
+ {
+  "a": "NgUsdiZ5bas",
+  "b": "E6yGP22QnuI",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "single vs compilation; frames do not match at sampled points"
+ },
+ {
+  "a": "xcURNtLlZsQ",
+  "b": "Rg-BEp_fGyc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "cow song shorts, same farm set and characters; different shots"
+ },
+ {
+  "a": "wbkVKPPuyF0",
+  "b": "SDd7vEd8iUc",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B compilation includes A's fishing scene with dad"
+ },
+ {
+  "a": "GP7UeVi753c",
+  "b": "vU5AkdEPRA0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "shorts series, wash face vs eating; different content"
+ },
+ {
+  "a": "PfipNzvD1K4",
+  "b": "d_qT-Dkhfks",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same dad baking set; some shots look shared, others different"
+ },
+ {
+  "a": "uGG1xsI8eVg",
+  "b": "MDSccRl405w",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "ducks song shorts, same duck costume boy and set; different shots"
+ }
+]

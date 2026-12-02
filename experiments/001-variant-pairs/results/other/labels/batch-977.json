@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BVdV4RsCIBY",
+  "b": "XIKMNbTtPMU",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same host and ice cream series, different content"
+ },
+ {
+  "a": "i31Yhb2SW_I",
+  "b": "qf5Pyneh6_8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Doctor Tenny series; B is a split-screen short with Baby Shark, different footage"
+ },
+ {
+  "a": "i31Yhb2SW_I",
+  "b": "mNTvAHhVX2c",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Doctor Tenny series; B is a split-screen short with Baby Shark, different footage"
+ },
+ {
+  "a": "6wOubZCmQFg",
+  "b": "VXrV8eF6sWU",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "'No more...' series, same host, different footage"
+ },
+ {
+  "a": "XIHOVeiU0PA",
+  "b": "7YFmZX9OIJk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song; short has framed close-ups, long video star background, different footage"
+ },
+ {
+  "a": "27H4qISTo_k",
+  "b": "XIKMNbTtPMU",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "ice cream series, same host, different footage"
+ },
+ {
+  "a": "C3prEyr_0Hw",
+  "b": "VUCms5fsXTk",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "both Baby Shark songs, different footage and backgrounds"
+ },
+ {
+  "a": "YvywbPWj6r0",
+  "b": "T_RF86Ao7mA",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "different topics and footage, same host"
+ },
+ {
+  "a": "pPjVcKYwZjY",
+  "b": "CVw7i-KakQM",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "fire drill vs fire truck song, different footage"
+ },
+ {
+  "a": "_C0EKPiP6l0",
+  "b": "XtbV637HZN0",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "farm chores series with the same host, different footage"
+ }
+]

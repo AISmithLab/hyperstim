@@ -1,0 +1,12 @@
+[
+ {"a": "uT1JkIbAwYE", "b": "u23QeiPMJFA", "label": "same-song", "confidence": 0.85, "note": "same song; old spider animation vs new blue character, different shots"},
+ {"a": "Nxk-hVqLiUg", "b": "hq54UzovyM8", "label": "same-song", "confidence": 0.8, "note": "remix: beach papa shark scenes vs new family scenes; different animation"},
+ {"a": "lVVcLLXuRk0", "b": "uAhuTFGMdQY", "label": "re-edit", "confidence": 0.65, "note": "same length; 1/2 and 3/4 frames identical, 1/4 shot differs (boy with cap vs girl in ball pit)"},
+ {"a": "7E8O3DLStVk", "b": "DS5k-b2-ioA", "label": "same-song", "confidence": 0.8, "note": "same song; spider in garden vs blue acorn character, different animation"},
+ {"a": "3c6fOllzZhI", "b": "7eDe3scSswc", "label": "re-edit", "confidence": 0.5, "note": "same thumbnail and sofa shot, other frames differ; may be shorter recut or different animation"},
+ {"a": "-DcE0l9AFzM", "b": "Ja4186X5jsQ", "label": "unrelated", "confidence": 0.85, "note": "different songs and scenes"},
+ {"a": "LIY8eV3Vu9E", "b": "oMUC6lawmLI", "label": "re-edit", "confidence": 0.6, "note": "same Johny Johny grandpa shots; slime vs gumball color inserts, balloons added in one shot"},
+ {"a": "9NKiSdAynFM", "b": "txdOsI9skc0", "label": "unrelated", "confidence": 0.9, "note": "different songs and scenes"},
+ {"a": "bSXE3IIYgj4", "b": "TDvkOpWxsX8", "label": "re-edit", "confidence": 0.55, "note": "same short and title; sleeping baby shot shared, phone screen content and one shot differ"},
+ {"a": "NQQMBQFye3E", "b": "6NhJo3asKqg", "label": "re-edit", "confidence": 0.55, "note": "same length; daddy shark beach shot shared; B has logo intro and underwater baby shots instead of papa shark"}
+]

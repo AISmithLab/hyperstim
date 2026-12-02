@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_U_g14PqO-s",
+  "b": "k-BNzvpCTvc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Gecko's Garage episodes, different trucks and scenes"
+ },
+ {
+  "a": "Wd0zjE79aS4",
+  "b": "-FSNJLV5bgk",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "952s compilation vs 194s Wheels On The Bus song likely contained in it"
+ },
+ {
+  "a": "aomdqSMh5Wk",
+  "b": "41PpUHxVg_E",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Buster episodes, different scenes"
+ },
+ {
+  "a": "TONsXtwWT34",
+  "b": "aAvb6SPzYUo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy episodes, different animals"
+ },
+ {
+  "a": "rfRn5sAOb-8",
+  "b": "lsFSI3ZarsU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 frame and end card identical, 1/4 frame differs; maybe partly shared footage"
+ },
+ {
+  "a": "0KSXh9HXBEo",
+  "b": "wzUWzj0N450",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same candy shop and car shots at 1/4, 1/2; only end screen and thumbnail differ"
+ },
+ {
+  "a": "W5cq1ymGulU",
+  "b": "Yj9rCW0Nm30",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Gecko's Garage counting songs, different scenes"
+ },
+ {
+  "a": "0KSXh9HXBEo",
+  "b": "zSXGjEtVCVU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Buster episodes, different scenes"
+ },
+ {
+  "a": "p2_3rhU68rI",
+  "b": "5B_jeoQFwnQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length; sheep and foam pit shots identical, 1/4 frame differs (farm vs ball pit)"
+ },
+ {
+  "a": "YzE8YaeepJA",
+  "b": "1vR5UtFmEK0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different animation and length"
+ }
+]

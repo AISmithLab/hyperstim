@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8P53wZXfrQw",
+  "b": "Ff6MMX_TELk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title, thumbnail and length; frames differ at each point, B has shop shot where A has intro"
+ },
+ {
+  "a": "7X5tkwj6hZ4",
+  "b": "WKEZlage0h0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "3-JYNPK_e6g",
+  "b": "k-fEh8wYUaI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 identical, thumbnail differs; 1/4 shows intro in B, close-up in A"
+ },
+ {
+  "a": "HEHexcVNbwQ",
+  "b": "t88qPz1xaNs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and length (2021 vs 2022 cut of Techno Trouble); frames differ, cage shot in both"
+ },
+ {
+  "a": "HEHexcVNbwQ",
+  "b": "rmfnBISUqeM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "FAwM8qqFJQM",
+  "b": "t88qPz1xaNs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail, retitled"
+ },
+ {
+  "a": "7X5tkwj6hZ4",
+  "b": "N6_4QGOE16M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "YTGrhGIj3KA",
+  "b": "WKEZlage0h0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "FAwM8qqFJQM",
+  "b": "rmfnBISUqeM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "N6_4QGOE16M",
+  "b": "WKEZlage0h0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ }
+]

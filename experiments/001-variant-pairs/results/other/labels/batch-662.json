@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rVJCOQxxTF0",
+  "b": "CKsDj33hpAQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames"
+ },
+ {
+  "a": "0qy77Zz0xiw",
+  "b": "tD2kKust7sU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames"
+ },
+ {
+  "a": "5JqmfnrBmBU",
+  "b": "PlqTxPBe3l4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames"
+ },
+ {
+  "a": "dvR92_FatRI",
+  "b": "A0bihKDg58w",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same lego shape game template; red robot in A, blue truck with grey robots in B"
+ },
+ {
+  "a": "VoaHGpTOcDI",
+  "b": "A0bihKDg58w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Shared blue truck and stack shot; B has grey robots, Help Baby dialog, other later shots"
+ },
+ {
+  "a": "VoaHGpTOcDI",
+  "b": "d6oBhSFOZIg",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same lego game shots mirrored (stack and truck swap sides), red flash added; 3/4 differs"
+ },
+ {
+  "a": "Pt3AZN3n2xU",
+  "b": "E7kS70tiS6w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same baby-care shots in a different order; B adds a frozen ice scene ('Version 2')"
+ },
+ {
+  "a": "d6oBhSFOZIg",
+  "b": "A0bihKDg58w",
+  "label": "re-skin",
+  "confidence": 0.45,
+  "note": "Mirrored layout of the same lego game; B has grey robots and Help Baby dialog; unclear"
+ },
+ {
+  "a": "pC1ApsWKRcU",
+  "b": "wiVXbHG49rY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same characters and bathroom set, different scenes (brushing vs doctor checkup)"
+ },
+ {
+  "a": "5ZSXhD4sWAA",
+  "b": "PSt1XfUJul0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same thumbnail pose; B is 6 s longer with other scenes (+ more baby songs)"
+ }
+]

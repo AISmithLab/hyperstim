@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uu-HO-jRNd0",
+  "b": "wHkyK--JLb8",
+  "label": "captions",
+  "confidence": 0.75,
+  "note": "same beach footage, lyric text added on B"
+ },
+ {
+  "a": "pTF3ot5RJbM",
+  "b": "RoFWJwUwkyM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same Lego emotion series, different content"
+ },
+ {
+  "a": "pTF3ot5RJbM",
+  "b": "6_OKHis0S4Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same Lego emotion series, different content"
+ },
+ {
+  "a": "pZGJVzc7Qc4",
+  "b": "L9OwfMPxNwk",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same audio episode, different still card"
+ },
+ {
+  "a": "IU632wBpS4o",
+  "b": "6_OKHis0S4Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same Lego emotion series, different content"
+ },
+ {
+  "a": "bgBm0IMfi90",
+  "b": "HHruPfA5xX8",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same kids dance footage, different on-screen text"
+ },
+ {
+  "a": "2XPuMC-v7sc",
+  "b": "0xlmA_wr0KM",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same puppet footage; B is a compilation"
+ },
+ {
+  "a": "pTF3ot5RJbM",
+  "b": "IU632wBpS4o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same Lego emotion series, different content"
+ },
+ {
+  "a": "RoFWJwUwkyM",
+  "b": "6_OKHis0S4Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same Lego emotion series, different content"
+ },
+ {
+  "a": "0TupJvX_LRE",
+  "b": "HHruPfA5xX8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "similar dance grid footage, different text and length"
+ }
+]

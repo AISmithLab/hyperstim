@@ -1,0 +1,72 @@
+[
+ {
+  "a": "n1QK0hB-fDo",
+  "b": "QDVo0nwBd6E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same dollhouse series; Christmas episode with different rooms and story"
+ },
+ {
+  "a": "Gkfyuk-MbNk",
+  "b": "yafx9jPzBnI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "90kzT1CVeOE",
+  "b": "wV-UedW363g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "90kzT1CVeOE",
+  "b": "n1QK0hB-fDo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "90kzT1CVeOE",
+  "b": "i7PPyTEnqWI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "90kzT1CVeOE",
+  "b": "Kt0-1oaPZXw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "90kzT1CVeOE",
+  "b": "Tu4CbRQjQ7s",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "qdXx2NktcLs",
+  "b": "A2eFl2dKbA4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same bedroom-with-train set, 2021 episode has crocodile in it; other shots differ"
+ },
+ {
+  "a": "Tu4CbRQjQ7s",
+  "b": "A2eFl2dKbA4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same dollhouse set and characters, different hiding story and shots"
+ },
+ {
+  "a": "QDVo0nwBd6E",
+  "b": "A2eFl2dKbA4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same dollhouse set and characters, different hiding story and shots"
+ }
+]

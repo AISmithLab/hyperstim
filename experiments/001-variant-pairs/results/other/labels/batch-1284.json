@@ -1,0 +1,72 @@
+[
+ {
+  "a": "a1uS-uZrxXM",
+  "b": "E6Qw14qYTIg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, same length; three frames match, 3/4 frame differs (sheep at wall vs farmer on tractor), maybe shots swapped"
+ },
+ {
+  "a": "hySjG39WqjY",
+  "b": "OaIOUn2ey-s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames throughout, only title changed"
+ },
+ {
+  "a": "sRKre7N1LeM",
+  "b": "F1YtUBJs2vk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same rings short, frames identical, new title"
+ },
+ {
+  "a": "ylcYXEJp2Jo",
+  "b": "_QTa7nlKl-c",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same kite short, frames identical, new title"
+ },
+ {
+  "a": "b51y2ihD79o",
+  "b": "y8t8Iy90DIA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Round 1 vs Round 2 of a Mossy Bottom Mayhem series, different content"
+ },
+ {
+  "a": "F1YtUBJs2vk",
+  "b": "GHn5Re-c6t8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, thumb and 1/2 frames match, 1/4 and 3/4 show different rings shots; possibly re-cut"
+ },
+ {
+  "a": "Jk9W-nFXNeQ",
+  "b": "y8t8Iy90DIA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Mossy Bottom Mayhem episodes sharing series branding"
+ },
+ {
+  "a": "03qCftz4Py8",
+  "b": "DAayhl6JDn4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learning Time with Timmy episodes, different character introduced, same outro"
+ },
+ {
+  "a": "nlgpOsl4djI",
+  "b": "RWTsm9QNuhY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same trailer and length, B is vertical crop with subtitles; frames at positions differ"
+ },
+ {
+  "a": "5fZo8rgqYaA",
+  "b": "_PPKfHSOh-g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same shot put short, frames identical, new title"
+ }
+]

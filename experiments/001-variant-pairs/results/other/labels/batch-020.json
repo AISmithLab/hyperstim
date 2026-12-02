@@ -1,0 +1,23 @@
+[
+ {
+  "a": "cScaDRGYwh8",
+  "b": "VmKgQMDDYc0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "senses lessons on one template; share the same guest song clip, otherwise sight vs touch content"
+ },
+ {
+  "a": "3dJgWyLrGyk",
+  "b": "enkwyfFNJdo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "pumpkin lessons on one template; share the same guest song clip, otherwise different content"
+ },
+ {
+  "a": "TRwW2PksFUs",
+  "b": "enkwyfFNJdo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "pumpkin lessons on one template; share the same guest song clip, otherwise different content"
+ }
+]

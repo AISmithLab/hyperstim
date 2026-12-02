@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YPCROhz3DHI",
+  "b": "GL1DFjbPFv4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only title differs"
+ },
+ {
+  "a": "ZFFTpLQK8Io",
+  "b": "7Hgjz188MNE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same kitty game short template, alphabet vs bandage colors"
+ },
+ {
+  "a": "rXENyrsz2aI",
+  "b": "On2kK20tR_Q",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same jar scene poses, ant swapped for ladybug, new background tree; other frames differ"
+ },
+ {
+  "a": "C_dDAopdxok",
+  "b": "GEqQ6alL6tE",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "Same frames at 1/4, 1/2; new thumbnail; 3/4 slightly different moment"
+ },
+ {
+  "a": "9BzDdDnzm4A",
+  "b": "0j_TR4GASmE",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same song, toy scene redrawn with new outfits; one frame identical, other shots differ"
+ },
+ {
+  "a": "DnjFe-nlwwU",
+  "b": "EwfFQIHWydE",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "Same frames, 'ON' text added; hand missing in one shot"
+ },
+ {
+  "a": "CUk2w0O6JWk",
+  "b": "cV00d8kCU3w",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames at 1/4, 1/2, 3/4 identical; different thumbnail"
+ },
+ {
+  "a": "8PtgsrTCPl0",
+  "b": "VYTw904CyNw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Kitty safety rules series, different situations"
+ },
+ {
+  "a": "RmXhrpAu-0s",
+  "b": "8PtgsrTCPl0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Kitty safety rules series, different situations"
+ },
+ {
+  "a": "inx0M5jz_Hc",
+  "b": "aJtLJ4YgOVo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same zoo setting and characters, different shots; giraffe recolored"
+ }
+]

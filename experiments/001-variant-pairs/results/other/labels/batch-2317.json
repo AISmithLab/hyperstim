@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HdM8LCkHPjA",
+  "b": "fPldl7uLEzE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots of Humpty Dumpty, frames identical"
+ },
+ {
+  "a": "8xBN_49RWew",
+  "b": "jo309v_q0JY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same elephant and mouse soccer shots"
+ },
+ {
+  "a": "1K8XoWykusc",
+  "b": "zlFdsl9hb6k",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "alphabet letter shorts, different letters"
+ },
+ {
+  "a": "0VzKR4EdK7Y",
+  "b": "r_5kUPtIADQ",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ },
+ {
+  "a": "WoHKtaEhuyU",
+  "b": "r_5kUPtIADQ",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ },
+ {
+  "a": "K-Tcdido8Gc",
+  "b": "HgGBfZUF-QM",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short panda clip vs 924 s compilation"
+ },
+ {
+  "a": "a4GAa820fX0",
+  "b": "HdM8LCkHPjA",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ },
+ {
+  "a": "X0h7F57MoZo",
+  "b": "WoHKtaEhuyU",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ },
+ {
+  "a": "0VzKR4EdK7Y",
+  "b": "WoHKtaEhuyU",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ },
+ {
+  "a": "daIo4oC8_uc",
+  "b": "WoHKtaEhuyU",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ }
+]

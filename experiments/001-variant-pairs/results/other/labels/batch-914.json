@@ -1,0 +1,44 @@
+[
+ {
+  "a": "46SY4mxlF74",
+  "b": "Wuav6ZmLOZQ",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "same toy model but different colors, frame, balls and length"
+ },
+ {
+  "a": "2zRpsUsGzzc",
+  "b": "lAy1xZn4CI0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same toy model, different frame color and balls; B much shorter"
+ },
+ {
+  "a": "s-d7nldmQKk",
+  "b": "ff4Pf_RMRo0",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same toy, layout and end-card timing; green stars recolored red"
+ },
+ {
+  "a": "PD5EXPrG5dg",
+  "b": "46SY4mxlF74",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "same toy model, different body colors, balls vs stars, lengths differ"
+ },
+ {
+  "a": "46SY4mxlF74",
+  "b": "fyJRabsyDyI",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "same toy model, different colors, background and balls"
+ },
+ {
+  "a": "46SY4mxlF74",
+  "b": "zPioYNIt_0c",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "same toy model, different colors, background and balls"
+ }
+]

@@ -1,0 +1,6 @@
+[
+{"a":"xeB1qhd2BRQ","b":"cdsR7GYDdnc","label":"re-edit","confidence":0.5,"note":"same thumbnail and intro, different shots at 1/2 and 3/4; maybe reordered shots, maybe different animation"},
+{"a":"zBMpJYeNSw8","b":"0NzWukhGeVA","label":"re-edit","confidence":0.55,"note":"same dance shots at 1/4 and 3/4, a different character shot at 1/2; likely shots swapped"},
+{"a":"bfu0oFiH1Wo","b":"zBMpJYeNSw8","label":"same-song","confidence":0.5,"note":"same song; A shows only Pocoyo dancing alone, B other characters and scenes"},
+{"a":"bfu0oFiH1Wo","b":"0NzWukhGeVA","label":"same-song","confidence":0.5,"note":"same song; A shows only Pocoyo dancing alone, B other characters and scenes"}
+]

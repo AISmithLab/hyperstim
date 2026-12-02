@@ -1,0 +1,30 @@
+[
+ {
+  "a": "C81PjGBMrCE",
+  "b": "1rzMcFjwGmo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different letters (I vs J) of the ABC series template"
+ },
+ {
+  "a": "C81PjGBMrCE",
+  "b": "GmYFI-HBRXI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different letters (I vs O) of the ABC series template"
+ },
+ {
+  "a": "3I-y12LLH-k",
+  "b": "6dxc8_Fh6LI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different letters (G vs N) of the ABC series template"
+ },
+ {
+  "a": "6dxc8_Fh6LI",
+  "b": "qX3yx-o7sA8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different letters (N vs H) of the ABC series template"
+ }
+]

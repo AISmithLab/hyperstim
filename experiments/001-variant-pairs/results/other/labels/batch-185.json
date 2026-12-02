@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WC55i6mZCLE",
+  "b": "n0HdM4quN3g",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "compilations sharing Pocahontas story; different other stories (Snow White vs Shrek etc.)"
+ },
+ {
+  "a": "pRdhKGJUNUs",
+  "b": "ENFcFFUfwuY",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "compilations sharing Peter Pan story (same ship frame at 1/4); other stories differ"
+ },
+ {
+  "a": "O5miVCRLK4Y",
+  "b": "-jGPF4FZqaA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, identical frames at 1/4, 1/2, 3/4; only thumbnail redrawn"
+ },
+ {
+  "a": "O5miVCRLK4Y",
+  "b": "UeT-Qp9rqbo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, identical frames at 1/2 and 3/4; 1/4 shows a different shot (Mulan close-up); maybe a shot swapped"
+ },
+ {
+  "a": "fINwZrDsZRE",
+  "b": "67p5Gt-33c0",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "compilations of ~21 min sharing the lead story; other stories in the compilation differ"
+ },
+ {
+  "a": "70SWO_ScxCc",
+  "b": "aqLFVrggbG4",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "compilations sharing Selfish Giant lead story (same 1/4 frame); later stories differ"
+ },
+ {
+  "a": "Fm4K-tRsnF0",
+  "b": "OQ7DIAKvyPU",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "compilations of ~21 min sharing the lead story; other stories in the compilation differ"
+ },
+ {
+  "a": "KU2ZwzdEkEo",
+  "b": "f5wJAj-DAZg",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "compilations of ~21 min sharing the lead story; other stories in the compilation differ"
+ },
+ {
+  "a": "R5IUvn-RK4k",
+  "b": "wrs0p9swhhM",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "compilations of ~21 min sharing the lead story; other stories in the compilation differ"
+ },
+ {
+  "a": "s1c2C_ncD-c",
+  "b": "Ts4TIuEFDTc",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "compilations of ~21 min sharing the lead story; other stories in the compilation differ"
+ }
+]

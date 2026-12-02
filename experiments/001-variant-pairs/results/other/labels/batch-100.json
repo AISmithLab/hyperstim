@@ -1,0 +1,100 @@
+[
+ {
+  "a": "YxNuZczks_Y",
+  "b": "bhmBujAMN1o",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode; 1/2 frame identical, 1/4 and 3/4 show other scenes, possibly reordered"
+ },
+ {
+  "a": "ZxSs--Ii70g",
+  "b": "halkNjw81tA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode, 1/2 and 3/4 identical; 1/4 differs slightly"
+ },
+ {
+  "a": "s5FmQKwCZNc",
+  "b": "halkNjw81tA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode; 1/4 matches, 1/2 and 3/4 show other scenes"
+ },
+ {
+  "a": "n91vvLSzG6s",
+  "b": "lCU-oJecPfQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same episode, 1/4, 1/2, 3/4 frames identical; new thumbnail"
+ },
+ {
+  "a": "n91vvLSzG6s",
+  "b": "sIgIyD7noH4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode; 1/2 identical, 1/4 and 3/4 show other scenes"
+ },
+ {
+  "a": "o8xy1vXyO2E",
+  "b": "zkFshsAKZ-M",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "same episode title, but no frames match; likely shifted or reordered"
+ },
+ {
+  "a": "s1pkJ_5upZk",
+  "b": "05TaUpu-Jtk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode; 3/4 identical, other frames show other scenes"
+ },
+ {
+  "a": "3Ival0DXjA0",
+  "b": "TvU4RGp7WAo",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, 1/4 and 3/4 identical, 1/2 same scene"
+ },
+ {
+  "a": "InGImXphsxU",
+  "b": "lPfMsG5sUAY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode, 1/2 and 3/4 identical; 1/4 differs"
+ },
+ {
+  "a": "InGImXphsxU",
+  "b": "Vaq6lQZLbZI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode, 3/4 identical, 1/2 same scene; 1/4 differs"
+ },
+ {
+  "a": "2vIZE6dXyuk",
+  "b": "sIgIyD7noH4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode, 1/2 and 3/4 identical; 1/4 differs"
+ },
+ {
+  "a": "2vIZE6dXyuk",
+  "b": "lCU-oJecPfQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode; 1/2 identical, 1/4 and 3/4 show other scenes"
+ },
+ {
+  "a": "HDXfYo9vxxg",
+  "b": "sIgIyD7noH4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode, 1/2 and 3/4 identical; 1/4 differs"
+ },
+ {
+  "a": "HDXfYo9vxxg",
+  "b": "lCU-oJecPfQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode; 1/2 identical, 1/4 and 3/4 show other scenes"
+ }
+]

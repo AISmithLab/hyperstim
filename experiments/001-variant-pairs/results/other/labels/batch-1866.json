@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9BZ8CodvQJc",
+  "b": "MHel5hx69s0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Drawing series template; drawing Shiny vs Big Boo, different drawings"
+ },
+ {
+  "a": "4DEqLGYJ0Fs",
+  "b": "9BZ8CodvQJc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Drawing series template; drawing Iris vs Shiny, different drawings"
+ },
+ {
+  "a": "neRATmg-uQU",
+  "b": "5p_4SramAvA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Drawing series template; drawing Hopper vs Turbo, different drawings"
+ },
+ {
+  "a": "4DEqLGYJ0Fs",
+  "b": "MHel5hx69s0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Drawing series template; drawing Iris vs Big Boo, different drawings"
+ },
+ {
+  "a": "4DEqLGYJ0Fs",
+  "b": "62Mw6fky6qI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Drawing series template; Iris vs Big Boo (different pose), new intro style in B"
+ },
+ {
+  "a": "MHel5hx69s0",
+  "b": "eCP-X033Kyk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Drawing series template; Big Boo vs Hopper, different drawings"
+ },
+ {
+  "a": "MHel5hx69s0",
+  "b": "62Mw6fky6qI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Drawing series template; Big Boo with apple vs Big Boo different pose; different drawing"
+ },
+ {
+  "a": "WsLYkCqrgc0",
+  "b": "UtHUGd-dd1Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Vertical shorts framing of different full episodes (experiment vs laughing)"
+ },
+ {
+  "a": "9BZ8CodvQJc",
+  "b": "pNRQc59mD7c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Drawing series; Shiny in different pose, newer intro and end card; drawing redone"
+ },
+ {
+  "a": "dBGSh_lgj3I",
+  "b": "0WHtr3RBAmo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Shorts drawing template; Iris vs Turbo, different drawings"
+ }
+]

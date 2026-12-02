@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LqHr9JJq20g",
+  "b": "k4qwHtUL9uY",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "PckDYwhglP0",
+  "b": "i5cb1RTOevw",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "WWM0L6aAi1A",
+  "b": "mVktEUKBAfQ",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "WWM0L6aAi1A",
+  "b": "eUq7DYlw70A",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "X97DipQQ0n0",
+  "b": "zZ3hSDXlHao",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "sJ6kKaRP8QY",
+  "b": "X97DipQQ0n0",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "eUq7DYlw70A",
+  "b": "mVktEUKBAfQ",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "ocqwZqzmxFw",
+  "b": "wzWmsSqokPI",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "sJ6kKaRP8QY",
+  "b": "zZ3hSDXlHao",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "okFRiBdbbzM",
+  "b": "2drNSUPXJN8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same live-action series template (presenter, puppet, Incy song), different city episode content"
+ }
+]

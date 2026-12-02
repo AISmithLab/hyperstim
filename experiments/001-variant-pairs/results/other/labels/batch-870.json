@@ -1,0 +1,72 @@
+[
+ {
+  "a": "F8oZAPFEUss",
+  "b": "CqC6WuB3LBk",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Blippi live-action song vs CoComelon Halloween bus song; different footage"
+ },
+ {
+  "a": "t4KYAXW0i-U",
+  "b": "E2e5EqkPCUg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "CoComelon JJ episodes, different content"
+ },
+ {
+  "a": "fPh5pq_ArdU",
+  "b": "1tB3hEeVO3Y",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different CoComelon shorts: girl on bike vs Cody and JJ with bus"
+ },
+ {
+  "a": "LGgHUIZCmpU",
+  "b": "BmTud7-ALD8",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "CoComelon animation short vs toy play bus video"
+ },
+ {
+  "a": "BQRaac0POGU",
+  "b": "OtkUAi1QX7Q",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "both Wheels on the Bus, different CoComelon animation and characters"
+ },
+ {
+  "a": "LE2j2Xvy7rA",
+  "b": "3UG2mi8CSkg",
+  "label": "captions",
+  "confidence": 0.65,
+  "note": "same shark costume shots; B adds big SHARK/DOO lyric text, different thumbnail"
+ },
+ {
+  "a": "mLbCwFB1mWQ",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "CoComelon animation vs real popsicle footage"
+ },
+ {
+  "a": "1c4uTlJnnjw",
+  "b": "WuAIKUabAOg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "both Blippi Wheels on the Bus with same Meekah bus footage; B much longer"
+ },
+ {
+  "a": "VJ8ms89wVCI",
+  "b": "PQwotnuL1Bo",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Lellobee animation vs Blippi live action"
+ },
+ {
+  "a": "5gyuB62a1vk",
+  "b": "Foxj4sEleqE",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "CoComelon animation vs clay/slime ice cream footage"
+ }
+]

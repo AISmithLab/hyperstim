@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Qhm1yViw5n4",
+  "b": "cO_iVKWtY7E",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different songs"
+ },
+ {
+  "a": "OTSpiOwUJHk",
+  "b": "P2EIx-lCIUQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same intro and burger scene; later scenes swapped (different background/crocodile shot)"
+ },
+ {
+  "a": "j2J-Tv5jLXc",
+  "b": "P2EIx-lCIUQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series intro, different content"
+ },
+ {
+  "a": "g8HZcJXGks4",
+  "b": "EJgDBZ5zuD0",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "same series, different songs"
+ },
+ {
+  "a": "wND4jk-n01g",
+  "b": "j2J-Tv5jLXc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series intro, different content"
+ },
+ {
+  "a": "hkDP2IhYJq4",
+  "b": "hykz3oNiG_4",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "same series, different songs"
+ },
+ {
+  "a": "JBlSwtLoXAc",
+  "b": "wND4jk-n01g",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same series, different songs"
+ },
+ {
+  "a": "vxY08U8mnA4",
+  "b": "JBlSwtLoXAc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "frames identical; title differs"
+ },
+ {
+  "a": "vxY08U8mnA4",
+  "b": "mFXPJIfvqY0",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "frames identical; title differs"
+ },
+ {
+  "a": "ErYZQYYXw2Q",
+  "b": "r1ZvuKdFb8I",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same car and tree scenes; opening and last scene differ"
+ }
+]

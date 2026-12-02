@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Hr4oFn75z8Y",
+  "b": "NVxJHgZUqhs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dot mandala videos: different materials and text"
+ },
+ {
+  "a": "TFl-oKrxJI0",
+  "b": "2OXsMgHzVks",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "44flPM0K_PE",
+  "b": "lwyHruWGgzg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "39vulTUxa-0",
+  "b": "Dc6gTtYAkWw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "RTpepAFMfl4",
+  "b": "OzPIe7scS9o",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same coaster footage in first half; 3/4 frame shows a different painted item"
+ },
+ {
+  "a": "qSdRN26KQ9E",
+  "b": "eWdN_xggK18",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "DAEdgtEvYOE",
+  "b": "SxboLVnNmS0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "E71Scj-RV5s",
+  "b": "ZJkvduGDxZE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, slight timing differences"
+ },
+ {
+  "a": "fwwBQb2qvJ0",
+  "b": "lAJPAnztkYw",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same floating drawing footage; on-screen text differs at 1/4 (Add warm water vs Floating drawing)"
+ },
+ {
+  "a": "pSa49tB5xM8",
+  "b": "ik5UAHP-bL4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ }
+]

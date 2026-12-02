@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8VtIT07kTxc",
+  "b": "PE8YTzs8M3Q",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series/format, different content"
+ },
+ {
+  "a": "YYSLIMVzhUY",
+  "b": "D01BMbG5XCk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and title, republished"
+ },
+ {
+  "a": "PE8YTzs8M3Q",
+  "b": "NqJRs4CvM6M",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series/format, different content"
+ },
+ {
+  "a": "hzFOPGiAA9o",
+  "b": "yfLhqUzGNAg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series/format, different content"
+ },
+ {
+  "a": "ieeXU8zdPLI",
+  "b": "repg3c9Nrdk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series/format, different content"
+ },
+ {
+  "a": "F53kp0SqKPw",
+  "b": "ZTSR-Gklj-8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and title, republished"
+ },
+ {
+  "a": "1PBZ69RERPg",
+  "b": "-OfoYihAUAg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series/format, different content"
+ },
+ {
+  "a": "6vaT013ZkRo",
+  "b": "zN-U9naezjg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series/format, different content"
+ },
+ {
+  "a": "6vaT013ZkRo",
+  "b": "ll1d1EEKm80",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Peppa episodes"
+ },
+ {
+  "a": "6vaT013ZkRo",
+  "b": "SYDjU3hJT9Y",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Peppa episodes"
+ }
+]

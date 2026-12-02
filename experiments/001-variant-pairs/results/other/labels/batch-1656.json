@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yRHP2nzfiAo",
+  "b": "wnFEj5nqzbg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same thumbnail; B is a 5-min compilation with surprise-egg segments; halloween song likely included"
+ },
+ {
+  "a": "-TBXGreLUNg",
+  "b": "hDihuXPtolk",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "both share the halloween house surprise-egg scene; A is a longer compilation with other songs"
+ },
+ {
+  "a": "YT_0gbhbIwo",
+  "b": "R6UpPkNIFrg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "finger family song; A is a 9-min compilation, B the 2-min single"
+ },
+ {
+  "a": "d11hnwiW9w0",
+  "b": "xV1KO1ARg1U",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "same jobs song astronaut shot; B a 6-min compilation adding phonics and other songs"
+ },
+ {
+  "a": "roSAvArefgA",
+  "b": "1SsJzW8avXo",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "same hickory dickory dock opening; B a 9-min compilation with other songs"
+ },
+ {
+  "a": "MdSIQaO4_PI",
+  "b": "yRHP2nzfiAo",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same halloween night song, different animation (ghosts and witch vs trick-or-treat skeleton)"
+ },
+ {
+  "a": "1Icc-pWTpAI",
+  "b": "hDihuXPtolk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "surprise egg bingo series: animal stamps vs halloween eggs, different content"
+ },
+ {
+  "a": "MdSIQaO4_PI",
+  "b": "wnFEj5nqzbg",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same halloween song title; B compilation frames show surprise eggs and mummy, no shared shots seen"
+ },
+ {
+  "a": "d11hnwiW9w0",
+  "b": "Sy-9_HWWQhE",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "same jobs astronaut shot; B a 6-min compilation of jobs songs"
+ },
+ {
+  "a": "M90mLOxbY5c",
+  "b": "VM4euh8QbVo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "both share the blue monster truck shot; A an 11-min compilation, B a 2-min mix"
+ }
+]

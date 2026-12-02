@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gEJSRTr142Y",
+  "b": "BWaWvrWyX9g",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail differs"
+ },
+ {
+  "a": "lKnMf86vbQo",
+  "b": "WYnAn0h-xjY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same art and end shot; 1/4 and 1/2 show different shots (ice cream truck, broccoli vs crane scene)"
+ },
+ {
+  "a": "fjCWsYH3QHA",
+  "b": "fd8nYY1aD1w",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; new thumbnail and title"
+ },
+ {
+  "a": "A7uE9K-TB88",
+  "b": "PvOvzPffNKg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; new thumbnail (hippo) and title"
+ },
+ {
+  "a": "en9DTclIjuw",
+  "b": "MI3AoktQYdw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "XotMJbGtf0c",
+  "b": "BQjegziZX4A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; new thumbnail and title"
+ },
+ {
+  "a": "zsZdphhYj9k",
+  "b": "oWT2E97rMfU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; new thumbnail"
+ },
+ {
+  "a": "d7FTOkW17Bo",
+  "b": "GRaipONUvgQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; new thumbnail and title"
+ },
+ {
+  "a": "X6iJny8ijPA",
+  "b": "BRX4wZ8sRk0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song and art style, but different vegetable characters and shots"
+ },
+ {
+  "a": "-gNbvH-46KU",
+  "b": "hmAdG838gGg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "finger family series template; sports vs fruits content"
+ }
+]

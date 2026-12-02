@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jrI0_3G8CnI",
+  "b": "lWeEsmN910A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same characters and yard set; different songs and shots"
+ },
+ {
+  "a": "tM4kXEKEdvo",
+  "b": "lWeEsmN910A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same characters and yard set; different songs and shots"
+ },
+ {
+  "a": "LcFpHbZqEvU",
+  "b": "-48SscaAB58",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "bus song variants; different shots in same set"
+ },
+ {
+  "a": "9EA0Dzfg6B8",
+  "b": "l7ydDKELE3Q",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 identical; bus shot similar with changed background; 3/4 different parents shot"
+ },
+ {
+  "a": "ltjw0zKbzwc",
+  "b": "l4diV6IK1Y0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared farm footage at shifted times and same cow close-up; one new shot, shorter"
+ },
+ {
+  "a": "-48SscaAB58",
+  "b": "-nIkwhWElr4",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same shark scene and opening; girl swapped for pink-haired boy, similar dance; check"
+ },
+ {
+  "a": "9qroevrAOdU",
+  "b": "xlq-P5Q_V08",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same dad-at-table set and shots; different moments and poses; possibly recut"
+ },
+ {
+  "a": "8-SCxaVpfxw",
+  "b": "gQJTWzNbLq4",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "long compilation vs single song; no shared frames visible"
+ },
+ {
+  "a": "P5xxCgXqmG0",
+  "b": "O8aF99yuU4E",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Baby Shark song; different animation"
+ },
+ {
+  "a": "QfM3s6nguLc",
+  "b": "iHq4dcuJ1Zk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Baby Shark song; different animation, shorter"
+ }
+]

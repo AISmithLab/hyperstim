@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xvZyo6U0JF0",
+  "b": "xME-w_eNeBY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same Bat-Chat format and end screen; different episodes"
+ },
+ {
+  "a": "sh8d6yMQlB0",
+  "b": "Ic7APRQw-fo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Pooh mini episodes, shared end screen"
+ },
+ {
+  "a": "xA6t7zsCjUU",
+  "b": "wqLsgPcyUHk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only end screen changed"
+ },
+ {
+  "a": "I7ObjiJrBxE",
+  "b": "kcXC7hrBsuc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same segment intro, different content"
+ },
+ {
+  "a": "XRwphKKtMCA",
+  "b": "BvQHy5tBch4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Magical Moment episodes"
+ },
+ {
+  "a": "Fuw9lmbZKwE",
+  "b": "O_Z8N4Sy-dM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same drawing footage; A reformatted vertical with blurred sides and text; frame timing differs"
+ },
+ {
+  "a": "3A_3sNaSoiA",
+  "b": "qV63ffZAgW4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same game template, different rounds/scenes per level"
+ },
+ {
+  "a": "o1ERbiFiSMw",
+  "b": "3A_3sNaSoiA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same game template, different rounds/scenes per level"
+ },
+ {
+  "a": "o1ERbiFiSMw",
+  "b": "qV63ffZAgW4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same game template, different rounds/scenes per level"
+ },
+ {
+  "a": "D8mggJIUTQs",
+  "b": "Vxp_PSemJKU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames and thumbnail"
+ }
+]

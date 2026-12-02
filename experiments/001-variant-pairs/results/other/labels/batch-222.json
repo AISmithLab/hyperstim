@@ -1,0 +1,10 @@
+[
+{"a":"ofxjJy8vq4E","b":"qEFttLxjxhE","label":"shared-segments","confidence":0.6,"note":"mashups of borrowed clips; share costume-kid clip, other clips differ"},
+{"a":"yKiOnehEo7I","b":"lN9Wp2JWAKM","label":"shared-segments","confidence":0.6,"note":"mashups sharing the split phone/doctor clip; other clips differ"},
+{"a":"4DeTCOuoAcY","b":"V_Lu0y0j7k8","label":"shared-segments","confidence":0.6,"note":"mashups; costume kid and split clips appear, others differ"},
+{"a":"MRpD6QCmWwU","b":"zCUfDaWV7vc","label":"shared-segments","confidence":0.6,"note":"mashups sharing split phone/doctor clip; other clips differ"},
+{"a":"MRpD6QCmWwU","b":"ldqMZzMbnFo","label":"shared-segments","confidence":0.6,"note":"mashups sharing split phone/doctor clip; similar thumbnails"},
+{"a":"f0yZUG1Mb9U","b":"GbSuqVmMgJo","label":"shared-segments","confidence":0.55,"note":"mashups of borrowed Five Little Monkeys clips, same thumbnail, mostly different clips"},
+{"a":"qQ2CL8lv9n4","b":"hkQoSoaep6Y","label":"shared-segments","confidence":0.55,"note":"mashups sharing costume-kid clip, other clips differ"},
+{"a":"zCUfDaWV7vc","b":"ldqMZzMbnFo","label":"re-edit","confidence":0.55,"note":"split and costume-kid clips shared, one clip swapped; may be reordered mashup"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aQoJuf_NCgo",
+  "b": "WdD-awrfCMs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "counting series: 1-10 vs 11-20, same set and presenter"
+ },
+ {
+  "a": "HpLAckwQtjY",
+  "b": "0uWAlsFbuMw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "animal puzzle quiz template, different animals"
+ },
+ {
+  "a": "JXQjzazUiIE",
+  "b": "0uWAlsFbuMw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "animal puzzle quiz template, sea animals vs other animals"
+ },
+ {
+  "a": "JXQjzazUiIE",
+  "b": "GUQSwtZHJMc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "animal puzzle quiz template, sea vs farm animals"
+ },
+ {
+  "a": "0uWAlsFbuMw",
+  "b": "SfLe9iCcvI4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "animal puzzle quiz template, different animals"
+ },
+ {
+  "a": "Wf_e08cKFkE",
+  "b": "0uWAlsFbuMw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "animal puzzle quiz template, birds vs other animals"
+ },
+ {
+  "a": "GUQSwtZHJMc",
+  "b": "zKBUAwxJr74",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "animal puzzle quiz template, farm vs other animals"
+ },
+ {
+  "a": "HpLAckwQtjY",
+  "b": "JXQjzazUiIE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "animal puzzle quiz template, different animals"
+ },
+ {
+  "a": "OF3IY4qIPP4",
+  "b": "W-KM5TCHev8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "blurred animal quiz template, different animals"
+ },
+ {
+  "a": "w9GePfFg_eo",
+  "b": "zKBUAwxJr74",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "animal puzzle quiz template, different animals"
+ }
+]

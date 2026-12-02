@@ -1,0 +1,37 @@
+[
+ {
+  "a": "o6Or-yAMbZw",
+  "b": "1FnmVwQT1VU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots and captions; only thumbnail differs, 1/2 frame slightly offset"
+ },
+ {
+  "a": "o6Or-yAMbZw",
+  "b": "Z8UfMjK96rc",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots and captions; new thumbnail with black sheep, 1/2 frame slightly offset"
+ },
+ {
+  "a": "a6ng_L1a8T8",
+  "b": "SSOhu51gXdY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, different thumbnail"
+ },
+ {
+  "a": "v--zwPs3Sws",
+  "b": "ZajWUFo5emM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "60xT3o9Z2H4",
+  "b": "1SooBPN-LWo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ }
+]

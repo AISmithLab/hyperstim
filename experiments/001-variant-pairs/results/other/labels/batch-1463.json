@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xL8_rlGNW04",
+  "b": "I4XBfBDu2mo",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a 14 s short (marble run, baby face) cut from or teasing the long compilation"
+ },
+ {
+  "a": "kNBJJmTPR9M",
+  "b": "kpd0mUEjQ44",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, old 2015 animation vs new 2017 characters and bus"
+ },
+ {
+  "a": "duYSOyFdjjY",
+  "b": "k-iGimUl2As",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "two vertical shorts of the same song; frames show similar characters but different shots"
+ },
+ {
+  "a": "HI5upQGIqmY",
+  "b": "YxuyOB2rOzY",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "both have the same Johny Johny door scene; B adds balloons, A uses balls plus Baby Shark; share unclear"
+ },
+ {
+  "a": "57a3zKE9XV8",
+  "b": "0yiUbMd1My0",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "A Ram Sam Sam dance on purple stage reused with Halloween pumpkins and bats; A also has Baby Shark"
+ },
+ {
+  "a": "nPbzmgPWCsY",
+  "b": "6N4mdS3ayFg",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "same balloon Wheels on the Bus and Johny Johny shots; B is a longer compilation adding Baby Shark"
+ },
+ {
+  "a": "-ccCPcujnys",
+  "b": "aY3WYLvRBFU",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation (2016 ducks vs 2019 baby character)"
+ },
+ {
+  "a": "3tcw4RYUIdY",
+  "b": "3fSo72QbZ-M",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs on the same LooLoo characters and set"
+ },
+ {
+  "a": "uUwzOU2FwXo",
+  "b": "oMUC6lawmLI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same Johny Johny door scene; props changed from ball pit and superhero to gumball machine"
+ },
+ {
+  "a": "-__LVrssb_4",
+  "b": "Tm1U4M3Afp8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Wheels on the Bus + Johny Johny with different props (eggs vs color change garage, bus recolored)"
+ }
+]

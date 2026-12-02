@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QihCSUW3Iyg",
+  "b": "hvZfwY22VHE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "LBB Junior original songs, same characters, different songs and scenes"
+ },
+ {
+  "a": "IHSDJdC7rwY",
+  "b": "OuQOrpiCj78",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "LBB Junior original songs, same characters, different songs and scenes"
+ },
+ {
+  "a": "Au0-go_EzmU",
+  "b": "dYomySTyPcU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "LBB Junior original songs, same characters, different songs and scenes"
+ },
+ {
+  "a": "6C1KWI21KYI",
+  "b": "hvZfwY22VHE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "LBB Junior original songs, same characters, different songs and scenes"
+ },
+ {
+  "a": "mmyKUqyRx6g",
+  "b": "pNF-a3XCYfU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Morphle and the Magic Pets episodes, different content"
+ },
+ {
+  "a": "KkGhEGE4uuc",
+  "b": "v29SjPrSJ00",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same LBB Junior characters, different songs and scenes"
+ },
+ {
+  "a": "XDtTGIsGZ9c",
+  "b": "3HfjxX1iSqU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "CoComelon Animal Time episodes, different stories"
+ },
+ {
+  "a": "AWD0FuqyOpw",
+  "b": "BhtlMLQ8bEM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "CoComelon Cody Time episodes, different content"
+ },
+ {
+  "a": "AWD0FuqyOpw",
+  "b": "MohZzFrx_hY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "CoComelon Cody Time episodes, different content"
+ },
+ {
+  "a": "ytYV386oM4M",
+  "b": "v29SjPrSJ00",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same LBB Junior characters, different songs and scenes"
+ }
+]

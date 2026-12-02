@@ -1,0 +1,16 @@
+[
+ {
+  "a": "xlA1tLkQlYA",
+  "b": "wGzaqhD1MpM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ },
+ {
+  "a": "xxqClcDmt7U",
+  "b": "xlA1tLkQlYA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ }
+]

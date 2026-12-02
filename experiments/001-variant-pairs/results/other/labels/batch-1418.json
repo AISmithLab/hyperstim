@@ -1,0 +1,7 @@
+[
+ {"a": "sXlq_zWKHQk", "b": "HmrOBRCC90I", "label": "same-song", "confidence": 0.8, "note": "Same Christmas song, different characters, sets and animation."},
+ {"a": "ZiP8It1Sxp4", "b": "nPbzmgPWCsY", "label": "re-skin", "confidence": 0.5, "note": "Same bus + Johny medley, Halloween vs balloons theme; frames show different scenes, unclear if shared animation."},
+ {"a": "oIzxBo0uaI0", "b": "MuG2xxW6_xY", "label": "same-template", "confidence": 0.8, "note": "Different songs (frogs vs monkeys) with the same series characters."},
+ {"a": "ZiP8It1Sxp4", "b": "-__LVrssb_4", "label": "same-song", "confidence": 0.55, "note": "Same bus + Johny medley, Halloween bus vs surprise-eggs colors bus; no shared shots visible."},
+ {"a": "sUxTSW4hW2g", "b": "VvWdypaifrc", "label": "same-song", "confidence": 0.6, "note": "Baby Shark vs Santa Shark Christmas version; beach scenes with gifts look newly animated, maybe partly shared."}
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "KpYjcn37WSM",
+  "b": "GoM-QwvWCtc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "_eAd1Aho7vc",
+  "b": "9xaXbBmxGC8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different parts of the Puss in Boots short series in the same vertical frame template"
+ },
+ {
+  "a": "AVcRXDjeEGg",
+  "b": "14zMrY0wBEI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "wFS8-QcFx7U",
+  "b": "IKTNqDKP0SI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "BTKv0X__5vM",
+  "b": "Z64M_4Xn84g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "KpYjcn37WSM",
+  "b": "Z64M_4Xn84g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "CWiKNnoOSHk",
+  "b": "IKTNqDKP0SI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ }
+]

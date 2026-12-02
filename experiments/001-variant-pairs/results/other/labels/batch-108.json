@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cv-Ox7g56Nw",
+  "b": "B-knleftwj4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same truck clips and style, same length; truck segments in a different order (title card at 1/4 in one)"
+ },
+ {
+  "a": "XwVv7O4ObrE",
+  "b": "B-knleftwj4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same truck clips and style, same length; truck segments in a different order (title card at 1/4 in one)"
+ },
+ {
+  "a": "U_dd4eu3-R0",
+  "b": "B-knleftwj4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same truck clips and style, same length; truck segments in a different order (title card at 1/4 in one)"
+ },
+ {
+  "a": "PfabEynYTWI",
+  "b": "B-knleftwj4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same truck clips and style, same length; truck segments in a different order (title card at 1/4 in one)"
+ },
+ {
+  "a": "B-knleftwj4",
+  "b": "PVGrR_oHKAw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same truck clips and style, same length; truck segments in a different order (title card at 1/4 in one)"
+ },
+ {
+  "a": "H3Sf3u_MhPE",
+  "b": "B-knleftwj4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only the thumbnail differs"
+ },
+ {
+  "a": "Gv2cChdf7U8",
+  "b": "B-knleftwj4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same truck clips and style, same length; truck segments in a different order (title card at 1/4 in one)"
+ },
+ {
+  "a": "ErPWGbgZvIg",
+  "b": "B-knleftwj4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same truck clips and style, same length; truck segments in a different order (title card at 1/4 in one)"
+ },
+ {
+  "a": "kkymLGSWPy8",
+  "b": "BMzyeQKuCz0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical, same length; new thumbnail and title prefix"
+ },
+ {
+  "a": "D9aF7EhQXzQ",
+  "b": "aDeiJKgQ_h8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical, same length; only thumbnail differs"
+ }
+]

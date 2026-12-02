@@ -1,0 +1,51 @@
+[
+ {
+  "a": "volx6G9kJI4",
+  "b": "RJllgmD5PO0",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same underwater set, thumbnail shark pose matches; boy/red shark vs girl/pink shark, other frames differ"
+ },
+ {
+  "a": "SfnkM7Pr8Ww",
+  "b": "ziQFhrYkuIA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "bus song series; horn vs cat verse, different shots"
+ },
+ {
+  "a": "-26WqQLXdr0",
+  "b": "gZVDOX4VO10",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "A compilation includes B's classroom head-shoulders shots"
+ },
+ {
+  "a": "TRp_aahOJ0Y",
+  "b": "-26WqQLXdr0",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B compilation includes A's classroom head-shoulders shots"
+ },
+ {
+  "a": "xcURNtLlZsQ",
+  "b": "eig-tEAUR6k",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "cow song shorts, same farm set and characters; different shots"
+ },
+ {
+  "a": "xcURNtLlZsQ",
+  "b": "RP_CFrX0Qv4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "cow song shorts, same set; cow shot similar, others differ"
+ },
+ {
+  "a": "MDSccRl405w",
+  "b": "N2UkGUXaKZQ",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "ducks song shorts, same duck costume boy; three vs five ducks, different shots"
+ }
+]

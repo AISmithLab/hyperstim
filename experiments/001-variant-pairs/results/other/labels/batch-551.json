@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4QqlGeWdYkk",
+  "b": "6sBqfw5bISs",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots and shark look; B one second shorter, possibly trimmed"
+ },
+ {
+  "a": "Yidl9ZfuxkY",
+  "b": "h5slaReLZmQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same girl and song; girl-at-fridge shot shared, other shots differ; A has lyric captions"
+ },
+ {
+  "a": "HPoSzXVNkyc",
+  "b": "N2UkGUXaKZQ",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different songs and characters"
+ },
+ {
+  "a": "I2_i8IwfgdE",
+  "b": "qefqmFoghN8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same song and crib-room set; monkeys recolored, girl caller vs doctor; shot overlap unclear"
+ },
+ {
+  "a": "I2_i8IwfgdE",
+  "b": "X_5ZjYRzRBU",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same song and crib-room set; monkey recolored, doctor scenes vs girl caller; shot overlap unclear"
+ },
+ {
+  "a": "Wgy05VQ_Znk",
+  "b": "Wvw49cMVkOM",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "alphabet short vs duck song, different scenes"
+ },
+ {
+  "a": "w6lLzWfNCLQ",
+  "b": "5-ko4McMtGw",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "different songs on the same pond set and characters"
+ },
+ {
+  "a": "hKa6bWGvwOY",
+  "b": "-nIkwhWElr4",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "different verses of Wheels on the Bus with the same characters; different shots"
+ },
+ {
+  "a": "volx6G9kJI4",
+  "b": "6sBqfw5bISs",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same kid shots and poses; shark recolored red vs pink with yellow hat"
+ },
+ {
+  "a": "5-ko4McMtGw",
+  "b": "Pu-pmJjAXyQ",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different songs and scenes from the same channel world"
+ }
+]

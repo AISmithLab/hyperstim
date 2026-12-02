@@ -1,0 +1,58 @@
+[
+ {
+  "a": "_8n7GMZkXqc",
+  "b": "qBBljZPTInw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same short, same frames at all positions; only title differs"
+ },
+ {
+  "a": "zagQTBifY5A",
+  "b": "qI0-u3wv1Sg",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Halloween bus song vs a long compilation that opens with it"
+ },
+ {
+  "a": "t2ba6RZKqgg",
+  "b": "WT8nnn6xfno",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "long compilation vs single Baa Baa song; compilation likely contains it"
+ },
+ {
+  "a": "vm2pv78W7h4",
+  "b": "t2ba6RZKqgg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "single robot sheep song vs long compilation that likely contains it"
+ },
+ {
+  "a": "qBBljZPTInw",
+  "b": "vEG4JfszGIE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames in all four positions; same short re-published"
+ },
+ {
+  "a": "DMDi5omlrqY",
+  "b": "2miN6jzgJk8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "single finger family song vs long compilation with more songs"
+ },
+ {
+  "a": "aicC-KFbvV4",
+  "b": "9cddZENr8WU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "single boo boo song vs long compilation with more songs"
+ },
+ {
+  "a": "u0HX2nAWUyI",
+  "b": "BAcPxx63RBY",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same bunny pose and bus song short; Halloween costume and haunted house vs plain bunny and yellow bus"
+ }
+]

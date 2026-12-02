@@ -1,0 +1,72 @@
+[
+ {
+  "a": "V6FFhQC50gw",
+  "b": "7ULFfW-f7EY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, 'Float' text removed and the 3/4 shot shows a different spiky object; rest identical"
+ },
+ {
+  "a": "4mprkfuzmjo",
+  "b": "PGDgH4hSmI8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two different CoComelon Halloween songs, same family characters"
+ },
+ {
+  "a": "rJucsmzKLDs",
+  "b": "QkxZzul5yyI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes sharing the magic intro shot"
+ },
+ {
+  "a": "yFdq3e8EQo4",
+  "b": "6OHXh6Vdxj8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Arpo episode footage, B 22s shorter with shots shifted; A has a promo card at 3/4"
+ },
+ {
+  "a": "iCd94AVGog8",
+  "b": "6OHXh6Vdxj8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Arpo episode footage, B 22s shorter with shots shifted and new thumbnail"
+ },
+ {
+  "a": "R4w7KltCnnI",
+  "b": "H_6w5XWVI7A",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Halloween carnival shorts with the same characters, 53s vs 28s cut, different moments"
+ },
+ {
+  "a": "YWG6IpV5JJU",
+  "b": "Gf5LH9exp1w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same race short, 1/2 and 3/4 identical, 1/4 shows a different track shot"
+ },
+ {
+  "a": "V6FFhQC50gw",
+  "b": "Qi_VRUw1Xc4",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "same short, only the 'Float' text overlay removed; other frames identical"
+ },
+ {
+  "a": "rJucsmzKLDs",
+  "b": "R9etVry0jRU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes sharing the magic intro shot"
+ },
+ {
+  "a": "V6FFhQC50gw",
+  "b": "LaKzYhQqNNE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, 3/4 shot shows a different spiky object instead of the balloon; rest identical"
+ }
+]

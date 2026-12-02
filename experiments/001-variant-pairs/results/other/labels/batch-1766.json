@@ -1,0 +1,30 @@
+[
+ {
+  "a": "go1xr0N-noA",
+  "b": "G8yAG1X0l30",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same plaster song, different scenes (garden vs bike)"
+ },
+ {
+  "a": "gqrwWqWekBE",
+  "b": "go1xr0N-noA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same plaster song, different scenes (bike vs garden)"
+ },
+ {
+  "a": "vwYyu4GNSpw",
+  "b": "_LGI6AUm4OM",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B 37s longer farm version; A 19s shorter with different shots sampled"
+ },
+ {
+  "a": "gqrwWqWekBE",
+  "b": "hcGuBFqO5_k",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same plaster story; B 14s street scene may be cut from A's bike video"
+ }
+]

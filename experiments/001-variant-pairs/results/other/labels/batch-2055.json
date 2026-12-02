@@ -1,0 +1,12 @@
+[
+{"a":"-dE3dDzMtrI","b":"MbyZrMyTpAA","label":"unrelated","confidence":0.9,"note":"2D ducks song vs 3D spider song"},
+{"a":"4o3-tFunado","b":"QW-5kUit0aE","label":"unrelated","confidence":0.85,"note":"2D ducks song vs 3D chicks counting song"},
+{"a":"YEQ5zSNjrOc","b":"6ouUOUatGJE","label":"unrelated","confidence":0.9,"note":"Skidamarink vs Are You Sleeping karaoke, different songs and animation"},
+{"a":"_k-5NMhYI28","b":"cAO8ZQujNGo","label":"unrelated","confidence":0.9,"note":"Jack and Jill vs Old King Cole karaoke"},
+{"a":"Ws2No7c7myQ","b":"e6ksuZFyh24","label":"unrelated","confidence":0.85,"note":"live-action finger family vs 3D animated finger song"},
+{"a":"n-F2ythun7g","b":"_k-5NMhYI28","label":"unrelated","confidence":0.9,"note":"Muffin Man vs Jack and Jill karaoke"},
+{"a":"2feFbzWQ3GM","b":"Yk4MnszyfYQ","label":"same-template","confidence":0.55,"note":"same 3D animal cast (duck, cat, elephant), different songs: spider vs finger"},
+{"a":"CD6bFPivGgk","b":"GFOLpf2h6ME","label":"unrelated","confidence":0.9,"note":"live-action dinosaurs dance vs animated ducks"},
+{"a":"FJekAciJZHo","b":"MbyZrMyTpAA","label":"unrelated","confidence":0.85,"note":"pigs song vs spider song, different animation"},
+{"a":"FJekAciJZHo","b":"Z9XAwXwEd80","label":"unrelated","confidence":0.85,"note":"pigs song vs spider song, different animation"}
+]

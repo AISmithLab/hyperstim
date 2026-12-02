@@ -1,0 +1,30 @@
+[
+ {
+  "a": "0Um-Dxg2qQ8",
+  "b": "2kTKvd5yJa8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same bird alphabet footage and length, but frames show different letters at each point; maybe reordered grid."
+ },
+ {
+  "a": "2kTKvd5yJa8",
+  "b": "MUDi3apNkZg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same bird alphabet footage and length, but frames show different letters at each point; maybe reordered grid."
+ },
+ {
+  "a": "2kTKvd5yJa8",
+  "b": "EcwKuulVWAE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length."
+ },
+ {
+  "a": "2kTKvd5yJa8",
+  "b": "8i8VVkqsnzg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length."
+ }
+]

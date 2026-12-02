@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rlquSkfee-M",
+  "b": "4SrRKEKpW_A",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "same title, different live-action clips in all frames"
+ },
+ {
+  "a": "oqMXER2SgtQ",
+  "b": "6-LSviDqjC8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same title; mostly different clips, a boy close-up appears in both"
+ },
+ {
+  "a": "fnBZv03lLH0",
+  "b": "_OstnNaCoA8",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same title; ball-pit clips but different shots"
+ },
+ {
+  "a": "8WQD3Ls41j0",
+  "b": "DOKRE7HjlRI",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same title; different kids, same doll close-up at 3/4"
+ },
+ {
+  "a": "9Ibwax04vZw",
+  "b": "VePbl-2QReU",
+  "label": "dub",
+  "confidence": 0.5,
+  "note": "frames identical; A titled Spanish version, B English title"
+ },
+ {
+  "a": "o4MCQTfTJMw",
+  "b": "VePbl-2QReU",
+  "label": "dub",
+  "confidence": 0.5,
+  "note": "frames identical; A titled Spanish version, B English title"
+ },
+ {
+  "a": "8S0BqWvLjTY",
+  "b": "yl_g07paW6M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, title changed"
+ },
+ {
+  "a": "9tEUpB4p-CE",
+  "b": "dDOXWE4P6bA",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Johny Johny: live-action kids vs 3D animation, different shots"
+ },
+ {
+  "a": "6xj97UFtOK0",
+  "b": "8S0BqWvLjTY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, title changed"
+ },
+ {
+  "a": "suNFT7oQ-iY",
+  "b": "h_HWRlFzwvs",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, new live-action footage (Dubai version)"
+ }
+]

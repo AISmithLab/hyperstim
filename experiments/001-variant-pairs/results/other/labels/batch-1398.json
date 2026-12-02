@@ -1,0 +1,30 @@
+[
+ {
+  "a": "NnEvFnJXtrs",
+  "b": "zLN1zN41DxM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sago Mini songs"
+ },
+ {
+  "a": "5cK0bJYwrmw",
+  "b": "U4BtAJMnmhI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different PAW Patrol shorts"
+ },
+ {
+  "a": "5cK0bJYwrmw",
+  "b": "QO2SLz0p4og",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different PAW Patrol shorts"
+ },
+ {
+  "a": "ay6pD4Vf-fg",
+  "b": "U4BtAJMnmhI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different PAW Patrol shorts"
+ }
+]

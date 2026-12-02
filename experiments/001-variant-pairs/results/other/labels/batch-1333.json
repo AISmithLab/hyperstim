@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WisJm4-24J4",
+  "b": "z2vdaB-DAFk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "24EabBWBuXk",
+  "b": "s7YOGNZzt5Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "uQBcXilkuVQ",
+  "b": "_5Kqt9GToc8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "YuujldcQKK0",
+  "b": "AO77cQR4cYs",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "18s cut of the same freestyle footage, with card frames added"
+ },
+ {
+  "a": "bfNsKcD3wlY",
+  "b": "YuujldcQKK0",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "12s card-framed cut sharing the freestyle footage of the 42s video"
+ },
+ {
+  "a": "-A4Y5cJc3KQ",
+  "b": "bfNsKcD3wlY",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "short card-framed clip; shares locker freestyle footage with the long video"
+ },
+ {
+  "a": "8v0ndxJynn0",
+  "b": "s7YOGNZzt5Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "L-qkHv0r_Sc",
+  "b": "zT5XcJr1YFE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "uTjl3hU0jhY",
+  "b": "0M_UOvnXz1I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different best-moments compilations"
+ },
+ {
+  "a": "toxL-2D5pBk",
+  "b": "C2-4YAxxEAM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ }
+]

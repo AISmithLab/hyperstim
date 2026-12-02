@@ -1,0 +1,37 @@
+[
+ {
+  "a": "_i-pY2Cj4Ts",
+  "b": "Qe_uWH6H1Xs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "B 20 s shorter cut of same egg animation"
+ },
+ {
+  "a": "DAVNKUfpHhY",
+  "b": "Y8dsCT2P85k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same magician chicks shots; B 21 s longer"
+ },
+ {
+  "a": "xraioCvLf90",
+  "b": "f_gaKUj9CeY",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "1/2 and 3/4 identical; 1/4 differs, A landscape without title card"
+ },
+ {
+  "a": "cnCysZHVZhQ",
+  "b": "f_gaKUj9CeY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 1/2 identical; 3/4 A room shot vs B pond"
+ },
+ {
+  "a": "u5_nCAx7iQY",
+  "b": "f_gaKUj9CeY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 1/2 identical; 3/4 A room shot vs B pond"
+ }
+]

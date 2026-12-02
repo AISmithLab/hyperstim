@@ -1,0 +1,72 @@
+[
+ {
+  "a": "k4swlceyJ6g",
+  "b": "nQIGEdvTASw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "MJDbNjYXKmw",
+  "b": "HBu76WJ-3LM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "v4uLI-xhLR8",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "HBu76WJ-3LM",
+  "b": "qNukJO5QRjM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "oIHz-8T8XPY",
+  "b": "PmhNaA0EJik",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Caillou episodes; different scenes and content"
+ },
+ {
+  "a": "3mcmOHFJhHk",
+  "b": "geKlPSOWoAc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Caillou episodes; different scenes and content"
+ },
+ {
+  "a": "aAB5kVsqIsM",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "3mcmOHFJhHk",
+  "b": "BsZ_1tbSOAA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Caillou episodes; different scenes and content"
+ },
+ {
+  "a": "7OqJe_yPwWs",
+  "b": "aAB5kVsqIsM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "k4swlceyJ6g",
+  "b": "SGasKyNNUlw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "a": "bTVWWP6IiVU",
+  "b": "zaVCMZRwiFo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Cody's Spy Song series, different episodes and scenes"
+ },
+ {
+  "a": "vVr-U604024",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Red Riding Hood animation vs popsicle live-action short"
+ },
+ {
+  "a": "vVr-U604024",
+  "b": "BHZp6YdWvWk",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs and scenes"
+ },
+ {
+  "a": "FGsl7h0chfA",
+  "b": "nbNMpJqyWzg",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15-min flying bus compilation vs monkey bus episode; no shared frames seen"
+ },
+ {
+  "a": "vVr-U604024",
+  "b": "x9rQ5YuwqVA",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Red Riding Hood vs pirates short, different animation"
+ }
+]

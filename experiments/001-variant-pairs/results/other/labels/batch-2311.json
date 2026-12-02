@@ -1,0 +1,72 @@
+[
+ {
+  "a": "oYqqfu1fhPU",
+  "b": "BeJuIg5derE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new title"
+ },
+ {
+  "a": "jx2cODSE4uY",
+  "b": "A69l6RmURAo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames, new title"
+ },
+ {
+  "a": "ZWw6v4l7Mxw",
+  "b": "A_4IuJ7-2RI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same-length compilation, order differs, some shared shots"
+ },
+ {
+  "a": "kZCl6j2gV-A",
+  "b": "boGoa2v6M70",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "luphZDf5pK8",
+  "b": "JD2zQNKUw00",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "QZMOkP-XqVo",
+  "b": "EhqG4BA8_AE",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song title, different animation"
+ },
+ {
+  "a": "kZCl6j2gV-A",
+  "b": "Vir9zrJYYE4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "VlJ2hh4rmpk",
+  "b": "ZWw6v4l7Mxw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same compilation shots, partly reordered"
+ },
+ {
+  "a": "55g80wSt-2M",
+  "b": "5qpotgylsI0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "xDuAmBPocvA",
+  "b": "Kmd_fHY80Hc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, new title"
+ }
+]

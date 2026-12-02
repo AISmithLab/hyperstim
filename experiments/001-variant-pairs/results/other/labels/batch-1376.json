@@ -1,0 +1,12 @@
+[
+ {"a": "09RnuM42N_0", "b": "gX1ZUTd1jxE", "label": "re-upload", "confidence": 0.85, "note": "same length, frames at 1/4, 1/2, 3/4 identical; only thumbnail differs"},
+ {"a": "RPlKPtcZ7uU", "b": "09RnuM42N_0", "label": "re-upload", "confidence": 0.75, "note": "same length, 1/4 and 3/4 identical, 1/2 same scene a moment apart; thumbnail differs"},
+ {"a": "RcdgbrnVQTg", "b": "4g4cyfV2MaQ", "label": "re-edit", "confidence": 0.5, "note": "same episode and length; monkeys shot shared but shifted, B adds stock pink-monkey segment; order differs"},
+ {"a": "4mosmIleyIU", "b": "FcDnus6mpnI", "label": "re-edit", "confidence": 0.55, "note": "same episode and length; 1/2 identical, B swaps in stock pink-monkey segment at 1/4; 3/4 differs"},
+ {"a": "5p9AFQ6nvyw", "b": "8wsSmH-_-qk", "label": "re-upload", "confidence": 0.85, "note": "same length, frames at 1/4, 1/2, 3/4 match (owl blinking); only thumbnail differs"},
+ {"a": "8B0NM9ybONk", "b": "WZ6ql5XX8KQ", "label": "re-edit", "confidence": 0.4, "note": "same episode title and length, but no frame matches; segments may be reordered or replaced"},
+ {"a": "XYoJ2jWtiuU", "b": "9UpqO6BL8cc", "label": "re-edit", "confidence": 0.6, "note": "same length; 1/2 and 3/4 identical, B has stock monkey-face segment at 1/4 instead"},
+ {"a": "WjEk54MzZ8g", "b": "9UpqO6BL8cc", "label": "re-edit", "confidence": 0.6, "note": "same length; 1/2 and 3/4 identical, B has stock monkey-face segment at 1/4 instead"},
+ {"a": "DVuRrfbHTm8", "b": "oTuvSdJUM9Q", "label": "re-edit", "confidence": 0.6, "note": "same length; 1/2 and 3/4 identical, A title card at 1/4 where B has stock pink-monkey segment"},
+ {"a": "UexaehNehxk", "b": "EVOs3M7Fn-4", "label": "re-edit", "confidence": 0.6, "note": "same length; 1/2 and 3/4 identical, B has stock monkey-face segment at 1/4 instead of crabs"}
+]

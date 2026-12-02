@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ni7HF1wUGFc",
+  "b": "k51O_4cJ_cw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "finger family song, different 3D animation of finger puppets"
+ },
+ {
+  "a": "zHEJrgERAxE",
+  "b": "buRNM16vLc0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, shared BabyFirst intro"
+ },
+ {
+  "a": "4e1GWNI4EiU",
+  "b": "_VKI-jOt3aw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Googies songs; shared crayon shot from the series template"
+ },
+ {
+  "a": "e1OkaV0MBdA",
+  "b": "MDg-X4RWyhI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Harry the Bunny episodes"
+ },
+ {
+  "a": "QMNQrAkrq60",
+  "b": "WhPwWXCGqA8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "VocabuLarry template, same intro and shots, different object"
+ },
+ {
+  "a": "EcaVckOyM4g",
+  "b": "fUfTb5ERxnU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Harry the Bunny episodes"
+ },
+ {
+  "a": "fUfTb5ERxnU",
+  "b": "OGE2pCpnro4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Harry the Bunny episodes"
+ },
+ {
+  "a": "RaR2eWV2-y0",
+  "b": "WhPwWXCGqA8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "VocabuLarry template, different object"
+ },
+ {
+  "a": "QMNQrAkrq60",
+  "b": "efqywBKfVG0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "VocabuLarry template, different object"
+ },
+ {
+  "a": "1IAXlTYIaKc",
+  "b": "WhPwWXCGqA8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "VocabuLarry template, different object"
+ }
+]

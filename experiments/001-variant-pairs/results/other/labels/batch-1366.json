@@ -1,0 +1,30 @@
+[
+ {
+  "a": "AwRVEo-c_ik",
+  "b": "G3V99ORbeE0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "tuFMSuXbPLY",
+  "b": "G3V99ORbeE0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "tuFMSuXbPLY",
+  "b": "ISAYrsylHmQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "1yPgpx_LOwY",
+  "b": "RsWLAShozC0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ }
+]

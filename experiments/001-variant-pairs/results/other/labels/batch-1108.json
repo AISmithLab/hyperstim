@@ -1,0 +1,12 @@
+[
+{"a":"g5Ti7mLyIM0","b":"GMKC6UT31cI","label":"same-template","confidence":0.85,"note":"monthly Animal Crossing series, same intro, different month's activities"},
+{"a":"6jrQDNEKqeU","b":"yw3bIsf6C3o","label":"same-template","confidence":0.85,"note":"live-action series episodes 1 and 3, same cast and title card, different scenes"},
+{"a":"oyVXU_fd9PE","b":"9Frb4S0XxK0","label":"same-template","confidence":0.85,"note":"monthly series, same intro, different month footage"},
+{"a":"ATIbd4G-m7o","b":"g5Ti7mLyIM0","label":"same-template","confidence":0.8,"note":"May vs June episodes, shared layout (photo and creature card), different content"},
+{"a":"TSutBdZydpA","b":"xW5NQgnykMk","label":"same-template","confidence":0.85,"note":"scavenger hunt series, same scroll intro, different game footage"},
+{"a":"P_C0jArOGhA","b":"KhnJexhsTT4","label":"same-template","confidence":0.6,"note":"gameplay vs launch trailer for same game; similar sets but different shots seen"},
+{"a":"9Frb4S0XxK0","b":"TcGQW3brlZQ","label":"same-template","confidence":0.85,"note":"January vs April episodes, same intro, different content"},
+{"a":"ylee3leEWuE","b":"TcGQW3brlZQ","label":"same-template","confidence":0.85,"note":"February vs April episodes, same intro, different content"},
+{"a":"voBHOYsRJKc","b":"IfTVDDIXY3A","label":"same-template","confidence":0.6,"note":"two transformation trailers, different transformations; similar lineup ending"},
+{"a":"9Frb4S0XxK0","b":"ylee3leEWuE","label":"same-template","confidence":0.85,"note":"January vs February episodes, same intro, different content"}
+]

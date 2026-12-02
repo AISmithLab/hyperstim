@@ -1,0 +1,72 @@
+[
+ {
+  "a": "C8yiGcNu1r8",
+  "b": "K4ncfTaAd1U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "two different bird drawings (line bird vs blue heart bird), same hand-drawing format"
+ },
+ {
+  "a": "c-eGACcmeqs",
+  "b": "aseJGCTCM1I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing series, taxi vs car, different drawings"
+ },
+ {
+  "a": "eKUD8DA83gQ",
+  "b": "ytzs6g3-czU",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same sunflower artwork; A draws the outline, B colors it; different footage"
+ },
+ {
+  "a": "zC4Q6myVwew",
+  "b": "aseJGCTCM1I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing series, truck vs car, different drawings"
+ },
+ {
+  "a": "HVlnVStwUYc",
+  "b": "aseJGCTCM1I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing series, police car vs car, different drawings"
+ },
+ {
+  "a": "PVwAELoHaCE",
+  "b": "XD92ez6EAOI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different lollipop designs (spiral vs heart), same coloring format"
+ },
+ {
+  "a": "jCRmrTClUeU",
+  "b": "nOUZSjfarO4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "fruit names part 1 vs part 2, different fruits"
+ },
+ {
+  "a": "ZhizZndk7lw",
+  "b": "fEttqc5PlVI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same train slideshow, same slides at 1/2 and 3/4; only title card and label font redesigned"
+ },
+ {
+  "a": "ZhizZndk7lw",
+  "b": "-PqtUB2GtNQ",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "train-types slideshow; tourist slide shared, other slides differ (bullet, steam); maybe reordered"
+ },
+ {
+  "a": "-PqtUB2GtNQ",
+  "b": "fEttqc5PlVI",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same-length train slideshow; tourist slide shared, slides at 1/4 and 1/2 differ; maybe reordered"
+ }
+]

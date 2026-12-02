@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Tnjp61FZkY4",
+  "b": "3OKmtggmChk",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a 19-min compilation likely containing the pizza song; sampled frames show other songs"
+ },
+ {
+  "a": "2oAtEoG4fFM",
+  "b": "ZQ5oKpr8yvA",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "both ABC shorts with Neo crying; different shots and lengths, no matching frames"
+ },
+ {
+  "a": "edul-B6clfo",
+  "b": "oHYp5Rg74G0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "healthy-eating shorts with Neo; different stories and shots"
+ },
+ {
+  "a": "i_FszE4NzwY",
+  "b": "WVjloFTdRw8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same song; boy-in-car shot identical, B twice as long with other cars and scenes added"
+ },
+ {
+  "a": "Ca5NdA2rqSk",
+  "b": "Qh_UEicEMQ4",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same buckle-up song; different characters and animation"
+ },
+ {
+  "a": "i3QkGlQILZg",
+  "b": "KaXMrH7XsLE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "wheels on animal bus; different buses, lion bus redesigned; B longer"
+ },
+ {
+  "a": "wbMWSV2QrEo",
+  "b": "oo4Gb1E0CJg",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different healthy-food shorts, different characters and sets"
+ },
+ {
+  "a": "xkBBSsXK6YQ",
+  "b": "zuhgDe7trjg",
+  "label": "unrelated",
+  "confidence": 0.65,
+  "note": "different songs: wheels on the bus vs row your boat"
+ },
+ {
+  "a": "41pFT_DGDSE",
+  "b": "fKlY1Lpl5-k",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail and title differ"
+ },
+ {
+  "a": "AbW7A71ZxTE",
+  "b": "olQ7lu2VIDk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two Neo good-habits episodes, different content"
+ }
+]

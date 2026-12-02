@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Lt7VkkWUdCo",
+  "b": "-OFL-3RAN-I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, blur theme, A-G vs N-T"
+ },
+ {
+  "a": "LcRD2EA0Xew",
+  "b": "3J4tPkPIhgM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, circus theme, A-G vs G-N"
+ },
+ {
+  "a": "Lt7VkkWUdCo",
+  "b": "UKSGnGWvQUk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, blur theme, A-G vs G-N"
+ },
+ {
+  "a": "5ZKm1c7ryZo",
+  "b": "9ILY8KgBuwk",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same H-N song, kitchen vs 2D cards; shared lion clip at 3/4, letter at 1/4 differs (I vs H)"
+ },
+ {
+  "a": "bTGX22Po5xQ",
+  "b": "JTp8y_jvFz8",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same U-Z song, kitchen vs 2D cards; X xylophone and V van at same times, ending differs"
+ },
+ {
+  "a": "GY_mRQ2eq38",
+  "b": "Lt7VkkWUdCo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same A-G song, space vs blur theme; different pictures and timing (B baby vs title card)"
+ },
+ {
+  "a": "l4Z5rn3wuSw",
+  "b": "m9qr2jPuZJA",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same A-G song, birthday vs music band; letters at same times differ (A vs B, summary vs F)"
+ },
+ {
+  "a": "49kBSBLU-4A",
+  "b": "-0qGl8bOcUs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Alphabet series, winter O-Y vs ocean Y-Z revision"
+ },
+ {
+  "a": "PXjoZDDzY0U",
+  "b": "UKSGnGWvQUk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, dino A-H vs blur G-N"
+ },
+ {
+  "a": "l2uZkdSeZhc",
+  "b": "LcRD2EA0Xew",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same A-G song, superhero vs circus theme; letters at same times differ"
+ }
+]

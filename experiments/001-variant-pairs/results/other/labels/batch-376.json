@@ -1,0 +1,16 @@
+[
+ {
+  "a": "8QxJ8yBsZv4",
+  "b": "8AEQcagTtKU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "bLnM86zJWZs",
+  "b": "BKtsPi-tVPQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same vehicles song animation, 1/4 shot differs (bus vs taxi), rest same"
+ }
+]

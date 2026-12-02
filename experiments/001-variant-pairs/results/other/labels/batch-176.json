@@ -1,0 +1,100 @@
+[
+ {
+  "a": "qObz-RwDkxs",
+  "b": "WcOK2jSp29I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same presenter and set; learning movements vs singing the song, different footage"
+ },
+ {
+  "a": "GgNjKMxXTi8",
+  "b": "iONOHbw46pQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Spanish alphabet flash cards, 30 vs 27 letters, different cards and layout"
+ },
+ {
+  "a": "bZJ0TRjkN8I",
+  "b": "KgFs8hATTXA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "colors template; garbage trucks vs street sweepers, different color sequence"
+ },
+ {
+  "a": "cEa7qIeh3Y0",
+  "b": "jwZTKNsbf58",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "monster trucks; colors vs shapes, different content"
+ },
+ {
+  "a": "gIeRPDeOMFQ",
+  "b": "njS9CN9p8YY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "street vehicles names vs colors, shared vehicle art, different sequence"
+ },
+ {
+  "a": "Nvez8sXkQcI",
+  "b": "So4tWgGPfVs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "school bus colors remake: same bus art and parking scene, new intro, shorter, shots reordered"
+ },
+ {
+  "a": "vmWvMYNP_II",
+  "b": "yoXM4Ejg_1A",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "counting template; garbage truck vs street sweeper, different number order"
+ },
+ {
+  "a": "-W3GcJLQ3wI",
+  "b": "HksCZVcbwMU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "TuWTNz_YHig",
+  "b": "yoXM4Ejg_1A",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "counting template; pink fire truck vs street sweeper"
+ },
+ {
+  "a": "htVUfH7MgWk",
+  "b": "yoXM4Ejg_1A",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "space ships vs street sweeper counting, different art"
+ },
+ {
+  "a": "yoXM4Ejg_1A",
+  "b": "qHF5xaiXBVc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "counting template; street sweeper vs red fire truck 1-20"
+ },
+ {
+  "a": "TuWTNz_YHig",
+  "b": "vmWvMYNP_II",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "counting template; pink fire truck vs garbage truck"
+ },
+ {
+  "a": "htVUfH7MgWk",
+  "b": "vmWvMYNP_II",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "space ships vs garbage truck counting, different art"
+ },
+ {
+  "a": "vmWvMYNP_II",
+  "b": "qHF5xaiXBVc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "counting template; garbage truck vs fire truck 1-20"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CRm6BHeKQ2Y",
+  "b": "AAio26t6Tfc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series, different content"
+ },
+ {
+  "a": "RotiRfHhDJw",
+  "b": "wDWo4-V31XY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series, different content"
+ },
+ {
+  "a": "tE3MHgXCoEM",
+  "b": "SOlaZjpPpTk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series, different content"
+ },
+ {
+  "a": "CRm6BHeKQ2Y",
+  "b": "KYV5eoZ3KIA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series, different content"
+ },
+ {
+  "a": "yq0pSurCwzM",
+  "b": "5BydbBQeKXM",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short cut of the long pebble video"
+ },
+ {
+  "a": "69dJR7-dbMQ",
+  "b": "wDWo4-V31XY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series, different content"
+ },
+ {
+  "a": "SOlaZjpPpTk",
+  "b": "xI_cH2C08GA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "60s short cut from the long castle video"
+ },
+ {
+  "a": "CRm6BHeKQ2Y",
+  "b": "VaUzJJ-mpn8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series, different content"
+ },
+ {
+  "a": "AAio26t6Tfc",
+  "b": "qW0llmsmHQ0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short cut of the cutlery critters video"
+ },
+ {
+  "a": "VaUzJJ-mpn8",
+  "b": "OLal9NpHwqA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series, different content"
+ }
+]

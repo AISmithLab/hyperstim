@@ -1,0 +1,16 @@
+[
+ {
+  "a": "Pzv3YGsrRl4",
+  "b": "5O_t0_UxvQc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same dino eggs song, different animation (monkey and nest vs dad in park)"
+ },
+ {
+  "a": "4wNjO91o0mU",
+  "b": "qmBfzohf6mg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same cave hammer and red egg shots, later part differs (purple slime egg); shorter cut"
+ }
+]

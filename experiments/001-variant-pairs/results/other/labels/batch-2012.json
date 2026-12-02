@@ -1,0 +1,51 @@
+[
+ {
+  "a": "1uAbGUGEIU0",
+  "b": "2NzquC72ObY",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different farm animation (tractor and grandma vs race car and turkeys)"
+ },
+ {
+  "a": "b3bRyiCnTEo",
+  "b": "y-mzDmFdY0s",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different versions (storm vs farm pigs)"
+ },
+ {
+  "a": "mq0ZB36R-LA",
+  "b": "b3bRyiCnTEo",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different versions (newborn vs storm)"
+ },
+ {
+  "a": "mq0ZB36R-LA",
+  "b": "-mD5EhJ8M7o",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different versions (newborn vs nighttime)"
+ },
+ {
+  "a": "-mD5EhJ8M7o",
+  "b": "uHq-clj57BU",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation; B 4K version also differs from A"
+ },
+ {
+  "a": "4pvjvCJiZMI",
+  "b": "y-mzDmFdY0s",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different versions (animal toys vs farm pigs)"
+ },
+ {
+  "a": "y-mzDmFdY0s",
+  "b": "uHq-clj57BU",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different versions (farm pigs vs newborn)"
+ }
+]

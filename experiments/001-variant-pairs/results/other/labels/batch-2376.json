@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uMm2rmV7T70",
+  "b": "k0Opq-JiUuE",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same 201s; shared frames, end card differs"
+ },
+ {
+  "a": "qzImXcMTLyE",
+  "b": "Gj2Nzie4rTs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same pasta shots, later shots differ"
+ },
+ {
+  "a": "u1nikKMn-ls",
+  "b": "0e2s0SV-pPE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same traffic shots, some swapped"
+ },
+ {
+  "a": "iccGbHyH-gQ",
+  "b": "Sf-VvjXKwwQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Teddy/dog footage, reshuffled and added shots"
+ },
+ {
+  "a": "JJSvbJvI5hU",
+  "b": "d52rCE6smwk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same compilation style"
+ },
+ {
+  "a": "BDiEXuFUZ3Y",
+  "b": "U77TuDvx3dk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same wheelchair shots, later shots differ"
+ },
+ {
+  "a": "rF5UKXNgMeA",
+  "b": "Y219ZWEkHWU",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same fridge shots, recolored pink vs teal"
+ },
+ {
+  "a": "l6_p8uAA7L8",
+  "b": "GrcTMVa7qeA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "EfQ3tfSAllQ",
+  "b": "Deyk0WdyOzI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same puppy scenes, some shots differ"
+ },
+ {
+  "a": "G4jMjkoV4r0",
+  "b": "UyF_WF9t-u8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, some shots differ"
+ }
+]

@@ -1,0 +1,63 @@
+updated 2026-11-26 00:23 UTC   running 27.6 h   current batch 15
+
+#  Stage                    Done       Of  Done %     Passed  Pass %  Note
+-  --------------------  -------  -------  ------  ---------  ------  ----------------------------------------------------------------------------------------------------------------------------------------------------------
+0  Channels listed           584      584  100.0%        583   99.8%  screened; 0 too small, 1 errors; pass % = screened of listed
+   Videos with metadata  603,371  666,318   90.6%    365,781   60.6%  eligible: title neighbour, made for kids, not live, not a compilation; pass % = eligible of those with metadata
+2  Metadata screen           583      584   99.8%  5,565,869          channels screened of listed; passed = pairs kept
+3  Thumbnails            283,789  283,789  100.0%                     needed by the batches so far; 0.00/s, 0 requests and 0 errors since the last restart
+   Thumbnail screen          583      583  100.0%  4,572,899   82.2%  channels ranked of those in a batch; passed = pairs kept, 992,970 cut; pass % = kept of kept + cut
+5  Agent                     544      553   98.4%        320    1.5%  channels reviewed of those with pairs; 21,244 pairs labelled; passed = re-skin pairs that count, pass % = of pairs labelled; 10 on sheets, 0 frames queued
+6  Downloads (laptop)      2,605    3,617   72.0%      2,006   77.0%  pairs measured of queued; passed = half of each video the same frame by frame, pass % = of pairs measured; 1364 videos on the todo list
+
+Reuse found  Pairs  Channels  Families  Confirmed by frames  From images only  Waiting for download
+-----------  -----  --------  --------  -------------------  ----------------  --------------------
+re-skin        320        62       198                  320                 0                     1
+captions       187        62       166                  187                 0                     1
+new-intro       69        17        46                   69                 0                     0
+re-edit        638       146       449                  638                 0                 1,009
+
+Label (confidence >= 0.7)  Pairs
+-------------------------  -----
+same-template              7,406
+re-upload                  3,191
+unrelated                    575
+same-song                    522
+shared-segments              311
+dub                          141
+re-skin                       57
+re-edit                       47
+captions                      43
+new-intro                      8
+
+Channels by agent state  Channels
+-----------------------  --------
+stopped                       479
+done                           65
+none                           30
+active                          9
+
+Budget                     Used  Limit  Note
+-------------------------  ----  -----  ----------------
+API units today (Pacific)   515  9,500
+5-hour limit                 2%    90%  resets 01:20 UTC
+
+Batch  Channels  Videos  Created (UTC)     Images done (UTC)  Imaged  Agent done
+-----  --------  ------  ----------------  -----------------  ------  ----------
+    1        21   1,350  2026-11-18 22:25  2026-11-18 22:45       21          21
+    2        24  20,062  2026-11-18 22:45  2026-11-19 02:07       24          24
+    3        11  21,331  2026-11-19 02:07  2026-11-19 05:22       11          10
+    4        20  20,209  2026-11-19 05:22  2026-11-19 08:29       20          20
+    5        17  20,458  2026-11-19 08:29  2026-11-19 11:44       17          16
+    6        15  23,391  2026-11-19 11:44  2026-11-19 15:30       15          15
+    7        27  20,361  2026-11-19 15:30  2026-11-19 18:32       27          27
+    8        25  20,776  2026-11-19 18:32  2026-11-19 23:02       25          25
+    9        31  20,826  2026-11-19 23:02  2026-11-20 02:50       31          31
+   10        37  20,071  2026-11-20 02:50  2026-11-20 06:33       37          36
+   11        41  20,190  2026-11-20 06:33  2026-11-20 10:26       41          39
+   12        35  20,639  2026-11-20 10:26  2026-11-20 14:21       35          35
+   13        48  20,668  2026-11-20 14:21  2026-11-20 18:25       48          47
+   14        77  20,288  2026-11-20 18:25  2026-11-20 22:58       77          75
+   15       154  13,169  2026-11-20 22:58  2026-11-21 01:59      154         153
+
+Restart point: batches.tsv (each batch's channels) and cache/other.db; channels outside every batch are not searched yet.

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "IIveDVyhOUA",
+  "b": "uhcUeFhTB2I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Who Knows Their Dinos episodes on different dinosaurs; shared template and intro"
+ },
+ {
+  "a": "aY6Up1H5W2Y",
+  "b": "LBjt7WKfDg0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gigantosaurus shorts; same characters and series, different story"
+ },
+ {
+  "a": "kXv26fQm-fs",
+  "b": "UXY9swOvAWg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same title and frames at 1/4, 1/2, 3/4; only thumbnail differs"
+ },
+ {
+  "a": "zHWKB_MYEIY",
+  "b": "eVKMALUfYBk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gigantosaurus shorts; same characters and series, different story"
+ },
+ {
+  "a": "7AFCyZfBNm0",
+  "b": "uhcUeFhTB2I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Who Knows Their Dinos episodes on different dinosaurs; shared template and intro"
+ },
+ {
+  "a": "uhcUeFhTB2I",
+  "b": "CFpsbAEog_I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Who Knows Their Dinos episodes on different dinosaurs; shared template and intro"
+ },
+ {
+  "a": "6_v-bd-mR8Q",
+  "b": "59mm0eRR_eA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gigantosaurus shorts; same characters and series, different story"
+ },
+ {
+  "a": "4gnfQuv8re4",
+  "b": "5g8rxP5rk44",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gigantosaurus shorts; same characters and series, different story"
+ },
+ {
+  "a": "NwPiOs0s2o4",
+  "b": "VwosSfFZbCU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gigantosaurus shorts; same characters and series, different story"
+ },
+ {
+  "a": "rbhN5I4klFc",
+  "b": "IIveDVyhOUA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Who Knows Their Dinos episodes on different dinosaurs; shared template and intro"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8S8oJPD5yGE",
+  "b": "1Ey9yMyonnI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "CYXvmFwCUaA",
+  "b": "IEQ8CvbWXS4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb, 1/2, 3/4 identical; 1/4 a different shot (Mobi feet)"
+ },
+ {
+  "a": "nl-17ChqSD8",
+  "b": "SAN4rbAHnq4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "CYXvmFwCUaA",
+  "b": "u3Oy_po89WU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "XyRcWusnxc4",
+  "b": "CJbDuckhK0c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb and 1/2 identical; 1/4 truck shot and 3/4 differ"
+ },
+ {
+  "a": "_VWDozFjXjU",
+  "b": "b1NeQ6cos04",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "2wtL36kCiJw",
+  "b": "IpdIXh_8SeM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical incl. end card"
+ },
+ {
+  "a": "TqgcmCT6_eE",
+  "b": "2OGfziHnXnM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 1/2 identical; 3/4 differs, new thumbnail, 3 s longer"
+ },
+ {
+  "a": "7eNwkBJDqCg",
+  "b": "Q1pMpsEmXY0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb, 1/4, 3/4 identical; 1/2 differs (dino reveal vs balloon)"
+ },
+ {
+  "a": "p28FRUnQ5c8",
+  "b": "fJTLLXSvlIQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ }
+]

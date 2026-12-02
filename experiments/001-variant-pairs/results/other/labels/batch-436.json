@@ -1,0 +1,23 @@
+[
+ {
+  "a": "FJL5jZ1Lp4Y",
+  "b": "8U22GiODnAE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series template, letter E vs F"
+ },
+ {
+  "a": "Qdzae60l9QQ",
+  "b": "8U22GiODnAE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series template, letter C vs F"
+ },
+ {
+  "a": "wBYYuBCK4w4",
+  "b": "8U22GiODnAE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series template, letter D vs F"
+ }
+]

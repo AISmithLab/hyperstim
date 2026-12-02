@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Io5bBN1BaWs",
+  "b": "C2-4YAxxEAM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, same title and length"
+ },
+ {
+  "a": "wHPks_dRp9w",
+  "b": "Mjh2DsrEcRQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same ranking footage and overlays; B is a 30 s cut of the 53 s version"
+ },
+ {
+  "a": "uTjl3hU0jhY",
+  "b": "h2bQpivtwKg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at 1/4, 1/2, 3/4; only thumbnail differs, 1 s longer"
+ },
+ {
+  "a": "j7YrvS4HwSo",
+  "b": "0M_UOvnXz1I",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same clips (armor scene, surfing) but B adds a sponsor title card and order differs"
+ },
+ {
+  "a": "DhnDyxihm44",
+  "b": "1lobBJMWslA",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "same matchup and length, but frames differ; possibly recut of the same shots"
+ },
+ {
+  "a": "WisJm4-24J4",
+  "b": "2myJlQtWr94",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, shared rainbow-ball shot; later frames differ, maybe recut"
+ },
+ {
+  "a": "-DRrDo1HmZQ",
+  "b": "TOQabW4oJKg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same ice-skating story and length; shared general and Shakes shots in different positions"
+ },
+ {
+  "a": "3xlgudfkZJQ",
+  "b": "2myJlQtWr94",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, shared rainbow-ball shot; later frames differ, maybe recut"
+ },
+ {
+  "a": "ZK3EFhlL98o",
+  "b": "nq1eHuCs5xk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, identical 1/4 frame; other frames different shots of same tiki-taka play"
+ },
+ {
+  "a": "z2vdaB-DAFk",
+  "b": "G6zPfTNR5K0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Supa Strikas shorts, same characters and format"
+ }
+]

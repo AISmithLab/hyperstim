@@ -1,0 +1,12 @@
+[
+{"a":"2wBUuRrWF7s","b":"Oy4jZC-SGAE","label":"captions","confidence":0.6,"note":"same pictures and timing; letter cards and words switched from uppercase to lowercase, new thumbnail"},
+{"a":"rGDLqtyotCE","b":"cJG76NJRVio","label":"re-edit","confidence":0.55,"note":"K and L parts same with lowercase cards; J segment replaced (Jump video game vs jellyfish)"},
+{"a":"Cp_zGKaNGa0","b":"ZKMUaPCF5L0","label":"re-skin","confidence":0.6,"note":"same stage, poses and timing; letter characters redrawn lowercase instead of uppercase"},
+{"a":"7iGjnUW774Q","b":"SRycDOK-_eE","label":"re-skin","confidence":0.55,"note":"same stage and letter poses, lowercase characters instead of uppercase; frame timing differs somewhat"},
+{"a":"oLR5nrT87RQ","b":"m6NkGVfj_L8","label":"re-edit","confidence":0.55,"note":"same queen/quiet pictures, lowercase cards; scenes appear in different order or timing"},
+{"a":"7iGjnUW774Q","b":"ZKMUaPCF5L0","label":"same-template","confidence":0.85,"note":"review chant series on same stage; different letters (A-I vs j-r)"},
+{"a":"7iGjnUW774Q","b":"Cp_zGKaNGa0","label":"same-template","confidence":0.85,"note":"review chant series on same stage; different letters (A-I vs J-R)"},
+{"a":"SRycDOK-_eE","b":"ZKMUaPCF5L0","label":"same-template","confidence":0.85,"note":"review chant series on same stage; different letters (a-i vs j-r)"},
+{"a":"SRycDOK-_eE","b":"Cp_zGKaNGa0","label":"same-template","confidence":0.85,"note":"review chant series on same stage; different letters (a-i vs J-R)"},
+{"a":"6YYBLgedmmA","b":"zqAKir8FJL0","label":"re-skin","confidence":0.55,"note":"same stage and chant, lowercase letter characters instead of uppercase; frame timing differs"}
+]

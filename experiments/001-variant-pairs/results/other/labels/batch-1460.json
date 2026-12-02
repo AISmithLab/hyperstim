@@ -1,0 +1,16 @@
+[
+ {
+  "a": "fY7-phAdNts",
+  "b": "uZwqpn-aaQM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Day in the Life series, different characters (Pogo vs Newt), different scenes"
+ },
+ {
+  "a": "XpGnPiNXgpA",
+  "b": "jsOuOIqul7o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Day in the Life series, different characters (Zee vs Fuse), different scenes"
+ }
+]

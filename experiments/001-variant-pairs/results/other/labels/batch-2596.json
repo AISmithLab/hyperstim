@@ -1,0 +1,72 @@
+[
+ {
+  "a": "20sieDuUeHc",
+  "b": "NPRmnyTzT5E",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shorts; frames offset, same length, measure"
+ },
+ {
+  "a": "Ei5PrTw6cUw",
+  "b": "5QvxQ5qIIiE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, one scene differs, measure"
+ },
+ {
+  "a": "ZBX7DV1JyDc",
+  "b": "Q_cGEa0e_e0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "similar PJ Masks songs, different animation"
+ },
+ {
+  "a": "PNTMCfvpnt0",
+  "b": "98kq5WoieZk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "YCoYCbJomD8",
+  "b": "gwhJsVkvoP4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "ZBX7DV1JyDc",
+  "b": "UqXd-CFOT0g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "-k514GSg9-8",
+  "b": "JaFk9-JIL3o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "UqXd-CFOT0g",
+  "b": "PezsXEOf6Tg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "UluO8OyFb5s",
+  "b": "IRcA9lJONfU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "iVVRUJvVMuY",
+  "b": "IzkT878afGU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, black padding differs"
+ }
+]

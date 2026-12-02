@@ -1,0 +1,72 @@
+[
+ {
+  "a": "y8-QvEA2jgk",
+  "b": "kisVKoJwmZY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game series, different levels"
+ },
+ {
+  "a": "SeUJye5C1vk",
+  "b": "hQP13aCcy6Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game series, different levels"
+ },
+ {
+  "a": "hQP13aCcy6Q",
+  "b": "VjI1jyiNbkQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game series, different levels"
+ },
+ {
+  "a": "2_kOhi7M4Io",
+  "b": "7Nwj1eSGQYk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game series, different levels"
+ },
+ {
+  "a": "fFBgqhRvoBE",
+  "b": "nUjVH7Y0hAo",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Crane-truck and red-car frames identical, other shots swapped"
+ },
+ {
+  "a": "gssgEMUV5p0",
+  "b": "DjWHAbAH0Jo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game series, different levels"
+ },
+ {
+  "a": "mBA0V3uO_lI",
+  "b": "yUAcWcEIeDE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Shared dino-stand and crane shots in different order; measure"
+ },
+ {
+  "a": "CALuOG8UQm8",
+  "b": "8LJfs3JXAIQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game series, different levels"
+ },
+ {
+  "a": "YjetYUCym8k",
+  "b": "Jezj3Bm5Qwo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game series, different levels"
+ },
+ {
+  "a": "Gu12bAT5Oks",
+  "b": "vM834cHYVJg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game series, different levels"
+ }
+]

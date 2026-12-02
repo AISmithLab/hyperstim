@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CFNfR9rEkR8",
+  "b": "cVVO3Kydadg",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Different excavator footage, similar toy construction theme"
+ },
+ {
+  "a": "yOiFq3rx5Ao",
+  "b": "6P3i4hwaZ5Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same Fireman Sam quad toy theme, different toy (RC) and footage"
+ },
+ {
+  "a": "-gFo6xQisn4",
+  "b": "r1Uplu8S-mA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same police car kids theme, different footage and lengths"
+ },
+ {
+  "a": "fFl3rDF0Mgk",
+  "b": "k7hQnsm7K0o",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "_5tMSVe6_hk",
+  "b": "IeseTovcBMU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "LYczrzsmh4k",
+  "b": "Sd3RFbin7Es",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same lighthouse thumbnail and fire station; otherwise different scenes"
+ },
+ {
+  "a": "3ERy2CnfrNs",
+  "b": "fYeMt1Ym0Ow",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "VRVWi82i_5Q",
+  "b": "TLKR5hNKknk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Playmobil firefighter series, different episodes"
+ },
+ {
+  "a": "503XUpkZ--8",
+  "b": "aTNYJwX9rZg",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Different footage of kids firefighter play"
+ },
+ {
+  "a": "TenKIko5fYs",
+  "b": "NtqJXdkXA0M",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames and length; only title changed"
+ }
+]

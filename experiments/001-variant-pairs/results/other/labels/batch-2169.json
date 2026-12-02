@@ -1,0 +1,72 @@
+[
+ {
+  "a": "873OcV9xxsE",
+  "b": "n4mN3eddhlE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and length; middle frame same, other frames differ (shots swapped?)"
+ },
+ {
+  "a": "hC2ZQoNYpBQ",
+  "b": "RmMRw4JCqr8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same crochet doll footage and length; some frames differ, possibly reordered"
+ },
+ {
+  "a": "c-8As4X4sP8",
+  "b": "XHWHieWyvSY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "-e8_X3FU4dw",
+  "b": "7f5F2sFXtX4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "lObma9E5Occ",
+  "b": "CRLPHjqgzK8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same footage and length; frames slightly offset"
+ },
+ {
+  "a": "c-8As4X4sP8",
+  "b": "Am_dBGe-Kt4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "zKq1ew7o63M",
+  "b": "EEvmAPm7M3M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "2ic5xcBPxt8",
+  "b": "aFHii3pNnMo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "6I-COH5Cs_s",
+  "b": "eaWY0_00_vQ",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same popsicle puzzle footage and length; frames slightly offset"
+ },
+ {
+  "a": "Ir-QVkGZybM",
+  "b": "g2mBLjW4i80",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "ball pit with toy vehicles; B longer with timers and animated Blippi added"
+ }
+]

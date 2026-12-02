@@ -1,0 +1,72 @@
+[
+ {
+  "a": "B0GosA44UNw",
+  "b": "H0KPmP7M-qk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Topsy and Tim live-action episodes (lost cat vs tooth fairy), shared title card"
+ },
+ {
+  "a": "3_7Jyvtrdg4",
+  "b": "-Ya7-rfDCeQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Topsy and Tim episodes (sleepover vs teeth), shared title card"
+ },
+ {
+  "a": "YFHfh82SPQk",
+  "b": "zRj71TnGLK8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Rev and Roll stop-motion episodes, shared end screen"
+ },
+ {
+  "a": "HhqJFwoSwIU",
+  "b": "YK0vwrF4V-0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Rev and Roll toyplay episodes; shared logo and end screen, similar set but different content"
+ },
+ {
+  "a": "3_7Jyvtrdg4",
+  "b": "jnx02hlUmv4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Topsy and Tim episodes, shared title card"
+ },
+ {
+  "a": "qg6et_FiIXE",
+  "b": "1hGQuJVJYPk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Rev and Roll toyplay episodes; shared logo and end screen"
+ },
+ {
+  "a": "qg6et_FiIXE",
+  "b": "xjW2v5fJ_lM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Rev and Roll toyplay episodes; shared logo and end screen"
+ },
+ {
+  "a": "qg6et_FiIXE",
+  "b": "wHJakfSX-MY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Rev and Roll toyplay episodes; shared logo and end screen"
+ },
+ {
+  "a": "B0GosA44UNw",
+  "b": "Vc5BXz1tGb4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Topsy and Tim episodes, shared title card"
+ },
+ {
+  "a": "GfUCBDEWG1A",
+  "b": "mSk3vlFJOgU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Rev and Roll toyplay episodes, different shots"
+ }
+]

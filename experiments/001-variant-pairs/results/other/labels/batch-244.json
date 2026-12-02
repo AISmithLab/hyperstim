@@ -1,0 +1,44 @@
+[
+ {
+  "a": "mz9twQrGpcU",
+  "b": "ZD3BtM9DNBs",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Five monkeys color song; eggs with slime vs ball pit and baby scenes, different shots and length."
+ },
+ {
+  "a": "ZZnWQjaj1oc",
+  "b": "8yB6-i64BzM",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Baa Baa Black Sheep; farm/rainbow sheep vs crane toy and donut boxes, different animation."
+ },
+ {
+  "a": "palxBWnAaqA",
+  "b": "mz9twQrGpcU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same monkeys and forest set; balls and ring stacker vs eggs in slime, different content."
+ },
+ {
+  "a": "mSoosSDVJ7M",
+  "b": "mz9twQrGpcU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same egg/monkey thumbnail and red slime scene; other frames differ, lengths 129 vs 111 s; maybe cut version."
+ },
+ {
+  "a": "zj1Bq1HmmVY",
+  "b": "mz9twQrGpcU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same monkeys set; soccer balls with kids vs egg characters in slime, different content."
+ },
+ {
+  "a": "0C0PraSoJIQ",
+  "b": "mz9twQrGpcU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Egg characters and monkeys in forest both, but different shots and staging; lengths 128 vs 111 s."
+ }
+]

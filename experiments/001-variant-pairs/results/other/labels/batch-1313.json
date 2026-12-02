@@ -1,0 +1,72 @@
+[
+ {
+  "a": "dg7nk6_wdWs",
+  "b": "4UPfUcJEiTc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Bricklayer shot identical; police scene with new background, fire scene recomposed with flame; slightly longer"
+ },
+ {
+  "a": "NyJ25-L1xYk",
+  "b": "gSIAuK2fLMQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same pizza-sharing animation; 1/4 shows boy instead of girl close-up, rainbow ending in B"
+ },
+ {
+  "a": "CkDxRFxvM08",
+  "b": "Eyf_6uEyK9Y",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same witch set and characters, different shots of costume choosing"
+ },
+ {
+  "a": "S29OhNVpl64",
+  "b": "qR3UNg29lbU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same ice cream shots; B thumbnail has girl in boy's pose, scoop order differs at 1/4"
+ },
+ {
+  "a": "r1xhsk0sCjk",
+  "b": "h9cvWRJJeQw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Wheels on the Bus; only the babies-in-seats shot shared, rest different shots"
+ },
+ {
+  "a": "j3W28xis7b0",
+  "b": "X0gpVPm9caQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same boo-boo animation shots (shelf, bandage, kids) at different points; possibly reordered"
+ },
+ {
+  "a": "xsbR5jr6hAI",
+  "b": "j3W28xis7b0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same boo-boo animation shots, cut differently; A has lollipop and smiling close-up"
+ },
+ {
+  "a": "R4e7D6CU8N0",
+  "b": "TLPInbNRBDk",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same high-chair set and shots, color verses in a different order or different babies"
+ },
+ {
+  "a": "aI7PneMoE9c",
+  "b": "jgxcQjL4Cpg",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Baby Shark, mostly different animation and characters"
+ },
+ {
+  "a": "4s3nhFnl0aM",
+  "b": "BqV4gCKOHFg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different Farm Animal Series episodes with the same characters"
+ }
+]

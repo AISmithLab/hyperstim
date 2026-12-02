@@ -1,0 +1,12 @@
+[
+{"a":"9QoEHC3uhEY","b":"OERqIAVEt6U","label":"re-edit","confidence":0.5,"note":"same short clip; frames at 1/4 and 3/4 differ, B adds end card; maybe recut"},
+{"a":"OERqIAVEt6U","b":"IKqS4T7N1LE","label":"re-edit","confidence":0.5,"note":"same clip, thumb and 1/2 identical, other frames differ; possibly recut"},
+{"a":"9QoEHC3uhEY","b":"IKqS4T7N1LE","label":"re-edit","confidence":0.5,"note":"same clip, thumb, 1/2 and end shot match, 1/4 differs; possibly recut"},
+{"a":"a5_6cle12Ng","b":"7Q8aVNnCRUk","label":"re-upload","confidence":0.85,"note":"all four frames identical"},
+{"a":"w1LuxRfEqvg","b":"e87SX3oJc7U","label":"re-upload","confidence":0.7,"note":"same shots and end card, slight timing offset"},
+{"a":"9XflKmsR0UE","b":"KHtQbIpT_wY","label":"re-upload","confidence":0.6,"note":"same clip; 1/4 frame differs, rest identical"},
+{"a":"_nHbxstyHTo","b":"qP5fC34pSuQ","label":"re-edit","confidence":0.5,"note":"same clip, thumb, 1/2, 3/4 match; 1/4 differs, possibly recut"},
+{"a":"X3_pPBGLA5k","b":"8S1dsGngTPI","label":"re-upload","confidence":0.75,"note":"same frames; A has end card where B shows scene"},
+{"a":"EJBRmuhotmA","b":"Y6upATa9Pw4","label":"re-upload","confidence":0.6,"note":"same clip, thumb and 1/2 match; B adds end card, 1/4 differs"},
+{"a":"WCOW7MYqUnU","b":"h51ssVjsnTw","label":"re-upload","confidence":0.6,"note":"same clip, thumb and 1/4 match; B adds end card, 1/2 differs"}
+]

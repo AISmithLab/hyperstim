@@ -1,0 +1,72 @@
+[
+ {
+  "a": "R4dYOU7eLCE",
+  "b": "6PcRvpiqs8Y",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same set and length; 1/2 identical, 1/4 and 3/4 show different shots"
+ },
+ {
+  "a": "6r2yS-w3cQ4",
+  "b": "h7S7arXg-mA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and lyrics at all positions; new title"
+ },
+ {
+  "a": "UgMmg7jCGjE",
+  "b": "B2ZdScYZX5s",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and lyrics at all positions; new title"
+ },
+ {
+  "a": "hXIajNo0ogg",
+  "b": "Ip1zwp_GW0U",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and lyrics at all positions; new title"
+ },
+ {
+  "a": "qFJiOUkchn4",
+  "b": "Y-rtzXEiHRI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and lyrics at all positions; new title"
+ },
+ {
+  "a": "5OhHZqcs_qs",
+  "b": "RskSovpxIxU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length and characters; 1/4 and 1/2 differ, B's 3/4 matches A's thumbnail shot"
+ },
+ {
+  "a": "t2NS4kQXFnc",
+  "b": "tAgbdVie8Lk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 identical, 1/2 and 3/4 show different shots; 2 s longer"
+ },
+ {
+  "a": "D9S6HggpdQ8",
+  "b": "yTrVrS35KU4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and lyrics at all positions; new title"
+ },
+ {
+  "a": "R-0o9IBwE4s",
+  "b": "GvQkiw0bf2s",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at all positions; new title"
+ },
+ {
+  "a": "PdQwMru2FEE",
+  "b": "yPhfWl3AEwI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and lyrics at all positions; new title"
+ }
+]

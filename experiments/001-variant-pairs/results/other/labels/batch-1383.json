@@ -1,0 +1,72 @@
+[
+ {
+  "a": "SGX0H_m0Ov4",
+  "b": "Op3DZwMYtbw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four frames identical; only title changed"
+ },
+ {
+  "a": "2kOkO4is9Q0",
+  "b": "0-nNO8Du1UM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Shaun the Sheep shorts, same vertical format, different scenes"
+ },
+ {
+  "a": "2kOkO4is9Q0",
+  "b": "8zjmpn6skDA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Shaun the Sheep shorts, same vertical format, different scenes"
+ },
+ {
+  "a": "iVhfrf0rFYA",
+  "b": "NbH7lF7EmSM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "xPVe2SkQoY8",
+  "b": "p_KU0km2QBU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "2kOkO4is9Q0",
+  "b": "o8CqfYYRNkY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Shaun the Sheep shorts, same vertical format, different scenes"
+ },
+ {
+  "a": "DidgT-8Wrlo",
+  "b": "p_KU0km2QBU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "DidgT-8Wrlo",
+  "b": "iVhfrf0rFYA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "iVhfrf0rFYA",
+  "b": "Eo-f5U3PHx0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "b51y2ihD79o",
+  "b": "Jk9W-nFXNeQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Mossy Bottom Mayhem episodes; shared intro shot, different story"
+ }
+]

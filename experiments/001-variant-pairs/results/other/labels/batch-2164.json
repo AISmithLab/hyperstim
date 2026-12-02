@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Y3wqR_C89w4",
+  "b": "5wNb1Z4wTQI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs on the channel, same AI-art style and shared end screen"
+ },
+ {
+  "a": "AnKx8rY-KLs",
+  "b": "5wNb1Z4wTQI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs on the channel, same AI-art style and shared end screen"
+ },
+ {
+  "a": "8BdqoBdG_lg",
+  "b": "AnKx8rY-KLs",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation and length"
+ },
+ {
+  "a": "jjYi-qTzqr4",
+  "b": "zRvvsiSOl-w",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation and length"
+ },
+ {
+  "a": "fquM29ZOh1Q",
+  "b": "zRvvsiSOl-w",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs on the channel, same AI-art style and shared end screen"
+ },
+ {
+  "a": "Y3wqR_C89w4",
+  "b": "AnKx8rY-KLs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs on the channel, same AI-art style and shared end screen"
+ },
+ {
+  "a": "3xsS48VTbec",
+  "b": "6RluWukpXg4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "similar praise songs, different scenes and length"
+ },
+ {
+  "a": "2Wj3a0qMm9Q",
+  "b": "ikgpvCOAXms",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; B a 52 s vertical short with different-looking scenes, maybe some shared shots"
+ },
+ {
+  "a": "q4NSGee7JfU",
+  "b": "zRvvsiSOl-w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different joy songs, different scenes, shared end screen"
+ },
+ {
+  "a": "6_Ejb6l8FDg",
+  "b": "WSxAgmQ7UK8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Spanish songs, shared end screen"
+ }
+]

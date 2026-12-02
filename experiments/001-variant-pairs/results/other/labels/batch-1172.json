@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_JHKAKmOF_c",
+  "b": "KnIBhnAfztk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "kB9LaxxvNgI",
+  "b": "ixee8A3CK-U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same toy-egg planet quiz format, different planets and shots"
+ },
+ {
+  "a": "GUdYcfCKVAQ",
+  "b": "kUkfS59CvrQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same Mars/Mercury fact format with toy rocket set, different planet footage"
+ },
+ {
+  "a": "FqrPc-UZ_Mo",
+  "b": "shi99QMKias",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same toy-egg planet quiz format, different planets and shots"
+ },
+ {
+  "a": "R7QPMxUc0Kk",
+  "b": "QZinVh0-NLM",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Short cut from the long planet nicknames video; same planet characters in space"
+ },
+ {
+  "a": "qX1o0PtjPKA",
+  "b": "M9YWIHSshPE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Halloween planet shorts; forest vs haunted house scenes, different animation"
+ },
+ {
+  "a": "G6MqCu2gWu0",
+  "b": "LV5YHnAOyxw",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "same title; different shots and backgrounds, Gravity text only in A"
+ },
+ {
+  "a": "iRh0zi7JaXU",
+  "b": "P82IVlZNpqU",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Christmas planet shorts; Uranus close-ups in both, space vs snowy background; poses mostly differ, unsure"
+ },
+ {
+  "a": "VzWTSVCJX4M",
+  "b": "2AUlb_nk92k",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "planet shorts, different content (Earth in space vs quiz with phone)"
+ },
+ {
+  "a": "i17Hnn92wtU",
+  "b": "FqrPc-UZ_Mo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same toy-egg planet quiz format, different planets and shots"
+ }
+]

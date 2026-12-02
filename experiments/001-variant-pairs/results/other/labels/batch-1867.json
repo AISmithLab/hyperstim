@@ -1,0 +1,72 @@
+[
+ {
+  "a": "q4pqpIOTw3E",
+  "b": "j4Vx6ucc-gw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "A mid frame shows the same bedtime scene as B; A other frames are a different outdoor story"
+ },
+ {
+  "a": "R74YcVgT8pI",
+  "b": "jET_RnUnrPQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Simon shorts episodes, different scenes"
+ },
+ {
+  "a": "R74YcVgT8pI",
+  "b": "LmVm55vh-qs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Simon shorts episodes, different scenes"
+ },
+ {
+  "a": "jET_RnUnrPQ",
+  "b": "vON9C3mxY_E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Simon shorts episodes, different scenes"
+ },
+ {
+  "a": "wcYzG8I8Mls",
+  "b": "STlInzSQDu4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Simon shorts episodes, different scenes"
+ },
+ {
+  "a": "396_p4fYJhw",
+  "b": "X3klhLhsynk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Simon songs: Christmas song vs birthday song, different animation"
+ },
+ {
+  "a": "STlInzSQDu4",
+  "b": "-PhIiUlfvqY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Simon shorts episodes, different scenes"
+ },
+ {
+  "a": "F5XGMK8VR2o",
+  "b": "LmVm55vh-qs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Simon shorts episodes, different scenes"
+ },
+ {
+  "a": "wcYzG8I8Mls",
+  "b": "-PhIiUlfvqY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Simon shorts episodes, different scenes"
+ },
+ {
+  "a": "jywAnzqib_Y",
+  "b": "n2niQ1vvuyY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Simon shorts episodes, different scenes"
+ }
+]

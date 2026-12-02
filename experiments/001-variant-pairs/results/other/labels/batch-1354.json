@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Eixdp0CxY68",
+  "b": "q34c0ZE2IUg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Live-action toy series with Leo truck, different scenes and toys"
+ },
+ {
+  "a": "6we-l7We2sw",
+  "b": "ILzyWdWsPVg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Robocar Poli toy play, different sets and scenes"
+ },
+ {
+  "a": "1DHG9wjrAIM",
+  "b": "AAgLoBAkJjs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Monster High doll videos, different dolls and scenes"
+ },
+ {
+  "a": "-PePO0v8hDc",
+  "b": "0_Gcpb8fM1A",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Robocar Poli toy play, different sets and scenes"
+ },
+ {
+  "a": "uOt-FXmi6Ls",
+  "b": "Xub0eKpchRI",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Blaze toy videos, different sets and scenes"
+ },
+ {
+  "a": "lPQAxfEPN7w",
+  "b": "5_8jyslIUg8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Om Nom toy adventures series, different episodes and settings"
+ },
+ {
+  "a": "IJG68Nkz1fQ",
+  "b": "4AKL3nJbOgY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Om Nom toy adventures series, different episodes and settings"
+ },
+ {
+  "a": "lPQAxfEPN7w",
+  "b": "rxvb7ZHI18M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Om Nom toy adventures series, different episodes and settings"
+ },
+ {
+  "a": "3OmxW-Tdn8c",
+  "b": "ItpGSsZFfiM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "My Little Pony toy videos, different scenes"
+ },
+ {
+  "a": "5_8jyslIUg8",
+  "b": "rxvb7ZHI18M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Om Nom toy adventures series, different episodes and settings"
+ }
+]

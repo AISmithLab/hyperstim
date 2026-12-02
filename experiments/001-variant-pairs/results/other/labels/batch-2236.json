@@ -1,0 +1,16 @@
+[
+ {
+  "a": "6fZ44lobv_Y",
+  "b": "gyaOvWRbSvA",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same title series, different footage (stairs vs brick wall)"
+ },
+ {
+  "a": "Kars37ovX70",
+  "b": "HcUHx_QP3Qc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same Dove series cast, different songs and footage"
+ }
+]

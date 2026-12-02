@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rgooHOv6cOI",
+  "b": "eMy-77OQOcQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same snow short and length; middle shot shared, other sampled shots differ (reordered or swapped shots?)"
+ },
+ {
+  "a": "ICqlR0-hxjE",
+  "b": "6Wqb6fSsVaQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same short and length; two sampled shots match, 3/4 shows a different shot (radio)"
+ },
+ {
+  "a": "ICqlR0-hxjE",
+  "b": "7BPuCdjvIQg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same short and length; sampled shots differ (egg, radio) though the set and characters match"
+ },
+ {
+  "a": "9e-GlyOY8KE",
+  "b": "0lpuzXEhIrU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same shots at all sampled points; nothing visibly changed"
+ },
+ {
+  "a": "nifCpHlbxnk",
+  "b": "RvmAzjEE6rM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical thumbnail and frames"
+ },
+ {
+  "a": "pnrRW1rFI5s",
+  "b": "ggQhnJkYDs0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length and set; one sampled shot shared, others differ (possibly reordered shots)"
+ },
+ {
+  "a": "9W_akb49SLM",
+  "b": "0E22p1sbBIs",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames at 1/2 and 3/4, new thumbnail; 1/4 differs slightly"
+ },
+ {
+  "a": "2vhxYPuX9Ks",
+  "b": "reLpUWIzugk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same title and length, same beach set; sampled shots all differ, maybe reordered or partly new"
+ },
+ {
+  "a": "a5YZAZPyuTY",
+  "b": "q8ws3gNqceI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical thumbnail and frames"
+ },
+ {
+  "a": "U2s3xv32VNM",
+  "b": "Jgg1OwqEGHc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames at 1/2 and 3/4; 1/4 shows another finger character, maybe a timing shift"
+ }
+]

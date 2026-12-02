@@ -1,0 +1,184 @@
+[
+ {
+  "a": "wlWaqWhOxvY",
+  "b": "cWiF7MrVxUU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilations sharing the Old MacDonald part, each with a different second song; frames otherwise differ."
+ },
+ {
+  "a": "sB0Ql9pP4Go",
+  "b": "u6Ny2WnWoxk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same title and length; 1/4, 1/2, 3/4 frames identical; only the thumbnail differs."
+ },
+ {
+  "a": "1BqVD1xTJ7s",
+  "b": "2Z8MXGkhgkc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same title and length; all frames identical."
+ },
+ {
+  "a": "wlWaqWhOxvY",
+  "b": "zU-oxiXjZeQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilations sharing the Old MacDonald part, each with a different second song; frames otherwise differ."
+ },
+ {
+  "a": "JwMUoRwlIrY",
+  "b": "1BqVD1xTJ7s",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same title and length; all frames identical."
+ },
+ {
+  "a": "wlWaqWhOxvY",
+  "b": "AtZLUFURYRk",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilations sharing the Old MacDonald part, each with a different second song; frames otherwise differ."
+ },
+ {
+  "a": "Kg93mf06evY",
+  "b": "uD-yh-JGARQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same title and length; all frames identical."
+ },
+ {
+  "a": "oS24N3Fmso0",
+  "b": "3uznSMBbGuw",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Both open with the same Old MacDonald pig shot; second song differs (Animal Sounds vs Cat Song)."
+ },
+ {
+  "a": "po7zl0EYig8",
+  "b": "IKIXpoX1TIg",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Halloween short, same title and length; all frames identical."
+ },
+ {
+  "a": "JwMUoRwlIrY",
+  "b": "ZYdtF8nv_EA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same title and length; frames identical, only the thumbnail differs."
+ },
+ {
+  "a": "wlWaqWhOxvY",
+  "b": "4y_ffwsDw90",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilations sharing the Old MacDonald part, each with a different second song; frames otherwise differ."
+ },
+ {
+  "a": "wlWaqWhOxvY",
+  "b": "Cw1-19kt4wg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilations sharing the Old MacDonald part, each with a different second song; frames otherwise differ."
+ },
+ {
+  "a": "sB0Ql9pP4Go",
+  "b": "wlWaqWhOxvY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilations sharing the Old MacDonald part, each with a different second song; frames otherwise differ."
+ },
+ {
+  "a": "wlWaqWhOxvY",
+  "b": "3uznSMBbGuw",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Look unchanged (same colors, background, characters); same length, identical bus shot at 1/2, other shots differ. Only shot selection changed; needs measurement."
+ },
+ {
+  "a": "Cw1-19kt4wg",
+  "b": "4y_ffwsDw90",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Identical toy-car shot at 1/4, then different songs (Seven Continents vs Number Song)."
+ },
+ {
+  "a": "1BqVD1xTJ7s",
+  "b": "ZYdtF8nv_EA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same song pair and length; frames identical, only the thumbnail differs."
+ },
+ {
+  "a": "ZYdtF8nv_EA",
+  "b": "2Z8MXGkhgkc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same song pair and length; frames identical, only the thumbnail differs."
+ },
+ {
+  "a": "hUQfmYTPT5s",
+  "b": "WlAoVu4MfrI",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Identical toy-car shot at 1/4, then different songs (Number Song vs Seven Continents)."
+ },
+ {
+  "a": "Dpqb56S0q6Y",
+  "b": "WlAoVu4MfrI",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Same thumbnail and toy-car shot, then different songs (Number Song vs Seven Continents)."
+ },
+ {
+  "a": "sB0Ql9pP4Go",
+  "b": "cWiF7MrVxUU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilations sharing the Old MacDonald part, each with a different second song; frames otherwise differ."
+ },
+ {
+  "a": "EApFV2fNPmo",
+  "b": "ZYdtF8nv_EA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same song pair and length; frames identical, only the thumbnail differs."
+ },
+ {
+  "a": "Cw1-19kt4wg",
+  "b": "cWiF7MrVxUU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilations sharing the Old MacDonald part, each with a different second song; frames otherwise differ."
+ },
+ {
+  "a": "oS24N3Fmso0",
+  "b": "AtZLUFURYRk",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Same pig shot at 1/4, then different songs (Animal Sounds vs Finger Family)."
+ },
+ {
+  "a": "AtZLUFURYRk",
+  "b": "WlAoVu4MfrI",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilations sharing the Old MacDonald part, each with a different second song; frames otherwise differ."
+ },
+ {
+  "a": "yn2qa4ELGGQ",
+  "b": "ghk7r4LkdP0",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Compilations sharing the Old MacDonald part, each with a different second song; frames otherwise differ."
+ },
+ {
+  "a": "AtZLUFURYRk",
+  "b": "zU-oxiXjZeQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilations sharing the Old MacDonald part, each with a different second song; frames otherwise differ."
+ }
+]

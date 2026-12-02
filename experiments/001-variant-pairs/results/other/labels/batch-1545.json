@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0VVaS6XDUwE",
+  "b": "KHtQbIpT_wY",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different classic cartoon clips (police chief vs baseball), only shared end card"
+ },
+ {
+  "a": "5seQr1wMELc",
+  "b": "Ls80sNncEyg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Two promos for the new series sharing some shots (snow scene), mostly different clips"
+ },
+ {
+  "a": "0VVaS6XDUwE",
+  "b": "peBpp9-g8p0",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different classic cartoon clips (police chief vs bearded outlaw), only shared end card"
+ },
+ {
+  "a": "-4ifcuuzOZA",
+  "b": "pekSK6np1ZE",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Different clips (king and peasant vs wanted-poster scene), only shared end card"
+ },
+ {
+  "a": "2pLANwtRrWU",
+  "b": "JdUsUDcXK70",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same title and length; all sampled frames match, new thumbnail with logo"
+ },
+ {
+  "a": "3UhcczdmIoc",
+  "b": "PZxepYmkGCc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same title and length; 1/4 and 3/4 frames identical, 1/2 differs (likely frame sampling)"
+ },
+ {
+  "a": "Wiv_4NzF91E",
+  "b": "51b2OksoH_s",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same title and length; 1/2 and 3/4 identical, 1/4 same scene at slightly different moment"
+ },
+ {
+  "a": "_MLRpKZfHYE",
+  "b": "5GApUNPpEIU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same title and length; all frames identical, only thumbnail differs"
+ },
+ {
+  "a": "WWB4HThGPZU",
+  "b": "9p_FKh9KAWQ",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same title and length; 1/2 identical, other frames from same episodes at different moments"
+ },
+ {
+  "a": "AnrfraKTM9c",
+  "b": "uk9Ci9fT21I",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Same title and length but sampled frames differ; same episode material, maybe reordered"
+ }
+]

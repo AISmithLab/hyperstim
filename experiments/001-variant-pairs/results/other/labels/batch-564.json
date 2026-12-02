@@ -1,0 +1,72 @@
+[
+ {
+  "a": "c4tL4QdzcEk",
+  "b": "0TSKaNA-QQY",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, shots reordered (eyes close-up and craft table swapped), different vehicle at 3/4; new thumbnail"
+ },
+ {
+  "a": "0MEdwD-jvFw",
+  "b": "Ax9ZgEvVN70",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; only title and hashtags differ"
+ },
+ {
+  "a": "4Rzv7_cHDT8",
+  "b": "GfGu_nEzVMc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, new thumbnail with watermelons; only thumbnail differs"
+ },
+ {
+  "a": "A_l5GS866KQ",
+  "b": "IQ3nSGZBjKA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; title changed"
+ },
+ {
+  "a": "vwxjrNdqQQY",
+  "b": "WLjcQBlSEEg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; title changed"
+ },
+ {
+  "a": "9sS8TsKqidA",
+  "b": "XA9XTYIHW-U",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; title changed"
+ },
+ {
+  "a": "cfx5GTMu9Nw",
+  "b": "YIGqhONqtjo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same opening duck shot, but sheep and finger-family end shots where A has Om Nom field and cow; shots reordered or swapped"
+ },
+ {
+  "a": "xraioCvLf90",
+  "b": "u5_nCAx7iQY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "middle shot identical; 1/4 shot redrawn with new background and title, 3/4 different scene; new thumbnail"
+ },
+ {
+  "a": "xraioCvLf90",
+  "b": "ecfWz5D7URw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots at 1/2 and 3/4; 1/4 shot redrawn with new background and 'Learn Five Senses' title; new thumbnail"
+ },
+ {
+  "a": "0MEdwD-jvFw",
+  "b": "OxmLV8jszkg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots; 1/4 frame shows eyes open instead of narrowed, likely small timing shift"
+ }
+]

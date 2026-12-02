@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1hEZ4rhyoz8",
+  "b": "M3oI4BevFf4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same teapot kitchen shots; A has mid logo card, B adds a different shot with other characters"
+ },
+ {
+  "a": "5APfFrOfdOc",
+  "b": "ih7jCfzDB04",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "akArVgIX_FA",
+  "b": "pKs2jq1oEm4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "ylk4NQU2etI",
+  "b": "ih7jCfzDB04",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "Z-Glcg2iBTI",
+  "b": "cp6opbFvDf8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail differs"
+ },
+ {
+  "a": "RysFzMhYPo0",
+  "b": "bdDnyxPM-co",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only title and thumbnail differ"
+ },
+ {
+  "a": "gEJSRTr142Y",
+  "b": "TOhpbpE8Xqs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same short, frames identical"
+ },
+ {
+  "a": "akArVgIX_FA",
+  "b": "1i0zuXAL-TM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "KRPIa79xPGE",
+  "b": "ih7jCfzDB04",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "ylk4NQU2etI",
+  "b": "hmAdG838gGg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ }
+]

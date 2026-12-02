@@ -1,0 +1,72 @@
+[
+ {
+  "a": "IwyT9Y2GSEc",
+  "b": "9CQK8SIBkLM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "B8Z-p8cKOZ4",
+  "b": "9PugPEQ6m1w",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "EUvXzZDQfBI",
+  "b": "v3csGYANHIE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "Qtdjjg2Bq1M",
+  "b": "y5ed5oVHaqg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "rY_kaPIZwcY",
+  "b": "RyIaObyS_Y0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "BoFLSyXAyzg",
+  "b": "gDSrX_vIXtM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "EyDUZP55ytk",
+  "b": "svhqnpF8fFU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "ilbQeov-_Vo",
+  "b": "jpOjlVI3nuA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes, same series"
+ },
+ {
+  "a": "US_hS1GYjIw",
+  "b": "qkURjuOCNHQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "sJTvu84jxXI",
+  "b": "LLdCtnbee48",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ }
+]

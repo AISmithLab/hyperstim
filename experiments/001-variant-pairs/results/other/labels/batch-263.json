@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aE0mhdCagl4",
+  "b": "meCqgNtwD4I",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same series of alphabet shorts; B titled plush characters, shared alphabet grid, unclear how much animation matches"
+ },
+ {
+  "a": "rHDGtoFk3M8",
+  "b": "CCEVQb9gTlU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same ABC and numbers song, different character designs and shots"
+ },
+ {
+  "a": "QZjhsPMDkik",
+  "b": "FxPwwggZzK8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series on black background, different shots (B shows mosaic grids)"
+ },
+ {
+  "a": "hpfnDWK2lR0",
+  "b": "8YhN1Ib8TY8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "shared alphabet grid layout, other shots differ"
+ },
+ {
+  "a": "4F_FTxsjFmk",
+  "b": "9pmKQ0q2haM",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same title and similar grid layout, but letters redrawn and other shots differ; unsure"
+ },
+ {
+  "a": "aE0mhdCagl4",
+  "b": "5lBN0QVqUz4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series of alphabet shorts, different letters and shots"
+ },
+ {
+  "a": "_E27F9hGVZE",
+  "b": "icyB9YuOwGQ",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same number characters and layout; colored backgrounds replaced by black, number colors changed"
+ },
+ {
+  "a": "vGRJQnSDNDk",
+  "b": "pEc9CSYftNc",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same letter-for-word layout (U umbrella), letters redrawn, new background colors, different words in places"
+ },
+ {
+  "a": "fecitTg3nsU",
+  "b": "qqGsz6VqptI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "learn colors stock-footage compilation, different clips"
+ },
+ {
+  "a": "7htg9j_ojGE",
+  "b": "DcDi-jnFCKs",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "learn colors stock-footage compilation, different clips"
+ }
+]

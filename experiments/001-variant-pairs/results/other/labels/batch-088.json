@@ -1,0 +1,261 @@
+[
+ {
+  "a": "F5pTPWOZXHM",
+  "b": "CA-RJP1HSV4",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Japanese vs Italian"
+ },
+ {
+  "a": "F5pTPWOZXHM",
+  "b": "vKxYsa1CLX8",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Japanese vs French"
+ },
+ {
+  "a": "I0xDmd-I4GA",
+  "b": "F5pTPWOZXHM",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Swahili vs Japanese"
+ },
+ {
+  "a": "I0xDmd-I4GA",
+  "b": "wYlXngpP1Ts",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Swahili vs Chinese"
+ },
+ {
+  "a": "I0xDmd-I4GA",
+  "b": "k91R4RxOJMU",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Swahili vs Russian"
+ },
+ {
+  "a": "I0xDmd-I4GA",
+  "b": "gP8ZLxg3pvE",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Swahili vs Arabic"
+ },
+ {
+  "a": "VpX70hhyyao",
+  "b": "rw1_XnDKk6E",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Hindi vs Filipino"
+ },
+ {
+  "a": "pBsFWgwDGsE",
+  "b": "VpX70hhyyao",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Portuguese vs Hindi"
+ },
+ {
+  "a": "vKxYsa1CLX8",
+  "b": "gP8ZLxg3pvE",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in French vs Arabic"
+ },
+ {
+  "a": "pBsFWgwDGsE",
+  "b": "gP8ZLxg3pvE",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Portuguese vs Arabic"
+ },
+ {
+  "a": "k91R4RxOJMU",
+  "b": "vKxYsa1CLX8",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Russian vs French"
+ },
+ {
+  "a": "k91R4RxOJMU",
+  "b": "pBsFWgwDGsE",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Russian vs Portuguese"
+ },
+ {
+  "a": "1opZrH4UzxI",
+  "b": "CA-RJP1HSV4",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Korean vs Italian"
+ },
+ {
+  "a": "CA-RJP1HSV4",
+  "b": "wYlXngpP1Ts",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Italian vs Chinese"
+ },
+ {
+  "a": "k91R4RxOJMU",
+  "b": "CA-RJP1HSV4",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Russian vs Italian"
+ },
+ {
+  "a": "CA-RJP1HSV4",
+  "b": "VpX70hhyyao",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Italian vs Hindi"
+ },
+ {
+  "a": "pBsFWgwDGsE",
+  "b": "F5pTPWOZXHM",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Portuguese vs Japanese"
+ },
+ {
+  "a": "I0xDmd-I4GA",
+  "b": "VpX70hhyyao",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Swahili vs Hindi"
+ },
+ {
+  "a": "VpX70hhyyao",
+  "b": "vKxYsa1CLX8",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Hindi vs French"
+ },
+ {
+  "a": "pBsFWgwDGsE",
+  "b": "wYlXngpP1Ts",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Portuguese vs Chinese"
+ },
+ {
+  "a": "vKxYsa1CLX8",
+  "b": "wYlXngpP1Ts",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in French vs Chinese"
+ },
+ {
+  "a": "1opZrH4UzxI",
+  "b": "vKxYsa1CLX8",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Korean vs French"
+ },
+ {
+  "a": "1opZrH4UzxI",
+  "b": "wYlXngpP1Ts",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Korean vs Chinese"
+ },
+ {
+  "a": "k91R4RxOJMU",
+  "b": "1opZrH4UzxI",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Russian vs Korean"
+ },
+ {
+  "a": "1opZrH4UzxI",
+  "b": "gP8ZLxg3pvE",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Korean vs Arabic"
+ },
+ {
+  "a": "1opZrH4UzxI",
+  "b": "VpX70hhyyao",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Korean vs Hindi"
+ },
+ {
+  "a": "1opZrH4UzxI",
+  "b": "F5pTPWOZXHM",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Korean vs Japanese"
+ },
+ {
+  "a": "k91R4RxOJMU",
+  "b": "F5pTPWOZXHM",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Russian vs Japanese"
+ },
+ {
+  "a": "F5pTPWOZXHM",
+  "b": "gP8ZLxg3pvE",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Japanese vs Arabic"
+ },
+ {
+  "a": "F5pTPWOZXHM",
+  "b": "VpX70hhyyao",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Japanese vs Hindi"
+ },
+ {
+  "a": "VpX70hhyyao",
+  "b": "wYlXngpP1Ts",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Hindi vs Chinese"
+ },
+ {
+  "a": "k91R4RxOJMU",
+  "b": "VpX70hhyyao",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Russian vs Hindi"
+ },
+ {
+  "a": "VpX70hhyyao",
+  "b": "gP8ZLxg3pvE",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Hindi vs Arabic"
+ },
+ {
+  "a": "wYlXngpP1Ts",
+  "b": "gP8ZLxg3pvE",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Chinese vs Arabic"
+ },
+ {
+  "a": "k91R4RxOJMU",
+  "b": "gP8ZLxg3pvE",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Russian vs Arabic"
+ },
+ {
+  "a": "k91R4RxOJMU",
+  "b": "wYlXngpP1Ts",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Russian vs Chinese"
+ },
+ {
+  "a": "F5pTPWOZXHM",
+  "b": "wYlXngpP1Ts",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same numbers song animation in Japanese vs Chinese"
+ }
+]

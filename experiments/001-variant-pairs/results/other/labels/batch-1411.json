@@ -1,0 +1,44 @@
+[
+ {
+  "a": "NHJbVdRbLqs",
+  "b": "2R5sDG10dEg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B joins a Halloween finger family part to the Johny Johny base; plain grandpa shot shared, themed inserts differ"
+ },
+ {
+  "a": "Wqdm-N-BzZs",
+  "b": "B0as16Gv1ac",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation: monster and kids vs helmeted kids in a town"
+ },
+ {
+  "a": "oMzmrp5Kdo0",
+  "b": "XQKX1FNQMaQ",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same Johny Johny shots; A plain with lollipop insert, B adds balloons and balls over all frames"
+ },
+ {
+  "a": "oMUC6lawmLI",
+  "b": "XQKX1FNQMaQ",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same Johny Johny shots; A plain, B adds balloons and ball pit over all frames"
+ },
+ {
+  "a": "vVioXhBuFJc",
+  "b": "oMzmrp5Kdo0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same plain Johny Johny base shots; surprise-egg insert swapped for a lollipop insert"
+ },
+ {
+  "a": "oMzmrp5Kdo0",
+  "b": "LIY8eV3Vu9E",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Johny Johny base; lollipop insert vs slime inserts, B adds balloons in one shot"
+ }
+]

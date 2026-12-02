@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_jhEAERN2OE",
+  "b": "a2Q86gWsHdY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family song, different lollipop characters and lengths (17s vs 28s)"
+ },
+ {
+  "a": "7xuK58x2Vws",
+  "b": "CwIiW6W-o6M",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "frames identical; only thumbnail differs"
+ },
+ {
+  "a": "6vvst3luQeM",
+  "b": "cQ740flKF1M",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same fruit characters and shelf set, shots in different order; A has long end card; unclear share"
+ },
+ {
+  "a": "lMvREIJ--g4",
+  "b": "2zRpsUsGzzc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ball machine shots, balls recolored (pink/blue vs orange/green)"
+ },
+ {
+  "a": "CqUao0TFaUw",
+  "b": "_jhEAERN2OE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "0JGj6Pk9vLs",
+  "b": "cwewQjClW60",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; thumbnail differs"
+ },
+ {
+  "a": "0MSIM9NO7Nk",
+  "b": "HynGQgybqHc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "CqUao0TFaUw",
+  "b": "YgowRaiKHRM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "6vvst3luQeM",
+  "b": "UGigEm9I8BU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same fruit characters and shelf set, shots in different order; A has long end card; unclear share"
+ },
+ {
+  "a": "_jhEAERN2OE",
+  "b": "JsHjDoIEst4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ }
+]

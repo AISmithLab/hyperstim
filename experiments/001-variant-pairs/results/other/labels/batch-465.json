@@ -1,0 +1,12 @@
+[
+{"a":"2CH-Y-yI8Oc","b":"XlhQg6v0yDs","label":"same-template","confidence":0.6,"note":"same caterpillar button toy, sewing vs counting activity; different footage and lengths"},
+{"a":"httjq4eLcxc","b":"4swZY1RjChw","label":"re-upload","confidence":0.85,"note":"same title and length, frames identical; only new thumbnail"},
+{"a":"VBg8rIXxUE4","b":"2ru288KGEHA","label":"same-template","confidence":0.5,"note":"same token sorting box shorts, similar shots but different colors sorted; may share some footage"},
+{"a":"SO64SOnCi6A","b":"N4lcWRYRqaU","label":"re-edit","confidence":0.5,"note":"same title and length, same playset footage but frames at same positions differ; maybe reordered, new thumbnail"},
+{"a":"wDHsgh0V0uI","b":"5mR2FLbu6dI","label":"same-template","confidence":0.8,"note":"ice cream counting series, pink vs blue episodes"},
+{"a":"X7_33U6XeMM","b":"a7ej10zKiLY","label":"re-edit","confidence":0.5,"note":"same title, 685 vs 713 s; ABC puzzle footage in both, chests only in A; possibly re-cut"},
+{"a":"Fsn7NukKgT0","b":"mSvX6ypfMbA","label":"unrelated","confidence":0.6,"note":"long ABC toy video vs short animal letters video; no shared footage seen"},
+{"a":"cO2zcHJrHEM","b":"mSvX6ypfMbA","label":"unrelated","confidence":0.7,"note":"colors/shapes toy compilation vs animal letters; no shared footage seen"},
+{"a":"4DVmIhqID1Y","b":"2rwANhY5WPE","label":"same-template","confidence":0.6,"note":"same key and door toy shorts, different keys/colors"},
+{"a":"6LqwmHL6nRE","b":"Hdn_S1xl-bE","label":"same-template","confidence":0.75,"note":"counting board series, counting to 8 vs to 9"}
+]

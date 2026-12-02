@@ -1,0 +1,72 @@
+[
+ {
+  "a": "XgGGcbKqDXE",
+  "b": "GWU2RJVjAMI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Halloween song; live action vs 3D New Heroes, shots and sets differ"
+ },
+ {
+  "a": "9CvtSf7nArU",
+  "b": "U_tUshrKdBw",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "same sets, layout and poses (hammer, rainbow egg); performers replaced by Mini DB kids"
+ },
+ {
+  "a": "6E9KeDOzq1w",
+  "b": "Y0S6C7TINIg",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same intro card and Egyptian set, similar layouts; kid performers, restyled mummy with green glow"
+ },
+ {
+  "a": "b1YTRU6953I",
+  "b": "Ige2IgxgcuQ",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different songs and scenes; only channel's 3D style shared"
+ },
+ {
+  "a": "qt2TD3NCtXw",
+  "b": "wIpoPOkTr6M",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "shorts on same template; different character and shots, frames don't line up"
+ },
+ {
+  "a": "ClfXIPZ8MW4",
+  "b": "B8VNS1MwUBA",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same puzzle layout and timing in every frame; pink girl swapped for blue-haired boy"
+ },
+ {
+  "a": "4epPdIMcjB8",
+  "b": "cIRN5Pmx6Uw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same story reworded, same length; shots differ (easel vs street scenes)"
+ },
+ {
+  "a": "AYxjEPsAmeI",
+  "b": "pNWPqqqgJ6s",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "face puzzle series; different character, background and shots"
+ },
+ {
+  "a": "7b4WS7ucOA8",
+  "b": "-3gnlQueJXY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Robot Santa song and snow set; Mini DB kids, robot mostly absent, different shots"
+ },
+ {
+  "a": "MQtUVTu6MYM",
+  "b": "_uKF_ctajOc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "puzzle dance series; monkeys vs snowmen, scenes at different positions"
+ }
+]

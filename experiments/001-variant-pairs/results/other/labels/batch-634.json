@@ -1,0 +1,65 @@
+[
+ {
+  "a": "fvO9WfnBi_c",
+  "b": "V95Unn1fGAA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "YoeEM8drAmo",
+  "b": "R-eFZeutaJs",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames; B 4 s longer"
+ },
+ {
+  "a": "qyKeKgQtr3Y",
+  "b": "YoeEM8drAmo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames; A 5 s longer"
+ },
+ {
+  "a": "YoeEM8drAmo",
+  "b": "CNTqMZqPAFc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames; B 4 s longer"
+ },
+ {
+  "a": "akArVgIX_FA",
+  "b": "uulivsSU5Ko",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "finger family series, farm animals vs cakes"
+ },
+ {
+  "a": "W1CGOFUPO6Y",
+  "b": "uulivsSU5Ko",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "finger family series, vehicles vs cakes"
+ },
+ {
+  "a": "kaxR1ZSTeZE",
+  "b": "W1CGOFUPO6Y",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same vehicles finger family; trolley shot identical, submarine shot background differs, 1/4 differs"
+ },
+ {
+  "a": "uulivsSU5Ko",
+  "b": "epvY0tFfiqI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "finger family series, cakes vs jobs"
+ },
+ {
+  "a": "uulivsSU5Ko",
+  "b": "I_O8yeQ1tAc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "cake finger family; red velvet shot shared, other cakes/backgrounds differ; unclear share"
+ }
+]

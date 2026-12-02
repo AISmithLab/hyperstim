@@ -1,0 +1,72 @@
+[
+ {
+  "a": "injc6wELp2A",
+  "b": "NYlj9DyUSNQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Justice League Action episodes"
+ },
+ {
+  "a": "JCRf1HbSGlI",
+  "b": "YtvUUr8iYwg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Kids React version, same episode shots in different positions"
+ },
+ {
+  "a": "pMlRDg2fg2U",
+  "b": "Cgbuh5EDfXc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Kids React version, same episode, shots at different positions"
+ },
+ {
+  "a": "GHOhwdiSTgU",
+  "b": "D9oaISplW04",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Kids React version, same shots at 1/4 and 1/2, different at 3/4"
+ },
+ {
+  "a": "ZKOSLqoiu6I",
+  "b": "obRJaAEQ39I",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Kids React version, same episode but frames differ; A ends with credits card"
+ },
+ {
+  "a": "HJ5flr4jaTk",
+  "b": "LieRcagH_2A",
+  "label": "captions",
+  "confidence": 0.8,
+  "note": "karaoke version, lyrics added over same animation"
+ },
+ {
+  "a": "yt9ywJjP5zs",
+  "b": "UitYCjG8bnM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Justice League Action episodes"
+ },
+ {
+  "a": "uWCGAc-6P-M",
+  "b": "ucAhY48qWj4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Justice League Action episodes"
+ },
+ {
+  "a": "FcvmizngiiM",
+  "b": "hiMfZm7Gk1I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Justice League Action episodes"
+ },
+ {
+  "a": "8gt6uwJR9YI",
+  "b": "DiIdTYBV9_I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Batman Unlimited episodes"
+ }
+]

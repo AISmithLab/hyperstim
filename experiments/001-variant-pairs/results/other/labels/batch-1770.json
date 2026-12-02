@@ -1,0 +1,23 @@
+[
+ {
+  "a": "iXnUKjI7xN8",
+  "b": "AmdlGh_lhPw",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same footage; B adds 'What's inside the box?' text overlay"
+ },
+ {
+  "a": "U-sHEmc3n6U",
+  "b": "HTvgnrfmLPo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots and Bye bubble, same length; one midpoint frame differs slightly"
+ },
+ {
+  "a": "LKTaqKxmqn0",
+  "b": "VQWD_jHA7R0",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "same footage; B adds caption text 'My siblings playing pretend astronaut'"
+ }
+]

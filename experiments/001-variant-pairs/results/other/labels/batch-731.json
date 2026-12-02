@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CThUOwA3jIw",
+  "b": "OyJz3rNvhis",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; title differs"
+ },
+ {
+  "a": "HoKJllDcOwQ",
+  "b": "TLEnkKWkGkI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and length; new thumbnail"
+ },
+ {
+  "a": "JxSHqjFV2ng",
+  "b": "_medeSmf5nw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and length; new thumbnail"
+ },
+ {
+  "a": "JxSHqjFV2ng",
+  "b": "Wy5__B_Bdkk",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames and length, tiny timing differences; new thumbnail"
+ },
+ {
+  "a": "mGoYOMODXuM",
+  "b": "M9SCh78cZsI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; new thumbnail and title"
+ },
+ {
+  "a": "NLjQJiTqAb8",
+  "b": "YE3LFDpbpsU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and length; new thumbnail"
+ },
+ {
+  "a": "vmBPzoNcwNU",
+  "b": "pdsiyrzOtyI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length and shots, but segments appear at different positions; possibly reordered compilation"
+ },
+ {
+  "a": "JOhoOdEoH2k",
+  "b": "DHB0wo8Xcj0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Om Nom Stories episodes, same series"
+ },
+ {
+  "a": "qjTt76T9rho",
+  "b": "JM_V9dWTppo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length; 1/4 and 1/2 identical, 3/4 differs (eggs vs train); maybe a segment swapped"
+ },
+ {
+  "a": "2laUeD2qkew",
+  "b": "CZ6eoiydp9M",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "shared piano/colors scene; B is a shorter cut"
+ }
+]

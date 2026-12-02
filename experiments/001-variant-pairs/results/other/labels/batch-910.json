@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ov647IOeAUg",
+  "b": "_jhEAERN2OE",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same lollipop finger family template, different featured finger/character and length (daddy 27s vs baby 17s)"
+ },
+ {
+  "a": "EA2Q4CyQti8",
+  "b": "kZTHM03DWLc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same lollipop finger family template, different featured finger/character and length (daddy 27s vs baby 17s)"
+ },
+ {
+  "a": "EA2Q4CyQti8",
+  "b": "CqUao0TFaUw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same lollipop finger family template, different featured finger/character and length (daddy 27s vs baby 17s)"
+ },
+ {
+  "a": "0MSIM9NO7Nk",
+  "b": "Ov647IOeAUg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same lollipop finger family template, different featured finger/character and length (baby 17s vs daddy 27s)"
+ },
+ {
+  "a": "EA2Q4CyQti8",
+  "b": "4bNnePWBr6Q",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same shot layout and timing, lollipop recolored (purple daddy vs teal brother) and background; maybe just next verse of series"
+ },
+ {
+  "a": "mAGvdQ1t5X4",
+  "b": "LB4q4JcFryM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames at all positions (green lollipop, hand, end card); only thumbnail differs"
+ },
+ {
+  "a": "O-mVLiPnx5U",
+  "b": "mq_BpZYJHxs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same hand shot on candy background, but B features red sister lollipop on yellow-green; A only hand shots"
+ },
+ {
+  "a": "4bNnePWBr6Q",
+  "b": "Ov647IOeAUg",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same shot layout and timing, lollipop recolored (purple daddy vs teal brother) and background; maybe just next verse of series"
+ },
+ {
+  "a": "7xuK58x2Vws",
+  "b": "Ov647IOeAUg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "A features red sister and teal brother lollipops, B purple daddy; shared template, different content"
+ },
+ {
+  "a": "EA2Q4CyQti8",
+  "b": "JsHjDoIEst4",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same lollipop finger family template, different featured finger/character and length (daddy 27s vs baby 17s)"
+ }
+]

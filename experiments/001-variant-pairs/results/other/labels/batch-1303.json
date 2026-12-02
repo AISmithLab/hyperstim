@@ -1,0 +1,12 @@
+[
+ {"a": "G10_o2hmDUw", "b": "4qpeqKqA_t0", "label": "same-template", "confidence": 0.5, "note": "Hive song vs season sizzle reel; no matching frames seen, reel may hold short clips"},
+ {"a": "1CgH271r2Xk", "b": "cYIiOrSBky4", "label": "same-template", "confidence": 0.85, "note": "different Hive songs (Christmas vs beach), same characters"},
+ {"a": "BHSxZqJKqp0", "b": "2WHCrTlJKM8", "label": "same-template", "confidence": 0.55, "note": "two pumpkin shorts, same length and day, but frames show different shots"},
+ {"a": "cNbBtURLD9c", "b": "d4_EB8Z6xjQ", "label": "same-template", "confidence": 0.85, "note": "different Hive songs, same characters"},
+ {"a": "cyHgIOtdjNw", "b": "kW0LjDHVZdI", "label": "re-upload", "confidence": 0.9, "note": "same episode, same length; frames identical, only thumbnail differs"},
+ {"a": "cYIiOrSBky4", "b": "d4_EB8Z6xjQ", "label": "same-template", "confidence": 0.85, "note": "different Hive songs, same characters"},
+ {"a": "7PStsHdMS9Y", "b": "qe-Dg0463vM", "label": "same-template", "confidence": 0.85, "note": "theme song vs Babee Babee song, different animation"},
+ {"a": "bAqJz-61Rzs", "b": "1CgH271r2Xk", "label": "same-template", "confidence": 0.8, "note": "two different Christmas songs of the series"},
+ {"a": "1CgH271r2Xk", "b": "d4_EB8Z6xjQ", "label": "same-song", "confidence": 0.5, "note": "same title, different lengths; no shared frames, different sets and outfits"},
+ {"a": "bAqJz-61Rzs", "b": "G10_o2hmDUw", "label": "same-template", "confidence": 0.85, "note": "Christmas tree song vs pumpkin song, different animation"}
+]

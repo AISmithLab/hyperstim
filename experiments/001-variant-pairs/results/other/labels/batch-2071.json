@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZtlyX2TJsVk",
+  "b": "5Wjypf0Tay8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song and length; 1/2 shot identical, 1/4 shot differs and B adds lyric captions; 3/4 similar scene, different pose"
+ },
+ {
+  "a": "ZtlyX2TJsVk",
+  "b": "-UAb3ebAOx8",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same length, all three frames identical; only thumbnail differs"
+ },
+ {
+  "a": "sLsjlC96S3Y",
+  "b": "UIZ0qG7r1Po",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots and lyric captions at 1/2 and 3/4; 1/4 off by a second; only thumbnail changed"
+ },
+ {
+  "a": "TAxrBNwJHUY",
+  "b": "P0e1_nXQ8CM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames with same lyric captions; only thumbnail and title changed"
+ },
+ {
+  "a": "PomjtCL1ibE",
+  "b": "D9hiPTEznf0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song and length; shared shots appear at different positions, B lacks captions; shots reordered or swapped"
+ },
+ {
+  "a": "woZv5cvaDsQ",
+  "b": "IJtHbvTrrys",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "WsKaDeyasm4",
+  "b": "fer04i203us",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs (potty dance vs baby shark dance) with the same channel characters"
+ },
+ {
+  "a": "yBRjA7aa2EI",
+  "b": "2tQa3RQHVaQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "yHVoxgkaLcE",
+  "b": "yYjrSsPBP54",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "9oTJVyK92zg",
+  "b": "yYjrSsPBP54",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ }
+]

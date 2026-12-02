@@ -1,0 +1,12 @@
+[
+ {"a": "E9wbTpCtlYA", "b": "jrXkEwUfgN8", "label": "re-skin", "confidence": 0.5, "note": "same characters shot at 1/2, similar toast verse; sandwich verse on pink swapped for dancing burritos"},
+ {"a": "E9wbTpCtlYA", "b": "cBbSKwzKDig", "label": "re-skin", "confidence": 0.5, "note": "same characters shot at 1/2, similar toast verse; sandwich verse on pink swapped for dancing burritos"},
+ {"a": "yhcjVg59WIw", "b": "cBbSKwzKDig", "label": "re-skin", "confidence": 0.6, "note": "same characters shot; same dancing burritos with new red swirl background; lunchbox shot swapped for toast"},
+ {"a": "yhcjVg59WIw", "b": "jrXkEwUfgN8", "label": "re-skin", "confidence": 0.6, "note": "same characters shot; same dancing burritos with new red swirl background; lunchbox shot swapped for toast"},
+ {"a": "FuRIy2iIS5k", "b": "_kMLDchgnE8", "label": "re-skin", "confidence": 0.5, "note": "same short, 1/2 and 3/4 identical; 1/4 sheep shot replaced by robot bunny with car"},
+ {"a": "zagQTBifY5A", "b": "ZYF7iOr7-TI", "label": "re-skin", "confidence": 0.5, "note": "1/2 and 3/4 identical with captions; 1/4 verse character swapped; new Halloween thumbnail"},
+ {"a": "rFSsjYI76S0", "b": "sVtny6Yoy0Q", "label": "same-song", "confidence": 0.45, "note": "same song short; elephant shot shared at 1/2, other shots differ (robot bunny vs girl driver, bus)"},
+ {"a": "kHM1ykOuf8k", "b": "8tmaO9iCuJU", "label": "same-song", "confidence": 0.4, "note": "wheels vs doors verse; bus shot shared at 1/2, other girl driver shots differ"},
+ {"a": "iCtCy9idxjA", "b": "yzDQut1j2P0", "label": "re-upload", "confidence": 0.75, "note": "same dancing girl short, frames identical; only title hashtags differ"},
+ {"a": "YW5Ig8-EAMs", "b": "B9f6kzfvMTU", "label": "re-skin", "confidence": 0.45, "note": "same dogs and farmer boy scenes, poses slightly shifted; 3/4 rottweiler swapped for dachshund"}
+]

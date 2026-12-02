@@ -1,0 +1,13 @@
+[
+{"a":"3AWVSm7ZRHo","b":"TvU4RGp7WAo","label":"re-edit","confidence":0.55,"note":"same episode; 1/2 and 3/4 frames identical, 1/4 shows a different segment, likely a shot swapped or inserted"},
+{"a":"s5FmQKwCZNc","b":"3oMyrAMvxAE","label":"same-template","confidence":0.8,"note":"different episodes of the same series, same characters and sets"},
+{"a":"s5FmQKwCZNc","b":"r_szBs3P1FY","label":"same-template","confidence":0.75,"note":"different episodes; similar number-wall scene but different shots elsewhere"},
+{"a":"-9WsziQEtus","b":"fgkEeMhFwFE","label":"same-template","confidence":0.8,"note":"different episodes of the same series, different frames"},
+{"a":"lbqhE9CXKG8","b":"b_El5ecFUaA","label":"re-upload","confidence":0.9,"note":"same episode, identical frames; only thumbnail and title differ"},
+{"a":"-E7PWisIgxQ","b":"ei9yGqSQN74","label":"re-edit","confidence":0.5,"note":"same episode title; similar scenes but 1/4 frames differ, segments may be reordered or added"},
+{"a":"YxNuZczks_Y","b":"05AQmGd9o3U","label":"re-edit","confidence":0.55,"note":"same episode; 1/2 identical, other frames show segments in different positions, likely reordered or an inserted song"},
+{"a":"U8vMJ-wmukw","b":"0SMBSRRHn9c","label":"re-upload","confidence":0.9,"note":"identical frames at 1/4, 1/2, 3/4; only thumbnail differs"},
+{"a":"5Aiz_p95OVQ","b":"0TuF2sK4HE8","label":"re-upload","confidence":0.9,"note":"identical frames at 1/4, 1/2, 3/4; only thumbnail differs"},
+{"a":"HDXfYo9vxxg","b":"2vIZE6dXyuk","label":"re-edit","confidence":0.5,"note":"same episode; 1/2 identical, 1/4 shows a number-song segment in B, 3/4 similar scene"},
+{"a":"3oMyrAMvxAE","b":"EbrdgBGGRbI","label":"same-template","confidence":0.8,"note":"different episodes of the same series"}
+]

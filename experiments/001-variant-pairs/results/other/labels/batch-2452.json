@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BtNFdGkXeFQ",
+  "b": "PY7vxNSEwJA",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "different stories"
+ },
+ {
+  "a": "g49-BvMrOZE",
+  "b": "EHF3wb0fEg8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different Halloween stills"
+ },
+ {
+  "a": "Efve2FTS83U",
+  "b": "LD4-C3rToAI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different witch stories, still cards"
+ },
+ {
+  "a": "0Xm77oLi0r8",
+  "b": "Sb8mowdBCt0",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "different stories"
+ },
+ {
+  "a": "6MpfPUN6fuc",
+  "b": "JKjU4pgPic4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different stories, still cards"
+ },
+ {
+  "a": "R4hWLUrvB5s",
+  "b": "7zpBOOktIpU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different stories, still cards"
+ },
+ {
+  "a": "SOckdg8GiNs",
+  "b": "Fv2STHjuzgA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different stories, still cards"
+ },
+ {
+  "a": "UB_n-nj264Y",
+  "b": "JKjU4pgPic4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different stories, still cards"
+ },
+ {
+  "a": "Hua6VxRAK6c",
+  "b": "5xdjVuppv-0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Casey stories, still cards"
+ },
+ {
+  "a": "LD4-C3rToAI",
+  "b": "UCa3glrHzBo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different witch stories"
+ }
+]

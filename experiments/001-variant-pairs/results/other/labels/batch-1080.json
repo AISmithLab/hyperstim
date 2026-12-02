@@ -1,0 +1,10 @@
+[
+{"a":"1IRQ_qSFAUk","b":"B6JgacgUv68","label":"re-upload","confidence":0.9,"note":"same episode, same length, all frames identical; title changed"},
+{"a":"MnpuE85Dw3c","b":"O6Of1kVFKWc","label":"same-template","confidence":0.85,"note":"TooToo Boy shorts, different episodes (pancake vs sushi)"},
+{"a":"DwFRRGy7TU0","b":"FKkDWpRfKLU","label":"same-template","confidence":0.85,"note":"Bluka Bluka Blah shorts, different topics (bathing vs opposites)"},
+{"a":"c3S7_CsyKOg","b":"_4MwnNEKsag","label":"same-template","confidence":0.85,"note":"TooToo Boy episodes, shared intro, different stories"},
+{"a":"4Qp2an2Ru58","b":"lL6hKYKyA4I","label":"re-upload","confidence":0.6,"note":"same episode and length; 3/4 frame matches, 1/4 and 1/2 differ, maybe offset or re-cut"},
+{"a":"d72fiaPDSTU","b":"1ncO2Kwuy5M","label":"re-upload","confidence":0.85,"note":"same short, same length, frames match; only thumbnail and title differ"},
+{"a":"AwjDGB7t7v0","b":"cl_oprR7rBU","label":"re-upload","confidence":0.75,"note":"same short, same length, 1/4 and 3/4 match, 1/2 a nearby moment"},
+{"a":"tZWz1Cm1TVA","b":"Kpd5f9uJ4yQ","label":"re-upload","confidence":0.85,"note":"same short, same length, frames match; title spelling changed"}
+]

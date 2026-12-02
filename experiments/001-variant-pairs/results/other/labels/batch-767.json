@@ -1,0 +1,72 @@
+[
+ {
+  "a": "vIf416zrfJY",
+  "b": "bHEhUH2VHzM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same draw-along format and title card, stork vs elephant"
+ },
+ {
+  "a": "CjRf8JGOTKg",
+  "b": "dTqW0_18Urg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "both Christmas tree card drawings, different trees drawn (green scallops vs blue line tree)"
+ },
+ {
+  "a": "ReW2QXzH-sM",
+  "b": "ZlVzWFBZc_8",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different Christmas tree crafts: dot-painted tree vs folded paper tree card"
+ },
+ {
+  "a": "8wcKxRu3PE8",
+  "b": "vIf416zrfJY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same draw-along format, giraffe vs stork"
+ },
+ {
+  "a": "-9W7S3UgsdU",
+  "b": "lHFnsUucV5k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same paper craft series, bears vs dogs"
+ },
+ {
+  "a": "qVAHyP2_2Lg",
+  "b": "QYN-TUCHuio",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same drawing format, bunny vs whale"
+ },
+ {
+  "a": "yVejRx4CDyM",
+  "b": "a-w3rGwWaDQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Christmas cards: tree vs ornament ball, different content"
+ },
+ {
+  "a": "J6wf-MFN9QY",
+  "b": "RLEqGXkCC7E",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at 1/4, 1/2, 3/4; only thumbnail differs"
+ },
+ {
+  "a": "BKmtL04XxwI",
+  "b": "zSEO3Ew_VaI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "origami series, dog vs cat and dog bookmarks, different folds"
+ },
+ {
+  "a": "j4CcynbAEt0",
+  "b": "oUDVBt8Tctg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same paper craft series, bird vs owls"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6eG56pa9Ev0",
+  "b": "NgT32rcsO2A",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "geYaYNOaTk8",
+  "b": "JLEjMibqqzs",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "6eG56pa9Ev0",
+  "b": "Xaq5TpIVC_o",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "8Xa2S26P0tQ",
+  "b": "HBu76WJ-3LM",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "KrBqzxHuW40",
+  "b": "lYRGFTKfnlI",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "lYRGFTKfnlI",
+  "b": "uyW1CapbReg",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "RPPb811ydxA",
+  "b": "MqPJaeiT8Mw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes of the same series, shared look and end card"
+ },
+ {
+  "a": "M7j00ezbeeo",
+  "b": "PmhNaA0EJik",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes of the same series, shared look and end card"
+ },
+ {
+  "a": "baSbTqh17EI",
+  "b": "PmhNaA0EJik",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes of the same series, shared look and end card"
+ },
+ {
+  "a": "JLEjMibqqzs",
+  "b": "xVVMh-a7f9U",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ }
+]

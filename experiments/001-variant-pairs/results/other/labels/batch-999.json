@@ -1,0 +1,44 @@
+[
+ {
+  "a": "51m_GH1cjBQ",
+  "b": "WKQS6YWAmRc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, same intro, different pose"
+ },
+ {
+  "a": "qMNl6uvT5y8",
+  "b": "IC5TnYAZpD0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, same intro, different pose"
+ },
+ {
+  "a": "k-cOL1-sgL0",
+  "b": "kcSAMoyDUUY",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Same thumbnail; A frames show presenter close-ups, B shows animated scenes; different cut of the same adventure"
+ },
+ {
+  "a": "R5G16UxAgog",
+  "b": "Gy76WZnEJRU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, same intro, different pose"
+ },
+ {
+  "a": "l9P6TZuB7so",
+  "b": "DC0NEb3rU54",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same Santa hat presenter and set, different activities (bike vs yoga)"
+ },
+ {
+  "a": "U8QoeGZ_uyY",
+  "b": "kokit8PLJes",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; same dance re-published a year later"
+ }
+]

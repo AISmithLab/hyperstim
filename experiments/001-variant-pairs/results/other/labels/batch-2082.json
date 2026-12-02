@@ -1,0 +1,16 @@
+[
+ {
+  "a": "G2NASHNTfVs",
+  "b": "PBr2-uDHEIU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Old MacDonald, different animation (fruit farm vs pumpkin farmer and pig)"
+ },
+ {
+  "a": "4AUTMpyeEWM",
+  "b": "fy2Q2jDC8Z0",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a 12-min compilation that starts with A's recycling bus song (same 1/4 shot)"
+ }
+]

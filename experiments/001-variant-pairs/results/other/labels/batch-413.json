@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wBYYuBCK4w4",
+  "b": "FJL5jZ1Lp4Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet D vs E: same shorts template, different letter and words"
+ },
+ {
+  "a": "2YeRAWWcIvM",
+  "b": "U0GpYLUs9_I",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at every position, only hashtags in title differ"
+ },
+ {
+  "a": "Qdzae60l9QQ",
+  "b": "wBYYuBCK4w4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet C vs D: same shorts template, different letter and words"
+ },
+ {
+  "a": "gy71sAW5ERg",
+  "b": "VJUgkuNYbdU",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "same title, different scenes in all frames (sandcastle vs basket); may be different cuts of one longer video"
+ },
+ {
+  "a": "Yidl9ZfuxkY",
+  "b": "a6pb_Ak3Zh4",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Hot Cross Buns shorts, same girl and set but different shots; A has lyrics"
+ },
+ {
+  "a": "a6pb_Ak3Zh4",
+  "b": "h5slaReLZmQ",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Hot Cross Buns shorts, same girl and set but different shots in each frame"
+ },
+ {
+  "a": "8OjyO2trN58",
+  "b": "qefqmFoghN8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same monkeys and doctor shots, 1/4 frame slightly different moment; thumbnails similar"
+ },
+ {
+  "a": "iHq4dcuJ1Zk",
+  "b": "O8aF99yuU4E",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Baby Shark animation and captions, frames shifted; B 6 s shorter, maybe cut or new intro"
+ },
+ {
+  "a": "5-ko4McMtGw",
+  "b": "q9bxLVmOqp0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same frog and car scenes and characters, but shots in different order/angles; check"
+ },
+ {
+  "a": "lWeEsmN910A",
+  "b": "2g7PWqsnZTs",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "boy behind tree in both, but fence vs swing-set background and different order; check"
+ }
+]

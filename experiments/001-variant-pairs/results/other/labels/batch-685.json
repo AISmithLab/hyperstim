@@ -1,0 +1,72 @@
+[
+ {
+  "a": "nSjuURQOEME",
+  "b": "lg3tQadtn08",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames"
+ },
+ {
+  "a": "oq9DtkOmNOE",
+  "b": "C1E7vHmPWLM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song and end card; different puppet poses at 1/4 and 1/2 (stacked vs single)"
+ },
+ {
+  "a": "l6RZQzZROe8",
+  "b": "HKeLYHjna98",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames"
+ },
+ {
+  "a": "gfGqVOd17Tc",
+  "b": "l6RZQzZROe8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames"
+ },
+ {
+  "a": "1ZlewjJuB9Y",
+  "b": "JP1rbB6TAho",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, mostly blank; title differs"
+ },
+ {
+  "a": "J7L4v4NexzU",
+  "b": "JP1rbB6TAho",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, mostly blank; title differs"
+ },
+ {
+  "a": "JP1rbB6TAho",
+  "b": "UbxJCbaP2yE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same blueberry/ball shots; text overlap in B, maybe a slight timing shift"
+ },
+ {
+  "a": "Rkw46alv_x8",
+  "b": "LzTCsruIwhA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames"
+ },
+ {
+  "a": "aQC5zgjzHQs",
+  "b": "OWexIDY2qV4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, title differs"
+ },
+ {
+  "a": "QrhDMu3CJaU",
+  "b": "uU82bT22aIk",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, title differs"
+ }
+]

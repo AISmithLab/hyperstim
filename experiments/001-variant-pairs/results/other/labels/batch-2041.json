@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FHL_aDKkngw",
+  "b": "xCyenX5TWQs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "2ZGdOoiGa8o",
+  "b": "xCyenX5TWQs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "G24BrQwaEi0",
+  "b": "GTCbyOcBzeQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "8dU-FY1h3FY",
+  "b": "iVJoizsSL8A",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "both shapes-and-colors song videos, different scenes and characters seen"
+ },
+ {
+  "a": "G24BrQwaEi0",
+  "b": "c2k5vwDCZKk",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "xCyenX5TWQs",
+  "b": "rm71q8xykMc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "XwaDiB9u2eI",
+  "b": "_JZzY-dmm64",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different nursery rhymes with the same bunny characters and style"
+ },
+ {
+  "a": "FHL_aDKkngw",
+  "b": "j3G2OuW-5OU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "CgbNhYRL6kE",
+  "b": "j3G2OuW-5OU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "c2k5vwDCZKk",
+  "b": "_z3ppYgDo3s",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ }
+]

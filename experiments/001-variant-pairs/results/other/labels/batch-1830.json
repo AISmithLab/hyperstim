@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LcRD2EA0Xew",
+  "b": "ZgMbXNwAffg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "circus alphabet series, different letters"
+ },
+ {
+  "a": "PXjoZDDzY0U",
+  "b": "wKnASXC2Dik",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "dino alphabet series, different letters"
+ },
+ {
+  "a": "l2uZkdSeZhc",
+  "b": "juF1-llEcH4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "superhero alphabet series, different letters"
+ },
+ {
+  "a": "t4H5dWfjAOQ",
+  "b": "JTp8y_jvFz8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "2D alphabet series, different letters"
+ },
+ {
+  "a": "6dAgEEoXMIk",
+  "b": "biDvxS6YuKs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Three Little Pigs series, different scenes and story part"
+ },
+ {
+  "a": "3L2-BHkEadk",
+  "b": "abkEvoHTJY0",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same muffin man shots; B is twice as long"
+ },
+ {
+  "a": "rUkjvXJdlsM",
+  "b": "9ZIN70ik8oQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "vocabulary series, vegetables vs shapes"
+ },
+ {
+  "a": "jntLoX9ngaM",
+  "b": "-0qGl8bOcUs",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same Y-Z revision song, same shot order and layout (yak, van, alphabet), 2D art vs ocean theme"
+ },
+ {
+  "a": "kLvWDnLfsD8",
+  "b": "JTp8y_jvFz8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same U-Z letters, knitted vs 2D look, shot order differs"
+ },
+ {
+  "a": "cu4U5vAd-5E",
+  "b": "BVm3lYguxuo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "music band alphabet series, different letters"
+ }
+]

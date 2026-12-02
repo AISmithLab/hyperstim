@@ -1,0 +1,30 @@
+[
+ {
+  "a": "IEQ8CvbWXS4",
+  "b": "u3Oy_po89WU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb, 1/2, 3/4 identical; 1/4 a different shot (Mobi feet)"
+ },
+ {
+  "a": "mUnm71-8Lb8",
+  "b": "1Ey9yMyonnI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "frames match; same Halloween video retitled"
+ },
+ {
+  "a": "46CAifX2g-I",
+  "b": "Ezw4-tvDpQQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "different excerpts from the same book read-aloud"
+ },
+ {
+  "a": "BGaAU4boCZI",
+  "b": "efT3SjENpB4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "different excerpts from the same book read-aloud"
+ }
+]

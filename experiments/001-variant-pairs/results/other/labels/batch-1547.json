@@ -1,0 +1,58 @@
+[
+ {
+  "a": "d_b2wUfkjJ4",
+  "b": "UCFlQDf39as",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series, different content"
+ },
+ {
+  "a": "5070xFQuVjk",
+  "b": "S37-hYh7vLM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series, different content"
+ },
+ {
+  "a": "yugtK1T9MEU",
+  "b": "UCFlQDf39as",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series, different content"
+ },
+ {
+  "a": "CaQSR21OPCY",
+  "b": "PGlhP4HK1Pk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series, different content"
+ },
+ {
+  "a": "5070xFQuVjk",
+  "b": "2yX2jXr0bt0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series, different content"
+ },
+ {
+  "a": "yugtK1T9MEU",
+  "b": "d_b2wUfkjJ4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series, different content"
+ },
+ {
+  "a": "5070xFQuVjk",
+  "b": "PGlhP4HK1Pk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series, different content"
+ },
+ {
+  "a": "bAbNqyfsIgI",
+  "b": "CaQSR21OPCY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series, different content"
+ }
+]

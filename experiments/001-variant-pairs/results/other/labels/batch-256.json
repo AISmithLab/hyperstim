@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uz2UPwu0qug",
+  "b": "1KqtvjGElt8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "all frames identical"
+ },
+ {
+  "a": "uz2UPwu0qug",
+  "b": "1TF8i_vjtyU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "all frames identical"
+ },
+ {
+  "a": "1TF8i_vjtyU",
+  "b": "JgchRmFBd-s",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "all frames identical"
+ },
+ {
+  "a": "uz2UPwu0qug",
+  "b": "JgchRmFBd-s",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "all frames identical"
+ },
+ {
+  "a": "s27Q2WlYtJM",
+  "b": "Ta0U4tMRjgE",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same shots, small timing offset"
+ },
+ {
+  "a": "0Ef5QG1ZIWs",
+  "b": "KyFPBkURuyQ",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "three frames identical; 3/4 frame differs, likely timing"
+ },
+ {
+  "a": "0XtWc4O8TGs",
+  "b": "TCaIAZABlVs",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots; 3/4 frame adjacent moment"
+ },
+ {
+  "a": "ubMT78eP0F0",
+  "b": "3P0LQ18CFRY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length; 1/4 shot differs (princess in tower vs cat and shelf), rest same"
+ },
+ {
+  "a": "MGtu5FRZEVw",
+  "b": "6DJ_V_phcqg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots, small timing offset"
+ },
+ {
+  "a": "8Cs5Xy_QEXM",
+  "b": "Pls49R2dUS8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "all frames identical"
+ }
+]

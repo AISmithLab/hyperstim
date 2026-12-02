@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Zto3LsYt5Jw",
+  "b": "aZ-cTaq50Ok",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same soccer story, B 26s shorter; 1/2 and 3/4 shots match, 1/4 shot differs; likely cut-down edit"
+ },
+ {
+  "a": "6_lc-sZ_5U4",
+  "b": "ZyqhKBNwbIc",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "a08JOJ1lKs4",
+  "b": "1hgcdPbJKTQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same 32s short, all frames match; only title changed"
+ },
+ {
+  "a": "3nI1ZJnofOM",
+  "b": "g55c83BrzSg",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "6_lc-sZ_5U4",
+  "b": "mEDApTBaPFs",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "xhLYe9PC_L8",
+  "b": "mmgE1H9RLXI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same Go Buster series and length, different story: superhero rescue vs Halloween"
+ },
+ {
+  "a": "V5DLkMsjWUw",
+  "b": "Y1jONFVHuGE",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "V5DLkMsjWUw",
+  "b": "K2SXCewTU8c",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "3nI1ZJnofOM",
+  "b": "WsYMFXoy8I4",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ },
+ {
+  "a": "6_lc-sZ_5U4",
+  "b": "WsYMFXoy8I4",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Wheels on the Bus series parts: same song, different bus and different animation"
+ }
+]

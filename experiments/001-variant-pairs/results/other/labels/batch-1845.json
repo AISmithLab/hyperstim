@@ -1,0 +1,72 @@
+[
+ {
+  "a": "z9FWuOMIXPY",
+  "b": "2bY4RlzJpQQ",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same read-aloud slideshow, same length; B adds channel card intro and warmer page scans"
+ },
+ {
+  "a": "LwpPBxt9G0c",
+  "b": "M4oTkCYvIj4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Frog and Toad stories, same read-aloud format"
+ },
+ {
+  "a": "zcYyF43t1SI",
+  "b": "M4oTkCYvIj4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Frog and Toad stories, same read-aloud format"
+ },
+ {
+  "a": "GyxPmDCh24o",
+  "b": "vW2ELE9pQi4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Worst Book series, different book content"
+ },
+ {
+  "a": "xrNxJqEa9Sg",
+  "b": "gQcHlRhafaE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Elephant and Piggie books, same read-aloud format"
+ },
+ {
+  "a": "zcYyF43t1SI",
+  "b": "LwpPBxt9G0c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Frog and Toad stories, same read-aloud format"
+ },
+ {
+  "a": "hy4kIoNHUeE",
+  "b": "mZ4Bi2QY7jM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "If You Give series read-alouds, different books"
+ },
+ {
+  "a": "gQcHlRhafaE",
+  "b": "5EDQuur_bXM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Elephant and Piggie books, same read-aloud format"
+ },
+ {
+  "a": "gQcHlRhafaE",
+  "b": "aE3HkDBBUVs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Elephant and Piggie books, same read-aloud format"
+ },
+ {
+  "a": "RIRHdWLF6Ao",
+  "b": "qJhGWcd1euY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Worst Book series, Halloween vs Scariest book, different content"
+ }
+]

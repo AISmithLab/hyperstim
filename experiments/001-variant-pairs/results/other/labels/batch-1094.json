@@ -1,0 +1,23 @@
+[
+ {
+  "a": "BWvDA18ejXY",
+  "b": "GOIAKrvrJU0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Cinderella part 4 vs unnumbered 2024 repost; frames show only the cover, part content not visible"
+ },
+ {
+  "a": "wUymwIzH4qY",
+  "b": "GOIAKrvrJU0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Cinderella part 10 ending vs unnumbered 2024 repost; frames show only the cover, part content not visible"
+ },
+ {
+  "a": "II_Sx0en5Ss",
+  "b": "RaAPaEcYm_k",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Little Eek part 7 (2023) vs part 14 (2024 series), same cover template, different parts"
+ }
+]

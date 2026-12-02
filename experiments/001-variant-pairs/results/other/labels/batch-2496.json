@@ -1,0 +1,23 @@
+[
+ {
+  "a": "_FryygEAIcI",
+  "b": "i8APvC1ImMc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same Santa story, longer version with more added"
+ },
+ {
+  "a": "G5SIsBXvVp8",
+  "b": "8Ad0Kt5ixYE",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Short sheep clip inside long compilation"
+ },
+ {
+  "a": "jiTRKNvOrno",
+  "b": "eZv3eplsBmE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same title, different shots"
+ }
+]

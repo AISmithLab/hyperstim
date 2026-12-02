@@ -1,0 +1,37 @@
+[
+ {
+  "a": "y9Nqnkr6ARA",
+  "b": "JTp8y_jvFz8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "2D alphabet series, A-G vs U-Z"
+ },
+ {
+  "a": "vNYKhEWMue4",
+  "b": "jntLoX9ngaM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "2D alphabet series, A-G vs Y-Z revision"
+ },
+ {
+  "a": "m9qr2jPuZJA",
+  "b": "cu4U5vAd-5E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "music band alphabet series, A-G vs G-O"
+ },
+ {
+  "a": "jntLoX9ngaM",
+  "b": "3gjkFnQtPEc",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Y-Z revision song, 2D vs farm theme, shot order differs"
+ },
+ {
+  "a": "wKnASXC2Dik",
+  "b": "juF1-llEcH4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "alphabet series, dino O-U vs superhero N-T"
+ }
+]

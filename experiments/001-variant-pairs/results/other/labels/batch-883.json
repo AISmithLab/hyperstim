@@ -1,0 +1,23 @@
+[
+ {
+  "a": "NfoolX8Az_0",
+  "b": "a2Q86gWsHdY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same cyan lollipop finger family frames"
+ },
+ {
+  "a": "NfoolX8Az_0",
+  "b": "YgowRaiKHRM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "lollipop finger family: cyan/orange vs yellow/blue; 28s vs 17s"
+ },
+ {
+  "a": "YgowRaiKHRM",
+  "b": "a2Q86gWsHdY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "lollipop finger family: yellow/blue vs cyan/orange; 17s vs 28s"
+ }
+]

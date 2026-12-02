@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TSlUTIf291k",
+  "b": "beYdI9dlDUU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same compilation and length; elephant and bedtime shots match, 1/4 same scene slightly offset"
+ },
+ {
+  "a": "jAieOnVLIk8",
+  "b": "JTaPZfzsijc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episodes in same order, frames slightly offset (trike, bed scenes); 1 s shorter"
+ },
+ {
+  "a": "TYFhPH8OK-0",
+  "b": "iDVx826rWEs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames match: penguin sledge, swing, tennis"
+ },
+ {
+  "a": "K6e7bMU9FtA",
+  "b": "V9nsoEly4GQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames match: reading, car, fireman hat"
+ },
+ {
+  "a": "5GMoczuy0y4",
+  "b": "SRCZCor4QQ8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title and length but no frames match; likely different episode order or selection"
+ },
+ {
+  "a": "9bIIq4OUIoE",
+  "b": "vWy929rCsGI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 frames match; 1/4 shows a different episode (Tallulah vs kitchen)"
+ },
+ {
+  "a": "kSEP9CJTwdM",
+  "b": "9zzYPolW9fw",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "1/4 same garden episode, other frames different episodes; likely reordered compilation"
+ },
+ {
+  "a": "bcq0WxrCNDQ",
+  "b": "FkCwXFvcghE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "elephant and bathroom frames match; 1/4 same climbing scene slightly offset"
+ },
+ {
+  "a": "PyGu4T_cx2I",
+  "b": "lgmTcTeBV1k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "pirate and sheep scenes match, 1/4 differs; compilation partly reordered"
+ },
+ {
+  "a": "bUr37v2uw6s",
+  "b": "lgmTcTeBV1k",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "pirate scene matches; 1/4 and 3/4 differ (castle vs sheep); compilation reordered"
+ }
+]

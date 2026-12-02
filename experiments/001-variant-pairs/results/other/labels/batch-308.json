@@ -1,0 +1,44 @@
+[
+ {
+  "a": "DZCDJRgliH4",
+  "b": "_kIz4RrKFhY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames; 3/4 differs only by swirl transition timing"
+ },
+ {
+  "a": "G_OdL4T3_YY",
+  "b": "DZCDJRgliH4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames; 3/4 differs only by swirl transition timing"
+ },
+ {
+  "a": "G_OdL4T3_YY",
+  "b": "_kIz4RrKFhY",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same frames; 3/4 shows ice creams at a slightly different moment"
+ },
+ {
+  "a": "G_OdL4T3_YY",
+  "b": "XZpvRP5yXkM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same thumbnail and 3/4 shot; 1/4 and 1/2 show inserted princess and dust shots"
+ },
+ {
+  "a": "lZDw9_EhDaQ",
+  "b": "e1EfjhBtX4I",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Bingo song; same thumbnail but all frames show different scenes"
+ },
+ {
+  "a": "XZpvRP5yXkM",
+  "b": "_kIz4RrKFhY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same thumbnail; 1/4 and 1/2 show inserted princess and dust shots instead of song shots"
+ }
+]

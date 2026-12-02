@@ -1,0 +1,23 @@
+[
+ {
+  "a": "13mftBvRmvM",
+  "b": "YCf-PGu55Nc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Do You Like series: different foods, cartoon vs puppets"
+ },
+ {
+  "a": "cm-6n4ChZ78",
+  "b": "dXoxuEkoZTs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "10 Little series: sailboats vs bicycles"
+ },
+ {
+  "a": "TjmGTbNLj6Q",
+  "b": "cm-6n4ChZ78",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "10 Little series: dinosaurs vs sailboats"
+ }
+]

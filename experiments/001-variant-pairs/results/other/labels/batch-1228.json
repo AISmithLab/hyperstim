@@ -1,0 +1,72 @@
+[
+ {
+  "a": "PoG1YTkNrWw",
+  "b": "aO_KDinrHHE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "weekly featured art friends episodes; same intro card and photo-collage set, different kids and drawings"
+ },
+ {
+  "a": "h_90MxPIbEY",
+  "b": "1utsmoKqJb8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "weekly featured art friends episodes; same intro card and photo-collage set, different kids and drawings"
+ },
+ {
+  "a": "ZmdPL48MpSs",
+  "b": "1utsmoKqJb8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "weekly featured art friends episodes; same intro card and photo-collage set, different kids and drawings"
+ },
+ {
+  "a": "h_90MxPIbEY",
+  "b": "ZmdPL48MpSs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "weekly featured art friends episodes; same intro card and photo-collage set, different kids and drawings"
+ },
+ {
+  "a": "O4uCdfOQQXM",
+  "b": "1utsmoKqJb8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "weekly featured art friends episodes; same intro card and photo-collage set, different kids and drawings"
+ },
+ {
+  "a": "O4uCdfOQQXM",
+  "b": "h_90MxPIbEY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "weekly featured art friends episodes; same intro card and photo-collage set, different kids and drawings"
+ },
+ {
+  "a": "PoG1YTkNrWw",
+  "b": "MMJO6VFz9mI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "weekly featured art friends episodes; same intro card and photo-collage set, different kids and drawings"
+ },
+ {
+  "a": "O4uCdfOQQXM",
+  "b": "ZmdPL48MpSs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "weekly featured art friends episodes; same intro card and photo-collage set, different kids and drawings"
+ },
+ {
+  "a": "aO_KDinrHHE",
+  "b": "MMJO6VFz9mI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "weekly featured art friends episodes; same intro card and photo-collage set, different kids and drawings"
+ },
+ {
+  "a": "Q-BN-L_bdXc",
+  "b": "gef1u_PLomQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same jack-o-lantern lesson in two parts: drawing vs coloring; different footage, possibly some shared coloring shots"
+ }
+]

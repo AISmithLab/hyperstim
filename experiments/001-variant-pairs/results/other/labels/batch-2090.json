@@ -1,0 +1,72 @@
+[
+ {
+  "a": "H7di1G1cq4Y",
+  "b": "Dgwwatjrzdc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "alphabet series, letter B vs D, different content"
+ },
+ {
+  "a": "DHXSij4TZDY",
+  "b": "GmYFI-HBRXI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter H vs O cards, same layout, different content"
+ },
+ {
+  "a": "8u5Q9K_TMIk",
+  "b": "C81PjGBMrCE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter D vs I cards, same layout, different content"
+ },
+ {
+  "a": "3NdqwXKsiIk",
+  "b": "TE1YE3PbLqI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Open Shut Them in circle over new still art; circled Noodle & Pals clips may be the same or a second version"
+ },
+ {
+  "a": "1rzMcFjwGmo",
+  "b": "6dxc8_Fh6LI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter J vs N cards, same layout, different content"
+ },
+ {
+  "a": "sJGHlf07R1E",
+  "b": "lqlqnzChhXk",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different songs over different still art"
+ },
+ {
+  "a": "a69Ff2jWoYg",
+  "b": "HoQwC85BuwM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "alphabet series, letter B vs E, different content"
+ },
+ {
+  "a": "lqlqnzChhXk",
+  "b": "LfzQmOhd9i0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "LittleBabyBum clips in circle over still art, different songs"
+ },
+ {
+  "a": "3I-y12LLH-k",
+  "b": "C81PjGBMrCE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter G vs I cards, same layout, different content"
+ },
+ {
+  "a": "8u5Q9K_TMIk",
+  "b": "GmYFI-HBRXI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter D vs O cards, same layout, different content"
+ }
+]

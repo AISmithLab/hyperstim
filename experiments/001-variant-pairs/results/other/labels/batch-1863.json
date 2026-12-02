@@ -1,0 +1,23 @@
+[
+ {
+  "a": "V9t7Ja2RXSI",
+  "b": "3QvlGV8nQU4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Baby John shorts; mud play with dog vs make-up time indoors"
+ },
+ {
+  "a": "3QvlGV8nQU4",
+  "b": "tEC1OrZMJBo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Baby John shorts; make-up time vs swimming pool games"
+ },
+ {
+  "a": "3QvlGV8nQU4",
+  "b": "Yt4PfaDGPvE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Baby John shorts; make-up time vs stinky shoes"
+ }
+]

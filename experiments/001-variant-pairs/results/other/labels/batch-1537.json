@@ -1,0 +1,72 @@
+[
+ {
+  "a": "RQMtBiJjbmA",
+  "b": "Hqnvp_ERLnc",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots in all frames, slight timing offset at 1/4; new title"
+ },
+ {
+  "a": "xbD0quW5DIo",
+  "b": "bkbn5S4MbpU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots and same end frame, but 1/4 and 1/2 show different moments; maybe reordered or offset"
+ },
+ {
+  "a": "s-awMUUvQYg",
+  "b": "kUDrUxeCj9s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "t4cW8O-Hc6A",
+  "b": "-z_6fRBlvE4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Gecko's Garage episodes: baby monster truck vs balloon tyres"
+ },
+ {
+  "a": "T11143vepYQ",
+  "b": "XGq1U89A3_E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same opening shots, but 1/2 and 3/4 show different shots (tractor, robot vs gecko); same length"
+ },
+ {
+  "a": "65VJ2rZoZJY",
+  "b": "l7XvW7PjOe4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "kUDrUxeCj9s",
+  "b": "FsryAaFSJpI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots at 1/4 and 1/2 (slight offset), 3/4 differs: cat vs rock in water; shot swapped"
+ },
+ {
+  "a": "nBGN33cRe0k",
+  "b": "ShOZva18Vkg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "b9gXEzIb-fY",
+  "b": "sZxhcO8D7kI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same shots, 3/4 slightly different angle/moment; new title"
+ },
+ {
+  "a": "EiSz76gy9hs",
+  "b": "NPapeA6biGE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ }
+]

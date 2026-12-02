@@ -1,0 +1,30 @@
+[
+ {
+  "a": "X4ImblQhs7Q",
+  "b": "0NQGOlF79yo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same J-E-S-U-S paint song; A is a boxed/cropped layout with blurred sides, B full frame; shots look similar but unclear"
+ },
+ {
+  "a": "OyU0k7npH2U",
+  "b": "b_QqVxLz9lA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; remix shows hearts and gauge graphics, 2D shows bunny and squirrel; different animation"
+ },
+ {
+  "a": "ArBp03DxYaI",
+  "b": "2zGe_x5jkLI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs on the channel's boxed template with the same animal characters"
+ },
+ {
+  "a": "owx3ao42kwI",
+  "b": "h5RlOoXSQyg",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same song; 2012 3D bunny and bear vs 2025 2D bunny and bear in similar poses; lengths differ, shared shots unclear"
+ }
+]

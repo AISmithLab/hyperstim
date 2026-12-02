@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sfNLRQRFS_w",
+  "b": "UZDpd-QBbU8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Johny Johny shot identical; rain-rain part shows different ball-pit shots; B longer. Possibly recut with new color segments"
+ },
+ {
+  "a": "CzFUhI7GQM0",
+  "b": "44jnX8-PhHs",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation and character designs"
+ },
+ {
+  "a": "zMG2AimfSaE",
+  "b": "_TgOLwu9WRc",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "oMUC6lawmLI",
+  "b": "shgNqjlexm4",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a longer medley that seems to include A's Johny Johny ball segment"
+ },
+ {
+  "a": "KWALvJtKI-k",
+  "b": "dJyIyWq8Fpw",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "MQ90Uq8EViE",
+  "b": "gDlltjPxveY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same ant song and ant model; B learn-colors version with colored ants, longer; no matching shots seen"
+ },
+ {
+  "a": "dDgJsd-9wJA",
+  "b": "6YqEUdI7Wic",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "99V91cM_Syg",
+  "b": "dPgCAptwbpo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Christmas song shorts using shared baby characters"
+ },
+ {
+  "a": "kpd0mUEjQ44",
+  "b": "6X3A-Qe4lPg",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "abJ3n6EYHxg",
+  "b": "Xh6TLFTi_nE",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation"
+ }
+]

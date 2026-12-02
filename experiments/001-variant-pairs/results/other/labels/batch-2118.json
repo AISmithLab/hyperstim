@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7H8CcF4Zc7w",
+  "b": "80dbh6KYLH0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation and shots; B 29s longer, likely added or extended section"
+ },
+ {
+  "a": "6TWEt28QSyo",
+  "b": "q-uuXJT5ySw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same live-action montage, same length; some shots match, others swapped (Shalom boy vs Hola girl)"
+ },
+ {
+  "a": "u64McQVtHYg",
+  "b": "2f3-_oN-a40",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Summer Games songs with shared characters and live kids"
+ },
+ {
+  "a": "A1qPIFouYno",
+  "b": "9REbdoT7Ntc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ABC song layout and timing, train vs truck vehicles redrawn, same rocket shot; lengths differ"
+ },
+ {
+  "a": "aJESWlTp1_o",
+  "b": "HCOGOOV7ucg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same T-Rex animation shots; B 14s longer with dark bottom band, maybe added intro or end"
+ },
+ {
+  "a": "K-qyQJFp4Qw",
+  "b": "S8GxYbow4oA",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "same penguin dance animation; A has 'Penguin dance!' lyrics on screen, B none"
+ },
+ {
+  "a": "RnL60NWgPzk",
+  "b": "DMXvHBgu6SE",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "town places song, different animation and characters"
+ },
+ {
+  "a": "cuH__uOFfFs",
+  "b": "1TnA0F9JUAs",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "bear hunt vs treasure hunt version of the song, different animation"
+ },
+ {
+  "a": "RvFcNy6WgU4",
+  "b": "1Mmj_esAQL8",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "lowercase ABC song, train vs truck vehicles redrawn with same layout; items partly differ"
+ },
+ {
+  "a": "HfU-HSugO6c",
+  "b": "A1qPIFouYno",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ABC song layout, sleigh with Christmas items vs train; letter items differ"
+ }
+]

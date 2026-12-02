@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5lfevB0epkg",
+  "b": "uLBMacIWyik",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; different puzzle game animations, same characters"
+ },
+ {
+  "a": "KjT8B3t4oog",
+  "b": "iJM5eYHVO0E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; body parts game vs safety rules, different content"
+ },
+ {
+  "a": "mMXdWnW5PZQ",
+  "b": "jISbZI7VqWQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; both 911 safety theme, different shots and scenes"
+ },
+ {
+  "a": "USzZW8mwBms",
+  "b": "uLBMacIWyik",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; zombie puzzle vs Labubu puzzle, different animation"
+ },
+ {
+  "a": "5lfevB0epkg",
+  "b": "YnlFictaaQs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; puzzle game vs blue/pink game, different content"
+ },
+ {
+  "a": "dAXV1szgrDg",
+  "b": "YnlFictaaQs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; body puzzle vs blue/pink game, different content"
+ },
+ {
+  "a": "jx1SANDWq-k",
+  "b": "KjT8B3t4oog",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; different body puzzle games, different shots"
+ },
+ {
+  "a": "UOSZFxMU5wQ",
+  "b": "iJM5eYHVO0E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; both safety rules, different scenes and shots"
+ },
+ {
+  "a": "KjT8B3t4oog",
+  "b": "pn6xpEHjLQY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; body parts game vs potty color game"
+ },
+ {
+  "a": "o1YNa3BjMd4",
+  "b": "KjT8B3t4oog",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; color game vs body parts game"
+ }
+]

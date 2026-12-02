@@ -1,0 +1,23 @@
+[
+ {
+  "a": "OgOx0Vjbc3o",
+  "b": "1eai0O7owr0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; new title"
+ },
+ {
+  "a": "VRw6uDFJ_uo",
+  "b": "hTtLK1pxmZ4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Rubble & Crew shorts with different content (bounce/build vs solar farm), shared characters"
+ },
+ {
+  "a": "ifu0OwMfo5o",
+  "b": "OqlmMLrZbMc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Rubble & Crew shorts with different content (giant pizza vs Christmas rescue)"
+ }
+]

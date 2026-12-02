@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HEHexcVNbwQ",
+  "b": "FAwM8qqFJQM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same title, length and thumbnail but frames differ at each position (cage, OPEN sign); maybe reordered, measure"
+ },
+ {
+  "a": "FAwM8qqFJQM",
+  "b": "PbyFBsbDjFo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Morphle pet sitter episodes, only the shared transition shot in common"
+ },
+ {
+  "a": "HEHexcVNbwQ",
+  "b": "PbyFBsbDjFo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Morphle pet sitter episodes, only the shared transition shot in common"
+ },
+ {
+  "a": "lo_tFgxdyqs",
+  "b": "D9hpoUo1koI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, same length; same shots but at slightly shifted moments; new title"
+ },
+ {
+  "a": "YTGrhGIj3KA",
+  "b": "5dqjueJmqgQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Morphle pet sitter episodes, only the shared transition shot in common"
+ },
+ {
+  "a": "YTGrhGIj3KA",
+  "b": "440oo4zx8-Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Morphle pet sitter episodes, only the shared transition shot in common"
+ },
+ {
+  "a": "YTGrhGIj3KA",
+  "b": "PbyFBsbDjFo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Morphle pet sitter episodes, only the shared transition shot in common"
+ },
+ {
+  "a": "HEHexcVNbwQ",
+  "b": "440oo4zx8-Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Morphle pet sitter episodes, only the shared transition shot in common"
+ },
+ {
+  "a": "7X5tkwj6hZ4",
+  "b": "6ex-AwgBK_U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Morphle pet sitter episodes, only the shared transition shot in common"
+ },
+ {
+  "a": "POtOjHqMJ7Y",
+  "b": "SxNjYrsWW3g",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, same length; same shots at slightly shifted moments; new title"
+ }
+]

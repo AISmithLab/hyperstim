@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0zZDs2AtOrg",
+  "b": "pJba_6M3Suc",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same bus shots, poses and layout; farm animals replaced by jungle animals"
+ },
+ {
+  "a": "GfY4jODJlb4",
+  "b": "E2wAaSRAbG8",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same bus shots and motion; jungle animals and background replaced by sea creatures and ocean"
+ },
+ {
+  "a": "-cXVrXHHQ_A",
+  "b": "xDTUTSRmozc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; only title differs"
+ },
+ {
+  "a": "z6742G3Gv6s",
+  "b": "ueMsUEdDLcI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "three frames identical; one later shot differs (wavy road vs bus front), cut differs"
+ },
+ {
+  "a": "q94zP5r2TUk",
+  "b": "GfY4jODJlb4",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same bus shots and poses; farm animals replaced by jungle animals"
+ },
+ {
+  "a": "5K-7BOqbmQo",
+  "b": "pt8WcA-FSeQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; only an age number shot near the end differs"
+ },
+ {
+  "a": "5K-7BOqbmQo",
+  "b": "pReeuKBy8PM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; only an age number shot near the end differs"
+ },
+ {
+  "a": "5K-7BOqbmQo",
+  "b": "jwrrEp5sUPE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; only an age number on the cake near the end differs"
+ },
+ {
+  "a": "5K-7BOqbmQo",
+  "b": "OgwGJkC2mmo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; only an age number shot near the end differs"
+ },
+ {
+  "a": "5K-7BOqbmQo",
+  "b": "FT276S904Vw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; only an age number on the cake near the end differs"
+ }
+]

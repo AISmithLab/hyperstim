@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FBzAvL7liKs",
+  "b": "dGvagMPiMXE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations; only the channel's lyric-video style is shared"
+ },
+ {
+  "a": "-nb13GVJR7U",
+  "b": "RVrNEktzCcg",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations; only the channel's lyric-video style is shared"
+ },
+ {
+  "a": "INOUmikWZ5Y",
+  "b": "y5rDA5tXALY",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations; only the channel's lyric-video style is shared"
+ },
+ {
+  "a": "c-Dz2Q-9KSA",
+  "b": "xRRXhXsH-wQ",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations; only the channel's lyric-video style is shared"
+ },
+ {
+  "a": "WQw8hWOg0_s",
+  "b": "zcW1Pj9OOLE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations; only the channel's lyric-video style is shared"
+ },
+ {
+  "a": "UaETYGDrqM8",
+  "b": "l48w81zUMKI",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations; only the channel's lyric-video style is shared"
+ },
+ {
+  "a": "2Ql8xkXq8rM",
+  "b": "mFC7ggRt2Ng",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations; only the channel's lyric-video style is shared"
+ },
+ {
+  "a": "RobgvaWDGkY",
+  "b": "vemaWp-3RXs",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same national song, entirely different animation (3D history scenes vs 2D kids with flags)"
+ },
+ {
+  "a": "za6G7DVFr_w",
+  "b": "eAODSQoJmgE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations; only the channel's lyric-video style is shared"
+ },
+ {
+  "a": "RxPzTpNdhrM",
+  "b": "Ot6H5zAQlXM",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song Rukun Iman, different animation (night camp vs mosque and kids)"
+ }
+]

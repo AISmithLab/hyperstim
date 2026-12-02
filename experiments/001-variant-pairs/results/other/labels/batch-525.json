@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0m_rHEmzwKw",
+  "b": "7DHHFvvMZ1w",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "LDwW0o8NCfo",
+  "b": "oJFj-hXu36g",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames; end logo at a slightly different moment"
+ },
+ {
+  "a": "MPIMTtHmZHM",
+  "b": "LDwW0o8NCfo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same paper style, Om Nom and candy, but different moments; may be reordered shots or another episode"
+ },
+ {
+  "a": "OjWyZJxXSzE",
+  "b": "LPSp5Geo01Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; end card at slightly different moment"
+ },
+ {
+  "a": "OqWuGEMZC1o",
+  "b": "h8bBJ2B51Eo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same duck shot and length, but sheep vs hand at 1/4 and end card vs cow at 3/4; maybe reordered"
+ },
+ {
+  "a": "km2kOYo2DrU",
+  "b": "_i-pY2Cj4Ts",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "shares egg sizing scene; A has vegetables part and intro, B different end; maybe recut"
+ },
+ {
+  "a": "-WD-Kf1CQAU",
+  "b": "vUEjaaRG_YA",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "KBRdtYXZmLw",
+  "b": "ez5bXxxCat0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, different thumbnail"
+ },
+ {
+  "a": "LPSp5Geo01Q",
+  "b": "y3dWX-cHJXg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; end card at slightly different moment"
+ },
+ {
+  "a": "OjWyZJxXSzE",
+  "b": "y3dWX-cHJXg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; end card at slightly different moment"
+ }
+]

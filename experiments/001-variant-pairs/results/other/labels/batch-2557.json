@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Kqpet2zReZc",
+  "b": "n_ftd4ObI0k",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same challenge intro, short cut vs longer video"
+ },
+ {
+  "a": "vkYjNuK42MI",
+  "b": "ZpM8UYImlrk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same award card, different teams"
+ },
+ {
+  "a": "oQdXYRvK7Io",
+  "b": "hXNZS1mqWjU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different school entries, same format"
+ },
+ {
+  "a": "y6L28U7tr1k",
+  "b": "XdORQbMK33o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Lumen challenges, different content"
+ },
+ {
+  "a": "xuikZZVpP18",
+  "b": "-NgERGyWAx4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different school entries"
+ },
+ {
+  "a": "oQdXYRvK7Io",
+  "b": "kSqmymupvjU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different school entries"
+ },
+ {
+  "a": "0zNeI_9pEwQ",
+  "b": "xqIf4m_kp0I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different tutorials"
+ },
+ {
+  "a": "hXNZS1mqWjU",
+  "b": "kSqmymupvjU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different school entries"
+ },
+ {
+  "a": "hXNZS1mqWjU",
+  "b": "xuikZZVpP18",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different school entries"
+ },
+ {
+  "a": "kSqmymupvjU",
+  "b": "-NgERGyWAx4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different school entries"
+ }
+]

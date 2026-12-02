@@ -1,0 +1,16 @@
+[
+ {
+  "a": "1wgT5-aw49I",
+  "b": "uPSLmhj_Bkk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length; 1/2 and 3/4 identical, 1/4 shot differs (kids on rug vs girl closeup)"
+ },
+ {
+  "a": "K7fBnubf70w",
+  "b": "1wgT5-aw49I",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length; 1/2 and 3/4 identical, 1/4 shot differs (girl with candy princess vs kids on rug)"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5UsXDvLHmA8",
+  "b": "gpufCaVKWw4",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "A is a Christmas compilation; its girls lyric scene looks like B's single Angels We Have Heard on High song"
+ },
+ {
+  "a": "tvx9d0tdovs",
+  "b": "bN8stV18TD8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "vertical storytime short vs song video; different animation for the same song"
+ },
+ {
+  "a": "q7f-_XRPnI0",
+  "b": "NIKGf5tIwW0",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B compilation includes A's Jingle Bells snow scene with bunny, dog and gift box"
+ },
+ {
+  "a": "N8IeYDkUUgA",
+  "b": "cHuN7YG5n8s",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "storytime short vs vertical song video of the same song, different animation"
+ },
+ {
+  "a": "fsU2NaQM-FY",
+  "b": "qZ2LPk-J5p0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "two different lullabies, same 3D bunny characters and style"
+ },
+ {
+  "a": "xA_ZrnTnhBw",
+  "b": "rll1gZ-ik50",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "vertical framed short loops one shot (panda shield, elephant) from B's full horizontal song video"
+ },
+ {
+  "a": "fr61HK7yUl8",
+  "b": "tvx9d0tdovs",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "long storytime compilation vs short storytime clip of the same story"
+ },
+ {
+  "a": "2Np0QMA0tTg",
+  "b": "iW_V4-Z-aNY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "two equal-length compilations, identical 3/4 frame, other frames differ; maybe same songs reordered"
+ },
+ {
+  "a": "2NVqdG12Cqs",
+  "b": "cHuN7YG5n8s",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different songs on the same vertical framed Listener Kids layout"
+ },
+ {
+  "a": "BDKXRwljHq4",
+  "b": "b5oytmXrRhk",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different songs on the same vertical framed Listener Kids layout"
+ }
+]

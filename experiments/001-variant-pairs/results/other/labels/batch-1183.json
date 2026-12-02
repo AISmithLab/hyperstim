@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2drdy4k3lsw",
+  "b": "IDVqh2h04lo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same topic (planets with rings); A realistic planets, B cartoon-face planets, much longer; different animation"
+ },
+ {
+  "a": "dKB0sjm73N8",
+  "b": "e4SAVRiCQCs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "planet quiz series, same cartoon planets, different questions and shots"
+ },
+ {
+  "a": "dKB0sjm73N8",
+  "b": "z9uEZHwM5F0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "planet quiz series, same characters, different content"
+ },
+ {
+  "a": "E2iHh4w3qJQ",
+  "b": "I1mPOtij500",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "dwarf planet shorts in same room set; A cupcakes, B red bowls, different scenes"
+ },
+ {
+  "a": "oDIh3Xlnkzs",
+  "b": "NNM5Goqh_YU",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "planet sports theme; A vertical short, B long video with live action and new shots"
+ },
+ {
+  "a": "5WKv_MDqWE8",
+  "b": "YR9xsMmt3Ug",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Planets for Kids episodes #2 and #6, same egg and hand set, different planets"
+ },
+ {
+  "a": "td8LvufVcTs",
+  "b": "VzWTSVCJX4M",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "planet shorts, same space set; A earth and sun, B earth with glasses and captions"
+ },
+ {
+  "a": "RPKyVOd4E1c",
+  "b": "panXBbG37eE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "earth-moon shorts on same set; frames show different shots"
+ },
+ {
+  "a": "doXWyO18TP4",
+  "b": "nQSJCNOcOFs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "planet shorts in classroom set, different scenes and characters"
+ },
+ {
+  "a": "P82IVlZNpqU",
+  "b": "2eXwaI909lg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Christmas planet shorts, snowy set, different shots (sleigh in B)"
+ }
+]

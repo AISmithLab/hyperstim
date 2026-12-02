@@ -1,0 +1,37 @@
+[
+ {
+  "a": "2EEn1klVLRk",
+  "b": "GTTLs66Gb-A",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Blippi Wonders episodes, panda vs snowflakes"
+ },
+ {
+  "a": "2EEn1klVLRk",
+  "b": "t6puECkuQOA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Blippi Wonders episodes, panda vs fruit and vegetables"
+ },
+ {
+  "a": "fRX_2pTJ7P0",
+  "b": "tWgwYufQV9k",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same toy Blippi theme song footage; A adds karaoke lyric text, B none; B a few seconds shorter"
+ },
+ {
+  "a": "fRX_2pTJ7P0",
+  "b": "tLFW6e6Y5LE",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same toy Blippi theme song footage; A adds karaoke lyric text, B none; B a few seconds shorter"
+ },
+ {
+  "a": "lOXbsxz8yos",
+  "b": "2EEn1klVLRk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Blippi Wonders episodes, ocean vs panda"
+ }
+]

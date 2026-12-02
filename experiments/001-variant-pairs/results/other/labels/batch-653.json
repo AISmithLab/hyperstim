@@ -1,0 +1,72 @@
+[
+ {
+  "a": "tvtBtWhM9I4",
+  "b": "XPjkP7y1rs4",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same frames at all positions; only thumbnail and title differ"
+ },
+ {
+  "a": "Ekyz05RxdH8",
+  "b": "2bQJmn2Hmgo",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same short, frames g, q, v match; only thumbnail and title differ"
+ },
+ {
+  "a": "Ekyz05RxdH8",
+  "b": "BWaWvrWyX9g",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same short, frames g, q, v match; only thumbnail and title differ"
+ },
+ {
+  "a": "f3pXyFXGN-8",
+  "b": "rLg-6QttyVY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same jar and jack-in-the-box frames, same length; only thumbnail differs"
+ },
+ {
+  "a": "lBSBxS0H9d8",
+  "b": "GRaipONUvgQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Uppercase vs lowercase version: same party scene, kid face swapped (boy vs girl), different framing and bear shot"
+ },
+ {
+  "a": "fF2K-1ik-X8",
+  "b": "ylEaPcAOcnk",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 frames identical, same length; 1/4 differs (intro vs garden), maybe frame timing"
+ },
+ {
+  "a": "3NBL0_GderI",
+  "b": "gQj-m3tz5p4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same short, panda and cat frames identical"
+ },
+ {
+  "a": "zFeeeRgHCUg",
+  "b": "sBTFPcPSJio",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Lowercase vs uppercase G: same vine scene with kid face swapped; letter text and some shots differ (goat vs giraffe)"
+ },
+ {
+  "a": "MI3AoktQYdw",
+  "b": "0aj5_MRCnjw",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Lowercase vs uppercase E: same jungle scene with face swapped; bird shot differs; letter text changed"
+ },
+ {
+  "a": "ckkbntzHtYg",
+  "b": "m_Ez_diK1LE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Lowercase vs uppercase N: same tree and nest shots, baby face swapped for boy face, pillarboxed"
+ }
+]

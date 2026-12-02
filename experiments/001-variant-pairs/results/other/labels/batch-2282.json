@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Os92ln9dRKQ",
+  "b": "R2ZzpzYplWw",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout and shots, different animal characters in the guessing game"
+ },
+ {
+  "a": "yLv8UWALGmg",
+  "b": "7tfx5eYfqZs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same shots, same length"
+ },
+ {
+  "a": "6oP1U0l7K9g",
+  "b": "8SVkogwEpWg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same animation, only thumbnail differs slightly"
+ },
+ {
+  "a": "7AJFFELQC1g",
+  "b": "4XQSGe2okJQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same shots"
+ },
+ {
+  "a": "U1K1p2PcuhI",
+  "b": "FgKOIcwIy7k",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same story start, later shots differ"
+ },
+ {
+  "a": "kYcBhC1bKU4",
+  "b": "lWXm2oUYtCE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song, similar shots, slightly different length and some shots differ"
+ },
+ {
+  "a": "X1YtwHie8Lg",
+  "b": "XwYkv_cTLYQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same shots, one second length difference"
+ },
+ {
+  "a": "Tgxl_9b-sXQ",
+  "b": "zRPwpJwpLhU",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different shots and content"
+ },
+ {
+  "a": "Vy0reL-WVFM",
+  "b": "lyrJhpNtd6k",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots, three seconds shorter"
+ },
+ {
+  "a": "JP2Fn8m8ptw",
+  "b": "FRBNFmTTKec",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "same animation, B adds a title card at the start"
+ }
+]

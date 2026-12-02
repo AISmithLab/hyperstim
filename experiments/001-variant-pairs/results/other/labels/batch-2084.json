@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UO_yObuAgus",
+  "b": "ltaY8bFqF3c",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "live-action program promo, same title, entirely different footage and interviews"
+ },
+ {
+  "a": "E4DxxXO_GuU",
+  "b": "F1Pi1Y_Zz9o",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "3s clip, identical frames"
+ },
+ {
+  "a": "JsK2nycJbY8",
+  "b": "is0gLDGjfqM",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "gym promo format, veterans fitness vs babies program, different footage"
+ },
+ {
+  "a": "G_JlFVJJhnk",
+  "b": "n13HnzUfqBQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "live-action drill, different takes of the same exercise"
+ },
+ {
+  "a": "uNlaKXf1dwY",
+  "b": "dym7DNrHxhg",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "live-action drill, different takes in different gyms"
+ },
+ {
+  "a": "is0gLDGjfqM",
+  "b": "V8NgwG2kC_I",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "gym promo format, babies vs occupational therapy, different footage"
+ },
+ {
+  "a": "qPBSpQr4uvk",
+  "b": "fYGyflvB9ME",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "two related floor drills filmed in the same spot, different takes"
+ },
+ {
+  "a": "K_orhGEh8ag",
+  "b": "RhnSVXe-PWY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same drill, different takes and lengths (27s vs 92s)"
+ },
+ {
+  "a": "sIyhOO7DDe0",
+  "b": "VbFccI-7nwc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same program promo title, different footage and interviews"
+ },
+ {
+  "a": "is0gLDGjfqM",
+  "b": "Czy9HVD0OiA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "babies program promo, new version with different footage"
+ }
+]

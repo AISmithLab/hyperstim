@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9uEV8eJ5j6o",
+  "b": "SnzsDaBz_fc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "yPcI8ATdr8w",
+  "b": "NG-cO9Aem7o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "yX7GylrEHYE",
+  "b": "NG-cO9Aem7o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "QO_v39S71ao",
+  "b": "qTSGXtzAAgs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "6jxViZdfDk4",
+  "b": "qTSGXtzAAgs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "Jh7pLKgQUOw",
+  "b": "yPcI8ATdr8w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "6jxViZdfDk4",
+  "b": "yPcI8ATdr8w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "OoyqJN65F1k",
+  "b": "07CmYFt2gxw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "two compilations of the same fruit-dance series; different scenes, characters and title cards"
+ },
+ {
+  "a": "zCPLHvtyhEA",
+  "b": "yX7GylrEHYE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "9uEV8eJ5j6o",
+  "b": "IEydkquXk1c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ }
+]

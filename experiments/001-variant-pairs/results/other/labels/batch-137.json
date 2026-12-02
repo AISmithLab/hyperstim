@@ -1,0 +1,65 @@
+[
+ {
+  "a": "nb9amv9uNMM",
+  "b": "yQL6-4fjGp0",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same animation, Hindi vs Marathi versions"
+ },
+ {
+  "a": "2JD87nS_k18",
+  "b": "1LWRMS2k8r8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template, same presenter and set, different letter and words"
+ },
+ {
+  "a": "xvbtGsyILfs",
+  "b": "2JD87nS_k18",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template, same presenter and set, different letter and words"
+ },
+ {
+  "a": "UGclzpNlI2Y",
+  "b": "JGTT_F9uusY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template, same presenter and set, different letter and words"
+ },
+ {
+  "a": "Jrmz9g2D06w",
+  "b": "UGclzpNlI2Y",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template, same presenter and set, different letter and words"
+ },
+ {
+  "a": "dn17rgxD9PE",
+  "b": "UGclzpNlI2Y",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template, same presenter and set, different letter and words"
+ },
+ {
+  "a": "mctwRN-3Hv8",
+  "b": "I4-lCeJD_ds",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template, same presenter and set, different letter and words"
+ },
+ {
+  "a": "l5arn6fQY0Y",
+  "b": "I4-lCeJD_ds",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template, same presenter and set, different letter and words"
+ },
+ {
+  "a": "Vc0kkv7s1HU",
+  "b": "I4-lCeJD_ds",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template, same presenter and set, different letter and words"
+ }
+]

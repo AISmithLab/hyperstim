@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jhrqdk9MyO4",
+  "b": "LJYznv24arQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "B 12s cut of A 16s; same couch-and-cat shot, end shot missing"
+ },
+ {
+  "a": "c9J0zTZ5BtE",
+  "b": "AJ0VPdKqjvA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same 32s animation, shots appear in different order"
+ },
+ {
+  "a": "-va0-2Ki8BU",
+  "b": "EyVCrd35BVM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song, shared girl-with-carrot shot; archery shots added, order differs"
+ },
+ {
+  "a": "xsV0mXSsXhQ",
+  "b": "1IvNJbXl6go",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same centipede shots at 1/4, 1/2; B adds shoe-shop shots"
+ },
+ {
+  "a": "0SfSDljrBIA",
+  "b": "TakEMK2RCcA",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same egg-hatching shots and timing; crocodile egg swapped for dragon egg; end shot differs"
+ },
+ {
+  "a": "NeIlnN8jSeA",
+  "b": "I5rXN5Eth5U",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same lion song; 1/4 and 3/4 identical, 1/2 differs"
+ },
+ {
+  "a": "n5nVJTyY8OQ",
+  "b": "SAZeoXPXNys",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B 25s longer version with spaceship and yard scenes; shares rocket shot"
+ },
+ {
+  "a": "_LGI6AUm4OM",
+  "b": "yUX2ZEDSS9A",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "A 37s longer farm version with cow thought bubble; B 19s shorter"
+ },
+ {
+  "a": "hcGuBFqO5_k",
+  "b": "go1xr0N-noA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same plaster song, different scenes (street vs garden)"
+ },
+ {
+  "a": "uQyDESa_ATM",
+  "b": "cHWCW_jCcq8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same centipede character, new episode with sneakers"
+ }
+]

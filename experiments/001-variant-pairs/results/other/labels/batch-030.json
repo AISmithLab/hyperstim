@@ -1,0 +1,107 @@
+[
+ {
+  "a": "dgvg2yBPX24",
+  "b": "A-BJkBTt6oE",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same song and cake ending; middle shots reordered or replaced; needs measuring"
+ },
+ {
+  "a": "S--5QhsxL6Q",
+  "b": "c3ff3jix9NI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same Bingo animation in places, other shots swapped (farm, letter blocks)"
+ },
+ {
+  "a": "dgvg2yBPX24",
+  "b": "yMkDqP2LhsA",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same song and cake ending; middle shots reordered or replaced; needs measuring"
+ },
+ {
+  "a": "hiXMM5R1_wA",
+  "b": "e1EfjhBtX4I",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Bingo song, mostly different shots in frames shown"
+ },
+ {
+  "a": "gEMSAdxJp_c",
+  "b": "uTpu0-YU8uI",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "first shots identical; 3/4 shot differs (sun character added)"
+ },
+ {
+  "a": "bSutc_gM8Do",
+  "b": "3P0LQ18CFRY",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "some shots shared; 3/4 same ice cream shot without swirl background; 1/4 differs"
+ },
+ {
+  "a": "elLu4pQ_0ZU",
+  "b": "3VFoB9q74ps",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "frames nearly identical, small timing differences"
+ },
+ {
+  "a": "VEZH_o-dGBo",
+  "b": "3VFoB9q74ps",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "frames identical"
+ },
+ {
+  "a": "A2f5FEyGVts",
+  "b": "3VFoB9q74ps",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same shots; splash effect and bubbly background changed in places"
+ },
+ {
+  "a": "yMkDqP2LhsA",
+  "b": "7YPWh685h9I",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Pat-a-cake song, mostly different shots in frames shown"
+ },
+ {
+  "a": "yhcjVg59WIw",
+  "b": "4uEcD5kFeD0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical"
+ },
+ {
+  "a": "E9wbTpCtlYA",
+  "b": "4uEcD5kFeD0",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "middle shot shared, other shots differ (lunch tray vs toast, sandwich vs burritos)"
+ },
+ {
+  "a": "E9wbTpCtlYA",
+  "b": "_xjUR-yfN60",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "toast and kids shots shared; ending sandwich shot replaced by burritos with swirl"
+ },
+ {
+  "a": "yhcjVg59WIw",
+  "b": "_xjUR-yfN60",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "kids and burrito shots shared; B adds red swirl background; 1/4 shot differs"
+ },
+ {
+  "a": "yMkDqP2LhsA",
+  "b": "A-BJkBTt6oE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical"
+ }
+]

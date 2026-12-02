@@ -1,0 +1,12 @@
+[
+ {"a":"ko2tJshsilE","b":"-NHrW0_xvTk","label":"re-edit","confidence":0.5,"note":"same rock scenes and length; B's frames show trees added around rock, possibly different moment or patched shots"},
+ {"a":"aiN9n5QHwWs","b":"iY-eKM8Kmwc","label":"re-upload","confidence":0.9,"note":"identical frames and length; only title changed"},
+ {"a":"0vlFCg1I0e0","b":"FnlB2CBEfDQ","label":"re-upload","confidence":0.9,"note":"identical frames and length; UK vs US spelling in title"},
+ {"a":"c_DeuwV2szI","b":"rinQNNzDGJw","label":"same-template","confidence":0.85,"note":"different episode clips of the same series"},
+ {"a":"E_McI204oIw","b":"VnT7pUWnBbA","label":"re-edit","confidence":0.6,"note":"same animation; product shot at 1/4 differs (jar vs boxes), rest identical"},
+ {"a":"Bu0-ACSBy7g","b":"_Bt2s-ugCXQ","label":"same-template","confidence":0.85,"note":"different course episodes on the same layout"},
+ {"a":"O5cxvZ7rT-g","b":"51Xbkm20-pk","label":"re-edit","confidence":0.55,"note":"same animation; A shows a product shot where B shows beach scene, possibly cut differently"},
+ {"a":"-c_CDECfpHg","b":"RNiPKOAY_1g","label":"re-edit","confidence":0.5,"note":"same snow-monster animation and length; frames at different moments, new thumbnail and title; maybe shots reordered"},
+ {"a":"5GY7epka6bk","b":"pZXdUVSVJno","label":"re-upload","confidence":0.8,"note":"same frames and length; title and thumbnail differ slightly"},
+ {"a":"H7ysmqYpNXw","b":"ngBpiqaLmFo","label":"same-template","confidence":0.85,"note":"different advent calendar episodes"}
+]

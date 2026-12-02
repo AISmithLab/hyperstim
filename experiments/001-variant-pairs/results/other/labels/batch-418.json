@@ -1,0 +1,65 @@
+[
+ {
+  "a": "o4MCQTfTJMw",
+  "b": "9Ibwax04vZw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames match, same clips and timing"
+ },
+ {
+  "a": "6xj97UFtOK0",
+  "b": "yl_g07paW6M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames match"
+ },
+ {
+  "a": "7Im8nzGdk7w",
+  "b": "obmuRx8kr-I",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same balloon finger family frames, tiny timing offset at 1/4"
+ },
+ {
+  "a": "jWZJOwBWrHk",
+  "b": "pHERPHGD-Ek",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames match"
+ },
+ {
+  "a": "R0L34S7K3WA",
+  "b": "Rn7-WsfVcLs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames match"
+ },
+ {
+  "a": "7Im8nzGdk7w",
+  "b": "9Q8vF2G8A98",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, small timing offset at 1/4"
+ },
+ {
+  "a": "7Im8nzGdk7w",
+  "b": "kAEhWgPPcpI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames match"
+ },
+ {
+  "a": "BLekRfYAaHw",
+  "b": "7Im8nzGdk7w",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, small timing offset at 1/4"
+ },
+ {
+  "a": "jWZJOwBWrHk",
+  "b": "lySC2ENIvRY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames match"
+ }
+]

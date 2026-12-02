@@ -1,0 +1,16 @@
+[
+ {
+  "a": "d514-w6D-c4",
+  "b": "GOylZ-ORRwk",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is a compilation starting with Halloween Boo Boo; same thumbnail and shared frames, then other songs"
+ },
+ {
+  "a": "e-DioNZdTFI",
+  "b": "UitYCjG8bnM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two Justice League Action shorts, different stories and characters"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "a": "maJT0O-si3o",
+  "b": "0zZDs2AtOrg",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song; different animation style and bus"
+ },
+ {
+  "a": "maJT0O-si3o",
+  "b": "aBr_i8vTlb4",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song; different animation style and bus"
+ }
+]

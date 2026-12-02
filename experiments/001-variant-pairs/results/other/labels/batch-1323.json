@@ -1,0 +1,23 @@
+[
+ {
+  "a": "DOP30uq_lHg",
+  "b": "BJSC2CRNL5E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Blippi floor-is-lava shorts; B different footage with Mini Blippi and Meekah"
+ },
+ {
+  "a": "DOP30uq_lHg",
+  "b": "KnuhyVrGB-U",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B shows a similar lava jump shot but mostly other footage"
+ },
+ {
+  "a": "DOP30uq_lHg",
+  "b": "qyOgyG0q9VY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Blippi challenge shorts"
+ }
+]

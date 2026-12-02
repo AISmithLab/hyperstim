@@ -1,0 +1,100 @@
+[
+ {
+  "a": "Nh8PdmFm9Pc",
+  "b": "hvO0BPiLrkY",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same dance footage in a short; B has pink frame, captions and is twice as long"
+ },
+ {
+  "a": "YBxwRAygXV4",
+  "b": "tOcZ9C9_WFE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Odo episodes"
+ },
+ {
+  "a": "5tBYT8h4mZk",
+  "b": "ELbf1da4O8o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Camp Leader episodes"
+ },
+ {
+  "a": "RSyAviR149I",
+  "b": "2aeastpZe3c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Christmas countdown shorts"
+ },
+ {
+  "a": "WX7E17HsJJg",
+  "b": "QCmvzQUpJ6I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Odo episodes"
+ },
+ {
+  "a": "vw5Qvxr6mhg",
+  "b": "SHOwUaq1HsI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts in the same framed format"
+ },
+ {
+  "a": "lbuIhr9GnDc",
+  "b": "ELbf1da4O8o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Camp Leader episodes"
+ },
+ {
+  "a": "XWEoQRakANA",
+  "b": "GF2t4mOln4M",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shorts with similar owl and eagle shots; frame pink vs green, B longer"
+ },
+ {
+  "a": "NhlovMrg99I",
+  "b": "29CJBaTnz20",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same scenes and captions (toucans, geese) in different order; new title card"
+ },
+ {
+  "a": "eIuv8zXptbo",
+  "b": "tOcZ9C9_WFE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Odo episodes"
+ },
+ {
+  "a": "lbuIhr9GnDc",
+  "b": "5tBYT8h4mZk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Camp Leader episodes"
+ },
+ {
+  "a": "WX7E17HsJJg",
+  "b": "zQu0zbGfHZk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Odo episodes"
+ },
+ {
+  "a": "WX7E17HsJJg",
+  "b": "aYmSi8GQsCM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Odo episodes"
+ },
+ {
+  "a": "WX7E17HsJJg",
+  "b": "w00IJCEab2s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Odo episodes"
+ }
+]

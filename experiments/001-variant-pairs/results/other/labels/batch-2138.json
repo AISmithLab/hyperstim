@@ -1,0 +1,44 @@
+[
+ {
+  "a": "wYg8jJyKjsE",
+  "b": "th8ryvLUSq8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "two compilations both opening with ABC Train Song; different frames otherwise"
+ },
+ {
+  "a": "wYg8jJyKjsE",
+  "b": "pqQqrHj09aQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "ABC compilations that may share some songs; frames all different"
+ },
+ {
+  "a": "O7toJent1IM",
+  "b": "sTvOVxSf8KU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Bot episodes, different topics (sun vs seasons)"
+ },
+ {
+  "a": "Gfr7BwzQC4w",
+  "b": "O7toJent1IM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Bot episodes, bees vs sun"
+ },
+ {
+  "a": "8ol_qu-bexo",
+  "b": "Gfr7BwzQC4w",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Bot episodes, dinosaurs vs bees"
+ },
+ {
+  "a": "Gfr7BwzQC4w",
+  "b": "7mXNm2P20g0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Bot episodes, bees vs empathy"
+ }
+]

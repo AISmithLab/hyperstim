@@ -1,0 +1,8 @@
+[
+ {"a": "Mgk0kN1bDak", "b": "g9Mgy0TBGW4", "label": "same-template", "confidence": 0.9, "note": "Blippi Wonders episodes, shared intro, gravity vs toothbrush topics"},
+ {"a": "ya5lKqEgNVU", "b": "5RBv6inUtX8", "label": "same-template", "confidence": 0.9, "note": "Blippi Wonders episodes, shared vehicle set, planets vs chocolate factory"},
+ {"a": "Mgk0kN1bDak", "b": "ya5lKqEgNVU", "label": "same-template", "confidence": 0.9, "note": "Blippi Wonders episodes, gravity vs planets, different content"},
+ {"a": "2EEn1klVLRk", "b": "ya5lKqEgNVU", "label": "same-template", "confidence": 0.9, "note": "Blippi Wonders episodes, panda vs planets, shared cockpit shots only"},
+ {"a": "Mgk0kN1bDak", "b": "GTTLs66Gb-A", "label": "same-template", "confidence": 0.9, "note": "Blippi Wonders episodes, gravity vs snowflakes"},
+ {"a": "GTTLs66Gb-A", "b": "ya5lKqEgNVU", "label": "same-template", "confidence": 0.9, "note": "Blippi Wonders episodes, snowflakes vs planets, shared vehicle template"}
+]

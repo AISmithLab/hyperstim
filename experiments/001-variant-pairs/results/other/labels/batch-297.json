@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uycQ4LETCPA",
+  "b": "fLbWiUj6lkA",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "B much longer; same cave/egg theme but frames show different shots (bat, outdoor scenes); maybe some shared footage"
+ },
+ {
+  "a": "xWTbddH0ZKg",
+  "b": "b7v0slrGumI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same Ten in the Bed song and thumbnail, B longer with different scenes"
+ },
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "aTf2ljL1_rE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "both color/number egg songs, farm setting vs cave setting, different shots"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "R_JOeHAc5RU",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "B much longer; cave egg theme, different shots with girl and bat"
+ },
+ {
+  "a": "pCoZHbwDN54",
+  "b": "R9_dwW3nn6w",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "egg color songs, different scenes and lengths"
+ },
+ {
+  "a": "nMmjLCAkNbE",
+  "b": "qmBfzohf6mg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B's boy-with-hammer cave shot matches A's style; rest differs (outdoor, slime)"
+ },
+ {
+  "a": "IRsaWgT0_2E",
+  "b": "palxBWnAaqA",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Five Little Monkeys vs color version with soccer balls; different animation"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "hXH_EVpxqcU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B 2.5x longer; cave hammer shot like A, then different egg and duck scenes"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "MZ3I8POEpu8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "B longer; hammer-egg number scenes like A but boy wears hat, street lamps instead of cave; then other song"
+ },
+ {
+  "a": "KS7g1BalGuY",
+  "b": "R8OYMI5HPww",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Wheels on the Bus song, ball-pit buses vs city Joy Bus; different animation"
+ }
+]

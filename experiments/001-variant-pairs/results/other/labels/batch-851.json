@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BVnyFs8QLcY",
+  "b": "7rlPZ_pPw3k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Endangered animal shorts series; same kids in jungle, different animal"
+ },
+ {
+  "a": "N20ntBKCmKw",
+  "b": "C7anHtSaAAI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Phonics letter series; G vs J, different content"
+ },
+ {
+  "a": "7yAuiksDtcA",
+  "b": "Al1jKGPGn3Y",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Phonics letter series; I vs K, different content"
+ },
+ {
+  "a": "zshekB5rYcE",
+  "b": "hb2kmM1x8No",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Frames at 1/4, 1/2, 3/4 identical incl. lyrics; only thumbnail and title differ (Ringa Ringa vs Ring Around)"
+ },
+ {
+  "a": "YA63DdiWSAE",
+  "b": "f_ldtwgMT78",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Finger family series; hippo vs giraffe, shared end screen only"
+ },
+ {
+  "a": "C7anHtSaAAI",
+  "b": "Al1jKGPGn3Y",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Phonics letter series; J vs K, different content"
+ },
+ {
+  "a": "osJ6vKv7FHI",
+  "b": "58k5qiNqBl0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg shorts series; hippo vs bear, different character and animal"
+ },
+ {
+  "a": "N20ntBKCmKw",
+  "b": "7yAuiksDtcA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Phonics letter series; G vs I, different content"
+ },
+ {
+  "a": "YdOoY7gMCJ4",
+  "b": "1b5dt4WDLrY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg shorts series; bison vs giraffe"
+ },
+ {
+  "a": "abcZIEF0eww",
+  "b": "U2H-qbVPxnQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg shorts series; sheep vs horse"
+ }
+]

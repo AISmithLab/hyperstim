@@ -1,0 +1,72 @@
+[
+ {
+  "a": "n2ugb77-RBM",
+  "b": "THWcdVVm8OA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Cozmo episodes"
+ },
+ {
+  "a": "76d4kDiPujE",
+  "b": "HjSVzVlc5aw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same footage at 1/4 and 1/2; B has an added animated segment near the end"
+ },
+ {
+  "a": "DykYWGx2YXo",
+  "b": "WAtv8GYiUng",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames; new title and thumbnail"
+ },
+ {
+  "a": "eMhmUfA6g0g",
+  "b": "pE1R3qBnJGQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different world record episodes"
+ },
+ {
+  "a": "pE1R3qBnJGQ",
+  "b": "FcNoXAQAi1o",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames; new title and thumbnail"
+ },
+ {
+  "a": "TfUtg9llXF0",
+  "b": "pE1R3qBnJGQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different world record episodes"
+ },
+ {
+  "a": "iH_MfiJZuq0",
+  "b": "n2ugb77-RBM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Cozmo episodes"
+ },
+ {
+  "a": "uamn_1xkcLc",
+  "b": "btYOPSm2jfQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same presenter footage, but shots at 1/4 and 3/4 differ; possibly recut"
+ },
+ {
+  "a": "n2ugb77-RBM",
+  "b": "BGEedNDbbLQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Cozmo episodes"
+ },
+ {
+  "a": "CACzjaKPMTA",
+  "b": "tsOSA8d3NOI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different world record episodes"
+ }
+]

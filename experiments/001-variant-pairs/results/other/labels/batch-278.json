@@ -1,0 +1,65 @@
+[
+ {
+  "a": "FvvYclU8iGQ",
+  "b": "lEDjXxeIMds",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/4 and 1/2 identical; 3/4 different shot"
+ },
+ {
+  "a": "e1EfjhBtX4I",
+  "b": "GP8tk42qz4U",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 identical, 3/4 same sofa scene; 1/4 different shot"
+ },
+ {
+  "a": "G_zL1q7vxu8",
+  "b": "lEDjXxeIMds",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/4 and 1/2 identical; 3/4 different shot"
+ },
+ {
+  "a": "yRxPOUvY57g",
+  "b": "U84-l530vQU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 3/4 same shots; 1/2 same pose with different background"
+ },
+ {
+  "a": "eCnWw0eUlNo",
+  "b": "lEDjXxeIMds",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/4 and 1/2 identical; 3/4 different shot"
+ },
+ {
+  "a": "uvGbirJ8rJI",
+  "b": "lEDjXxeIMds",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, only title changed"
+ },
+ {
+  "a": "1TF8i_vjtyU",
+  "b": "lEDjXxeIMds",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/4 and 1/2 identical; 3/4 different shot"
+ },
+ {
+  "a": "62Bfq4AYnfQ",
+  "b": "Vylv0sbdqbY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots; some backgrounds recolored (green to purple, swirl colors)"
+ },
+ {
+  "a": "8EnRzWkOCGM",
+  "b": "_DabeLy6iCE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 identical; 1/4 BINGO title shot instead of window shot"
+ }
+]

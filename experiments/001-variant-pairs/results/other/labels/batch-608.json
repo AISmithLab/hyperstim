@@ -1,0 +1,72 @@
+[
+ {
+  "a": "w-4v2g8CLGg",
+  "b": "XrLjMYm0nBo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames; only title changed (#shorts removed)."
+ },
+ {
+  "a": "BWnVJFCHF34",
+  "b": "aIWDIoSs0bg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Emoji finger family vs Christmas version; different shots and poses, Christmas sets; may share some footage."
+ },
+ {
+  "a": "mFyOGZpm6RY",
+  "b": "t8WVhl-yt_g",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Burger song shorts with different performers and shots."
+ },
+ {
+  "a": "VPm_CUGGYcQ",
+  "b": "Yj30PD0BmQ0",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same girl, similar poses, different backgrounds and color effects; unclear if same footage."
+ },
+ {
+  "a": "5ni4qyc_FDA",
+  "b": "k4gEYbch7LI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames; 2 s longer, likely end card."
+ },
+ {
+  "a": "SS3CSLnUcJo",
+  "b": "0dLMZIqvHok",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same first half shots; 3/4 frame differs and lengths 54 vs 46 s; parts cut or swapped."
+ },
+ {
+  "a": "GQqs9gkFt50",
+  "b": "aIWDIoSs0bg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Emoji finger family vs Christmas version; different shots and Christmas sets."
+ },
+ {
+  "a": "y3i0C32l0ro",
+  "b": "j1LEPfb7nIs",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same 13 s emoji short template, ghost vs sick emoji effects on similar girl shots; unclear if same footage."
+ },
+ {
+  "a": "yJ4YZYKxw4s",
+  "b": "XRF0GQnBYtI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "First half same lab-coat shots; B 25 s longer with different later shots."
+ },
+ {
+  "a": "VrNoW65SkZs",
+  "b": "EpEyL9Plf-8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Burger song, different performers and animation."
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "a": "yhWOJ8Ndrnw",
+  "b": "GofrpY2DJsQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames; only a logo added to B's thumbnail"
+ },
+ {
+  "a": "oarxY3qwHGk",
+  "b": "GofrpY2DJsQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length compilation; 1/2 and 3/4 frames identical, 1/4 shows a different shot; possibly segments reordered"
+ },
+ {
+  "a": "ysieTrnchTI",
+  "b": "I_PGYdRePCg",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "Same title and length but all frames differ; likely same episodes reordered in compilation, unverified"
+ },
+ {
+  "a": "efbosW7LS9w",
+  "b": "Ku9gqdwJ0sI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length compilation; 1/2 identical, 1/4 and 3/4 differ; possibly segments reordered"
+ },
+ {
+  "a": "m0Dhj4EueUI",
+  "b": "PZxepYmkGCc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length compilation; 1/4 and 3/4 identical, 1/2 differs; possibly segments reordered"
+ }
+]

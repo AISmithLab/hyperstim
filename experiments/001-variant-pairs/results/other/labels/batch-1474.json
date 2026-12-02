@@ -1,0 +1,72 @@
+[
+ {
+  "a": "IJzGLt5UvQc",
+  "b": "aMS27w1qvvM",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Halloween version: same crib thumbnail pose with costume, same bus shot with sky background instead of street; other frames differ"
+ },
+ {
+  "a": "aSM8zYYk8c4",
+  "b": "5fvVXtJPKY4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "both color mixes include the Five Little Ducks ball-pit colors song; A adds monkeys"
+ },
+ {
+  "a": "hvdzgSMBLnU",
+  "b": "UVGFe7f19kA",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "different songs with the same LooLoo characters; different animation"
+ },
+ {
+  "a": "cujpd2O6_nw",
+  "b": "1Gh6-JMWri8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "two long mix compilations; may share songs, different frames"
+ },
+ {
+  "a": "aOH-7G94PqQ",
+  "b": "7oQr3n83CMY",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same song title, different animation and length"
+ },
+ {
+  "a": "0yixmmx3Ltw",
+  "b": "WfFGP8pyPcU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations both containing If You're Happy; frames differ"
+ },
+ {
+  "a": "0ZAj9BD4AiU",
+  "b": "WDDcPMH8yqA",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B is an 18 s vertical short cut from the Dino Bus video"
+ },
+ {
+  "a": "z5YQSIAdeXE",
+  "b": "Uwp43RsH7-c",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different shorts, different songs"
+ },
+ {
+  "a": "uTov6WydBRo",
+  "b": "dr4pceYI6yI",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B is a 25 s short cut from the Ant and the Elephant video"
+ },
+ {
+  "a": "5eJ9z0x3YYw",
+  "b": "0ZAj9BD4AiU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "both Wheels on the Bus variants: fire truck vs dino bus, different animation"
+ }
+]

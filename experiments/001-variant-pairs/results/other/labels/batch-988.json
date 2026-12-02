@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sxTCHwDO55o",
+  "b": "kxxdtzPmj1s",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "r8gdWJ7N7pA",
+  "b": "VpZyUp9cTrI",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same box-color shots in same order and length; only title and thumbnail text differ"
+ },
+ {
+  "a": "YgxkXVAvW5g",
+  "b": "6QWh1c5NPbw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "n6H7mQv9qZw",
+  "b": "5hGRHuQdUds",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "HXarUhZwUqU",
+  "b": "ZLA0PILILZs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "BGeQk6_9hBQ",
+  "b": "SD6Z-XdFyII",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "DSmeWISCdHc",
+  "b": "fIMgNLOHGsE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "Ww5u4B3zhQI",
+  "b": "0V0lBbQLbpY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "tVJnd-IOBsM",
+  "b": "Va2-3iDW_zI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ },
+ {
+  "a": "fuys5jl-poI",
+  "b": "fPw7IFgxaVA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same channel series template (cat baby character, vertical short), different game/content"
+ }
+]

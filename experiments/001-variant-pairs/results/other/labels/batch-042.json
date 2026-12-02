@@ -1,0 +1,13 @@
+[
+{"a":"2pea6KWuPAE","b":"fEyVUaO5rnA","label":"re-skin","confidence":0.55,"note":"same bus song shots and thumbnail, but shots reordered and different moments at each frame; re-edit of the same animation"},
+{"a":"d0aWU9WayIQ","b":"jUKWINXfLXU","label":"re-skin","confidence":0.55,"note":"same bus shots appear in both but in shifted order; looks like a re-cut of the same animation"},
+{"a":"yRxPOUvY57g","b":"fEyVUaO5rnA","label":"re-skin","confidence":0.55,"note":"same thumbnail, same pink-door shot at 1/4; later shots reordered or swapped"},
+{"a":"rNZLWCc_pOk","b":"q21faqTXvFQ","label":"re-skin","confidence":0.6,"note":"1/2 and 3/4 identical shots; 1/4 house shot swapped for pink polka-dot shot"},
+{"a":"9fVDN0wRSJk","b":"WY0RUmWP7M0","label":"re-upload","confidence":0.75,"note":"thumbnail and all three frames identical; nearly same length"},
+{"a":"ZWXLldXbms8","b":"GH0CMye6IbM","label":"re-skin","confidence":0.6,"note":"thumbnail, 1/4 and 3/4 identical; 1/2 room shot swapped for bathroom shot"},
+{"a":"q21faqTXvFQ","b":"Hk4-Gmk2m4g","label":"re-skin","confidence":0.6,"note":"1/2 and 3/4 identical; 1/4 pink polka-dot shot swapped for house shot"},
+{"a":"TCaIAZABlVs","b":"aQiK6an9qiw","label":"re-skin","confidence":0.55,"note":"same thumbnail and muddy red car shot; other frames differ (car interior vs bubbles, blob vs blob with sun)"},
+{"a":"fFN2BYiz1zY","b":"UQgt-OPIjOI","label":"re-skin","confidence":0.6,"note":"same shots at every frame; A adds ribbon and sparkle transition effects over the picture"},
+{"a":"eCnWw0eUlNo","b":"UcKkr3o0vw8","label":"re-upload","confidence":0.75,"note":"thumbnail and all three frames identical; 2 s length difference"},
+{"a":"q21faqTXvFQ","b":"UdGDpaIY-e8","label":"re-skin","confidence":0.6,"note":"1/2 and 3/4 identical; 1/4 pink polka-dot shot swapped for house shot"}
+]

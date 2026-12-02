@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BPDz57d7Xe0",
+  "b": "WLjcQBlSEEg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical at all positions; only title and tags differ."
+ },
+ {
+  "a": "0m_rHEmzwKw",
+  "b": "ZQpNYjuMV9o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical including end screen; new title."
+ },
+ {
+  "a": "7DHHFvvMZ1w",
+  "b": "ZQpNYjuMV9o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical including end screen; new title."
+ },
+ {
+  "a": "w-9sSOoCS6w",
+  "b": "V_bqWz7oSQ4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames identical; same length; new title."
+ },
+ {
+  "a": "G-KEL9hxPIY",
+  "b": "f8NqKg9_1m8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Different thumbnail, frames identical; same length."
+ },
+ {
+  "a": "hfIHuzoOM9I",
+  "b": "y_DBLgERio8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical; new title."
+ },
+ {
+  "a": "MqkAUjjgTlI",
+  "b": "M_FNpq6lR9E",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same color game frames throughout; same length; new title."
+ },
+ {
+  "a": "fZj9BjH38NE",
+  "b": "4Rzv7_cHDT8",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Same number train animation; A has a title banner on top, B has none and is 4 s longer, frames shifted."
+ },
+ {
+  "a": "ygd_io77cSg",
+  "b": "6eVCU9fgnlk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical; new title."
+ },
+ {
+  "a": "8-LQWeL4gYo",
+  "b": "9sS8TsKqidA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical; new title."
+ }
+]

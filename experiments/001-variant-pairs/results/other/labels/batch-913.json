@@ -1,0 +1,72 @@
+[
+ {
+  "a": "46SY4mxlF74",
+  "b": "lciibRr81ZI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same toy, layout and end card timing; red stars recolored orange; B half the length, maybe sped up"
+ },
+ {
+  "a": "GW25Ap9h0i4",
+  "b": "fvTSCwGJH64",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same lollipop set and layout, different color sequence shown at matching points"
+ },
+ {
+  "a": "1KDv4ilD2so",
+  "b": "FalmrU_mXhk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same finger family shots at 1/4 and 3/4, one shot differs (rainbow vs pink cone)"
+ },
+ {
+  "a": "Y2Qdb8jOHKo",
+  "b": "ZyOtWCAFD9k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length and Elly scenes; 1/2 and 3/4 show different shots, maybe reordered"
+ },
+ {
+  "a": "gcpt9kVaS3Y",
+  "b": "ff4Pf_RMRo0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same toy model, different colors, frame and balls vs stars; different lengths"
+ },
+ {
+  "a": "whrV4dvjKG4",
+  "b": "jU9a_ymlZC4",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "B longer, contains A's girl-and-dog shots plus baking scenes"
+ },
+ {
+  "a": "5ACXEU2036E",
+  "b": "LF_I1qlrVRY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all points"
+ },
+ {
+  "a": "J8CdI0Ap5ns",
+  "b": "lAy1xZn4CI0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same toy, colors and frames, nothing visibly changed"
+ },
+ {
+  "a": "jtBP5sIsU1g",
+  "b": "LF_I1qlrVRY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames; A shows end title card at 3/4 where B shows duck"
+ },
+ {
+  "a": "5ACXEU2036E",
+  "b": "jtBP5sIsU1g",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames; B shows end title card at 3/4 where A shows duck"
+ }
+]

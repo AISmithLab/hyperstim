@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LFk4C1u47HA",
+  "b": "1ewALvcIxGI",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same numbers song; ducks on a pond vs butterflies in a grid, different layout"
+ },
+ {
+  "a": "NoVhJXLARq8",
+  "b": "NYR1drAFLy4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "ABC song, popsicles vs jelly beans; final lowercase grid layout matches, other shots differ; unsure"
+ },
+ {
+  "a": "ceGwVpRyUmE",
+  "b": "fAl_gctd6wE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "shape characters in different settings: stage vs ball pit"
+ },
+ {
+  "a": "gaAWTtplfH4",
+  "b": "JGf3oSPPpfM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "gumball machine series: colors vs shapes, different content"
+ },
+ {
+  "a": "NoVhJXLARq8",
+  "b": "fdqNKul2hAA",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "long compilation vs single song; frames show other 3D animations"
+ },
+ {
+  "a": "RZwSrZm8pIw",
+  "b": "tFd3W9ixuk0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "train series: colors vs shapes"
+ },
+ {
+  "a": "Zc8QSDsLRsI",
+  "b": "JqS5Ffeg8fY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy learning videos, different toys and length"
+ },
+ {
+  "a": "NYR1drAFLy4",
+  "b": "8SE3MRMezZM",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same ABC song layout (title, letter triplets), jelly beans redrawn as Halloween pumpkins; shorter"
+ },
+ {
+  "a": "JqS5Ffeg8fY",
+  "b": "pWwXL6maB30",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "wooden hammer toy series, different toy"
+ },
+ {
+  "a": "JGf3oSPPpfM",
+  "b": "IWGjSqDJ1lk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "gumball machine shapes vs a newer colors video, different render"
+ }
+]

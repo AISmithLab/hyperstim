@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rybpIpYW1CU",
+  "b": "-NWHw3fMBHw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "game-of-the-week ad template (frame, panda host); different game shown (Cowy Tiny Tales vs Wagon Catch)"
+ },
+ {
+  "a": "ZxHR-oyvGoU",
+  "b": "2cGdyP4scrk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "game-of-the-week ad template (frame, panda host); different game shown (Soccer Race vs Soundbox Circus)"
+ },
+ {
+  "a": "ZxHR-oyvGoU",
+  "b": "-NWHw3fMBHw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "game-of-the-week ad template (frame, panda host); different game shown (Soccer Race vs Wagon Catch)"
+ },
+ {
+  "a": "ZxHR-oyvGoU",
+  "b": "xGJsDbh6cVo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "game-of-the-week ad template (frame, panda host); different game shown (Soccer Race vs Tangram Foal)"
+ },
+ {
+  "a": "2cGdyP4scrk",
+  "b": "xGJsDbh6cVo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "game-of-the-week ad template (frame, panda host); different game shown (Soundbox Circus vs Tangram Foal)"
+ },
+ {
+  "a": "AGYtTnbZjBQ",
+  "b": "P6Sl1c5gCsA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same palm tree drawing; frames match, B's 1/4 slightly earlier in the same shot"
+ },
+ {
+  "a": "-NWHw3fMBHw",
+  "b": "Bzs3RvcqBzk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "game-of-the-week ad template (frame, panda host); different game shown (Wagon Catch vs Photobooth Emotions)"
+ },
+ {
+  "a": "2cGdyP4scrk",
+  "b": "-NWHw3fMBHw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "game-of-the-week ad template (frame, panda host); different game shown (Soundbox Circus vs Wagon Catch)"
+ },
+ {
+  "a": "rybpIpYW1CU",
+  "b": "2cGdyP4scrk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "game-of-the-week ad template (frame, panda host); different game shown (Cowy Tiny Tales vs Soundbox Circus)"
+ },
+ {
+  "a": "rybpIpYW1CU",
+  "b": "ZxHR-oyvGoU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "game-of-the-week ad template (frame, panda host); different game shown (Cowy Tiny Tales vs Soccer Race)"
+ }
+]

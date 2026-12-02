@@ -1,0 +1,72 @@
+[
+ {
+  "a": "KRPIa79xPGE",
+  "b": "w8OhMZQaRcc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: shapes vs sea animals"
+ },
+ {
+  "a": "ylk4NQU2etI",
+  "b": "w8OhMZQaRcc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: insects vs sea animals"
+ },
+ {
+  "a": "xQZFnor_uKo",
+  "b": "w8OhMZQaRcc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: vehicles vs sea animals"
+ },
+ {
+  "a": "W1CGOFUPO6Y",
+  "b": "pqPRH6TUeS0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Finger family vehicles, but different vehicle sets and shots (submarine/trolley vs bus/plane/fire truck)"
+ },
+ {
+  "a": "w8OhMZQaRcc",
+  "b": "RazbQ8NkSjs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: sea animals vs farm animals"
+ },
+ {
+  "a": "akArVgIX_FA",
+  "b": "W1CGOFUPO6Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: farm animals vs vehicles"
+ },
+ {
+  "a": "xQZFnor_uKo",
+  "b": "W1CGOFUPO6Y",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Finger family vehicles, different vehicle sets and shots"
+ },
+ {
+  "a": "5APfFrOfdOc",
+  "b": "epvY0tFfiqI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames; new thumbnail and title"
+ },
+ {
+  "a": "5APfFrOfdOc",
+  "b": "w8OhMZQaRcc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: jobs vs sea animals"
+ },
+ {
+  "a": "-gNbvH-46KU",
+  "b": "epvY0tFfiqI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: sports vs jobs"
+ }
+]

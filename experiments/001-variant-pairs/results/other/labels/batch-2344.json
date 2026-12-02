@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sPEV48YMn8s",
+  "b": "AH77hZxubK4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same fish tank animation, fish colors changed, tinted look"
+ },
+ {
+  "a": "0DEoOdvkSGY",
+  "b": "wr_jlg3W_G8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same frog shots recropped, closeup shot differs; same Hey logo end"
+ },
+ {
+  "a": "LLebh14uDpk",
+  "b": "CZ4xbGjly10",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short cut of long Christmas video"
+ },
+ {
+  "a": "glwMhxpqkfo",
+  "b": "abhpbFb808A",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short cut of long song video"
+ },
+ {
+  "a": "yDnv-cR2EHM",
+  "b": "aAGOSlR8_9Y",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short from 1300s compilation"
+ },
+ {
+  "a": "go_NwEj2y8I",
+  "b": "rG2AGIMUt38",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short cut of crocodile song"
+ },
+ {
+  "a": "055uIkBVM1s",
+  "b": "VdJY6oEO1LU",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "short vs long song, some shared characters"
+ },
+ {
+  "a": "AY4juyY00hU",
+  "b": "sTma2O_b2oQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short cut of car song"
+ },
+ {
+  "a": "0DEoOdvkSGY",
+  "b": "KtZlogPhFXk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same frog log and Hey shots; A has extra closeup frog shot"
+ },
+ {
+  "a": "3cGXPwt2xGs",
+  "b": "Cm4Gf9CoXaI",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "short vs long teeth song, similar boy"
+ }
+]

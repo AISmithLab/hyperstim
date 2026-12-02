@@ -1,0 +1,72 @@
+[
+ {
+  "a": "bF0tiHy6IYk",
+  "b": "FKOMt9zQP2Y",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length; panda scene shared, other shots differ (monkeys vs ducks)"
+ },
+ {
+  "a": "glZRKnvndzs",
+  "b": "ep9vtKYqVZk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "qA5YuAeDCjo",
+  "b": "Fl_chjOso28",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "c1ml3_tz_6k",
+  "b": "Fl_chjOso28",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "Fl_chjOso28",
+  "b": "Tp991H51XYU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "QLo7VoXci48",
+  "b": "9rlype9Vbho",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "QLo7VoXci48",
+  "b": "lS2SkMal43Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "3Z7IFkX7Qns",
+  "b": "9dFOo-gHDpo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length and title; sampled frames differ, cut differently"
+ },
+ {
+  "a": "RF820HqP9PA",
+  "b": "9dFOo-gHDpo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "SPwgA9R4GQo",
+  "b": "7SaVp1Wq_Q4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ }
+]

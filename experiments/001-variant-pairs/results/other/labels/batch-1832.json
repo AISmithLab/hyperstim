@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QBafl4P5X8k",
+  "b": "5jAwr-WdKX8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same short; 1/4 shot differs (candy vs boy with duck), other frames match; shots possibly swapped"
+ },
+ {
+  "a": "CVBJmwrAOOM",
+  "b": "aFZMvHBovFQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, new title"
+ },
+ {
+  "a": "kgwlCmAcpns",
+  "b": "OvJubQUk2gY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, new title"
+ },
+ {
+  "a": "XOnKI7zNgKs",
+  "b": "I6r_WQrCFGw",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Part 1 vs Part 2 titles but frames look identical; B has small logo on cap"
+ },
+ {
+  "a": "j4HH7dHEgDM",
+  "b": "HX7xLLyw1kg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Cocomelon songs (London Bridge vs Happy and You Know It), shared branding"
+ },
+ {
+  "a": "O_KXVocrTNE",
+  "b": "EU4tnrs_rT4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, new title"
+ },
+ {
+  "a": "qePv51bhz54",
+  "b": "_0F029d5tP0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Shared opening shots; shorter B ends on a different (rainbow) ship instead of neon shark ship"
+ },
+ {
+  "a": "sxArvfhVVPw",
+  "b": "uPSLmhj_Bkk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "New thumbnail; frames at 1/4, 1/2, 3/4 identical"
+ },
+ {
+  "a": "sxArvfhVVPw",
+  "b": "1wgT5-aw49I",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length; 1/2 and 3/4 match but 1/4 shot differs (kids on rug vs girl closeup)"
+ },
+ {
+  "a": "EU4tnrs_rT4",
+  "b": "Uts-O-lh2D4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shape-fishing footage; frames at slightly different moments, possibly trimmed or reordered"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a":"j_Br2HFV5ko","b":"L6RGhjCtPZ4","label":"unrelated","confidence":0.85,"note":"different show clips: playground/strongman vs beach sandcastle"},
+{"a":"2r8XqiPt32A","b":"uNUE6SnnS5Q","label":"unrelated","confidence":0.85,"note":"dog in park clip vs firefighter band clip"},
+{"a":"kvkjwBFEYEM","b":"di9hvrrz0Ok","label":"re-upload","confidence":0.9,"note":"same title, length and frames; zoo flamingo clip unchanged"},
+{"a":"PbcAYzFo8vU","b":"fC1tngGtuJU","label":"re-edit","confidence":0.5,"note":"same clip, same length; 1/4 and 3/4 shots match, 1/2 differs; maybe recut"},
+{"a":"vMK4mndEtUU","b":"uNUE6SnnS5Q","label":"shared-segments","confidence":0.4,"note":"clips from same firefighter episode; one firefighter shot shared, other frames differ"},
+{"a":"v2kJCj6IIDs","b":"DzM6Ens6SrE","label":"re-upload","confidence":0.9,"note":"same dogs clip, same length, frames identical"},
+{"a":"oFHYvakyPEs","b":"bFzBoqu6Hu8","label":"re-upload","confidence":0.9,"note":"same space clip, same length, frames identical; new title"},
+{"a":"ORHAhnBjzno","b":"nLcwHdIa2-s","label":"re-upload","confidence":0.9,"note":"same doctor clip, same length, frames identical; new title"},
+{"a":"ZYT5a9XP3Vo","b":"pPPeHe3OF08","label":"same-template","confidence":0.5,"note":"both interactive game shorts, different scenes and picture"},
+{"a":"M92qwDR_IPo","b":"LPuYYtk4BYE","label":"shared-segments","confidence":0.4,"note":"same ski episode and title, 50s vs 60s; different shots in frames"}
+]

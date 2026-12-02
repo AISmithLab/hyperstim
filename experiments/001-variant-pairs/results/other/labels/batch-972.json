@@ -1,0 +1,58 @@
+[
+ {
+  "a": "NbC9N2-6cw0",
+  "b": "uyjWuoijXVg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Dr Tenny shark boo boo shorts; A full animation, B split-screen with Tenny"
+ },
+ {
+  "a": "DgcxFRIgRck",
+  "b": "OkchcabhT9k",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same faster Baby Shark song; short may be cut from the long version, frames not clearly shared"
+ },
+ {
+  "a": "DgcxFRIgRck",
+  "b": "APEeMecvEyk",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Faster sing-along shorts series, Baby Shark vs Monkey Banana"
+ },
+ {
+  "a": "3R6p6bMeZew",
+  "b": "hB-fr-XZ4iA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Tenny role-play shorts, building vs firefighting"
+ },
+ {
+  "a": "3R6p6bMeZew",
+  "b": "XrrtRRVvgec",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Tenny role-play shorts, building vs helicopter"
+ },
+ {
+  "a": "DOFQGgdJXJo",
+  "b": "MTilIJwBlLs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same-length 10-min hospital compilations; frames show different segments, likely shared parts reordered"
+ },
+ {
+  "a": "POvEFHSviX0",
+  "b": "MTilIJwBlLs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length; identical 1/4 frame, later frames differ; compilation likely reordered"
+ },
+ {
+  "a": "MTilIJwBlLs",
+  "b": "FXkdMUGsMME",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "Doctor play theme; B features a different performer and set, no shared frames seen"
+ }
+]

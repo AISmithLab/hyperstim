@@ -1,0 +1,72 @@
+[
+ {
+  "a": "XLFz8UculQk",
+  "b": "tCd2iRjcfYk",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same song and footage, title adds UFLI; frames near-identical, small timing differences"
+ },
+ {
+  "a": "8qbimqHRYEs",
+  "b": "eVpEsntPyHY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different letter episodes on the same set and format"
+ },
+ {
+  "a": "edfny_RKS48",
+  "b": "eVpEsntPyHY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different letter episodes (b vs c) on the same set and format"
+ },
+ {
+  "a": "TcZjf4bP5z4",
+  "b": "p-NQZ5UVd_4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same footage; versions differ in Zee vs Zed ending, frames look identical"
+ },
+ {
+  "a": "-45a4xheQhI",
+  "b": "xNsMVpRrIUg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different letter episodes on the same set and format"
+ },
+ {
+  "a": "-45a4xheQhI",
+  "b": "vyK2sIYQbGU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different letter episodes on the same set and format"
+ },
+ {
+  "a": "vkv5C72Vo1s",
+  "b": "-45a4xheQhI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different letter episodes on the same set and format"
+ },
+ {
+  "a": "-45a4xheQhI",
+  "b": "R00dRDIjEfs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different letter episodes on the same set and format"
+ },
+ {
+  "a": "M_c_4j4pCts",
+  "b": "-45a4xheQhI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different letter episodes on the same set and format"
+ },
+ {
+  "a": "LM4auYLuEqs",
+  "b": "-45a4xheQhI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different letter episodes on the same set and format"
+ }
+]

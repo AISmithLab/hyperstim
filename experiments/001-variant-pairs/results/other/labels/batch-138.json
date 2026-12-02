@@ -1,0 +1,12 @@
+[
+ {"a": "2o1XXKI-f9Y", "b": "asosOWJ9iRU", "label": "shared-segments", "confidence": 0.5, "note": "App gameplay recordings; same basket-6 scene early, then different levels (frog/car vs stroller numbers)."},
+ {"a": "Ec34mdzlUTg", "b": "UiH-OtqmPYY", "label": "same-template", "confidence": 0.65, "note": "Theme park simulator shorts, different rides (frog ride vs carousel with girl)."},
+ {"a": "9Jo6az7paII", "b": "UiH-OtqmPYY", "label": "same-template", "confidence": 0.65, "note": "Theme park simulator shorts, roller coaster vs carousel ride; different footage."},
+ {"a": "3ibuJVZ558c", "b": "09gnOeqv4Qo", "label": "same-template", "confidence": 0.55, "note": "Numberblocks shorts, different games (hide and seek vs memory card game)."},
+ {"a": "Ec34mdzlUTg", "b": "9Jo6az7paII", "label": "same-template", "confidence": 0.65, "note": "Theme park simulator shorts, frog ride vs roller coaster; different footage."},
+ {"a": "z9oSw_CCwtA", "b": "POwiL2vG2bE", "label": "same-template", "confidence": 0.8, "note": "Drawing series: Mommy Pig vs Daddy Pig, same format and outro, different drawing."},
+ {"a": "VZ2djyEbXQU", "b": "cVBnnZptDzw", "label": "re-edit", "confidence": 0.5, "note": "Same hair-badge game recording, B 5 s shorter and new thumbnail; frames look identical, possibly trimmed."},
+ {"a": "2o1XXKI-f9Y", "b": "YbRY3uIGhS0", "label": "shared-segments", "confidence": 0.5, "note": "Same opening basket-6 scene, then different levels; B longer gameplay."},
+ {"a": "eg0d9TuAER4", "b": "VZ2djyEbXQU", "label": "shared-segments", "confidence": 0.75, "note": "A is a 13-minute compilation of Hey Duggee games including the hair game that B is."},
+ {"a": "2o1XXKI-f9Y", "b": "UDXbeegw5i8", "label": "shared-segments", "confidence": 0.75, "note": "B is a longer 8-minute version containing A's frog and car-14 scenes plus more."}
+]

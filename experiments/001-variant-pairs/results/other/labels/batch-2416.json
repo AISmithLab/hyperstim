@@ -1,0 +1,72 @@
+[
+ {
+  "a": "S3AMrOiHxeU",
+  "b": "xGyJi9fewXY",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical quiz frames"
+ },
+ {
+  "a": "9sc0F_L24gI",
+  "b": "S3AMrOiHxeU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same quiz template, different questions"
+ },
+ {
+  "a": "JXq_sP22L4M",
+  "b": "JHkFItTvvp0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "4LHog4hTzQw",
+  "b": "S3AMrOiHxeU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same quiz template, different questions"
+ },
+ {
+  "a": "KNv58MGdVhY",
+  "b": "S3AMrOiHxeU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same quiz template, different questions"
+ },
+ {
+  "a": "7gojne8gHpo",
+  "b": "S3AMrOiHxeU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same quiz template, different questions"
+ },
+ {
+  "a": "B5ViDnrJaeE",
+  "b": "S3AMrOiHxeU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same quiz template, different questions"
+ },
+ {
+  "a": "tAX2wSvFv5U",
+  "b": "S3AMrOiHxeU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same quiz template, different questions"
+ },
+ {
+  "a": "YwYkuYOPnqk",
+  "b": "S3AMrOiHxeU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same quiz template, different questions"
+ },
+ {
+  "a": "-iE_Qnx1Hgs",
+  "b": "S3AMrOiHxeU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same quiz template, different questions"
+ }
+]

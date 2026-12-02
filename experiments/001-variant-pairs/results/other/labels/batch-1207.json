@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hIZM_p85sLM",
+  "b": "jzSISXA2l28",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations sharing episodes (squirrel car scene in both), frames otherwise differ"
+ },
+ {
+  "a": "jKO_nc5u_HU",
+  "b": "zLg_40v1lVw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same compilation; 1/2 and 3/4 identical, 1/4 shows a different segment"
+ },
+ {
+  "a": "hNTd4tZz_pU",
+  "b": "oKEb0MvMR_0",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "20-min compilations of episodes; no matching frames at the same positions, likely some shared episodes"
+ },
+ {
+  "a": "OH8iCFMp114",
+  "b": "abH42cn57Tw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations; 1/2 frame identical, other frames from different episodes"
+ },
+ {
+  "a": "-WF9ny5uXt4",
+  "b": "IWP8jABKlKA",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "20-min compilations of episodes; no matching frames at the same positions, likely some shared episodes"
+ },
+ {
+  "a": "9Fmazzdk5O0",
+  "b": "7b9dMW14L9o",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "20-min compilations of episodes; no matching frames at the same positions, likely some shared episodes"
+ },
+ {
+  "a": "KLCYJWOlmX4",
+  "b": "7ihWQKfyRLU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same compilation; 1/4 rainbow and 3/4 house identical, 1/2 shows a different segment"
+ },
+ {
+  "a": "8RU-CST7dv4",
+  "b": "PPkcksIAMkI",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "compilations; 3/4 shows the same house scene, other frames differ"
+ },
+ {
+  "a": "AS-FCGXblUU",
+  "b": "rXTIYlE0kds",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "20-min compilations of episodes; no matching frames at the same positions, likely some shared episodes"
+ },
+ {
+  "a": "SuL7ksZ3YZI",
+  "b": "L6dubt4k6ws",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "20-min compilations of episodes; no matching frames at the same positions, likely some shared episodes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "13fvz-_Zw4M",
+  "b": "JkooPkQ71w8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same drawing template, different subject: heart vs girl"
+ },
+ {
+  "a": "JkooPkQ71w8",
+  "b": "Ijh4r7cnLwo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same drawing template, different subject: girl vs boy"
+ },
+ {
+  "a": "13fvz-_Zw4M",
+  "b": "Ijh4r7cnLwo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same drawing template, different subject: heart vs boy"
+ },
+ {
+  "a": "HQrsGsc74Qo",
+  "b": "vtFCw3QaAME",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "one-line drawing series, squirrel vs elephant"
+ },
+ {
+  "a": "vtFCw3QaAME",
+  "b": "FuQSE6y2uRY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "one-line drawing series, elephant vs deer"
+ },
+ {
+  "a": "13fvz-_Zw4M",
+  "b": "qwfrpB_Fi08",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same drawing template, heart vs princess crown"
+ },
+ {
+  "a": "FuQSE6y2uRY",
+  "b": "a9-AsqEWRNo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "one-line drawing series, deer vs boat"
+ },
+ {
+  "a": "2N2TezRnHHI",
+  "b": "zNAX5SmwRLw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "one-line drawing series, fox vs bird"
+ },
+ {
+  "a": "-5WbXDSgN8o",
+  "b": "vtFCw3QaAME",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "one-line drawing series, dog vs elephant"
+ },
+ {
+  "a": "HQrsGsc74Qo",
+  "b": "a9-AsqEWRNo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "one-line drawing series, squirrel vs boat"
+ }
+]

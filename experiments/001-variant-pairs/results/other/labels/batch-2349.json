@@ -1,0 +1,72 @@
+[
+ {
+  "a": "JP0Jb0-_Os8",
+  "b": "k_PHgObLo-s",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "read-aloud parts of same series"
+ },
+ {
+  "a": "tC67UCmW9_E",
+  "b": "5sVZIZ-_hVs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "read-aloud parts of same series"
+ },
+ {
+  "a": "k_PHgObLo-s",
+  "b": "y8pUchG3wDA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "read-aloud parts of same series"
+ },
+ {
+  "a": "JNv6UPSABj0",
+  "b": "76UV9VTPkKg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "read-aloud parts of same series"
+ },
+ {
+  "a": "76UV9VTPkKg",
+  "b": "y8pUchG3wDA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "read-aloud parts of same series"
+ },
+ {
+  "a": "JNv6UPSABj0",
+  "b": "y8pUchG3wDA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "read-aloud parts of same series"
+ },
+ {
+  "a": "JP0Jb0-_Os8",
+  "b": "y8pUchG3wDA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "read-aloud parts of same series"
+ },
+ {
+  "a": "JP0Jb0-_Os8",
+  "b": "JNv6UPSABj0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "read-aloud parts of same series"
+ },
+ {
+  "a": "dkpfzgmSprY",
+  "b": "r2OhKaK4fRQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "read-aloud parts of same series"
+ },
+ {
+  "a": "gVFIWHTopic",
+  "b": "JP0Jb0-_Os8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "read-aloud parts of same series"
+ }
+]

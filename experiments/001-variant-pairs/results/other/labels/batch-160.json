@@ -1,0 +1,135 @@
+[
+ {
+  "a": "SbGtQaOwNnA",
+  "b": "RrR02eLGvkQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 1/2 frames look like the same shapes dance footage; ending craft reveal differs"
+ },
+ {
+  "a": "0P9RiaNQhso",
+  "b": "pfwEIax-rk0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Hindi Shape Dance episodes; similar host shot, different kids and content"
+ },
+ {
+  "a": "hgjAKxgb2kk",
+  "b": "Ad4I72MlX30",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "xxBsxKqSbzw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "wY1ouuELcsc",
+  "b": "Ad4I72MlX30",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same Arty Party dance format; host dance shot similar, other shots differ"
+ },
+ {
+  "a": "jmRXNvdhL7I",
+  "b": "Hz7_1l0oCpI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "hgjAKxgb2kk",
+  "b": "iOh104rmb7M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "TZIm7nOLtn8",
+  "b": "13598gSw9eE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Hindi Shape Dance episodes; shapes in field, different shots and kids"
+ },
+ {
+  "a": "xxBsxKqSbzw",
+  "b": "dcUzIlDhfkE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "xxBsxKqSbzw",
+  "b": "zUvTK7S0lwQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "9nhK8eO5Hm8",
+  "b": "iOh104rmb7M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "O_ky0xSAXHw",
+  "b": "0P9RiaNQhso",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Hindi Shape Dance episodes; different shots and kids"
+ },
+ {
+  "a": "zUvTK7S0lwQ",
+  "b": "iOh104rmb7M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "mY_1TWk89yc",
+  "b": "xxBsxKqSbzw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "xxBsxKqSbzw",
+  "b": "UlU2v0PkvFc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "xxBsxKqSbzw",
+  "b": "d7ko7EjFNtc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "wY1ouuELcsc",
+  "b": "xxBsxKqSbzw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "Ad4I72MlX30",
+  "b": "UlU2v0PkvFc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ },
+ {
+  "a": "xxBsxKqSbzw",
+  "b": "CZjl3tJ2G58",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes: same show format and costumes, different kids' footage and different craft reveal"
+ }
+]

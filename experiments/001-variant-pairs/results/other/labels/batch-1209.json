@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sRkz0lEajk0",
+  "b": "FDh-j5zQIaQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Supa Strikas shorts clips; different scenes, same show and length"
+ },
+ {
+  "a": "uQBcXilkuVQ",
+  "b": "VQFM33uW6Qw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Supa Strikas shorts; dark city scene vs studio/pitch scenes, no shared shots"
+ },
+ {
+  "a": "kN3bn3aQ0yA",
+  "b": "aPRReX0AtEQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames at 1/4, 1/2, 3/4 (silhouette, fans, goalkeeper); only thumbnail and title differ"
+ },
+ {
+  "a": "dH-hQM8XYTM",
+  "b": "s7YOGNZzt5Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Supa Strikas shorts; close-ups vs stadium shots, no shared frames"
+ },
+ {
+  "a": "-A4Y5cJc3KQ",
+  "b": "DAjkp8Di_g0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same versus-card layout; live-action freestylers vs animated rap battle, different content"
+ },
+ {
+  "a": "-A4Y5cJc3KQ",
+  "b": "dZrre9rjRI4",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same versus-card layout; live-action freestylers vs animated rap battle, different content"
+ },
+ {
+  "a": "F0pQmqGKA-A",
+  "b": "AQ2a4e0uc28",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Freestyle Challenge series episodes; same intro style and hosts, different challenges"
+ },
+ {
+  "a": "CKtF6GLzi6k",
+  "b": "1N03B97zjp4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Big Bo's Cash College episodes on different money topics, same series style"
+ },
+ {
+  "a": "qmMH9LuP1cs",
+  "b": "ePv1lA3Qry4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames at 1/4, 1/2, 3/4 a year later; only thumbnail and title differ"
+ },
+ {
+  "a": "WQPhCHe4jTE",
+  "b": "sOErp_jkyuM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Supa Strikas soccer shorts; different shots and kits"
+ }
+]

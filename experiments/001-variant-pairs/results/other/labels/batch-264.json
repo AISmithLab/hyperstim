@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aE0mhdCagl4",
+  "b": "FxPwwggZzK8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same alphabet shorts series, different shots"
+ },
+ {
+  "a": "hpfnDWK2lR0",
+  "b": "fH3A0Nv5LzA",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "both show alphabet grids of similar layout; A has other shots, unclear match"
+ },
+ {
+  "a": "4F_FTxsjFmk",
+  "b": "ghWgJa57WM4",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same layout and shots (grid, big a b c / d e f g) with lowercase characters instead of uppercase"
+ },
+ {
+  "a": "_rKuX7TVEtg",
+  "b": "9pmKQ0q2haM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "lowercase on red stage vs uppercase on black, different animation"
+ },
+ {
+  "a": "QZjhsPMDkik",
+  "b": "5lBN0QVqUz4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same alphabet shorts series, different shots"
+ },
+ {
+  "a": "CCEVQb9gTlU",
+  "b": "BWkZQFy-Cvg",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same layout (ABCDE grid, big A B C, numbers); plain googly-eyed letters instead of character designs"
+ },
+ {
+  "a": "4F_FTxsjFmk",
+  "b": "pItvtnn0_Us",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "similar alphabet grid layout, new background and arrangement; rock version longer; unsure"
+ },
+ {
+  "a": "aE0mhdCagl4",
+  "b": "QZjhsPMDkik",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same alphabet shorts series, different shots"
+ },
+ {
+  "a": "FxPwwggZzK8",
+  "b": "5lBN0QVqUz4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same alphabet shorts series, different shots"
+ },
+ {
+  "a": "CCEVQb9gTlU",
+  "b": "oNBQiU2mdr4",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail layout, B plain letters with upper/lowercase pairs, different shots"
+ }
+]

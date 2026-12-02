@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ggyJJ60RbBA",
+  "b": "u2Y_69LnTvM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames; only ZED corner tag on thumbnail, audio likely sings zed instead of zee"
+ },
+ {
+  "a": "YjfQcPoxF68",
+  "b": "FoxvKSX2QwE",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same parachute animation and title, uppercase letters swapped for lowercase; frame timing differs a bit"
+ },
+ {
+  "a": "1opZrH4UzxI",
+  "b": "rw1_XnDKk6E",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "different-language versions: same number animation in another language; only the intro differs (title card vs channel logo or none)"
+ },
+ {
+  "a": "rw1_XnDKk6E",
+  "b": "wYlXngpP1Ts",
+  "label": "dub",
+  "confidence": 0.6,
+  "note": "different-language versions: same number animation in another language; on-screen lyric text differs, intro same"
+ },
+ {
+  "a": "F5pTPWOZXHM",
+  "b": "rw1_XnDKk6E",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "different-language versions: same number animation in another language; only the intro differs (title card vs channel logo or none)"
+ },
+ {
+  "a": "rw1_XnDKk6E",
+  "b": "gP8ZLxg3pvE",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "different-language versions: same number animation in another language; only the intro differs (title card vs channel logo or none)"
+ },
+ {
+  "a": "k91R4RxOJMU",
+  "b": "rw1_XnDKk6E",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "different-language versions: same number animation in another language; only the intro differs (title card vs channel logo or none)"
+ },
+ {
+  "a": "pBsFWgwDGsE",
+  "b": "1opZrH4UzxI",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "different-language versions: same number animation in another language; only the intro differs (title card vs channel logo or none)"
+ },
+ {
+  "a": "I0xDmd-I4GA",
+  "b": "1opZrH4UzxI",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "different-language versions: same number animation in another language; only the intro differs (title card vs channel logo or none)"
+ },
+ {
+  "a": "CA-RJP1HSV4",
+  "b": "gP8ZLxg3pvE",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "different-language versions: same number animation in another language; only the intro differs (title card vs channel logo or none)"
+ }
+]

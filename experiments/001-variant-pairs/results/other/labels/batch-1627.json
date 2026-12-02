@@ -1,0 +1,72 @@
+[
+ {
+  "a": "F7Xbw9nQsFg",
+  "b": "8waqqW4dyc4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "lyrics vs karaoke; same scenes and lyrics shown, frames at shifted moments"
+ },
+ {
+  "a": "ia5XkSWSCUg",
+  "b": "LYGRlIMRI0Y",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "lyrics vs karaoke; identical frames, karaoke badge on thumbnail"
+ },
+ {
+  "a": "ddnx2jLEYuY",
+  "b": "juEKVqwY8a8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "lyrics vs karaoke; same scenes and lyrics, frames shifted in timing"
+ },
+ {
+  "a": "PrndP04u3rg",
+  "b": "rc44AhWGOYA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "lyrics vs karaoke; same scenes (tractor, title, turnip), shifted timing"
+ },
+ {
+  "a": "Yk4MnszyfYQ",
+  "b": "e6ksuZFyh24",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames throughout; only title differs"
+ },
+ {
+  "a": "2iFK4AA5OY4",
+  "b": "zVKZi3EpUJQ",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "lyrics vs karaoke; same scenes, one frame at a slightly different moment"
+ },
+ {
+  "a": "s3NpGifTL0c",
+  "b": "oppSqJ-qRIM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "lyrics vs karaoke; same moon scenes, shifted timing; title card and bedroom shot appear in B frames"
+ },
+ {
+  "a": "Z9XAwXwEd80",
+  "b": "MbyZrMyTpAA",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song and 3D characters, but different shots (duck/bunny vs duck/cat/crab, elephant reading)"
+ },
+ {
+  "a": "96myGZ-OWwk",
+  "b": "qW7gGZ_0Xeg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "lyrics vs karaoke; identical scenes, karaoke badge on thumbnail"
+ },
+ {
+  "a": "jRIYFuoaXXQ",
+  "b": "icE0tsq-lQg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots, captions at shifted moments; B 7s shorter"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9G-9mYcCmKc",
+  "b": "dfNO0HWK8m0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Christmas night snow bus vs daytime city bus; no matching shots or poses seen across frames"
+ },
+ {
+  "a": "TRdWn6eOpck",
+  "b": "k-BNzvpCTvc",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same baby truck characters and garage; A has Blippi composited in, B birthday decorations; shots not clearly matching"
+ },
+ {
+  "a": "Vfxey-O_0mA",
+  "b": "mpxEYmwFDl4",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same truck characters and lineup shot; A trucks two-tone recolored; other frames differ in setting and timing"
+ },
+ {
+  "a": "xgtfuib1BpY",
+  "b": "LNLNKJD3NVc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same live-action ball pit footage (Blippi, dinosaur, August 24 ending), shots cut and ordered differently"
+ },
+ {
+  "a": "y7vrMGb5uNM",
+  "b": "Odx4r9Ty1UM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "frames at 1/4, 1/2, 3/4 identical; only thumbnail and title differ"
+ },
+ {
+  "a": "mt9X-Wduxks",
+  "b": "44PaIc4ZC4g",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the bus with Carrie and Bobby vs yellow school bus; different animation"
+ },
+ {
+  "a": "KnLXvnFqAnk",
+  "b": "qI3Y7HExfE4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "frames identical; only thumbnail and title differ"
+ },
+ {
+  "a": "irlkot_rOnM",
+  "b": "cpT5ix4kDbo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "short; all frames identical, new title"
+ },
+ {
+  "a": "vxYeqsUPr0g",
+  "b": "tkDlj3lHda0",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same school bus shot on curved road at 1/4, bus repainted rainbow; B slightly longer, other frames differ in timing"
+ },
+ {
+  "a": "qI3Y7HExfE4",
+  "b": "Re2hbDg1V7Y",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same bus characters, bus stop and night scenes; buses repainted rainbow/polka dots, flying added; timing of frames differs"
+ }
+]

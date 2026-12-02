@@ -1,0 +1,12 @@
+[
+{"a":"13oFDR6iURA","b":"I_ljS3gRC-I","label":"same-template","confidence":0.9,"note":"how-to-draw series; rose vs gift, different drawings"},
+{"a":"YEzWf2Cj5C4","b":"v_SM46PGM7g","label":"same-template","confidence":0.85,"note":"skip counting series with baby character; different numbers and scenes, very different lengths"},
+{"a":"3w3SnIkDoIQ","b":"ktJB13Cmln4","label":"same-template","confidence":0.75,"note":"feelings with toys series; ghosts vs elves, separately generated scenes on the same format"},
+{"a":"XZlV4xEaqqE","b":"v_SM46PGM7g","label":"same-template","confidence":0.85,"note":"skip counting series; 17s vs 18s, different scenes"},
+{"a":"FmkqcBEha6k","b":"dGWCC1wpYJ4","label":"same-template","confidence":0.75,"note":"vertical feelings shorts; ghost toys vs elf toys, different scenes"},
+{"a":"DqsM4uod4yM","b":"tSpRH7ItkPk","label":"shared-segments","confidence":0.4,"note":"short with similar title to long sea animals video; frames shown differ, may be a cut from it"},
+{"a":"AW1VZAp1UUg","b":"wwrPTtkKRsY","label":"same-template","confidence":0.8,"note":"finger family colors series; dogs vs ghosts, different scenes"},
+{"a":"v_SM46PGM7g","b":"Nq96unDjE7g","label":"same-template","confidence":0.85,"note":"skip counting series; 18s vs 19s, different scenes"},
+{"a":"IjBdt0BdFbA","b":"uL6fKr5wMLM","label":"same-template","confidence":0.85,"note":"skip counting series; 4s vs 6s, different characters and scenes"},
+{"a":"DqsM4uod4yM","b":"-jCh8xz7Tkk","label":"same-template","confidence":0.7,"note":"sea animals with toys series; similar format but different images and longer"}
+]

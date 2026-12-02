@@ -1,0 +1,12 @@
+[
+ {"a": "zgJstntYX0Q", "b": "4o2WMTCW8Dk", "label": "same-template", "confidence": 0.6, "note": "same Ring-a-Tangs puppets and Halloween set, different song; thought-bubble shots differ in layout and background"},
+ {"a": "CKQrn_5wbAI", "b": "uQElrQlX2gg", "label": "re-edit", "confidence": 0.55, "note": "same ball-pit footage, same length; one shot swapped (Blippi sitting wide) and Jude shot framed differently"},
+ {"a": "QkxZzul5yyI", "b": "R9etVry0jRU", "label": "same-template", "confidence": 0.85, "note": "two Orphle episodes sharing the magic transition shot; different stories"},
+ {"a": "7tXnG-g05x4", "b": "iOZcdj7GzSI", "label": "re-upload", "confidence": 0.85, "note": "same title, length and frames; republished unchanged"},
+ {"a": "wR2YR1yo3D0", "b": "4FkplICG1c4", "label": "re-edit", "confidence": 0.55, "note": "same bus footage with Blippi and Meekah; middle shot swapped for Blippi with animated village overlay"},
+ {"a": "P5uBw6tl_eQ", "b": "QkxZzul5yyI", "label": "same-template", "confidence": 0.85, "note": "two Orphle episodes sharing the magic transition shot; different stories"},
+ {"a": "C0lb6kuWy-s", "b": "zgJstntYX0Q", "label": "re-edit", "confidence": 0.5, "note": "same song, same opening and bubble shots; at 3/4 A shows thanks-for-watching card, B the haunted house scene"},
+ {"a": "83N-aeiVD0Q", "b": "ypSGE9qUE9M", "label": "re-edit", "confidence": 0.5, "note": "same ball-pit footage, same length; later shots differ (close-up eating, different August 24 shot)"},
+ {"a": "CKQrn_5wbAI", "b": "poqYJu2cD7M", "label": "re-edit", "confidence": 0.55, "note": "same ball-pit footage, same length; one shot swapped (Blippi sitting wide) and Jude shot framed differently"},
+ {"a": "uHP6pwPfaEQ", "b": "RX7yvgneLow", "label": "captions", "confidence": 0.65, "note": "identical frames except B adds 'Play Foam Party!' on-screen text"}
+]

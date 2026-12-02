@@ -1,0 +1,44 @@
+[
+ {
+  "a": "oZ8jx99PbQU",
+  "b": "c9J0zTZ5BtE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song and length; shares dog and boy shot, B has girl at door and dog close-up"
+ },
+ {
+  "a": "_TNUWr8KOZo",
+  "b": "oZ8jx99PbQU",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same song; A shows garden scene, B dog and boy scene; different parts of the video"
+ },
+ {
+  "a": "liUewFAXaLc",
+  "b": "s2jAswyA_yo",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same song and poses, blonde girl in place of boy; germ hands shot same"
+ },
+ {
+  "a": "heZt0v6uWtU",
+  "b": "sVrF9iEa2Jc",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same Santa Mouse song, mostly different sections shown"
+ },
+ {
+  "a": "Cd1Ln12BBqU",
+  "b": "V1WbSTbi650",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same Santa Mouse song, different sections shown"
+ },
+ {
+  "a": "heZt0v6uWtU",
+  "b": "Cd1Ln12BBqU",
+  "label": "shared-segments",
+  "confidence": 0.35,
+  "note": "same Santa Mouse song, different sections shown"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "a": "zlNaIPnOZoY",
+  "b": "dSnNkgMbtfs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different times-table songs (6 vs 8)"
+ },
+ {
+  "a": "70aG99v704k",
+  "b": "dSnNkgMbtfs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different times-table songs (3 vs 8)"
+ },
+ {
+  "a": "70aG99v704k",
+  "b": "154VoUQbgvc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different times-table songs (3 vs 9)"
+ }
+]

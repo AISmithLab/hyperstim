@@ -1,0 +1,16 @@
+[
+ {
+  "a": "lqPYmKbP0GY",
+  "b": "T9qPZ4ytJMQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different good-habits songs (vegetables vs eat everything) on same template"
+ },
+ {
+  "a": "wAEUdFkpEoA",
+  "b": "qHUz0Ot7Hoc",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same shark-best song on the same stage set; different sharks and shots"
+ }
+]

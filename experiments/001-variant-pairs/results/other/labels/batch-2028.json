@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Kt0-1oaPZXw",
+  "b": "QDVo0nwBd6E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same dollhouse series; Christmas episode with different rooms and story"
+ },
+ {
+  "a": "wV-UedW363g",
+  "b": "QDVo0nwBd6E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same dollhouse series; Christmas episode with different rooms and story"
+ },
+ {
+  "a": "qdXx2NktcLs",
+  "b": "Tu4CbRQjQ7s",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "Tu4CbRQjQ7s",
+  "b": "i7PPyTEnqWI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "i7PPyTEnqWI",
+  "b": "A2eFl2dKbA4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same dollhouse set and characters, different hiding story and shots"
+ },
+ {
+  "a": "Kt0-1oaPZXw",
+  "b": "A2eFl2dKbA4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same dollhouse set and characters, different hiding story and shots"
+ },
+ {
+  "a": "WhlLUvWr7Ng",
+  "b": "CL8l4mbBLUU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "parts 1 and 2 of a Three Little Pigs story, same characters, different scenes"
+ },
+ {
+  "a": "dXYRPj2plFM",
+  "b": "Gkfyuk-MbNk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "dXYRPj2plFM",
+  "b": "yafx9jPzBnI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "snsyTxYSWyE",
+  "b": "yafx9jPzBnI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ }
+]

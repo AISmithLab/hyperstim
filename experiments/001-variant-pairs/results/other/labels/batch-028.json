@@ -1,0 +1,226 @@
+[
+ {
+  "a": "9NMXLiGObnc",
+  "b": "TroQZpI2IF4",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same intro and set; 1/2 and 3/4 frames show different shots (plane vs car); needs measuring"
+ },
+ {
+  "a": "1QABFWeeyUM",
+  "b": "Ccd9DI0sip8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames match, only title differs"
+ },
+ {
+  "a": "9HSNjfbBOLE",
+  "b": "3WLsx3ZwRSU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical"
+ },
+ {
+  "a": "uFAQsQa80mc",
+  "b": "Ef_beslEJjc",
+  "label": "captions",
+  "confidence": 0.8,
+  "note": "same shots; B adds lyric subtitles"
+ },
+ {
+  "a": "XY4sUoUvxrQ",
+  "b": "h4clWomuLWM",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "later shots identical; B shows a garden scene where A shows the sing-along title card"
+ },
+ {
+  "a": "b5ZvvN63JZQ",
+  "b": "nfRACHPmUpo",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same intro and kitchen set, shots differ (blue vs purple bunny); maybe time offset"
+ },
+ {
+  "a": "ujz5a3_4t4I",
+  "b": "kFjQD5ywj8k",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames match"
+ },
+ {
+  "a": "uFAQsQa80mc",
+  "b": "gRkjtOEPLus",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical"
+ },
+ {
+  "a": "JEERaKorEUc",
+  "b": "rqf8en7buTU",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same car shot; B adds lyric subtitles and plain intro; 1/2 frame differs"
+ },
+ {
+  "a": "UxDuUMgsRS4",
+  "b": "9ZVPBKgLWDo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical"
+ },
+ {
+  "a": "XY4sUoUvxrQ",
+  "b": "UxDuUMgsRS4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical"
+ },
+ {
+  "a": "9HSNjfbBOLE",
+  "b": "os2d_reSAec",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same opening shots; 3/4 robot doctor scene vs bedroom scene"
+ },
+ {
+  "a": "XY4sUoUvxrQ",
+  "b": "9ZVPBKgLWDo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical"
+ },
+ {
+  "a": "os2d_reSAec",
+  "b": "h4clWomuLWM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "os2d_reSAec",
+  "b": "nfRACHPmUpo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "Ef_beslEJjc",
+  "b": "h4clWomuLWM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "h4clWomuLWM",
+  "b": "nfRACHPmUpo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "P3Srp7hDpoE",
+  "b": "h4clWomuLWM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "Ef_beslEJjc",
+  "b": "nfRACHPmUpo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "os2d_reSAec",
+  "b": "Ef_beslEJjc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "P3Srp7hDpoE",
+  "b": "nfRACHPmUpo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "Ef_beslEJjc",
+  "b": "rqf8en7buTU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "os2d_reSAec",
+  "b": "rqf8en7buTU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "P3Srp7hDpoE",
+  "b": "Lfbkdtl9xys",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "nfRACHPmUpo",
+  "b": "rqf8en7buTU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "P3Srp7hDpoE",
+  "b": "Ef_beslEJjc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "Lfbkdtl9xys",
+  "b": "h4clWomuLWM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "os2d_reSAec",
+  "b": "P3Srp7hDpoE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "Ef_beslEJjc",
+  "b": "Lfbkdtl9xys",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "Lfbkdtl9xys",
+  "b": "nfRACHPmUpo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "os2d_reSAec",
+  "b": "Lfbkdtl9xys",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ },
+ {
+  "a": "h4clWomuLWM",
+  "b": "rqf8en7buTU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs in the same Sunny Bunnies sing-along series"
+ }
+]

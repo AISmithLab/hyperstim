@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MCvZZLSPNzY",
+  "b": "E2e5EqkPCUg",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different CoComelon episodes"
+ },
+ {
+  "a": "0vmbGvUvSbQ",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "swimming monkey vs popsicle drawing short"
+ },
+ {
+  "a": "1gkz_KC_N04",
+  "b": "OtkUAi1QX7Q",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Wheels on the Bus pretend play, JJ vs Nina versions, different characters and shots"
+ },
+ {
+  "a": "F8oZAPFEUss",
+  "b": "1gkz_KC_N04",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Blippi live-action Wheels on the Bus vs CoComelon compilation; different footage"
+ },
+ {
+  "a": "LHvWQyNv7J4",
+  "b": "I4KhUtFLKq4",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different Little Angel shorts"
+ },
+ {
+  "a": "tyXPtgAiOVk",
+  "b": "j_2GW72vWRk",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "same treasure-hunt short; B is a longer version with added parts"
+ },
+ {
+  "a": "XUOE9Ni6dbQ",
+  "b": "6MIdJ6chWpM",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a short cut from the long mermaid episode A"
+ },
+ {
+  "a": "G7_1G64dLJI",
+  "b": "35ouXvm6kIg",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "bus animation vs coloring/drawing short"
+ },
+ {
+  "a": "ywN4X2fR9U0",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "fire engine play vs Halloween drawing"
+ },
+ {
+  "a": "ywN4X2fR9U0",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "fire engine play vs popsicle drawing"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "AZq4u4eItlY",
+  "b": "2K8eDO_F1Qs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episode clips of the same series"
+ },
+ {
+  "a": "dfAgvT6F-p4",
+  "b": "2XFRmtnVqGA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episode clips of the same series"
+ },
+ {
+  "a": "dfAgvT6F-p4",
+  "b": "V2YvTXV3hAA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episode clips of the same series"
+ },
+ {
+  "a": "ofY5er9YxTI",
+  "b": "r4FArZQth9Y",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "clips from the same episode: chickens and shopping-cart scenes, different shots and cuts"
+ },
+ {
+  "a": "dfAgvT6F-p4",
+  "b": "qw5tow5V6Ts",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episode clips of the same series"
+ },
+ {
+  "a": "6nNkwJ0MHkQ",
+  "b": "ofY5er9YxTI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episode clips of the same series"
+ },
+ {
+  "a": "f0sFGBXO-Tg",
+  "b": "QaLJX42x8zY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different clips; B shares chickens scene with other egg clips, not with A"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1NbwH0bzkEc",
+  "b": "7nmAF8TjDzE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "30 Days Ramadan episodes, different content"
+ },
+ {
+  "a": "sO0yZcPoxns",
+  "b": "27XMstTFU40",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "vertical series clips, different scenes"
+ },
+ {
+  "a": "6v0h5YVkplE",
+  "b": "RHv77tyM45I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "vertical series clips, different scenes"
+ },
+ {
+  "a": "1zsnf-5d8K8",
+  "b": "OKEd7vnASUw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same thumbnail scene, other frames differ; B shares frames with another clip"
+ },
+ {
+  "a": "QDPWVBVX92E",
+  "b": "NALoxXkySdE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "vertical series clips, different scenes"
+ },
+ {
+  "a": "Eq42Zky7f0U",
+  "b": "4b1R2j3Q7DE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "No Instruments song series, different songs"
+ },
+ {
+  "a": "V3XJD88RmHo",
+  "b": "fx2QideeJZc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "vertical series clips, different scenes"
+ },
+ {
+  "a": "sO0yZcPoxns",
+  "b": "31s6_FgQQVk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "vertical series clips, different scenes"
+ },
+ {
+  "a": "GH6YdIKd7pk",
+  "b": "J1M8ux5zNWQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "vertical series clips, different scenes"
+ },
+ {
+  "a": "mspsUBpJzHY",
+  "b": "TfrlwAiBjCc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "vertical series clips, different scenes"
+ }
+]

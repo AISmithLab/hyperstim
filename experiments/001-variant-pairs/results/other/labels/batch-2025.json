@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Jmzyz80RySo",
+  "b": "oSZT_QvKpEg",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Long compilations; ice-cream truck scene shared at 1/4 (different caption), rest different"
+ },
+ {
+  "a": "hPF5maLOMYU",
+  "b": "G3UUflabOQw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Long Bibiberry compilations, same characters, no shared shots visible"
+ },
+ {
+  "a": "XIZMAC2EFlQ",
+  "b": "CNclub3mzrQ",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Same thumbnail, long compilations; frames shown differ"
+ },
+ {
+  "a": "Yl7w_RQQhFg",
+  "b": "LXV2qAt7LsY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Bibiberry compilations, same characters, different songs and shots"
+ },
+ {
+  "a": "-h8Yxw6Pm18",
+  "b": "iETeYdbN2wQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Bibiberry compilations, same characters, different shots"
+ },
+ {
+  "a": "N-ZlPs9_Q4Q",
+  "b": "fc352bVZMjw",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Different songs (potty vs police car colors), same characters"
+ },
+ {
+  "a": "XIZMAC2EFlQ",
+  "b": "jMFhvJtTxLU",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Toy car compilations, same characters, frames all differ"
+ },
+ {
+  "a": "Yl7w_RQQhFg",
+  "b": "xivdtgAcRk8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Doctor/safety compilations, same characters, frames differ"
+ },
+ {
+  "a": "fc352bVZMjw",
+  "b": "yeb4qBvZ1OE",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "B twice as long, similar car characters and street; may contain A, no clearly identical frame"
+ },
+ {
+  "a": "mzdMiq69z2s",
+  "b": "mkTIl76azJA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Baby care compilations, same characters, frames differ"
+ }
+]

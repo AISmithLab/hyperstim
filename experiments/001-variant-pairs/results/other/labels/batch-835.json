@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5QyAu4fmQKI",
+  "b": "BzecXlHo7N4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and captions; only title and thumbnail changed"
+ },
+ {
+  "a": "kxI6LYCx1Gw",
+  "b": "YYIu8nCNrxQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Lellobee Halloween songs, different animation and song"
+ },
+ {
+  "a": "rlhPXQDv-1c",
+  "b": "r_7GdQ02jzk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Wheels on the Bus Halloween shorts, mostly different shots"
+ },
+ {
+  "a": "4798RQVuizM",
+  "b": "gXS_4QV0gAY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Apples and Bananas, different animation"
+ },
+ {
+  "a": "sL43Jitzx-U",
+  "b": "E91MgFLrVrg",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 10-minute compilation starting with A"
+ },
+ {
+  "a": "Y3PbV6PaTk8",
+  "b": "Hyka7ARm544",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Old MacDonald clip vs puzzle video"
+ },
+ {
+  "a": "fcMh9yHuztU",
+  "b": "sdk6Jhr1mos",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Halloween shorts sharing some JJ and Cece shots, others differ"
+ },
+ {
+  "a": "1c4uTlJnnjw",
+  "b": "lrEcD5DbXNY",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Wheels on the Bus: Blippi live action vs CoComelon animation"
+ },
+ {
+  "a": "V4h7XyVo2L8",
+  "b": "O34DCcn9EHo",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Boo Boo Song shorts with different shots"
+ },
+ {
+  "a": "88fQrnSbtoM",
+  "b": "OiMsTdf3pEE",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different Little Angel songs"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "J11zwNquYto",
+  "b": "YJ7KO53h94k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "J11zwNquYto",
+  "b": "FIGCzIivO4I",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "2hhY_qCjo3s",
+  "b": "FIGCzIivO4I",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "4oSlgmZbxM8",
+  "b": "bOl_OeTjSII",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "YJ7KO53h94k",
+  "b": "4oSlgmZbxM8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "4oSlgmZbxM8",
+  "b": "2hhY_qCjo3s",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "J11zwNquYto",
+  "b": "2hhY_qCjo3s",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ }
+]

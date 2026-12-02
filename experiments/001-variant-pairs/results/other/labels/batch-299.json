@@ -1,0 +1,72 @@
+[
+ {
+  "a": "z8HnjULkuuw",
+  "b": "l0EU3GhTj4M",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "colors song with photos, different photos in each frame"
+ },
+ {
+  "a": "w2Pb6fHhxdE",
+  "b": "l0EU3GhTj4M",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "colors song with photos, different photos and title cards"
+ },
+ {
+  "a": "PZqVxcJSWUo",
+  "b": "ufg4ZvG7P5A",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same number layout and falling shot, numbers recolored red/yellow vs blue/green"
+ },
+ {
+  "a": "xxFbGq32kv4",
+  "b": "9kwY3IEBOfM",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "plush letter grids on space background, different letters and colors shown"
+ },
+ {
+  "a": "aE0mhdCagl4",
+  "b": "oaIqQplpPdE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same alphabet grid layout and letter clusters, different letter character designs"
+ },
+ {
+  "a": "CCEVQb9gTlU",
+  "b": "2Q2dHaMwR3k",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B longer; same characters and numbers 1-10 grid shot, B adds color variants"
+ },
+ {
+  "a": "ScUixKbRAU8",
+  "b": "DapoqwVWWfc",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "11 colors song with photos, different photos and layout"
+ },
+ {
+  "a": "2YO3ES9FZD4",
+  "b": "_UGUzX0ZviY",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same shape-letter and food shots, black to navy background, shapes recolored; B much longer"
+ },
+ {
+  "a": "mjsntAlfXNc",
+  "b": "w7CQ7_-akO0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC and counting song, different letter characters and background"
+ },
+ {
+  "a": "KYChXhICrzg",
+  "b": "hbeHapQmcyE",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "same letter characters K koala, Q sun; dark background replaced by pastel with drawn objects added"
+ }
+]

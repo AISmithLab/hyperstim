@@ -1,0 +1,72 @@
+[
+ {
+  "a": "dz21XDjwKrc",
+  "b": "iX8Qe9ZfDAw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Live-action slime mixing series; different slime set, bowl and footage in all frames"
+ },
+ {
+  "a": "rQOfWg9c9gw",
+  "b": "QhJZEpOY-Tg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Milk carton toy unboxing series; different cartons and toys, different footage"
+ },
+ {
+  "a": "WfxWPIQIm1s",
+  "b": "EshyvqP3GVE",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Slime/rainbow bath series; different tub and footage throughout"
+ },
+ {
+  "a": "GTg27gpb_z0",
+  "b": "S1mf2wIqyNo",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Play-Doh ice cream cups series; A has Kinder eggs, B has faces and Shopkins; different footage"
+ },
+ {
+  "a": "apSl6Q8LLAI",
+  "b": "gvQc2rlH7u0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Toy BBQ grill velcro food; same grill set but different footage and items in all frames"
+ },
+ {
+  "a": "m0IPOmUtsKI",
+  "b": "82MLD02LmBU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Fruit cutting and mixer playset; different mixer, toys and footage"
+ },
+ {
+  "a": "gi_ZyQlOv-A",
+  "b": "3Foet5DW4zA",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Cake and mixer playset; different mixer and footage throughout"
+ },
+ {
+  "a": "vQ7lCKQifOA",
+  "b": "82MLD02LmBU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Fruit cutting and mixer playset; different mixer, toys and footage"
+ },
+ {
+  "a": "ndRC5Y_bcnU",
+  "b": "CsJMO3sgl-4",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Toy pizza and microwave series; different pizza sets and footage"
+ },
+ {
+  "a": "HcxfPNI4l40",
+  "b": "DdQ-FpVo_Kg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Strawberry cake and mixer playset; different mixer and cakes, different footage"
+ }
+]

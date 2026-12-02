@@ -1,0 +1,72 @@
+[
+ {
+  "a": "VlE32X-Qefs",
+  "b": "lDV-JqbUkfY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same multiplication quiz template, different questions and backgrounds"
+ },
+ {
+  "a": "-0n4UXzlouY",
+  "b": "x_AkHzUeVCY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same subtraction quiz template, different questions and background"
+ },
+ {
+  "a": "-0n4UXzlouY",
+  "b": "qMGtdE59pKo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same subtraction quiz template, different questions and background"
+ },
+ {
+  "a": "rZogn1yl3mw",
+  "b": "-DUfRnbx1ZA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same addition quiz template, different sums shown"
+ },
+ {
+  "a": "-DUfRnbx1ZA",
+  "b": "SUqDbYhNolw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same addition quiz template, different sums and background"
+ },
+ {
+  "a": "-DUfRnbx1ZA",
+  "b": "K31bcfsAYks",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same addition quiz template, different sums, dark blue background"
+ },
+ {
+  "a": "-DUfRnbx1ZA",
+  "b": "0_b2mn0X62Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same addition quiz template, different sums and background"
+ },
+ {
+  "a": "w2vzKKWowqk",
+  "b": "-gnnwkYMHZw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same subtraction quiz template, different questions and background"
+ },
+ {
+  "a": "-gnnwkYMHZw",
+  "b": "khonRBx-dco",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same subtraction quiz template, different questions and background"
+ },
+ {
+  "a": "-gnnwkYMHZw",
+  "b": "T4hEmK1GGCg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same subtraction quiz template, different questions, dark background"
+ }
+]

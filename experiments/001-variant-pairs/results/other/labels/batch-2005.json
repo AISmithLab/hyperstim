@@ -1,0 +1,12 @@
+[
+{"a": "4pvjvCJiZMI", "b": "jKNzunVwBDk", "label": "shared-segments", "confidence": 0.6, "note": "same thumbnail; B is a 645 s compilation, other songs in its frames"},
+{"a": "Clo8UwJNHf0", "b": "O5QesKW1tMQ", "label": "shared-segments", "confidence": 0.75, "note": "B (357 s) is a longer version containing A's train and baby shots"},
+{"a": "W6-5xQ_bV8A", "b": "MxFRRB__OmI", "label": "same-song", "confidence": 0.7, "note": "same song and length, but outdoor park vs indoor house scenes; different animation"},
+{"a": "LC8qgFKvEYM", "b": "WEFlPlJkgso", "label": "same-template", "confidence": 0.6, "note": "chicks vs elephants counting songs; scenes and layouts differ"},
+{"a": "N5YSbaUl9Y4", "b": "2gsgNw-R_jo", "label": "shared-segments", "confidence": 0.8, "note": "same thumbnail and duck shot; B is a 333 s compilation with other songs"},
+{"a": "hNbBoW2zNgc", "b": "j0joHYKr1Mg", "label": "same-song", "confidence": 0.7, "note": "Baby Shark at sea vs aquapark version; different animation"},
+{"a": "-xkhJSO9XTM", "b": "2c056yueISQ", "label": "same-template", "confidence": 0.6, "note": "same duck characters, different songs (colors vs finger family) and scenes"},
+{"a": "LJy82OLdlwQ", "b": "J-giUBkz1Bs", "label": "shared-segments", "confidence": 0.8, "note": "B (307 s) adds safari animals song to A's pandas footage"},
+{"a": "drkOBuiGPCM", "b": "giVitRPPvT0", "label": "shared-segments", "confidence": 0.75, "note": "B (284 s) contains A's hippo pond shot plus circus segments"},
+{"a": "CnRK9giGyBE", "b": "XVJ7JLvEzDI", "label": "shared-segments", "confidence": 0.8, "note": "B (285 s) is A plus Lollipop Finger Family"}
+]

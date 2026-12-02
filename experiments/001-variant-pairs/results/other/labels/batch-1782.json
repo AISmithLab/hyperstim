@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mHG10Hjhthk",
+  "b": "KURX4EGMLKU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ },
+ {
+  "a": "KURX4EGMLKU",
+  "b": "hV-va5JoMDg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ },
+ {
+  "a": "xxqClcDmt7U",
+  "b": "hV-va5JoMDg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ },
+ {
+  "a": "wGzaqhD1MpM",
+  "b": "hV-va5JoMDg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ },
+ {
+  "a": "mHG10Hjhthk",
+  "b": "xxqClcDmt7U",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ },
+ {
+  "a": "mHG10Hjhthk",
+  "b": "wGzaqhD1MpM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ },
+ {
+  "a": "xxqClcDmt7U",
+  "b": "mr1o3dycODA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ },
+ {
+  "a": "wGzaqhD1MpM",
+  "b": "mr1o3dycODA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ },
+ {
+  "a": "xxqClcDmt7U",
+  "b": "tBaJGhmBGkc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ },
+ {
+  "a": "wGzaqhD1MpM",
+  "b": "tBaJGhmBGkc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same still Sebastian art, different lyric segment of the song with different captions"
+ }
+]

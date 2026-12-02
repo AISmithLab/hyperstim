@@ -1,0 +1,12 @@
+[
+{"a":"1TF8i_vjtyU","b":"0Ef5QG1ZIWs","label":"re-edit","confidence":0.6,"note":"same look; 1/4 and 1/2 identical, 3/4 different shot"},
+{"a":"1TF8i_vjtyU","b":"uvGbirJ8rJI","label":"re-edit","confidence":0.6,"note":"same look; 1/4 and 1/2 identical, 3/4 different shot"},
+{"a":"5gP3m3W4rTQ","b":"BRG_Sew_iw4","label":"re-edit","confidence":0.55,"note":"same look; 1/2 and 3/4 identical, 1/4 barn shot vs cats at window"},
+{"a":"7viU-KPVKR8","b":"z0RIKRbiq2k","label":"re-edit","confidence":0.6,"note":"same look; 1/4 and 1/2 identical, 3/4 cats on bubbles vs sun and cloud"},
+{"a":"SOztqnzdr40","b":"TCaIAZABlVs","label":"re-edit","confidence":0.55,"note":"same look; 1/2 car shot identical, 1/4 and 3/4 different shots from the same set"},
+{"a":"VVXJNX_WF2U","b":"TCaIAZABlVs","label":"re-edit","confidence":0.55,"note":"same look; 1/2 car shot identical, 1/4 and 3/4 different shots from the same set"},
+{"a":"ZWXLldXbms8","b":"z0RIKRbiq2k","label":"re-edit","confidence":0.6,"note":"same look; 1/4 and 1/2 identical, 3/4 cats on bubbles vs sun and cloud"},
+{"a":"ZWXLldXbms8","b":"a9KZOS1yukI","label":"re-skin","confidence":0.55,"note":"1/2 redrawn: wooden room with caps becomes tiled bathroom with combs, same poses; 3/4 different shot"},
+{"a":"jUKWINXfLXU","b":"aGQZm-gSwe4","label":"re-skin","confidence":0.5,"note":"bus interior shot same with yellow ring overlay added; 3/4 different shot"},
+{"a":"fFN2BYiz1zY","b":"e0Qm21St9uI","label":"re-skin","confidence":0.5,"note":"cake shot loses streamer and bubble effects, 1/2 same; 3/4 different shot"}
+]

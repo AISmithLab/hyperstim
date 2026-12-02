@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aP67NdCvN2E",
+  "b": "J267y7izNag",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames throughout; only title differs (Zed version, likely audio only)"
+ },
+ {
+  "a": "30l7EinbOYg",
+  "b": "A4AP3rsCtoE",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Different songs and animation"
+ },
+ {
+  "a": "fwUcvycyFL0",
+  "b": "A2kjZ-5LykU",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Different songs and animation"
+ },
+ {
+  "a": "6utIBODMbvY",
+  "b": "9lh9aLVlWuA",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Different songs and animation"
+ },
+ {
+  "a": "g2p0iHQoy9I",
+  "b": "xsYWsYPA4fE",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Different songs and animation"
+ },
+ {
+  "a": "U08cThgx_ho",
+  "b": "NaEkoLjH0Ww",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames; only thumbnail background color and title (Incy Wincy vs Itsy Bitsy) differ"
+ },
+ {
+  "a": "JBWDmHidzJc",
+  "b": "2SVB_jVZ6_M",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "Same street shot with bus recolored red to blue; other frames differ, share unclear"
+ },
+ {
+  "a": "ifeIHLoe7QQ",
+  "b": "JBWDmHidzJc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and end screen; only thumbnail differs"
+ },
+ {
+  "a": "x_XrIxMzvm4",
+  "b": "fEI1QvwfGrM",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Different songs and animation"
+ },
+ {
+  "a": "vnW7PT9-j2w",
+  "b": "41vRmbTZqjY",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same bath animation, mid and late frames identical; new thumbnail, slight frame offset at 1/4"
+ }
+]

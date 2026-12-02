@@ -1,0 +1,72 @@
+[
+ {
+  "a": "O_PT4YYHB-s",
+  "b": "_AP7mwBU47E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same layout and footage; 1/4 shows a different scene, other frames identical"
+ },
+ {
+  "a": "3wmU4HQVAHM",
+  "b": "LYIZzcA9eLs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same length; only title changed"
+ },
+ {
+  "a": "kAEhWgPPcpI",
+  "b": "9Q8vF2G8A98",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same length and title"
+ },
+ {
+  "a": "BLekRfYAaHw",
+  "b": "obmuRx8kr-I",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same length and title"
+ },
+ {
+  "a": "ftMRqCqte5c",
+  "b": "HUrzFcj5Ek8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same length"
+ },
+ {
+  "a": "_ToNB4R1iXI",
+  "b": "HUrzFcj5Ek8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same length"
+ },
+ {
+  "a": "TWtAhCi1VM0",
+  "b": "15L2JV0q0Lg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same length and title"
+ },
+ {
+  "a": "8I-ec67TSfY",
+  "b": "IoZ7xy3Ct_c",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same length and title"
+ },
+ {
+  "a": "ChuOpt7tRCk",
+  "b": "YDqVdV4ehCk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same footage at thumb, 1/4, 1/2; 3/4 shows a different shot"
+ },
+ {
+  "a": "kAEhWgPPcpI",
+  "b": "obmuRx8kr-I",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same length and title"
+ }
+]

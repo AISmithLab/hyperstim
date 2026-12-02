@@ -1,0 +1,51 @@
+[
+ {
+  "a": "yafx9jPzBnI",
+  "b": "qdXx2NktcLs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series; treehouse playset vs bedroom train set, different scenes"
+ },
+ {
+  "a": "yafx9jPzBnI",
+  "b": "90kzT1CVeOE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series; treehouse vs dollhouse kitchen with dinosaur, different scenes"
+ },
+ {
+  "a": "yafx9jPzBnI",
+  "b": "A2eFl2dKbA4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series; treehouse vs dollhouse rooms, different scenes"
+ },
+ {
+  "a": "Gkfyuk-MbNk",
+  "b": "A2eFl2dKbA4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series; cereal pit vs dollhouse rooms, different scenes"
+ },
+ {
+  "a": "dXYRPj2plFM",
+  "b": "qdXx2NktcLs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series; real toy playset vs animated bedroom train set"
+ },
+ {
+  "a": "n1QK0hB-fDo",
+  "b": "i7PPyTEnqWI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series intro and dollhouse; kitchen hearts scene vs furniture scenes"
+ },
+ {
+  "a": "dXYRPj2plFM",
+  "b": "Kt0-1oaPZXw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series intro; different playset scenes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "dxY7Dzg9cms",
+  "b": "Ss-SjSsmtuc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pokemon GO egg-hatching videos, same format but different eggs and Pokemon hatched."
+ },
+ {
+  "a": "dxY7Dzg9cms",
+  "b": "JeT-VCYxxFc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pokemon GO egg-hatching videos, same format but different eggs and Pokemon hatched."
+ },
+ {
+  "a": "Ss-SjSsmtuc",
+  "b": "JeT-VCYxxFc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pokemon GO egg-hatching videos, same format but different eggs and Pokemon hatched."
+ },
+ {
+  "a": "dxY7Dzg9cms",
+  "b": "IgAfuyYNZgY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pokemon GO egg-hatching videos, same format but different eggs and Pokemon hatched."
+ },
+ {
+  "a": "v6RFV8l5qRw",
+  "b": "dxY7Dzg9cms",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pokemon GO egg-hatching videos, same format but different eggs and Pokemon hatched."
+ },
+ {
+  "a": "Ss-SjSsmtuc",
+  "b": "IgAfuyYNZgY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pokemon GO egg-hatching videos, same format but different eggs and Pokemon hatched."
+ },
+ {
+  "a": "IgAfuyYNZgY",
+  "b": "JeT-VCYxxFc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pokemon GO egg-hatching videos, same format but different eggs and Pokemon hatched."
+ },
+ {
+  "a": "qL30QB-1YaE",
+  "b": "7Wm1L5sVcu4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pokemon GO evolution videos: Eevee to Vaporeon vs Magikarp to Gyarados; different footage."
+ },
+ {
+  "a": "fr0xFi22tzE",
+  "b": "Ss-SjSsmtuc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pokemon GO egg-hatching videos, same format but different eggs and Pokemon hatched."
+ },
+ {
+  "a": "v6RFV8l5qRw",
+  "b": "Ss-SjSsmtuc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Pokemon GO egg-hatching videos, same format but different eggs and Pokemon hatched."
+ }
+]

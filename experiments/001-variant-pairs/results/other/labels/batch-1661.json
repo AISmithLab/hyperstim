@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5Wjypf0Tay8",
+  "b": "-UAb3ebAOx8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length; 1/2 and 3/4 identical, 1/4 shot swapped"
+ },
+ {
+  "a": "bWl8v7VmPuo",
+  "b": "OTtxQcj82y8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length; 1/4 and 3/4 identical, 1/2 different shot"
+ },
+ {
+  "a": "kxoWLmK9IN0",
+  "b": "3tuiDUHA_IM",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length; 1/4 and 1/2 identical, 3/4 different shot"
+ },
+ {
+  "a": "YM4VFkfXnvo",
+  "b": "3tuiDUHA_IM",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song, all three frames show different shots"
+ },
+ {
+  "a": "KrWBpnkTwJk",
+  "b": "w0OzfizEU-g",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 identical, 1/4 different shot"
+ },
+ {
+  "a": "PomjtCL1ibE",
+  "b": "xjRhDD3MCEE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/4 and 1/2 identical, 3/4 a different shot of mom and baby"
+ },
+ {
+  "a": "ZtlyX2TJsVk",
+  "b": "hoX7BTtKaeE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length; 1/2 and 3/4 identical, 1/4 shot swapped"
+ },
+ {
+  "a": "ZwYRky9j7mY",
+  "b": "LrEH2jaTQ04",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical incl. captions; only thumbnail differs"
+ },
+ {
+  "a": "La0OXJ1B0MI",
+  "b": "3akBfmB5Sco",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Only 1/4 shot shared; other frames differently staged"
+ },
+ {
+  "a": "toiRkGjO720",
+  "b": "vA3fUzI8i8o",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Only 3/4 shot shared; 1/4 and 1/2 differ, B tinted underwater shot"
+ }
+]

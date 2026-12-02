@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ihe4aHGdT5Y",
+  "b": "BhyGAVeYe4k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "G3V99ORbeE0",
+  "b": "cn-YrMGT__8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "QuE55n2VMKk",
+  "b": "Agcg1GHywbg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "KAR0yzTHZVk",
+  "b": "Agcg1GHywbg",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "different Miffy compilations; one classroom/bed scene looks shared, rest differs"
+ },
+ {
+  "a": "ISAYrsylHmQ",
+  "b": "Ihe4aHGdT5Y",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "different Miffy compilations; one classroom/bed scene looks shared, rest differs"
+ },
+ {
+  "a": "1yPgpx_LOwY",
+  "b": "Lb3y9NYOFb4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "1yPgpx_LOwY",
+  "b": "cn-YrMGT__8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "Ihe4aHGdT5Y",
+  "b": "1yPgpx_LOwY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "Agcg1GHywbg",
+  "b": "Ihe4aHGdT5Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "ISAYrsylHmQ",
+  "b": "Lb3y9NYOFb4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ }
+]

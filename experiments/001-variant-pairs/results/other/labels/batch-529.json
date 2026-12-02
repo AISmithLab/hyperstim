@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hlyL8ZojkT0",
+  "b": "c6G-yE8g4yA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 1/2 vampire shots same; 3/4 and thumbnail differ, some shots swapped"
+ },
+ {
+  "a": "TV9-hrWSV5o",
+  "b": "pf5x8eyQdaw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumbnail and 1/4 same; later shots differ (space set vs forest), 45 vs 52 s"
+ },
+ {
+  "a": "kfjQGdDMT-I",
+  "b": "vgR8BWEtiow",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "18 s short shares the robot shots of the 34 s video"
+ },
+ {
+  "a": "8blMFOcLR38",
+  "b": "oGrEwY_LW1I",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumbnail and 1/4 penguin shot same; 1/2 and 3/4 differ"
+ },
+ {
+  "a": "3Uqf9PKt1fA",
+  "b": "TKita9p5Ya8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumbnail and 1/4 same; 1/2 and 3/4 shots differ"
+ },
+ {
+  "a": "H_iyZPgUiFs",
+  "b": "in1xrj0Ovvk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "bT5dogSTlTA",
+  "b": "M_RPKDmxXsE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "i2Sjb84xgNA",
+  "b": "vWSBCIAXkO8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same Halloween finger family series, different shots and costumes"
+ },
+ {
+  "a": "CLOSN3rQW0Q",
+  "b": "vWSBCIAXkO8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "TKita9p5Ya8",
+  "b": "MA0rElVVjcc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumbnail, 1/4, 1/2 same; 3/4 shot replaced (new heroes)"
+ }
+]

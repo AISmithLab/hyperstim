@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pjnk_BhRonY",
+  "b": "Rkw46alv_x8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, title differs"
+ },
+ {
+  "a": "7uAxRKqiH4s",
+  "b": "UbxJCbaP2yE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same blueberry/ball shots; text overlap in B, maybe a slight timing shift"
+ },
+ {
+  "a": "l6RZQzZROe8",
+  "b": "SFcWXwTQKn8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames"
+ },
+ {
+  "a": "23gn8Px0jJA",
+  "b": "Rkw46alv_x8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, title differs"
+ },
+ {
+  "a": "M_FNpq6lR9E",
+  "b": "uU82bT22aIk",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, title differs"
+ },
+ {
+  "a": "MqkAUjjgTlI",
+  "b": "uU82bT22aIk",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames"
+ },
+ {
+  "a": "1ZlewjJuB9Y",
+  "b": "UbxJCbaP2yE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same blueberry/ball shots; text overlap in B, maybe a slight timing shift"
+ },
+ {
+  "a": "J7L4v4NexzU",
+  "b": "UbxJCbaP2yE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same blueberry/ball shots; text overlap in B, maybe a slight timing shift"
+ },
+ {
+  "a": "NEkMK9GdPiI",
+  "b": "uU82bT22aIk",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames"
+ },
+ {
+  "a": "JP1rbB6TAho",
+  "b": "7uAxRKqiH4s",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, mostly blank; title differs"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "RmXhrpAu-0s",
+  "b": "VYTw904CyNw",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "safety rules series, same kitty, different scenes"
+ },
+ {
+  "a": "aJtLJ4YgOVo",
+  "b": "YPCROhz3DHI",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "color learning series, different activities"
+ },
+ {
+  "a": "HxFW8VMjsP0",
+  "b": "_bXKijncsVw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same cat and word-card format, different lesson"
+ },
+ {
+  "a": "ZFFTpLQK8Io",
+  "b": "9MOdhYbPg7s",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "same cat character and title format, different lesson"
+ },
+ {
+  "a": "_bXKijncsVw",
+  "b": "ZFFTpLQK8Io",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same cat character and title format, different lesson"
+ },
+ {
+  "a": "YPCROhz3DHI",
+  "b": "9MOdhYbPg7s",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "color learning series, different activities"
+ },
+ {
+  "a": "8sH23lfw7-k",
+  "b": "xeFknh9rLkg",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "different lessons, same cat character"
+ }
+]

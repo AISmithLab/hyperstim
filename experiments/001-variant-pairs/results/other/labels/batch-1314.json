@@ -1,0 +1,72 @@
+[
+ {
+  "a": "dP9Juh0uVbo",
+  "b": "50k65N0GBzM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same animation and intro card; B shorter, likely trimmed end screen; only thumbnail changed"
+ },
+ {
+  "a": "NLIu7Adqt-Q",
+  "b": "nDkgoxxW-ZE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same ball-pit excavator toy footage, frames at different moments; possibly reordered cut"
+ },
+ {
+  "a": "b3Sy4y7rvoc",
+  "b": "XG9GoUcgHX4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle series episodes, same characters and set, different stories"
+ },
+ {
+  "a": "b3Sy4y7rvoc",
+  "b": "QkxZzul5yyI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle series episodes, same characters, different Halloween story"
+ },
+ {
+  "a": "pS53zOV01uQ",
+  "b": "KnuhyVrGB-U",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Both Blippi floor-is-lava shorts but different footage and locations"
+ },
+ {
+  "a": "qBdQZLz6qrQ",
+  "b": "9qgeLLHo_hs",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same belly button dance layouts (six-baby grid, beach pose) with JJ swapped for Cody, green background"
+ },
+ {
+  "a": "1qYTdsalKlU",
+  "b": "_4QZoDW-GQc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames, only thumbnail changed"
+ },
+ {
+  "a": "SbUN2mORDRM",
+  "b": "4uSpiuOt7LA",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "Frames identical; B adds on-screen color word 'Purple' in one shot; new thumbnail"
+ },
+ {
+  "a": "qyOgyG0q9VY",
+  "b": "82SpDJWlD6U",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Blippi mystery box short vs Meekah toy bike short, different footage"
+ },
+ {
+  "a": "MCmc7f6k2VA",
+  "b": "68Apo2u7BgM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames, only thumbnail changed"
+ }
+]

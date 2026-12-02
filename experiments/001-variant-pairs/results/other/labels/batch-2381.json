@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LuRdb9rNK7I",
+  "b": "IQYWPoXAb9I",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "thNguFhatK8",
+  "b": "dwJ9dzDwgXk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "hyr_dfH-jJg",
+  "b": "dwJ9dzDwgXk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "y828rga9Yjg",
+  "b": "4DXB2DY2aGM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical shorts"
+ },
+ {
+  "a": "WSwWSvzyj8E",
+  "b": "etAa_KBMC1Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "kjjf2Z-YLNI",
+  "b": "pp7s-RP0cc8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical shorts"
+ },
+ {
+  "a": "RfPVVLqtVeU",
+  "b": "J-8fcVnDBc4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, shots reordered/swapped"
+ },
+ {
+  "a": "4RiD2H2aoIU",
+  "b": "FWLEDYJTRc8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "y1Mfx1lSUB8",
+  "b": "3hBxUTXzaG4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "ig7ht2oxuXo",
+  "b": "U1bRRGyUWxA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical teaser"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "a": "-ipnzhsiPJc",
+  "b": "Yj9rCW0Nm30",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "Same length; picture identical at all frames, lyric caption at 3/4 differs; thumbnail differs"
+ },
+ {
+  "a": "zSXGjEtVCVU",
+  "b": "ruNyPq7ZsvY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two Go Buster episodes, different stories"
+ },
+ {
+  "a": "o_keg5AgClE",
+  "b": "9G-9mYcCmKc",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Go Buster episode vs Christmas wheels on the bus, different animation"
+ },
+ {
+  "a": "aAvb6SPzYUo",
+  "b": "uDTMzMA5Rgs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two Dr Poppy's Pet Rescue episodes, different animals"
+ },
+ {
+  "a": "rn87UEcoamQ",
+  "b": "9LhLE49LEbQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two Go Buster episodes, different stories"
+ }
+]

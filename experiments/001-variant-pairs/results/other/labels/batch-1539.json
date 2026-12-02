@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6oeYEAfNUGM",
+  "b": "QqRRItiRCjs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different-day recordings of the same circle-time set and outfit; different poses and on-screen words."
+ },
+ {
+  "a": "6oeYEAfNUGM",
+  "b": "wCei-iEPRCI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different-day recordings of the same circle-time set and outfit; different poses and on-screen words."
+ },
+ {
+  "a": "6oeYEAfNUGM",
+  "b": "9jTFBLjYY9w",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different-day recordings of the same circle-time set and outfit; different poses and on-screen words."
+ },
+ {
+  "a": "j-eoQqdZh9s",
+  "b": "AIGZuccuuKg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different-day recordings of the same circle-time set and outfit; different poses and on-screen words."
+ },
+ {
+  "a": "9jTFBLjYY9w",
+  "b": "QqRRItiRCjs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different-day recordings of the same circle-time set and outfit; different poses and on-screen words."
+ },
+ {
+  "a": "QqRRItiRCjs",
+  "b": "AIGZuccuuKg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different-day recordings of the same circle-time set and outfit; different poses and on-screen words."
+ },
+ {
+  "a": "6oeYEAfNUGM",
+  "b": "oQSz5T5tbIk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different-day recordings of the same circle-time set and outfit; different poses and on-screen words."
+ },
+ {
+  "a": "wCei-iEPRCI",
+  "b": "oQSz5T5tbIk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different-day recordings of the same circle-time set and outfit; different poses and on-screen words."
+ },
+ {
+  "a": "6oeYEAfNUGM",
+  "b": "AIGZuccuuKg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different-day recordings of the same circle-time set and outfit; different poses and on-screen words."
+ },
+ {
+  "a": "9jTFBLjYY9w",
+  "b": "AIGZuccuuKg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different-day recordings of the same circle-time set and outfit; different poses and on-screen words."
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "S38YkHkqaI0",
+  "b": "YxV7c7k_JQ8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series template and shared 'Listen!' intro shot; different song content"
+ },
+ {
+  "a": "zmT7x_aFc7s",
+  "b": "_nkblUDzF_w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different lessons of one cartoon series, different scenes"
+ },
+ {
+  "a": "gC-4s6NJDZk",
+  "b": "7RZWjgWJPsw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different lessons, different scenes"
+ },
+ {
+  "a": "BcVF9M_IXHk",
+  "b": "bAeQBRnYxec",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different letters of alphabet song series"
+ },
+ {
+  "a": "65bYRFCULoQ",
+  "b": "_nkblUDzF_w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different lessons, different scenes"
+ },
+ {
+  "a": "q4qQO93kCy8",
+  "b": "_nkblUDzF_w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different lessons, different scenes"
+ },
+ {
+  "a": "7RZWjgWJPsw",
+  "b": "W35waeQDmEM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different lessons, different scenes"
+ },
+ {
+  "a": "xq_IA7PLpZ8",
+  "b": "zmT7x_aFc7s",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different lessons, different scenes"
+ },
+ {
+  "a": "4yuml9QHrbQ",
+  "b": "uaVgnsQZfOs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different lessons, different scenes"
+ },
+ {
+  "a": "q4qQO93kCy8",
+  "b": "65bYRFCULoQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different lessons, different scenes"
+ }
+]

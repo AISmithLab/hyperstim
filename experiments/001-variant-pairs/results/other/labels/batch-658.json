@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xS-HHe0TLko",
+  "b": "7f3XaIoa35Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different dog songs on the same CoComelon set; different shots throughout"
+ },
+ {
+  "a": "bKSd-YSvwV8",
+  "b": "2uGtupIzyVo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same opening spin shot; mid frames differ (dad alone vs wolf added, other lyrics); maybe reordered or redrawn verses"
+ },
+ {
+  "a": "L4p6IEV0hfE",
+  "b": "44_-6Rv7VoI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Eggs shot identical; bird at 1/2 looks restyled (cartoon eyes, blush), may just be another moment"
+ },
+ {
+  "a": "L4p6IEV0hfE",
+  "b": "qdFxGZO7134",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Eggs shot identical; bird at 1/2 looks restyled (cartoon eyes, blush), may just be another moment"
+ },
+ {
+  "a": "IyKpV5P2_IU",
+  "b": "5Cti8HNBLDk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames at 1/4 and 1/2; only the thumbnail differs"
+ },
+ {
+  "a": "IyKpV5P2_IU",
+  "b": "A1qMuE_MGvw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 identical; B shows a logo at 1/4 and song content at 3/4; looks reordered or patched"
+ },
+ {
+  "a": "xS-HHe0TLko",
+  "b": "GeYBzg4WhZk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only the thumbnail differs"
+ },
+ {
+  "a": "tosX3yYHTCE",
+  "b": "3gqEtxFatKE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only the thumbnail differs"
+ },
+ {
+  "a": "7KyKnXGB7dE",
+  "b": "-uH_54ahc0E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 identical; 1/4 and 3/4 differ (teacher and chicks vs farmer at door); segments swapped"
+ },
+ {
+  "a": "cw4aJNRdUic",
+  "b": "WQv3zcYGhPQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only the thumbnail differs"
+ }
+]

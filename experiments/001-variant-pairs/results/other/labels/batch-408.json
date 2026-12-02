@@ -1,0 +1,37 @@
+[
+ {
+  "a": "psZsLDWKrlM",
+  "b": "DMRV6n90HMw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg unboxing series; different egg, figure and backdrop, different footage"
+ },
+ {
+  "a": "sbjLal12sCY",
+  "b": "psZsLDWKrlM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg unboxing series; different egg, figure and backdrop, different footage"
+ },
+ {
+  "a": "psZsLDWKrlM",
+  "b": "3IRmgGOM-g0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg unboxing series; different egg, figure and backdrop, different footage"
+ },
+ {
+  "a": "w5csVPXVS2c",
+  "b": "psZsLDWKrlM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg unboxing series; different egg, figure and backdrop, different footage"
+ },
+ {
+  "a": "2gLY8ksg8gk",
+  "b": "psZsLDWKrlM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg unboxing series; different egg, figure and backdrop, different footage"
+ }
+]

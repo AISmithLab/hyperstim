@@ -1,0 +1,58 @@
+[
+ {
+  "a": "pMWygdGVtro",
+  "b": "B389YWjVOlc",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same tree-decorating shots, new border (red snowflakes vs night sky); B nearly twice as long, may be a longer version"
+ },
+ {
+  "a": "QmMK5S-o_wY",
+  "b": "ApHIBWDe4lI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "yhd7fiXebzI",
+  "b": "ApHIBWDe4lI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "gt30lTY5D78",
+  "b": "vUMjRGelp9A",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different shorts: mud play vs Christmas lollipop"
+ },
+ {
+  "a": "puNCaO5e0_w",
+  "b": "5bgYHmzuP24",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ },
+ {
+  "a": "acOxdXYMsx8",
+  "b": "1BTMAxMZQ08",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different princess shorts, same characters"
+ },
+ {
+  "a": "pGrHeddoH3s",
+  "b": "WEgEO4E7RhM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different shorts, same characters"
+ },
+ {
+  "a": "WLKzXjPcbuY",
+  "b": "e-xb7PfZ9Es",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of the same series, same characters, different scenes and songs"
+ }
+]
