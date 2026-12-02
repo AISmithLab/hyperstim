@@ -78,6 +78,16 @@ OTHER_HOSTS = {
     "twitch.tv", "twitter.com", "vimeo.com", "vm.tiktok.com", "wa.me", "whatsapp.com", "x.com",
     "youtube.com"}
 STRONG_KINDS = ("copyright", "app", "email")
+# Featured links cut by hand after review (2026-11-18): a distributor or partner listed in a
+# section whose title reads like the channel's own family.
+LUCAS, WIZZ_EXPLORE = "UCNqRS1gSJFMNPVwye1gyI_g", "UCpetG1dVOjzFF3pcqA18YIQ"
+CUT_LINKS = {frozenset(p) for p in [
+    # "More Lucas the Spider Channels": Cartoonito, Netflix Jr. and Total Drama distribute or license it.
+    (LUCAS, "UC3EF4qnCi0K3zaJAjWHXkOg"), (LUCAS, "UCaf_hcOZous_DNct6xmc-Ow"),
+    (LUCAS, "UCAJnyTWJPpKXuwgWQDdNWrQ"), (LUCAS, "UCrFslqncMIdjD2WfB6pAcEg"),
+    # Wizz Explore's "More channels to explore": a broadcaster (RTÉ) and a show it carries.
+    (WIZZ_EXPLORE, "UCeGvPo46W6K3XgDDs-JB6UA"), (WIZZ_EXPLORE, "UCa6b2GN21gMAVtWbS_wrabw"),
+    (WIZZ_EXPLORE, "UCjonc-9WOA15sLdggTYQGwA")]}
 EVIDENCE_KINDS = ("copyright", "app", "email", "domain")
 
 
@@ -376,7 +386,7 @@ def build_links(chans: dict[str, Chan]) -> list[Link]:
     seen = set()
     for a, fs in feat.items():
         for b, title in fs.items():
-            if b not in chans or a == b or (min(a, b), max(a, b)) in seen:
+            if b not in chans or a == b or (min(a, b), max(a, b)) in seen or {a, b} in CUT_LINKS:
                 continue
             seen.add((min(a, b), max(a, b)))
             mutual = a in feat.get(b, {})
