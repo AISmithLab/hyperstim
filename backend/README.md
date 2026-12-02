@@ -96,6 +96,7 @@ uv run --env-file .env python -m hyperstim_api.collector recount <backup>...    
 - **Categories:** v2's keyword classifier (`pipeline/63_classify_categories.py`); a video no keyword places has no category.
 - **Disk:** about 13 MB a clip; it pauses below 50 GB free.
 - **Backup:** once a day it copies `collector.db` to `COLLECTOR_CLIPS_DIR/backups/` (the newest 7 kept).
+- **Alert issues** (`collector alerts`, hourly; plan 013, decision 12): `stalled` (no video added for a day), `job-failing` (a job not working for a day), `live-check-failing` (live checks waiting a day because videos YouTube lists as playable fail, the `youtube-failing` marker in `ANALYSIS_DIR`, while the collector's downloads work) and `ytdlp-format-errors` (5 or more "Requested format is not available" download failures in 24 hours). The last two mean yt-dlp likely needs an upgrade (plan 002).
 - **One collector, on prod** (`deploy/README.md`). A second one would double the downloads from YouTube and pick different videos, so don't run it locally against the real key. Dev reads the copy the data bot commits daily (`COLLECTED_DIR=data/collected`, the default): `git pull` brings in the new videos.
 
 ## Usage numbers

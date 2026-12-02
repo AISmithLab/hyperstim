@@ -1,6 +1,7 @@
 """The alert issues (plan 013, decision 12): fixed text with typed slots, nothing before a day,
 comments only on a change or at 3 and 7 days, closing on recovery, and the limits."""
 
+import importlib.metadata
 import json
 from pathlib import Path
 from typing import Any
@@ -269,3 +270,159 @@ def test_the_collector_records_what_the_check_reads(tmp_path: Path, pipeline: Fa
     collector.export()
     assert store.get("export_failures") == "1"
     assert float(store.get("export_failed_since")) == clock()
+
+
+# yt-dlp failing (2026-12-02): live checks failing for playable videos, and format errors.
+
+
+class YtDlpScene:
+    """A collector that keeps adding videos (so nothing is `stalled`), an analysis folder, and
+    the hourly check over them."""
+
+    def __init__(self, tmp_path: Path) -> None:
+        self.store = Store(tmp_path / "collector.db")
+        self.analyses = tmp_path / "analyses"
+        self.analyses.mkdir()
+        self.memory = tmp_path / "alerts.json"
+        self.issues = FakeIssues()
+        self.n = 0
+
+    def download(self, at: float, outcome: str = "collected", message: str = "") -> None:
+        self.n += 1
+        self.store.log_attempt(f"vid{self.n:08d}", at, outcome, message)
+        if outcome == "collected":
+            self.store.db.execute(
+                "INSERT INTO collected VALUES (?, ?, 'music', '{}', 0.1, '{}')",
+                (f"vid{self.n:08d}", utc(at)),
+            )
+
+    def marker(self, name: str, at: float) -> None:
+        (self.analyses / name).write_text(f"{at}\n")
+
+    def check(self, now: float) -> list[alerts.Post]:
+        self.store.set("tick_at", now)
+        return alerts.check(self.store, self.memory, self.issues, now, analysis_dir=self.analyses)
+
+
+def test_live_checks_failing_while_the_collector_works_open_an_issue_after_a_day(
+    tmp_path: Path,
+) -> None:
+    scene = YtDlpScene(tmp_path)
+    scene.marker("youtube-blocked", T0 - 3 * DAY_S)  # an old block
+    (scene.analyses / "live0000001.json").write_text(json.dumps({"status": "waiting"}))
+    (scene.analyses / "live0000002.json").write_text(json.dumps({"status": "done"}))
+    posts = []
+    for h in range(26):
+        now = T0 + h * HOUR_S
+        scene.download(now - 600)
+        scene.marker("youtube-failing", now - 60)  # the hourly retry fails again
+        posts += scene.check(now)
+    [opened] = posts
+    assert opened.action == "open"
+    assert opened.title == "Live checks: playable videos failing since 26 Oct 2026"
+    assert opened.labels == ("alert", "alert:live-check-failing")
+    assert "Since 2026-10-26 07:33 UTC, live checks have failed" in opened.body
+    assert "(the last one 2026-10-27 07:23 UTC)" in opened.body
+    assert "- Checks waiting: 1" in opened.body
+    assert "yt-dlp likely needs an upgrade (plan 002)" in opened.body
+    assert posts[0] == opened and [p.action for p in posts] == ["open"]
+    # A check goes through: the API removes the marker, and the issue closes.
+    (scene.analyses / "youtube-failing").unlink()
+    [closed] = scene.check(T0 + 26 * HOUR_S)
+    assert closed.action == "close"
+
+
+def test_a_real_block_or_a_stopped_collector_is_not_a_failing_yt_dlp(tmp_path: Path) -> None:
+    # A newer bot-check marker: YouTube blocks us, which `stalled` reports if it lasts.
+    scene = YtDlpScene(tmp_path)
+    for h in range(30):
+        now = T0 + h * HOUR_S
+        scene.download(now - 600)
+        scene.marker("youtube-failing", now - 120)
+        scene.marker("youtube-blocked", now - 60)
+        assert scene.check(now) == []
+    # The collector hasn't downloaded since the failures began: not a sign that it's ours.
+    other = YtDlpScene(tmp_path / "other")
+    other.download(T0 - 600)
+    for h in range(30):
+        other.marker("youtube-failing", T0 + h * HOUR_S - 60)
+        posts = other.check(T0 + h * HOUR_S)
+        assert all(p.key != "live-check-failing" for p in posts)
+
+
+def test_live_checks_failing_for_less_than_a_day_open_nothing(tmp_path: Path) -> None:
+    scene = YtDlpScene(tmp_path)
+    for h in range(24):
+        now = T0 + h * HOUR_S
+        scene.download(now - 600)
+        scene.marker("youtube-failing", now - 60)
+        assert scene.check(now) == []
+
+
+def test_five_format_errors_in_a_day_open_an_issue(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(alerts, "ytdlp_released", lambda: T0 - 100 * DAY_S)
+    scene = YtDlpScene(tmp_path)
+    error = "ERROR: [youtube] abc: Requested format is not available. Use --list-formats"
+    for k in range(4):
+        scene.download(T0 + k * HOUR_S, "failed", error)
+    scene.download(T0 + 4 * HOUR_S, "failed", "ERROR: [youtube] abc: Video unavailable")
+    scene.download(T0 + 4 * HOUR_S, "blocked", error)  # only failed downloads count
+    scene.download(T0 + 4 * HOUR_S + 60)
+    assert scene.check(T0 + 5 * HOUR_S) == []  # 4 in 24 hours
+    scene.download(T0 + 5 * HOUR_S, "failed", error)
+    scene.download(T0 + 5 * HOUR_S + 60)
+    [opened] = scene.check(T0 + 6 * HOUR_S)
+    assert opened.title == "Collector: yt-dlp failing on formats since 26 Oct 2026"
+    assert opened.labels == ("alert", "alert:ytdlp-format-errors")
+    assert "Since 2026-10-26 07:33 UTC, downloads keep failing" in opened.body
+    assert ": 5 in the past 24 hours." in opened.body
+    assert "- Installed yt-dlp: released 18 Jul 2026" in opened.body
+    assert "Upgrade yt-dlp (plan 002)" in opened.body
+    # It keeps its date while it lasts, and closes once the day has fewer than 5.
+    scene.download(T0 + 20 * HOUR_S, "failed", error)
+    assert scene.check(T0 + 21 * HOUR_S) == []
+    [closed] = scene.check(T0 + 25 * HOUR_S)  # the first two are over a day old
+    assert closed.action == "close"
+
+
+def test_the_yt_dlp_slots_take_only_their_types(tmp_path: Path) -> None:
+    released = alerts.ytdlp_released()
+    assert released is not None  # the installed version parses as a date
+    assert alerts.date_slot(released) != alerts.UNKNOWN
+    body = alerts.fill(
+        alerts.LIVE_BODY,
+        since=alerts.time_slot(T0),
+        last_download=alerts.time_slot(None),
+        waiting=alerts.slot("count", "3 (/srv/x)"),
+    )
+    assert "(the last one unknown)" in body
+    assert "- Checks waiting: unknown" in body
+
+
+def test_an_unknown_yt_dlp_version_is_no_date(monkeypatch: pytest.MonkeyPatch) -> None:
+    def missing(name: str) -> str:
+        raise importlib.metadata.PackageNotFoundError(name)
+
+    monkeypatch.setattr(importlib.metadata, "version", missing)
+    assert alerts.ytdlp_released() is None
+    monkeypatch.setattr(importlib.metadata, "version", lambda name: "1.0.dev")
+    assert alerts.ytdlp_released() is None
+
+
+def test_a_failing_yt_dlp_gets_the_3_day_reminder_and_unreadable_checks_are_skipped(
+    tmp_path: Path,
+) -> None:
+    scene = YtDlpScene(tmp_path)
+    (scene.analyses / "live0000001.json").write_text("{not json")
+    (scene.analyses / "live0000002.json").write_text(json.dumps({"status": "waiting"}))
+    posts = []
+    for h in range(4 * 24):
+        now = T0 + h * HOUR_S
+        scene.download(now - 600)
+        scene.marker("youtube-failing", now - 60)
+        posts += scene.check(now)
+    assert [p.action for p in posts] == ["open", "comment"]
+    assert "- Checks waiting: 1" in posts[0].body
+    assert posts[1].body == "Still failing after 3 days."

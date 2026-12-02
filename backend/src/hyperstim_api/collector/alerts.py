@@ -10,6 +10,7 @@ server (`status` and the log).
 """
 
 import calendar
+import importlib.metadata
 import json
 import logging
 import re
@@ -21,6 +22,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Protocol
 
+from hyperstim_api.analysis import BLOCK_MARKER, FAILING_MARKER
 from hyperstim_api.collector.store import Store
 from hyperstim_api.collector.youtube import quota_day
 
@@ -35,6 +37,10 @@ MARK_DAYS = (3, 7)  # "still not working after n days" comments; none after the 
 STATE_CHECKS = 2  # a new state is reported once it has held for this many checks
 WAITING_GRACE_S = 6 * DAY_S  # with OPEN_AFTER_S: `waiting-channels` after 7 days without a success
 HEARTBEAT_S = HOUR_S  # the collector ticks every minute or so; an hour without one: not running
+# yt-dlp failing (2026-12-02). "Requested format is not available" was 0-3 a day until
+# 2026-11-30, then 11 and 8 a day as yt-dlp 2026.8.19 aged, the day before it broke.
+FORMAT_ERROR = "Requested format is not available"
+FORMAT_ERRORS_MIN = 5  # in the past 24 hours
 
 # --- Typed slots ------------------------------------------------------------------------
 
@@ -127,6 +133,26 @@ JOB_BODY = (
 )
 JOB_MARK = "`{job}` still not working after {days} days."
 
+LIVE_TITLE = "Live checks: playable videos failing since {since_date}"
+LIVE_BODY = (
+    "Since {since}, live checks have failed for videos YouTube lists as playable, while the "
+    "collector's downloads work (the last one {last_download}).\n\n"
+    "- Checks waiting: {waiting}\n\n"
+    "Live checks fail for videos YouTube lists as playable, while the collector's downloads "
+    "work. yt-dlp likely needs an upgrade (plan 002).\n\n"
+    "This issue closes by itself when a live check goes through again.\n" + DETAILS
+)
+FORMAT_TITLE = "Collector: yt-dlp failing on formats since {since_date}"
+FORMAT_BODY = (
+    'Since {since}, downloads keep failing with "Requested format is not available": '
+    "{failures} in the past 24 hours.\n\n"
+    "- Installed yt-dlp: released {version_date}\n\n"
+    "YouTube changes often break older yt-dlp versions this way first. Upgrade yt-dlp "
+    "(plan 002).\n\n"
+    "This issue closes by itself when fewer than 5 such failures happen in 24 hours.\n" + DETAILS
+)
+STILL_MARK = "Still failing after {days} days."
+
 LAST_MARK = " This is the last reminder; the next comment will be when it works again."
 RECOVERED = "Working again since {time}."
 
@@ -161,6 +187,15 @@ class Seen:
     state: str
     retrying: int
     jobs: dict[str, Job] = field(default_factory=dict)
+    # Live checks failing for playable videos (plan 004): since when, if the collector's
+    # downloads still work; how many checks wait.
+    live_failing_since: float | None = None
+    live_waiting: int = 0
+    last_download: float | None = None
+    # Downloads failing with FORMAT_ERROR: since when, while FORMAT_ERRORS_MIN or more a day.
+    format_errors_since: float | None = None
+    format_errors: int = 0
+    ytdlp_released: float | None = None
 
 
 # The collector's Data API jobs (`ok:<name>` after each successful tick), by the job word.
@@ -233,6 +268,69 @@ def observe(store: Store, now: float, data_commit: Job | None) -> Seen:
     )
 
 
+def _marker(directory: Path, name: str) -> float | None:
+    try:
+        return float((directory / name).read_text(encoding="utf-8").strip())
+    except (OSError, ValueError):
+        return None
+
+
+def ytdlp_released() -> float | None:
+    """The installed yt-dlp's release day, from its version (e.g. 2026.11.23)."""
+    try:
+        version = importlib.metadata.version("yt-dlp")
+    except importlib.metadata.PackageNotFoundError:
+        return None
+    try:
+        return float(calendar.timegm(time.strptime(".".join(version.split(".")[:3]), "%Y.%m.%d")))
+    except ValueError:
+        return None
+
+
+def observe_ytdlp(
+    seen: Seen, store: Store, analysis_dir: Path | None, memory: dict[str, Any], now: float
+) -> None:
+    """Fills in `seen`'s yt-dlp signs (2026-12-02), keeping in `memory` since when each has
+    held, so an issue keeps its date while it lasts."""
+    seen.last_download = store.db.execute(
+        "SELECT MAX(at) FROM attempts WHERE outcome = 'collected'"
+    ).fetchone()[0]
+    # Live checks: the API's marker stays while playable videos fail (it's removed once a check
+    # goes through); a newer bot-check marker means a real block, which `stalled` covers.
+    failing = blocked = None
+    if analysis_dir is not None:
+        failing = _marker(analysis_dir, FAILING_MARKER)
+        blocked = _marker(analysis_dir, BLOCK_MARKER)
+    if failing is not None and (blocked is None or failing > blocked):
+        since = memory.setdefault("live_failing_since", now)
+        if seen.last_download is not None and seen.last_download > since:
+            seen.live_failing_since = since
+        seen.live_waiting = _waiting_checks(analysis_dir) if analysis_dir else 0
+    else:
+        memory.pop("live_failing_since", None)
+    # Downloads: the format errors in the past 24 hours.
+    rows = store.db.execute(
+        "SELECT at FROM attempts WHERE outcome = 'failed' AND at > ? AND message LIKE ?",
+        (now - DAY_S, f"%{FORMAT_ERROR}%"),
+    ).fetchall()
+    seen.format_errors = len(rows)
+    if seen.format_errors >= FORMAT_ERRORS_MIN:
+        seen.format_errors_since = memory.setdefault("format_errors_since", min(r[0] for r in rows))
+        seen.ytdlp_released = ytdlp_released()
+    else:
+        memory.pop("format_errors_since", None)
+
+
+def _waiting_checks(analysis_dir: Path) -> int:
+    count = 0
+    for path in analysis_dir.glob("*.json"):
+        try:
+            count += json.loads(path.read_text(encoding="utf-8")).get("status") == "waiting"
+        except (OSError, ValueError, AttributeError):
+            continue
+    return count
+
+
 def data_commit_job(memory: dict[str, Any], unit: str, show: Callable[[str], str]) -> Job | None:
     """The daily commit's last success, from systemd's record of its last run (`show`), kept
     in `memory` between checks since systemd only remembers the last run."""
@@ -282,7 +380,7 @@ class Post:
 
 @dataclass
 class Problem:
-    key: str  # "stalled" or "job:<job>"
+    key: str  # "stalled", "job:<job>", "live-check-failing" or "ytdlp-format-errors"
     since: float  # when it last worked: names the issue, and tells a new problem from it
     title: str
     body: str
@@ -321,6 +419,34 @@ def problems(seen: Seen, now: float) -> dict[str, Problem]:
             fill(JOB_TITLE, job=name, since_date=date_slot(since)),
             fill(JOB_BODY, job=name, since=time_slot(since), failures=slot("count", job.failures)),
             ("alert", "alert:job-failing", f"job:{name}"),
+        )
+    if seen.live_failing_since is not None and now - seen.live_failing_since >= OPEN_AFTER_S:
+        since = seen.live_failing_since
+        found["live-check-failing"] = Problem(
+            "live-check-failing",
+            since,
+            fill(LIVE_TITLE, since_date=date_slot(since)),
+            fill(
+                LIVE_BODY,
+                since=time_slot(since),
+                last_download=time_slot(seen.last_download),
+                waiting=slot("count", seen.live_waiting),
+            ),
+            ("alert", "alert:live-check-failing"),
+        )
+    if seen.format_errors_since is not None:  # already a count over 24 hours
+        since = seen.format_errors_since
+        found["ytdlp-format-errors"] = Problem(
+            "ytdlp-format-errors",
+            since,
+            fill(FORMAT_TITLE, since_date=date_slot(since)),
+            fill(
+                FORMAT_BODY,
+                since=time_slot(since),
+                failures=slot("count", seen.format_errors),
+                version_date=date_slot(seen.ytdlp_released),
+            ),
+            ("alert", "alert:ytdlp-format-errors"),
         )
     return found
 
@@ -372,6 +498,8 @@ def decide(seen: Seen, memory: dict[str, Any], now: float) -> list[Post]:
                     continue  # only the latest mark reached, after a gap in the checks
                 if key == "stalled":
                     text = fill(STALLED_MARK, days=slot("count", mark), state=issue["state"])
+                elif not key.startswith("job:"):
+                    text = fill(STILL_MARK, days=slot("count", mark))
                 else:
                     text = fill(JOB_MARK, job=slot("job", key.removeprefix("job:")),
                                 days=slot("count", mark))  # fmt: skip
@@ -494,6 +622,7 @@ def check(
     now: float,
     data_unit: str | None = None,
     show: Callable[[str], str] = systemctl_show,
+    analysis_dir: Path | None = None,
 ) -> list[Post]:
     """One hourly check: what's wrong, what to post, sent; `memory_path` keeps the open issues
     and the daily commit's record between checks."""
@@ -503,7 +632,9 @@ def check(
         memory = {}
     commit = data_commit_job(memory.setdefault("data_commit", {}), data_unit, show) \
         if data_unit else None  # fmt: skip
-    posts = decide(observe(store, now, commit), memory, now)
+    seen = observe(store, now, commit)
+    observe_ytdlp(seen, store, analysis_dir, memory, now)
+    posts = decide(seen, memory, now)
     send(posts, memory, issues)
     tmp = memory_path.with_suffix(".tmp")
     tmp.write_text(json.dumps(memory, indent=1), encoding="utf-8")

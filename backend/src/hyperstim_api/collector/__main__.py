@@ -348,6 +348,7 @@ def check_alerts(s: Settings) -> None:
         issues,
         time.time(),
         os.environ.get("ALERT_DATA_UNIT", "").strip() or None,
+        analysis_dir=s.analysis_dir,
     )
     store.close()
     log.info("Alert check: %s", ", ".join(f"{p.action} {p.key}" for p in posts) or "all well")
