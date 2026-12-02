@@ -2159,7 +2159,8 @@ def test_export_is_read_by_the_api(
                  "ch_yr_2nd leaves out held channels, now in ch_held; ch_out is ch_left_out; "
                  "Took out compilations of existing videos; no new ones are collected; "
                  "ch_held also counts channels whose thin years have nothing ready; "
-                 "Channels under 5 videos refilled first; those that can't reach 5 left out"}
+                 "Channels under 5 videos refilled first; those that can't reach 5 left out; "
+                 "Channels of videos visitors check join, ahead of the waiting ones"}
     ]  # fmt: skip
     assert "CHANGELOG.tsv" not in [p.name for p in collected_files(folder)]
 
@@ -3232,3 +3233,167 @@ def test_the_collector_adds_120_videos_a_day_unless_set(
     assert Settings(data_dir=tmp_path, clips_dir=tmp_path, analysis_dir=None).per_day == 120
     monkeypatch.setenv("COLLECT_PER_DAY", "150")
     assert collector_settings().per_day == 150
+
+
+# --- channels visitors bring in (plan 013, decision 3) ------------------------------------
+
+
+def live_result(folder: Path, video_id: str, status: str = "done", channel_id: str = "") -> Path:
+    """A live check's result file, as the API writes it."""
+    folder.mkdir(parents=True, exist_ok=True)
+    path = folder / f"{video_id}.json"
+    body = {"id": video_id, "status": status, "channel_id": channel_id or None}
+    path.write_text(json.dumps(body), encoding="utf-8")
+    return path
+
+
+def usage_file(folder: Path, day: str, rows: list[tuple[str, str, str]]) -> None:
+    folder.mkdir(parents=True, exist_ok=True)
+    lines = ["kind\tkey\textra\tcount"] + [f"{k}\t{key}\t{x}\t1" for k, key, x in rows]
+    (folder / f"{day}.tsv").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def channel_row(store: Store, channel_id: str) -> tuple[str, str, str] | None:
+    row = store.db.execute(
+        "SELECT status, source, queries FROM channels WHERE id = ?", (channel_id,)
+    ).fetchone()
+    return None if row is None else (row["status"], row["source"], row["queries"])
+
+
+def test_channels_of_live_checks_and_pasted_links_join_as_visitors(
+    tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
+) -> None:
+    clock = Clock()
+    collector = make_collector(tmp_path, youtube, pipeline, clock)
+    store = collector.store
+    analyses, usage = tmp_path / "analyses", tmp_path / "usage"
+    collector.s.usage_dir = usage
+    checked, failed, running, small, topic, pasted, known = (f"UC{c * 22}" for c in "cfrstpk")
+    youtube.channels = {
+        checked: ("Checked", 1_000_000, 300),
+        failed: ("Failed", 50_000, 200),
+        running: ("Running", 50_000, 200),
+        small: ("Small", 5_000, 300),
+        topic: ("Artist - Topic", 2_000_000, 9_000),
+        pasted: ("Pasted", 80_000, 150),
+        known: ("Known", 90_000, 500),
+    }
+    for channel_id in youtube.channels:
+        youtube.uploads[channel_id] = [(f"{channel_id[2]}up{i:08d}", "2024-05-01T00:00:00Z")
+                                       for i in range(3)]  # fmt: skip
+    store.upsert_channel(id=known, title="Known", status="near_miss", source="discovery",
+                         queries="kids songs", checked_at="2026-10-25")  # fmt: skip
+    live_result(analyses, "chkvid00001", channel_id=checked)
+    live_result(analyses, "chkvid00002", channel_id=CHANNEL)  # already in: left as it is
+    live_result(analyses, "chkvid00003", channel_id=small)
+    live_result(analyses, "chkvid00004", channel_id=topic)
+    live_result(analyses, "chkvid00005", channel_id=known)  # a near miss stays one
+    live_result(analyses, "failvid0001", status="failed")  # no channel saved: looked up
+    youtube.video("failvid0001", snippet__channelId=failed)
+    live_result(analyses, "zzzzzzzzzzz", status="failed")  # not found: skipped
+    running_check = live_result(analyses, "runvid00001", status="download", channel_id=running)
+    (analyses / "halfwritten.json").write_text("{", encoding="utf-8")  # skipped
+    usage_file(usage, "2026-10-25", [
+        ("channel_lookup", pasted, "not_in"),
+        ("channel_lookup", known, "in"),  # in the dataset: nothing to add
+        ("search_channels", "peppa pig", "nothing"),  # search texts add nothing
+        ("live_check", "chkvid00001", "new"),
+    ])  # fmt: skip
+
+    collector.visitor_channels(clock.now)
+    assert channel_row(store, checked) == ("in", "visitor", "live_check")
+    assert channel_row(store, failed) == ("in", "visitor", "live_check")
+    assert channel_row(store, pasted) == ("in", "visitor", "channel_lookup")
+    assert channel_row(store, small) == ("near_miss", "visitor", "live_check")
+    assert channel_row(store, topic) == ("rejected", "visitor", "live_check")
+    assert channel_row(store, known) == ("near_miss", "discovery", "kids songs")
+    assert channel_row(store, CHANNEL) == ("in", "v2", "")
+    assert channel_row(store, running) is None  # read again once finished
+    assert youtube.calls.count("videos") == 1
+    assert (
+        store.db.execute(  # its uploads are listed, as a discovered channel's
+            "SELECT COUNT(*) FROM uploads WHERE channel_id = ?", (checked,)
+        ).fetchone()[0]
+        == 3
+    )
+
+    calls = len(youtube.calls)
+    collector.visitor_channels(clock.now)  # once a day
+    clock.now += DAY_S
+    collector.visitor_channels(clock.now)  # the next day: the files read already aren't
+    assert len(youtube.calls) == calls
+
+    live_result(analyses, running_check.stem, channel_id=running)  # it finished
+    clock.now += DAY_S
+    collector.visitor_channels(clock.now)
+    assert channel_row(store, running) == ("in", "visitor", "live_check")
+
+
+def test_without_usage_counts_only_live_checks_bring_channels(
+    tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
+) -> None:
+    clock = Clock()
+    collector = make_collector(tmp_path, youtube, pipeline, clock)
+    checked, pasted = "UC" + "c" * 22, "UC" + "p" * 22
+    youtube.channels = {checked: ("Checked", 50_000, 300), pasted: ("Pasted", 50_000, 300)}
+    youtube.uploads[checked] = youtube.uploads[pasted] = []
+    live_result(tmp_path / "analyses", "chkvid00001", channel_id=checked)
+    usage_file(tmp_path / "usage", "2026-10-25", [("channel_lookup", pasted, "not_in")])
+    assert collector.s.usage_dir is None
+    collector.visitor_channels(clock.now)
+    assert channel_row(collector.store, checked) == ("in", "visitor", "live_check")
+    assert channel_row(collector.store, pasted) is None
+
+
+def test_a_visitors_channel_gets_the_next_first_video_and_its_checks_first(
+    tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
+) -> None:
+    clock = Clock()
+    clock.now = NOW - NOW % DAY_S + 3600  # 01:00 UTC
+    youtube.uploads[CHANNEL] = []
+    collector = make_collector(tmp_path, youtube, pipeline, clock)  # CHANNEL: nothing to take
+    store = collector.store
+    big, visitor, small = (f"UC{i:018d}{i}vis" for i in range(1, 4))
+    numbers = level_ids("vqu", 4)
+    for channel_id, video_id, subscribers in (
+        (big, numbers[0], 9_000_000),  # the lowest number and the most subscribers
+        (visitor, numbers[2], 30_000),
+        (small, numbers[1], 20_000),
+    ):
+        new_channel(store, channel_id)
+        subscribed(store, channel_id, subscribers)
+        eligible_waiting(store, channel_id, [video_id], 2024)
+    store.update_channel(visitor, source="visitor", queries="live_check")
+    assert store.first_video(clock.now).id == numbers[2]  # type: ignore[union-attr]
+    assert [r["id"] for r in store.waiting_channels()] == [visitor, big, small]
+    run(collector, clock, 4, step=3600)
+    assert [channel_of(store, v) for v in collected_ids(collector)] == [visitor, big, small]
+    assert store.first_videos_today(clock.now) == 3  # still at most 3 a day
+
+    # Its uploads are checked first too, ahead of a bigger discovered channel's.
+    late, huge = "UC" + "1" * 22, "UC" + "z" * 22
+    for channel_id, subscribers, source in ((late, 15_000, "visitor"),
+                                            (huge, 7_000_000, "discovery")):  # fmt: skip
+        store.upsert_channel(id=channel_id, title="C", status="in", source=source,
+                             listed_at=NOW, subscriber_count=subscribers)  # fmt: skip
+        store.add_uploads(channel_id, [(f"{channel_id[-1]}vck{i:06d}", "2024-05-01T00:00:00Z")
+                                       for i in range(25)])  # fmt: skip
+    seen: list[str] = []
+    collector.check = lambda ids, now: seen.extend(ids)  # type: ignore[method-assign]
+    collector.check_candidates(clock.now)
+    assert {channel_of(store, v) for v in seen[:20]} == {late}
+    assert {channel_of(store, v) for v in seen[20:40]} == {huge}
+
+
+def test_a_visitors_channel_not_made_for_kids_is_left_out(
+    tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
+) -> None:
+    clock = Clock()
+    collector = make_collector(tmp_path, youtube, pipeline, clock)
+    cooking = "UC" + "k" * 22
+    collector.store.upsert_channel(id=cooking, title="Cooking", status="in", source="visitor",
+                                   queries="live_check", listed_at=NOW)  # fmt: skip
+    answered(collector.store, cooking, 1, 20, "ckg")  # 1 of 21 made for kids
+    collector.export()
+    assert cooking in collector.store.left_out_ids()
+    assert cooking not in [r["id"] for r in collector.store.waiting_channels()]

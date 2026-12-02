@@ -146,6 +146,7 @@ class DataApi:
                 published_at=snippet.get("publishedAt", ""),
                 age_restricted=(content.get("contentRating") or {}).get("ytRating")
                 == "ytAgeRestricted",
+                channel_id=snippet.get("channelId", ""),
             )
         return out
 

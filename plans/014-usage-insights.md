@@ -8,7 +8,7 @@
 Let the team see _(human decision, 2026-10-26)_:
 
 1. **What people look at** among the videos and channels we have.
-2. **What parents look for that we don't have:** videos checked live, channels looked up, searches that found nothing. A guide for what to expand next (plan 013) and what to improve.
+2. **What parents look for that we don't have:** videos checked live, channels looked up, searches that found nothing. A guide for what to expand next (plan 013) and what to improve. Live checks and pasted channel links not in the dataset also bring their channels into the collector's queue by themselves (plan 013, decision 3) _(human decision, 2026-12-02)_.
 3. **How the dataset grows** (plan 013): videos and channels over time, the collector's health.
 
 No dashboard _(human decision, 2026-10-26)_: the numbers are kept on the server, and the team asks Claude (in a session on the server) to read them and present what they show.

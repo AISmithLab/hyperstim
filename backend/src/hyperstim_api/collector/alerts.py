@@ -100,7 +100,8 @@ JOB_MEANING = {
     "upload-lists": "Reads the channels' upload lists, so new uploads can be picked.",
     "details": "Checks picked uploads (made for kids, length, not a Short) before they're "
     "downloaded.",
-    "discovery": "Searches for new channels, weekly.",
+    "discovery": "Searches for new channels, weekly, and adds the channels of videos visitors "
+    "check, daily.",
     "waiting-channels": "Reads the subscribers of the channels waiting to join, weekly; they set "
     "the order the channels join in. Reported after a week without a good run.",
     "offline-check": "Checks weekly that the dataset's videos are still online.",
@@ -202,7 +203,7 @@ class Seen:
 API_JOBS = {
     "upload-lists": ("refresh_uploads", "finish_listings"),
     "details": ("check_candidates",),
-    "discovery": ("discover", "check_near_misses"),
+    "discovery": ("discover", "visitor_channels", "check_near_misses"),
     "offline-check": ("check_online",),
     "repair": ("repair",),
 }

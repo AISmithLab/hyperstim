@@ -158,6 +158,7 @@ class Settings:
     data_dir: Path  # collector.db and the exported files (collected/)
     clips_dir: Path  # clips/, cache/ and a work/ folder, on the clips volume
     analysis_dir: Path | None  # the live analysis's results, block marker and offline hints
+    usage_dir: Path | None = None  # the API's daily usage counts (plan 014): pasted channel links
     per_day: int = 120
     units_per_day: int = 7000
     provenance: dict[str, str] = field(default_factory=dict)
@@ -219,6 +220,7 @@ class Collector:
                 self.refresh_uploads,
                 self.finish_listings,
                 self.discover,
+                self.visitor_channels,
                 self.check_near_misses,
                 self.refresh_waiting,
                 self.refresh_names,
@@ -343,7 +345,9 @@ class Collector:
             self.store.set("channels_checked_at", today)
         self.store.set("discovery_day", today)
 
-    def admit(self, channel_ids: list[str], query: str, now: float) -> None:
+    def admit(
+        self, channel_ids: list[str], query: str, now: float, source: str = "discovery"
+    ) -> None:
         """Channels found by a query: add new ones that meet v2's rules, note the others."""
         new = [c for c in dict.fromkeys(channel_ids) if self.store.channel_status(c) is None]
         for i in range(0, len(new), 50):
@@ -353,10 +357,17 @@ class Collector:
                 if found is None:
                     continue
                 self.judge(channel_id, found.title, found.subscriber_count, found.video_count,
-                           now, query)  # fmt: skip
+                           now, query, source)  # fmt: skip
 
     def judge(
-        self, channel_id: str, title: str, subscribers: int, videos: int, now: float, query: str
+        self,
+        channel_id: str,
+        title: str,
+        subscribers: int,
+        videos: int,
+        now: float,
+        query: str,
+        source: str = "discovery",
     ) -> None:
         if title.strip().endswith("- Topic"):
             status = "rejected"  # made by YouTube from a music catalogue (v2's rule)
@@ -374,13 +385,62 @@ class Collector:
             "checked_at": utc(now),
         }
         if self.store.channel_status(channel_id) is None:
-            self.store.upsert_channel(id=channel_id, source="discovery", queries=query, **fields)
+            self.store.upsert_channel(id=channel_id, source=source, queries=query, **fields)
         else:  # a near miss read again: it keeps its source and queries
             self.store.update_channel(channel_id, **fields)
         if status == "in":
             self.store.update_channel(channel_id, listed_at=now, full_listing="")
             log.info("New channel %s (%s)", channel_id, title)
             self.list_all(channel_id, "", now)
+
+    def visitor_channels(self, now: float) -> None:
+        """Channels visitors bring in (decision 3), once a day: the channels of the videos
+        checked live and of the channel links pasted on the site that weren't in the dataset,
+        from the files written since the last look. Unknown ones go through discovery's rules
+        with `source = 'visitor'`; known ones are left as they are."""
+        today = utc(now)[:10]
+        if self.store.get("visitor_day") == today:
+            return
+        seen = int(self.store.get("visitor_seen_ns", "0"))
+        newest = seen
+        checked: list[str] = []  # live checks' channels
+        to_look_up: list[str] = []  # checks that saved no channel (failed ones)
+        for path in self._changed(self.s.analysis_dir, "*.json", seen):
+            newest = max(newest, path.stat().st_mtime_ns)
+            try:
+                result = json.loads(path.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            if not isinstance(result, dict) or result.get("status") in LIVE_RUNNING:
+                continue  # read again once it's finished (the file changes then)
+            channel_id = result.get("channel_id")
+            if isinstance(channel_id, str) and channel_id.startswith("UC"):
+                checked.append(channel_id)
+            elif re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id := str(result.get("id") or "")):
+                to_look_up.append(video_id)
+        for i in range(0, len(to_look_up), 50):
+            found = self.api.videos(to_look_up[i : i + 50])
+            checked += [d.channel_id for d in found.values() if d.channel_id.startswith("UC")]
+        pasted: list[str] = []
+        for path in self._changed(self.s.usage_dir, "*.tsv", seen):
+            newest = max(newest, path.stat().st_mtime_ns)
+            with contextlib.suppress(OSError, KeyError), path.open(encoding="utf-8") as fh:
+                pasted += [
+                    row["key"] for row in csv.DictReader(fh, delimiter="\t")
+                    if row["kind"] == "channel_lookup" and row["extra"] == "not_in"
+                    and row["key"].startswith("UC")
+                ]  # fmt: skip
+        self.admit(checked, "live_check", now, source="visitor")
+        self.admit(pasted, "channel_lookup", now, source="visitor")
+        self.store.set("visitor_seen_ns", newest)
+        self.store.set("visitor_day", today)
+
+    @staticmethod
+    def _changed(folder: Path | None, pattern: str, since_ns: int) -> list[Path]:
+        """The files in `folder` changed after `since_ns` (their modification time)."""
+        if folder is None or not folder.is_dir():
+            return []
+        return sorted(p for p in folder.glob(pattern) if p.stat().st_mtime_ns > since_ns)
 
     def check_near_misses(self, now: float) -> None:
         """Channels found before but under v2's bar, read again monthly."""
@@ -627,7 +687,8 @@ class Collector:
         answer that couldn't settle it, when it's due (rule 2); a channel's lowest numbers
         until the filters can judge it (`KIDS_ANSWERS_MIN` answers) and, for one judged in
         but not on the site yet, until it has an upload ready for its first video, the
-        channels with the most subscribers first, as they get theirs first; then the
+        channels visitors brought in and then the most subscribers first, as they get theirs
+        first; then the
         years the channels catching up need and the years the channel-first rule fills next
         (`rule`) that have none ready. Left-out channels'
         years get `LEFT_OUT_CHECKS_PER_DAY` more a day, as their answers decide whether they
@@ -655,9 +716,10 @@ class Collector:
         for (channel_id, year), r in sorted(due.items()):
             if r["unsure"]:
                 take(channel_id, year, 1)
-        subscribers = self.store.subscribers()
+        subscribers, visitors = self.store.subscribers(), self.store.visitors()
         for channel_id, rs in sorted(
-            per_channel.items(), key=lambda item: (-subscribers.get(item[0], 0), item[0])
+            per_channel.items(),
+            key=lambda item: (item[0] not in visitors, -subscribers.get(item[0], 0), item[0]),
         ):
             answers = sum(int(r["answers"]) for r in rs)
             on_site = any(int(r["videos"]) for r in rs)

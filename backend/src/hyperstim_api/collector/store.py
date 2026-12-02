@@ -33,8 +33,9 @@ CREATE TABLE IF NOT EXISTS channels (
     video_count INTEGER,
     tier TEXT NOT NULL DEFAULT '',
     status TEXT NOT NULL,              -- in | near_miss | rejected
-    source TEXT NOT NULL,              -- v2 | discovery
-    queries TEXT NOT NULL DEFAULT '',  -- the discovery queries that found it
+    source TEXT NOT NULL,              -- v2 | discovery | visitor (decision 3)
+    queries TEXT NOT NULL DEFAULT '',  -- the discovery queries that found it; a visitor's:
+                                       -- live_check | channel_lookup
     joined_at TEXT,                    -- when it became `in` (v2's: the v2 scan)
     checked_at TEXT,                   -- last time its stats were read
     listed_at REAL,                    -- last time its newest uploads were read
@@ -394,14 +395,16 @@ class Store:
         """A channel's first video (decision 2): of the channels that are in, have no video in
         the dataset, have been judged by the filters (`KIDS_ANSWERS_MIN` answers) and aren't
         left out, the one with the most subscribers (on a tie, the lowest number) that has an
-        eligible upload not waiting for a retry; its eligible upload with the lowest number."""
+        eligible upload not waiting for a retry, the channels visitors brought in ahead of the
+        others (decision 3); its eligible upload with the lowest number."""
         row = self.db.execute(
             "SELECT u.* FROM uploads u JOIN channels c ON c.id = u.channel_id "
             "WHERE u.state = 'eligible' AND u.retry_at <= ? AND c.status = 'in' "
             f"AND u.channel_id {KEPT} AND u.channel_id NOT IN (SELECT channel_id FROM uploads "
             f"WHERE state IN {IN_STATES}) AND u.channel_id IN (SELECT channel_id FROM uploads "
             f"WHERE {ANSWERED} GROUP BY channel_id HAVING COUNT(*) >= ?) "
-            "ORDER BY COALESCE(c.subscriber_count, 0) DESC, u.r LIMIT 1",
+            "ORDER BY c.source = 'visitor' DESC, COALESCE(c.subscriber_count, 0) DESC, u.r "
+            "LIMIT 1",
             (now, KIDS_ANSWERS_MIN),
         ).fetchone()
         return _upload(row) if row else None
@@ -411,13 +414,19 @@ class Store:
         rows = self.db.execute("SELECT id, COALESCE(subscriber_count, 0) FROM channels")
         return {r[0]: int(r[1]) for r in rows}
 
+    def visitors(self) -> frozenset[str]:
+        """The channels visitors brought in (decision 3): first in the queue."""
+        rows = self.db.execute("SELECT id FROM channels WHERE source = 'visitor'")
+        return frozenset(r[0] for r in rows)
+
     def waiting_channels(self) -> list[sqlite3.Row]:
         """The channels waiting for their first video (in, none in the dataset, not left out),
-        in the order they get it: the most subscribers first (decision 2)."""
+        in the order they get it: the channels visitors brought in first (decision 3), then
+        the most subscribers first (decision 2)."""
         return self.db.execute(
-            "SELECT id, title, COALESCE(subscriber_count, 0) AS subscribers FROM channels "
+            "SELECT id, title, source, COALESCE(subscriber_count, 0) AS subscribers FROM channels "
             f"WHERE status = 'in' AND id {KEPT} AND id NOT IN (SELECT channel_id FROM uploads "
-            f"WHERE state IN {IN_STATES}) ORDER BY subscribers DESC, id"
+            f"WHERE state IN {IN_STATES}) ORDER BY source = 'visitor' DESC, subscribers DESC, id"
         ).fetchall()
 
     def ready(self, now: float) -> int:

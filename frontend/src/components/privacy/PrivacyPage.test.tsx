@@ -35,6 +35,16 @@ describe("PrivacyPage", () => {
     ).toBeInTheDocument();
   });
 
+  it("says what a check's saved results are for", () => {
+    render(<PrivacyPage />);
+    // Plan 013, decision 3: the results also bring the video's channel into the dataset.
+    expect(
+      screen.getByText(
+        "We save the results, with the video’s ID, title and channel, to make future checks faster and improve our coverage of videos and channels. They aren’t linked to you.",
+      ),
+    ).toBeInTheDocument();
+  });
+
   it("has no accessibility violations", async () => {
     vi.stubEnv("NEXT_PUBLIC_GA_ID", "G-TEST123");
     render(<PrivacyPage />);

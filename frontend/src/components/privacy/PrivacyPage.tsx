@@ -43,8 +43,8 @@ export default function PrivacyPage() {
               the download as soon as it’s done.
             </p>
             <p>
-              We save the results, with the video’s ID, title and channel, so they’re ready for the next person who
-              checks the same video. They aren’t linked to you.
+              We save the results, with the video’s ID, title and channel, to make future checks faster and improve
+              our coverage of videos and channels. They aren’t linked to you.
             </p>
             <p>
               When you play a video, YouTube may set cookies in your browser. See{" "}

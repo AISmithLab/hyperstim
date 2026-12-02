@@ -49,10 +49,12 @@ log = logging.getLogger("hyperstim_api.collector")
 
 def settings() -> Settings:
     analysis = os.environ.get("ANALYSIS_DIR", "").strip()
+    usage = os.environ.get("USAGE_DIR", "").strip()
     return Settings(
         data_dir=Path(_required("COLLECTOR_DATA_DIR")),
         clips_dir=Path(_required("COLLECTOR_CLIPS_DIR")),
         analysis_dir=Path(analysis) if analysis else None,
+        usage_dir=Path(usage) if usage else None,
         per_day=_limit("COLLECT_PER_DAY", 120),
         units_per_day=_limit("COLLECTOR_UNITS_PER_DAY", 7000),
     )
@@ -135,8 +137,15 @@ def status(s: Settings) -> str:
         r["outcome"]
         for r in store.db.execute("SELECT outcome FROM attempts WHERE at >= ?", (now - 86400,))
     )
+    sources = dict(
+        (r["source"], r["n"])
+        for r in store.db.execute(
+            "SELECT source, COUNT(*) AS n FROM channels WHERE status = 'in' GROUP BY source"
+        )
+    )
     lines = [
-        f"Channels: {channels.get('in', 0)} in, {channels.get('near_miss', 0)} near misses",
+        f"Channels: {channels.get('in', 0)} in, {channels.get('near_miss', 0)} near misses; "
+        "in by source: " + (", ".join(f"{k} {v}" for k, v in sorted(sources.items())) or "none"),
         "Uploads: " + ", ".join(f"{k} {v}" for k, v in sorted(states.items())),
         f"Added: {len(added)} in all, "
         f"{sum(a >= utc(now - 86400) for a in added)} in 24 h, "
@@ -204,10 +213,13 @@ def first_videos_line(store: Store, now: float) -> str:
 
 
 def waiting_line(store: Store) -> str:
-    """The channels waiting for their first video and the next few in line, by subscribers
-    (plan 013, decision 2)."""
+    """The channels waiting for their first video and the next few in line: visitors' first,
+    then by subscribers (plan 013, decisions 2 and 3)."""
     waiting = store.waiting_channels()
-    following = ", ".join(f"{r['title']} ({r['subscribers']:,})" for r in waiting[:WAITING_SHOWN])
+    following = ", ".join(
+        f"{r['title']} ({r['subscribers']:,}{', visitor' if r['source'] == 'visitor' else ''})"
+        for r in waiting[:WAITING_SHOWN]
+    )
     return f"Waiting for a first video: {len(waiting)} channels" + (
         f"; next: {following}" if waiting else ""
     )

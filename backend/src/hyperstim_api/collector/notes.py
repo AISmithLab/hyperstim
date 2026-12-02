@@ -31,6 +31,7 @@ NOTES: tuple[tuple[str, str | None], ...] = (
     ),
     (HELD_READY, None),
     ("Channels under 5 videos refilled first; those that can't reach 5 left out", None),
+    ("Channels of videos visitors check join, ahead of the waiting ones", None),
 )
 
 # old wording: new wording, for notes reworded after they were dated.
