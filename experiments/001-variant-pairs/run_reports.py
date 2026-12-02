@@ -51,26 +51,30 @@ def name_of(a: str, b: str, t: str) -> str:
     return f"{t}-{a}-{b}"
 
 
-def done_names(states=("ok", "failed")) -> set[str]:
-    """Reports whose latest state is one of `states` (an aborted run is taken up again)."""
-    if not LOG.exists():
+def done_names(states=("ok", "failed"), log: Path | None = None) -> set[str]:
+    """Reports whose latest state is one of `states` (an aborted run is taken up again); `log` is
+    the reports log (default LOG, part 2's)."""
+    log = log or LOG
+    if not log.exists():
         return set()
     last = {}
-    for ln in LOG.read_text().splitlines()[1:]:
+    for ln in log.read_text().splitlines()[1:]:
         f = ln.split("\t")
         last[f[1]] = f[2]
     return {n for n, s in last.items() if s in states}
 
 
 def write_log(name: str, state: str, all_signals: bool, times: dict[str, float], note: str = "",
-              mb: dict[str, float] | None = None) -> None:
-    if not LOG.exists():
-        LOG.write_text(COLUMNS + "\n")
-    elif not LOG.read_text().startswith(COLUMNS):  # the first run's log had no memory columns
-        lines = LOG.read_text().splitlines()
-        LOG.write_text("\n".join([COLUMNS, *lines[1:]]) + "\n")
+              mb: dict[str, float] | None = None, log: Path | None = None) -> None:
+    log = log or LOG
+    log.parent.mkdir(parents=True, exist_ok=True)
+    if not log.exists():
+        log.write_text(COLUMNS + "\n")
+    elif not log.read_text().startswith(COLUMNS):  # the first run's log had no memory columns
+        lines = log.read_text().splitlines()
+        log.write_text("\n".join([COLUMNS, *lines[1:]]) + "\n")
     mb = mb or {}
-    with LOG.open("a") as f:
+    with log.open("a") as f:
         f.write(f"{now()}\t{name}\t{state}\t{int(all_signals)}\t"
                 + "\t".join(f"{times.get(k, 0):.0f}" for k in STEPS) + f"\t{note[:300]}\t"
                 + "\t".join(f"{mb[k]:.0f}" if k in mb else "" for k in STEPS) + "\n")
@@ -84,7 +88,9 @@ def peak_mb(path: Path) -> float | None:
         return None
 
 
-def run_pair(a: str, b: str, t: str, k: int) -> None:
+def run_pair(a: str, b: str, t: str, k: int, log: Path | None = None) -> str:
+    """Prepare, score and report one pair; returns its state ("ok" or "failed"). `log`: the
+    reports log (default LOG, part 2's)."""
     name = name_of(a, b, t)
     all_signals = k % 10 == 9
     times: dict[str, float] = {}
@@ -96,7 +102,7 @@ def run_pair(a: str, b: str, t: str, k: int) -> None:
                              str(ROOT / "cache" / "features" / "pairs" / name)]
               + (["--all-signals"] if all_signals else []) + ["--", a, b]),
              ("report", py + [str(HERE / "build_report.py"), name])]
-    write_log(name, "start", all_signals, {})
+    write_log(name, "start", all_signals, {}, log=log)
     for step, cmd in steps:
         t0 = time.time()
         with tempfile.NamedTemporaryFile("r", suffix=".time") as tf:
@@ -114,12 +120,13 @@ def run_pair(a: str, b: str, t: str, k: int) -> None:
                        lines[-1] if lines else "")
             if res.returncode in (-9, 137) or "signal 9" in res.stderr:
                 err = "killed (out of memory?)"
-            write_log(name, "failed", all_signals, times, f"{step}: {err}", mb)
+            write_log(name, "failed", all_signals, times, f"{step}: {err}", mb, log=log)
             log_event(f"report {name} failed at {step}: {err}")
-            return
-    write_log(name, "ok", all_signals, times, "", mb)
+            return "failed"
+    write_log(name, "ok", all_signals, times, "", mb, log=log)
     log_event(f"report {name} done in {sum(times.values()) / 60:.1f} min, "
               f"peak {max(mb.values(), default=0):.0f} MB")
+    return "ok"
 
 
 # --- Downloads and overlap ---------------------------------------------------------------

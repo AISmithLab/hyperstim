@@ -147,7 +147,7 @@ th[aria-sort=ascending] .arrow, th[aria-sort=descending] .arrow { color: var(--i
       const screen = document.createElement('div'); screen.className = 'screen';
       const cap = document.createElement('figcaption'); cap.className = 'cap';
       const name = document.createElement('span');
-      name.innerHTML = '<b>#' + v.n + '</b> <span class="tag ' + (v.side === 'B' ? 'b' : 'a') + '">' + v.side + '</span>';
+      name.innerHTML = '<b>#' + v.n + '</b> ' + (v.channel ? '' : '<span class="tag ' + (v.side === 'B' ? 'b' : 'a') + '">' + v.side + '</span>');
       name.append(v.title); name.title = v.title;
       cap.append(name);
       const lf = v.link && v.link.frames;
@@ -314,10 +314,11 @@ th[aria-sort=ascending] .arrow, th[aria-sort=descending] .arrow { color: var(--i
     host.append(ax);
   }
 
+  const AUDIENCE = __AUDIENCE__;   // false on step 3's pages: views hold-out
   const COLS = [
     ['#', 'num', (v) => v.n, (v) => '#' + v.n],
     ['Title', 'text', (v) => v.title.toLowerCase(), null],
-    ['Channel', 'text', (v) => v.side, (v) => '<span class="tag ' + (v.side === 'B' ? 'b' : 'a') + '">' + v.side + '</span>' + (v.side === 'B' ? 'Kids Channel' : 'Kids TV')],
+    ['Channel', 'text', (v) => v.channel || v.side, (v) => v.channel ? esc(v.channel) : '<span class="tag ' + (v.side === 'B' ? 'b' : 'a') + '">' + v.side + '</span>' + (v.side === 'B' ? 'Kids Channel' : 'Kids TV')],
     ['Published', 'text', (v) => v.published, (v) => v.published],
     ['Length', 'num', (v) => v.measures.duration_s, (v) => v.measures.duration_s == null ? '–' : fmtT(v.measures.duration_s).replace(/\.\d\d$/, '')],
     ['Shift vs. #1', 'num', (v) => v.offset, (v) => v.offset == null ? '–' : (v.offset >= 0 ? '+' : '−') + Math.abs(v.offset).toFixed(1) + ' s'],
@@ -334,7 +335,7 @@ th[aria-sort=ascending] .arrow, th[aria-sort=descending] .arrow { color: var(--i
     ['Like rate', 'num', (v) => rateOf(v), (v) => rateOf(v) == null ? '–' : (100 * rateOf(v)).toFixed(2) + '%'],
     ['Vs. its link: picture changed', 'num', (v) => v.link && v.link.changed, (v) => v.link && v.link.changed != null ? Math.round(100 * v.link.changed) + '%' : '–'],
     ['Vs. its link: audio', 'text', (v) => v.link && v.link.audio, (v) => v.link && v.link.audio ? esc(v.link.audio) : '–'],
-  ];
+  ].filter((c) => AUDIENCE || !['Views', 'Likes', 'Like rate'].includes(c[0]));
   function rateOf(v) { return v.views && v.likes != null ? v.likes / v.views : null; }
   function num(x, d) { return x == null ? '–' : Number(x).toFixed(d); }
   function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }

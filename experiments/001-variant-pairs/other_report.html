@@ -1,0 +1,134 @@
+<title>Re-skins Elsewhere</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: step 2's page (learn_report.html): one reading column, wide tables in scroll boxes, a log-scale funnel first. */
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #18202b; --muted: #5a6575; --line: #dde2ea;
+  --accent: #2f5aae; --accent-soft: #e3eafa; --bar: #e0a526; --med: #b4532a; --med-soft: #f8e6dc;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11151c; --surface: #19202a; --fg: #e6eaf0; --muted: #9aa5b5; --line: #2c3542;
+  --accent: #8fb0ff; --accent-soft: #22304d; --bar: #e8b443; --med: #f0936a; --med-soft: #3b261d; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11151c; --surface: #19202a; --fg: #e6eaf0; --muted: #9aa5b5; --line: #2c3542;
+  --accent: #8fb0ff; --accent-soft: #22304d; --bar: #e8b443; --med: #f0936a; --med-soft: #3b261d; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.6 var(--body); }
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 44px; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.15; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2rem, 5vw, 2.9rem); letter-spacing: -0.01em; }
+h2 { font-size: 1.55rem; }
+h3 { font-size: 1.1rem; margin-top: 8px; }
+p { margin: 0; max-width: 68ch; }
+section { display: flex; flex-direction: column; gap: 14px; }
+.eyebrow { font: 500 0.78rem var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.lede { font-size: 1.15rem; color: var(--fg); }
+.muted { color: var(--muted); }
+code, .mono { font-family: var(--mono); font-size: 0.86em; }
+.funnel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px; display: grid; gap: 14px; }
+.frow { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) 7.5rem; gap: 14px; align-items: center; }
+.flabel { display: flex; flex-direction: column; min-width: 0; }
+.flabel span { color: var(--muted); font-size: 0.85rem; line-height: 1.35; }
+.ftrack { height: 18px; background: var(--accent-soft); border-radius: 3px; }
+.fbar { height: 100%; background: var(--accent); border-radius: 3px; }
+.fnum { font: 500 0.95rem var(--mono); text-align: right; font-variant-numeric: tabular-nums; }
+.scale { font: 0.78rem var(--mono); color: var(--muted); }
+@media (max-width: 640px) { .frow { grid-template-columns: 1fr auto; } .ftrack { grid-column: 1 / -1; grid-row: 2; } }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.fact { border-top: 3px solid var(--bar); padding-top: 10px; display: flex; flex-direction: column; gap: 4px; }
+.fact b { font: 600 1.5rem var(--display); }
+.fact span { color: var(--muted); font-size: 0.92rem; line-height: 1.4; }
+.tw { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 600 0.75rem var(--body); text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); white-space: nowrap; }
+td { font-variant-numeric: tabular-nums; }
+tbody tr:last-child td { border-bottom: 0; }
+details { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+details summary { cursor: pointer; padding: 10px 14px; font-weight: 600; }
+details summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+details .tw { border: 0; border-top: 1px solid var(--line); border-radius: 0 0 8px 8px; }
+.pairs { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.pair { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.imgs img { width: 100%; border-radius: 4px; aspect-ratio: 16 / 9; object-fit: cover; background: var(--line); }
+figcaption { font-size: 0.85rem; line-height: 1.4; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+figcaption .t { color: var(--muted); overflow-wrap: anywhere; }
+figcaption code { color: var(--muted); font-size: 0.75rem; overflow-wrap: anywhere; }
+.chip { display: inline-block; font: 600 0.72rem var(--body); letter-spacing: 0.03em; padding: 1px 8px; border-radius: 99px; width: fit-content; }
+.chip.med { background: var(--med-soft); color: var(--med); }
+.chip.same { background: var(--accent-soft); color: var(--accent); }
+pre { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; overflow-x: auto; font: 0.82rem/1.5 var(--mono); margin: 0; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.cols > * { min-width: 0; }
+ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 4px; }
+.rec { background: var(--accent-soft); border-radius: 10px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; }
+.rec ol { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 8px; max-width: 72ch; }
+.fam { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+.vers { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.ver { display: flex; flex-direction: column; gap: 4px; min-width: 0; font-size: 0.85rem; line-height: 1.35; }
+.ver .imgs img { aspect-ratio: 16 / 9; }
+.ver .t { overflow-wrap: anywhere; }
+.ver .d { color: var(--muted); font: 0.75rem var(--mono); }
+.note { color: var(--muted); font-size: 0.85rem; }
+.chan { display: flex; flex-direction: column; gap: 12px; }
+.chan h3 { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+.chan h3 span { font: 400 0.85rem var(--body); color: var(--muted); }
+</style>
+
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:12px">
+  <div class="eyebrow">Experiment 001 · Search other channels · Step 3</div>
+  <h1>Do other studios re-skin?</h1>
+  <p class="lede">$lede</p>
+  <p class="muted">Within one channel only, as $pct_within of the seed channels' re-skins were. Channels are searched whole, best expected yield first, in batches. A pair counts as a re-skin when the agent labels it so with confidence 0.7 or more from the thumbnails and auto-frames; downloaded pairs are also checked for shared footage. Views are left out: these families are the hold-out set for the views test. Updated $at.</p>
+</header>
+
+<section>
+  <h2>Where the search stands</h2>
+  <div class="funnel" role="img" aria-label="Counts after each stage, on a log scale">
+    $funnel
+    <div class="scale">Bar length on a log scale.</div>
+  </div>
+  <div class="facts">$facts</div>
+</section>
+
+<section>
+  <h2>Re-skin families by channel</h2>
+  <p>$fam_intro</p>
+  $channels
+</section>
+
+<section>
+  <h2>Channels searched</h2>
+  <p>Every channel whose thumbnails are in, with what the agent found. A channel stops when its first $first_look pairs hold no re-skin, after $stop_misses in a row without one, or at $cap pairs in this first pass.</p>
+  <div class="tw"><table><thead><tr><th>Batch</th><th>Channel</th><th>Videos</th><th>Pairs after screens</th><th>Labelled</th><th>Re-skins</th><th>Agent</th></tr></thead><tbody>$searched_rows</tbody></table></div>
+</section>
+
+<section>
+  <h2>What the agent saw</h2>
+  <p>Labels of all reviewed pairs (confidence 0.7 or more), so the re-skins can be read against what else looks alike in these channels.</p>
+  <div class="tw"><table><thead><tr><th>Label</th><th>Pairs</th></tr></thead><tbody>$label_rows</tbody></table></div>
+</section>
+
+<section>
+  <h2>Batches and where to start again</h2>
+  <p>Each batch is a set of whole channels, about $batch_videos videos needing thumbnails, taken from the best-ranked channels not searched yet when the previous batch's images were done. A stopped run starts again from the first batch not finished; channels outside every batch are not searched yet.</p>
+  <div class="tw"><table><thead><tr><th>Batch</th><th>Channels</th><th>Videos</th><th>Created</th><th>Images done</th><th>Agent done</th></tr></thead><tbody>$batch_rows</tbody></table></div>
+</section>
+
+<section>
+  <h2>Limits</h2>
+  <ul>
+    <li>The screens were fit on one studio's re-skins. Other studios may re-skin with new titles or redrawn shots and fall below the cut-offs, so missing pairs are expected; the agent's labels and the downloads decide what counts.</li>
+    <li>Only videos with a title neighbour in their channel, made for kids, not live and not compilations, are compared. Medleys (a song re-skinned inside a longer video) are out.</li>
+    <li>Next, step 4: the same comparison across an owner's channels. Inventories, thumbnail embeddings and outlines are kept per video for it.</li>
+  </ul>
+</section>
+</div>
