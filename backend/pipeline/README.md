@@ -9,7 +9,7 @@ Copied from the research repo (`AISmithLab/HyperStimulation`, `code/pipeline/`, 
 | `63_classify_categories.py` | v2's category classifier: title, then tags, then description, matched against one keyword set (commit `615cfad`). The collector imports its `classify()`; a video no keyword places gets no category. | None. |
 | `config.yaml` | Output and clip folders, read by `04_extract_features_v2.py`. | Only those two keys; the research config also holds collection settings. |
 
-Python dependencies are in `../pyproject.toml` at the research pipeline's exact pins; ffmpeg/ffprobe 6.1.1 and deno are system tools (see `../README.md`). Both scripts read a manifest TSV with at least a `video_id` column.
+Python dependencies are in `../pyproject.toml` at the research pipeline's exact pins, except yt-dlp: it's upgraded when YouTube changes break it, still pinned exactly (plan 002), since it only fetches YouTube's own file and doesn't change the clip; ffmpeg/ffprobe 6.1.1 and deno are system tools (see `../README.md`). Both scripts read a manifest TSV with at least a `video_id` column.
 
 ## Usage
 

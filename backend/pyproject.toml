@@ -9,11 +9,13 @@ dependencies = [
     "uvicorn>=0.32",
     # Analysis pipeline (pipeline/). Pinned exactly like the research pipeline's
     # requirements.txt: feature values only match the dataset's if the decode
-    # stack is identical.
+    # stack is identical. yt-dlp is the exception (plan 002): it only fetches
+    # YouTube's own format-18 file, so it's upgraded when YouTube breaks it,
+    # still pinned exactly.
     "numpy==2.4.3",
     "opencv-python-headless==4.13.0.92",
     "PyYAML==6.0.1",
-    "yt-dlp==2026.8.19",
+    "yt-dlp==2026.11.23",
 ]
 
 [dependency-groups]
