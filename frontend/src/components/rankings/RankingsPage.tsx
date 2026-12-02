@@ -162,7 +162,7 @@ export default function RankingsPage() {
 
   // A link in the search that can't be searched for (wrong kind, a lookup running or failed).
   const [notice, setNotice] = useState<Notice>(null);
-  // "Clear search" empties the field too, also when the URL has no search to clear.
+  // The search box's × empties the field too, also when the URL has no search to clear.
   const [clears, setClears] = useState(0);
   const clearSearch = () => {
     setClears((n) => n + 1);
@@ -180,7 +180,7 @@ export default function RankingsPage() {
         aria-label="Rankings"
         className="relative mt-8 rounded-[2rem] border border-navy/15 bg-white px-4 py-8 sm:px-8 md:mt-0"
       >
-        <Controls state={state} update={update} onNotice={setNotice} clears={clears} />
+        <Controls state={state} update={update} onNotice={setNotice} clears={clears} onClear={clearSearch} />
 
         <p role="status" className="sr-only">
           {notice?.kind === "busy" ? LOOKING_UP : result.status === "loading" ? "Loading rankings…" : ""}
@@ -192,9 +192,6 @@ export default function RankingsPage() {
         {message ? (
           <div className={MESSAGE_BOX}>
             <p aria-live="polite">{message}</p>
-            <button type="button" onClick={clearSearch} className={`mt-3 ${OUTLINED_BUTTON}`}>
-              Clear search
-            </button>
           </div>
         ) : result.status === "error" && !result.stale ? (
           <div className={MESSAGE_BOX}>
@@ -204,7 +201,7 @@ export default function RankingsPage() {
             </button>
           </div>
         ) : result.status === "success" && !result.stale && result.data.total === 0 ? (
-          <NoMatch state={state} onClear={clearSearch} />
+          <NoMatch state={state} />
         ) : (
           <div
             aria-busy={result.status !== "success" || result.stale || notice?.kind === "busy"}
@@ -307,11 +304,13 @@ function Controls({
   update,
   onNotice,
   clears,
+  onClear,
 }: {
   state: RankingState;
   update: (change: Partial<RankingState>, how?: "push" | "replace") => void;
   onNotice: (notice: Notice) => void;
   clears: number;
+  onClear: () => void;
 }) {
   const onSearch = useCallback((q: string) => update({ q }, "replace"), [update]);
   return (
@@ -325,7 +324,14 @@ function Controls({
           onChange={(view) => update({ view })}
           className="shrink-0"
         />
-        <SearchBox value={state.q} view={state.view} onSearch={onSearch} onNotice={onNotice} clears={clears} />
+        <SearchBox
+          value={state.q}
+          view={state.view}
+          onSearch={onSearch}
+          onNotice={onNotice}
+          clears={clears}
+          onClear={onClear}
+        />
       </div>
 
       {/* Chips from `sm`, a select below. CSS picks, so nothing flashes on load. */}
@@ -430,18 +436,20 @@ function SearchBox({
   onSearch,
   onNotice,
   clears,
+  onClear,
 }: {
   value: string;
   view: View;
   onSearch: (q: string) => void;
   onNotice: (notice: Notice) => void;
   clears: number;
+  onClear: () => void;
 }) {
   const [text, setText] = useState(value);
   const [seen, setSeen] = useState(value);
   // Searches sent to the URL that it hasn't caught up with yet. When the URL reaches one, that's
-  // our own echo and the field keeps what was typed since; any other URL value (Back, "Clear
-  // search") replaces the field. Without this, letters typed while the URL caught up were lost.
+  // our own echo and the field keeps what was typed since; any other URL value (Back, the ×)
+  // replaces the field. Without this, letters typed while the URL caught up were lost.
   const [pending, setPending] = useState<string[]>([]);
   // The channel link being looked up, and whether the last change was a paste.
   const [linkToFind, setLinkToFind] = useState<string | null>(null);
@@ -537,6 +545,12 @@ function SearchBox({
   useEffect(syncScroll, [text]);
 
   const label = view === "videos" ? "Search videos" : "Search channels";
+  // Our own clear button, not the browser's built-in one (see the backdrop below).
+  const clearable = text !== "";
+  const clear = () => {
+    onClear();
+    inputRef.current?.focus();
+  };
   return (
     <form role="search" onSubmit={submit} className="flex w-full items-center gap-1 md:max-w-md">
       <div className="relative min-w-0 flex-1">
@@ -544,11 +558,12 @@ function SearchBox({
           {label}
         </label>
         {/* Behind the input: its text, transparent, with the filters marked; clipped and scrolled as the input's text is.
-            The input has no built-in clear button, which would narrow its text and put the marks out of line. */}
+            The input has no built-in clear button, which would narrow its text and put the marks out of line;
+            our × sits in the input's right padding instead, so both keep the same text area. */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-full border-2 border-transparent bg-white">
           <div
             ref={backdropRef}
-            className="absolute inset-y-0 right-5 left-12 overflow-hidden leading-[2.75rem] whitespace-pre text-transparent"
+            className={`absolute inset-y-0 left-12 overflow-hidden leading-[2.75rem] whitespace-pre text-transparent ${clearable ? "right-14" : "right-5"}`}
           >
             <Highlighted text={text} marks={parseSearch(text).tokens} />
           </div>
@@ -583,8 +598,20 @@ function SearchBox({
           onSelect={syncScroll}
           placeholder={view === "videos" ? "Title, channel, or video link…" : "Channel name or link…"}
           autoComplete="off"
-          className="relative h-12 w-full rounded-full border-2 border-navy bg-transparent pr-5 pl-12 text-navy placeholder:text-ink/70 [&::-webkit-search-cancel-button]:hidden focus:shadow-[0_0_0_5px_var(--color-sunny)] focus:outline-none"
+          className={`relative h-12 w-full rounded-full border-2 border-navy bg-transparent pl-12 text-navy placeholder:text-ink/70 [&::-webkit-search-cancel-button]:hidden focus:shadow-[0_0_0_5px_var(--color-sunny)] focus:outline-none ${clearable ? "pr-14" : "pr-5"}`}
         />
+        {clearable && (
+          <button
+            type="button"
+            onClick={clear}
+            aria-label="Clear search"
+            className="absolute top-1/2 right-0.5 flex size-11 -translate-y-1/2 items-center justify-center rounded-full text-navy hover:bg-sky"
+          >
+            <svg aria-hidden="true" viewBox="0 0 20 20" className="size-5 fill-none stroke-current stroke-2">
+              <path d="M5 5l10 10M15 5L5 15" strokeLinecap="round" />
+            </svg>
+          </button>
+        )}
       </div>
       <InfoTip id="search-info" label="How to search">
         <p>Search by title or channel, or paste a YouTube link. Filters:</p>
@@ -624,7 +651,7 @@ function Highlighted({ text, marks }: { text: string; marks: TokenSpan[] }) {
   return <>{parts}</>;
 }
 
-function NoMatch({ state, onClear }: { state: RankingState; onClear: () => void }) {
+function NoMatch({ state }: { state: RankingState }) {
   const label = categoryLabel(state.category)?.toLowerCase();
   const things = `${label ? `${label} ` : ""}${VIEWS[state.view].noun}`;
   // A pasted link (searched by its ID) that isn't ranked: say why. With a category, the category may hide it.
@@ -632,23 +659,18 @@ function NoMatch({ state, onClear }: { state: RankingState; onClear: () => void 
   const linked = !state.category && !addedText && isLinkId(state);
   const filtered = `${things}${addedText ? ` ${addedText}` : ""}`;
   if (!words) {
-    if (!addedText) return <p className={MESSAGE_BOX}>No {things} yet.</p>;
-    return (
-      <div className={MESSAGE_BOX}>
-        <p>No {filtered}.</p>
-        <button type="button" onClick={onClear} className={`mt-3 ${OUTLINED_BUTTON}`}>
-          Clear search
-        </button>
-      </div>
-    );
+    return <p className={MESSAGE_BOX}>{addedText ? `No ${filtered}.` : `No ${things} yet.`}</p>;
   }
+  // The search box's × clears the search, so each message has at most one action: here, the live check.
   return (
     <div className={MESSAGE_BOX}>
       {linked && state.view === "videos" ? (
-        <p>
-          This video isn’t in our dataset.{" "}
-          <TextLink href={videoHref(words)}>Check it</TextLink>
-        </p>
+        <>
+          <p>This video isn’t in our dataset.</p>
+          <Link href={videoHref(words)} className={`mt-3 inline-flex items-center ${OUTLINED_BUTTON}`}>
+            Check this video&nbsp;<span aria-hidden="true">→</span>
+          </Link>
+        </>
       ) : linked ? (
         <UnrankedChannel id={words} />
       ) : (
@@ -656,9 +678,6 @@ function NoMatch({ state, onClear }: { state: RankingState; onClear: () => void 
           No {filtered} match “{words}”.
         </p>
       )}
-      <button type="button" onClick={onClear} className={`mt-3 ${OUTLINED_BUTTON}`}>
-        Clear search
-      </button>
     </div>
   );
 }
@@ -672,14 +691,6 @@ function UnrankedChannel({ id }: { id: string }) {
   const { name, inDataset } = found.data;
   if (!inDataset) return <p>{name ?? "This channel"} isn’t in our dataset yet.</p>;
   return <p>No channels match “{id}”.</p>;
-}
-
-function TextLink({ href, children }: { href: string; children: ReactNode }) {
-  return (
-    <Link href={href} className="font-bold text-navy underline decoration-2 underline-offset-4 hover:decoration-sunny">
-      {children}&nbsp;<span aria-hidden="true">→</span>
-    </Link>
-  );
 }
 
 /** A measurement's tile, or a dash with the reason it has no value. */

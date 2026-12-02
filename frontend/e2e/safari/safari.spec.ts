@@ -66,7 +66,8 @@ test.describe("every tap reaches the control under it", () => {
   });
 
   test("rankings, videos and channels", async ({ page }) => {
-    for (const path of ["/rankings/", "/rankings/?view=channels"]) {
+    // With a search, the box shows its × (plan 007).
+    for (const path of ["/rankings/", "/rankings/?view=channels", "/rankings/?view=videos&q=category%3Amusic%20truck"]) {
       await page.goto(path);
       await expect(page.getByText(/^Showing 1–/)).toBeVisible();
       expect(await coveredControls(page), path).toEqual([]);

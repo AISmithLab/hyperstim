@@ -81,6 +81,23 @@ test.describe("rankings", () => {
       .toEqual([true, true]);
   });
 
+  test("a video link not in the dataset offers its check, and the × clears the search by keyboard", async ({ page }) => {
+    // A well-formed ID that isn't in the dataset. The check itself isn't run: it would download the video.
+    const id = "zzzzzzzzzz0";
+    await page.goto("/rankings/?view=videos");
+    const search = page.getByRole("searchbox", { name: "Search videos" });
+    await search.fill(`https://www.youtube.com/watch?v=${id}`);
+    await expect(page.getByText("This video isn’t in our dataset.")).toBeVisible();
+    await expect(page.getByRole("link", { name: "Check this video" })).toHaveAttribute("href", new RegExp(`id=${id}$`));
+
+    await tabTo(page, page.getByRole("button", { name: "Clear search" }));
+    await page.keyboard.press("Enter");
+    await expect(search).toHaveValue("");
+    await expect(search).toBeFocused();
+    await expect(page.getByRole("button", { name: "Clear search" })).toHaveCount(0);
+    await expect(results(page).getByRole("link").first()).toBeVisible();
+  });
+
   test("opens on channels, switches to videos, and opens a channel", async ({ page, request }) => {
     const [channel] = await topChannels(request);
     await page.goto("/rankings/");

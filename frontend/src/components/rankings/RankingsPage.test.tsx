@@ -498,17 +498,39 @@ describe("RankingsPage", () => {
     expect(orderButton("narrow")).toHaveTextContent("Least stimulating first");
   });
 
-  it("shows a message with a clear button when nothing matches", async () => {
+  it("says when nothing matches, and the search box's × clears the search", async () => {
     const user = userEvent.setup();
     vi.mocked(getVideos).mockResolvedValue({ items: [], total: 0, asOf: "2026-10-26T00:00:00Z" });
     open("q=xyz&category=gaming");
 
-    expect(await screen.findByText("No gaming videos match “xyz”.")).toBeInTheDocument();
+    const message = await screen.findByText("No gaming videos match “xyz”.");
     expect(screen.queryByRole("navigation", { name: "Pages" })).not.toBeInTheDocument();
+    // The × is the one way to clear: the message has no button of its own.
+    expect(within(message.parentElement!).queryByRole("button")).not.toBeInTheDocument();
+    expect(screen.getAllByRole("button", { name: "Clear search" })).toHaveLength(1);
 
     // The box holds the category filter too, so clearing it shows everything.
     await user.click(screen.getByRole("button", { name: "Clear search" }));
     expect(lastCall(url.push)).toBe("/rankings?view=videos");
+    expect(screen.getByRole("searchbox")).toHaveFocus();
+  });
+
+  it("shows the search box's × only while the box has text, in both views", async () => {
+    const user = userEvent.setup();
+    open();
+    const clearButton = () => screen.queryByRole("button", { name: "Clear search" });
+    expect(clearButton()).not.toBeInTheDocument();
+    await user.type(screen.getByRole("searchbox", { name: "Search videos" }), "t");
+    expect(clearButton()).toBeInTheDocument();
+    await user.click(clearButton()!);
+    expect(screen.getByRole("searchbox")).toHaveValue("");
+    expect(clearButton()).not.toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Channels" }));
+    await user.type(screen.getByRole("searchbox", { name: "Search channels" }), "t");
+    expect(clearButton()).toBeInTheDocument();
+    await user.keyboard("{Backspace}");
+    expect(clearButton()).not.toBeInTheDocument();
   });
 
   describe("links in the search", () => {
@@ -533,8 +555,11 @@ describe("RankingsPage", () => {
     it("says when a linked video isn't in our dataset, with a way to check it", async () => {
       vi.mocked(getVideos).mockResolvedValue(nothing);
       open(`q=${VIDEO_ID}`);
-      expect(await screen.findByText(/This video isn’t in our dataset\./)).toBeInTheDocument();
-      expect(screen.getByRole("link", { name: /Check it/ })).toHaveAttribute("href", `/video?id=${VIDEO_ID}`);
+      const message = await screen.findByText("This video isn’t in our dataset.");
+      // Checking it is the box's one action; the search box's × clears the search.
+      const box = message.parentElement!;
+      expect(within(box).getByRole("link", { name: "Check this video" })).toHaveAttribute("href", `/video?id=${VIDEO_ID}`);
+      expect(within(box).queryByRole("button")).not.toBeInTheDocument();
     });
 
     it("searches a channel-ID link without a lookup", async () => {
@@ -580,7 +605,7 @@ describe("RankingsPage", () => {
       expect(lookupChannel).toHaveBeenCalledWith(`https://www.youtube.com/channel/${CHANNEL_ID}`);
     });
 
-    it("says when a link is the wrong kind, and Clear search empties the field", async () => {
+    it("says when a link is the wrong kind, and the × empties the field", async () => {
       const user = userEvent.setup();
       open();
       const box = screen.getByRole("searchbox");
