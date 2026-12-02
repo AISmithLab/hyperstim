@@ -1,0 +1,16 @@
+[
+ {
+  "a": "t4g4U4vaCd0",
+  "b": "xcSFSsSxiCQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same thumbnail; frames show different scenes"
+ },
+ {
+  "a": "tAgbdVie8Lk",
+  "b": "xcSFSsSxiCQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same thumbnail; frames show different scenes"
+ }
+]

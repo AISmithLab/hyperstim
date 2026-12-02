@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FTlaZIxlbxs",
+  "b": "lGdX9kv6uHE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Minecraft exercise episodes; different setting and moves"
+ },
+ {
+  "a": "_aRFMnevYyQ",
+  "b": "AIsvW_ISeMY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "exercise shorts on one template; different background, outfit and moves"
+ },
+ {
+  "a": "tofBq4jKz5E",
+  "b": "AIsvW_ISeMY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "exercise shorts on one template; different background, outfit and moves"
+ },
+ {
+  "a": "wFK81azi-QM",
+  "b": "Ruf7UUh-O9w",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same outfit and title card, different background; poses look different"
+ },
+ {
+  "a": "tofBq4jKz5E",
+  "b": "_aRFMnevYyQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "exercise shorts on one template; different background, outfit and moves"
+ },
+ {
+  "a": "ETC8wGVapLE",
+  "b": "IaUuybntumk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "exercise shorts on one template; different background, outfit and moves"
+ },
+ {
+  "a": "RQagv76Y5CE",
+  "b": "mpYKsZzkmHI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "exercise shorts on one template; different background, outfit and moves"
+ },
+ {
+  "a": "WwdwPVO9DZI",
+  "b": "2F-RWjKY7Og",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "exercise shorts on one template; different background, outfit and moves"
+ },
+ {
+  "a": "TU4JiNn2x1k",
+  "b": "AIsvW_ISeMY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "exercise shorts on one template; different background, outfit and moves"
+ },
+ {
+  "a": "SSVYnv7e3vQ",
+  "b": "vmmAPLo_uAY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "exercise shorts on one template; different background, outfit and moves"
+ }
+]

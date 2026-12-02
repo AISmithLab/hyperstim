@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5P2RdxJXc-w",
+  "b": "38mn4NDksqM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same Jill princess series characters, different songs and scenes"
+ },
+ {
+  "a": "6hUGg8dJQig",
+  "b": "En9FUYm0T8M",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shots at 1/4 and 1/2 with small differences; different food close-up at 3/4, caption placement differs; same length"
+ },
+ {
+  "a": "1I_drh4efYo",
+  "b": "RIh5Nrsf_24",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same shots and lyric captions at all three points; new thumbnail and title"
+ },
+ {
+  "a": "1EZuqrCux5w",
+  "b": "rpvWUIrmNFE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical Short frames at all three points; only title differs"
+ },
+ {
+  "a": "sKVqihRC4tA",
+  "b": "WwYu1sNpG58",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same Short; 1/4 and 1/2 identical, 3/4 shows a different chef shot (alone vs holding baby)"
+ },
+ {
+  "a": "xYFuA5NZK_o",
+  "b": "ilxrofzfRS4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical Short frames at all three points; new title"
+ },
+ {
+  "a": "QuQCLcEnB4A",
+  "b": "iXssEZrqo7k",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same table-manners pasta song setting and thumbnail art, but frames show different shots and lyrics; 3 s longer"
+ },
+ {
+  "a": "5P2RdxJXc-w",
+  "b": "R1_5cfpGPlg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same Little Angel series characters, different songs and scenes"
+ },
+ {
+  "a": "38mn4NDksqM",
+  "b": "puNCaO5e0_w",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same Jill series characters, different songs (best friend vs ice cream)"
+ },
+ {
+  "a": "Gk2lrzs-iuU",
+  "b": "OMRPE9tvrZk",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same shots and captions at all points with slight timing offset; B 3 s longer, new thumbnail and title"
+ }
+]

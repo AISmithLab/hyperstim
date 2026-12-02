@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WJaiP7_hp5I",
+  "b": "34SueWZc3FY",
+  "label": "captions",
+  "confidence": 0.75,
+  "note": "same shots and timing; karaoke version adds lyrics captions"
+ },
+ {
+  "a": "6-Zm-wyMmnw",
+  "b": "1oEetiZu9y8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same counting song structure, aliens on bed vs birds in nest, different animation"
+ },
+ {
+  "a": "R3SnsHR9RZ8",
+  "b": "7NxaqBM7B6Y",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same short frames, bed scene with aliens; part of Ten in the Bed shorts"
+ },
+ {
+  "a": "OuSQC8W_i8c",
+  "b": "7NxaqBM7B6Y",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "frames look identical to B; may be a different number segment of the same series"
+ },
+ {
+  "a": "UHkg7QP882I",
+  "b": "kTiQLyIYvjs",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "likely karaoke version with lyrics captions; frames at different moments, lengths differ by 5 s"
+ },
+ {
+  "a": "kydblHjXIII",
+  "b": "9k-0Ag4-UQs",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "sleepy bird characters, night scene vs daytime, different animation"
+ },
+ {
+  "a": "DD9IQUMop2c",
+  "b": "b4_-hXluqJU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same jumping-on-bed song, monkeys vs aliens, different sets and animation"
+ },
+ {
+  "a": "HyqWkYtqaYY",
+  "b": "kwU36rjV8DY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same short"
+ },
+ {
+  "a": "7GHPVaS_PRc",
+  "b": "875YTgYOyQI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same short"
+ },
+ {
+  "a": "b4_-hXluqJU",
+  "b": "6-Zm-wyMmnw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same doctor and bed shots, but 1/4 frame differs; possibly reordered or offset"
+ }
+]

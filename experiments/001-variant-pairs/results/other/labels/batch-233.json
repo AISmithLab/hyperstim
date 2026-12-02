@@ -1,0 +1,436 @@
+[
+ {
+  "a": "oxU0JZp-Um0",
+  "b": "kqDsWVuLQik",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same dance shots, frames line up; only title differs"
+ },
+ {
+  "a": "WsQNX0iYGFc",
+  "b": "BjXdZ4MwSPY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same farm song shots partly; butterfly/robot bunny shots in A vs farmer boy shots in B"
+ },
+ {
+  "a": "kqDsWVuLQik",
+  "b": "yzDQut1j2P0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same dance shots, frames line up; only title differs"
+ },
+ {
+  "a": "AV2-GcC7wCQ",
+  "b": "l_1HGgt_XP4",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same spooky night shots, timing shifted"
+ },
+ {
+  "a": "LIqE6ZKlTfY",
+  "b": "zhcA53nahjM",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots of boy, dog and first-aid kit, timing shifted"
+ },
+ {
+  "a": "rVH_xtHXo0I",
+  "b": "UPQnK1Lf6XA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames; new thumbnail and logo"
+ },
+ {
+  "a": "vm2pv78W7h4",
+  "b": "uqXvCtzfjjw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same robo sheep shots at 1/2 and 3/4, a different shot at 1/4"
+ },
+ {
+  "a": "PV_YTM3JCsw",
+  "b": "9fYArhtCtl4",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same dance shots, frames line up; only title differs"
+ },
+ {
+  "a": "UPQnK1Lf6XA",
+  "b": "lCvlNa7Mm4A",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same finger family frames except one shot swapped"
+ },
+ {
+  "a": "kHM1ykOuf8k",
+  "b": "u0HX2nAWUyI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Wheels on the bus shorts with different shots"
+ },
+ {
+  "a": "VKlF7X6kzFs",
+  "b": "3OUnu_mzHA0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "dentist short: boy shots in A, girl shots in B, shared tooth shots"
+ },
+ {
+  "a": "-oMT11AltgI",
+  "b": "7NfW79BwVoA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same dance shots, frames line up; only title differs"
+ },
+ {
+  "a": "wUyBovyT9qs",
+  "b": "yzDQut1j2P0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same girl dance shots, timing shifted"
+ },
+ {
+  "a": "kqDsWVuLQik",
+  "b": "vxF1jwhkDa4",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B is a 10 s cut with an extra bear drum shot"
+ },
+ {
+  "a": "CMcvSmwuAmQ",
+  "b": "oxU0JZp-Um0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same dance, A adds close-up shots"
+ },
+ {
+  "a": "wUyBovyT9qs",
+  "b": "oxU0JZp-Um0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same girl dance shots, timing shifted"
+ },
+ {
+  "a": "vm2pv78W7h4",
+  "b": "WT8nnn6xfno",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same robo sheep shots at 1/2 and 3/4, a different shot at 1/4"
+ },
+ {
+  "a": "iCtCy9idxjA",
+  "b": "CMcvSmwuAmQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same dance, A adds close-up shots"
+ },
+ {
+  "a": "lUKrryDFM20",
+  "b": "lNX0Pc_7vSA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "knock knock: shared boy and skeleton shots, some shots differ"
+ },
+ {
+  "a": "ZrpU5sW6RsI",
+  "b": "IlB44xhyDWw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "boo boo song with different character shots"
+ },
+ {
+  "a": "fMVSjPZcJ0g",
+  "b": "Q0CVrbdGWuI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "wUyBovyT9qs",
+  "b": "iCtCy9idxjA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same girl dance shots, timing shifted"
+ },
+ {
+  "a": "3Aqc8qPohDI",
+  "b": "_kMLDchgnE8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "robo sheep song with goat robot vs bunny robot, different shots"
+ },
+ {
+  "a": "CMcvSmwuAmQ",
+  "b": "yzDQut1j2P0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same dance, A adds close-up shots"
+ },
+ {
+  "a": "iCtCy9idxjA",
+  "b": "qohs9Xls2yw",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same girl dance shots, timing shifted"
+ },
+ {
+  "a": "-oMT11AltgI",
+  "b": "SE7DPk3odAo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family shorts: shared girl shot, then bee vs bear shots"
+ },
+ {
+  "a": "qohs9Xls2yw",
+  "b": "yzDQut1j2P0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same girl dance shots, timing shifted"
+ },
+ {
+  "a": "wUyBovyT9qs",
+  "b": "apVbt55CZ20",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same girl dance, one is a shorter cut"
+ },
+ {
+  "a": "fMVSjPZcJ0g",
+  "b": "ZYF7iOr7-TI",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same bus-stop and bus shots redone as a Halloween night version with costumed characters; shorter"
+ },
+ {
+  "a": "iCtCy9idxjA",
+  "b": "apVbt55CZ20",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same girl dance shots, timing shifted"
+ },
+ {
+  "a": "l4U_IkIB0b0",
+  "b": "RQroth0Z06I",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "farm song: shared boy and cat shots, fox vs dog shot swapped"
+ },
+ {
+  "a": "-oMT11AltgI",
+  "b": "An51Is9a624",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family shorts: shared girl shot, then bee vs bear shots"
+ },
+ {
+  "a": "Q0CVrbdGWuI",
+  "b": "ZYF7iOr7-TI",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same bus-stop and bus shots redone as a Halloween night version with costumed characters; shorter"
+ },
+ {
+  "a": "qohs9Xls2yw",
+  "b": "oxU0JZp-Um0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same girl dance shots, timing shifted"
+ },
+ {
+  "a": "hwqnrUF5SSs",
+  "b": "_kMLDchgnE8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "robo sheep song with goat robot vs bunny robot, different shots"
+ },
+ {
+  "a": "SE7DPk3odAo",
+  "b": "ersOCjyySq0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family shorts: shared girl shot, then bee vs bear shots"
+ },
+ {
+  "a": "FuRIy2iIS5k",
+  "b": "3Aqc8qPohDI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "robo sheep song with goat robot vs bunny robot, different shots"
+ },
+ {
+  "a": "zagQTBifY5A",
+  "b": "Q0CVrbdGWuI",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same bus-stop and bus shots redone as a Halloween night version with costumed characters; shorter"
+ },
+ {
+  "a": "adB-NodXYe4",
+  "b": "SE7DPk3odAo",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same girl and bear shots, timing shifted"
+ },
+ {
+  "a": "rFSsjYI76S0",
+  "b": "kHM1ykOuf8k",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Wheels on the bus shorts with different shots"
+ },
+ {
+  "a": "zagQTBifY5A",
+  "b": "BQg_re9IjlU",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same bus-stop and bus shots redone as a Halloween night version with costumed characters; shorter"
+ },
+ {
+  "a": "dSd3xLX0cLI",
+  "b": "pBvjeZobt20",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "little puppy song with different shots"
+ },
+ {
+  "a": "B9f6kzfvMTU",
+  "b": "IMtcx_86J04",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Old MacDonald shorts with different animal shots"
+ },
+ {
+  "a": "adB-NodXYe4",
+  "b": "ersOCjyySq0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family shorts: shared girl shot, then bee vs bear shots"
+ },
+ {
+  "a": "_kMLDchgnE8",
+  "b": "zD1qREdvgLc",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "robot bunny shots shared, sheep/car shots differ"
+ },
+ {
+  "a": "fMVSjPZcJ0g",
+  "b": "zagQTBifY5A",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same bus-stop and bus shots redone as a Halloween night version with costumed characters; shorter"
+ },
+ {
+  "a": "kHM1ykOuf8k",
+  "b": "A8QT1NpiVgY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Wheels on the bus shorts with different shots"
+ },
+ {
+  "a": "3Aqc8qPohDI",
+  "b": "Wjdn9YCGT40",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "robo sheep song with goat robot vs bunny robot, different shots"
+ },
+ {
+  "a": "dSd3xLX0cLI",
+  "b": "g8W0HENi968",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "little puppy song with different shots"
+ },
+ {
+  "a": "bEW30YYNZcY",
+  "b": "F2NNVL7r3Yk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "little puppy song with different shots"
+ },
+ {
+  "a": "rFSsjYI76S0",
+  "b": "u0HX2nAWUyI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Wheels on the bus shorts with different shots"
+ },
+ {
+  "a": "A8QT1NpiVgY",
+  "b": "u0HX2nAWUyI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Wheels on the bus shorts with different shots"
+ },
+ {
+  "a": "apVbt55CZ20",
+  "b": "oxU0JZp-Um0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same girl dance, one is a shorter cut"
+ },
+ {
+  "a": "pBvjeZobt20",
+  "b": "bEW30YYNZcY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "little puppy song with different shots"
+ },
+ {
+  "a": "g8W0HENi968",
+  "b": "bEW30YYNZcY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "little puppy song with different shots"
+ },
+ {
+  "a": "WGb5KpzIWXY",
+  "b": "A8QT1NpiVgY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Wheels on the bus shorts with different shots"
+ },
+ {
+  "a": "l4U_IkIB0b0",
+  "b": "YW5Ig8-EAMs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "farm song: shared boy and cat shots, fox vs dog shot swapped"
+ },
+ {
+  "a": "BQg_re9IjlU",
+  "b": "ZYF7iOr7-TI",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same bus-stop and bus shots redone as a Halloween night version with costumed characters; shorter"
+ },
+ {
+  "a": "pBvjeZobt20",
+  "b": "g8W0HENi968",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "little puppy song with different shots"
+ },
+ {
+  "a": "apVbt55CZ20",
+  "b": "kqDsWVuLQik",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same girl dance shots, timing shifted"
+ },
+ {
+  "a": "WsQNX0iYGFc",
+  "b": "YW5Ig8-EAMs",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Old MacDonald shorts with different animal shots"
+ },
+ {
+  "a": "FuRIy2iIS5k",
+  "b": "zD1qREdvgLc",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "robot bunny shots shared, sheep/car shots differ"
+ }
+]

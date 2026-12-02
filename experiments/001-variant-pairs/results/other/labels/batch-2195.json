@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CLbAU5QbzgM",
+  "b": "aqtgJjxABio",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Both Gecko baby-truck shorts with similar trucks; different stories, B has quiz caption."
+ },
+ {
+  "a": "k6d0_ue75EQ",
+  "b": "LFSoJxhJwNg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi learning series; different live footage (studio dance vs ball pit)."
+ },
+ {
+  "a": "c-Qq2lJHP2Y",
+  "b": "CNGTnV7eiNU",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Memory card game vs origami Blippi."
+ },
+ {
+  "a": "s2RiZReQJSk",
+  "b": "xYkC6Y1XJ0g",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Rocket weasel short vs Gecko birthday short."
+ },
+ {
+  "a": "xYkC6Y1XJ0g",
+  "b": "Y8iVfs9j_fg",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Gecko's Garage shorts; birthday vs soccer, different scenes."
+ },
+ {
+  "a": "53WIsOa2suI",
+  "b": "RYhx2GW7xgU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same Dove/Blippi set and hosts; different activity."
+ },
+ {
+  "a": "nSKFkDv5JOY",
+  "b": "Qt9jRUrmYns",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Gecko shorts; accident in garage vs paint machine."
+ },
+ {
+  "a": "CLbAU5QbzgM",
+  "b": "BxEJjKVhuI4",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Animated trucks vs hands-on toy craft."
+ },
+ {
+  "a": "kbzoof8G414",
+  "b": "xkIkOQbLgRs",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Blippi challenge shorts; dance vs magnet tiles, different footage."
+ },
+ {
+  "a": "sUXEBQr4vmQ",
+  "b": "7ZQXc9KQraA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Gecko's Real Vehicles top-5 series; different content."
+ }
+]

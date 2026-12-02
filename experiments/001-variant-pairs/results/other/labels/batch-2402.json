@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QOo16hzWLxQ",
+  "b": "wpxwmshq748",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same butterfly shot, other shots differ, shorter cut"
+ },
+ {
+  "a": "BVH_mjtzKLY",
+  "b": "cWODtuFYCvE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same film, different scenes"
+ },
+ {
+  "a": "Pi1KFV93M-E",
+  "b": "BeTorcdkM6U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode, differently cut, end card"
+ },
+ {
+  "a": "QXhuVPXZUW0",
+  "b": "BuFXBmiJfpM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same shots"
+ },
+ {
+  "a": "g-bdi7kiH84",
+  "b": "TA3RAAfciVo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same shots"
+ },
+ {
+  "a": "XxFHTYgN-ME",
+  "b": "8rE8GLp-Nvc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different goldfish episodes"
+ },
+ {
+  "a": "8GT7vGAmg2U",
+  "b": "L4nN_4K2_cE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series"
+ },
+ {
+  "a": "88l7_-ielS0",
+  "b": "ilqXH6ptQg8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same title, mostly different shots"
+ },
+ {
+  "a": "1Ex1TSGlUpw",
+  "b": "bqXsp0ZMtyI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series"
+ },
+ {
+  "a": "DG6kWbB3Rn4",
+  "b": "3gjDJJQT7SI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series"
+ }
+]

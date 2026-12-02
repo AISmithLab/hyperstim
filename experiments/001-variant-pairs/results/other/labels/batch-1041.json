@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MqPJaeiT8Mw",
+  "b": "6XWahMueoYg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Caillou episodes; different scenes and content"
+ },
+ {
+  "a": "geKlPSOWoAc",
+  "b": "6XWahMueoYg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Caillou episodes; different scenes and content"
+ },
+ {
+  "a": "RPPb811ydxA",
+  "b": "6XWahMueoYg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Caillou episodes; different scenes and content"
+ },
+ {
+  "a": "BsZ_1tbSOAA",
+  "b": "6XWahMueoYg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Caillou episodes; different scenes and content"
+ },
+ {
+  "a": "Xaq5TpIVC_o",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "zNdnunH1LWw",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "q0f9sAGX_Hk",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "7OqJe_yPwWs",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "vNW8VS63kKs",
+  "b": "HBu76WJ-3LM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "8Xa2S26P0tQ",
+  "b": "uyW1CapbReg",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different clips; B (Hair Hacks) frames match Funny Hair vNW8VS63kKs, not Safe Song"
+ }
+]

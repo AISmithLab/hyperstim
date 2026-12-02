@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DMIyvucGlLI",
+  "b": "b0aKS51VIZo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different fan mail episodes, same outro"
+ },
+ {
+  "a": "Qyvv6TvofJk",
+  "b": "cfuxUb41dNo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different DIY episodes, same outro"
+ },
+ {
+  "a": "T14MJAEzYCs",
+  "b": "8V7TTZvINWk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different track builds, same outro"
+ },
+ {
+  "a": "G_aj3m2kTsg",
+  "b": "bDmkY7GdQRY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different track builds, same outro"
+ },
+ {
+  "a": "xfmYI6vXz0w",
+  "b": "YeLgd2I81GI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different DIY episodes, same outro"
+ },
+ {
+  "a": "6P9PYHB0QfM",
+  "b": "mAIeTNHyung",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different track builds, same outro"
+ },
+ {
+  "a": "K0g2k-z0kPM",
+  "b": "mYkVqv0i9WU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different track builds, same outro"
+ },
+ {
+  "a": "K0g2k-z0kPM",
+  "b": "mAIeTNHyung",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different track builds, same outro"
+ },
+ {
+  "a": "K0g2k-z0kPM",
+  "b": "KO6gY_aVrj8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different track builds, same outro"
+ },
+ {
+  "a": "8nZKfhXYTx8",
+  "b": "bDmkY7GdQRY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different track builds, same outro"
+ }
+]

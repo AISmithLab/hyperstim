@@ -1,0 +1,72 @@
+[
+ {
+  "a": "R0WIz3JI520",
+  "b": "9eTw2uIm83Y",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different songs (Halloween cats vs Christmas trees), same stage format and host"
+ },
+ {
+  "a": "_xOed4QpQxE",
+  "b": "YwCoT0mi_D8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different spring songs, same meadow backdrop and host"
+ },
+ {
+  "a": "q5BcGrOny-k",
+  "b": "tlHNtDwS-EU",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same hello song re-filmed, new outfit and footage"
+ },
+ {
+  "a": "rydmn-VviP8",
+  "b": "G4lJhXDu-aA",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Remastered Five Little Ducks, re-filmed with new outfit and footage"
+ },
+ {
+  "a": "gwc26vzMPAE",
+  "b": "Yo-A90KI9NM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different songs (Baby Shark vs Walking Walking), same intro"
+ },
+ {
+  "a": "rFLSxW4Ergc",
+  "b": "-eSniOdW5Sk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (animal spelling vs Easter dance), same format"
+ },
+ {
+  "a": "CmzJ5LExbIM",
+  "b": "gTVo3ky_saE",
+  "label": "dub",
+  "confidence": 0.85,
+  "note": "Same Auld Lang Syne short, Chinese lyrics version"
+ },
+ {
+  "a": "aGFg1L3gUNc",
+  "b": "sJ8A8FEm8XE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different counting songs, same format"
+ },
+ {
+  "a": "gwc26vzMPAE",
+  "b": "Jrlsrr2SSDw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different songs (Baby Shark vs Hokey Pokey), same intro"
+ },
+ {
+  "a": "pOw-BUioeT4",
+  "b": "rFLSxW4Ergc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different songs (freeze game vs animal spelling), same format"
+ }
+]

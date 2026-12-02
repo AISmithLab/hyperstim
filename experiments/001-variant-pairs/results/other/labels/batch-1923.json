@@ -1,0 +1,72 @@
+[
+ {
+  "a": "OibH2RxDdac",
+  "b": "be3tHEFRJcU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "puppet finger family part 1 vs part 2, different puppets and footage"
+ },
+ {
+  "a": "DIGyVLzHUbU",
+  "b": "e_ewX-uicf4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live toy series: swing vs toilet, different footage"
+ },
+ {
+  "a": "UQWIYPm-X2I",
+  "b": "wQ2k8fGrkRg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "live toy series: PJ Masks swing vs bench, different footage"
+ },
+ {
+  "a": "TXLTdnnrYQA",
+  "b": "z68Q9xU2LXI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live toy series: Pocoyo vs Mickey bathtub"
+ },
+ {
+  "a": "Pun-3FC3pMY",
+  "b": "wQ2k8fGrkRg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "live toy series: bed slide vs bench, different footage"
+ },
+ {
+  "a": "UQWIYPm-X2I",
+  "b": "Pun-3FC3pMY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "live toy series: swing vs bed slide, different footage"
+ },
+ {
+  "a": "zj_3BSVwrL0",
+  "b": "hmvAOJsx1SU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Sylvanian toy reviews of different sets"
+ },
+ {
+  "a": "DIGyVLzHUbU",
+  "b": "Pun-3FC3pMY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live toy series: swing vs bed slide"
+ },
+ {
+  "a": "0vCIsNjeHLM",
+  "b": "e_ewX-uicf4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live toy series: bathtub vs toilet"
+ },
+ {
+  "a": "mvxN3GgqU7o",
+  "b": "7F-fJ1N7RQc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "live toy series: Moana village vs Pocoyo fruit"
+ }
+]

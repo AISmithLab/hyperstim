@@ -1,0 +1,37 @@
+[
+ {
+  "a": "BY78zlI-y7U",
+  "b": "4m3H3DPPfD8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different counting videos"
+ },
+ {
+  "a": "zCXP4IqHUus",
+  "b": "H8m2KVZ-7X0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Easter activities"
+ },
+ {
+  "a": "Ir6CuHJeo6A",
+  "b": "TT6LDxjoPKg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same snowflake footage, vertical crop with title banner"
+ },
+ {
+  "a": "Kp7YLcOLWv4",
+  "b": "mW22yk5rl_8",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "same air cannon footage, vertical crop with title banner"
+ },
+ {
+  "a": "sGkyp09_4i0",
+  "b": "39v2JJoLzQU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same colors topic, different host and footage"
+ }
+]

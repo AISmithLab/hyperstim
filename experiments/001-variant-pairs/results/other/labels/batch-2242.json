@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DDTypJjRiDM",
+  "b": "Sd1oEQo34jU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same lesson format, different words"
+ },
+ {
+  "a": "CZEZ66gkxTM",
+  "b": "il2ycoT6p2k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lesson format, different word family"
+ },
+ {
+  "a": "wtX9Zb__vKQ",
+  "b": "Dp9QTHQgqTw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lesson format, different word family"
+ },
+ {
+  "a": "il2ycoT6p2k",
+  "b": "XODgJBIS3FU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lesson format, different word family"
+ },
+ {
+  "a": "il2ycoT6p2k",
+  "b": "5eLJdgN9fDk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lesson format, different word family"
+ },
+ {
+  "a": "il2ycoT6p2k",
+  "b": "zRksmJ3iyOk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lesson format, different word family"
+ },
+ {
+  "a": "CZEZ66gkxTM",
+  "b": "5eLJdgN9fDk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lesson format, different word family"
+ },
+ {
+  "a": "CZEZ66gkxTM",
+  "b": "zRksmJ3iyOk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lesson format, different word family"
+ },
+ {
+  "a": "CZEZ66gkxTM",
+  "b": "XODgJBIS3FU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lesson format, different word family"
+ },
+ {
+  "a": "yr-8AhrEZMg",
+  "b": "u4Gs7P4Rokw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lesson format, different word family"
+ }
+]

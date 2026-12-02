@@ -1,0 +1,58 @@
+[
+ {
+  "a": "JRMxBU7KzDA",
+  "b": "EDaPa2Kf6nc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same guess-the-character intro template, different character revealed"
+ },
+ {
+  "a": "EDaPa2Kf6nc",
+  "b": "nQSQ5hc-3iU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same guess-the-character intro template, different character revealed"
+ },
+ {
+  "a": "68z7bLvb9VQ",
+  "b": "Y4vHb2pur1M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same guess-the-character intro template, different character revealed"
+ },
+ {
+  "a": "WkZgIUsyABU",
+  "b": "UeQW5enaUSQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same guess-the-character intro template, different character revealed"
+ },
+ {
+  "a": "JRMxBU7KzDA",
+  "b": "nQSQ5hc-3iU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same guess-the-character intro template, different character revealed"
+ },
+ {
+  "a": "__1zCW9d5HM",
+  "b": "m9NVxI-9CHw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same guess-the-character intro template, different character revealed"
+ },
+ {
+  "a": "UeQW5enaUSQ",
+  "b": "Y4vHb2pur1M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same guess-the-character intro template, different character revealed"
+ },
+ {
+  "a": "UeQW5enaUSQ",
+  "b": "m9NVxI-9CHw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same guess-the-character intro template, different character revealed"
+ }
+]

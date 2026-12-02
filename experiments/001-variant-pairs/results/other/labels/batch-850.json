@@ -1,0 +1,37 @@
+[
+ {
+  "a": "LHvWQyNv7J4",
+  "b": "D9StQhA65Mo",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Lollipop song vs pool games; different characters, scenes and content"
+ },
+ {
+  "a": "88fQrnSbtoM",
+  "b": "K-WDdjFK3YM",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Both Wheels on the Bus variants; ice cream party vs school, different animation"
+ },
+ {
+  "a": "K-WDdjFK3YM",
+  "b": "uFW-CM2CaUk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Wheels on the Bus at school vs dinosaur bus; different animation"
+ },
+ {
+  "a": "5petctOwk1Y",
+  "b": "4e242TK1rvw",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Bath bubbles vs ice cream machine; different scenes and content"
+ },
+ {
+  "a": "EgU5iHmIcC8",
+  "b": "6MIdJ6chWpM",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Both swimming themed but different shots, characters and setting"
+ }
+]

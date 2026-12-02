@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CmLKtS3W2_w",
+  "b": "2xCck1Mue7c",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, one shot differs"
+ },
+ {
+  "a": "7elVZfgl--w",
+  "b": "arqkcNgdtl0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "Cxcz7dDkI-k",
+  "b": "tDSahDEgW6A",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "NWXpv5H0368",
+  "b": "ayf6LAyoGTs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "jEG6DDfKkvw",
+  "b": "x1koagEo14I",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, some shots differ"
+ },
+ {
+  "a": "LYjTit2Frqc",
+  "b": "A2XMjk-8OAM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs"
+ },
+ {
+  "a": "2xCck1Mue7c",
+  "b": "hjWKXOJ05sg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts"
+ },
+ {
+  "a": "mpVXvAjmwrQ",
+  "b": "6DfwUoZUD5s",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same chick footage, A twice as long"
+ },
+ {
+  "a": "jEG6DDfKkvw",
+  "b": "zSK02XFiUpo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "near identical frames"
+ },
+ {
+  "a": "zSK02XFiUpo",
+  "b": "x1koagEo14I",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, some shots differ"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0W4vVma-Cxg",
+  "b": "ExCu3-MZFVw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Part 1 vs Part 2 of animal quiz, same layout, different questions"
+ },
+ {
+  "a": "SOg7qBlAJTw",
+  "b": "3LyIKVC1UZE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "two-letter word lessons, same style, different words and graphics"
+ },
+ {
+  "a": "9I98-TPs0KI",
+  "b": "Kk6KmN0AC-c",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "times tables 5 vs 8 on the same template"
+ },
+ {
+  "a": "0e8OjtTh5T8",
+  "b": "Kk6KmN0AC-c",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "times tables 3 vs 8 on the same template"
+ },
+ {
+  "a": "CMjzf6PY49g",
+  "b": "9I98-TPs0KI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "times tables 2 vs 5 on the same template"
+ },
+ {
+  "a": "QPwrAyRTIhg",
+  "b": "MFlJKJAIv5c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "reading lessons: three-letter words vs simple sentences"
+ },
+ {
+  "a": "yQpaMvZz-z0",
+  "b": "9I98-TPs0KI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "times tables 4 vs 5 on the same template"
+ },
+ {
+  "a": "0e8OjtTh5T8",
+  "b": "9I98-TPs0KI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "times tables 3 vs 5 on the same template"
+ },
+ {
+  "a": "9I98-TPs0KI",
+  "b": "JjutK6w-L2M",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "times tables 5 vs 7 on the same template"
+ },
+ {
+  "a": "0e8OjtTh5T8",
+  "b": "yQpaMvZz-z0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "times tables 3 vs 4 on the same template"
+ }
+]

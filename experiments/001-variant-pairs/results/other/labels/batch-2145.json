@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ghzu5tDoLZ8",
+  "b": "-sfuFK-xOJE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length episode compilation; frames at 1/4 and 1/2 identical, 3/4 differs, likely reordered or swapped episodes"
+ },
+ {
+  "a": "AJwEM0vyzuQ",
+  "b": "VmY1Q6A2t5E",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same-length compilation with same title, but all frames differ; episodes of one series"
+ },
+ {
+  "a": "67fto4bko1U",
+  "b": "rofBEJqbPTQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Zig & Sharko shorts, different scenes"
+ },
+ {
+  "a": "_1DqblI7b6g",
+  "b": "w-aEmUEoRSk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Zig & Sharko shorts, different scenes"
+ },
+ {
+  "a": "wDeOEwWsriM",
+  "b": "DRIu2O31CZw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Zig & Sharko shorts, different scenes"
+ },
+ {
+  "a": "TcnxNIWEls0",
+  "b": "3xaxXc4cnLc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different shorts, different scenes and lengths"
+ },
+ {
+  "a": "ZY51uNIeO6I",
+  "b": "CJPwU2NLmlI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Zig & Sharko shorts, different scenes"
+ },
+ {
+  "a": "E6qq10Wwr08",
+  "b": "xJ-fRrpPALs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Zig & Sharko shorts, different scenes"
+ },
+ {
+  "a": "TcnxNIWEls0",
+  "b": "UEelgTyawkU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different shorts, different scenes and lengths"
+ },
+ {
+  "a": "TcnxNIWEls0",
+  "b": "QJI3CaQ7alY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Zig & Sharko shorts, different scenes"
+ }
+]

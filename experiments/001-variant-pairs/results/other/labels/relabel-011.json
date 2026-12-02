@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rNZLWCc_pOk",
+  "b": "-oK6KQu6QY4",
+  "label": "re-edit",
+  "confidence": 0.75,
+  "note": "same look and shots; 1/4 shot swapped (house vs pink toothbrushing scene), rest same"
+ },
+ {
+  "a": "2pea6KWuPAE",
+  "b": "fEyVUaO5rnA",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same bus footage and look, shots reordered (seats, swirl, creatures vs pink door, bus, creatures)"
+ },
+ {
+  "a": "d0aWU9WayIQ",
+  "b": "jUKWINXfLXU",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same thumbnail and bus footage, look unchanged; shots in different order"
+ },
+ {
+  "a": "yRxPOUvY57g",
+  "b": "fEyVUaO5rnA",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same bus footage and look; seats shot left out, creature shot added, order changed"
+ },
+ {
+  "a": "rNZLWCc_pOk",
+  "b": "q21faqTXvFQ",
+  "label": "re-edit",
+  "confidence": 0.75,
+  "note": "same look; 1/4 shot swapped (house vs pink polka-dot scene), 1/2 and 3/4 same"
+ },
+ {
+  "a": "-oK6KQu6QY4",
+  "b": "z0RIKRbiq2k",
+  "label": "re-edit",
+  "confidence": 0.75,
+  "note": "same look; 1/4 swapped (pink vs house), 3/4 swapped (kittens vs sun scene)"
+ },
+ {
+  "a": "-oK6KQu6QY4",
+  "b": "UdGDpaIY-e8",
+  "label": "re-edit",
+  "confidence": 0.75,
+  "note": "same look; 1/4 shot swapped (pink scene vs house), rest same"
+ },
+ {
+  "a": "-oK6KQu6QY4",
+  "b": "Hk4-Gmk2m4g",
+  "label": "re-edit",
+  "confidence": 0.75,
+  "note": "same look; 1/4 shot swapped (pink scene vs house), rest same"
+ },
+ {
+  "a": "ZWXLldXbms8",
+  "b": "GH0CMye6IbM",
+  "label": "re-edit",
+  "confidence": 0.75,
+  "note": "same look; 1/2 shot swapped (bedroom vs bathroom combing scene), rest same"
+ },
+ {
+  "a": "q21faqTXvFQ",
+  "b": "Hk4-Gmk2m4g",
+  "label": "re-edit",
+  "confidence": 0.75,
+  "note": "same look; 1/4 shot swapped (polka-dot scene vs house), rest same"
+ }
+]

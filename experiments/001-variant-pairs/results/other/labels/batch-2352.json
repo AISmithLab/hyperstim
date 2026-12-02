@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zpxJd7G28U0",
+  "b": "qo0ORyiDj60",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, only title differs"
+ },
+ {
+  "a": "-z_6fRBlvE4",
+  "b": "yugtK1T9MEU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "t4cW8O-Hc6A",
+  "b": "HAkLjLDRNIg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "U_GpSHyvAu4",
+  "b": "vRX2-Vt1ghY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "lF-2SOM87EI",
+  "b": "sZXL7AV6evA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "near-identical shots, different length; one shot differs"
+ },
+ {
+  "a": "W82AsO6AV7E",
+  "b": "BjW98Z3rBbw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "_TQEp055a0s",
+  "b": "xj-yc4E2uEI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "_TQEp055a0s",
+  "b": "sUhbSAXtcog",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "uk2AsQyxGV4",
+  "b": "GfgWU3rgJ94",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "ra9xy6uUSJM",
+  "b": "CAAPLhBYkSY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same ice cream machine shots, different flavors and cuts"
+ }
+]

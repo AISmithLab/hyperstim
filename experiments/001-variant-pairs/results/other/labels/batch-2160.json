@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ql5gW8de2Ow",
+  "b": "pJkU7nrKMe8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "QWtFQMVdOkk",
+  "b": "kK3w7kNoWyE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "Cdf5E1dy0TI",
+  "b": "QWtFQMVdOkk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "FL_tiYr-L3U",
+  "b": "_1pU8TFBWXs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "Cdf5E1dy0TI",
+  "b": "_1pU8TFBWXs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "QWtFQMVdOkk",
+  "b": "FL_tiYr-L3U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "_1pU8TFBWXs",
+  "b": "dubNiKUZcFs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "FL_tiYr-L3U",
+  "b": "dubNiKUZcFs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "iPZfbG46zrU",
+  "b": "iFJSts2i66E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Little Changers eco episodes, shared intro, different scenes"
+ },
+ {
+  "a": "XYf6YQQkIzc",
+  "b": "rF1ZEYbvlvg",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song and length, both with lyrics, but frames at same positions differ; possibly a re-edit"
+ }
+]

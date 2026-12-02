@@ -1,0 +1,72 @@
+[
+ {
+  "a": "k4qwHtUL9uY",
+  "b": "7x_x-LXqfgg",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "LqHr9JJq20g",
+  "b": "7x_x-LXqfgg",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "Kybp8qRFXxg",
+  "b": "7x_x-LXqfgg",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "wzWmsSqokPI",
+  "b": "CRArKOxl5pE",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "ocqwZqzmxFw",
+  "b": "CRArKOxl5pE",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "ZyCPj012q_w",
+  "b": "D9swHOxmINg",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "D9swHOxmINg",
+  "b": "KTYGT7_N8j8",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "ZyCPj012q_w",
+  "b": "KTYGT7_N8j8",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "k4qwHtUL9uY",
+  "b": "Kybp8qRFXxg",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ },
+ {
+  "a": "LqHr9JJq20g",
+  "b": "Kybp8qRFXxg",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilations of different lengths sharing some song segments in different order"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2aYKegGf1yU",
+  "b": "x4A4_cRmhoA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "LBB songs, same characters, different songs"
+ },
+ {
+  "a": "2WVg3EP57qI",
+  "b": "ceOTYku1vjo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Gecko's Garage episodes, different stories"
+ },
+ {
+  "a": "F5DVGXBosIA",
+  "b": "QQfhXJmCsLo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "growing up song and its part 2; different scenes"
+ },
+ {
+  "a": "H7SqNudg-Rs",
+  "b": "l2KgI9s8F5o",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "LBB Junior original songs, different content"
+ },
+ {
+  "a": "CtaBWV3W-Q8",
+  "b": "zsWlxDhilA8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only title tags differ"
+ },
+ {
+  "a": "kaCR0WL_Cpc",
+  "b": "aRzE8IkPD9U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "LBB Junior original songs, different content"
+ },
+ {
+  "a": "aRzE8IkPD9U",
+  "b": "l2KgI9s8F5o",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "LBB Junior original songs, different content"
+ },
+ {
+  "a": "LQFF7POSqkk",
+  "b": "Qru-dNME_Wg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "LBB Junior original songs, different content"
+ },
+ {
+  "a": "KXXUpb0qz5I",
+  "b": "idgNvCdA1Yo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, Duplo winter shots match in style but differ at each position; maybe reordered"
+ },
+ {
+  "a": "bzwW-WaTsxU",
+  "b": "PPqRDFPxO6I",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "CoComelon Animal Time beach episodes, different content"
+ }
+]

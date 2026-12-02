@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FF4C1udibkc",
+  "b": "K0W9sW6tT0Q",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is a 29-min compilation opening with the same Ball Pit song; 1/4 frames match"
+ },
+ {
+  "a": "62oPXzdNxvk",
+  "b": "LWPRVcscz5I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Vehicles Song shorts series; airplane verse vs train verse, different animation"
+ },
+ {
+  "a": "GT2o9uiGKok",
+  "b": "62oPXzdNxvk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Vehicles Song shorts series; bus verse vs airplane verse, different animation"
+ },
+ {
+  "a": "xPjs4qBmXeA",
+  "b": "DOYxi1XY5Dc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Funzone colors game template; football vs basketball, different scenes"
+ },
+ {
+  "a": "Q4WmfO7xsjU",
+  "b": "UsXNQCG2054",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (playground vs pizza fractions) with the same characters"
+ },
+ {
+  "a": "5uf2Qq3rzI0",
+  "b": "ink1AxFFm9M",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus; New York City version is a different animation"
+ },
+ {
+  "a": "DtrNBgSe-Fk",
+  "b": "OwKJ_sOs_BU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Garden bugs song shorts; bee/snail vs egg/dino shots, spider shot drawn differently"
+ },
+ {
+  "a": "z6r-n9Fdl98",
+  "b": "r1KEQSW_q08",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Jumblikans songs (ice cream colors vs sky), same characters"
+ },
+ {
+  "a": "rel8pw3E1sM",
+  "b": "z6r-n9Fdl98",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Jumblikans songs (ambulance vs ice cream), same characters"
+ },
+ {
+  "a": "DgKkaGlFVzg",
+  "b": "Nt9B0xNFPJA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Rain song vs gardening song shorts; similar baby-on-grass opening, different content"
+ }
+]

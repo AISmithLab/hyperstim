@@ -1,0 +1,12 @@
+[
+ {"a": "AYxjEPsAmeI", "b": "2UvCl63vbQQ", "label": "same-template", "confidence": 0.8, "note": "face puzzle shorts series, different performer and content on shared template"},
+ {"a": "jruo3dw787c", "b": "eIA6yU8F1hY", "label": "same-template", "confidence": 0.7, "note": "different songs with the same characters, different animation"},
+ {"a": "ZdLCcznuv1I", "b": "WacDCYzi2vc", "label": "same-template", "confidence": 0.6, "note": "same series and set, different lead character and different shots"},
+ {"a": "t2CcL_lL1Fs", "b": "WbsdwI4a-q0", "label": "re-skin", "confidence": 0.55, "note": "same song and performers, new textured backgrounds and added puppets; unclear how much footage is shared, longer"},
+ {"a": "UEEsjj894yA", "b": "EoJA7uhEigs", "label": "same-template", "confidence": 0.75, "note": "Anime Heroes series, different songs and animation"},
+ {"a": "P6ynNO-oJ3E", "b": "4Zm6Dmh7z2E", "label": "same-song", "confidence": 0.6, "note": "same karate Trrr-Ra-Ta-Ta song, different dojo and different shots"},
+ {"a": "A3Zm8RK6iEg", "b": "D4JGLazcQL0", "label": "re-skin", "confidence": 0.5, "note": "same song and length, similar circle layout, puppets added; frames show different shots, unclear share"},
+ {"a": "ki2JNuRfHvQ", "b": "LRnkX_lPe1M", "label": "re-upload", "confidence": 0.85, "note": "identical frames, only the title differs"},
+ {"a": "Fl54zmPhrYk", "b": "wXfZByknRk4", "label": "same-template", "confidence": 0.65, "note": "balloon shorts with different baby character and shots, different lengths"},
+ {"a": "FgmBQnBOq9w", "b": "p_J3fzJe_5M", "label": "re-upload", "confidence": 0.9, "note": "identical frames and title"}
+]

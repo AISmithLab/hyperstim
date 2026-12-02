@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Yt4PfaDGPvE",
+  "b": "Re6qQF5kSYw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Baby John shorts series; different stories: stinky shoes vs superhero veggie costume"
+ },
+ {
+  "a": "uO7zso1Dajk",
+  "b": "VLX0eo4CIaw",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Jill butterfly dance vs hands-on plate craft with toy cars; different content"
+ },
+ {
+  "a": "4gK1zrZt31w",
+  "b": "P0qRtB7hD_0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Angel characters; group playtime song vs girl dress-up short, different shots"
+ },
+ {
+  "a": "5x6AnnhrtFA",
+  "b": "pfxtkYmuYys",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same girl and dog cast; mud and bubble bath vs backyard bath with babies, different outfits and shots"
+ },
+ {
+  "a": "xHJsiIc-bc0",
+  "b": "5x6AnnhrtFA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Baby John shorts; lollipop story vs mud and bubble bath with girl and dog"
+ },
+ {
+  "a": "5x6AnnhrtFA",
+  "b": "s2By1WD-pYs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same girl character; mud bath with dog vs spooky carnival night scenes"
+ },
+ {
+  "a": "Yt4PfaDGPvE",
+  "b": "qFqtT53YJyo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Baby John shorts; stinky shoes vs spooky carnival, different content"
+ },
+ {
+  "a": "ixOr8-5qjuo",
+  "b": "qFqtT53YJyo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Baby John shorts; bubbles and face paint vs spooky carnival"
+ },
+ {
+  "a": "n5qm5ttku6c",
+  "b": "5x6AnnhrtFA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Baby John shorts; baking cake vs mud and dog bath"
+ },
+ {
+  "a": "ixOr8-5qjuo",
+  "b": "s2By1WD-pYs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Baby John shorts; bubbles and face paint vs spooky carnival"
+ }
+]

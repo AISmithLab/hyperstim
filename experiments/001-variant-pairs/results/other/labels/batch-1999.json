@@ -1,0 +1,23 @@
+[
+ {
+  "a": "LQhzGM1IMko",
+  "b": "_1445IJRnTo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "LBB Junior songs, different topics and scenes"
+ },
+ {
+  "a": "v29SjPrSJ00",
+  "b": "_1445IJRnTo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, similar bedroom set but different content"
+ },
+ {
+  "a": "vT-DG3s88Gs",
+  "b": "LQFF7POSqkk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "LBB Junior songs, different topics and scenes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UfBmMQUB6CA",
+  "b": "A7RUKhPR1H8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames with same lyrics; sing-along vs karaoke differs only in audio/thumbnail"
+ },
+ {
+  "a": "5fRbiocLRmY",
+  "b": "ms3BlqsfA3s",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "finger family, same 77 s timing and layout; robots redrawn as pirates; measure share"
+ },
+ {
+  "a": "kwGBYOMKUcQ",
+  "b": "3ZkqiM4cQSA",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same spider, house and gutter shots with Halloween recolor and decorations vs theme park; length differs, measure"
+ },
+ {
+  "a": "hVh8DDpVktg",
+  "b": "Yf-2MYH3S9E",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "finger family: family vs shapes episode"
+ },
+ {
+  "a": "MFoV171mLAQ",
+  "b": "Yf-2MYH3S9E",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "shapes finger family 2016 vs 2017, redesigned shapes and different shots"
+ },
+ {
+  "a": "Yf-2MYH3S9E",
+  "b": "8gX79dy_JRA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "shapes episode vs candy compilation; no shared frames visible"
+ },
+ {
+  "a": "3lodAN8DI0o",
+  "b": "spEKxrw-X_A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two finger family compilations, cupcakes vs robots/fruits; no shared frames visible"
+ },
+ {
+  "a": "0-ILd9pSn1g",
+  "b": "spEKxrw-X_A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two finger family compilations, jelly beans/cars vs robots/fruits"
+ },
+ {
+  "a": "hVh8DDpVktg",
+  "b": "3lodAN8DI0o",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "family episode vs sweets compilation; compilation may include it, no shared frames visible"
+ },
+ {
+  "a": "hVh8DDpVktg",
+  "b": "spEKxrw-X_A",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "family episode vs robots/fruits compilation; no shared frames visible"
+ }
+]

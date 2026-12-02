@@ -1,0 +1,72 @@
+[
+ {
+  "a": "vT-DG3s88Gs",
+  "b": "hvZfwY22VHE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "LBB Junior original songs, different topics and scenes"
+ },
+ {
+  "a": "eJOPDF4dy8k",
+  "b": "U8ymaXX5Syo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same vertical short, same shots at 1/2 and 3/4; 1/4 shows dad in A, baby in lamb hood in B"
+ },
+ {
+  "a": "tMumIw2NsQk",
+  "b": "4SXZWU0Nywo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Cody bedtime episodes, different scenes"
+ },
+ {
+  "a": "uoWiZSL8TwU",
+  "b": "_bv5lq78yw4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "LBB songs, different topics and scenes"
+ },
+ {
+  "a": "2AhDCcmMo5I",
+  "b": "AyN2KcpYbZY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "LBB Junior songs, different topics and scenes"
+ },
+ {
+  "a": "iZ3_RQUWy7g",
+  "b": "Vv2mwZdi9-c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Animal Time episodes, different stories"
+ },
+ {
+  "a": "mmyKUqyRx6g",
+  "b": "ChtePmAEFXo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Morphle Magic Pets episodes, different scenes"
+ },
+ {
+  "a": "ChtePmAEFXo",
+  "b": "7tWPTeIUiFU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Morphle Magic Pets episodes, different scenes"
+ },
+ {
+  "a": "pNF-a3XCYfU",
+  "b": "7tWPTeIUiFU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Morphle Magic Pets episodes, different scenes"
+ },
+ {
+  "a": "pNF-a3XCYfU",
+  "b": "ChtePmAEFXo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Morphle Magic Pets episodes, different scenes"
+ }
+]

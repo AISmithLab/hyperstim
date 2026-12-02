@@ -1,0 +1,9 @@
+[
+ {"a": "Wa68NBtD3JM", "b": "TGo_71Y1Mmk", "label": "re-skin", "confidence": 0.6, "note": "same length, similar alphabet characters and grid; space background swapped for red stage curtains"},
+ {"a": "vuPCxh-1-NQ", "b": "S2MYu0RKh8I", "label": "same-song", "confidence": 0.5, "note": "same ABC song on space template; B adds uppercase grid and close-ups, different letter styling"},
+ {"a": "o3X0H3wyyuM", "b": "86XY3atsNFg", "label": "re-skin", "confidence": 0.5, "note": "same ABC and numbers song, similar number 9 shot; stage versus space-with-floor background, letter layout differs"},
+ {"a": "ghWgJa57WM4", "b": "vSFmJ2LCEw0", "label": "shared-segments", "confidence": 0.6, "note": "B is a Shorts cut of A, same lowercase characters, cropped and shortened"},
+ {"a": "KUBw_NVY_-Q", "b": "yA-fy5S00AQ", "label": "re-edit", "confidence": 0.5, "note": "same letter grids on starry background; B longer with extra close-ups, timing differs"},
+ {"a": "uUh6LEuRrdo", "b": "xWJiC_gQg_8", "label": "re-edit", "confidence": 0.55, "note": "same shape-built letters and shots; B longer, adds uppercase grid section"},
+ {"a": "_rKuX7TVEtg", "b": "2SusLNO5xNM", "label": "shared-segments", "confidence": 0.55, "note": "B is a Shorts cut of A on the same stage set, shorter and cropped"}
+]

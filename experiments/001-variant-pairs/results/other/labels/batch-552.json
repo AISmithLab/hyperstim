@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mowbsly92VM",
+  "b": "vnadh8gYqyg",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs and scenes"
+ },
+ {
+  "a": "HPoSzXVNkyc",
+  "b": "4QqlGeWdYkk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "both Baby Shark, different characters and animation"
+ },
+ {
+  "a": "q9bxLVmOqp0",
+  "b": "Pu-pmJjAXyQ",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different songs and scenes"
+ },
+ {
+  "a": "VQ6oFo6-k0Q",
+  "b": "-nIkwhWElr4",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "different verses of Wheels on the Bus; different shots, A has lyric captions"
+ },
+ {
+  "a": "mowbsly92VM",
+  "b": "q9bxLVmOqp0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "different songs on the same pond set and characters"
+ },
+ {
+  "a": "Wgy05VQ_Znk",
+  "b": "cyWxBqZAsLc",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "alphabet short vs duck song, different scenes"
+ },
+ {
+  "a": "INzdzJwhQLE",
+  "b": "lWeEsmN910A",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Finger Family with different characters and settings"
+ },
+ {
+  "a": "vnadh8gYqyg",
+  "b": "Pu-pmJjAXyQ",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different songs and scenes"
+ },
+ {
+  "a": "8OjyO2trN58",
+  "b": "X_5ZjYRzRBU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same crib room and doctor-on-phone shot; other shots differ or reordered; monkey color differs in one shot"
+ },
+ {
+  "a": "PEqvZtMpk6A",
+  "b": "2g7PWqsnZTs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Finger Family with different characters and settings"
+ }
+]

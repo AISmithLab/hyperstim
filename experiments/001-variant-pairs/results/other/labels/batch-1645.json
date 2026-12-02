@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zRrb5K7Hvj0",
+  "b": "ogbhBdKo08I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Read-along template, different books (Cats Don't Like That vs ...Dinosaurs)"
+ },
+ {
+  "a": "Q_YSIygNmN4",
+  "b": "kVGFRtTPJpc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Read-along template, different Peppa Christmas books"
+ },
+ {
+  "a": "B7rKuUEjlWA",
+  "b": "cFlE3-xyCW0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same book cover card, but A reads the Treasure story and B the Sultan story; different pages"
+ },
+ {
+  "a": "4jtsWKMS9jQ",
+  "b": "zFi1xU8xX_Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Read-along template, different Maisy books"
+ },
+ {
+  "a": "booyFnkxND0",
+  "b": "_uFmS1o0M04",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Read-along template, different Moana books"
+ },
+ {
+  "a": "P7Drf4hRV-k",
+  "b": "XF-hndTad-Y",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "read-aloud of still book pages, not animation (still-card rule): Same book pages at same moments; only the title card redesigned (purple to white)"
+ },
+ {
+  "a": "9TVevsjR2is",
+  "b": "M_lXqwssKmg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "read-aloud of still book pages, not animation (still-card rule): Same book pages at same moments; title card color red to blue; B 12 s shorter"
+ },
+ {
+  "a": "P7Drf4hRV-k",
+  "b": "gi0OFpn4oig",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Read-along template, different Dora books (Play School vs Ballerinas)"
+ },
+ {
+  "a": "qHYEzNwIIgI",
+  "b": "nLNZ5dfeY3g",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "read-aloud of still book pages, not animation (still-card rule): Same book and pages, restyled title card; 1/2 and 3/4 show different pages, maybe re-read or reordered"
+ },
+ {
+  "a": "wd0M4spBju4",
+  "b": "n6tlStfA70c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Read-along template, different PJ Masks books"
+ }
+]

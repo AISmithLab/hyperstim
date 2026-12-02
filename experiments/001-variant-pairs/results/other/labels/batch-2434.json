@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yaP-UeLkGyU",
+  "b": "EgoJwl3Bk0o",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Rescue Bots, different content"
+ },
+ {
+  "a": "LZVpudEzxsk",
+  "b": "EgoJwl3Bk0o",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Rescue Bots, different content"
+ },
+ {
+  "a": "SawUJFm9I_4",
+  "b": "jLOL_EaTvCw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "SawUJFm9I_4",
+  "b": "ltLrB_RXDKk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "taH2C5vghTQ",
+  "b": "1uVSlkp40VQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "05_XqcAK3HE",
+  "b": "Fv9bkQtjJKo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "weQ0WUJUAcs",
+  "b": "Up6tzrBF3D0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short footage, shots differ slightly"
+ },
+ {
+  "a": "UWEw-kMIUEo",
+  "b": "xOvqstF_mwY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical"
+ },
+ {
+  "a": "tnUXK9e2UOE",
+  "b": "f0x5jPldXbE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "oBsXcZmymoA",
+  "b": "EgoJwl3Bk0o",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Rescue Bots, different content"
+ }
+]

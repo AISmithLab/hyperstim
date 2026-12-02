@@ -1,0 +1,16 @@
+[
+ {
+  "a": "v0iIDt8tRoU",
+  "b": "nwTW0Du4XiA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Super Duper Ball Pit series, counting vs alphabet"
+ },
+ {
+  "a": "nwTW0Du4XiA",
+  "b": "7EYOKDKo_Zo",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same length ball-pit alphabet song, similar layouts with a different puppet; unclear if same footage"
+ }
+]

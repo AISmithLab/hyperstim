@@ -1,0 +1,10 @@
+[
+ {"a": "RHFH9pNn-mo", "b": "363gLUvoz4U", "label": "re-upload", "confidence": 0.75, "note": "same live-action short, same length and frames; only title changed"},
+ {"a": "Uq-FK63b4Rw", "b": "363gLUvoz4U", "label": "re-upload", "confidence": 0.65, "note": "same live-action short and length; 1/4 frame differs slightly (Meekah's hair visible), likely tiny timing offset"},
+ {"a": "PIJ4btp_abA", "b": "MHDLDVWcbo0", "label": "re-edit", "confidence": 0.5, "note": "same set and lesson, same length, but sampled frames show different moments; possibly re-cut or different take"},
+ {"a": "PEBpKxOlIwQ", "b": "JhLkWA3c1Jg", "label": "re-upload", "confidence": 0.8, "note": "same live-action dance short, identical frames and length; new title"},
+ {"a": "m3hWtyyQy8Q", "b": "RusQv9PT1z4", "label": "re-upload", "confidence": 0.7, "note": "same slime short and length; 3/4 frame slightly different moment, otherwise identical"},
+ {"a": "Uq-FK63b4Rw", "b": "RHFH9pNn-mo", "label": "re-upload", "confidence": 0.65, "note": "same live-action short and length; 1/4 frame differs slightly, likely tiny timing offset"},
+ {"a": "lkH6izwuG2U", "b": "PcNtJ1qEFEI", "label": "re-edit", "confidence": 0.5, "note": "same stage performance and length; B's 1/4 frame shows a guitarist shot not seen in A; possibly re-cut"},
+ {"a": "DSkZs50lzXE", "b": "pkDn99Y_sjo", "label": "re-upload", "confidence": 0.7, "note": "same lava lamp experiment short, same frames and length; new title"}
+]

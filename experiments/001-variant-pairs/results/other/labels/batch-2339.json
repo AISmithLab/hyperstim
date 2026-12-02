@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ioFk4cJk_Xg",
+  "b": "5JM82wn458k",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same footage, short repost"
+ },
+ {
+  "a": "XnKr9jmqRwM",
+  "b": "9hOVCEXMAio",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shares dino and Blippi shots, different length"
+ },
+ {
+  "a": "hkivv-nlCI0",
+  "b": "hyfOLQlojfs",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same egg footage"
+ },
+ {
+  "a": "VLiMmU3LPek",
+  "b": "_ADZ7D9d7RU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs, same series"
+ },
+ {
+  "a": "KTqIzZbhclQ",
+  "b": "8nq6kkFCpXA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "l-J-MWxrkBk",
+  "b": "QHXlBLJy6tY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same ride footage, some shots differ"
+ },
+ {
+  "a": "uhpLzZ1XdaI",
+  "b": "u4MFhaMqzmk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "M_17Uesbfs0",
+  "b": "O-5b5u3dbFo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same set, different tips"
+ },
+ {
+  "a": "9IJ8Xz6yqlo",
+  "b": "EXUdi9v3qNs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "M_17Uesbfs0",
+  "b": "i4JlQuPTSaA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same set, different tips"
+ }
+]

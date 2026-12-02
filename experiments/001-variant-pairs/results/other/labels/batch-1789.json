@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HxNB64V-okA",
+  "b": "FAwM8qqFJQM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes, shared set and transformation sequence"
+ },
+ {
+  "a": "FAwM8qqFJQM",
+  "b": "440oo4zx8-Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "HEHexcVNbwQ",
+  "b": "5dqjueJmqgQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "YTGrhGIj3KA",
+  "b": "FAwM8qqFJQM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "nwJc8aOWURw",
+  "b": "1JveJ0venK0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames at all positions"
+ },
+ {
+  "a": "uGd9ncDZGgA",
+  "b": "9kTJEaFB6U4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "HEHexcVNbwQ",
+  "b": "HxNB64V-okA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ },
+ {
+  "a": "USohp40yvcM",
+  "b": "pcFckBZEjRo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode and length; 1/2 frame identical, 1/4 and 3/4 differ, possibly shots moved"
+ },
+ {
+  "a": "2zuP-oWshLc",
+  "b": "pcFckBZEjRo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, identical frames; only title changed"
+ },
+ {
+  "a": "FAwM8qqFJQM",
+  "b": "5dqjueJmqgQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes"
+ }
+]

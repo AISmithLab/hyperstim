@@ -1,0 +1,72 @@
+[
+ {
+  "a": "I3rx--T6-0U",
+  "b": "LYDhIM-LaGw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and length; frames at 1/4-3/4 show different Peek-a-boo shots, likely recut from same footage"
+ },
+ {
+  "a": "tWVZQXCS84s",
+  "b": "jvMMPKfWKew",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same thumbnail, length and bath scene; middle frame matches, others show different shots"
+ },
+ {
+  "a": "zpUtQU-TPXg",
+  "b": "BCbNZEHOWSE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and length; dog shot shared, other frames show different shots of same dance"
+ },
+ {
+  "a": "zpUtQU-TPXg",
+  "b": "kLLarDvj8N8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and length; frames show different shots of same characters, possibly recut"
+ },
+ {
+  "a": "7jrjzux31oM",
+  "b": "hoMh5ej_C78",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length; goose shot shared, B adds beach Cuquin shots and rubber duck instead of duckling"
+ },
+ {
+  "a": "tZ59q_gQRhA",
+  "b": "pBSxOf2Rc2Q",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical"
+ },
+ {
+  "a": "_IJw0kaPTFg",
+  "b": "37XFzY1YYww",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical"
+ },
+ {
+  "a": "pKzEMusAAig",
+  "b": "8nU7FyoAmVI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same 16 s short; 1/2 and 3/4 identical, 1/4 differs (Cleo close-up vs vampire flying)"
+ },
+ {
+  "a": "trIzgoY30rE",
+  "b": "UCoPmMga40o",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same shots (jelly, giraffe, letter K) appear in different order; thumbnail differs"
+ },
+ {
+  "a": "wcjrpa9qhHE",
+  "b": "_IJw0kaPTFg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same thumbnail and length; dinosaur shot shared, 1/4 and 3/4 show different shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9vC6_bu-YPs",
+  "b": "m4RoQnUTqs8",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Same animation and shots; B adds a small text/logo banner at top; frames at 1/2, 3/4 slightly offset"
+ },
+ {
+  "a": "OWHDNQqMUew",
+  "b": "CqTFckBaQzI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same scene and layout; some objects differ (octopus vs castle) and some poses differ at 3/4; worth measuring"
+ },
+ {
+  "a": "97VMOBzi1D4",
+  "b": "RcjI4tveysk",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same animation frame for frame; small timing offset at 1/2"
+ },
+ {
+  "a": "ubTCsAjnbmA",
+  "b": "9vC6_bu-YPs",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same animation; 3/4 frame shows a slightly different moment, no visible change"
+ },
+ {
+  "a": "itjd3aHknyY",
+  "b": "pVBbruPSAYw",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same shots, same layout; only small expression/timing differences"
+ },
+ {
+  "a": "ij4ubhLG7JU",
+  "b": "JqSsq6Dy6Ao",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same characters and thumbnail, different stories (balloon dress vs drawing face)"
+ },
+ {
+  "a": "1KDMR0q8rHc",
+  "b": "j1sJdMclduU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames; only title differs"
+ },
+ {
+  "a": "vREAY8x6ce8",
+  "b": "nCk8WewW4FY",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same thumbnail, but different scenes and lengths (56s vs 34s); different content"
+ },
+ {
+  "a": "vxRKaCpITNg",
+  "b": "xWHAY_r0Dt0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames; title differs slightly"
+ },
+ {
+  "a": "jXhOxKbiPb0",
+  "b": "cnT2ohOJxos",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames; only title differs"
+ }
+]

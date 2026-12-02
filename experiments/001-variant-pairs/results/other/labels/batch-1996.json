@@ -1,0 +1,72 @@
+[
+ {
+  "a": "emvMGJgMdQQ",
+  "b": "cgHCuG2c9xA",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Same good manners song, different animation and scenes"
+ },
+ {
+  "a": "7hnAbMJzKDs",
+  "b": "70VahkASqig",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Wheels on the bus, circus vs wild animals, different animation"
+ },
+ {
+  "a": "emvMGJgMdQQ",
+  "b": "Lov5xoAbyuM",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Same song, different animation (B matches the 2025 version instead)"
+ },
+ {
+  "a": "cgHCuG2c9xA",
+  "b": "Lov5xoAbyuM",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same shots at 1/2 and 3/4 (baby with truck, mom in kitchen) with recolored rug and mom's clothes; new thumbnail"
+ },
+ {
+  "a": "t9dyvHHkpz0",
+  "b": "1mlxgYe_v1o",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "London Bridge in a backyard vs on a beach; different shots"
+ },
+ {
+  "a": "XDK3VmgwfSU",
+  "b": "U8WoZkXa6Cs",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Finger family song, different animation"
+ },
+ {
+  "a": "xKPpLEKotpw",
+  "b": "KM-xaQYpsew",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same boy-at-train-door shot and timing; animal redrawn (black sheep vs pink pig), framing of 1/4 differs"
+ },
+ {
+  "a": "cgHCuG2c9xA",
+  "b": "VrMRZZvY7Bs",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Same don't-cry song, different animation (animal version)"
+ },
+ {
+  "a": "CnRK9giGyBE",
+  "b": "pIB3tm6ZUjw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same thumbnail; B is a 318 s puzzle video likely containing parts of the song, frames differ"
+ },
+ {
+  "a": "pIB3tm6ZUjw",
+  "b": "hhZZg11_Xfg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a night-time version of the animal bus song; A is a long puzzle video, may share the song part"
+ }
+]

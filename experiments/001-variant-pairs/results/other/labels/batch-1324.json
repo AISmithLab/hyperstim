@@ -1,0 +1,72 @@
+[
+ {
+  "a": "eFP-gFTuwQc",
+  "b": "KkVo633kqRk",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 27-min live compilation starting with the same song"
+ },
+ {
+  "a": "l_GFIOIUHR0",
+  "b": "KXFpi_aD_LU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "sequel episode, clown face paint instead of makeup"
+ },
+ {
+  "a": "e18Tn75hwI8",
+  "b": "DqQYDICVXnE",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a live compilation including the hot vs cold song"
+ },
+ {
+  "a": "40yiEGPtCiY",
+  "b": "p61ACIXKn1Q",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is an 18-min compilation including the ice cream song"
+ },
+ {
+  "a": "HoQaZzGHVAg",
+  "b": "KPWswY3usnc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different train song episodes"
+ },
+ {
+  "a": "uNCECkhVzk0",
+  "b": "-KpqsVK0mV4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "face painting shorts, different animals"
+ },
+ {
+  "a": "lhWxLiKUj5k",
+  "b": "BqV4gCKOHFg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Farm Animal Series episodes"
+ },
+ {
+  "a": "NKEKYkn6NVM",
+  "b": "UlZIJJfyJz8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B 13 s short shares a five-monkeys shot; other shots use other numbers"
+ },
+ {
+  "a": "y1Ip6b5ymbc",
+  "b": "UXdSCbMqF-k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different food song episodes"
+ },
+ {
+  "a": "7mitEsTbjM4",
+  "b": "K0H0sREdeY4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "cardboard car shorts, different vehicles"
+ }
+]

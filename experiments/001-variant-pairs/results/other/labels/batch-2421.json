@@ -1,0 +1,72 @@
+[
+ {
+  "a": "XRhm1IlrDu4",
+  "b": "mWJI9lnIdp8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "official clip vs teaser, some shared intro"
+ },
+ {
+  "a": "yaP-UeLkGyU",
+  "b": "jLOL_EaTvCw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different clips"
+ },
+ {
+  "a": "d4QrkZnOGrA",
+  "b": "7IjvAJuu9eI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same stop motion, some shots swapped"
+ },
+ {
+  "a": "cuYXOnXTKpQ",
+  "b": "ClpVYe8btN4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same dino compilation, some shots swapped"
+ },
+ {
+  "a": "iojTeOY2-OY",
+  "b": "cuYXOnXTKpQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same dino compilation, some shots swapped"
+ },
+ {
+  "a": "iojTeOY2-OY",
+  "b": "ClpVYe8btN4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same dino compilation, last shot differs"
+ },
+ {
+  "a": "gKu6y5fIK3U",
+  "b": "3TWXkNj4SmI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same stop motion, some shots swapped"
+ },
+ {
+  "a": "L1OVS6lNW30",
+  "b": "r6QFvFkXflo",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "frames identical"
+ },
+ {
+  "a": "xOvqstF_mwY",
+  "b": "weQ0WUJUAcs",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "frames identical"
+ },
+ {
+  "a": "SawUJFm9I_4",
+  "b": "EgoJwl3Bk0o",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different clips"
+ }
+]

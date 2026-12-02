@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xWVsAgjy1K8",
+  "b": "sZXL7AV6evA",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same shots at same fractions but 18s vs 27s; possibly a sped-up copy or a proportional trim"
+ },
+ {
+  "a": "1bSZgW8GV8Q",
+  "b": "siI80-T7S0w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shots at thumb, 1/4, 1/2; 3/4 differs (truck on grass vs truck flying); same length"
+ },
+ {
+  "a": "C2QuHW5pTQI",
+  "b": "NyYua1V_Hss",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length; only title changed"
+ },
+ {
+  "a": "_EGp611KrI4",
+  "b": "c4uE7W-6NbI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Intro and 1/2 shot identical, 3/4 shot differs (monster truck vs Gecko at fridge); 1s length difference"
+ },
+ {
+  "a": "wOElXTewktc",
+  "b": "dLn1yab7vJc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length; only title changed"
+ },
+ {
+  "a": "dLn1yab7vJc",
+  "b": "zHuNH12eOzM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length; only title changed"
+ },
+ {
+  "a": "wPxTlK25Tas",
+  "b": "kRUWjwr5f5U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length; only title changed"
+ },
+ {
+  "a": "XmRArdst8Fc",
+  "b": "o-9NCzeld1M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Gecko's Garage episodes (grandma car chase vs motorcycle grandma)"
+ },
+ {
+  "a": "W64NyXMheU0",
+  "b": "XZ3jYViH-Qg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shots at thumb, 1/4, 1/2; 3/4 differs (Gecko close-up vs robot with lantern); same length"
+ },
+ {
+  "a": "CaQSR21OPCY",
+  "b": "HxL1hbQBJGk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Gecko's Garage episodes (Bobby's wheels vs baby race pit stop)"
+ }
+]

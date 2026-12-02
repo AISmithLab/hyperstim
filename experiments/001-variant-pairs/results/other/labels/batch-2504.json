@@ -1,0 +1,72 @@
+[
+ {
+  "a": "j0gjpnePOPg",
+  "b": "cbbvKEijlcg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different letters, same template"
+ },
+ {
+  "a": "FCobjOLuT4k",
+  "b": "rtikX7NJmM4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different compound words"
+ },
+ {
+  "a": "FCobjOLuT4k",
+  "b": "1CkMXecL_4o",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different compound words"
+ },
+ {
+  "a": "1CkMXecL_4o",
+  "b": "rtikX7NJmM4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different compound words"
+ },
+ {
+  "a": "Mn7NDRXuICg",
+  "b": "cbbvKEijlcg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different letters"
+ },
+ {
+  "a": "Mn7NDRXuICg",
+  "b": "j0gjpnePOPg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different letters"
+ },
+ {
+  "a": "6QfGsvMwAHA",
+  "b": "j0gjpnePOPg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different letters"
+ },
+ {
+  "a": "6QfGsvMwAHA",
+  "b": "Mn7NDRXuICg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different letters"
+ },
+ {
+  "a": "FclhRj6O258",
+  "b": "ZzGylqY6aRc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "9cJS7A0QjvU",
+  "b": "edpx2wmF1wM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different words"
+ }
+]

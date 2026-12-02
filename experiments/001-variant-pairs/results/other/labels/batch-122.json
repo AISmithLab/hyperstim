@@ -1,0 +1,128 @@
+[
+ {
+  "a": "GplwzJ7m2-g",
+  "b": "uknsWMzG-yE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dino alphabet series episodes, different letters"
+ },
+ {
+  "a": "Ve6q59G1KbM",
+  "b": "uknsWMzG-yE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dino alphabet series episodes, different letters"
+ },
+ {
+  "a": "BkeFHetY3AA",
+  "b": "hZ_xjBqHoyI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same counting template, ice cream vs candies, different shots"
+ },
+ {
+  "a": "oIscZ_H4cKk",
+  "b": "lAzv4HcIjZ4",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is longer, starts with A's bowling elephant episode then other content"
+ },
+ {
+  "a": "7XkgXS_3dSM",
+  "b": "X0mIjjsNT_E",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "A is an 18-minute compilation, B the short hat game episode"
+ },
+ {
+  "a": "IQoCz6sRHFc",
+  "b": "ELUHseYhfCA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same title and length"
+ },
+ {
+  "a": "I0NiQ6eT7Ts",
+  "b": "ELUHseYhfCA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length; 1/4 frame differs, other frames identical"
+ },
+ {
+  "a": "I0NiQ6eT7Ts",
+  "b": "IQoCz6sRHFc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length; 1/4 frame differs, other frames identical"
+ },
+ {
+  "a": "4maTiamk0uM",
+  "b": "lAzv4HcIjZ4",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is longer, starts with A's bowling elephant episode then other content"
+ },
+ {
+  "a": "wDLff3b5dBU",
+  "b": "GplwzJ7m2-g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dino series: speckled frog colors vs alphabet, different content"
+ },
+ {
+  "a": "wDLff3b5dBU",
+  "b": "R9zGSjG7ORQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dino series: speckled frog colors vs alphabet, different content"
+ },
+ {
+  "a": "3PjO_98T9H0",
+  "b": "wDLff3b5dBU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dino series: alphabet vs speckled frog colors, different content"
+ },
+ {
+  "a": "R9zGSjG7ORQ",
+  "b": "uknsWMzG-yE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dino alphabet series episodes, different letters"
+ },
+ {
+  "a": "wDLff3b5dBU",
+  "b": "gdcmVF54TyE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dino series: speckled frog colors vs alphabet, different content"
+ },
+ {
+  "a": "oIscZ_H4cKk",
+  "b": "X0mIjjsNT_E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "AnimaCars episodes: elephant numbers vs hat game colors"
+ },
+ {
+  "a": "4maTiamk0uM",
+  "b": "X0mIjjsNT_E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "AnimaCars episodes: elephant numbers vs hat game colors"
+ },
+ {
+  "a": "wDLff3b5dBU",
+  "b": "0a5bNzkzyM4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dino series: speckled frog vs basketball colors, different content"
+ },
+ {
+  "a": "quM-sQ7GDS0",
+  "b": "wDLff3b5dBU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dino series: alphabet vs speckled frog colors, different content"
+ }
+]

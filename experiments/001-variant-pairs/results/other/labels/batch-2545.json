@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8MIRW1qOQNo",
+  "b": "NSKkZ5Dxa6c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episode"
+ },
+ {
+  "a": "nOm2ikRgD_o",
+  "b": "qPNfO7SKeZc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episode"
+ },
+ {
+  "a": "y36xjbw6ZOk",
+  "b": "rpiydbDB52U",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared girl-in-street shot, other shots differ; measure"
+ },
+ {
+  "a": "yeCu8jxDy5g",
+  "b": "KHUUVfU2yq0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episode"
+ },
+ {
+  "a": "49tGf_NPC7I",
+  "b": "uqLvRijbCRA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episode"
+ },
+ {
+  "a": "JYUL_84fv0o",
+  "b": "KHUUVfU2yq0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episode"
+ },
+ {
+  "a": "lk-DSILbA0w",
+  "b": "KHUUVfU2yq0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episode"
+ },
+ {
+  "a": "JYUL_84fv0o",
+  "b": "yeCu8jxDy5g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episode"
+ },
+ {
+  "a": "JYUL_84fv0o",
+  "b": "8MIRW1qOQNo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episode"
+ },
+ {
+  "a": "JYUL_84fv0o",
+  "b": "um6HehSbNIc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episode"
+ }
+]

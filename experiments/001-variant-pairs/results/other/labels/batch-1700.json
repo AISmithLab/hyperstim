@@ -1,0 +1,23 @@
+[
+ {
+  "a": "i08kE4DYSIU",
+  "b": "zrWYiHX-O-E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Treehouse songs (excavator vs train) on the same set"
+ },
+ {
+  "a": "ZOBOQ6LvmpU",
+  "b": "i08kE4DYSIU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Treehouse songs (nighttime vs excavator) on the same set"
+ },
+ {
+  "a": "ZOBOQ6LvmpU",
+  "b": "FoEJpKul_eY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Treehouse songs (nighttime vs train) on the same set"
+ }
+]

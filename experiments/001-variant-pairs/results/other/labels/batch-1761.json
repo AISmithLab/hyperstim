@@ -1,0 +1,72 @@
+[
+ {
+  "a": "GB5VIRe52Zg",
+  "b": "4P_6dykjFWA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same toothbrush animation, different short cut of the song"
+ },
+ {
+  "a": "5qUnL8oEvXw",
+  "b": "WB9QFYcB-m8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same cat toilet shots; B ends with spaceship shot, A has shop shot"
+ },
+ {
+  "a": "T8THAryspuw",
+  "b": "5qUnL8oEvXw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same cat toilet shots, cut differently; A includes spaceship"
+ },
+ {
+  "a": "s2jAswyA_yo",
+  "b": "6P3cewaqBnI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same song and poses, boy character replaced by blonde girl; germ hands shot same"
+ },
+ {
+  "a": "HX3Kdga5oys",
+  "b": "n5nVJTyY8OQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same rocket shots; dog astronaut vs kid astronaut shot, shorter cut"
+ },
+ {
+  "a": "T8THAryspuw",
+  "b": "WB9QFYcB-m8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same cat toilet shots and spaceship, slightly different cut"
+ },
+ {
+  "a": "Cd1Ln12BBqU",
+  "b": "sVrF9iEa2Jc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Santa Mouse scene opening; different later shots, shorter cut"
+ },
+ {
+  "a": "oZ8jx99PbQU",
+  "b": "ioPCCpJnJzs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same dog and boy shots; B adds girl at door shot, shorter cut"
+ },
+ {
+  "a": "heZt0v6uWtU",
+  "b": "306w6OaK16c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same rat car and mice shots, cut differently"
+ },
+ {
+  "a": "fEN0mvF8Wdw",
+  "b": "V1WbSTbi650",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Santa mouse shots with orange and gift, shorter cut"
+ }
+]

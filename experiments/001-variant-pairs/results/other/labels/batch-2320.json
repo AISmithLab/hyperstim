@@ -1,0 +1,16 @@
+[
+ {
+  "a": "A4UK21bCmuo",
+  "b": "h2fny1xcA-s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "h2fny1xcA-s",
+  "b": "GpzkKctE76w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ }
+]

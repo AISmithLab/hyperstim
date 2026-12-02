@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9pVIn2S6C_U",
+  "b": "PCvJBE642J4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Paw Patrol face swap series, episode 1 vs 2, different content"
+ },
+ {
+  "a": "j_CxYBg0JgA",
+  "b": "DXE44imAauA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same Toca Kitchen game, different gameplay frames despite equal length"
+ },
+ {
+  "a": "mm8AhXtQ58g",
+  "b": "7MwuniwEeqw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "LEGO Juniors gameplay episodes, shared game intro, different play"
+ },
+ {
+  "a": "CmoILE-gBmg",
+  "b": "0BZIvX8xPUU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "LEGO Juniors gameplay episodes, shared game intro, different play"
+ },
+ {
+  "a": "4gDPFZ2zooQ",
+  "b": "uoQcApRIldE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "LEGO Juniors gameplay episodes, different play"
+ },
+ {
+  "a": "lhjDBBxGMdE",
+  "b": "4oMUwXy71bI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "My Little Pony game episodes, different gameplay"
+ },
+ {
+  "a": "ZCaPl6t0aaE",
+  "b": "ktR48C_r8LI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "LEGO Juniors gameplay episodes, shared game intro, different play"
+ },
+ {
+  "a": "0BZIvX8xPUU",
+  "b": "7MwuniwEeqw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "LEGO Juniors gameplay episodes, different play"
+ },
+ {
+  "a": "0GXqsA8PxCM",
+  "b": "nQU1Gd0pd9M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "LEGO Juniors gameplay episodes, shared intro, different play"
+ },
+ {
+  "a": "0GXqsA8PxCM",
+  "b": "mm8AhXtQ58g",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "LEGO Juniors gameplay episodes, shared intro, different play"
+ }
+]

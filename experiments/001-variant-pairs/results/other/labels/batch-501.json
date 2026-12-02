@@ -1,0 +1,44 @@
+[
+ {
+  "a": "yHL2jqcBQzQ",
+  "b": "-uH_54ahc0E",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song and length but all frames differ (farmer at door vs classroom); B has lyrics; unclear"
+ },
+ {
+  "a": "OFwEIOMoINI",
+  "b": "41NWcOdEacE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same ice cream shorts template; single-scoop cones vs tall stacks, different content and length"
+ },
+ {
+  "a": "f1H5YcPvwjM",
+  "b": "nqChfy3q_iw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same ice cream shorts template; single-scoop cones vs tall stacks, different content and length"
+ },
+ {
+  "a": "NsxfdceivaY",
+  "b": "RLDmLLeZo8c",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same egg animation, 1/2 frame identical, B 3 s longer so frames shift; maybe new intro or recut"
+ },
+ {
+  "a": "41NWcOdEacE",
+  "b": "f1H5YcPvwjM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same ice cream shorts template; tall stacks vs single-scoop cones, different content"
+ },
+ {
+  "a": "OFwEIOMoINI",
+  "b": "nqChfy3q_iw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same ice cream shorts template; single-scoop cones vs tall stacks, different content"
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {"a": "T0GmoVARNQg", "b": "UUXcquNaBjk", "label": "re-edit", "confidence": 0.55, "note": "Same length and footage (identical hippo shot); animal segments likely reordered (camel first), other frames differ"},
+ {"a": "RdrVKHtVJ58", "b": "XXMy_UrBc9s", "label": "same-template", "confidence": 0.9, "note": "Alphabet Journey series, F-J vs K-O, same template, different letters"},
+ {"a": "-C9LJuHFWRc", "b": "iqc6Xi7cv5M", "label": "re-edit", "confidence": 0.5, "note": "Same length and Animal Land scenes; segments likely reordered (donkey first), A has subtitles, B none"},
+ {"a": "9fvGQyUHKis", "b": "ezGc1dMcrzY", "label": "same-template", "confidence": 0.85, "note": "Animal sounds series, different animals (horse/duck/cow vs bear/lion/wolf), shared intro and set"},
+ {"a": "jBPKA6gkbgk", "b": "r2Kp74t-VAU", "label": "re-edit", "confidence": 0.55, "note": "Same length and scenes; segments likely reordered (pig first), A has subtitles, B none"},
+ {"a": "vOdCpVZ8NtQ", "b": "GbUNmF2oX5Q", "label": "same-song", "confidence": 0.8, "note": "Finger family song, different characters and animation (Tia & Tofu vs bears)"},
+ {"a": "wA8QeAN03RE", "b": "fN4Yr3PLprs", "label": "same-template", "confidence": 0.5, "note": "Shorts of the same Lost Kite story, frames show different parts and characters"},
+ {"a": "_fi4uljpWLU", "b": "wA8QeAN03RE", "label": "same-template", "confidence": 0.5, "note": "Shorts of the same Lost Kite story, frames show different scenes"},
+ {"a": "qNYtPbG-Qb8", "b": "42HKp_a_Hbw", "label": "same-template", "confidence": 0.5, "note": "Shorts of the same camping mystery story, same thumbnail scene but other frames differ"},
+ {"a": "BwvgC3jGLmU", "b": "xLBsUXEZM1U", "label": "same-template", "confidence": 0.85, "note": "Snowy the Snowman parts 4 and 5, different scenes"}
+]

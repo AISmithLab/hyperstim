@@ -1,0 +1,72 @@
+[
+ {
+  "a": "XLrSvKFj4h8",
+  "b": "VEsMHaGa0v0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical"
+ },
+ {
+  "a": "TT6svD52D_c",
+  "b": "WU15KduxTRw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs, same show intro and characters"
+ },
+ {
+  "a": "jKEIRgmUTrQ",
+  "b": "tEytcQe1tZY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical, different thumbnail"
+ },
+ {
+  "a": "b8j-P549M2s",
+  "b": "0i3C6hnOKp0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same early scenes; ending scene differs and thumbnail differs"
+ },
+ {
+  "a": "b8j-P549M2s",
+  "b": "DpI5Q_7VbfU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, different thumbnail"
+ },
+ {
+  "a": "_VVdKkBJU-U",
+  "b": "uy-PyO8Kgmw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs, same show intro and characters"
+ },
+ {
+  "a": "ElPnWsmN23M",
+  "b": "0iVPhDpGEvk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same thumbnail and middle scene, other shots differ"
+ },
+ {
+  "a": "_v8cOIqewlc",
+  "b": "B-pprfkzZm0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs, same show intro and characters"
+ },
+ {
+  "a": "Vyn6l-jOTow",
+  "b": "z98eiH0DPT8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical"
+ },
+ {
+  "a": "0i3C6hnOKp0",
+  "b": "DpI5Q_7VbfU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same scenes, ending scene differs"
+ }
+]

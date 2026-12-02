@@ -1,0 +1,58 @@
+[
+ {
+  "a": "ZBwVpU8jYOY",
+  "b": "JWIYIpytJjo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same letter style and mushroom clip, but other vegetable clips and letter timing differ; may be recut"
+ },
+ {
+  "a": "IRsaWgT0_2E",
+  "b": "0s6sSCNUcKo",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation: B adds doctor, mother, house set and subtitles"
+ },
+ {
+  "a": "R9_dwW3nn6w",
+  "b": "zJf4nw9JU84",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same egg characters; B is much longer with barn and paint scenes, maybe a compilation including A"
+ },
+ {
+  "a": "XsVzxWKIjtw",
+  "b": "wHxxUal668I",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same thumbnail and cave set; B is over twice as long with numbered eggs and other scenes"
+ },
+ {
+  "a": "G3L-gOUkFsE",
+  "b": "2vJx0Dlf8TM",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same monster song, different animation: new bedroom set and frog bed"
+ },
+ {
+  "a": "Q0wOX6CdESQ",
+  "b": "R9_dwW3nn6w",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same baby and egg characters, different scenes (barn vs paint cup and foot)"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "dzd4iPh433w",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same egg series; B is longer with more children and barn scenes, maybe compilation"
+ },
+ {
+  "a": "Cdd0MNOwouQ",
+  "b": "aHpV3wM0ejY",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "B opens with the same swaddled babies, then adds egg scenes; about twice as long"
+ }
+]

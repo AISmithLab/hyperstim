@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uQBcXilkuVQ",
+  "b": "1r1StFvGzjo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "1r1StFvGzjo",
+  "b": "VQFM33uW6Qw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "0M_UOvnXz1I",
+  "b": "PVHirKjBFvk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "two different best-moments compilations, different clips"
+ },
+ {
+  "a": "CKtF6GLzi6k",
+  "b": "Rff_yive6-Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Cash College episodes"
+ },
+ {
+  "a": "z2vdaB-DAFk",
+  "b": "UVqvUJGdk5A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "G9KZwywmuKQ",
+  "b": "dH-hQM8XYTM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "UVqvUJGdk5A",
+  "b": "G6zPfTNR5K0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "W97puvT06kI",
+  "b": "KRyleN4ZB_c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "PVHirKjBFvk",
+  "b": "ZbxjQ2NUlBs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "two different best-moments compilations, different clips"
+ },
+ {
+  "a": "R4DBNfVoI8I",
+  "b": "DhnDyxihm44",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ }
+]

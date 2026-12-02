@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-X31iRdR_34",
+  "b": "9tLbMyznUIQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 3/4 shots identical, 1/2 differs (cake vs boy on grass); same look, possibly cut differently"
+ },
+ {
+  "a": "YbsfQu2_wOA",
+  "b": "PQNRdYVWV2s",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Boo Boo song, different characters and shots"
+ },
+ {
+  "a": "p9HTGvZNMow",
+  "b": "IMtcx_86J04",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same boy, pig, farm layout; poses and pig shots differ, new logo; may be redrawn, needs measuring"
+ },
+ {
+  "a": "wi3vY53Ds2w",
+  "b": "833OOTKTh7Q",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same spooky night song and girl, different shots; lengths 25 vs 19 s"
+ },
+ {
+  "a": "u0IgU0tXoIE",
+  "b": "hP8bj63ZeyQ",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Boo Boo song, different characters and shots"
+ },
+ {
+  "a": "lUKrryDFM20",
+  "b": "oMsJwaslRcM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same knock knock song, different shots and monsters"
+ },
+ {
+  "a": "PQNRdYVWV2s",
+  "b": "hP8bj63ZeyQ",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Boo Boo song, different characters and shots"
+ },
+ {
+  "a": "a0PYUn6DYGI",
+  "b": "YLV0JU6sMFs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 1/2 identical with same captions, 3/4 and thumbnail differ; 90 vs 96 s"
+ },
+ {
+  "a": "5xfqnu9ZYX0",
+  "b": "UqxdbgERfds",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "A is a 10-minute compilation sharing the Jingle Bells clip of B"
+ },
+ {
+  "a": "EPWNxN2QJDA",
+  "b": "vTB1SgGimFc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all three frames identical, only thumbnail differs"
+ }
+]

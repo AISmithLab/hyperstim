@@ -1,0 +1,16 @@
+[
+ {
+  "a": "Kn58MVKA1PQ",
+  "b": "PkW5WU6jt5M",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same fork-drawing shots, a few shots swapped"
+ },
+ {
+  "a": "2_W4zYHmflQ",
+  "b": "djN4ezbfaJs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a":"JobixvQpLsg","b":"cok20uIVn_M","label":"same-template","confidence":0.8,"note":"same drawing-tutorial desk setup; mermaid vs dinosaurs, different content"},
+{"a":"9LDHi78r7TY","b":"f09_E2iguvk","label":"shared-segments","confidence":0.6,"note":"same bow drawing; B is a 50 s short, A the 261 s full tutorial"},
+{"a":"jToMpsdweJk","b":"WfdShThU2YM","label":"re-edit","confidence":0.5,"note":"same polar bear fork painting, similar length; frames show different steps, possibly re-cut or re-filmed"},
+{"a":"JbWmEQ674CY","b":"ygtETRI73hw","label":"same-template","confidence":0.7,"note":"lion marker drawing vs lion watercolor painting; different footage"},
+{"a":"ufEneWplOIg","b":"EKN3dikNyrs","label":"same-template","confidence":0.7,"note":"cat drawing vs winter tree painting on black; different content"},
+{"a":"wnFqaqTDW6M","b":"dc00RJfU2jo","label":"shared-segments","confidence":0.6,"note":"same pom pom letter V craft; B 67 s longer version with materials and process"},
+{"a":"dP3DfL1Z5Kw","b":"dIY2udoMiHI","label":"same-template","confidence":0.8,"note":"'Fun Way to Draw' series; tree vs ostrich, different content"},
+{"a":"HJ05s3IC19I","b":"oUDVBt8Tctg","label":"same-template","confidence":0.8,"note":"paper craft series; parrot vs owls, different content"},
+{"a":"JbWmEQ674CY","b":"EKN3dikNyrs","label":"same-template","confidence":0.7,"note":"lion drawing vs winter tree painting; different content"},
+{"a":"tI_bXCKbd_4","b":"gD24noZkdKM","label":"same-template","confidence":0.7,"note":"monsters drawing vs stork drawing; different content"}
+]

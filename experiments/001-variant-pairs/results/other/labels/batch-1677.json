@@ -1,0 +1,72 @@
+[
+ {
+  "a": "GGzboEPAJas",
+  "b": "PDjd-hCo0fQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; only title capitalization differs"
+ },
+ {
+  "a": "hZWP8b4M6e0",
+  "b": "TMa9B39Wk40",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same mermaid song and characters, but every frame shows a different shot or pose"
+ },
+ {
+  "a": "NHLKJvf9SWg",
+  "b": "EmOw0JN40uk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical, same length; new title only"
+ },
+ {
+  "a": "bRgxNGUcy0g",
+  "b": "3_LjezcNps8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "frames and lyric captions identical; retitled for Christmas"
+ },
+ {
+  "a": "poYTWeq0ZmA",
+  "b": "yHVoxgkaLcE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same shorts series and characters, different content (fears vs slide)"
+ },
+ {
+  "a": "cSDplDLoJDI",
+  "b": "F2GJKrxF-H8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; only the thumbnail differs"
+ },
+ {
+  "a": "3GeTpy1dfY4",
+  "b": "Ouadtvtm0yI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same live-action pumpkin carving footage; shots appear reordered, dark glowing-pumpkin shot missing in B"
+ },
+ {
+  "a": "AWLoZLxerfE",
+  "b": "MBzuteqml84",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, same length; title shortened"
+ },
+ {
+  "a": "poYTWeq0ZmA",
+  "b": "9oTJVyK92zg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same shorts series and characters, different content"
+ },
+ {
+  "a": "yHVoxgkaLcE",
+  "b": "4nTHFbjeFg4",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same series characters, different content (slide vs dinosaurs)"
+ }
+]

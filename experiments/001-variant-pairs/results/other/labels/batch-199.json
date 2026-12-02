@@ -1,0 +1,30 @@
+[
+ {
+  "a": "D78aqsuXEP4",
+  "b": "sPo3tMYfL5Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two craft compilations from one channel; different crafts in all frames (watermelon, triangle vs Santa, shark)."
+ },
+ {
+  "a": "zVQD3FyTlIY",
+  "b": "OxiAgAxW05w",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Clay crafts (beach, monsters, peacock) vs paper clay flowers, sheep, leaves; no shared footage visible."
+ },
+ {
+  "a": "Y_iEzFiaCvA",
+  "b": "rWoqMUfYP4E",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Paper bunny and fish crafts vs peacock, octopus, animal faces; different crafts throughout."
+ },
+ {
+  "a": "DquaFogdI24",
+  "b": "VY-e62a6TNI",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Blue ribbon rose tutorial vs red paper rose and other flowers; different crafts."
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "06U8_2toFzY",
+  "b": "oMN-Y-i8-8I",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Harold shorts, different footage and lengths"
+ },
+ {
+  "a": "6vlBz6fLvG4",
+  "b": "xakKJ4m6Bgc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Total Dramarama clips with Gwen"
+ },
+ {
+  "a": "KFZnb_eeVJg",
+  "b": "PKUK9BIaRWA",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Total Dramarama clips with Duncan"
+ },
+ {
+  "a": "SzryiL7-Zcg",
+  "b": "XV4islvXEQI",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Total Dramarama clips with Beth"
+ },
+ {
+  "a": "JWIm6b5IWKU",
+  "b": "e1fmIzEIE7Q",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Total Dramarama clips with Owen"
+ },
+ {
+  "a": "-nhb-E4zpv0",
+  "b": "V1hbpf7onn8",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Total Dramarama clips"
+ },
+ {
+  "a": "Rs_4p-U1ySg",
+  "b": "ZmeGg5cNxbs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Total Dramarama clips with Courtney"
+ },
+ {
+  "a": "4oCLUEZm2Oo",
+  "b": "XV4islvXEQI",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Total Dramarama clips with Beth"
+ },
+ {
+  "a": "_ixLWNN5Myk",
+  "b": "6nULOATaOS8",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Gum shorts share an Owen shot at 1/2; other frames differ"
+ },
+ {
+  "a": "6vlBz6fLvG4",
+  "b": "Sf7lRiUumhw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Total Dramarama clips with Gwen"
+ }
+]

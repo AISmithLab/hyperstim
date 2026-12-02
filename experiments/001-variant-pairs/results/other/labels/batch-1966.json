@@ -1,0 +1,12 @@
+[
+{"a":"6Pl9x8DkENY","b":"AstFnapK-Qs","label":"shared-segments","confidence":0.6,"note":"B is a much longer version adding real fruit segment; shares toy kitchen footage"},
+{"a":"VxRQW4FGKNc","b":"6Py7LR9INow","label":"shared-segments","confidence":0.65,"note":"B twice as long, adds Tayo bus segment to the birthday cake footage"},
+{"a":"bkLxVp7BikI","b":"79EUzc8jYWM","label":"shared-segments","confidence":0.7,"note":"B is a playground compilation including A's slide footage"},
+{"a":"91fPBFp2oSQ","b":"79EUzc8jYWM","label":"shared-segments","confidence":0.65,"note":"B is a playground compilation sharing A's opening footage"},
+{"a":"EoMNT1TlxGE","b":"7I0R01-WBqc","label":"shared-segments","confidence":0.65,"note":"B compiles birthday animation with cooking contest animation"},
+{"a":"Ij03wCgqD9c","b":"7u1Sst3OIQk","label":"shared-segments","confidence":0.4,"note":"same Play-Doh molds and thumbnail, frames differ; possibly a cut or separate session"},
+{"a":"8vsBNqj0stE","b":"Wz2MH1A7UgI","label":"shared-segments","confidence":0.6,"note":"B much longer, adds circuit and rainbow road racing to Mario Kart toy footage"},
+{"a":"bkLxVp7BikI","b":"91fPBFp2oSQ","label":"shared-segments","confidence":0.55,"note":"same opening playground footage; B longer with added mall and aquarium scenes"},
+{"a":"Byq0EHhi6pg","b":"IMZl5fdmlmI","label":"re-edit","confidence":0.5,"note":"same marble maze filming session, live action cut differently; frames look similar but not identical"},
+{"a":"DGiFW0BG2ug","b":"xpcDcjxqSB4","label":"same-template","confidence":0.7,"note":"same wrong-colors painting format, different Paw Patrol toys"}
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "MfT5-Q6Lt6E",
+  "b": "GL6YbUCsSyI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "HVlnVStwUYc",
+  "b": "GL6YbUCsSyI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "l6NJbfQ1Jdo",
+  "b": "zC4Q6myVwew",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "rPkVr8Hirk4",
+  "b": "l6NJbfQ1Jdo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ }
+]

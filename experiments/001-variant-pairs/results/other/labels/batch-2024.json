@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UsvrNHXauPA",
+  "b": "dqc5q416kUc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Knock-knock episodes 1 and 2 reuse the same scenes (brick house, croc as pig, sofa room) reordered; thumbnail differs by number"
+ },
+ {
+  "a": "dqc5q416kUc",
+  "b": "olNCEna1Eks",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same reused scenes (straw hut, croc as pig, brick house); B much longer (313 vs 165 s)"
+ },
+ {
+  "a": "dqc5q416kUc",
+  "b": "lW2i9dyLhyw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Episodes 2 and 4 reuse the same scenes reordered; thumbnail differs only by number and door color"
+ },
+ {
+  "a": "UsvrNHXauPA",
+  "b": "olNCEna1Eks",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same reused scenes, reordered; B much longer (313 vs 169 s)"
+ },
+ {
+  "a": "UsvrNHXauPA",
+  "b": "lW2i9dyLhyw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Episodes 1 and 4 reuse the same scenes reordered; thumbnail differs only by number"
+ },
+ {
+  "a": "olNCEna1Eks",
+  "b": "lW2i9dyLhyw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Frames nearly identical at all positions (straw hut, croc as pig, brick house); B shorter (207 vs 313 s)"
+ },
+ {
+  "a": "Kt0-1oaPZXw",
+  "b": "wV-UedW363g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Peppa toy game series: same dollhouse intro and end screen, different characters and scenes in the middle"
+ },
+ {
+  "a": "n1QK0hB-fDo",
+  "b": "Kt0-1oaPZXw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Peppa toy game series: shared intro/end screen, different scenes"
+ },
+ {
+  "a": "n1QK0hB-fDo",
+  "b": "wV-UedW363g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Peppa toy game series: shared intro/end screen, different scenes"
+ },
+ {
+  "a": "qdXx2NktcLs",
+  "b": "90kzT1CVeOE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Peppa toy game series: shared end screen, different content"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "a": "I6oq8ZHvASI",
+  "b": "jiJwkm9XEqs",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "farm eggs; green barn vs red barn, layouts somewhat similar but shots differ"
+ },
+ {
+  "a": "_euYC2JgO04",
+  "b": "m3mHn_Yymuc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same characters; lollipop vs finger family puppets"
+ },
+ {
+  "a": "s4fAMr8_ZpU",
+  "b": "d62BoMatmyI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "ducks song, different animation"
+ }
+]

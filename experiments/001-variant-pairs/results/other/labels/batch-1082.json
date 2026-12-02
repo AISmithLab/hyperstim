@@ -1,0 +1,72 @@
+[
+ {
+  "a": "bUIhw1vHKSA",
+  "b": "FXDEpjlu8g0",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "orange bus version vs fire truck version, different shots"
+ },
+ {
+  "a": "Km8bci_pjd0",
+  "b": "FXDEpjlu8g0",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "purple bus version vs fire truck version, different shots"
+ },
+ {
+  "a": "kL_a3zTAdOk",
+  "b": "pummFKPLs1E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different karaoke songs in same series"
+ },
+ {
+  "a": "2hLDRdRXKa8",
+  "b": "kL_a3zTAdOk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different karaoke songs in same series"
+ },
+ {
+  "a": "KsZ3U8jFDWI",
+  "b": "TpYXPxQYyNw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different karaoke songs in same series"
+ },
+ {
+  "a": "5kmJfeR_6Q8",
+  "b": "pummFKPLs1E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different karaoke songs in same series"
+ },
+ {
+  "a": "KsZ3U8jFDWI",
+  "b": "wwQYjwuG29Y",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different karaoke songs in same series"
+ },
+ {
+  "a": "tpZE9iw0vZo",
+  "b": "FXDEpjlu8g0",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "yellow bus version vs fire truck version, different shots"
+ },
+ {
+  "a": "O5OzAc3O7TA",
+  "b": "zNeddhuzIyo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different karaoke songs in same series"
+ },
+ {
+  "a": "tpZE9iw0vZo",
+  "b": "Km8bci_pjd0",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "yellow bus vs purple bus versions; similar framing at 1/4 but other shots differ"
+ }
+]

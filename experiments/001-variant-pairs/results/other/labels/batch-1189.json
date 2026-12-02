@@ -1,0 +1,16 @@
+[
+ {
+  "a": "GU9c5zuzbrg",
+  "b": "QFjUNh2dZ7Y",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, Christmas title only"
+ },
+ {
+  "a": "G6zPfTNR5K0",
+  "b": "ix0Lst9yziM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length and characters; some shots shared, 1/2 and 3/4 shots differ; maybe reordered"
+ }
+]

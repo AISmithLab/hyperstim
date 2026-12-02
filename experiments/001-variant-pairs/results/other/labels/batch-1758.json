@@ -1,0 +1,23 @@
+[
+ {
+  "a": "IeJ0nFyiceQ",
+  "b": "CmHlxY9MZJY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "carrot and tomato shots same; 3/4 grandma shot differs (pumpkin vs hydrant), small change"
+ },
+ {
+  "a": "ioPCCpJnJzs",
+  "b": "c9J0zTZ5BtE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "shared box, dog and boy shots in different order; B 9s longer"
+ },
+ {
+  "a": "0eyTQxMxWKY",
+  "b": "yDlMpFuFMxM",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same poses and hand-germ shots, but girl replaced by a boy on new purple background"
+ }
+]

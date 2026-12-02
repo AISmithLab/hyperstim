@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6QEi7wUAtjU",
+  "b": "lKgyavrtZdY",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same craft title, different elephant design and colors; separate filming"
+ },
+ {
+  "a": "zAvFHN1GDv8",
+  "b": "qaoFqJw3j50",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same title, different tree design (face trees vs layered colored trees); different footage"
+ },
+ {
+  "a": "KSpvwwGzLnU",
+  "b": "qaoFqJw3j50",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same title, different tree designs and colors; different footage"
+ },
+ {
+  "a": "KSpvwwGzLnU",
+  "b": "zAvFHN1GDv8",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same title, plain layered trees vs face trees with garland; different footage"
+ },
+ {
+  "a": "dWZJm5oE9uY",
+  "b": "YBsBiIrRluw",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same title, different toys (talking mouth puppets vs star birds); different footage"
+ },
+ {
+  "a": "YBsBiIrRluw",
+  "b": "fRb1lgjVaEA",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same title, star birds vs purple/orange bird puppets; different footage"
+ },
+ {
+  "a": "FuYSMByaG-I",
+  "b": "7w3jtSCD4F8",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same title, strip crowns vs modular triangle crowns; different footage"
+ },
+ {
+  "a": "nt5HZarTh18",
+  "b": "K5GaEYcHYmo",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same title, different boat designs and colors; different footage"
+ },
+ {
+  "a": "lO2gWzvP5a8",
+  "b": "pDfw31T9E5Y",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same title, different carrot fold and design; different footage"
+ },
+ {
+  "a": "oVKTV0FYBqM",
+  "b": "mxEr3tJYsAs",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same title, sitting birds vs flying birds; different footage"
+ }
+]

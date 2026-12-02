@@ -1,0 +1,12 @@
+[
+ {"a": "2ptiLjVOvGA", "b": "RLcDgFzcLUk", "label": "re-upload", "confidence": 0.65, "note": "same letters and food clips at all positions; only small timing offset in egg and Y frames"},
+ {"a": "4IRWzsxUE-c", "b": "wIcv1xuyNeE", "label": "re-upload", "confidence": 0.55, "note": "same frames; B shows caption under I at 1/4, likely timing; otherwise unchanged"},
+ {"a": "7ZwxmgqBTXo", "b": "RLcDgFzcLUk", "label": "re-upload", "confidence": 0.75, "note": "all frames match: egg, A, lollipop, Y"},
+ {"a": "BeLOkzjAUbw", "b": "pCEqNX_oFY0", "label": "re-upload", "confidence": 0.8, "note": "all frames identical, same grids and turtle"},
+ {"a": "O0X_83-pMzw", "b": "CSGeTmMrRIk", "label": "same-song", "confidence": 0.5, "note": "same sea animals ABC song; A uses four-letter grids throughout, B mostly full-screen single letters"},
+ {"a": "tX5Ef6WmuM0", "b": "Fr4yK5cDI4Q", "label": "re-edit", "confidence": 0.55, "note": "orange and yam frames identical; B has four-letter grid where A shows single Corn letter"},
+ {"a": "xyDxwv4m2Es", "b": "Gwwl_-Ppd-g", "label": "re-edit", "confidence": 0.55, "note": "milkfish and seal frames identical; B shows four-letter grid where A shows single E letter"},
+ {"a": "tX5Ef6WmuM0", "b": "IA6UW7BKKbA", "label": "re-edit", "confidence": 0.55, "note": "orange and yam frames identical; B has four-letter grid where A shows single Corn letter"},
+ {"a": "bzzkvgnf0Ms", "b": "NaRuh6N0x-o", "label": "re-edit", "confidence": 0.5, "note": "grid and seahorse frames identical; 1/4 differs (blue whale vs clown fish), maybe different cut or timing"},
+ {"a": "R93OWC7qML8", "b": "Owed9ZFdck8", "label": "re-edit", "confidence": 0.55, "note": "lorry and excavator frames identical; A shows four-letter grid where B shows single E letter"}
+]

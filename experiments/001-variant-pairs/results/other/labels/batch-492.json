@@ -1,0 +1,12 @@
+[
+{"a":"jHoVBXV7lck","b":"TYPm58ZL7G0","label":"same-song","confidence":0.65,"note":"same ball pit song, different stock photos of kids in every frame"},
+{"a":"SIVlES0bP6s","b":"vrXibe7uQIo","label":"same-template","confidence":0.5,"note":"two clips of the letter B song, same static B character in all frames; can't tell if footage overlaps"},
+{"a":"jHoVBXV7lck","b":"qnzPLhegGNk","label":"same-song","confidence":0.65,"note":"same ball pit song, different kid photos and captions"},
+{"a":"jHoVBXV7lck","b":"4B36FAM4w8E","label":"same-song","confidence":0.6,"note":"same song; similar blonde girl but different photo, crop and captions; other shots differ"},
+{"a":"qnzPLhegGNk","b":"4B36FAM4w8E","label":"same-song","confidence":0.65,"note":"same ball pit song, different kid photos and captions"},
+{"a":"qnzPLhegGNk","b":"BNepBNUOCcQ","label":"same-song","confidence":0.65,"note":"same ball pit song, different kid photos"},
+{"a":"jHoVBXV7lck","b":"BNepBNUOCcQ","label":"same-song","confidence":0.65,"note":"same ball pit song, different kid photos"},
+{"a":"TYPm58ZL7G0","b":"4B36FAM4w8E","label":"same-song","confidence":0.65,"note":"same ball pit song, different kid photos and captions"},
+{"a":"BNepBNUOCcQ","b":"4B36FAM4w8E","label":"same-song","confidence":0.65,"note":"same ball pit song, different kid photos"},
+{"a":"wPJs7-l0d3w","b":"rPu2d2taq_o","label":"same-template","confidence":0.85,"note":"phonics series template: letter U words vs letter Z words"}
+]

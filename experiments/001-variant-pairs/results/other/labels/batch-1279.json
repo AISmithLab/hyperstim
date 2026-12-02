@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9yTA8K39llY",
+  "b": "gw8i4H0v33k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Bonni series, different stories"
+ },
+ {
+  "a": "KwH4--r7Yic",
+  "b": "CQ6PDU0Icuc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Bonni series; B is a compilation, no frame of A visible in it"
+ },
+ {
+  "a": "06UdMV8US2s",
+  "b": "VifVVAlOL8I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Bonni series, different songs"
+ },
+ {
+  "a": "KwH4--r7Yic",
+  "b": "USkiTUB5TD4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Bonni series, different songs on shared sets"
+ },
+ {
+  "a": "USkiTUB5TD4",
+  "b": "fcvuDj3fLVU",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a compilation starting with A's song; same thumbnail and a shared shot"
+ },
+ {
+  "a": "USkiTUB5TD4",
+  "b": "fbBvopJmVYI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Bonni series; B long compilation, no A frame visible"
+ },
+ {
+  "a": "JtVriGxQ6aQ",
+  "b": "BqIFZrVt9R0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Bonni series, different stories"
+ },
+ {
+  "a": "5GOHTTy8n_k",
+  "b": "Vz7xsdixQIo",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song Yeu Me Bao Nhieu, different animation"
+ },
+ {
+  "a": "RwiAaLpEkhE",
+  "b": "S-8VMBNPe0Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Bonni series; A compilation, different songs"
+ },
+ {
+  "a": "dneaCjzvR1s",
+  "b": "CQ6PDU0Icuc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Bonni series; B compilation, similar but not clearly shared shot"
+ }
+]

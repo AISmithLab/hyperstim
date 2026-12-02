@@ -1,0 +1,44 @@
+[
+ {
+  "a": "mt9X-Wduxks",
+  "b": "GD9Mzsg69jI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the ... song, bus vs fire trucks, different animation"
+ },
+ {
+  "a": "9G-9mYcCmKc",
+  "b": "JnsDH8qOmks",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the ... song, Christmas bus vs baby bus, different animation"
+ },
+ {
+  "a": "yBdWgryykCo",
+  "b": "2ifcLTiE7fE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "baby truck song, Blippi live-action vs night Halloween animation; no shared shots visible"
+ },
+ {
+  "a": "aomdqSMh5Wk",
+  "b": "zSXGjEtVCVU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories"
+ },
+ {
+  "a": "_sVa6b2TrEY",
+  "b": "2JxpqcOwVpI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dr Poppy episodes, same set, different patients"
+ },
+ {
+  "a": "XF2tKjDCI1w",
+  "b": "VIzr8UUTgz0",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "train songs, different trains and animation"
+ }
+]

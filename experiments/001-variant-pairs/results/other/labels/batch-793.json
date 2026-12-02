@@ -1,0 +1,16 @@
+[
+ {
+  "a": "U5Inxa3jK0Y",
+  "b": "dw8Ou3KhtdY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dance Party series; freeze dance at beach vs Skidamarink, same stage"
+ },
+ {
+  "a": "U5Inxa3jK0Y",
+  "b": "gfZmvllWVwY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dance Party series; freeze dance vs Halloween dance, same stage"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "a": "5MOpOvE4qYk",
+  "b": "dP98j-gn2KA",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same animation and frames; only title and thumbnail differ"
+ },
+ {
+  "a": "7WWCtsAcLdc",
+  "b": "VteG4a_220g",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same eggs footage; frames at 1/2 and 3/4 show different moments, B has a Broccoli caption; maybe reordered"
+ },
+ {
+  "a": "jg1-y0xsnE0",
+  "b": "7WWCtsAcLdc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same eggs footage; 1/2 and 3/4 frames differ in moment (veggies vs close-up); possibly reordered shots"
+ },
+ {
+  "a": "-KZrtXUX4RY",
+  "b": "lRTe6sx7MWU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same expressions footage at 1/4 and 1/2; 3/4 frame differs, maybe a cut or shift"
+ },
+ {
+  "a": "jg1-y0xsnE0",
+  "b": "_i-pY2Cj4Ts",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same eggs footage; 1/2 and 3/4 frames differ (veggies vs close-up); possibly reordered shots"
+ }
+]

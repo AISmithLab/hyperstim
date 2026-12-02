@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kZTHM03DWLc",
+  "b": "_jhEAERN2OE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, end screen and length; only title changed"
+ },
+ {
+  "a": "1HqZm9udktw",
+  "b": "OphXZ_P2D2Y",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same lollipop finger family layout and hand shots; new lollipop character color and background (mommy vs sister)"
+ },
+ {
+  "a": "kZTHM03DWLc",
+  "b": "CqUao0TFaUw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, end screen and length; only title changed"
+ },
+ {
+  "a": "iA0psBJ6HH4",
+  "b": "ijXG9UFrwU4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only title changed"
+ },
+ {
+  "a": "YfGSKYh1LvY",
+  "b": "mTeVLlnzza4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical egg machine frames and Easter end card; only title changed"
+ },
+ {
+  "a": "2v9SZ64ruu4",
+  "b": "98eZZT1hZos",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only title changed"
+ },
+ {
+  "a": "kZTHM03DWLc",
+  "b": "a2Q86gWsHdY",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same lollipop finger family layout; new colors and character, but 28 s vs 17 s"
+ },
+ {
+  "a": "m59MVnUggto",
+  "b": "fGB3YbAai0Y",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same pop-it board layout; different ball character and end scene (bus vs bike)"
+ },
+ {
+  "a": "VB0u3Ak4eJo",
+  "b": "-gI84IvKmew",
+  "label": "same-song",
+  "confidence": 0.9,
+  "note": "London Bridge, different animation and characters"
+ },
+ {
+  "a": "0MSIM9NO7Nk",
+  "b": "kZTHM03DWLc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only title changed"
+ }
+]

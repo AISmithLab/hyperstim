@@ -1,0 +1,37 @@
+[
+ {
+  "a": "7yAuiksDtcA",
+  "b": "C7anHtSaAAI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Phonics letter series; I vs J, different content"
+ },
+ {
+  "a": "osJ6vKv7FHI",
+  "b": "1b5dt4WDLrY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg shorts series; hippo vs giraffe"
+ },
+ {
+  "a": "58k5qiNqBl0",
+  "b": "1b5dt4WDLrY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg shorts series; bear vs giraffe"
+ },
+ {
+  "a": "YdOoY7gMCJ4",
+  "b": "58k5qiNqBl0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg shorts series; bison vs bear"
+ },
+ {
+  "a": "YdOoY7gMCJ4",
+  "b": "osJ6vKv7FHI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Surprise egg shorts series; bison vs hippo"
+ }
+]

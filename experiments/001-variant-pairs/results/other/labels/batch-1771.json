@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_XeKVmjvMek",
+  "b": "203I2iE2fgY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and length, new title"
+ },
+ {
+  "a": "4P_6dykjFWA",
+  "b": "rZ0C1Xu6fvs",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same toothbrush song; A stays inside mouth, B shows baby, stairs, mom; few shared shots"
+ },
+ {
+  "a": "M6lEsWCdiIs",
+  "b": "0T3xOkfY4jg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "some shared shots (kids at door, dad); different shot selection, A in stacked layout"
+ },
+ {
+  "a": "btHi4fNyu9w",
+  "b": "hTS6Mcu3c8Y",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same cat toilet song; different shots seen (baby, tiger vs car, store)"
+ },
+ {
+  "a": "ZJaQ22zaaOM",
+  "b": "oG3epnEih28",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 3x compilation containing Guess the Eggs 2"
+ },
+ {
+  "a": "18LHgxYQzuw",
+  "b": "wEdeedCU5gY",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same backyard footage, B shorter cut"
+ },
+ {
+  "a": "Cd1Ln12BBqU",
+  "b": "wYRiTcKf23A",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared mouse room and snow shots; A adds mouse close-ups, different cut"
+ },
+ {
+  "a": "N9tv5aG4VQY",
+  "b": "L4rFOivvkfY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "shared baby shot (yellow vs red background), other shots differ; shorter cut"
+ },
+ {
+  "a": "hTS6Mcu3c8Y",
+  "b": "o7ImgPMxyvg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same cat toilet song; different shots (car, store vs dad with litter box)"
+ },
+ {
+  "a": "heZt0v6uWtU",
+  "b": "wYRiTcKf23A",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Santa Mouse; A shows photographer and mice, B baby in snow; little overlap"
+ }
+]

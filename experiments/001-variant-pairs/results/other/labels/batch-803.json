@@ -1,0 +1,44 @@
+[
+ {
+  "a": "U_tUshrKdBw",
+  "b": "75SCoj6Q9C8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "live-action Mini DB vs 3D New Heroes; rainbow egg layout matches, other shots differ"
+ },
+ {
+  "a": "9CvtSf7nArU",
+  "b": "75SCoj6Q9C8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "live action vs 3D remake; rainbow egg layout matches, other shots differ"
+ },
+ {
+  "a": "9CvtSf7nArU",
+  "b": "11DrvUQN31o",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "live action vs 2D cartoon remake; egg scene layout matches, other shots differ"
+ },
+ {
+  "a": "U_tUshrKdBw",
+  "b": "11DrvUQN31o",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "live-action Mini DB vs 2D cartoon remake; egg scene layout matches, rest differs"
+ },
+ {
+  "a": "_uKF_ctajOc",
+  "b": "pcQrFx7Lzaw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "character-dance series; 3D snowmen vs wooden puppets with live performers, different shots"
+ },
+ {
+  "a": "J_aid5cj3Is",
+  "b": "Y0S6C7TINIg",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different songs and sets; only Mini DB performers shared"
+ }
+]

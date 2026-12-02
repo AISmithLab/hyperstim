@@ -1,0 +1,23 @@
+[
+ {
+  "a": "pxM2J72BeZc",
+  "b": "j-nbuFUenUU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "pxM2J72BeZc",
+  "b": "EcaXd1dLDf0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "esUPZ3EnmyM",
+  "b": "_-iWEGCdR8M",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same scissors shot and presenter; other shots differ, B slightly longer"
+ }
+]

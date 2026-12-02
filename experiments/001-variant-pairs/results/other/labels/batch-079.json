@@ -1,0 +1,12 @@
+[
+{"a":"PIjFWJ0yWZY","b":"JR-sTCvMO8U","label":"same-template","confidence":0.75,"note":"Mr. Bean vertical shorts series; park performance vs classroom, different scenes"},
+{"a":"PIjFWJ0yWZY","b":"WSQlbrmm90o","label":"same-template","confidence":0.75,"note":"Mr. Bean vertical shorts series; park performance vs selling a painting, different scenes"},
+{"a":"HTcb4bt_9xw","b":"PIjFWJ0yWZY","label":"same-template","confidence":0.75,"note":"Mr. Bean vertical shorts series; street artist vs park performance, different scenes"},
+{"a":"KrlzetJOkCs","b":"lMNkAOb3Ik0","label":"same-template","confidence":0.75,"note":"Street Football character intro bonus videos; same title card style, different character and scenes"},
+{"a":"QckmBtVnCsE","b":"KrlzetJOkCs","label":"same-template","confidence":0.75,"note":"Street Football character intro bonus videos; same title card style, different character and scenes"},
+{"a":"vd2feBkoFnQ","b":"TWOVSm3v860","label":"same-template","confidence":0.8,"note":"Yellow Yeti rule-book shorts; same rule-book intro, different rule and scenes"},
+{"a":"HTcb4bt_9xw","b":"eb-tlUgr0SE","label":"same-template","confidence":0.75,"note":"Mr. Bean vertical shorts series; street artist vs finding Teddy, different scenes"},
+{"a":"eb-tlUgr0SE","b":"N68ZKC9hlKc","label":"same-template","confidence":0.75,"note":"Mr. Bean vertical shorts series; finding Teddy vs house hotel, different scenes"},
+{"a":"WSQlbrmm90o","b":"N68ZKC9hlKc","label":"same-template","confidence":0.75,"note":"Mr. Bean vertical shorts series; selling a painting vs house hotel, different scenes"},
+{"a":"n3_0fwRv8Ig","b":"PIjFWJ0yWZY","label":"same-template","confidence":0.75,"note":"Mr. Bean vertical shorts series; parrot vs park performance, different scenes"}
+]

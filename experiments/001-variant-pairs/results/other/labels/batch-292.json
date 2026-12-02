@@ -1,0 +1,72 @@
+[
+ {
+  "a": "36T9h5zKhuA",
+  "b": "DtAwUI3TBKw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "yaz7UdFQmL8",
+  "b": "3tY2WXKfFRA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same thumbnail and 1/2 shot; 1/4 shot differs, 3/4 same shot at another moment"
+ },
+ {
+  "a": "3tY2WXKfFRA",
+  "b": "LuE5CIhRWGs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 shot identical, 1/4 and 3/4 different shots of same footage set"
+ },
+ {
+  "a": "5PJcetBYWL4",
+  "b": "ShJS5Rp5T8s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "zKrhzY8yX4g",
+  "b": "6DJ_V_phcqg",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames; 3/4 shows same shot at slightly different moment"
+ },
+ {
+  "a": "G2NZeQCoAoQ",
+  "b": "6DJ_V_phcqg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots, but background redrawn in some shots (pink spiral vs magenta rays)"
+ },
+ {
+  "a": "RshejG67P-4",
+  "b": "8Cs5Xy_QEXM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "A2f5FEyGVts",
+  "b": "L-8E4Hd_Drw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots, 3/4 background pattern changed, 1/2 at another moment; 155 vs 154 s"
+ },
+ {
+  "a": "WY0RUmWP7M0",
+  "b": "CsAmiXH_HVY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "G2NZeQCoAoQ",
+  "b": "Vylv0sbdqbY",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots, but background redrawn in some shots (pink spiral vs magenta rays)"
+ }
+]

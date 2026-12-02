@@ -1,0 +1,51 @@
+[
+ {
+  "a": "WxYgxFB1d3Y",
+  "b": "SZVMAifZKWA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different series shorts, different scenes"
+ },
+ {
+  "a": "TYQMqxlIPyA",
+  "b": "VcO_nZMe6s8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Both Harold top-hat magic shorts; Part III seems a different gag in the same set"
+ },
+ {
+  "a": "xakKJ4m6Bgc",
+  "b": "9E7yJn0TU7I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes, different scenes"
+ },
+ {
+  "a": "3y3yzTfMj8g",
+  "b": "4AIclUwJrtY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different series shorts, different scenes"
+ },
+ {
+  "a": "Sf7lRiUumhw",
+  "b": "8ZRV7JxxlWg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes, different scenes"
+ },
+ {
+  "a": "Sf7lRiUumhw",
+  "b": "9E7yJn0TU7I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes, different scenes"
+ },
+ {
+  "a": "4AIclUwJrtY",
+  "b": "evRM-nzu5Lw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Harold magic theme in both, but no shared frames seen; B may be a cut from another clip"
+ }
+]

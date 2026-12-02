@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YBMoStT-7yA",
+  "b": "dkUmigz0qsk",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; animated vs live-action host"
+ },
+ {
+  "a": "SHZtr5PJ4JQ",
+  "b": "REqqPxwpEXA",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "A is a compilation; frames show JJ version, B fantasy animals version"
+ },
+ {
+  "a": "5lQPvZGxmLI",
+  "b": "PQwotnuL1Bo",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; CoComelon animation vs live-action Blippi"
+ },
+ {
+  "a": "SHZtr5PJ4JQ",
+  "b": "FGsl7h0chfA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Bus songs; A compilation vs Old MacDonald monkey-bus version, different scenes"
+ },
+ {
+  "a": "5lQPvZGxmLI",
+  "b": "0OHzmHG6DNU",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; CoComelon vs a different 3D bus animation"
+ },
+ {
+  "a": "0OHzmHG6DNU",
+  "b": "_Hnv7pxK0n8",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; 3D bus animation vs split-screen coloring"
+ },
+ {
+  "a": "ir3H4PzNVBc",
+  "b": "cfzI4FdjPDM",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; live-action host vs 2D apple animation"
+ },
+ {
+  "a": "5lQPvZGxmLI",
+  "b": "uFW-CM2CaUk",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; CoComelon vs Little Angel dinosaur bus"
+ },
+ {
+  "a": "rlhPXQDv-1c",
+  "b": "35ouXvm6kIg",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same song; CoComelon Halloween bus vs coloring video"
+ },
+ {
+  "a": "OtkUAi1QX7Q",
+  "b": "SHZtr5PJ4JQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Different CoComelon bus versions; A Nina's version may be inside B's compilation"
+ }
+]

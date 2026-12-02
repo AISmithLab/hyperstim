@@ -1,0 +1,12 @@
+[
+ {"a": "KwdcsdAv7vU", "b": "HAj7MKXb6BI", "label": "re-edit", "confidence": 0.55, "note": "1/4 and 1/2 frames identical; 3/4 differs (A shows end screen, B 'the smell' scene); new thumbnail"},
+ {"a": "I3GFsFhydZ8", "b": "-n1F9dQRGEU", "label": "same-song", "confidence": 0.5, "note": "same basketball song and characters, but no frame matches; possibly reordered shots"},
+ {"a": "lP1c06cg6uk", "b": "zbWmUmkx04c", "label": "same-song", "confidence": 0.5, "note": "Christmas Five Little Monkeys, different scenes (gift bubble, reindeer); bed scene similar"},
+ {"a": "lP1c06cg6uk", "b": "dea0llF284I", "label": "same-song", "confidence": 0.5, "note": "same song with penguins instead of monkeys; shots do not visibly match"},
+ {"a": "eS12Db0ragw", "b": "kIlBlsbR_7g", "label": "same-template", "confidence": 0.5, "note": "dino lab theme with same characters, different scenes and lengths"},
+ {"a": "4YPY0t0eKvA", "b": "wSeloqA3MkY", "label": "same-template", "confidence": 0.55, "note": "'We are the...' song format; armored dinosaurs vs police cars, different footage"},
+ {"a": "cd3AzjNpk_Q", "b": "qHUz0Ot7Hoc", "label": "re-skin", "confidence": 0.6, "note": "same shark poses on purple stage, sharks recolored (white to green, gray to purple); 3/4 differs, B shorter"},
+ {"a": "yEW79U4tlvA", "b": "bz0tXJIBUz0", "label": "re-edit", "confidence": 0.6, "note": "same shots and poses; ice cream scoops recolored and one background tinted yellow; most of picture unchanged"},
+ {"a": "xa3hl6zs9Q8", "b": "WtUUGq1io9Y", "label": "re-edit", "confidence": 0.55, "note": "1/2 and 3/4 identical, 1/4 differs; B 4 s longer, new thumbnail"},
+ {"a": "jjhpUkCFiRo", "b": "wLt-uV3tPqY", "label": "re-edit", "confidence": 0.5, "note": "same bus characters, similar yellow bus at stop shot; other frames differ, maybe reordered"}
+]

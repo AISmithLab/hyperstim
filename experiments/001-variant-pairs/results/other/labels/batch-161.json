@@ -1,0 +1,100 @@
+[
+ {
+  "a": "jmRXNvdhL7I",
+  "b": "gwfayHLxJCc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Arty Party Shapes Dance episodes; different kids and footage, shared set and characters"
+ },
+ {
+  "a": "-XaZsxJAqAw",
+  "b": "9q8NsR_CWPI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "one-minute craft shorts, different crafts on the same set"
+ },
+ {
+  "a": "-XaZsxJAqAw",
+  "b": "woieBryOueY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "one-minute craft shorts, different crafts on the same set"
+ },
+ {
+  "a": "IpmhUMbZf_c",
+  "b": "brLupFJjjVI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes with shared intro dance, different pictures made"
+ },
+ {
+  "a": "2akTNWY5eBI",
+  "b": "brLupFJjjVI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Shapes Dance episodes with shared intro dance, different pictures made"
+ },
+ {
+  "a": "20g4TR58YBg",
+  "b": "woeiCvCsTzw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Make It In One Minute episodes, different crafts"
+ },
+ {
+  "a": "o3fyT8-aB0Q",
+  "b": "gwfayHLxJCc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Arty Party Shapes Dance editions; different kids and footage"
+ },
+ {
+  "a": "s5XB65HzltU",
+  "b": "RU5OdsvHvxU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Hindi Shape Dance episodes; shared intro and outro, different kids and content"
+ },
+ {
+  "a": "s5XB65HzltU",
+  "b": "0P9RiaNQhso",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Hindi Shape Dance episodes; different kids and content"
+ },
+ {
+  "a": "s5XB65HzltU",
+  "b": "kOyf2kl2Vx4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Hindi Shape Dance episodes; different kids and content"
+ },
+ {
+  "a": "s5XB65HzltU",
+  "b": "pfwEIax-rk0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Hindi Shape Dance episodes; different kids and content"
+ },
+ {
+  "a": "s5XB65HzltU",
+  "b": "13598gSw9eE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Hindi Shape Dance episodes; different kids and content"
+ },
+ {
+  "a": "hWPoiKXNbYw",
+  "b": "s5XB65HzltU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Hindi Shape Dance episodes; different kids and content"
+ },
+ {
+  "a": "s5XB65HzltU",
+  "b": "O_ky0xSAXHw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "live action; 1/2 and 3/4 frames look identical (same circle close-up, same girl), different thumbnail background; unclear share"
+ }
+]

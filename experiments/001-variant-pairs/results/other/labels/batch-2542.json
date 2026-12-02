@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NF8ygpg_OnE",
+  "b": "8z_C1UsKisk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same doll series, different content"
+ },
+ {
+  "a": "fNTzMxBt35Y",
+  "b": "HnVPMMmGsXw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same doll series, different content"
+ },
+ {
+  "a": "JXzQ3SfGJKE",
+  "b": "vYJyAfep8vU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same doll series, different content"
+ },
+ {
+  "a": "D9FgmbIEVbA",
+  "b": "IO0GfKiyRkU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same doll series, different content"
+ },
+ {
+  "a": "3J2TT_HED-I",
+  "b": "zMF_ZH-ZVYU",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "crib theme; shots differ"
+ },
+ {
+  "a": "KomG_AWx_kc",
+  "b": "fMnISqBZOXA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same doll series, different content"
+ },
+ {
+  "a": "cbWLAMINQxQ",
+  "b": "Dk8vW1eR3OU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "skeleton bed and microwave shots shared, rest differs"
+ },
+ {
+  "a": "Le3wlV_Acqo",
+  "b": "iaFF5938zRs",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a short cut sharing the green bed shot"
+ },
+ {
+  "a": "7rGXIPnZM5s",
+  "b": "dVGlJdF5YXo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same doll series, different content"
+ },
+ {
+  "a": "f3eUD8QN5gI",
+  "b": "dapyPhvqJL4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same travel routine, set and shots; different dolls and clothes, near-equal length"
+ }
+]

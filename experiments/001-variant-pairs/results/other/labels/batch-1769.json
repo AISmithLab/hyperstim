@@ -1,0 +1,23 @@
+[
+ {
+  "a": "zqkhW5v7rBs",
+  "b": "iNdoAru67ks",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "guess-the-egg template, caterpillar vs bee"
+ },
+ {
+  "a": "TakEMK2RCcA",
+  "b": "iNdoAru67ks",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "guess-the-egg template, dragon vs bee"
+ },
+ {
+  "a": "0SfSDljrBIA",
+  "b": "zqkhW5v7rBs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "guess-the-egg template, crocodile vs caterpillar"
+ }
+]

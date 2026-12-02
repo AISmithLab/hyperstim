@@ -1,0 +1,12 @@
+[
+{"a":"QcgKXrTFwjM","b":"bWo4f3HK1co","label":"re-edit","confidence":0.5,"note":"same puzzle footage; A shows solved puzzle with Jill at 1/4 where B shows loose sticks, possibly different cut"},
+{"a":"bWo4f3HK1co","b":"yw_IpYDhJtM","label":"re-upload","confidence":0.75,"note":"all frames match; only title changed"},
+{"a":"aHjoq5cQLeI","b":"Pgp50Rc0-YE","label":"re-upload","confidence":0.55,"note":"same Little Angel pinata clip and thumbnail; 1/4 frames slightly different moment and caption text"},
+{"a":"iKTdQinQZd8","b":"TINP-wakEVE","label":"re-edit","confidence":0.5,"note":"same split-screen comparison mostly; at 1/4 A shows toy bus where B shows cartoon kids, one part swapped"},
+{"a":"xc3ahysDewU","b":"bWo4f3HK1co","label":"re-upload","confidence":0.75,"note":"all frames match; only title changed"},
+{"a":"DPy3vdKMtYI","b":"g5KbKNRHfeY","label":"re-upload","confidence":0.55,"note":"same Blippi pool footage; 1/2 frame at slightly different moment"},
+{"a":"aD5fABrx5Do","b":"VFyMbYixbOc","label":"re-upload","confidence":0.7,"note":"all frames match; only title changed"},
+{"a":"KeFPKdhwsNM","b":"qCjIdg2w_ak","label":"re-upload","confidence":0.65,"note":"same papercraft footage; confetti end slightly different moment"},
+{"a":"3ZXudJesjIM","b":"la-QN5sj1lQ","label":"re-upload","confidence":0.7,"note":"all frames match; only title changed"},
+{"a":"GUtSI02N7wI","b":"-DtA3-u5wJw","label":"re-upload","confidence":0.7,"note":"all frames match; only title changed"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "G2NZeQCoAoQ",
+  "b": "MGtu5FRZEVw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shots; only the 3/4 scene's background changed (pink spiral vs magenta rays); rest identical"
+ },
+ {
+  "a": "HfCIgRnnI8Q",
+  "b": "RshejG67P-4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same frames except at 1/2: different shot (green bathroom vs checkered-floor room); same length"
+ },
+ {
+  "a": "elLu4pQ_0ZU",
+  "b": "L-8E4Hd_Drw",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same animation; small differences in water splash effects, likely timing; thumbnails identical"
+ },
+ {
+  "a": "VEZH_o-dGBo",
+  "b": "L-8E4Hd_Drw",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same animation; small differences in bubbles/splash, likely timing; thumbnails identical"
+ },
+ {
+  "a": "zKrhzY8yX4g",
+  "b": "MGtu5FRZEVw",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames incl. magenta-ray background; 3/4 at slightly different moment, 1 s length difference"
+ },
+ {
+  "a": "RshejG67P-4",
+  "b": "Pls49R2dUS8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames and thumbnail identical"
+ },
+ {
+  "a": "bKQKbmWnm50",
+  "b": "DtAwUI3TBKw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames identical; same thumbnail"
+ },
+ {
+  "a": "ygdo2cOejMY",
+  "b": "CsAmiXH_HVY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames identical; same thumbnail"
+ },
+ {
+  "a": "WkUsC90RG_o",
+  "b": "CsAmiXH_HVY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames identical; same thumbnail"
+ },
+ {
+  "a": "MvxHRTHMa_I",
+  "b": "DtAwUI3TBKw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames identical; same thumbnail"
+ }
+]

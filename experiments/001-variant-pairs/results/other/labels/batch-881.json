@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4bNnePWBr6Q",
+  "b": "a2Q86gWsHdY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same cyan lollipop finger family frames"
+ },
+ {
+  "a": "4bNnePWBr6Q",
+  "b": "NfoolX8Az_0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same cyan lollipop finger family frames"
+ },
+ {
+  "a": "QtgsfjHjVWw",
+  "b": "cQ740flKF1M",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same fruit song frames"
+ },
+ {
+  "a": "VFwQVGtNm8Y",
+  "b": "wKfNickrk5o",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same clown finger family; B shows end card at 3/4"
+ },
+ {
+  "a": "_4y317aXg3o",
+  "b": "oBpEc-l2MjE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same shapes truck frames"
+ },
+ {
+  "a": "Zo2Ca3y1z6g",
+  "b": "fyJRabsyDyI",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same ball machine animation; black background replaced by polka dots; 36s vs 42s"
+ },
+ {
+  "a": "k4ywRGsLXAk",
+  "b": "e_8xiB78kQY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same fruit song frames"
+ },
+ {
+  "a": "0MSIM9NO7Nk",
+  "b": "YgowRaiKHRM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same yellow lollipop frames"
+ },
+ {
+  "a": "DaDSQeHncwk",
+  "b": "Ub2ygNfeWYE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same sheep frames"
+ },
+ {
+  "a": "D2fe1UA6jt8",
+  "b": "ny-QtXYEiR8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same Miss Polly frames"
+ }
+]

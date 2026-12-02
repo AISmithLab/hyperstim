@@ -1,0 +1,72 @@
+[
+ {
+  "a": "juF1-llEcH4",
+  "b": "ZgMbXNwAffg",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same letter range, R rabbit and PQRST recap at same moments, cards redrawn Superhero vs Circus"
+ },
+ {
+  "a": "UKSGnGWvQUk",
+  "b": "jllC5_PclnU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range and words, new theme, frames show different letters at each point"
+ },
+ {
+  "a": "JTp8y_jvFz8",
+  "b": "jntLoX9ngaM",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same 2D style; V van shot looks identical, B adds full A-Z revision"
+ },
+ {
+  "a": "5ZKm1c7ryZo",
+  "b": "AllDlR5OOIg",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range and words, new theme, frames show different letters at each point"
+ },
+ {
+  "a": "xiBw2k1yt5Q",
+  "b": "kLvWDnLfsD8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same alphabet-song series, different letter range"
+ },
+ {
+  "a": "49kBSBLU-4A",
+  "b": "jntLoX9ngaM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different theme and letter range; B is a revision short"
+ },
+ {
+  "a": "GY_mRQ2eq38",
+  "b": "y9Nqnkr6ARA",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range and words, new theme, frames show different letters at each point"
+ },
+ {
+  "a": "rUkjvXJdlsM",
+  "b": "mELOgpgkVYo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "vocabulary series: vegetables vs farm animals"
+ },
+ {
+  "a": "nvbIN3i8jeQ",
+  "b": "xrQ5PzjfkQo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same alphabet-song series, different letter range"
+ },
+ {
+  "a": "J5EEMBVXCSg",
+  "b": "_KH_yZGjx-U",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same letter range, one moment matches, cards redrawn in a new theme; timing may differ"
+ }
+]

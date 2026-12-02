@@ -1,0 +1,72 @@
+[
+ {
+  "a": "F5CQMfJbml4",
+  "b": "yt2fLjHv5Pg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same video again"
+ },
+ {
+  "a": "XRhm1IlrDu4",
+  "b": "Fv9bkQtjJKo",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different clips"
+ },
+ {
+  "a": "zmLkL_GI1-s",
+  "b": "NQZpvBVJdtE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same video again"
+ },
+ {
+  "a": "7AI1jIK-KD8",
+  "b": "QYG5qat2wUo",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different content"
+ },
+ {
+  "a": "TPv_ibIitHs",
+  "b": "pca5VEeSa3I",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different content"
+ },
+ {
+  "a": "CqXbHpRhtuI",
+  "b": "Fv9bkQtjJKo",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "different clips, one shared episode only"
+ },
+ {
+  "a": "y0tlfqqLKkc",
+  "b": "3pO61An3SnE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same video again"
+ },
+ {
+  "a": "gXkCGriuQ0I",
+  "b": "y0tlfqqLKkc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same video again"
+ },
+ {
+  "a": "f0x5jPldXbE",
+  "b": "hpfT34hbNw4",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "different clips"
+ },
+ {
+  "a": "WUOU-5s3v5g",
+  "b": "EgoJwl3Bk0o",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different clips"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "u5hxWaScM7k",
+  "b": "y0zpOKhhEMI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Both bus songs, different shots and characters"
+ },
+ {
+  "a": "UahMkTCkm6U",
+  "b": "wk7VJzhb_Ms",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Muffin man song, different scenes (girl eating vs baker)"
+ },
+ {
+  "a": "gb_Ix9svM7w",
+  "b": "T1gnXz05GX8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Row your boat, different animation and shots"
+ },
+ {
+  "a": "lEaI_TIH5eE",
+  "b": "q9bxLVmOqp0",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Compilation vs single frogs song; dad and blue car scene appears in both"
+ },
+ {
+  "a": "BOTNJM8bauY",
+  "b": "Pu-pmJjAXyQ",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Compilation vs single ducks song; no shared frames visible, same thumbnail"
+ },
+ {
+  "a": "l7ydDKELE3Q",
+  "b": "FpijJcG_zbI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the bus, different animation (animals version)"
+ },
+ {
+  "a": "vnadh8gYqyg",
+  "b": "Roijhv6i59Y",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "Single monkeys song inside compilation; identical garden frame; thumbnail kid restyled"
+ },
+ {
+  "a": "u5hxWaScM7k",
+  "b": "2YeRAWWcIvM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Bus songs, different shots"
+ },
+ {
+  "a": "x0tk2bAkn84",
+  "b": "8MiqzrwwKZA",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Sick baby song, mostly different shots, one similar mom-and-baby shot"
+ },
+ {
+  "a": "Ug-sME4i4Zw",
+  "b": "zXwYeFn6MFU",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Family shark verses: same girl-holding-shark shots, shark recolored; later shots differ"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mFTQU5-hKLs",
+  "b": "1e10bjOzpDc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "eAxQEbQPURg",
+  "b": "mFTQU5-hKLs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "Hh1DVK8U7ZQ",
+  "b": "mFTQU5-hKLs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "eAxQEbQPURg",
+  "b": "NsGpz-9a_gE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "1e10bjOzpDc",
+  "b": "NsGpz-9a_gE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "ceLVB8qbHG0",
+  "b": "Mhc4cY0ywlE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "Hh1DVK8U7ZQ",
+  "b": "NsGpz-9a_gE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "vsiDmf74vZ0",
+  "b": "UFR6rVyLRTY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same on-screen text"
+ },
+ {
+  "a": "suMtxsethoM",
+  "b": "RqoGQdhTNek",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and end card; new title"
+ },
+ {
+  "a": "oK8IBbmHvME",
+  "b": "23nEFY-nxCc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "first frames identical; at 3/4 A shows end card, B still content; check"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "M8bHSTIZAug",
+  "b": "1fqbxDoD9XI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length and shots; B adds small graphic effects in one frame, new thumbnail"
+ },
+ {
+  "a": "b_WkWdP4ffk",
+  "b": "4Y5LTB1LfXE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; new title and thumbnail"
+ },
+ {
+  "a": "Y1-d4vb8bHk",
+  "b": "y6pC6k9_aHI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical short; new title"
+ },
+ {
+  "a": "ncgc49sbCtE",
+  "b": "MlnkOyJ-ei0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "23 s short vs 52 s version sharing the opening close-up, with added footage"
+ },
+ {
+  "a": "dtv7ogQD0Xs",
+  "b": "ABglHRdEc0Q",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length; 1/2 and 3/4 identical, 1/4 differs (arrow overlay vs arms-up shot)"
+ },
+ {
+  "a": "ncgc49sbCtE",
+  "b": "CvkobScPJPk",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "23 s short vs 52 s version sharing the opening close-up, with added footage"
+ },
+ {
+  "a": "ucaVdLqKiBI",
+  "b": "Yqq_6vIEYTU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same short; frames match, 3/4 slightly different moment"
+ },
+ {
+  "a": "uQGHW2Z2AcE",
+  "b": "ABglHRdEc0Q",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length; 1/2 and 3/4 identical, 1/4 shows a different shot"
+ },
+ {
+  "a": "Y6oM41-Lpv4",
+  "b": "Dw7ESmOZJms",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical; new thumbnail and title"
+ },
+ {
+  "a": "78SXm6DSRQg",
+  "b": "uUHlzPfMDSo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same 166 s Halloween song; party scenes but frames show different shots, B adds circle inserts"
+ }
+]

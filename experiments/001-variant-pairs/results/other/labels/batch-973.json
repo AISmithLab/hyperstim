@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FBf2IbukQhg",
+  "b": "3FgeQW1d2DM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same Spongebob phonics series template, different letters and words"
+ },
+ {
+  "a": "kLpjRXQVhL8",
+  "b": "EFNn3k3bUFM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same alphabet game template, letters A-G vs H-O"
+ },
+ {
+  "a": "cje5FEtvs3E",
+  "b": "WAEc_2PtP4I",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same Among Us colors song, different animation and scenes"
+ },
+ {
+  "a": "-H2bckaVdvA",
+  "b": "4K5SyYRvkcw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Phonics song series, different words and animation"
+ },
+ {
+  "a": "BnaF9N_SiMo",
+  "b": "VBKnGvs3fF4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same Spongebob phonics template, different words"
+ },
+ {
+  "a": "dU0LGxHWkpg",
+  "b": "N0ja99OEr1I",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same fruit colors song idea, different animation and backgrounds"
+ },
+ {
+  "a": "bFRFY5sndcQ",
+  "b": "EhpycPDdm2k",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Halloween phonics song, different animation and scenes"
+ },
+ {
+  "a": "zRL_hb4BrhE",
+  "b": "ddYk8zQkIbc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "ABC phonics series, Bluey vs Paw Patrol, different shots"
+ },
+ {
+  "a": "4K5SyYRvkcw",
+  "b": "5Xtd_mTZ8W8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Phonics song series, different letters and animation"
+ },
+ {
+  "a": "4K5SyYRvkcw",
+  "b": "SSJTvTkbGbg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Phonics song series, different letters and animation"
+ }
+]

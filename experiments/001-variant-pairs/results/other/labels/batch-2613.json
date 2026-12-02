@@ -1,0 +1,30 @@
+[
+ {
+  "a": "_vUhLLYM8FM",
+  "b": "TArXAgqWL0c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "GfeC7ciqtsw",
+  "b": "MCrtP6_HbBM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "NKXjx3kjVos",
+  "b": "hCGGRdG8XL8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "ZKqtoZ_ljcE",
+  "b": "gbweYW1x_Y4",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different games"
+ }
+]

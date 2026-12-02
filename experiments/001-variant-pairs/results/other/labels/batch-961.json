@@ -1,0 +1,72 @@
+[
+ {
+  "a": "s5dY0i9bW5Y",
+  "b": "POvEFHSviX0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Short hospital play vs 10-min compilation; may include A, no shared frame seen"
+ },
+ {
+  "a": "vT3ksRDubKc",
+  "b": "fpgs6d2ik7c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same Doctor Tenny hospital set and host, different songs and characters"
+ },
+ {
+  "a": "s5dY0i9bW5Y",
+  "b": "DOFQGgdJXJo",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Hospital play clip appears at start of 10-min compilation B"
+ },
+ {
+  "a": "LhLyynFj1VI",
+  "b": "dHQbDsAUQos",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Vertical short cut from the longer s'mores tower video"
+ },
+ {
+  "a": "mNTvAHhVX2c",
+  "b": "ht1yX3U9KcU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Two Doctor Tenny shorts on the same layout, different content"
+ },
+ {
+  "a": "FMi8ilyRLGk",
+  "b": "xO_OmSVtiQY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Baby Shark song vs 19-min best-of compilation that likely includes it"
+ },
+ {
+  "a": "BP_dloewyeQ",
+  "b": "YSZJfo9adBU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same host and series, different songs (sharks vs monkeys)"
+ },
+ {
+  "a": "yuNDWCgvNpU",
+  "b": "POvEFHSviX0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Two 616 s compilations with same clips (dino, pink shark phone) at different positions; likely reordered"
+ },
+ {
+  "a": "TK-uVnQogiw",
+  "b": "1V9HRyliy8o",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two shorts with same host, good morning vs good night, different content"
+ },
+ {
+  "a": "q6xDBZP7GGE",
+  "b": "h_Qc1oYWBOk",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus, different performance: bus set vs ukulele"
+ }
+]

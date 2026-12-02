@@ -1,0 +1,37 @@
+[
+ {
+  "a": "aw6Z5NoAIL0",
+  "b": "rzmdmmHgYtY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Bingo song and length, but all three frames show different shots (balloons, couch) vs B's letter card and BINGO balls"
+ },
+ {
+  "a": "u-3tYG7A_yY",
+  "b": "rzmdmmHgYtY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only thumbnail and title differ"
+ },
+ {
+  "a": "z_ZWeNgMai8",
+  "b": "rzmdmmHgYtY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only thumbnail and title differ"
+ },
+ {
+  "a": "sX2mAw0nVMI",
+  "b": "rzmdmmHgYtY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Bingo song and length, but all three frames show different shots (balloons, couch) vs B's letter card and BINGO balls"
+ },
+ {
+  "a": "Z_hbYPgZNhQ",
+  "b": "rzmdmmHgYtY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only thumbnail and title differ"
+ }
+]

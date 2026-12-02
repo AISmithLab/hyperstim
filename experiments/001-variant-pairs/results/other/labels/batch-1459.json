@@ -1,0 +1,72 @@
+[
+ {
+  "a": "XEg3Edm67LE",
+  "b": "ycQHyctTm8I",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "WW2a-mWN-JQ",
+  "b": "XjMx82L-LJw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "dfOSyB6zEQo",
+  "b": "GhYFqjlYkhw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "Z_s42VpZIg0",
+  "b": "FV5irzQQSIU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "fY7-phAdNts",
+  "b": "jsOuOIqul7o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Day in the Life series, different character and content"
+ },
+ {
+  "a": "ipZdbizn6fo",
+  "b": "mXeM6Ao-HSM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Antiks Halloween episodes sharing intro and end card"
+ },
+ {
+  "a": "OHaB6DdWZw8",
+  "b": "3wup-g2-_8Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Crafting series, different character"
+ },
+ {
+  "a": "XpGnPiNXgpA",
+  "b": "fY7-phAdNts",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Day in the Life series, different character and content"
+ },
+ {
+  "a": "BmMBt4dzaB0",
+  "b": "-csVUMF6XB8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short footage, same length, but frames at 1/4 and 1/2 differ; shots likely reordered"
+ },
+ {
+  "a": "Tmu58BdCd5Q",
+  "b": "xGpIdRUCpxU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same tennis short, same length, some frames differ; likely shots swapped"
+ }
+]

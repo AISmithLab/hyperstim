@@ -1,0 +1,79 @@
+[
+ {
+  "a": "8QC6xpG56_E",
+  "b": "iZYf1FlzSM0",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different live-action footage and sets"
+ },
+ {
+  "a": "-aH_2sihCzI",
+  "b": "HGfFyivWbZg",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different footage, outfits and backgrounds"
+ },
+ {
+  "a": "fr3CLlEW9TE",
+  "b": "OlKKIqyy4QE",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "A is a compilation starting with the B song"
+ },
+ {
+  "a": "MXeAnmr5sGo",
+  "b": "6xYqk0c2cTo",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song title, different performers and footage"
+ },
+ {
+  "a": "H2sA4CZhFPU",
+  "b": "NmrmKWWXZiQ",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a compilation starting with A's mermaid dance"
+ },
+ {
+  "a": "gikGqveC_bs",
+  "b": "ZEMJb9Eduuw",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different footage and animals"
+ },
+ {
+  "a": "9nLTKqyjC30",
+  "b": "8LtXMZE9V5A",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same length, but different shots and backgrounds in all frames"
+ },
+ {
+  "a": "tRPSoGvlfzs",
+  "b": "REbWmFhq5C8",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different cast and staging"
+ },
+ {
+  "a": "VhinS5c3COc",
+  "b": "x353YA3ewM0",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different footage and sets"
+ },
+ {
+  "a": "ceyziQa5B8I",
+  "b": "aF9Q2Nm9Z0c",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different performer and footage"
+ },
+ {
+  "a": "BmnHiXvqOh0",
+  "b": "VhinS5c3COc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, remade with different footage"
+ }
+]

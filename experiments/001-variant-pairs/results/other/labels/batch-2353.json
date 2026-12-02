@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZUtInQf8YoA",
+  "b": "8ukudgP9b4Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "LWGNRLU7UCk",
+  "b": "CQ8pNRhQ-N8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "gqCZccDQX_g",
+  "b": "JHTUyyzdtmE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "f9LZDCf2sZ4",
+  "b": "TLSaF5TGozM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "mk69Ay7e4Ng",
+  "b": "g9qkfoODzuc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "mk69Ay7e4Ng",
+  "b": "l-D94j1QswE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "llQu3hVvKa4",
+  "b": "zbriZbenVHY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "9WrD4cR2Gdw",
+  "b": "8ZvGVTG72qw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "HXaIDmM5Jmo",
+  "b": "TqggNJU2O3A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "yh53M1UVB4E",
+  "b": "uWC_g4dVNOo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-BzuapLl784",
+  "b": "jUKWINXfLXU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song and thumbnail; bus scenes similar but different passengers, timing and muted colors"
+ },
+ {
+  "a": "l1D-o85-mbo",
+  "b": "27O6Q3HVvvQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same chorus shot at 1/2; verses swapped (sandbox vs pirate ship, dinosaurs vs kids)"
+ },
+ {
+  "a": "38k88rGQmP0",
+  "b": "JChG_PkY3TE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same fire truck and seatbelt shots; one shot at 1/4 differs"
+ },
+ {
+  "a": "ib__1hXwCEw",
+  "b": "8Y5PT3mGbrc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "All frames match"
+ },
+ {
+  "a": "xbJzfa0KgE4",
+  "b": "JChG_PkY3TE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same fire truck and seatbelt shots; one shot at 1/4 differs"
+ },
+ {
+  "a": "JpXL46zK8V8",
+  "b": "rgqXn5VnUKc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same shots except 1/4: Kate alone on dotted pink vs three cats on peach background"
+ },
+ {
+  "a": "f1hwMkShHdI",
+  "b": "LuE5CIhRWGs",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same fire truck shot; 1/4 and 3/4 shots swapped for other scenes"
+ },
+ {
+  "a": "TzXchPIBGF0",
+  "b": "cn_VY0duXfY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same shots, small pose differences likely from 1 s timing shift"
+ },
+ {
+  "a": "XYTCv2yTawQ",
+  "b": "uyhtlBWkN0M",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same 3/4 shot and doctor scene; 1/4 shot differs"
+ },
+ {
+  "a": "yaz7UdFQmL8",
+  "b": "f1hwMkShHdI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "All frames match"
+ }
+]

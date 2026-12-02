@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2JXABhqXwes",
+  "b": "RF7DX4yt27w",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "same animation; one has a title card intro, other has end screen and bird opening"
+ },
+ {
+  "a": "426HHnWLgnA",
+  "b": "vTNGmC5HUJE",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "same animation, flag differs, intro title overlay in UK version"
+ },
+ {
+  "a": "QQihqNzt_a8",
+  "b": "RlGmGGgp0qs",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "same animation; title card intro in one, end screen in other"
+ },
+ {
+  "a": "BTX-LRcr0o4",
+  "b": "xIombKFOs20",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same animation; only flag in corner differs"
+ },
+ {
+  "a": "JP2Fn8m8ptw",
+  "b": "qLwwCio_y-U",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames; title and thumbnail differ"
+ },
+ {
+  "a": "n6wwOW5KWCY",
+  "b": "e2hbuyn2YrE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same scenes, slightly different cuts"
+ },
+ {
+  "a": "anZzDbpGN9k",
+  "b": "keWLaaLKK7U",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "frames identical; title differs"
+ },
+ {
+  "a": "GQl88ppkqLM",
+  "b": "P9_zhbbUHug",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same layout and animation; star colors and order changed"
+ },
+ {
+  "a": "vc51qH3YIgU",
+  "b": "hSOBwDkJISQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same moon animation, shots differ in moments"
+ },
+ {
+  "a": "0w6KYjRnuMk",
+  "b": "n1rxv1z1OVY",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "frames identical; title differs"
+ }
+]

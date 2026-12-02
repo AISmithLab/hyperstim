@@ -1,0 +1,72 @@
+[
+ {
+  "a": "dAXV1szgrDg",
+  "b": "5lfevB0epkg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "both Labubu body puzzle games, different shots and layout"
+ },
+ {
+  "a": "KjT8B3t4oog",
+  "b": "YnlFictaaQs",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "dAXV1szgrDg",
+  "b": "NJDdJ46Ic84",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "USzZW8mwBms",
+  "b": "KjT8B3t4oog",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "body-part puzzle games, different puzzles and shots"
+ },
+ {
+  "a": "o1YNa3BjMd4",
+  "b": "pn6xpEHjLQY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "both color games with channel characters, different animation"
+ },
+ {
+  "a": "mMXdWnW5PZQ",
+  "b": "UOSZFxMU5wQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same 911-phone layout, poses and peeking-stranger shot, characters redrawn (pink bunny to blue dino); hazard card differs (fire vs storm)"
+ },
+ {
+  "a": "UOSZFxMU5wQ",
+  "b": "jISbZI7VqWQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "both safety-rules shorts, different shots"
+ },
+ {
+  "a": "5lfevB0epkg",
+  "b": "Ufn3SALwBFw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "body/face parts games, different shots"
+ },
+ {
+  "a": "mMXdWnW5PZQ",
+  "b": "iJM5eYHVO0E",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "both safety-rules shorts, different shots"
+ },
+ {
+  "a": "uLBMacIWyik",
+  "b": "KjT8B3t4oog",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "body-part puzzle games, different shots"
+ }
+]

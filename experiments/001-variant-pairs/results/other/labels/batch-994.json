@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4nuXQOMyiO8",
+  "b": "NrR214jDWcg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different phonics songs with different letter cards and look"
+ },
+ {
+  "a": "gTjcLabU8nU",
+  "b": "yaavhVoZ99U",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different phonics songs; letter cards vs animal word cards"
+ },
+ {
+  "a": "K-75SxFISis",
+  "b": "V0S5zy78jx4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different phonics songs, different art and letter layouts"
+ },
+ {
+  "a": "V0S5zy78jx4",
+  "b": "3cncXNkK_v8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different phonics songs; animal alphabet vs letter-card grid"
+ },
+ {
+  "a": "f_dPOONoa9c",
+  "b": "3cncXNkK_v8",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different phonics songs sharing the letter-card style; no matching frames"
+ },
+ {
+  "a": "gTjcLabU8nU",
+  "b": "pTy5aLelvQc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Shared letter-card style, same P pig card, but other cards and songs differ"
+ },
+ {
+  "a": "yaavhVoZ99U",
+  "b": "JmIII_mHyrY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different phonics songs, animal alphabet vs letter cards"
+ },
+ {
+  "a": "gTjcLabU8nU",
+  "b": "JmIII_mHyrY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different phonics songs, letter cards with different words"
+ },
+ {
+  "a": "-SGhrmxAFYU",
+  "b": "yaavhVoZ99U",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different phonics songs, different cards and styles"
+ },
+ {
+  "a": "gR1m6h-mIYw",
+  "b": "v7iRln6fS2U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Minecraft alphabet series: A to M vs M to Z parts"
+ }
+]

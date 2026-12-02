@@ -1,0 +1,12 @@
+[
+ {"a": "7oQ-Q8tACLA", "b": "Ef1Vwn4QOjo", "label": "same-template", "confidence": 0.75, "note": "Same characters and colors-song format, different food theme and animation (ice cream robot vs popcorn truck)"},
+ {"a": "jX2Kj1w1TSU", "b": "S_1dqPpo6eE", "label": "re-edit", "confidence": 0.6, "note": "Same length; 1/4 and 1/2 frames identical, 3/4 shows a different shot (mother with stroller); likely shots swapped"},
+ {"a": "vHGH_Fm6KQ0", "b": "e7bx8x7tWCU", "label": "re-edit", "confidence": 0.6, "note": "Same length; 1/4 and 1/2 identical, 3/4 differs (B shows a sticker reward card); new thumbnail"},
+ {"a": "xzTmIHy0UVg", "b": "r6Tw9OPGl1M", "label": "same-template", "confidence": 0.7, "note": "Vending machine surprise-egg song, different toys and different animation"},
+ {"a": "MXMswWaQTrY", "b": "RFWThQdY1wY", "label": "re-edit", "confidence": 0.55, "note": "Same dentist shots at 1/4 and 1/2 with small pose differences, 3/4 differs, 9 s shorter; measure"},
+ {"a": "MXMswWaQTrY", "b": "O37XEfI6YyE", "label": "same-song", "confidence": 0.7, "note": "Same dentist theme, different animation and characters (baby version)"},
+ {"a": "kn99KqDTlFo", "b": "jm7XJfjruA4", "label": "re-edit", "confidence": 0.55, "note": "Same short; 1/2 identical, 1/4 kid holds phone vs comb, 3/4 baby walker shot on different background; small changes"},
+ {"a": "RvSAHEL13kk", "b": "jm7XJfjruA4", "label": "re-edit", "confidence": 0.55, "note": "Same short; 1/2 and 3/4 identical, only the 1/4 shot differs (kid holds phone vs comb)"},
+ {"a": "JkiX1LSiJNA", "b": "k1VD5xTSucg", "label": "same-template", "confidence": 0.7, "note": "Sequel short ('2') with same police set and format, different scenes"},
+ {"a": "8__i9FrkRZU", "b": "28YYpmKNAJo", "label": "re-upload", "confidence": 0.85, "note": "Same length, frames identical; only thumbnail and title changed"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "V19JS4lUA48",
+  "b": "M5uVJ5M0ULM",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs: puppet 摇到外婆桥 vs puppet 小二郎, different footage"
+ },
+ {
+  "a": "V19JS4lUA48",
+  "b": "tPuV3KV3XLo",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs: puppet 摇到外婆桥 vs puppet 小二郎, different footage"
+ },
+ {
+  "a": "De0F2h87ykI",
+  "b": "tPuV3KV3XLo",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and footage: Journey to the West clips vs 小二郎 puppet film"
+ },
+ {
+  "a": "De0F2h87ykI",
+  "b": "M5uVJ5M0ULM",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and footage: Journey to the West clips vs 小二郎 puppet film"
+ },
+ {
+  "a": "M5uVJ5M0ULM",
+  "b": "ubjcSDg_Dik",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and footage: 小二郎 puppet film vs Journey to the West clips"
+ },
+ {
+  "a": "tPuV3KV3XLo",
+  "b": "ubjcSDg_Dik",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and footage: 小二郎 puppet film vs Journey to the West clips"
+ },
+ {
+  "a": "ZHTDpgjaRMI",
+  "b": "1TNoPFAnviY",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs: puppet 鹅鹅鹅 vs ink-wash bird animation 月朦胧鸟朦胧"
+ },
+ {
+  "a": "663sNthmC3k",
+  "b": "1TNoPFAnviY",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs: puppet 鹅鹅鹅 vs ink-wash bird animation 月朦胧鸟朦胧"
+ },
+ {
+  "a": "De0F2h87ykI",
+  "b": "kD4RGH9ktAY",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and footage: Journey to the West vs 济公 paper-cut animation"
+ },
+ {
+  "a": "De0F2h87ykI",
+  "b": "Zf8YiKFfPb8",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and footage: Journey to the West vs 济公 paper-cut animation"
+ }
+]

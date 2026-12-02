@@ -1,0 +1,23 @@
+[
+ {
+  "a": "2Np0QMA0tTg",
+  "b": "5UsXDvLHmA8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "two Christmas compilations with different lead songs; likely share songs"
+ },
+ {
+  "a": "iW_V4-Z-aNY",
+  "b": "5UsXDvLHmA8",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "two Christmas compilations; identical snow bunny scene at 1/2"
+ },
+ {
+  "a": "NIKGf5tIwW0",
+  "b": "LdfSbqvurFI",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "two Christmas compilations; same Hark the Herald Angels scene at 1/4"
+ }
+]

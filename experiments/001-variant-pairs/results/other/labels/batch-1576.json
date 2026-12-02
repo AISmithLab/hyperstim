@@ -1,0 +1,72 @@
+[
+ {
+  "a": "T61EpSFEVMM",
+  "b": "Tl19TKYez_I",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same live-action series template (presenter, puppet, Incy song), different city episode content"
+ },
+ {
+  "a": "-19RFYJa4r4",
+  "b": "Jvl3sTvKqOw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same live-action series template (presenter, puppet, Incy song), different city episode content"
+ },
+ {
+  "a": "Tl19TKYez_I",
+  "b": "Jvl3sTvKqOw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same live-action series template (presenter, puppet, Incy song), different city episode content"
+ },
+ {
+  "a": "T61EpSFEVMM",
+  "b": "1Gg-y2tqy_s",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same live-action series template (presenter, puppet, Incy song), different city episode content"
+ },
+ {
+  "a": "mVktEUKBAfQ",
+  "b": "wzWmsSqokPI",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "Two different compilations sharing a few song segments (cows in space, sad girl)"
+ },
+ {
+  "a": "FE7pKEDFyz0",
+  "b": "Jvl3sTvKqOw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same live-action series template (presenter, puppet, Incy song), different city episode content"
+ },
+ {
+  "a": "okFRiBdbbzM",
+  "b": "Jvl3sTvKqOw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same live-action series template (presenter, puppet, Incy song), different city episode content"
+ },
+ {
+  "a": "Jvl3sTvKqOw",
+  "b": "e7HZbGXe1eU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same live-action series template (presenter, puppet, Incy song), different city episode content"
+ },
+ {
+  "a": "T61EpSFEVMM",
+  "b": "Jvl3sTvKqOw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same live-action series template (presenter, puppet, Incy song), different city episode content"
+ },
+ {
+  "a": "2drNSUPXJN8",
+  "b": "1Gg-y2tqy_s",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same live-action series template (presenter, puppet, Incy song), different city episode content"
+ }
+]

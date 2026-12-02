@@ -1,0 +1,44 @@
+[
+ {
+  "a": "ismssjKXaOY",
+  "b": "jRmDENSYSUM",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "both Peppa compilations, frames differ"
+ },
+ {
+  "a": "6UoxuIoxVrA",
+  "b": "fuu4-Uotk5Q",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same length and series, shots in different order"
+ },
+ {
+  "a": "w0VYU28nRa8",
+  "b": "T4zK-cDbJPU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Beadies shorts, different content"
+ },
+ {
+  "a": "hIFTMjwkR8Q",
+  "b": "T4zK-cDbJPU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Beadies shorts, different content"
+ },
+ {
+  "a": "kakbs-44fuc",
+  "b": "mULjMNThU2w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Beadies shorts, different content"
+ },
+ {
+  "a": "w0VYU28nRa8",
+  "b": "hIFTMjwkR8Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Beadies shorts, different content"
+ }
+]

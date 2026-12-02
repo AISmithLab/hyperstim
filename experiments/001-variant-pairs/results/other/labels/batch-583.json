@@ -1,0 +1,30 @@
+[
+ {
+  "a": "IH8ppv7bWLU",
+  "b": "IfpydBjvO4s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical, same length; only title and hashtags differ."
+ },
+ {
+  "a": "71324mTFWY8",
+  "b": "Qd6SSEjQjz0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames and length; title changed from Learn Colors to Mix Colors."
+ },
+ {
+  "a": "j1i3m5O05LY",
+  "b": "tBUN1Bv12Pw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same pumpkin-stacks computer set and Om Nom, but different stacks and lesson (counting vs colors), different lengths."
+ },
+ {
+  "a": "ycsrj9MMZaE",
+  "b": "-WD-Kf1CQAU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames and length; title reworded only."
+ }
+]

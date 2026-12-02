@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_KH_yZGjx-U",
+  "b": "Art8hEYDjNo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range (Again series)"
+ },
+ {
+  "a": "LTqKSAlceoo",
+  "b": "xyM7luSFReU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range, new AI art and different objects/timing; only stock end clip or one shot shared"
+ },
+ {
+  "a": "jntLoX9ngaM",
+  "b": "-rovKiN9SbY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same ABC phonics template, different letter range"
+ },
+ {
+  "a": "Art8hEYDjNo",
+  "b": "juF1-llEcH4",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range, new AI art and different objects/timing; only stock end clip or one shot shared"
+ },
+ {
+  "a": "LTqKSAlceoo",
+  "b": "vNYKhEWMue4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range"
+ },
+ {
+  "a": "sq63NlERy0I",
+  "b": "-0qGl8bOcUs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same ABC phonics template, different letter range"
+ },
+ {
+  "a": "wKnASXC2Dik",
+  "b": "Lt7VkkWUdCo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range, different themes"
+ },
+ {
+  "a": "BVm3lYguxuo",
+  "b": "-rovKiN9SbY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range, new AI art and different objects/timing; only stock end clip or one shot shared"
+ },
+ {
+  "a": "49kBSBLU-4A",
+  "b": "sq63NlERy0I",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range, new AI art and different objects/timing; only stock end clip or one shot shared"
+ },
+ {
+  "a": "49kBSBLU-4A",
+  "b": "BVm3lYguxuo",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same O-Y range and timing (P parrot, R rabbit at same points), winter vs music-stage art, layout mirrored, all redrawn"
+ }
+]

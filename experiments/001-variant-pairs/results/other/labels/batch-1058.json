@@ -1,0 +1,72 @@
+[
+ {
+  "a": "z-ptr03EJ1o",
+  "b": "vdmib1EJAYU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same fruit-character template, different song and shots"
+ },
+ {
+  "a": "vdmib1EJAYU",
+  "b": "tOCgtWo9NGc",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "shared apple-row and pineapple shots, different fruits around; may be re-edit"
+ },
+ {
+  "a": "OoyqJN65F1k",
+  "b": "tOCgtWo9NGc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same fruit-character template, different song and shots"
+ },
+ {
+  "a": "uLDlQQFgCiU",
+  "b": "OoyqJN65F1k",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same fruit-character template, different song and shots"
+ },
+ {
+  "a": "h7NnXGPY0y0",
+  "b": "vdmib1EJAYU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same fruit-character template, different song and shots"
+ },
+ {
+  "a": "h7NnXGPY0y0",
+  "b": "OoyqJN65F1k",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same fruit-character template, different song and shots"
+ },
+ {
+  "a": "aTUHK-HMDCo",
+  "b": "OoyqJN65F1k",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same fruit-character template, different song and shots"
+ },
+ {
+  "a": "gumkWuk7gtA",
+  "b": "kJMl8MsxM40",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "count 1-10 with fruits vs Halloween objects; number 8 at same spot, likely same layout"
+ },
+ {
+  "a": "OoyqJN65F1k",
+  "b": "vdmib1EJAYU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same fruit-character template, different song and shots"
+ },
+ {
+  "a": "OoyqJN65F1k",
+  "b": "kpaCclBoktM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same fruit-character template, different song and shots"
+ }
+]

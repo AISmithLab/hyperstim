@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DqAE4-C2TR4",
+  "b": "dEzmIq2Z92M",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Compilation vs single song; sampled frames show no shared shots, thumbnails differ."
+ },
+ {
+  "a": "CYGR_qLGRBw",
+  "b": "uOKtS2q373g",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilation contains the finger family song; 1/4 frames identical."
+ },
+ {
+  "a": "S8TEI-h4vcU",
+  "b": "tKvm_TrGF3U",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Bus series shorts, same characters; different shots in all frames."
+ },
+ {
+  "a": "gyH9eqgGXzM",
+  "b": "uOKtS2q373g",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Compilation vs single finger family song; no shared shots visible."
+ },
+ {
+  "a": "w6lLzWfNCLQ",
+  "b": "XY5ixQEnKxQ",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Compilation opens with Five Little Ducks; later frames are other songs."
+ },
+ {
+  "a": "NgUsdiZ5bas",
+  "b": "vAQy_cgzKLA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilation vs single Hot Cross Buns; no shared shots in sampled frames."
+ },
+ {
+  "a": "wRTZruVcqpo",
+  "b": "BeNh_HPo7i0",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilation contains the finger family song; 1/4 frames identical."
+ },
+ {
+  "a": "wRTZruVcqpo",
+  "b": "gyH9eqgGXzM",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Compilation vs single finger family song; sampled frames differ."
+ },
+ {
+  "a": "wRTZruVcqpo",
+  "b": "DahVvUOmWN0",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Compilation vs single finger family song; sampled frames differ."
+ },
+ {
+  "a": "iHq4dcuJ1Zk",
+  "b": "FTQenvAdpRs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Compilation opening with a shark song vs single Baby Shark; later frames other songs."
+ }
+]

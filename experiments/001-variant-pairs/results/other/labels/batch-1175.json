@@ -1,0 +1,72 @@
+[
+ {
+  "a": "eBP6g9Io9aQ",
+  "b": "UDXpujRJmNo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Short (32s) cut from the 164s Jupiter song; same planet renders, vertical crop"
+ },
+ {
+  "a": "TfoZn75FyI8",
+  "b": "ksJCw2zaIQ8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same topic and title, but frames differ: kitchen scenes in A, planets in space in B"
+ },
+ {
+  "a": "JVgzovEHH5k",
+  "b": "s1Xo6h0kYHU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two shorts in the sports-ball size series; different planets and shots"
+ },
+ {
+  "a": "vzZTdB1_bbA",
+  "b": "Dej-AIo3_pA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same planet order song, different shots and lyric lines in the frames"
+ },
+ {
+  "a": "g2Ol4MfBOto",
+  "b": "BMRBnZib0QU",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same desk set and pose; B has a darker blue planet, chalkboard text and plant; unsure, needs measuring"
+ },
+ {
+  "a": "UFquj2NK6jQ",
+  "b": "Eo6VR7-_CU4",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Short from the 752s Christmas video; same robot shot, vertical crop"
+ },
+ {
+  "a": "oLnEUjrAqhA",
+  "b": "JVgzovEHH5k",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "36s short taken from the 286s size comparison video; same Mars render"
+ },
+ {
+  "a": "YP6EfXEu5DI",
+  "b": "M9YWIHSshPE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "58s short vs 600s Halloween video; house set not seen in A's frames"
+ },
+ {
+  "a": "EVOJ6ueFqts",
+  "b": "oDIh3Xlnkzs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same planet sports series; soccer in A, bowling and darts in B"
+ },
+ {
+  "a": "GGwW9p5ymAQ",
+  "b": "E2iHh4w3qJQ",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "44s short vs 487s dwarf planets cooking video; same kitchen set"
+ }
+]

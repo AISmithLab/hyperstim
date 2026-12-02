@@ -1,0 +1,12 @@
+[
+ {"a": "D1h-HScrzoQ", "b": "8yNwVVFc3DA", "label": "re-upload", "confidence": 0.85, "note": "identical frames of Blippi at the museum; title nearly the same"},
+ {"a": "8x2-QQUq9e8", "b": "OjGolyYBVGE", "label": "re-upload", "confidence": 0.85, "note": "identical frames of Meekah with the dinosaur toy; new title"},
+ {"a": "Y-Sbwwv0yuo", "b": "y6LrTks_C9Y", "label": "re-upload", "confidence": 0.85, "note": "identical toy bus frames; new title"},
+ {"a": "efOvjjL69I8", "b": "uB7N4ULfsnU", "label": "shared-segments", "confidence": 0.45, "note": "same firetruck song and some Blippi toy shots; other shots differ (live-action Blippi fireman vs toy scenes)"},
+ {"a": "9Tugz9WI35Y", "b": "ZMm-tsj_sEw", "label": "re-upload", "confidence": 0.85, "note": "identical Blippi toy excavator frames, same title"},
+ {"a": "TDcWtlscBL0", "b": "Xh0929UR0dU", "label": "same-song", "confidence": 0.6, "note": "same excavator song and length, different toy footage (tire and helmet scenes vs yellow excavator and real digger)"},
+ {"a": "6B6nZO-3c4M", "b": "baP-0dVvGxA", "label": "shared-segments", "confidence": 0.4, "note": "same garbage truck song; one shared toy-in-grass shot, other shots differ (blue truck, live-action Blippi)"},
+ {"a": "Xh0929UR0dU", "b": "vBuIlnLvKfQ", "label": "same-song", "confidence": 0.6, "note": "same excavator song and length, different toy footage (yellow excavator vs tire and helmet scenes)"},
+ {"a": "Xh0929UR0dU", "b": "4M3lA5S92bw", "label": "re-upload", "confidence": 0.85, "note": "identical frames; new title"},
+ {"a": "TGFtGwy74Xg", "b": "4EEN6T_eGS0", "label": "re-upload", "confidence": 0.85, "note": "identical Blippi dinosaur frames; emoji dropped from title"}
+]

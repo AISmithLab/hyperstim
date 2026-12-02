@@ -1,0 +1,72 @@
+[
+ {
+  "a": "17jr4Sx6lRA",
+  "b": "0rdcjxDVNzc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Morphle and the Magic Pets clips with the same promo card; different episodes"
+ },
+ {
+  "a": "18WqeYSG1SY",
+  "b": "dFcF5hDEzv4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Antiks episodes, same characters"
+ },
+ {
+  "a": "18WqeYSG1SY",
+  "b": "UnDy49mVFHc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Antiks episodes, same characters"
+ },
+ {
+  "a": "ExD8NZg-BIs",
+  "b": "hnjYxcxjBjk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Antiks episodes, same characters"
+ },
+ {
+  "a": "X8ptGEjocOg",
+  "b": "UnDy49mVFHc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Antiks episodes, same characters"
+ },
+ {
+  "a": "rL-tRcrhi38",
+  "b": "o2ZaEcZ8TQA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same Oddbods short and length; only thumbnail and title differ"
+ },
+ {
+  "a": "M3_0FHMMBaM",
+  "b": "18WqeYSG1SY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Antiks episodes, same characters"
+ },
+ {
+  "a": "TwtMu3-NfG0",
+  "b": "DT-rXmraDWg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same Minibods promo short and length; new title"
+ },
+ {
+  "a": "rL-tRcrhi38",
+  "b": "t9WFYi8VBLY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same Oddbods short and length; only thumbnail and title differ"
+ },
+ {
+  "a": "X8ptGEjocOg",
+  "b": "18WqeYSG1SY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Antiks episodes, same characters"
+ }
+]

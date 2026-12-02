@@ -1,0 +1,44 @@
+[
+ {
+  "a": "xURQuTW81Uc",
+  "b": "lm9Unj3MqWY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in all four images; same title and length"
+ },
+ {
+  "a": "vzKZBek-LQ8",
+  "b": "mJ6zYmL9-2g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in all four images; same title and length"
+ },
+ {
+  "a": "fGGkK9s9k6M",
+  "b": "4TCGRyg4tJA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title, length and opening; 1/2 and 3/4 show different shots (pink shark, group); possibly reordered"
+ },
+ {
+  "a": "xs6CvtZjohI",
+  "b": "3cb3srN-vuA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "different thumbnail, frames identical"
+ },
+ {
+  "a": "fGGkK9s9k6M",
+  "b": "2RYhmq6lfXg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in all four images; same title and length"
+ },
+ {
+  "a": "SOZD_czKi3w",
+  "b": "fGGkK9s9k6M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in all four images; same title and length"
+ }
+]

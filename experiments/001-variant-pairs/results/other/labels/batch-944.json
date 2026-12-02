@@ -1,0 +1,72 @@
+[
+ {
+  "a": "nMJudKmrTvo",
+  "b": "lL2v-ZF48dk",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "Sped-up copy: same live-action footage and lyric overlays, B 11 s shorter"
+ },
+ {
+  "a": "FMi8ilyRLGk",
+  "b": "GEQQivf4klc",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "Faster version: same footage at 1/4 and 3/4, one middle shot differs; B 21 s shorter"
+ },
+ {
+  "a": "q6xDBZP7GGE",
+  "b": "EOe9OnXvqWw",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Sped-up version per title; same shots at 1/4 and 1/2, B ends with an animal clip; same length"
+ },
+ {
+  "a": "T_RF86Ao7mA",
+  "b": "yi4zvLkgGyI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same set and costume, shared shots mixed with new baby shark panels; B 6 s longer"
+ },
+ {
+  "a": "tWgoNmKfDSw",
+  "b": "gbckR8U6o0k",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "Faster version: same skeleton-costume shots in same order, B 5 s shorter"
+ },
+ {
+  "a": "M1jwklvvmOo",
+  "b": "loXgeMijGyw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same length, identical frames; only title differs"
+ },
+ {
+  "a": "mNTvAHhVX2c",
+  "b": "qf5Pyneh6_8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same Doctor Tenny short layout and characters, different story in top panel (starfish, captions)"
+ },
+ {
+  "a": "74SOSOmxFb8",
+  "b": "8Cc4CkJbNSQ",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a 10-minute compilation including the Five Little Sharks footage"
+ },
+ {
+  "a": "GEQQivf4klc",
+  "b": "OkchcabhT9k",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "Even faster version: same shots at 1/4, 1/2, 3/4; B 10 s shorter; new thumbnail"
+ },
+ {
+  "a": "FXkdMUGsMME",
+  "b": "Wrg6HYGt0MU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Doctor Tenny series episodes, same set and costume, different story (shark vs bee sting)"
+ }
+]

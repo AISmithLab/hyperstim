@@ -1,0 +1,58 @@
+[
+ {
+  "a": "hoqKaka83l8",
+  "b": "pkpJ0_er4Co",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and end card, same length; only thumbnail differs"
+ },
+ {
+  "a": "xHnZ2kqzcgw",
+  "b": "pkpJ0_er4Co",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and end card, same length; only thumbnail differs"
+ },
+ {
+  "a": "I5sWclZPApY",
+  "b": "5CoEOJGUa6c",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same bouncing balls game; B is a 42 s short cut of the 85 s video"
+ },
+ {
+  "a": "OEIBQylgtic",
+  "b": "0hvmw7bf7r4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Jingle Bells, different Christmas scenes (Santa/skating vs kids in hats)"
+ },
+ {
+  "a": "jafbQyXAV-M",
+  "b": "-53vA6w53rU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same bike-riding kids shot; B is 100 s vs 48 s with other scenes"
+ },
+ {
+  "a": "Izq1E6b4WlQ",
+  "b": "_2kDtWVIgNE",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Rain Rain Go Away, 2012 vs 2016, different art style and characters"
+ },
+ {
+  "a": "uG9dpgO3Nc0",
+  "b": "uOZyBDgeRoE",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "fruits on the shelf song, ten vs four fruits, different shots"
+ },
+ {
+  "a": "-P4xzuVVWvs",
+  "b": "HuDl_n0cS0g",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same shapes template and girl; sun vs star content, day vs night background"
+ }
+]

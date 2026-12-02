@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ygdo2cOejMY",
+  "b": "WY0RUmWP7M0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at all points, only title changed"
+ },
+ {
+  "a": "WkUsC90RG_o",
+  "b": "WY0RUmWP7M0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at all points, only title changed"
+ },
+ {
+  "a": "ZWXLldXbms8",
+  "b": "rgqXn5VnUKc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 identical; 1/4 shows a different shot (house vs brushing kids)"
+ },
+ {
+  "a": "c3ff3jix9NI",
+  "b": "_DabeLy6iCE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "one shared scene (cats with ball), other frames different shots; possibly reordered cut"
+ },
+ {
+  "a": "2pea6KWuPAE",
+  "b": "fyO6QznjWWU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bus shots appear but at different moments, transitions differ; 3/4 different"
+ },
+ {
+  "a": "yRxPOUvY57g",
+  "b": "fyO6QznjWWU",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same song and bus scenes, frames show different shots at each point"
+ },
+ {
+  "a": "-h2P34UXs3o",
+  "b": "lEDjXxeIMds",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, only title changed"
+ },
+ {
+  "a": "0Ef5QG1ZIWs",
+  "b": "lEDjXxeIMds",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, only title changed"
+ },
+ {
+  "a": "2pea6KWuPAE",
+  "b": "U84-l530vQU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bus shots appear but differently ordered; 1/4 and 3/4 differ"
+ },
+ {
+  "a": "ZWXLldXbms8",
+  "b": "2uDUX1Bdr3M",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 identical; 1/4 shows a different shot (house vs brushing kids)"
+ }
+]

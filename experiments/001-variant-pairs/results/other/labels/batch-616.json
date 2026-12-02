@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_kmwti6wX9w",
+  "b": "T0pBzw_5-fY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same scenes and lyrics captions; 1/4 differs, A has subscribe button, 3 s length difference"
+ },
+ {
+  "a": "D_ITpuWD-ig",
+  "b": "-3ZkZU-f-fI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "tosX3yYHTCE",
+  "b": "cxvORHCTGQU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "JjunVo2VwVg",
+  "b": "GeYBzg4WhZk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dog songs with JJ and puppy"
+ },
+ {
+  "a": "KRbDslyV7ZY",
+  "b": "U6-POYeiKAE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 3/4 identical, 1/2 shows a different shot with kids"
+ },
+ {
+  "a": "HehnJ0-rONc",
+  "b": "U6-POYeiKAE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "D_ITpuWD-ig",
+  "b": "yvAeMMynJeM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and end identical, 1/2 differs (three frogs with lyrics vs 8/9 cards)"
+ },
+ {
+  "a": "di17iC0dV6E",
+  "b": "D_ITpuWD-ig",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "a6ng_L1a8T8",
+  "b": "D_ITpuWD-ig",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "aK8Up7bfu0s",
+  "b": "YanYDTGkLH8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same farmer scene; A has logo bumper at 1/4, other JJ shot at 1/2"
+ }
+]

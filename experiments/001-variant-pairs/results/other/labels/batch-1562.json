@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mEDApTBaPFs",
+  "b": "ZyqhKBNwbIc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus parts 9 and 10: same song, different animation and bus"
+ },
+ {
+  "a": "VIFpOCJxeo4",
+  "b": "QBHImNOAVdA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same live-action color bowl footage with bus overlay; 3/4 frame differs (hand with toy vs bowl), maybe re-cut"
+ },
+ {
+  "a": "F7enZFFpf0w",
+  "b": "TVlfbbGlTzM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Easter episode, frames identical; only thumbnail and title changed"
+ },
+ {
+  "a": "SH36B3Mbxlk",
+  "b": "CAaXKYZXrXg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Halloween vs Christmas mix-up episodes; different animation, same characters"
+ },
+ {
+  "a": "tqyE-_jrajQ",
+  "b": "Nm9eK6MFr4A",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "Song version: frames identical, 3 s longer; change likely audio only; new thumbnail"
+ },
+ {
+  "a": "rLxnX6MSyYI",
+  "b": "mEDApTBaPFs",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus parts 5 and 9: same song, different animation and bus"
+ },
+ {
+  "a": "YUeuOfBeb5E",
+  "b": "7zPavv8-aws",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Disco Tires Short footage; 1/4 and 3/4 frames show different shots, maybe reordered"
+ },
+ {
+  "a": "TldpD0Lj7HA",
+  "b": "7zPavv8-aws",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Disco Tires Short footage; 1/4 and 3/4 show different shots, maybe reordered"
+ },
+ {
+  "a": "dnRSEZ2plbw",
+  "b": "c9gan5s591U",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Song version; 1/2 and 3/4 identical, 1/4 shot differs (road vs grass); maybe some shots changed"
+ },
+ {
+  "a": "EMbwp_UgWYw",
+  "b": "PIKlyM_3XdY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same flat-tyre Short; frames match, 1/4 a slightly different moment"
+ }
+]

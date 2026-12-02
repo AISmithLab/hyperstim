@@ -1,0 +1,72 @@
+[
+ {
+  "a": "obo9jR0sPvM",
+  "b": "-Tlo6jmfMGQ",
+  "label": "captions",
+  "confidence": 0.75,
+  "note": "same frames; only the header title text changed"
+ },
+ {
+  "a": "OHBkUoIayUg",
+  "b": "QDPWVBVX92E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different shorts in the same vertical header template; no shared frames"
+ },
+ {
+  "a": "kwhJIZQdU5o",
+  "b": "QSXj2bjfSgY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different shorts in the same vertical header template; no shared frames"
+ },
+ {
+  "a": "Rla-xxeDwv0",
+  "b": "AqQnR8IXFGU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different shorts in the same vertical header template; no shared frames"
+ },
+ {
+  "a": "KbD8JGTx9XE",
+  "b": "TFrSkzgGDEU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different shorts in the same vertical header template; no shared frames"
+ },
+ {
+  "a": "ZSbK8h-9q9w",
+  "b": "7JKZ551b8mA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song; 1/2 frame identical, 1/4 and 3/4 differ, B reaches end card earlier"
+ },
+ {
+  "a": "VMl9w07tWXE",
+  "b": "NDYSgzVp9cM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different 30 Days Ramadan episodes"
+ },
+ {
+  "a": "f4xP_PayNyc",
+  "b": "kdfInNBmPVk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same no-instruments song; 1/4 identical, 1/2 and 3/4 differ"
+ },
+ {
+  "a": "2XN5ZGh8C9w",
+  "b": "OHBkUoIayUg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different shorts in the same vertical header template; no shared frames"
+ },
+ {
+  "a": "WocmRWwdioA",
+  "b": "BvA4NI03gnw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title Home Alone but different shots and scenes in all frames"
+ }
+]

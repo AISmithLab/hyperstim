@@ -1,0 +1,16 @@
+[
+ {
+  "a": "uqQwLkn8gok",
+  "b": "sN0ABSv-vjU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "different verse and different bear character (orange vs yellow) of the color bear finger song, same layout"
+ },
+ {
+  "a": "uqQwLkn8gok",
+  "b": "yw5gP_5FCi8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "different verse and different bear character (orange vs blue) of the color bear finger song, same layout"
+ }
+]

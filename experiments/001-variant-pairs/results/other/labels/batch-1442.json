@@ -1,0 +1,58 @@
+[
+ {
+  "a": "t3FevssK_Tw",
+  "b": "DlZzyXxG3To",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Longer B adds live room footage with cat; shares animated farm shots"
+ },
+ {
+  "a": "PXLwDgEBSro",
+  "b": "vlLgHNMXXTE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same green-screen doctor monkey shots; different room intro segment, 30 s shorter"
+ },
+ {
+  "a": "okFRiBdbbzM",
+  "b": "1Gg-y2tqy_s",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Incy goes to another country; same room and spider shots, different country content"
+ },
+ {
+  "a": "awa8Ko0w45g",
+  "b": "pIXUsNqt7H4",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Longer B adds room footage with cat; shares animated old lady shots"
+ },
+ {
+  "a": "9vpc65b9S60",
+  "b": "WS6Wdw36tV8",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "15-minute compilation containing the single song"
+ },
+ {
+  "a": "Zqd0vAWukEk",
+  "b": "qc0Dhk_T9lk",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Single song vs 15-minute compilation starting with it"
+ },
+ {
+  "a": "vlLgHNMXXTE",
+  "b": "fvfw2gFxq24",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same doctor monkey shots; different room intro (violin vs bag), longer"
+ },
+ {
+  "a": "nVSB_lTFm_A",
+  "b": "vlLgHNMXXTE",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "Same doctor monkey shots; B adds a room intro with violin"
+ }
+]

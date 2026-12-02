@@ -1,0 +1,16 @@
+[
+ {
+  "a": "HNazIw40HzQ",
+  "b": "J_aid5cj3Is",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same cha-cha clap song, live action; different set, costumes and shots"
+ },
+ {
+  "a": "4Zm6Dmh7z2E",
+  "b": "Nqr72NsME4w",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same karate dojo characters and beaver; B compilation frames do not match A's shots"
+ }
+]

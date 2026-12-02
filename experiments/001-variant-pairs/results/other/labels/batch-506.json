@@ -1,0 +1,30 @@
+[
+ {
+  "a": "SSOhu51gXdY",
+  "b": "VNAB0MZI1iI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames at 1/4, 1/2 and end screen; only thumbnail differs."
+ },
+ {
+  "a": "uoamJd0I48Y",
+  "b": "bEsnRbM6CSg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and end identical; at 1/4 A shows lamb close-up with lyrics, B lamb toy on bed: maybe a swapped shot or timing."
+ },
+ {
+  "a": "uoamJd0I48Y",
+  "b": "aVjIOW8GyBM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical incl. lyrics; only thumbnail differs."
+ },
+ {
+  "a": "W3XSrmswi4g",
+  "b": "SSOhu51gXdY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames at 1/4, 1/2 and end screen; only thumbnail differs."
+ }
+]

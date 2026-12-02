@@ -1,0 +1,72 @@
+[
+ {
+  "a": "iJM5eYHVO0E",
+  "b": "jT3nelnowx0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; safety tips vs elevator safety, different shots"
+ },
+ {
+  "a": "YnlFictaaQs",
+  "b": "pn6xpEHjLQY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; blue/pink game vs potty game"
+ },
+ {
+  "a": "Ufn3SALwBFw",
+  "b": "-2asPS_Cp7E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; face parts vs body parts, different shots"
+ },
+ {
+  "a": "5lfevB0epkg",
+  "b": "KjT8B3t4oog",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; Labubu puzzle vs body parts game, different animation"
+ },
+ {
+  "a": "dAXV1szgrDg",
+  "b": "Ufn3SALwBFw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; body puzzle vs face parts, different shots"
+ },
+ {
+  "a": "KjT8B3t4oog",
+  "b": "-2asPS_Cp7E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; body parts games, different shots"
+ },
+ {
+  "a": "mMXdWnW5PZQ",
+  "b": "KjT8B3t4oog",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; safety rules vs body parts game"
+ },
+ {
+  "a": "CHLUMJ1wd04",
+  "b": "0yDSglfhp98",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; find mommy vs draw a pig, different content"
+ },
+ {
+  "a": "5lfevB0epkg",
+  "b": "pn6xpEHjLQY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; puzzle game vs potty game"
+ },
+ {
+  "a": "NJDdJ46Ic84",
+  "b": "5lfevB0epkg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; healthy food game vs puzzle game"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "a": "rPkVr8Hirk4",
+  "b": "-ES-HlVorEE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawings (burger vs pig)"
+ },
+ {
+  "a": "9NcBvZMt88w",
+  "b": "-ES-HlVorEE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawings (slide vs pig)"
+ },
+ {
+  "a": "zC4Q6myVwew",
+  "b": "9NcBvZMt88w",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawings (truck vs slide)"
+ },
+ {
+  "a": "9NcBvZMt88w",
+  "b": "c-eGACcmeqs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawings (slide vs taxi)"
+ },
+ {
+  "a": "rPkVr8Hirk4",
+  "b": "zC4Q6myVwew",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawings (burger vs truck)"
+ }
+]

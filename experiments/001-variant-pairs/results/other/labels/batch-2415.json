@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2l2wkWgkTAk",
+  "b": "bzrKDCGw398",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs, same series"
+ },
+ {
+  "a": "m2GhqBVOznw",
+  "b": "__Y6xpTCKkQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs"
+ },
+ {
+  "a": "xNXSyJ-r6YU",
+  "b": "v4ic4K6eGu4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "word search, different holiday"
+ },
+ {
+  "a": "m2GhqBVOznw",
+  "b": "ANO6kzhSUXk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs"
+ },
+ {
+  "a": "9KJotAaI77g",
+  "b": "VFrIWPD9mxg",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different clips"
+ },
+ {
+  "a": "ahAYepP7pLA",
+  "b": "N0hlBuiDnYM",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "m2GhqBVOznw",
+  "b": "_6F7TScJ0rs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs"
+ },
+ {
+  "a": "_9YwcWFSjzw",
+  "b": "bzrKDCGw398",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs"
+ },
+ {
+  "a": "wgGi7M80PL8",
+  "b": "SO6ZmZ5R_fU",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "WasdgbGeh6k",
+  "b": "wgGi7M80PL8",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "b-8ZZqYx-qU",
+  "b": "j76_IVbfaJg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Find the Pokémon game, different forest photo per edition; sampled frames are shared intro/end screens"
+ },
+ {
+  "a": "wR4RmxSf70I",
+  "b": "GQMpJlR6HY4",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "Indonesian vs Hindi version, same footage"
+ },
+ {
+  "a": "mjjui0JuCeY",
+  "b": "GQMpJlR6HY4",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "Thai vs Hindi version, same footage"
+ },
+ {
+  "a": "mjjui0JuCeY",
+  "b": "wR4RmxSf70I",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "Thai vs Indonesian version, same footage"
+ },
+ {
+  "a": "UrzWElBFJDg",
+  "b": "GEOulN4rxTU",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "original vs Hindi dance version, translated lyrics"
+ },
+ {
+  "a": "UrzWElBFJDg",
+  "b": "QLLlGE6wWtg",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "original vs Thai dance version, translated lyrics"
+ },
+ {
+  "a": "19HGpFEUulI",
+  "b": "mWYkmutqYRs",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "Indonesian vs Hindi version, puppet song"
+ },
+ {
+  "a": "WYBkaW9MixY",
+  "b": "19HGpFEUulI",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "Thai vs Indonesian version, puppet song"
+ },
+ {
+  "a": "jWS66RswIyg",
+  "b": "GEOulN4rxTU",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "Indonesian vs Hindi dance version"
+ },
+ {
+  "a": "QLLlGE6wWtg",
+  "b": "GEOulN4rxTU",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "Thai vs Hindi dance version"
+ }
+]

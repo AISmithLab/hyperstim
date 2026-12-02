@@ -1,0 +1,5 @@
+[
+{"a": "y5IDIvDGego", "b": "98MUbN8alDU", "label": "same-template", "confidence": 0.8, "note": "Same origami tutorial format and set, different models (spoon vs airplane)"},
+{"a": "oB35aIAOCqc", "b": "Pk18PWGjb5Q", "label": "same-template", "confidence": 0.8, "note": "Same origami tutorial format, different boat models (baidarka vs steamship)"},
+{"a": "ARHcO6kUvPk", "b": "y9YlomsxLXs", "label": "same-template", "confidence": 0.8, "note": "Paper border tutorials with shared welcome intro, different designs"}
+]

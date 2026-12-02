@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zPTQEElY1oU",
+  "b": "a09tyHJ7b98",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, cut slightly differently; some shots swapped"
+ },
+ {
+  "a": "0yu76SHp7vc",
+  "b": "-34L8Nm9cRk",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different videos, different content"
+ },
+ {
+  "a": "wdhx7p_8swg",
+  "b": "0kGDmGK7TZ8",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different videos, different content"
+ },
+ {
+  "a": "Yh2e96HzHrg",
+  "b": "2bgNPjyHlVo",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different videos, different content"
+ },
+ {
+  "a": "_8TpNbRzsy0",
+  "b": "5Y8P3AC0BqM",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different videos, different content"
+ },
+ {
+  "a": "XtzQJAbIrm4",
+  "b": "X35fuQ1xmRk",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different videos, different content"
+ },
+ {
+  "a": "mwPUFUpA29s",
+  "b": "cqLdSIEGHqA",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different videos, different content"
+ },
+ {
+  "a": "oUZPRsbHk-I",
+  "b": "bjX3ItdE92M",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, middle frames identical, other shots differ"
+ },
+ {
+  "a": "IVAejwBtfD8",
+  "b": "9BVQRHchxTM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, middle frames identical, some shots differ"
+ },
+ {
+  "a": "2FZ5pzNjr_0",
+  "b": "tJpTHHKPUnE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different videos, different content"
+ }
+]

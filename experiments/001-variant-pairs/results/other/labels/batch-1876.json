@@ -1,0 +1,72 @@
+[
+ {
+  "a": "3EFANpC2r5s",
+  "b": "e8bh4wm3emU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same length; only title/thumbnail differ"
+ },
+ {
+  "a": "QfcNm6MKV9c",
+  "b": "e8bh4wm3emU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Mix Up episode and look, same length, but frames at 1/4-3/4 show shifted shots; likely cut or ordered differently"
+ },
+ {
+  "a": "DvU_XfYNwOU",
+  "b": "e8bh4wm3emU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Mix Up episode and look, same length, but frames at 1/4-3/4 show shifted shots; likely cut or ordered differently"
+ },
+ {
+  "a": "5NZb7jOCnrk",
+  "b": "e8bh4wm3emU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Mix Up episode and look, same length, but frames at 1/4-3/4 show shifted shots; likely cut or ordered differently"
+ },
+ {
+  "a": "jK2xQGYuGek",
+  "b": "e8bh4wm3emU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Mix Up episode and look, same length, but frames at 1/4-3/4 show shifted shots; likely cut or ordered differently"
+ },
+ {
+  "a": "3fjVtUsCNGo",
+  "b": "3EFANpC2r5s",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Mix Up episode and look, same length, but frames at 1/4-3/4 show shifted shots; likely cut or ordered differently"
+ },
+ {
+  "a": "3fjVtUsCNGo",
+  "b": "tldtY4cgfJE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Mix Up episode and look, same length, but frames at 1/4-3/4 show shifted shots; likely cut or ordered differently"
+ },
+ {
+  "a": "3fjVtUsCNGo",
+  "b": "QfcNm6MKV9c",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Mix Up episode and look, same length, but frames at 1/4-3/4 show shifted shots; likely cut or ordered differently"
+ },
+ {
+  "a": "3fjVtUsCNGo",
+  "b": "DvU_XfYNwOU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Mix Up episode and look, same length, but frames at 1/4-3/4 show shifted shots; likely cut or ordered differently"
+ },
+ {
+  "a": "9QL3K6Kw7KI",
+  "b": "e8bh4wm3emU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same length; only title/thumbnail differ"
+ }
+]

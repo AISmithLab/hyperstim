@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sGHyQjG0SiY",
+  "b": "ScO_mXenPeE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same talking footage, B has different overlay and art"
+ },
+ {
+  "a": "sa9gdsFPfu0",
+  "b": "zgVrSW_aXNM",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same story, different and much shorter version"
+ },
+ {
+  "a": "8iTH4sUhFlc",
+  "b": "0kHkL6WOGXo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "rdSSxMJcdS8",
+  "b": "1ALB4Eihtbw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "1ALB4Eihtbw",
+  "b": "YM7C7g7qfdw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "rdSSxMJcdS8",
+  "b": "YM7C7g7qfdw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "79BcfVvVj_U",
+  "b": "eDkN85ylYHA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "HD9XpwcQGyU",
+  "b": "LMKTlXtOrlA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "6CvD7lDJXNY",
+  "b": "MwJXKQNj_54",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "HmTzQOVGk5w",
+  "b": "79BcfVvVj_U",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same title; thumbnail dog redrawn, maybe same animation redrawn"
+ }
+]

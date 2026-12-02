@@ -1,0 +1,44 @@
+[
+ {
+  "a": "8wcKxRu3PE8",
+  "b": "bHEhUH2VHzM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same draw-along format, giraffe vs elephant"
+ },
+ {
+  "a": "J6wf-MFN9QY",
+  "b": "Nu2fpVWNKUw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Father's Day cards: shirt-and-bow card vs tuxedo heart cards"
+ },
+ {
+  "a": "j4CcynbAEt0",
+  "b": "HJ05s3IC19I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same paper craft series, bird vs parrot"
+ },
+ {
+  "a": "RLEqGXkCC7E",
+  "b": "Nu2fpVWNKUw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Father's Day cards: shirt-and-bow card vs tuxedo heart cards"
+ },
+ {
+  "a": "RLEqGXkCC7E",
+  "b": "S_o40nUcPOg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Father's Day cards: shirt-and-bow card vs tuxedo heart cards"
+ },
+ {
+  "a": "J6wf-MFN9QY",
+  "b": "S_o40nUcPOg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Father's Day cards: shirt-and-bow card vs tuxedo heart cards"
+ }
+]

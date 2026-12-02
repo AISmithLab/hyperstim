@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4UyCrduiMRA",
+  "b": "wND4jk-n01g",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots; one scene redrawn with new background"
+ },
+ {
+  "a": "4UyCrduiMRA",
+  "b": "P2EIx-lCIUQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots; one scene redrawn with new background"
+ },
+ {
+  "a": "wND4jk-n01g",
+  "b": "P2EIx-lCIUQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "SCEG7mAwsKc",
+  "b": "0VTgryk7Ohk",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "mQWNa9XnnaI",
+  "b": "VznCfm6K9y0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "identical thumbnail and one shared shot, other shots differ"
+ },
+ {
+  "a": "_v8cOIqewlc",
+  "b": "JD2zQNKUw00",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "kZCl6j2gV-A",
+  "b": "B-pprfkzZm0",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs"
+ },
+ {
+  "a": "uy-PyO8Kgmw",
+  "b": "4UyCrduiMRA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots, pizza scene replaced burger scene"
+ },
+ {
+  "a": "uy-PyO8Kgmw",
+  "b": "P2EIx-lCIUQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots, pizza scene replaced burger scene"
+ },
+ {
+  "a": "uy-PyO8Kgmw",
+  "b": "wND4jk-n01g",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots, pizza scene replaced burger scene"
+ }
+]

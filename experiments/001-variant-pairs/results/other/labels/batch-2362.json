@@ -1,0 +1,58 @@
+[
+ {
+  "a": "dvueijPV6ro",
+  "b": "4rIbTZHZak4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, cropped vertical with blur"
+ },
+ {
+  "a": "Yd9S_06Ljq0",
+  "b": "htzpOmcGLEs",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, cropped vertical with blur"
+ },
+ {
+  "a": "_XejgMtOHc8",
+  "b": "xj5xzPPyRJI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, cropped vertical with blur"
+ },
+ {
+  "a": "FPa-3VXg6aE",
+  "b": "Ju3AsSnkiyA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "Ak4V3cZYAfY",
+  "b": "Yd9S_06Ljq0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "vhgIgCOBAKw",
+  "b": "WDHfLnowvFk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "-ksblMiliA8",
+  "b": "3LD7m3luv0Y",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "British vs American version, same presenter; words differ"
+ },
+ {
+  "a": "m2_HPRpYSz4",
+  "b": "vhgIgCOBAKw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ }
+]

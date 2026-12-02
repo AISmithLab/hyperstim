@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MW2FDQmc71I",
+  "b": "LWzXumzjr2M",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same worksheet layout, different problems (Part 2)."
+ },
+ {
+  "a": "Gy0gZxQUUK0",
+  "b": "XSv4R7AKek4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same chalkboard template, subtraction vs addition."
+ },
+ {
+  "a": "6ov4ELbtzqE",
+  "b": "XOQzg1euP5Y",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Worksheet template, different problems."
+ },
+ {
+  "a": "XnQr2hCVMpc",
+  "b": "a0TWHVX3v0A",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same chalkboard template, different division problems."
+ },
+ {
+  "a": "UeA2W-3v21M",
+  "b": "Q8M1J84G_xM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same multiplication worksheet layout; numbers appear different."
+ },
+ {
+  "a": "Gy0gZxQUUK0",
+  "b": "OTa1lLc7x1c",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same chalkboard template, different subtraction problems."
+ },
+ {
+  "a": "ZxGYxh74W9k",
+  "b": "cIW8KaeysBE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Part 1 vs Part 2 of the same worksheet topic."
+ },
+ {
+  "a": "HBveqHxL2QU",
+  "b": "RwtikLDLoa8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same title and length; frames look identical."
+ },
+ {
+  "a": "FmLt8TrFmRY",
+  "b": "EZrHr_rKk98",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Skip counting worksheet, by 4 vs by 2."
+ },
+ {
+  "a": "zJixpqnWYb8",
+  "b": "2S_1NaNVo9I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Handwritten long division, different problems."
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gBKz7tEi9HU",
+  "b": "QoDRejBBNRU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same puzzle game template, different picture being solved"
+ },
+ {
+  "a": "tpAzwt5GqDA",
+  "b": "_JFaA8bZDb8",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Same animation; only the falling dino shot recolored gray to purple"
+ },
+ {
+  "a": "r2G6YOqb3VE",
+  "b": "xWpCv8AvdvA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger family series: different finger, color and character"
+ },
+ {
+  "a": "h-1pDikkuAU",
+  "b": "t_s2Vwi0n9Y",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Two versions of the series trailer, longer one; sampled shots differ"
+ },
+ {
+  "a": "4YHAE8MEBxk",
+  "b": "35zyC7oSARM",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "Same dance, set, poses and timing; bunny character swapped for bird"
+ },
+ {
+  "a": "8ReX8W-HyLg",
+  "b": "zWkWVgcevLA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Potty training song, different animation and length"
+ },
+ {
+  "a": "8MtAqcn31nk",
+  "b": "dzAKOp5Mv8Y",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger family series: brother vs grandma, different color and character"
+ },
+ {
+  "a": "gBKz7tEi9HU",
+  "b": "llsjuWh6co0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same puzzle game template, different picture being solved"
+ },
+ {
+  "a": "u8mxyOqdJsI",
+  "b": "yJX22__zd7E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Baby phone game, different caller character and timing"
+ },
+ {
+  "a": "7dp85CPXxSw",
+  "b": "MgyLqrLdqZE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Phonics series, letter K vs letter L"
+ }
+]

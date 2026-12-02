@@ -1,0 +1,16 @@
+[
+ {
+  "a": "09icMrJS0Eo",
+  "b": "YR9xsMmt3Ug",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Guess the Planet series template, different planets"
+ },
+ {
+  "a": "be0UUz1N_48",
+  "b": "P82IVlZNpqU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Christmas planet shorts; space scenes vs snowy cabin scenes, different animation"
+ }
+]

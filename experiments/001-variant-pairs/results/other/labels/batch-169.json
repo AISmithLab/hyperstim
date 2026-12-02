@@ -1,0 +1,149 @@
+[
+ {
+  "a": "bXMxsx5Wx7E",
+  "b": "iIUBiBv5lgg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Daniel Tiger songs, shared intro shot"
+ },
+ {
+  "a": "kQ_vR9zQSYE",
+  "b": "3NzzsDIUMus",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Karma's World songs"
+ },
+ {
+  "a": "k4BrWnUUs30",
+  "b": "IZ2yEXihCwQ",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames at all positions, new title"
+ },
+ {
+  "a": "hFc20s1Z_EY",
+  "b": "YX-8FCYSC2U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Napkin Man songs"
+ },
+ {
+  "a": "c-K0I8Zbmvk",
+  "b": "EOuSIqELeDE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Napkin Man songs"
+ },
+ {
+  "a": "c-K0I8Zbmvk",
+  "b": "FjzBAF5ys84",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Napkin Man songs"
+ },
+ {
+  "a": "wQVq9VrNY6s",
+  "b": "azbAlBJupbg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same jump short; shots appear reordered, some scenes only in one version"
+ },
+ {
+  "a": "jg2aaRKYOtE",
+  "b": "pqtEdChMj_E",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same short, frames match at 1/2 and 3/4; 1/4 slightly different moment"
+ },
+ {
+  "a": "6YLUHGBqe3g",
+  "b": "E-A0rzfSxMA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same Barney footage at all frames; new hearts thumbnail"
+ },
+ {
+  "a": "YX-8FCYSC2U",
+  "b": "EOuSIqELeDE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "hFc20s1Z_EY",
+  "b": "EOuSIqELeDE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "EOuSIqELeDE",
+  "b": "FjzBAF5ys84",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "AFHXWyYcN78",
+  "b": "EOuSIqELeDE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "R0OzcpyqhEc",
+  "b": "V9Bn7T4kkQo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "AFHXWyYcN78",
+  "b": "V9Bn7T4kkQo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "EOuSIqELeDE",
+  "b": "V9Bn7T4kkQo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "DhzRNoZk56c",
+  "b": "EOuSIqELeDE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "BLVRuKMnXFc",
+  "b": "DhzRNoZk56c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "DhzRNoZk56c",
+  "b": "V9Bn7T4kkQo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "FjzBAF5ys84",
+  "b": "V9Bn7T4kkQo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "YX-8FCYSC2U",
+  "b": "FjzBAF5ys84",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ovfdRHdGR_w",
+  "b": "6YqEUdI7Wic",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Same song, different animation: older 3D farm vs new LooLoo characters with pigs"
+ },
+ {
+  "a": "nPbzmgPWCsY",
+  "b": "KUui3F9OMd0",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Similar bus and grandpa shots; buses recolored, balloons swapped for ball pit; share unclear"
+ },
+ {
+  "a": "9aAktIROuaw",
+  "b": "OznUHqZSZd0",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Same song, old 3D kittens vs new cartoon kittens; different animation"
+ },
+ {
+  "a": "b2TF10OjSSA",
+  "b": "8O7q_ucLz_E",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song, different animation and characters"
+ },
+ {
+  "a": "nPbzmgPWCsY",
+  "b": "66Z7TfTXCC8",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B compilation with Wheels on the Car reuses A's bus interior shot, bus recolored blue"
+ },
+ {
+  "a": "rYROXa8nr20",
+  "b": "lGQt0fRxJ2s",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two alphabet songs sharing LooLoo intro; different content"
+ },
+ {
+  "a": "0yiUbMd1My0",
+  "b": "ah95YdzzQVA",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same Ram Sam Sam stage dance; Halloween decorations removed in B; B adds Baby Shark segment"
+ },
+ {
+  "a": "7-JhI5aPFpg",
+  "b": "KLuVdNEq7Pg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Both Baby Shark shorts with Johny; beach dance vs indoor room, different shots"
+ },
+ {
+  "a": "xtjpIawMjEw",
+  "b": "kLOfkcPVqeE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different songs in the same LooLoo series style"
+ },
+ {
+  "a": "gvspwu2-I3A",
+  "b": "lpW1p9ETqdo",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song, different animation; only the end screen shared"
+ }
+]

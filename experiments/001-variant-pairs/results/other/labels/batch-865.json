@@ -1,0 +1,72 @@
+[
+ {
+  "a": "t2-6nch7siQ",
+  "b": "BHZp6YdWvWk",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Finger family kids at home vs baby family scene"
+ },
+ {
+  "a": "0pZbidzv_sg",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Popsicles vs Halloween house drawing"
+ },
+ {
+  "a": "5SSeT36Ii58",
+  "b": "4e242TK1rvw",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Ocean swim lyric card vs ice cream machine"
+ },
+ {
+  "a": "L0k5lzsXB6Y",
+  "b": "BHZp6YdWvWk",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Sick animals at doctor vs family baby scene"
+ },
+ {
+  "a": "0_xdzf8BHVk",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Bedtime cuddle toys vs Halloween house drawing"
+ },
+ {
+  "a": "Yipx8wN4mV8",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Twinkle star space ride vs Halloween house drawing"
+ },
+ {
+  "a": "6MIdJ6chWpM",
+  "b": "5SSeT36Ii58",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Mermaid swimming short vs ocean swim lyric card; both swimming, different footage"
+ },
+ {
+  "a": "x9rQ5YuwqVA",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Pirate ship vs Halloween house drawing"
+ },
+ {
+  "a": "x9rQ5YuwqVA",
+  "b": "BHZp6YdWvWk",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Pirate ship vs family baby scene"
+ },
+ {
+  "a": "Y3PbV6PaTk8",
+  "b": "BHZp6YdWvWk",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Old MacDonald farm stage vs family baby scene"
+ }
+]

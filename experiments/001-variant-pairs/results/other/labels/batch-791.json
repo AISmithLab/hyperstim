@@ -1,0 +1,58 @@
+[
+ {
+  "a": "z6r-n9Fdl98",
+  "b": "5mfusM0ghK0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Jumblikans songs (ice cream colors vs garden bugs), same characters"
+ },
+ {
+  "a": "Nt9B0xNFPJA",
+  "b": "P6A2Okoz-Xw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Gardening vs sky song shorts, different animation"
+ },
+ {
+  "a": "Q4WmfO7xsjU",
+  "b": "xSDCH5HHSNs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Playground vs space song shorts, shared egg character, different content"
+ },
+ {
+  "a": "Nt9B0xNFPJA",
+  "b": "Pmv-00hELJU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Gardening vs sky rainbow shorts, different animation"
+ },
+ {
+  "a": "62oPXzdNxvk",
+  "b": "Pmv-00hELJU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Vehicles vs sky rainbow shorts, different animation"
+ },
+ {
+  "a": "Nt9B0xNFPJA",
+  "b": "LWPRVcscz5I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Gardening vs vehicles (train) shorts, different animation"
+ },
+ {
+  "a": "Nt9B0xNFPJA",
+  "b": "62oPXzdNxvk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Gardening vs vehicles (airplane) shorts, different animation"
+ },
+ {
+  "a": "Nt9B0xNFPJA",
+  "b": "GT2o9uiGKok",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Gardening vs vehicles (bus) shorts, different animation"
+ }
+]

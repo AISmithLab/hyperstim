@@ -1,0 +1,58 @@
+[
+ {
+  "a": "yX7GylrEHYE",
+  "b": "6jxViZdfDk4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "yPcI8ATdr8w",
+  "b": "vdmib1EJAYU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance series; short vs long horizontal compilation, frames show different scenes and characters"
+ },
+ {
+  "a": "qTSGXtzAAgs",
+  "b": "aTUHK-HMDCo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance series; short vs long horizontal compilation, frames show different scenes and characters"
+ },
+ {
+  "a": "QO_v39S71ao",
+  "b": "yPcI8ATdr8w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "yPcI8ATdr8w",
+  "b": "djAE_zwigBU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "OoyqJN65F1k",
+  "b": "yPcI8ATdr8w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance series; short vs long horizontal compilation, frames show different scenes and characters"
+ },
+ {
+  "a": "yX7GylrEHYE",
+  "b": "h7NnXGPY0y0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance series; short vs long horizontal compilation, frames show different scenes and characters"
+ },
+ {
+  "a": "6jxViZdfDk4",
+  "b": "yjP7mD_vHnM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ }
+]

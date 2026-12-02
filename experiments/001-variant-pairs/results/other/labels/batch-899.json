@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kZTHM03DWLc",
+  "b": "JsHjDoIEst4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail style; only the title changed"
+ },
+ {
+  "a": "kZTHM03DWLc",
+  "b": "YgowRaiKHRM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail style; only the title changed"
+ },
+ {
+  "a": "kZTHM03DWLc",
+  "b": "HynGQgybqHc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail style; only the title changed"
+ },
+ {
+  "a": "kZTHM03DWLc",
+  "b": "NfoolX8Az_0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same lollipop finger family template, different family member (lollipop color, background, verse); B longer"
+ },
+ {
+  "a": "1HqZm9udktw",
+  "b": "2v9SZ64ruu4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same lollipop finger family template; mommy green on pink vs sister red on yellow, different verse"
+ },
+ {
+  "a": "OphXZ_P2D2Y",
+  "b": "98eZZT1hZos",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail style; only the title changed"
+ },
+ {
+  "a": "kZTHM03DWLc",
+  "b": "4bNnePWBr6Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same lollipop finger family template, different family member (lollipop color, background, verse); B longer"
+ },
+ {
+  "a": "kZTHM03DWLc",
+  "b": "CwIiW6W-o6M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same lollipop finger family template, different family member (lollipop color, background, verse); B longer"
+ },
+ {
+  "a": "2v9SZ64ruu4",
+  "b": "OphXZ_P2D2Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only title and thumbnail crop differ"
+ },
+ {
+  "a": "OphXZ_P2D2Y",
+  "b": "O-mVLiPnx5U",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "sister lollipop episode vs all-hand chocolate-hands version with four lollipops; different content"
+ }
+]

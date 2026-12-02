@@ -1,0 +1,13 @@
+[
+ {"a": "zcSob28X8rU", "b": "XMA7x1B6yNs", "label": "same-song", "confidence": 0.6, "note": "mashups of live-action clips of the same song; some clips (doctor/woman split) shared, mostly different order and footage"},
+ {"a": "pM3b28sUO7w", "b": "23bfV-oaiY0", "label": "same-song", "confidence": 0.7, "note": "same song mashup, thumbnail recolored green to purple, but frames show different clips"},
+ {"a": "Xoq8eEzieqs", "b": "AEz1E4N3fs0", "label": "same-song", "confidence": 0.7, "note": "same song mashup, different clips at every frame"},
+ {"a": "9y_-icQRg6c", "b": "AEz1E4N3fs0", "label": "re-edit", "confidence": 0.55, "note": "same doctor/woman split and red-phone clips at 1/4 and 1/2, different clip at 3/4; possibly patched re-upload of mashup"},
+ {"a": "mYDzEfDUvzE", "b": "1B9oY1bEv0o", "label": "shared-segments", "confidence": 0.5, "note": "both mashups reuse the costumed kid clip; middle differs (Pinkfong vs doctor/woman split)"},
+ {"a": "siZnZEEm3TA", "b": "Kv7LKZzznew", "label": "shared-segments", "confidence": 0.5, "note": "share kid and doctor/woman split clips in different order; A has Pinkfong clip B lacks"},
+ {"a": "pM3b28sUO7w", "b": "zNkvWsI_3rE", "label": "same-song", "confidence": 0.7, "note": "same song mashup, different clips at every frame"},
+ {"a": "ydpnLQ_U5f8", "b": "kxPSY38mZew", "label": "same-song", "confidence": 0.75, "note": "Halloween remixes of same song; recolored thumbnails but entirely different footage"},
+ {"a": "vVOzZs60Q4U", "b": "urTWvGhIRcs", "label": "same-song", "confidence": 0.75, "note": "same song mashups, recolored thumbnail, different clips throughout"},
+ {"a": "AhR_7HxdB9Q", "b": "oYUJ7aG_s3k", "label": "same-song", "confidence": 0.65, "note": "same song mashups; one similar split clip, otherwise different footage"},
+ {"a": "Xoq8eEzieqs", "b": "9y_-icQRg6c", "label": "same-song", "confidence": 0.7, "note": "same song mashup, same thumbnail, different clips at every frame"}
+]

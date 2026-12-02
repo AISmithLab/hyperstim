@@ -1,0 +1,23 @@
+[
+ {
+  "a": "fEI1QvwfGrM",
+  "b": "FCuoBW_6mW0",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "shapes song vs ladybird song; different animation"
+ },
+ {
+  "a": "O6PPDmgHBFs",
+  "b": "9lh9aLVlWuA",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "dinosaur song vs Ding Dong Bell; different animation"
+ },
+ {
+  "a": "O6PPDmgHBFs",
+  "b": "WPIyYWUTqXs",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "dinosaur song vs rooster song; different animation"
+ }
+]

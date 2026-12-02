@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-Ya7-rfDCeQ",
+  "b": "H0KPmP7M-qk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "live action; shared opening shots, retitled episode, 120s vs 118s; maybe same clip recut"
+ },
+ {
+  "a": "H0KPmP7M-qk",
+  "b": "52a1M9OEQSU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Topsy and Tim episodes, shared title card"
+ },
+ {
+  "a": "Vc5BXz1tGb4",
+  "b": "52a1M9OEQSU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Topsy and Tim episodes, shared title card"
+ },
+ {
+  "a": "jnx02hlUmv4",
+  "b": "Vc5BXz1tGb4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Topsy and Tim episodes, shared title card"
+ },
+ {
+  "a": "B0GosA44UNw",
+  "b": "52a1M9OEQSU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Topsy and Tim episodes, shared title card"
+ },
+ {
+  "a": "wI21ohMjyyU",
+  "b": "YK0vwrF4V-0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "different toyplay episodes but identical shots at 1/2 and 3/4; shared footage"
+ },
+ {
+  "a": "H0KPmP7M-qk",
+  "b": "Vc5BXz1tGb4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Topsy and Tim episodes, shared title card"
+ },
+ {
+  "a": "J0xx77arZNs",
+  "b": "-Ya7-rfDCeQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Topsy and Tim episodes, shared title card"
+ },
+ {
+  "a": "DMu26eLFZhI",
+  "b": "IRTOeK9PiHo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Topsy and Tim episodes, shared title card"
+ },
+ {
+  "a": "jnx02hlUmv4",
+  "b": "-Ya7-rfDCeQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Topsy and Tim episodes, shared title card"
+ }
+]

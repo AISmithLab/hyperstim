@@ -1,0 +1,23 @@
+[
+ {
+  "a": "s4fAMr8_ZpU",
+  "b": "7L-PLm8NS_M",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "near-equal length, similar duckling walk, seesaw and pool shots with new setting and props"
+ },
+ {
+  "a": "G3L-gOUkFsE",
+  "b": "1RcuA7UPbhQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same story and bedroom set, frames differ in lighting/room; unclear whether shots match"
+ },
+ {
+  "a": "7L-PLm8NS_M",
+  "b": "_ft6slog9EE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and slide shot, B longer with added mother-duck and color title scenes"
+ }
+]

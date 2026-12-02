@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4XmowKgu85U",
+  "b": "LlD0LiRKCSg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same fruit ABC song, frames show different fruit photos and letter order at each point"
+ },
+ {
+  "a": "5K99FoJyako",
+  "b": "G4Ksha3fNvk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "6qmS3QlbT_o",
+  "b": "6P4AJFJKT9c",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; only thumbnail text animation differs"
+ },
+ {
+  "a": "8SOH0zBLMyg",
+  "b": "YopaORiX4Jw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 identical; at 1/4 A shows an A-D grid where B shows E-H; maybe reordered"
+ },
+ {
+  "a": "AD43BF8lbBI",
+  "b": "WkgsThGj0M0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "mPXkEhTk960",
+  "b": "Alt0eOqE-Sk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "C5zRAZ910bU",
+  "b": "v9EH7CcQKBY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "DNnM5txjqHY",
+  "b": "EM-ncQ6c6V0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "GoHoXLA5rss",
+  "b": "EWnY9EP7O4g",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "frames identical apart from slightly different thumbnail moment"
+ },
+ {
+  "a": "J0MtxSubCg8",
+  "b": "jqu8vrKXehI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; thumbnail text animation differs"
+ }
+]

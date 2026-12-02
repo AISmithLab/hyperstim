@@ -1,0 +1,72 @@
+[
+ {
+  "a": "PD5EXPrG5dg",
+  "b": "nN7A4Ib6kGM",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ball machine, hand and layout; ball colors and background differ, may be one template with other color order; lengths differ"
+ },
+ {
+  "a": "PD5EXPrG5dg",
+  "b": "Zo2Ca3y1z6g",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ball machine, hand and layout; ball colors and background differ, may be one template with other color order"
+ },
+ {
+  "a": "PD5EXPrG5dg",
+  "b": "zPioYNIt_0c",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ball machine, hand and layout; ball colors and background differ, may be one template with other color order; lengths differ"
+ },
+ {
+  "a": "PD5EXPrG5dg",
+  "b": "2zRpsUsGzzc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same space ball machine, same length; color segments appear in another order"
+ },
+ {
+  "a": "1HqZm9udktw",
+  "b": "mAGvdQ1t5X4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same green lollipop on pink frames; title differs"
+ },
+ {
+  "a": "oBpEc-l2MjE",
+  "b": "Yzn8SJh-daE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same wooden truck shapes frames, same length; thumbnail differs"
+ },
+ {
+  "a": "PD5EXPrG5dg",
+  "b": "5CoEOJGUa6c",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ball machine, hand and layout; ball colors and background differ, may be one template with other color order; lengths differ"
+ },
+ {
+  "a": "2v9SZ64ruu4",
+  "b": "mAGvdQ1t5X4",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same hand and lollipop finger family layout; red lollipop on yellow-green vs green on pink"
+ },
+ {
+  "a": "PD5EXPrG5dg",
+  "b": "Wuav6ZmLOZQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same ball machine; dark space background vs white/orange frame, other colors; 36 s vs 60 s"
+ },
+ {
+  "a": "axVzsjTUAZc",
+  "b": "mAGvdQ1t5X4",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same hand and green lollipop frames on pink; thumbnail differs"
+ }
+]

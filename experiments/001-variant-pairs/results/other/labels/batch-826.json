@@ -1,0 +1,72 @@
+[
+ {
+  "a": "akQqPU81nvU",
+  "b": "F-JUQVTVNp4",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same race-game template (question box, answer buttons, podium), swimming vs cycling level, different numbers and play"
+ },
+ {
+  "a": "xeXgx27FWzw",
+  "b": "wuR2GkGNYaw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sport Puzzle shorts series: same frame layout, different sport puzzle (cheer vs stretching)"
+ },
+ {
+  "a": "tcleX3vjrhI",
+  "b": "5bIonsTaoWI",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same numbers race game app, different level: swimming with dice vs running track with hands; different play"
+ },
+ {
+  "a": "owTDZVfHl6A",
+  "b": "xeXgx27FWzw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sport Puzzle shorts series: same layout, basketball vs cheer puzzle"
+ },
+ {
+  "a": "owTDZVfHl6A",
+  "b": "M37QoNx35Iw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sport Puzzle shorts series: same layout, basketball vs kayak puzzle"
+ },
+ {
+  "a": "owTDZVfHl6A",
+  "b": "wuR2GkGNYaw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sport Puzzle shorts series: same layout, basketball vs stretching puzzle"
+ },
+ {
+  "a": "M37QoNx35Iw",
+  "b": "wuR2GkGNYaw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sport Puzzle shorts series: same layout, kayak vs stretching puzzle"
+ },
+ {
+  "a": "xeXgx27FWzw",
+  "b": "M37QoNx35Iw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sport Puzzle shorts series: same layout, cheer vs kayak puzzle"
+ },
+ {
+  "a": "wDrkAb3GQo0",
+  "b": "O1_GO4egO6M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Tiny Tales game: same card-sequence format, different story and colors/content"
+ },
+ {
+  "a": "zzEJg7ZlfGU",
+  "b": "XA4yF0cE6ls",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "NASA unit series: same intro style, earth puzzle vs different space scene game"
+ }
+]

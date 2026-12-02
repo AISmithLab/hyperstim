@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UOSZFxMU5wQ",
+  "b": "jT3nelnowx0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "both safety-rules shorts, different shots"
+ },
+ {
+  "a": "5lfevB0epkg",
+  "b": "UOSZFxMU5wQ",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "o1YNa3BjMd4",
+  "b": "0yDSglfhp98",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "o1YNa3BjMd4",
+  "b": "vhXaUnGBN40",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "dAXV1szgrDg",
+  "b": "o1YNa3BjMd4",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "dAXV1szgrDg",
+  "b": "KjT8B3t4oog",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "body-part puzzle games, different shots"
+ },
+ {
+  "a": "dAXV1szgrDg",
+  "b": "jx1SANDWq-k",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "body puzzle games, different shots and layout"
+ },
+ {
+  "a": "jx1SANDWq-k",
+  "b": "-2asPS_Cp7E",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "body-part games, different shots"
+ },
+ {
+  "a": "b_mrQzGh28s",
+  "b": "mMXdWnW5PZQ",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different game and topic, different animation"
+ },
+ {
+  "a": "mMXdWnW5PZQ",
+  "b": "jT3nelnowx0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "both safety-rules shorts, different shots"
+ }
+]

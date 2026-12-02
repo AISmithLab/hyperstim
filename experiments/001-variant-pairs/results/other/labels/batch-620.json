@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-texnfxG2Uc",
+  "b": "5AjO7Or4y4o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing series, apple vs pear"
+ },
+ {
+  "a": "jyXo9Sj-PtU",
+  "b": "5v8NaaPbKJ0",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same ABC animation; 1/2 frame slightly offset"
+ },
+ {
+  "a": "hfIHuzoOM9I",
+  "b": "5v8NaaPbKJ0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, different thumbnail"
+ },
+ {
+  "a": "4V8rXo5dLg8",
+  "b": "wWHHwxS_gZQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "y_DBLgERio8",
+  "b": "K5Wm6qbdhhU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, different thumbnail"
+ },
+ {
+  "a": "jyXo9Sj-PtU",
+  "b": "K5Wm6qbdhhU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same ABC animation; 1/2 frame slightly offset"
+ },
+ {
+  "a": "hfIHuzoOM9I",
+  "b": "K5Wm6qbdhhU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, different thumbnail"
+ },
+ {
+  "a": "cCsB9Eyox8g",
+  "b": "TKita9p5Ya8",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "same opening shots, B longer with different later segment"
+ },
+ {
+  "a": "EHs9F8kBNWM",
+  "b": "4DKr1R8inaM",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same school rules song, different live-action footage and costumes"
+ },
+ {
+  "a": "cCsB9Eyox8g",
+  "b": "3Uqf9PKt1fA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same opening shots, B longer with different later scenes"
+ }
+]

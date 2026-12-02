@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uaFOpENIbnc",
+  "b": "BZos-WccdU8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same frames except B has a curly-haired girl shot at 1/4 not seen in A; maybe a swapped shot"
+ },
+ {
+  "a": "-g2874ll-jk",
+  "b": "ShbYSnrcMZQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same kindergarten video, same frames; new title"
+ },
+ {
+  "a": "hBB6QZGE_Ok",
+  "b": "DNlzPqhjW78",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "lyrics vs karaoke version; same picture with lyrics, likely only audio differs; KARAOKE badge on thumbnail"
+ },
+ {
+  "a": "QhroEn57JXA",
+  "b": "U0eJZxF9UY0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same live-action birthday footage; frames at slightly different moments"
+ },
+ {
+  "a": "jRIYFuoaXXQ",
+  "b": "-dE3dDzMtrI",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same duck animation with lyrics; frames offset in time"
+ },
+ {
+  "a": "3KRfztIOeRA",
+  "b": "cAO8ZQujNGo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "lyrics vs karaoke; same picture and lyrics, karaoke badge on thumbnail"
+ },
+ {
+  "a": "lzO44uOAF30",
+  "b": "6ouUOUatGJE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "karaoke version; same animation, lyric text styling slightly different at 3/4"
+ },
+ {
+  "a": "_k-5NMhYI28",
+  "b": "DUTML5PuQVg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "karaoke vs song version; same frames and lyrics; badge on thumbnail only"
+ },
+ {
+  "a": "UkKEMhxq_Zo",
+  "b": "FxVInOKL_dA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "lyrics vs karaoke; same animation, one frame at a different moment"
+ },
+ {
+  "a": "Ubx0CgBCRzM",
+  "b": "3uJ_znkADq4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same 3D duck footage; B has a bug/frog shot at 1/2 not seen in A"
+ }
+]

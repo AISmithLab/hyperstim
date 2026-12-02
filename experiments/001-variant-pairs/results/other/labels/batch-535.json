@@ -1,0 +1,37 @@
+[
+ {
+  "a": "fFf475LKTxk",
+  "b": "M8b_7QSrUPM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length"
+ },
+ {
+  "a": "WFySmwTJzEI",
+  "b": "TVPL_SfgT6M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length"
+ },
+ {
+  "a": "QC766RdtqnQ",
+  "b": "Pz7hTSNrRo8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family short, same layout; orange balloon verse vs red balloon verse"
+ },
+ {
+  "a": "oiifMWz1SMc",
+  "b": "gM21Hpl27Kg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length"
+ },
+ {
+  "a": "gM21Hpl27Kg",
+  "b": "zRTOZr8-wLU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length"
+ }
+]

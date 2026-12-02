@@ -1,0 +1,72 @@
+[
+ {
+  "a": "73U6qXNLm1g",
+  "b": "2f3-_oN-a40",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Two Summer Games dance episodes, different songs (days of week vs numbers)"
+ },
+ {
+  "a": "FQdsq_WJ47c",
+  "b": "Dy-lZxZagA4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Two Lingokids food songs, different animation and content"
+ },
+ {
+  "a": "gLXYtZm8vR4",
+  "b": "-H_zfzDIZts",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same Twinkle Twinkle song, different animation (forest campfire vs candy/night scenes)"
+ },
+ {
+  "a": "I13OOLS1gC8",
+  "b": "Z75uZSGu420",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B dance version mixes live kids with some of A's robot animation shots; check share"
+ },
+ {
+  "a": "3znwflpimcE",
+  "b": "PnY8rQd9ShQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Two nursery rhymes in the same style, different songs (fairies vs ducks)"
+ },
+ {
+  "a": "VFRhKGp_YHI",
+  "b": "73U6qXNLm1g",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Two live-kids dance episodes, different songs"
+ },
+ {
+  "a": "eVDdSK0qXLU",
+  "b": "z3Ci4O5OuE0",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same Like This song: A animated, B live kids dancing with characters"
+ },
+ {
+  "a": "diQHObsRNSI",
+  "b": "t-spjzdRLvg",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Museum song: same animation shots, B adds lyric captions; A's opening with real photos may differ"
+ },
+ {
+  "a": "gaUMJ9z2DmM",
+  "b": "urKf1I5I6xM",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Two long compilations of songs, may share some segments"
+ },
+ {
+  "a": "0ZsA0F8S3RE",
+  "b": "oTIfwTy9K28",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Days of the week, different animations (space/robot vs classroom)"
+ }
+]

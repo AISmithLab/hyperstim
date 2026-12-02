@@ -1,0 +1,12 @@
+[
+{"a":"palxBWnAaqA","b":"ZD3BtM9DNBs","label":"same-song","confidence":0.5,"note":"same song, characters and color balls; frames show different shots and staging"},
+{"a":"OaCKnFVOp5c","b":"71dREHGj66w","label":"same-song","confidence":0.5,"note":"same song and cave set with eggs; different shots, eggs open to animals in B"},
+{"a":"wW5S_VQowTE","b":"CkBUdlsbcgQ","label":"re-skin","confidence":0.55,"note":"similar hand and baby poses with bottles, but patterned/room backgrounds vs forest and red burst; unsure shots match"},
+{"a":"2FrHyWAK9SI","b":"0TFvgvpu6V8","label":"shared-segments","confidence":0.4,"note":"same duck thumbnail; A is a medley with cows, pig, sheep; B a duck song with goose and wolf"},
+{"a":"Pzv3YGsrRl4","b":"LCxXCZWekXY","label":"same-song","confidence":0.5,"note":"same dino egg song and characters; different scenes and shots"},
+{"a":"IqRv4uwVu_o","b":"RXnfSeE7c-o","label":"same-template","confidence":0.5,"note":"same series look; A color balls at barn, B egg characters labeled RED/BLUE, different shots"},
+{"a":"mVt5g1nAp_s","b":"0TFvgvpu6V8","label":"same-song","confidence":0.55,"note":"same duck song; A ducks in pond, B goose, island and wolf, different animation"},
+{"a":"cz032T9S0Pk","b":"y2KhPV7GTFg","label":"same-song","confidence":0.5,"note":"same train and ball-pit theme; different shots and camera angles"},
+{"a":"c87tIevv9dE","b":"cjxALT5kWA8","label":"same-song","confidence":0.55,"note":"same popsicle song; A girl and monkey in park, B ice cream cart man, different animation"},
+{"a":"zj1Bq1HmmVY","b":"ZD3BtM9DNBs","label":"same-song","confidence":0.5,"note":"same song with color balls; A kids and basketball hoop, B monkeys, different shots"}
+]

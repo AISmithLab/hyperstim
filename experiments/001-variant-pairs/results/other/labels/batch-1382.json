@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2kOkO4is9Q0",
+  "b": "eJ3Ypfi6UPk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Shaun the Sheep shorts, same vertical format, different scenes"
+ },
+ {
+  "a": "wcxQBdqgfQY",
+  "b": "Eo-f5U3PHx0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "03qCftz4Py8",
+  "b": "p_KU0km2QBU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "DAayhl6JDn4",
+  "b": "hajAeDN1VqU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "2kOkO4is9Q0",
+  "b": "qbWb2J34uvw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Shaun the Sheep shorts, same vertical format, different scenes"
+ },
+ {
+  "a": "uJHgQa9jT8Y",
+  "b": "JXd2jfzI7uk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Season 6 clips, different shots"
+ },
+ {
+  "a": "9pH0uWijDcE",
+  "b": "6fxy_XTQ83Q",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four frames identical; only title changed"
+ },
+ {
+  "a": "wdnW4Sy7tGY",
+  "b": "IjHZp1W_dCk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 shows a different shot at same length"
+ },
+ {
+  "a": "tldhUyofwrs",
+  "b": "IjHZp1W_dCk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 shows a different shot at same length"
+ },
+ {
+  "a": "iVhfrf0rFYA",
+  "b": "wcxQBdqgfQY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ }
+]

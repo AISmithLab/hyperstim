@@ -1,0 +1,16 @@
+[
+ {
+  "a": "wx6kePD8nJk",
+  "b": "CvoO1_SPe-E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "CyRElubX178",
+  "b": "0JnXyUGQxE8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episode, same series"
+ }
+]

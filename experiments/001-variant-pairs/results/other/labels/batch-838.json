@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1h5lfNXGgck",
+  "b": "FRErtTbqLUc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Game of the Week promo template, different game"
+ },
+ {
+  "a": "fE7oAQThXcI",
+  "b": "13xp0eZHZMk",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ },
+ {
+  "a": "dCXOezvihqc",
+  "b": "13xp0eZHZMk",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ },
+ {
+  "a": "_d1c5K-_M18",
+  "b": "13xp0eZHZMk",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ },
+ {
+  "a": "_d1c5K-_M18",
+  "b": "zT5NK65mVbo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ },
+ {
+  "a": "mQZKgsvYw9Q",
+  "b": "_d1c5K-_M18",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ },
+ {
+  "a": "i256ts8uR48",
+  "b": "_d1c5K-_M18",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ },
+ {
+  "a": "dCXOezvihqc",
+  "b": "zT5NK65mVbo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ },
+ {
+  "a": "dCXOezvihqc",
+  "b": "mQZKgsvYw9Q",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ },
+ {
+  "a": "dCXOezvihqc",
+  "b": "i256ts8uR48",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ }
+]

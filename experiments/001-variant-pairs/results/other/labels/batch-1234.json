@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jLypJmEczIc",
+  "b": "ZYMv4ziAjL4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same animation shrunk into a framed card with title and blurred backdrop; no new look on the animation"
+ },
+ {
+  "a": "xVQplSsCHYg",
+  "b": "LL1AE_usm5Y",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same sing-along animation placed small in a framed title card; slightly shorter"
+ },
+ {
+  "a": "OimMB3YC4TA",
+  "b": "6mUScv8AdE4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "A shows the same 3D train animation shrunk in a framed card; B full-frame; same length"
+ },
+ {
+  "a": "fsU2NaQM-FY",
+  "b": "xue91q36Iw8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "lullaby series, different songs, same 3D characters"
+ },
+ {
+  "a": "Asci9URLaf8",
+  "b": "2NVqdG12Cqs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation shrunk into framed title card; 15 s shorter, frames too small to confirm"
+ },
+ {
+  "a": "HvXsv1oBi_k",
+  "b": "ASsPfeOW7WQ",
+  "label": "captions",
+  "confidence": 0.85,
+  "note": "same shots (seesaw, tree, trampoline) with sing-along lyrics added"
+ },
+ {
+  "a": "Phel2mKdsSo",
+  "b": "xVQplSsCHYg",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "A is a 29-minute compilation that includes the clap-your-hands song"
+ },
+ {
+  "a": "NogZ9Xi8nLw",
+  "b": "Y2FRRNq2KGQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Bible Verses with Jack & Scarlett episodes, different verses, same framed layout"
+ },
+ {
+  "a": "KI8wqAYCf6E",
+  "b": "NJ56_S-3QrA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same beach animation shrunk into framed title card; slightly shorter"
+ },
+ {
+  "a": "67BbyPnz4b8",
+  "b": "0NQGOlF79yo",
+  "label": "captions",
+  "confidence": 0.65,
+  "note": "same shots at 1/2 and 3/4; A has lyrics, B none; B 5 s shorter, 1/4 differs"
+ }
+]

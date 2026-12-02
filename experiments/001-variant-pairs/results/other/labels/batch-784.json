@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Oqv4ZXdPkrg",
+  "b": "iAEPay2OA5Q",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Wheels song short; shares the green-dino and Humpty-face shots, other shots differ or reordered"
+ },
+ {
+  "a": "iAEPay2OA5Q",
+  "b": "W7581MqrkO8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Wheels song short, mostly different shots (different verse clip)"
+ },
+ {
+  "a": "5mfusM0ghK0",
+  "b": "r1KEQSW_q08",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans series, bugs song vs sky song"
+ },
+ {
+  "a": "pg-uR2xFie0",
+  "b": "BzCEC4BJtbU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, football vs bowling"
+ },
+ {
+  "a": "rel8pw3E1sM",
+  "b": "t463SpYNGLY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans series, ambulance vs night scare song"
+ },
+ {
+  "a": "W7581MqrkO8",
+  "b": "tusiVgvN_pE",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Wheels song short, mostly different shots (different verse clip)"
+ },
+ {
+  "a": "Oqv4ZXdPkrg",
+  "b": "tusiVgvN_pE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Wheels song short; shares the green-dino and Humpty-face shots, other shots differ or reordered"
+ },
+ {
+  "a": "xUiZdSZrygs",
+  "b": "BzCEC4BJtbU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, balloon vs bowling"
+ },
+ {
+  "a": "rel8pw3E1sM",
+  "b": "r1KEQSW_q08",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans series, ambulance vs sky song"
+ },
+ {
+  "a": "iAEPay2OA5Q",
+  "b": "iUuLmyOT40U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Wheels song short; shares the green-dino and Humpty-face shots, other shots differ or reordered"
+ }
+]

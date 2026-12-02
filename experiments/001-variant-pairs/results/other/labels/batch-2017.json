@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WtlD8v5lJHk",
+  "b": "QAIOPvMnQ1k",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "Compilation (742 s) containing the Peek A Boo song; shared shots"
+ },
+ {
+  "a": "rNlCs7nQDXg",
+  "b": "3JRSJ-L1Nao",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Johny Johny versions (grandpa vs animal), different animation"
+ },
+ {
+  "a": "4uMaAXDDAt0",
+  "b": "kiUTil7BCFY",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "Compilation (1002 s) starting with Wheels on the Bus"
+ },
+ {
+  "a": "WtlD8v5lJHk",
+  "b": "1uLqGAOUs5g",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "Compilation (748 s) containing the Peek A Boo song; shared shot"
+ },
+ {
+  "a": "SFUQmiJKlac",
+  "b": "suJbllkXooE",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Compilation (1625 s) starting with Clap Stomp Jump"
+ },
+ {
+  "a": "5qL2yzYaZ1M",
+  "b": "RETtDU_TUCo",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song title, different animation (garden/hippo vs peekaboo kids)"
+ },
+ {
+  "a": "N5YSbaUl9Y4",
+  "b": "LKXne8vbQqA",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Five Little Ducks colors vs bird names, different animation"
+ },
+ {
+  "a": "WtlD8v5lJHk",
+  "b": "Mc0DqPkT3eA",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "Compilation (1146 s) with Peek A Boo; family characters shared"
+ },
+ {
+  "a": "5qL2yzYaZ1M",
+  "b": "Nmuwx20VjhM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Lalafun shorts, same characters, different songs"
+ },
+ {
+  "a": "MVzHE1aOSzk",
+  "b": "UclVrHn9nUQ",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Five Little Monkeys shorts, different shots and lengths"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "lOQ-DhjE0BI",
+  "b": "vzgcv_HjBd4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same space scenes, farm animals replaced by jungle animals; shots partly differ"
+ },
+ {
+  "a": "iKHJbVLLkSg",
+  "b": "f4DMmau5xnY",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same saucer drawing, aliens swapped for kids; other shots differ"
+ },
+ {
+  "a": "P3DAplLbFBg",
+  "b": "t3FevssK_Tw",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same farm animation with Vicky composited into scenes, reframed"
+ },
+ {
+  "a": "PXLwDgEBSro",
+  "b": "fvfw2gFxq24",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same presenter footage and monkey doctor shots, B 18 s longer with changed parts"
+ },
+ {
+  "a": "jgCcuBXxITw",
+  "b": "vEcrGRQu9XE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same animation; A has end card, B shorter without it"
+ },
+ {
+  "a": "FY73-rUWbA8",
+  "b": "T5W-ve8T86Y",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Red London bus redrawn as yellow school bus; interior shot identical"
+ },
+ {
+  "a": "bAuiTHG1wR8",
+  "b": "Hsd445jYc8Y",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B much longer, adds live room segments to the animated boat song"
+ },
+ {
+  "a": "XP-SGUEeK4I",
+  "b": "Y6XAlTAaKo8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same spider and sun scenes with Vicky added; some new scenes"
+ },
+ {
+  "a": "pQ6eV5VzbAo",
+  "b": "x79HCp9wQBs",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same rocket and earth shots, farm animals swapped for jungle animals"
+ },
+ {
+  "a": "nc9o1llXSGY",
+  "b": "AOGu2r-CWwA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same tidy-up footage, B much longer with added objects"
+ }
+]

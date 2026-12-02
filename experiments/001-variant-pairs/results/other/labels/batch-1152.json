@@ -1,0 +1,72 @@
+[
+ {
+  "a": "GFTtOQQjxf4",
+  "b": "yYHB6xeoNXM",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length; 1/4 and 1/2 frames identical, 3/4 shot differs (dad with car vs Blippi scene); some shots replaced"
+ },
+ {
+  "a": "AMHkh-4X2qw",
+  "b": "uDTMzMA5Rgs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two Dr Poppy's Pet Rescue episodes, same vet set and characters, different animals"
+ },
+ {
+  "a": "Hqu-jplnZMw",
+  "b": "JnsDH8qOmks",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "Both Wheels on the... songs, different animation and characters"
+ },
+ {
+  "a": "o_keg5AgClE",
+  "b": "L8CIIbvTfSM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two Go Buster episodes on the same template, different content"
+ },
+ {
+  "a": "Lt-yabsa_iA",
+  "b": "w20dFwivLVM",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Same song title, A 226s vs B 87s, same thumbnail but frames differ; maybe different animation or a cut"
+ },
+ {
+  "a": "Yj9rCW0Nm30",
+  "b": "GzaXT_yeVWk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same length; 1/4, 1/2, 3/4 frames and lyrics identical; only thumbnail differs"
+ },
+ {
+  "a": "rn87UEcoamQ",
+  "b": "gCeWE1OUc6U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two Go Buster episodes, different stories"
+ },
+ {
+  "a": "zSXGjEtVCVU",
+  "b": "wzUWzj0N450",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two Go Buster episodes, different stories"
+ },
+ {
+  "a": "L8CIIbvTfSM",
+  "b": "zSXGjEtVCVU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two Go Buster episodes, different stories"
+ },
+ {
+  "a": "ajYL6LI2nto",
+  "b": "chllfy_QDGM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Shorts, same length; 1/2 and 3/4 frames identical, 1/4 shot differs (excavator vs tow truck)"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "a": "oJRgBjuB14g",
+  "b": "oatrsGUkRPQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same Marathi song and title, but different AI-generated shots in every frame"
+ },
+ {
+  "a": "Bcv4P1l-gZU",
+  "b": "F3k0Qi7vx-U",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same Marathi song and title, but different AI-generated shots in every frame; B adds a watch-full-video end card"
+ },
+ {
+  "a": "tIIuJ9v2CUs",
+  "b": "SzVfMkmzam4",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same Marathi song and title, but different AI-generated shots in every frame"
+ }
+]

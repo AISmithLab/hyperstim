@@ -1,0 +1,72 @@
+[
+ {
+  "a": "dzMpzucTJyc",
+  "b": "XliUIHl7zA4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all four frames identical, same length; only title changed"
+ },
+ {
+  "a": "otmIys_LsHY",
+  "b": "rScOB80aGC8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical, same length; 3/4 shows a different shot (kitchen vs pink door)"
+ },
+ {
+  "a": "NKtqCcmS8XQ",
+  "b": "SfSDDrO0Jug",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same thumbnail but all frames differ, B 13 s shorter; mostly different scenes"
+ },
+ {
+  "a": "G4px4sMYKBk",
+  "b": "LE27B_2PlcM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb and 1/4 identical, same length; 1/2 and 3/4 show different shots"
+ },
+ {
+  "a": "OjkJzO6zd8w",
+  "b": "59lt_I_mA8Q",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 differs (letterboxed blocks vs Peter Piper shot), B 21 s shorter"
+ },
+ {
+  "a": "MYWdun7fRb0",
+  "b": "CE6QwRAOHE0",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same thumbnail, all frames different scenes, B 19 s shorter"
+ },
+ {
+  "a": "0FuyYIKEqnU",
+  "b": "6srp31dnkrc",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same thumbnail, frames show different scenes, B 21 s shorter"
+ },
+ {
+  "a": "XIdtc4oCMWI",
+  "b": "C2Tf0la9bOE",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "thumb and 1/4 identical; 1/2 and 3/4 different scenes, B 25 s longer"
+ },
+ {
+  "a": "DMLr7DlYw78",
+  "b": "dh4wHArcLmA",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Lola Cow song, different shots and thumbnails, nearly same length"
+ },
+ {
+  "a": "9E46Xc8cG_g",
+  "b": "GaMLLeEzWkA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical, same length; 3/4 differs (close-up vs kid with chick)"
+ }
+]

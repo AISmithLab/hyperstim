@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2TAvDQ3Pc28",
+  "b": "3PA5iBm2snw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same live-action footage at all frames; only thumbnail and title differ"
+ },
+ {
+  "a": "xPjZqhRMZ8A",
+  "b": "L0O1PiU9JIg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "Ey1xmpv9qqU",
+  "b": "VhTy2h330qI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same ball pit footage, frames slightly shifted; new title card on thumbnail"
+ },
+ {
+  "a": "yjfwN85OjRc",
+  "b": "yqNPvz7LtX0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same selfie footage, but 1/4 and 3/4 frames show different shots (dance vs photo); possibly reordered"
+ },
+ {
+  "a": "5Qoi6xFHWYg",
+  "b": "4QTqEnv1Id4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical animated frames; new title"
+ },
+ {
+  "a": "e_vxN34aAD4",
+  "b": "tdsN8gWNGcw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "5uMQLKd-Uf4",
+  "b": "iSwGDtyWhZ0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same toy obstacle footage; 1/2 frame shows a different shot (figure placed on block)"
+ },
+ {
+  "a": "KJDnDRcRf3s",
+  "b": "WxJcbVw_XAc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "kChlP86NGCQ",
+  "b": "gN3i9P8NdYc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "CnLjVjVLGU8",
+  "b": "QAifurlGtLY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new title"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a":"Yk4MnszyfYQ","b":"HGBWO7bMrBM","label":"unrelated","confidence":0.85,"note":"finger song vs five little pigs, different 3D animation"},
+{"a":"_k-5NMhYI28","b":"FxVInOKL_dA","label":"unrelated","confidence":0.9,"note":"Jack and Jill vs Simple Simon karaoke, different songs and animation"},
+{"a":"jRIYFuoaXXQ","b":"GFOLpf2h6ME","label":"same-song","confidence":0.75,"note":"Five Little Ducks, different animation (car race vs pond with mother duck)"},
+{"a":"sLmgo7qQYRI","b":"4o3-tFunado","label":"unrelated","confidence":0.9,"note":"soldiers song vs ducks song"},
+{"a":"nz0AqsvossA","b":"4o3-tFunado","label":"unrelated","confidence":0.9,"note":"kittens song vs ducks song"},
+{"a":"STflXSWShFM","b":"GFOLpf2h6ME","label":"unrelated","confidence":0.9,"note":"monkeys on bed vs ducks song"},
+{"a":"nz0AqsvossA","b":"hNp0B3h-OLU","label":"unrelated","confidence":0.9,"note":"kittens song vs soldiers song"},
+{"a":"gdD15Zkv7wc","b":"LYGRlIMRI0Y","label":"unrelated","confidence":0.8,"note":"bubble bath vs peas porridge hot; same girl character but different songs and scenes"},
+{"a":"jRIYFuoaXXQ","b":"Yk4MnszyfYQ","label":"unrelated","confidence":0.9,"note":"2D ducks song vs 3D finger song"},
+{"a":"CD6bFPivGgk","b":"4o3-tFunado","label":"unrelated","confidence":0.9,"note":"live-action dinosaurs dance vs animated ducks song"}
+]

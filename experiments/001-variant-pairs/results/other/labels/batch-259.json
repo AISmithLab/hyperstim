@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5Vv-g6lOlcc",
+  "b": "KadlfAlAouM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "5iQRv6re8XY",
+  "b": "xUj3onzEIa8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same vehicles ABC theme, different letter layouts and footage"
+ },
+ {
+  "a": "5kCbMlH85lw",
+  "b": "S9TGyGCUdUc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "62cb2N7MXl4",
+  "b": "Wr75CxYtWm0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "tkV1sCvI5ak",
+  "b": "6DN1KtfEi6A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "7u3kPuelfgc",
+  "b": "Zu5F1H-hErM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "7u3kPuelfgc",
+  "b": "VkD3hppOzAs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same sea animals ABC, different clips and grid layouts in most frames"
+ },
+ {
+  "a": "O1b4mUOTYtE",
+  "b": "8H_Ism6GUEE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "ipcSzKj4c-I",
+  "b": "8R_x6hMG2Wk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "8cf4_96SnG8",
+  "b": "cyAWVgXIyfg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same video; bell pepper clip swapped, other frames match"
+ }
+]

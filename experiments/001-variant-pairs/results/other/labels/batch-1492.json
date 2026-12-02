@@ -1,0 +1,10 @@
+[
+ {"a": "qdaZCgf7QSM", "b": "4-tohjs_dW4", "label": "re-edit", "confidence": 0.55, "note": "same thumbnail and 3/4 frame, same length; 1/4 shows a different shot, likely clips swapped"},
+ {"a": "dRCMC-HhxCs", "b": "zvNuJsz6PIc", "label": "re-upload", "confidence": 0.85, "note": "all frames identical, same length, retitled"},
+ {"a": "WdUT8hiTKws", "b": "VxS853Myf14", "label": "re-edit", "confidence": 0.5, "note": "thumb and 1/4 identical; 1/2 and 3/4 show different shots of same episode, same length"},
+ {"a": "BMXDHv0_jjM", "b": "_pvxfjBP8ys", "label": "re-upload", "confidence": 0.85, "note": "all frames identical, same length, retitled"},
+ {"a": "oP08T6d_6Wc", "b": "1DX2cOZQRFU", "label": "same-song", "confidence": 0.5, "note": "same music clip title; A horizontal, B vertical, no shared frames visible"},
+ {"a": "IBsL5B-ZF2s", "b": "1eai0O7owr0", "label": "re-edit", "confidence": 0.5, "note": "thumb, 1/2, 3/4 identical; 1/4 differs (wide sofa shot vs close-up), same length"},
+ {"a": "UqG90NVfSME", "b": "83hEOT9PqLk", "label": "re-edit", "confidence": 0.5, "note": "same shots mostly; B has Shorts watermark and a different shot at 1/4"},
+ {"a": "Bnu7s8ElEpE", "b": "V3Zf4fsj9mw", "label": "re-upload", "confidence": 0.85, "note": "all frames identical, same length, retitled"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "75RGRCFWDsQ",
+  "b": "ZDvsOGs3Z9U",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, single song vs compilation; no shared frames seen"
+ },
+ {
+  "a": "wD_s5J1uNUg",
+  "b": "kciNn8ymAXM",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "single song vs compilation; no shared frames seen"
+ },
+ {
+  "a": "ho2pOPn8qmo",
+  "b": "kqt2DTkWDpU",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same baby-lost song, different animation"
+ },
+ {
+  "a": "hGHnmTdNip4",
+  "b": "ScIquHzz9QU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different songs"
+ },
+ {
+  "a": "NI7qO75PqeY",
+  "b": "QDc5iC15aGA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different songs"
+ },
+ {
+  "a": "cHtS13sI7RI",
+  "b": "wq5mOrf4jc8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different songs"
+ },
+ {
+  "a": "aXEBUkcThqI",
+  "b": "NxriwpLR9Fk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different songs"
+ },
+ {
+  "a": "6Bpf8IORB2w",
+  "b": "CQzm9ElElC0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different shorts"
+ },
+ {
+  "a": "kVZx_glAoV8",
+  "b": "lYOtggD6hxI",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "single vs compilation; similar pink-pajama scene, compilation may contain the song"
+ },
+ {
+  "a": "NxriwpLR9Fk",
+  "b": "JGr7NcOsDw8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different songs"
+ }
+]

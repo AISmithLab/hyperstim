@@ -1,0 +1,6 @@
+[
+ {"a": "iNl6OUOmmAo", "b": "DVtda8nntZ4", "label": "same-template", "confidence": 0.85, "note": "Shapes series episodes: circle vs square, same set and structure, different content"},
+ {"a": "mESToTEOywE", "b": "9nhK8eO5Hm8", "label": "same-song", "confidence": 0.6, "note": "Same shapes dance song, different editions; frames show different footage (studio vs kids dancing)"},
+ {"a": "dT0_iKGqUJU", "b": "27TWjubdqTk", "label": "same-template", "confidence": 0.85, "note": "Make it Mister Maker episodes: squid vs sea turtle craft, same set"},
+ {"a": "C-IznkxRnB4", "b": "woeiCvCsTzw", "label": "same-template", "confidence": 0.85, "note": "Make it in one minute episodes: springy puppet vs jazzy spinner, same set"}
+]

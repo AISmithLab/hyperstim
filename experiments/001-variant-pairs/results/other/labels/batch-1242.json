@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Sr6XSlVIrGI",
+  "b": "CA0gsawHwmk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same devotional series and host segment, different Bible story"
+ },
+ {
+  "a": "Sr6XSlVIrGI",
+  "b": "uviZqlTFSPE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same Easter devotional series template, different episode content"
+ },
+ {
+  "a": "dv6jyL_61Mw",
+  "b": "GXctjfRDrVA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "David shorts series, same characters, different scenes and text"
+ },
+ {
+  "a": "RthpaaoT8VM",
+  "b": "BQyCUG993g0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Christmas story series, shared promo and end screen, different episode"
+ },
+ {
+  "a": "xu7N1KE7gyA",
+  "b": "FknfwM80TEU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cocoa Talk series, same set and characters, different episode"
+ },
+ {
+  "a": "XlwnPFNNmVk",
+  "b": "NJ75zFuAblM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Fruit of the Spirit series, same characters, different episode"
+ },
+ {
+  "a": "AbH1mH3xfPU",
+  "b": "63kNYgcsFT0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "worship song series with toy vehicles, different song and footage"
+ },
+ {
+  "a": "lSIR8yALD-s",
+  "b": "CA0gsawHwmk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "devotional series with host, different Bible story"
+ },
+ {
+  "a": "673qIv2TxEc",
+  "b": "zTa_PdkL3Mw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "two clips of the same episode with the same host intro, different scenes"
+ },
+ {
+  "a": "hQfXTGqklAM",
+  "b": "zTa_PdkL3Mw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "two clips of the same episode with the same host intro, different scenes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pifBpLAun6U",
+  "b": "gkcHDJNO4Sg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song, new live-action shoot with puppets and new set; not the same footage"
+ },
+ {
+  "a": "ysIg4y4ZsrQ",
+  "b": "i874rrIZjZc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same shorts template; group shot looks shared but fruit segments differ (silhouettes vs carrot, grapes); maybe recut"
+ },
+ {
+  "a": "zt4IFc_tqXg",
+  "b": "hL7TU2fheCI",
+  "label": "re-skin",
+  "confidence": 0.4,
+  "note": "Similar dark-room baby shots and framing, but a different baby character; unclear if same animation"
+ },
+ {
+  "a": "18YN9hrcbmU",
+  "b": "cfsfKUmGntc",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Cha-Cha/Chicky song pattern, different theme and animation (piggies vs popcorn)"
+ },
+ {
+  "a": "LHeX1YpBH1Y",
+  "b": "ksKF5lG2g78",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different songs and different animation, same 3D characters"
+ },
+ {
+  "a": "B-m4QvzrWB8",
+  "b": "N-gWxQZtIw4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same performers and colored backdrops, different songs (Thank you vs Bless you)"
+ },
+ {
+  "a": "ZjzZdIP1xDc",
+  "b": "eIA6yU8F1hY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same 3D characters, different animation and scenes"
+ },
+ {
+  "a": "jXFSmg6g67s",
+  "b": "ZBZ56VRqy2I",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same song title pattern; baby bodies with photo faces vs live action with rainbow set; different footage"
+ },
+ {
+  "a": "U_tUshrKdBw",
+  "b": "9xQA76VeEdU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same green set, performers and hammer props; frames show different takes, likely reshot or recut"
+ },
+ {
+  "a": "N04qnudrs7U",
+  "b": "CpH-q1GFM0M",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is an 8+ minute compilation starting with Funny Bunny"
+ }
+]

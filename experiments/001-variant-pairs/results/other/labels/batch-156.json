@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Pt7Zof5fyJQ",
+  "b": "jOIUv3FaRSs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Go Thomas game recordings on a shared template; different races and matchups"
+ },
+ {
+  "a": "sjiCMZV0Nxw",
+  "b": "x9Px2Y5fKZQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Go Thomas game recordings on a shared template; different races and matchups"
+ },
+ {
+  "a": "3cDT01BNT1w",
+  "b": "sjiCMZV0Nxw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Go Thomas game recordings on a shared template; different races and matchups"
+ },
+ {
+  "a": "B50I5Q19kgw",
+  "b": "Qq1CYpc4QBE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Stick fight episodes; same stick figure style, different fights"
+ },
+ {
+  "a": "tK6bujxCt4k",
+  "b": "Pt7Zof5fyJQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Go Thomas game recordings on a shared template; different races and matchups"
+ },
+ {
+  "a": "b2ZdGzX7_cA",
+  "b": "Pt7Zof5fyJQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Go Thomas game recordings on a shared template; different races and matchups"
+ },
+ {
+  "a": "f4daweHKHRk",
+  "b": "Pt7Zof5fyJQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Go Thomas game recordings on a shared template; different races and matchups"
+ },
+ {
+  "a": "xDWObmXcbBY",
+  "b": "Pt7Zof5fyJQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Go Thomas game recordings on a shared template; different races and matchups"
+ },
+ {
+  "a": "LjId07bM_HQ",
+  "b": "Pt7Zof5fyJQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Go Thomas game recordings on a shared template; different races and matchups"
+ },
+ {
+  "a": "D_xPn3_HTKs",
+  "b": "OYTu6VlW7F8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Go Thomas game recordings on a shared template; different races and matchups"
+ }
+]

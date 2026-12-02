@@ -1,0 +1,72 @@
+[
+ {
+  "a": "EENUs2Hfqzw",
+  "b": "5Dy4aYYjRvI",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Different shorts: egg hunt scene vs grocery store peppers"
+ },
+ {
+  "a": "zS5_SUjZiBw",
+  "b": "2K-nPzHv594",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Different Blippi/CoComelon clips: pumpkins vs farm scene"
+ },
+ {
+  "a": "FDZcWPeDdt8",
+  "b": "QpKhKAtNWKk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Wheels on the Bus: CoComelon animation vs live-action presenter with toy bus"
+ },
+ {
+  "a": "SI1a5SP6vEQ",
+  "b": "o7X-sPkEjR4",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Head Shoulders Knees and Toes: different animation and characters"
+ },
+ {
+  "a": "L0k5lzsXB6Y",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Sick animals at doctor vs Halloween house drawing"
+ },
+ {
+  "a": "eT7klVPwLKc",
+  "b": "_ZNcL5_4niQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Airplane song: pilot and plane shots vs playground shots, different animation"
+ },
+ {
+  "a": "5SSeT36Ii58",
+  "b": "LHvWQyNv7J4",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Different Little Angel songs: ocean swim lyric card vs lollipop scene"
+ },
+ {
+  "a": "BHZp6YdWvWk",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Family baby scene vs Halloween house drawing"
+ },
+ {
+  "a": "MPm8Lmi8xV4",
+  "b": "0tYsXm5JTmA",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Playground bus song vs 13-min Wheels on the Bus compilation; may contain it, frames do not show it"
+ },
+ {
+  "a": "7HDWQT9W2VE",
+  "b": "ESCuZr4GaFk",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "ABC song: balloon letters animation vs letter puzzle board"
+ }
+]

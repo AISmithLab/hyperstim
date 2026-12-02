@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jjGuEZw7LME",
+  "b": "SNhYDGSwbYI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same hammerhead and lobster shots, but different letter layout and order at 1/4 and 3/4"
+ },
+ {
+  "a": "UBXYCo7Wjgo",
+  "b": "SNhYDGSwbYI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "UdYBwAdYrxA",
+  "b": "bUVlXmGtC8w",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "znSlCijmnGI",
+  "b": "WuE_X7iyLiA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same frames except 1/2: single kiwi letter vs grid of letters M-P"
+ },
+ {
+  "a": "XOm9Lw1JBPA",
+  "b": "l7XHX3FiZhE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "YWj59OGjDGw",
+  "b": "ofF59wD6yqU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "mZqAX1mRFi8",
+  "b": "ZBwVpU8jYOY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Vegetables ABC; same mushroom thumbnail, but different letters and footage in the frames"
+ },
+ {
+  "a": "tsopYLNzB2o",
+  "b": "_I-Erl2kH_I",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "fciCOx8RIyY",
+  "b": "_I-Erl2kH_I",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "cSFMWx273WY",
+  "b": "xUj3onzEIa8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ }
+]

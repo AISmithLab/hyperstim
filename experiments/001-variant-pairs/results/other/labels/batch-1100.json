@@ -1,0 +1,65 @@
+[
+ {
+  "a": "7qN0_GjNr5Q",
+  "b": "8WXM5Fv_RMA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Different songs (turtle vs dinosaurs eating vegetables); same AI 3D kids style and settings, different shots"
+ },
+ {
+  "a": "7qN0_GjNr5Q",
+  "b": "vHGGff_XPJQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Different songs; A's middle frame shows B's dinosaur meadow shot with a turtle added; rest differs"
+ },
+ {
+  "a": "ZsiE08vVkPs",
+  "b": "SY-jxbQTgUk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different spider songs; same spider characters, thatched roof set and angel boy, but different shots"
+ },
+ {
+  "a": "pNKHFeTyGOs",
+  "b": "UcWNYdg3gB0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Different songs (tiger vs toad); same channel 3D kids style, different scenes"
+ },
+ {
+  "a": "jWAjaaX8xRg",
+  "b": "-4c1ounmnrY",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same rain song; different animation, characters and outfits throughout"
+ },
+ {
+  "a": "IvpNK6ByVSM",
+  "b": "-4c1ounmnrY",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same rain song; different animation: different kids, duck and beetle shots"
+ },
+ {
+  "a": "YLMb_uxMxJs",
+  "b": "Sd4_du_QxoE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Different songs (chicken vs monkey); same channel 3D kids style, different scenes"
+ },
+ {
+  "a": "tIoQ2Ca6BkE",
+  "b": "G2txDIOf_JU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same title and length, same 3D sheep and baby models; baby pose similar but new environment (village vs autumn trees); shots partly differ"
+ },
+ {
+  "a": "530CIlfHWs8",
+  "b": "_WndlbJzpH0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Different songs (turtle vs ducks); same channel 3D style, different scenes"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "a": "yW33Dmqx24s",
+  "b": "7KmWkay02y8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Two different Christmas episodes with same bunny characters"
+ },
+ {
+  "a": "nvNHLJrdEY4",
+  "b": "pHELKUbHDdM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same story title, same set and characters, but frames show different shots and poses"
+ },
+ {
+  "a": "dneaCjzvR1s",
+  "b": "F5gv25yEuqc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a long compilation; shares a living-room shot and thumbnail with A"
+ }
+]

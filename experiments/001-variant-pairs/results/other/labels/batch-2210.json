@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WOb60OcSsgU",
+  "b": "-G0PS2KLnS8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kids Academy worksheet episodes: shared intro card and stock live-action footage, different worksheets"
+ },
+ {
+  "a": "WOb60OcSsgU",
+  "b": "q843vsz7FDY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kids Academy worksheet episodes: shared intro card and stock live-action footage, different worksheets"
+ },
+ {
+  "a": "-G0PS2KLnS8",
+  "b": "hJ7mT4PcoTY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kids Academy worksheet episodes: shared intro card and stock live-action footage, different worksheets"
+ },
+ {
+  "a": "GkSoFt4uDQw",
+  "b": "wwMtciUnEvU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kids Academy worksheet episodes: shared intro card and stock live-action footage, different worksheets"
+ },
+ {
+  "a": "WOb60OcSsgU",
+  "b": "wwMtciUnEvU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kids Academy worksheet episodes: shared intro card and stock live-action footage, different worksheets"
+ },
+ {
+  "a": "q843vsz7FDY",
+  "b": "GkSoFt4uDQw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kids Academy worksheet episodes: shared intro card and stock live-action footage, different worksheets"
+ },
+ {
+  "a": "WOb60OcSsgU",
+  "b": "fjBBjjcRBO4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kids Academy worksheet episodes: shared intro card and stock live-action footage, different worksheets"
+ },
+ {
+  "a": "fjBBjjcRBO4",
+  "b": "hJ7mT4PcoTY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kids Academy worksheet episodes: shared intro card and stock live-action footage, different worksheets"
+ },
+ {
+  "a": "wwMtciUnEvU",
+  "b": "hJ7mT4PcoTY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kids Academy worksheet episodes: shared intro card and stock live-action footage, different worksheets"
+ },
+ {
+  "a": "q843vsz7FDY",
+  "b": "hJ7mT4PcoTY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kids Academy worksheet episodes: shared intro card and stock live-action footage, different worksheets"
+ }
+]

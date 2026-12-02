@@ -1,0 +1,65 @@
+[
+ {
+  "a": "F8oZAPFEUss",
+  "b": "WuAIKUabAOg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "both Blippi Wheels on the Bus, different footage in sampled frames"
+ },
+ {
+  "a": "yjCSoxbKINA",
+  "b": "Foxj4sEleqE",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "ice cream song: CoComelon animation vs clay ice cream footage"
+ },
+ {
+  "a": "BHZp6YdWvWk",
+  "b": "mLbCwFB1mWQ",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different CoComelon shorts, different scenes"
+ },
+ {
+  "a": "F8oZAPFEUss",
+  "b": "RM53K9Ig1KE",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Blippi vs CoComelon compilation"
+ },
+ {
+  "a": "mLbCwFB1mWQ",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "CoComelon short vs drawing a Halloween house"
+ },
+ {
+  "a": "rYMd-TIXLQ4",
+  "b": "Foxj4sEleqE",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "ice cream song: CoComelon animation vs clay ice cream footage"
+ },
+ {
+  "a": "Foxj4sEleqE",
+  "b": "K3X0LfQm12s",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "clay ice cream vs Oddbods clip"
+ },
+ {
+  "a": "F8oZAPFEUss",
+  "b": "SHZtr5PJ4JQ",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Blippi vs CoComelon Wheels on the Bus compilation"
+ },
+ {
+  "a": "VJ8ms89wVCI",
+  "b": "FDZcWPeDdt8",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "both Wheels on the Bus, different animation"
+ }
+]

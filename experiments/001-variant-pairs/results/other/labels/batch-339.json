@@ -1,0 +1,72 @@
+[
+ {
+  "a": "393KehUSpoQ",
+  "b": "KvNZCC7nT8Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions, same title and length"
+ },
+ {
+  "a": "ndltFmYatGg",
+  "b": "3BShJrnHPHA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions, same title and length"
+ },
+ {
+  "a": "3BShJrnHPHA",
+  "b": "mzpQ82pChJQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions, same title and length"
+ },
+ {
+  "a": "U0cjj389rxs",
+  "b": "3Mngq9TbxuU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, thumb and most frames identical; at 1/2 a different letter grid with different vehicles"
+ },
+ {
+  "a": "3Nq8h6UwzEw",
+  "b": "hejD5jJIwHs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions, same title and length"
+ },
+ {
+  "a": "WGfivmZNMg4",
+  "b": "4M6X5iIQucI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, most frames identical; at 1/2 grid M-P vs single J Jambolan shot"
+ },
+ {
+  "a": "eN1aN3zU8fU",
+  "b": "58DhG4pcVzE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames at all positions, same title and length"
+ },
+ {
+  "a": "hMF3zgZFtwI",
+  "b": "5Nf6MJSyCGA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions, same title and length"
+ },
+ {
+  "a": "jz6A527TIkU",
+  "b": "5mmNc_B9Ke4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions, same title and length"
+ },
+ {
+  "a": "5wxrABbaoh0",
+  "b": "Y8VPMgvLLmg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; only a caption timing difference at 3/4"
+ }
+]

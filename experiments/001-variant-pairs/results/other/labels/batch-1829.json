@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_tCJaeAJ6Dg",
+  "b": "grLFVl6B2yc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Crayola Crew episodes, same characters, different scenes"
+ },
+ {
+  "a": "tbaj-n8pZno",
+  "b": "3L550ThpxZ0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four frames identical, only title changed"
+ },
+ {
+  "a": "Bw6MlGyqLGg",
+  "b": "JWVv-h4MQCM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four frames identical, only title changed"
+ },
+ {
+  "a": "XdnalFnKjcs",
+  "b": "aFLBbrq4Keo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/2 and 3/4 identical; 1/4 shot differs (dancing crayon vs blue crayon close-up)"
+ },
+ {
+  "a": "aQNEOZMazes",
+  "b": "wFhS-QLbz2c",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same opening shot; B is longer with other shots (boy close-up, girl in room)"
+ },
+ {
+  "a": "R-EWS_W0FWQ",
+  "b": "LkF7RfxzS6M",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four frames identical, title nearly same"
+ },
+ {
+  "a": "tDgVk6bsG7k",
+  "b": "N0naIjp2-Do",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same beach footage; 3/4 frame differs (purple shovel vs JJ on beach)"
+ },
+ {
+  "a": "TGe6KiKmDn8",
+  "b": "Dx6hjcfrK7I",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shows (Morphle vs Gecko's Garage)"
+ },
+ {
+  "a": "O_KXVocrTNE",
+  "b": "Uts-O-lh2D4",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same fishing-shapes game frames, only title changed"
+ },
+ {
+  "a": "QBafl4P5X8k",
+  "b": "2UcJ_7QnkHU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same opening dragon shot; other frames differ, possibly recut from same footage"
+ }
+]

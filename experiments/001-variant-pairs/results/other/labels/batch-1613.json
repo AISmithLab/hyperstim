@@ -1,0 +1,30 @@
+[
+ {
+  "a": "-dE3dDzMtrI",
+  "b": "1SE7sNqFKSU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same duck animation at 1/2, 3/4; different shot at 1/4 and lyrics moved from bottom to top"
+ },
+ {
+  "a": "-dE3dDzMtrI",
+  "b": "WB0r_GcssfE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same duck animation at 1/2, 3/4; different shot at 1/4 and lyrics moved from bottom to top"
+ },
+ {
+  "a": "jRIYFuoaXXQ",
+  "b": "1SE7sNqFKSU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same duck animation at 1/2, 3/4; different shot at 1/4 and lyrics moved from bottom to top"
+ },
+ {
+  "a": "jRIYFuoaXXQ",
+  "b": "WB0r_GcssfE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same duck animation at 1/2, 3/4; different shot at 1/4 and lyrics moved from bottom to top"
+ }
+]

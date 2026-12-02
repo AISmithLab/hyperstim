@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gYUBV-aaEBg",
+  "b": "uNcM_QCZSko",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different crafts and footage"
+ },
+ {
+  "a": "YZft9FHXkYw",
+  "b": "gz-2mmIAJTU",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different activities"
+ },
+ {
+  "a": "-PgQcEFx6Mk",
+  "b": "jqn_0TOXxnc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage shots (woman, broom) recut; different thumbnail and some shots"
+ },
+ {
+  "a": "oXOzQ9KnyMo",
+  "b": "TNeACcUiBcA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same balloon craft shots, recut with different middle"
+ },
+ {
+  "a": "yHl9Ry0uo4U",
+  "b": "j3SBylAmkOo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same cat drawing footage, slightly shorter cut"
+ },
+ {
+  "a": "cjxJYLKvP1E",
+  "b": "XWyjVDJjvHM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same footage, only thumbnail differs"
+ },
+ {
+  "a": "tpOt7ODUTQg",
+  "b": "KMSOx1hvTws",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different doll crafts"
+ },
+ {
+  "a": "Yk8yNvbc8G4",
+  "b": "QcLLo2K_GCM",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different crafts"
+ },
+ {
+  "a": "SbMKWKtK-1o",
+  "b": "GiAj5dy8XoA",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different rainbow crafts"
+ },
+ {
+  "a": "SbMKWKtK-1o",
+  "b": "IeD2C0kdoks",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different rainbow videos"
+ }
+]

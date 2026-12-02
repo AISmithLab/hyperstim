@@ -1,0 +1,12 @@
+[
+{"a":"vzmpNqs0bmo","b":"AofozcMn0Js","label":"same-template","confidence":0.85,"note":"different Alphablocks episodes (Wish vs ABC) on shared series template, different scenes"},
+{"a":"efhZCnRO0sc","b":"gQsp1Ks65oE","label":"same-template","confidence":0.85,"note":"Word Magic episodes with different words and scenes"},
+{"a":"OdKB6hDuOpY","b":"ufq-jhVUjQ4","label":"same-template","confidence":0.85,"note":"advent calendar episodes C vs T, shared intro card, different content"},
+{"a":"qAu8STWZyCM","b":"ufq-jhVUjQ4","label":"same-template","confidence":0.85,"note":"advent calendar episodes R vs T, shared intro card, different content"},
+{"a":"XDi9kk-xl10","b":"J7lWRvdMrzA","label":"re-upload","confidence":0.85,"note":"identical frames and length, only title changed"},
+{"a":"e8TToaDIGh4","b":"ykAcvYxKYgc","label":"same-template","confidence":0.8,"note":"Word Magic step 9 episodes, same robot set, different words and shots"},
+{"a":"3LEHAZZUtS8","b":"-PnkXZAkkBY","label":"same-template","confidence":0.75,"note":"advent S vs S Again, different scenes and letters in frames"},
+{"a":"OdKB6hDuOpY","b":"qAu8STWZyCM","label":"same-template","confidence":0.85,"note":"advent calendar episodes C vs R, shared intro card, different content"},
+{"a":"o_HraIcUPAQ","b":"e8TToaDIGh4","label":"same-template","confidence":0.85,"note":"Word Magic episodes VAN vs BEEP, different scenes"},
+{"a":"FHylI32HYMs","b":"-cN6o-yM-wg","label":"same-template","confidence":0.85,"note":"Long Vowels episodes LAW vs SOUND, different scenes"}
+]

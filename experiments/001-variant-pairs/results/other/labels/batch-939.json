@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MEwLBWyAb0I",
+  "b": "FiVo3nHjGI8",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same thumbnail, but frames show different scenes; same song, mostly different animation"
+ },
+ {
+  "a": "6j3QZV-pGQ4",
+  "b": "RaiNYSe0N30",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same thumbnail, cake theme; frames show different scenes and characters"
+ },
+ {
+  "a": "X4LAn4HpzmQ",
+  "b": "6WOBmXwJmaE",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same thumbnail; B frames from other songs (bus, desert); different animation"
+ },
+ {
+  "a": "X4LAn4HpzmQ",
+  "b": "7Uq2t7l2eoY",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same thumbnail and 1/4-like intro; rest differs (fence, spider scene)"
+ },
+ {
+  "a": "dN6HXioM15k",
+  "b": "6CLFk9NlRew",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same thumbnail; frames show different scenes"
+ },
+ {
+  "a": "2xTrgSfM_Fw",
+  "b": "M_X26Q0Dx7Q",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 frame identical, 3/4 same girl and set; 1/4 different; possibly reshuffled shots, unsure"
+ },
+ {
+  "a": "MEwLBWyAb0I",
+  "b": "Bkce1oHx1jI",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same thumbnail; frames show different scenes (pie, ball, rice)"
+ },
+ {
+  "a": "4pqJtycwmFY",
+  "b": "qLSpCu6A7TI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same ABC animation, 1/4 and 3/4 identical, midpoint letters differ (J vs O); same length, maybe re-cut"
+ },
+ {
+  "a": "t2NS4kQXFnc",
+  "b": "xcSFSsSxiCQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same thumbnail; frames show different scenes"
+ },
+ {
+  "a": "3mhZ0LaEJw8",
+  "b": "vvysmr9nqJQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same thumbnail; frames show different scenes"
+ }
+]

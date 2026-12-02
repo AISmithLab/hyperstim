@@ -1,0 +1,58 @@
+[
+ {
+  "a": "MPm8Lmi8xV4",
+  "b": "q8UA0PXjTOI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "playground bus episode vs bus compilation; could be included, frames differ"
+ },
+ {
+  "a": "lrEcD5DbXNY",
+  "b": "q8UA0PXjTOI",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "bus song episode vs 12-min bus compilation; frames differ"
+ },
+ {
+  "a": "F8oZAPFEUss",
+  "b": "ygbX-JYaWpU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Blippi bus song vs CoComelon animal bus"
+ },
+ {
+  "a": "ygbX-JYaWpU",
+  "b": "REqqPxwpEXA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "animal bus vs fantasy animals bus versions, different animation"
+ },
+ {
+  "a": "wuxR3quTfQA",
+  "b": "0OHzmHG6DNU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "CoComelon bus clip vs different 3D bus animation"
+ },
+ {
+  "a": "PkjdI9Tgf0Q",
+  "b": "OiMsTdf3pEE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Angel shorts, different episodes"
+ },
+ {
+  "a": "PkjdI9Tgf0Q",
+  "b": "4e242TK1rvw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Angel shorts, different episodes"
+ },
+ {
+  "a": "PkjdI9Tgf0Q",
+  "b": "5SSeT36Ii58",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Angel shorts, different episodes"
+ }
+]

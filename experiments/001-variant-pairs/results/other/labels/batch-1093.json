@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4aE-S8rR0ow",
+  "b": "GOIAKrvrJU0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Cinderella storybook short, part 8 vs unnumbered 2024 repost; frames show only the cover, part content not visible"
+ },
+ {
+  "a": "DC60tRsLKR4",
+  "b": "Fusmfy5k7uM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "A Christmas Carol parts 4 and 6, same art style, different scenes"
+ },
+ {
+  "a": "YIpHcKIcBDs",
+  "b": "II_Sx0en5Ss",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Eek parts 6 and 7, same cover template, different story parts"
+ },
+ {
+  "a": "BWvDA18ejXY",
+  "b": "jdmRsDQYu-0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Cinderella part 4 (2023) vs part 3 (2024 series), same cover art, different parts"
+ },
+ {
+  "a": "YIpHcKIcBDs",
+  "b": "yRcoJ7ZF9-0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Little Eek part 6 (2023) vs part 16 (2024 series), same cover template, different parts"
+ },
+ {
+  "a": "wUymwIzH4qY",
+  "b": "jdmRsDQYu-0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Cinderella part 10 ending (2023) vs part 3 (2024 series), same cover art, different parts"
+ },
+ {
+  "a": "RaAPaEcYm_k",
+  "b": "yRcoJ7ZF9-0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Eek parts 14 and 16 of 2024 series, same template, different parts"
+ },
+ {
+  "a": "WeCf4wSYeZk",
+  "b": "yRcoJ7ZF9-0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Eek parts 12 and 16 of 2024 series, same template, different parts"
+ },
+ {
+  "a": "yRcoJ7ZF9-0",
+  "b": "iHhhG05fRRo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Eek parts 16 and 18 of 2024 series, same template, different parts"
+ },
+ {
+  "a": "CnDXpZ8taTA",
+  "b": "jdmRsDQYu-0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Cinderella part 1 (2023) vs part 3 (2024 series), same cover art, different parts"
+ }
+]

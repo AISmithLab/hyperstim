@@ -1,0 +1,72 @@
+[
+ {
+  "a": "49kBSBLU-4A",
+  "b": "xyM7luSFReU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same alphabet-song series, different letter range"
+ },
+ {
+  "a": "_KH_yZGjx-U",
+  "b": "feAu2ZfM1ag",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same letter range, one moment matches, cards redrawn in a new theme; timing may differ"
+ },
+ {
+  "a": "tTiSnPhcIPM",
+  "b": "xrQ5PzjfkQo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range and words, new theme, frames show different letters at each point"
+ },
+ {
+  "a": "BX2pr54N-ts",
+  "b": "uXS2gyg9aYw",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range and words, new theme, frames show different letters at each point"
+ },
+ {
+  "a": "nvbIN3i8jeQ",
+  "b": "cu4U5vAd-5E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same alphabet-song series, different letter range"
+ },
+ {
+  "a": "tTiSnPhcIPM",
+  "b": "sq63NlERy0I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same alphabet-song series, different letter range"
+ },
+ {
+  "a": "jxMspQZJRcg",
+  "b": "sq63NlERy0I",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same letter range, same cards at same moments (same words), all cards redrawn in a new theme"
+ },
+ {
+  "a": "jxMspQZJRcg",
+  "b": "jntLoX9ngaM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same 2D series, different letters; B is a Y-Z plus revision short"
+ },
+ {
+  "a": "jllC5_PclnU",
+  "b": "3J4tPkPIhgM",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range and words, new theme, frames show different letters at each point"
+ },
+ {
+  "a": "nvbIN3i8jeQ",
+  "b": "m9qr2jPuZJA",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range and words, new theme, frames show different letters at each point"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4HaAqafYnG8",
+  "b": "mt9X-Wduxks",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same thumbnail, but A is a long version (386s) whose frames show other clips; no shared shots visible with B"
+ },
+ {
+  "a": "rfRn5sAOb-8",
+  "b": "lMYp_ZU5CG8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Halloween version of Baby Truck: similar road shots of trucks, new night look and costumes; frames don't clearly match"
+ },
+ {
+  "a": "X0hFtuUcWsw",
+  "b": "JcAWafa3mBM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Christmas Bobby bus vs rainbow school bus; same tune, different shots in all frames"
+ },
+ {
+  "a": "YzE8YaeepJA",
+  "b": "CkvUC0AJiR0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, Bobby bus version vs construction trucks version; different animation"
+ },
+ {
+  "a": "AMHkh-4X2qw",
+  "b": "2JxpqcOwVpI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ },
+ {
+  "a": "9wFuTWKmiSA",
+  "b": "ht01Tch_2uI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ },
+ {
+  "a": "TONsXtwWT34",
+  "b": "AMHkh-4X2qw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ },
+ {
+  "a": "0_E3AmhYWlU",
+  "b": "5wFMwiopzrs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ },
+ {
+  "a": "9LhLE49LEbQ",
+  "b": "ruNyPq7ZsvY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Go Buster episodes: same bus character and style, different story and scenes"
+ },
+ {
+  "a": "1vR5UtFmEK0",
+  "b": "yR6ibfD-Do4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different vehicles and scenes in all frames"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "LnSssVJ7V-k",
+  "b": "tUiBUWi0Dns",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, a small item differs in one shot"
+ },
+ {
+  "a": "Kzkusu0eZk8",
+  "b": "u5npP28HQYE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same girl and layout, different backgrounds in some shots"
+ },
+ {
+  "a": "4NFNL9TEzsw",
+  "b": "u5npP28HQYE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames"
+ },
+ {
+  "a": "CqTFckBaQzI",
+  "b": "tUiBUWi0Dns",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, one shot differs"
+ }
+]

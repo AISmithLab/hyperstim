@@ -1,0 +1,37 @@
+[
+ {
+  "a": "d7FTOkW17Bo",
+  "b": "hupMeEp2IJs",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same animation, frames identical; lower-case letter version, so only the on-screen letters likely changed"
+ },
+ {
+  "a": "Jlzk0as3GLI",
+  "b": "0voe9G55lWY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and captions, B adds corner logo; new thumbnail"
+ },
+ {
+  "a": "hupMeEp2IJs",
+  "b": "uqVk4w58lT0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical; only thumbnail and title changed"
+ },
+ {
+  "a": "yh5YE5kk2CM",
+  "b": "GiWyc06iTmo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/4 and 3/4 identical, 1/2 shows a different shot (bedroom scene); some shots swapped or added"
+ },
+ {
+  "a": "NU7VahRbFXQ",
+  "b": "i-1tex-AW5g",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same live-action doctor-on-beach skit, different footage and backgrounds"
+ }
+]

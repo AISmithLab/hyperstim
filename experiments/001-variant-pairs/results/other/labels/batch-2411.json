@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wCuiEXWGtQc",
+  "b": "REHV8LERhPw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same footage (girl, man in hat) cut differently, different lengths"
+ },
+ {
+  "a": "yrjJZI0flvo",
+  "b": "SL1nOpk8bAM",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Overlapping lullaby footage, different clips and length"
+ },
+ {
+  "a": "_b8uwt2vN44",
+  "b": "bzrKDCGw398",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same footage, only thumbnail differs"
+ },
+ {
+  "a": "ANO6kzhSUXk",
+  "b": "_6F7TScJ0rs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs, same series intro/outro"
+ },
+ {
+  "a": "_9YwcWFSjzw",
+  "b": "DrkWVvDo5H4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs, same series intro/outro"
+ },
+ {
+  "a": "2l2wkWgkTAk",
+  "b": "DrkWVvDo5H4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs, same series outro"
+ },
+ {
+  "a": "mmlMRtm2KaM",
+  "b": "plbHM-tSdVc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same short, same frames"
+ },
+ {
+  "a": "bzrKDCGw398",
+  "b": "yAbpvMcDwX4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs, same series"
+ },
+ {
+  "a": "WasdgbGeh6k",
+  "b": "SO6ZmZ5R_fU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs, same series"
+ },
+ {
+  "a": "m2GhqBVOznw",
+  "b": "D6zUruyHhHM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs, same series"
+ }
+]

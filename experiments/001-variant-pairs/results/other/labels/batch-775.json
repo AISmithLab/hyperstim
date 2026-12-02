@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mE5yo-xTA7M",
+  "b": "2CmgYvT2Go0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same characters and style, different science topic and scenes"
+ },
+ {
+  "a": "Lr4EAp75FJQ",
+  "b": "JyTzTrqmwFk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "What-if compilations on shared template, different content"
+ },
+ {
+  "a": "BjCs-9_AuMo",
+  "b": "giDs_Q2BT3Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Shorts series template, different planet and scenes"
+ },
+ {
+  "a": "Ag6PM7J87E4",
+  "b": "xmJhFBg5xb0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Shorts series, different topics and characters"
+ },
+ {
+  "a": "2CmgYvT2Go0",
+  "b": "GyFuMDQlit0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same characters and style, different topic and scenes"
+ },
+ {
+  "a": "riJZLV9EMe4",
+  "b": "4DQU-Gn4EbQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Two shorts on same topic but different shots and scenes"
+ },
+ {
+  "a": "S5IiPJrnC-g",
+  "b": "5nkCaS0h7YM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "3D shorts series, different topic and scenes"
+ },
+ {
+  "a": "GpO2JbzQq2Y",
+  "b": "cCN9msSAsYI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Shorts series, different topic and scenes"
+ },
+ {
+  "a": "SrobGQit0Ac",
+  "b": "wmat-DoSlio",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Planet shorts series, different planet and scenes"
+ },
+ {
+  "a": "8aOsdRnW11I",
+  "b": "BjCs-9_AuMo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Exploding-planet shorts series, different content"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YLMb_uxMxJs",
+  "b": "XZvgHBXRWrk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "YLMb_uxMxJs",
+  "b": "_WndlbJzpH0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "UcWNYdg3gB0",
+  "b": "YG-nn1x6qOY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "IvpNK6ByVSM",
+  "b": "8WXM5Fv_RMA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "UcWNYdg3gB0",
+  "b": "8WXM5Fv_RMA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "YLMb_uxMxJs",
+  "b": "jWAjaaX8xRg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "XZvgHBXRWrk",
+  "b": "-4c1ounmnrY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "SxISI3Vq2U8",
+  "b": "-4c1ounmnrY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "T-HNbSkr1ew",
+  "b": "YLMb_uxMxJs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "f9PWWzwRLjU",
+  "b": "UcWNYdg3gB0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ }
+]

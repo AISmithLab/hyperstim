@@ -1,0 +1,12 @@
+[
+{"a":"E9wbTpCtlYA","b":"cBbSKwzKDig","label":"re-edit","confidence":0.55,"note":"same look; toast and chorus shots match, 3/4 sandwich vs burrito verse"},
+{"a":"yhcjVg59WIw","b":"cBbSKwzKDig","label":"re-skin","confidence":0.55,"note":"burrito shot same with red swirl background added, chorus loses ray effects; 1/4 tray vs toast verse"},
+{"a":"yhcjVg59WIw","b":"jrXkEwUfgN8","label":"re-skin","confidence":0.55,"note":"burrito shot same with red swirl background added, chorus loses ray effects; 1/4 tray vs toast verse"},
+{"a":"dgvg2yBPX24","b":"A-BJkBTt6oE","label":"re-skin","confidence":0.5,"note":"cake shot same poses, pastel vs pink rays background; other shots differ, maybe reordered"},
+{"a":"S--5QhsxL6Q","b":"c3ff3jix9NI","label":"re-edit","confidence":0.5,"note":"same look; 1/2 shot nearly same, 1/4 and 3/4 different shots"},
+{"a":"dgvg2yBPX24","b":"yMkDqP2LhsA","label":"re-skin","confidence":0.5,"note":"cake shot same poses, pastel vs pink rays background; other shots differ, maybe reordered"},
+{"a":"gEMSAdxJp_c","b":"uTpu0-YU8uI","label":"re-edit","confidence":0.5,"note":"same look; 1/4 and 1/2 identical, 3/4 blob alone vs blob with sun"},
+{"a":"bSutc_gM8Do","b":"3P0LQ18CFRY","label":"re-skin","confidence":0.55,"note":"1/2 identical; ice cream shot loses red swirl background; 1/4 shot differs"},
+{"a":"A2f5FEyGVts","b":"3VFoB9q74ps","label":"re-edit","confidence":0.5,"note":"same look; frames match with small offsets, 1 s length change"},
+{"a":"elLu4pQ_0ZU","b":"Irh3rScbCuM","label":"re-edit","confidence":0.5,"note":"same look; frames match with small offsets, 1 s length change"}
+]

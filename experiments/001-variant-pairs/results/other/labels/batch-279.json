@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sx-RXkwCRRU",
+  "b": "9bmLRLwHAYM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "At8BJKd7ZqU",
+  "b": "g32yWy741_o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "BwoaBQOtGBE",
+  "b": "Jqp1VcNOcYU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "N0anP8dphGQ",
+  "b": "CSGeTmMrRIk",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same footage, letter tiles on beach instead of snow background; layout differs (single vs grid)"
+ },
+ {
+  "a": "Qpv0lZJILRo",
+  "b": "CvsqrVdDxwk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "mWOiqi4gpM0",
+  "b": "DxWEgryeJ7c",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "FBn5DaMxXk8",
+  "b": "QX3BY0FxsF0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, thumbnail letter differs"
+ },
+ {
+  "a": "FEvDQQQoY4o",
+  "b": "M89WQ-MXOv8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "L1oL1va5SoQ",
+  "b": "FKm0qZ4XTp0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same clips but layout differs: grid vs single letters at 1/4 and 3/4"
+ },
+ {
+  "a": "xmymCxxlAlk",
+  "b": "Fr4yK5cDI4Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ }
+]

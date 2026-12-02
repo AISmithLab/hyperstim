@@ -1,0 +1,30 @@
+[
+ {
+  "a": "R-0o9IBwE4s",
+  "b": "RDAW9KfJ-lM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, title shortened"
+ },
+ {
+  "a": "3PcrLXKnrjI",
+  "b": "r3KH5lhts8k",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail and song, but frames show different scenes; 9 s length difference"
+ },
+ {
+  "a": "GvQkiw0bf2s",
+  "b": "RDAW9KfJ-lM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "3PcrLXKnrjI",
+  "b": "fJ495xnc5fg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail and song, but frames show different scenes; 9 s length difference"
+ }
+]

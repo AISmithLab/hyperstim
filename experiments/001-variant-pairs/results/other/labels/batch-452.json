@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QPahODOuig8",
+  "b": "KiWZZZNMEVk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "'Updated': 1/4 and 3/4 identical, 1/2 has a new emoji overlay shot; most footage unchanged"
+ },
+ {
+  "a": "qM6QgK0CgnA",
+  "b": "AlLEd-qmwgQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "emotions series template, different clips and feeling"
+ },
+ {
+  "a": "4zrUrjd577w",
+  "b": "NwYizKXdl38",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "spelling feelings parts, different feelings"
+ },
+ {
+  "a": "A_VH_a-R_ys",
+  "b": "HdyNsBB8Lac",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "spelling feelings parts, different feelings"
+ },
+ {
+  "a": "OaBATXfWfJw",
+  "b": "SyhGoBBNXao",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song and lyric card, different 3D scenes"
+ },
+ {
+  "a": "2SdxFGWXXeI",
+  "b": "Iz6vo03OlT0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "ABC 25 words series, different letter"
+ },
+ {
+  "a": "YqaEXmgapco",
+  "b": "kdfH1dliYCY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "7 s short shares bath shots with the 21 s video"
+ },
+ {
+  "a": "I9GVa6CXqyA",
+  "b": "DoTHRYmUU20",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different letter and different format (3D vs flat icons)"
+ },
+ {
+  "a": "dM3uqlttCDY",
+  "b": "rPu2d2taq_o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "letter phonics template, different letter and words"
+ },
+ {
+  "a": "dM3uqlttCDY",
+  "b": "wPJs7-l0d3w",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "letter phonics template, different letter and words"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Fq9Rq-F1_nc",
+  "b": "qgLeIxHYkaw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same thumbnail; A is long compilation, B short song; frames differ"
+ },
+ {
+  "a": "1Vr87qI4ZZ4",
+  "b": "BfgFFLpF8Dg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different finger family songs on same characters and sets"
+ },
+ {
+  "a": "p0JpuYghr98",
+  "b": "fOpCeRLO540",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same thumbnail; B is long compilation likely containing A"
+ },
+ {
+  "a": "qkl2iIym6BI",
+  "b": "gaeq1QJmeJc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same thumbnail and bus shot; B is long compilation"
+ },
+ {
+  "a": "B5h1hDK6xs0",
+  "b": "kWeBeop7gW0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same thumbnail; B is long compilation likely starting with A's song"
+ },
+ {
+  "a": "B5h1hDK6xs0",
+  "b": "TCvF6vo_Y-w",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same thumbnail; B is long compilation likely starting with A's song"
+ },
+ {
+  "a": "B5h1hDK6xs0",
+  "b": "nBb27e11DpU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same thumbnail; B is long compilation likely starting with A's song"
+ },
+ {
+  "a": "B5h1hDK6xs0",
+  "b": "73g0IlXfNyc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same thumbnail; B is long compilation likely starting with A's song"
+ },
+ {
+  "a": "B5h1hDK6xs0",
+  "b": "huWyp9v93Ts",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same thumbnail; B is long compilation likely starting with A's song"
+ },
+ {
+  "a": "B5h1hDK6xs0",
+  "b": "erhtI4jTxtY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same thumbnail; B is long compilation likely starting with A's song"
+ }
+]

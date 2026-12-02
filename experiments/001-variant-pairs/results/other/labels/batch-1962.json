@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Qi5fUE_Tm6c",
+  "b": "pFOyiNFeCo8",
+  "label": "re-upload",
+  "confidence": 0.4,
+  "note": "slideshow: same body-part pictures with new border and label boxes; item order partly differs"
+ },
+ {
+  "a": "2f5d2P43GPo",
+  "b": "uXRNqPfWuJM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "part 1 vs part 2, different vegetables on same format"
+ },
+ {
+  "a": "VgJ4EgINVcE",
+  "b": "0Fb3j5AcrM8",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "same fruit footage (kiwi, dragon fruit); A adds a 'Learn fruits with pictures' intro"
+ },
+ {
+  "a": "pFOyiNFeCo8",
+  "b": "F7cyGyDfoQQ",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "same topic slideshow, new green design and different pictures and order"
+ },
+ {
+  "a": "HVlnVStwUYc",
+  "b": "FBq7j1IMuIo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "GL6YbUCsSyI",
+  "b": "zC4Q6myVwew",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "ZJPdF2-u3y0",
+  "b": "yimfRedDad8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same topic, different pictures and design"
+ },
+ {
+  "a": "Qi5fUE_Tm6c",
+  "b": "b6UPDTvXeq0",
+  "label": "re-upload",
+  "confidence": 0.4,
+  "note": "slideshow: same pictures, redesigned border and labels; item order partly differs"
+ },
+ {
+  "a": "0Fb3j5AcrM8",
+  "b": "MOT4QgllUQQ",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "same fruit footage; B adds a 'Learn fruits with pictures' intro, maybe sentence captions"
+ },
+ {
+  "a": "FBq7j1IMuIo",
+  "b": "l6NJbfQ1Jdo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ }
+]

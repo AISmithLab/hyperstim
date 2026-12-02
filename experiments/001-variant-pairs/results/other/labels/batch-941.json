@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cYCdoxkrNaA",
+  "b": "YU-BZjQwTgQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template and intro, different episode content"
+ },
+ {
+  "a": "3dkf_BVCzm8",
+  "b": "jnWk2RgscAo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template and intro, different episode content"
+ },
+ {
+  "a": "YU-BZjQwTgQ",
+  "b": "DB10ziyFaEU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template and intro, different episode content"
+ },
+ {
+  "a": "DB10ziyFaEU",
+  "b": "dc-w-T9qPNg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template and intro, different episode content"
+ },
+ {
+  "a": "YU-BZjQwTgQ",
+  "b": "EyywppF_NMg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template and intro, different episode content"
+ },
+ {
+  "a": "zNj3t4OwFuw",
+  "b": "ZI8AZFbc6OM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template and intro, different episode content"
+ },
+ {
+  "a": "cYCdoxkrNaA",
+  "b": "EyywppF_NMg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template and intro, different episode content"
+ },
+ {
+  "a": "MJbP53fXwtc",
+  "b": "Sq43bNRoqZ0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template and intro, different episode content"
+ },
+ {
+  "a": "xu3VnTEOeM0",
+  "b": "p_BDBXNOXG4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template and intro, different episode content"
+ },
+ {
+  "a": "Zo572etSngc",
+  "b": "jnWk2RgscAo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template and intro, different episode content"
+ }
+]

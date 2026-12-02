@@ -1,0 +1,58 @@
+[
+ {
+  "a": "R8PToxQHV6k",
+  "b": "HtP06LN4VcA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wheels on the Bus series, colors vs numbers, different animation"
+ },
+ {
+  "a": "HtP06LN4VcA",
+  "b": "LcSe2leka1Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Wheels on the Bus series, numbers vs underwater, different animation"
+ },
+ {
+  "a": "R8PToxQHV6k",
+  "b": "LcSe2leka1Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Wheels on the Bus series, colors vs underwater, different animation"
+ },
+ {
+  "a": "kQlyEGfJEIQ",
+  "b": "ELsOG0hvYVY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Super Duper Ball Pit puppet episodes, shapes vs colors"
+ },
+ {
+  "a": "C7WKxJHOyPE",
+  "b": "N7X2_obqXK0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Caitie's Questions shorts with kids answering, different questions"
+ },
+ {
+  "a": "7EYOKDKo_Zo",
+  "b": "IQqsmUmuFw8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Super Duper Ball Pit episodes, alphabet vs action words"
+ },
+ {
+  "a": "ELsOG0hvYVY",
+  "b": "x0-2mwvdWQQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Super Duper Ball Pit episodes, colors vs ABCs"
+ },
+ {
+  "a": "x0-2mwvdWQQ",
+  "b": "IQqsmUmuFw8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Super Duper Ball Pit episodes, ABCs vs action words"
+ }
+]

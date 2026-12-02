@@ -1,0 +1,58 @@
+[
+ {
+  "a": "tambDoJEpXI",
+  "b": "VrNatBNC2kw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different bear drawings (scarf vs valentine), same lesson format."
+ },
+ {
+  "a": "fSd2StfJTNc",
+  "b": "a1FIjxEsoM4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different subjects (vampire vs turkey), same lesson format."
+ },
+ {
+  "a": "fSd2StfJTNc",
+  "b": "hhLJr5NJpY4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different subjects (vampire vs Grinch), same lesson format."
+ },
+ {
+  "a": "a1FIjxEsoM4",
+  "b": "hhLJr5NJpY4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different subjects (turkey vs Grinch), same lesson format."
+ },
+ {
+  "a": "S9303ps6ZGA",
+  "b": "9CsO7U1BJW0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different subjects (gingerbread man vs mouse), same lesson format."
+ },
+ {
+  "a": "EUKrdNXJIns",
+  "b": "PT7lmyFyvkY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different subjects (tree vs bells), same short format."
+ },
+ {
+  "a": "EUKrdNXJIns",
+  "b": "P2cRDlvfJtw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different subjects (tree vs gnome), same short format."
+ },
+ {
+  "a": "kpG4uKkXvPA",
+  "b": "EUKrdNXJIns",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different subjects (gnome vs tree), same short format."
+ }
+]

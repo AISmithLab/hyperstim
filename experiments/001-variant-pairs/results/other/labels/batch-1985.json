@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ymy2E9bz_js",
+  "b": "YPoH6kV6zkE",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same read-aloud pages; B pillarboxed and lacks intro card"
+ },
+ {
+  "a": "uWvNE3DYULs",
+  "b": "vSW_RkH7rf4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same read-aloud pages; B without intro card, different framing"
+ },
+ {
+  "a": "zOKSMMGVwqY",
+  "b": "LaaFT9_fcHo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same read-aloud book; B smaller framing, no intro card"
+ },
+ {
+  "a": "Lukr2inI3Jw",
+  "b": "Amv0PBxjMWc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same read-aloud book re-published with different framing; slideshow"
+ },
+ {
+  "a": "FZx-_mYBvXo",
+  "b": "jOk3eMaFkyk",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same read-aloud book; B pillarboxed, no intro card"
+ },
+ {
+  "a": "EKfZhjsvnK8",
+  "b": "0Ai2gFlWtx0",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same read-aloud book; B shown small in a dark frame"
+ },
+ {
+  "a": "5AZmBpo2kzw",
+  "b": "WUkMmiIw3z8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same read-aloud book; B pillarboxed, no intro card"
+ },
+ {
+  "a": "EKfZhjsvnK8",
+  "b": "zOKSMMGVwqY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "two different Max and Ruby books read aloud"
+ },
+ {
+  "a": "RTA9uS1Fog8",
+  "b": "WdsbEXw9hcA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "two different Max and Ruby books read aloud"
+ },
+ {
+  "a": "UjRF1LFIH60",
+  "b": "z3JHxn5KHmA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "two different Max and Ruby books read aloud"
+ }
+]

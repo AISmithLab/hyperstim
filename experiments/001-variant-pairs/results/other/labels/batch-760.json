@@ -1,0 +1,72 @@
+[
+ {
+  "a": "oWnaPsSOOIw",
+  "b": "Jdutqc4Pwtw",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "vertical short cut from the longer horizontal seed bomb video"
+ },
+ {
+  "a": "oj7kszkMprU",
+  "b": "pkupFumcMQ0",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "short vertical cut of the longer horizontal heat and color experiment"
+ },
+ {
+  "a": "pbf9VxTZnmk",
+  "b": "dQvuXa3fHwU",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "vertical short cut of the longer pumpkin experiment video"
+ },
+ {
+  "a": "1HJkEVOZbTM",
+  "b": "7IbYJAs0cNo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "STEM Unraveled series, different topics (density vs anatomy)"
+ },
+ {
+  "a": "YEGp4nPJ6nw",
+  "b": "g1PM6Qws8pA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same kit unboxing, vertical short vs horizontal version with different cut"
+ },
+ {
+  "a": "o9JxaK9rKFU",
+  "b": "FHdoezviKzs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "bundle promo shorts on one template, different kits"
+ },
+ {
+  "a": "hKOc7fVARN8",
+  "b": "km6N-XLVd1U",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "short vertical cut of the longer kit explainer"
+ },
+ {
+  "a": "G8vgGY3B8PU",
+  "b": "JqRKy6G9-HI",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "vertical short cut of the longer baggie burst video"
+ },
+ {
+  "a": "Cc56g1dS_Uc",
+  "b": "YEGp4nPJ6nw",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "horizontal long unboxing vs vertical short cut of it"
+ },
+ {
+  "a": "SKM-M3BJWSI",
+  "b": "Pr8u23ERkh4",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "vertical short cut of the longer engineering kit video"
+ }
+]

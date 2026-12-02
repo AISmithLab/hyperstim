@@ -1,0 +1,30 @@
+[
+ {
+  "a": "WjEk54MzZ8g",
+  "b": "XYoJ2jWtiuU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same length, all frames identical"
+ },
+ {
+  "a": "cpZDDLdmd1E",
+  "b": "qQ8M_-9NElY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; title card and hyena shot match, 3/4 frame differs"
+ },
+ {
+  "a": "OvoKOxqED6k",
+  "b": "4mosmIleyIU",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same episode and length; 1/4 and 1/2 frames identical, 3/4 differs"
+ },
+ {
+  "a": "RPlKPtcZ7uU",
+  "b": "gX1ZUTd1jxE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode and length; frames match, 1/2 a nearby moment"
+ }
+]

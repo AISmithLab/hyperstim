@@ -1,0 +1,14 @@
+[
+{"a":"-Zxs-DxxKfA","b":"QHHXoEt1-OI","label":"re-skin","confidence":0.55,"note":"same shape-parade concept, letters built from mini letters, same length; colors differ, frames don't line up clearly"},
+{"a":"NJApL5rZDNk","b":"SrH0Pq7wuXU","label":"same-song","confidence":0.5,"note":"same ABC and counting song with plush characters; frames show different shots and arrangements"},
+{"a":"oNBQiU2mdr4","b":"mjsntAlfXNc","label":"same-song","confidence":0.6,"note":"same ABC and numbers song; plain googly-eye letters vs different character letters on purple galaxy"},
+{"a":"bRO9XHBDKHQ","b":"0acRRDlIgHs","label":"shared-segments","confidence":0.45,"note":"same stage set and characters; triple vs double chorus, shorter version with different arrangements"},
+{"a":"jWLN6Mve5xU","b":"WWg27SP3TaE","label":"re-skin","confidence":0.55,"note":"same shape-letters animation, same length; black background vs yellow, similar letter grid at end"},
+{"a":"-Zxs-DxxKfA","b":"rIobPIW02Vc","label":"same-song","confidence":0.5,"note":"similar mini-letter intro, but B mostly a static uppercase grid while A shows lowercase characters"},
+{"a":"JJPYg9z8kYw","b":"GfLZM4zqZZI","label":"re-skin","confidence":0.5,"note":"same length and letter grid layout; starfish-style characters vs bird characters, frames don't clearly match"},
+{"a":"gVdGKzYvaCY","b":"F39TooPXiMc","label":"re-skin","confidence":0.6,"note":"same vertical column of letter characters layout; B gives characters big eyes, shorter"},
+{"a":"UGpb3vTg-qM","b":"je-Y2zzcGOo","label":"re-skin","confidence":0.55,"note":"same character grid and ABC shots; B characters have changed eyes and faces"},
+{"a":"th5nB_EJbsU","b":"rIobPIW02Vc","label":"same-song","confidence":0.5,"note":"same title and mini-letter ABC intro; B stays on a static grid, A shows big mini-letter letters"},
+{"a":"m_gWtUmn18Y","b":"gVdGKzYvaCY","label":"re-edit","confidence":0.5,"note":"same column layout of characters; A adds other shots (big U character, light flare, white characters)"},
+{"a":"BWkZQFy-Cvg","b":"mjsntAlfXNc","label":"same-song","confidence":0.6,"note":"same ABC and numbers song; plain googly-eye letters vs different characters on purple galaxy"}
+]

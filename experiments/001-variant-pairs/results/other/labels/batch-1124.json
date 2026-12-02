@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zIPzz5m7gxo",
+  "b": "gJtsIprCZ2M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "VlvDnloELFE",
+  "b": "5yWsLnT7NOc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "SbJJ02toJgU",
+  "b": "y8kkT-_MV8c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "SmOcXuda-0U",
+  "b": "y8kkT-_MV8c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "5yWsLnT7NOc",
+  "b": "y8kkT-_MV8c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "hwUfMjTuUsI",
+  "b": "zIPzz5m7gxo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "zIPzz5m7gxo",
+  "b": "zrmu3Zf5QDw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "SbJJ02toJgU",
+  "b": "wHNTie73BAo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "VlvDnloELFE",
+  "b": "SmOcXuda-0U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "5yWsLnT7NOc",
+  "b": "SmOcXuda-0U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FGBuZMiE_ic",
+  "b": "GObrKR7jQcA",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Same thumbnail, different animation: water park vs forest and disco scenes; B 22 s shorter"
+ },
+ {
+  "a": "-wkxPXnxjv4",
+  "b": "6PcRvpiqs8Y",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); 1/2 and 3/4 frames match"
+ },
+ {
+  "a": "OmoFPA3gXPM",
+  "b": "6j3QZV-pGQ4",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ },
+ {
+  "a": "OFd_tDrRufw",
+  "b": "oCOPGSfKQGg",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ },
+ {
+  "a": "bFUwRK_BWtw",
+  "b": "ZFx1LbPR4MU",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); 1/4 shot similar, others differ"
+ },
+ {
+  "a": "VWVyk9YaGW8",
+  "b": "d1VmiAfu_2w",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ },
+ {
+  "a": "dbVnp_bPrj4",
+  "b": "d1VmiAfu_2w",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ },
+ {
+  "a": "JRiz_se-Ra4",
+  "b": "k1wLlpTx2qM",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); 1/4 frame and 3/4 scene match, 1/2 differs"
+ },
+ {
+  "a": "dh4wHArcLmA",
+  "b": "JRiz_se-Ra4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same thumbnail, different animation: park/playground cow vs beach scenes"
+ },
+ {
+  "a": "IG1IvPr02yk",
+  "b": "otvX6_gpNX0",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ }
+]

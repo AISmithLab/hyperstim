@@ -1,0 +1,37 @@
+[
+ {
+  "a": "8Mag5zac_CQ",
+  "b": "yqrxeFhWyak",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations with several shared episodes in different order"
+ },
+ {
+  "a": "218NzGSR9rU",
+  "b": "Km1sObNvXC0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Baby Bot, different episodes"
+ },
+ {
+  "a": "69fXhqtkQXM",
+  "b": "y6Br-AiSlsM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Baby Bot, different content"
+ },
+ {
+  "a": "7ebgzrfdy3E",
+  "b": "ovI7ndpv1Fc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Baby Bot, shared intro only"
+ },
+ {
+  "a": "x0C2pCEQiiE",
+  "b": "y6Br-AiSlsM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Baby Bot, different episodes"
+ }
+]

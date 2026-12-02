@@ -1,0 +1,72 @@
+[
+ {
+  "a": "bOo27lxMrg0",
+  "b": "tP3wi2ljsiY",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames; 3/4 tub shot slightly different moment, likely same video"
+ },
+ {
+  "a": "BVLNof1j69A",
+  "b": "G3n6dLDDAOw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical; new title"
+ },
+ {
+  "a": "0RAxq3FrzMQ",
+  "b": "gfGqVOd17Tc",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same frames except B shows a title card at 3/4 where A still shows gameplay; maybe added end card"
+ },
+ {
+  "a": "0RAxq3FrzMQ",
+  "b": "HKeLYHjna98",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same frames except B shows a title card at 3/4 where A still shows gameplay; maybe added end card"
+ },
+ {
+  "a": "oq9DtkOmNOE",
+  "b": "8wA3wSz8pXs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage, but the middle shot shows blue round stacked toys in A vs teal square blocks in B"
+ },
+ {
+  "a": "CMSdiBTiB5g",
+  "b": "2oCpfgabk_Q",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical; new title"
+ },
+ {
+  "a": "yq0AqvHQch0",
+  "b": "-8M-c7GnBwE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; new title"
+ },
+ {
+  "a": "RkjYDYuUsqY",
+  "b": "yq0AqvHQch0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; new title"
+ },
+ {
+  "a": "aVbNfGZWQMo",
+  "b": "LUUgMJnI-8s",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Shared painting footage; A 47 s with title card, B 41 s with spotlight shot and end logo"
+ },
+ {
+  "a": "1ZlewjJuB9Y",
+  "b": "J7L4v4NexzU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames, mostly blank white; same length, likely same video"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "a": "7H0x2as2eP0",
+  "b": "Uh-zpEYieOE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same grid-of-one-letter layout and length; different letter designs and background"
+ },
+ {
+  "a": "4eaCSgW8U48",
+  "b": "RstSEweBWSg",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same plush letters and length; B has confetti, different grid sizes"
+ },
+ {
+  "a": "m7iTnWDV7dQ",
+  "b": "iCBbg367zmY",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same letter characters and slug shot; stage curtain vs space background; lengths differ"
+ },
+ {
+  "a": "YoSteJbGdVE",
+  "b": "BIJhHm5FaC8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "live-action color compilations with mostly different clips and intro cards"
+ },
+ {
+  "a": "4eaCSgW8U48",
+  "b": "ceL6OtmQpLE",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "same plush letters at matching times; new glowing background, larger letters per grid"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zeTMR4wRc4E",
+  "b": "rk6LOJ8zF5o",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length compilations; same 3/4 frame (board game), other frames differ; maybe episodes reordered, needs measuring"
+ },
+ {
+  "a": "c0-7kiGS6cM",
+  "b": "rk6LOJ8zF5o",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length compilations; same 3/4 frame (board game), other frames differ; maybe episodes reordered, needs measuring"
+ },
+ {
+  "a": "cq7WZs973GE",
+  "b": "178IPJiZPuI",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Bath compilations; no shared frames visible, likely share only the Bath episode"
+ },
+ {
+  "a": "uZ1VXIAy7kU",
+  "b": "2qzEaxyLV_c",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Birthday compilations; different frames throughout, maybe share the Birthday episode"
+ },
+ {
+  "a": "52nUno2IesA",
+  "b": "Mw6I0AYUkkM",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Farm compilations; no frames in common visible, different episodes"
+ },
+ {
+  "a": "52nUno2IesA",
+  "b": "F2VijL0D01s",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same 1/4 frame (doghouse) at same point; other frames differ; compilations partly shared, needs measuring"
+ },
+ {
+  "a": "52nUno2IesA",
+  "b": "9D-4-nVzmFQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same 1/4 frame (doghouse) at same point; other frames differ; compilations partly shared, needs measuring"
+ },
+ {
+  "a": "cq7WZs973GE",
+  "b": "5NlOhhsmM-Q",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Bath compilations; no shared frames visible, different episodes"
+ },
+ {
+  "a": "6s5tVQFGuuk",
+  "b": "seA8Hhm9dlg",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Follow the Leader compilations; different frames throughout, maybe share one episode"
+ },
+ {
+  "a": "6s5tVQFGuuk",
+  "b": "e1-4iKJYFjk",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Follow the Leader compilations; different frames throughout, maybe share one episode"
+ }
+]

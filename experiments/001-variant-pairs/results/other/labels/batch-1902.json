@@ -1,0 +1,23 @@
+[
+ {
+  "a": "jnfsPan6Qo4",
+  "b": "EqEfTWx9n3c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treetop Family series, autumn vs snowflake song"
+ },
+ {
+  "a": "tgUDYOlgx1M",
+  "b": "I_qUVEUZyTU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treetop Family series, different songs"
+ },
+ {
+  "a": "tgUDYOlgx1M",
+  "b": "jnfsPan6Qo4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treetop Family series, different songs"
+ }
+]

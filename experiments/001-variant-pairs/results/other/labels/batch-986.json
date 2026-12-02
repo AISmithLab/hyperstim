@@ -1,0 +1,72 @@
+[
+ {
+  "a": "v3O6qyU57Gk",
+  "b": "PWP5gBG-ERM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same yellow lyric template, different song (frogs vs ducks)"
+ },
+ {
+  "a": "fyJHD2BG5w0",
+  "b": "5Ab0gpjx8Sc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same times-tables rap template, different table"
+ },
+ {
+  "a": "5Ab0gpjx8Sc",
+  "b": "rV7IKb_RdbA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same times-tables rap template, different table"
+ },
+ {
+  "a": "LFfZTcd7HSc",
+  "b": "5Ab0gpjx8Sc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same times-tables rap template, different table"
+ },
+ {
+  "a": "k_dPy85WcXw",
+  "b": "7QW6rqv-bfA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same times-tables rap template, different table"
+ },
+ {
+  "a": "fyJHD2BG5w0",
+  "b": "rV7IKb_RdbA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same times-tables rap template, different table"
+ },
+ {
+  "a": "fyJHD2BG5w0",
+  "b": "LFfZTcd7HSc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same times-tables rap template, different table"
+ },
+ {
+  "a": "KHkwSvufmYs",
+  "b": "1c-K1b4PQ8U",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same lyric animation, red background recolored green; instrumental version"
+ },
+ {
+  "a": "LFfZTcd7HSc",
+  "b": "rV7IKb_RdbA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same times-tables rap template, different table"
+ },
+ {
+  "a": "xlWWSZaQ3kw",
+  "b": "LZ3g6BYbotQ",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "same cracker animation and text, red recolored green; instrumental version"
+ }
+]

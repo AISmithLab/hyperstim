@@ -1,0 +1,72 @@
+[
+ {
+  "a": "p1TykMT3tH8",
+  "b": "C8GGmQLyi8M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "5l9pcy9fsaQ",
+  "b": "Vy274ZmLx3E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same puzzle template, different letters"
+ },
+ {
+  "a": "zKs6TDuADXo",
+  "b": "Vy274ZmLx3E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same puzzle template, different letters"
+ },
+ {
+  "a": "zKs6TDuADXo",
+  "b": "5l9pcy9fsaQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same puzzle template, different letters"
+ },
+ {
+  "a": "zKs6TDuADXo",
+  "b": "KISaS9cbZfA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same puzzle template, different letters"
+ },
+ {
+  "a": "8W7phOTBXXk",
+  "b": "aISqBjWqzxY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "zKs6TDuADXo",
+  "b": "6DzinvOlyhA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same puzzle template, different letters"
+ },
+ {
+  "a": "zKs6TDuADXo",
+  "b": "X_Y-Wja8lrw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same puzzle template, different letters"
+ },
+ {
+  "a": "Tc8eZpEtRuI",
+  "b": "WJmn2z8f7sE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same toy-unboxing format, different toys (numbers vs animals)"
+ },
+ {
+  "a": "r47L7O08q9g",
+  "b": "mOcL8N7gIvs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same puzzle template, different letters"
+ }
+]

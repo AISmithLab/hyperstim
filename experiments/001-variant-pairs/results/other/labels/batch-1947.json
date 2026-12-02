@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hLXFh-k2_zA",
+  "b": "AxtQeFB2MfA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "pop the balloon series, candy vs fruit, different footage"
+ },
+ {
+  "a": "fUqn5m_JPZE",
+  "b": "3hEvSkffR70",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "pop the balloon series, fruit vs dinosaur, different footage"
+ },
+ {
+  "a": "vcNF_VfPyNg",
+  "b": "B6Z95ufMfno",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "pop the balloon series, different footage"
+ },
+ {
+  "a": "aUkAhLezjHU",
+  "b": "B6Z95ufMfno",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Meekah vs Blippi episodes of sink-or-float, different footage"
+ },
+ {
+  "a": "aUkAhLezjHU",
+  "b": "hLXFh-k2_zA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Meekah vs Blippi episodes, different footage"
+ },
+ {
+  "a": "AxtQeFB2MfA",
+  "b": "B6Z95ufMfno",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "both sink-or-float with same title card, different objects and footage"
+ },
+ {
+  "a": "lo5rbh6qGXo",
+  "b": "B6Z95ufMfno",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B (98s) seems to include A's toy-car-in-glass footage as part of a longer cut"
+ },
+ {
+  "a": "B6Z95ufMfno",
+  "b": "33IfGmyWqYY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Blippi vs Meekah sink-or-float, different footage"
+ },
+ {
+  "a": "3hEvSkffR70",
+  "b": "ey5mMKdc9aM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "dinosaur vs Halloween episodes, different footage"
+ },
+ {
+  "a": "fUqn5m_JPZE",
+  "b": "gN-HHYrErBU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "fruit vs sea creature episodes, different footage"
+ }
+]

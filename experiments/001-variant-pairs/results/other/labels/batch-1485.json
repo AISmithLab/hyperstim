@@ -1,0 +1,16 @@
+[
+ {
+  "a": "QgbqC97egDs",
+  "b": "QyO2irBs4IE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Neo's World episodes, Halloween hospital vs ice cream robot; different shots"
+ },
+ {
+  "a": "1i7g7oA2nGI",
+  "b": "UdrReIC_TtI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Neo's World food songs, popcorn vs donuts; different shots"
+ }
+]

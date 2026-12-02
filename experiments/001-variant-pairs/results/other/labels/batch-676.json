@@ -1,0 +1,72 @@
+[
+ {
+  "a": "amYGQlPnGbE",
+  "b": "CuUZoVa61PA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots, B adds thought bubble, slightly changed expressions, 4 s shorter"
+ },
+ {
+  "a": "VoaHGpTOcDI",
+  "b": "dvR92_FatRI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same lego tower concept, blue police truck swapped for red fire truck, layout mirrored; unsure if same animation"
+ },
+ {
+  "a": "ST-b8KNK_MM",
+  "b": "W5KxofyqwTg",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same crayon/princess series set, partly different shots"
+ },
+ {
+  "a": "ANks5JBeEeg",
+  "b": "MscUi1McJPA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same crossing shot, other shots differ (skateboard vs star-eyed, park vs rainbow bus)"
+ },
+ {
+  "a": "virHGYjEQeI",
+  "b": "y68mTQ4vqt0",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same potty song and toilet scenes, B adds gray coloring-style shots and reorders; unsure"
+ },
+ {
+  "a": "pC1ApsWKRcU",
+  "b": "Zk93XmGSRes",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different scenes (bathroom vs dentist)"
+ },
+ {
+  "a": "ja9_-jdkLYY",
+  "b": "ANks5JBeEeg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same crossing shot, other shots differ (star-eyed vs skateboard, rainbow bus vs park)"
+ },
+ {
+  "a": "nI3d6bWOSno",
+  "b": "93MeB6laPxc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, different title and thumbnail"
+ },
+ {
+  "a": "Ore5vJVJyPI",
+  "b": "wiVXbHG49rY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different content and length"
+ },
+ {
+  "a": "wiVXbHG49rY",
+  "b": "Zk93XmGSRes",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different scenes"
+ }
+]

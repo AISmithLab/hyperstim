@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8GU5ABJSxTs",
+  "b": "yT6itpZ34sc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song, different mashup clips"
+ },
+ {
+  "a": "8GU5ABJSxTs",
+  "b": "TOB4h_-L_fQ",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song; different clips, maybe red-shirt woman shared"
+ },
+ {
+  "a": "yT6itpZ34sc",
+  "b": "Ittvj-id31I",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song, different mashup clips visible"
+ },
+ {
+  "a": "TOB4h_-L_fQ",
+  "b": "Ittvj-id31I",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Red-shirt woman clip in both, rest different"
+ },
+ {
+  "a": "JL3Xd4fNlUc",
+  "b": "8GU5ABJSxTs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song, different mashup clips"
+ },
+ {
+  "a": "JL3Xd4fNlUc",
+  "b": "Ittvj-id31I",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song, different mashup clips"
+ },
+ {
+  "a": "gP_KmmcD2Xs",
+  "b": "EBpsqNuscuw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Kid and doctor/woman split clips in both, order differs"
+ },
+ {
+  "a": "n-34Edxq4KA",
+  "b": "DqH6d87-qCo",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same title, different lengths; share 3D rhymes and kid clips partly"
+ },
+ {
+  "a": "ljYyT05m_xA",
+  "b": "vVOzZs60Q4U",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Live dancers vs cartoon monkeys; same song, different footage"
+ },
+ {
+  "a": "olZ_0T5cslU",
+  "b": "IfwAR7Sqfn0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song, different mashup clips"
+ }
+]

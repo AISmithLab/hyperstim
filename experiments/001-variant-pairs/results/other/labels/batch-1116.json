@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NUSRBEpdlLw",
+  "b": "btUj3byNM58",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same baby-at-cutting-board shot; fruits cut differ (watermelon/grapes vs strawberry/watermelon slices)"
+ },
+ {
+  "a": "SlQkItbpTu0",
+  "b": "cH4yMmLCSfs",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same title and length, same thumb and bunny shot; cart shot and monkey pose differ, maybe re-cut"
+ },
+ {
+  "a": "rkGYd72x304",
+  "b": "hli2mZUPY5Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same baby characters, different toys and scenes"
+ },
+ {
+  "a": "Ni1gGVb3y8E",
+  "b": "NIdAf1pz-kM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "ABC puzzle series: alligator puzzle vs lion puzzle, different shots"
+ },
+ {
+  "a": "5_dHUI3YOPo",
+  "b": "-32W3px_u2A",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "street vehicles theme, different toys and shots"
+ },
+ {
+  "a": "VuFrVDIL8ss",
+  "b": "0GkJZ3DDeP4",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "fruit learning shorts, different set (fruit cart vs ice cream cart)"
+ },
+ {
+  "a": "cJenAdWWG4M",
+  "b": "5_dHUI3YOPo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same baby character, birds vs vehicles, different content"
+ },
+ {
+  "a": "LPweeq_zXEo",
+  "b": "M9ELDM_SPGU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same baby, planets vs elephant ride, different content"
+ },
+ {
+  "a": "j8jucpiWoM8",
+  "b": "LPweeq_zXEo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same channel template, fruits magic box vs planets, different content"
+ },
+ {
+  "a": "qm47OUGLGf4",
+  "b": "enDFwiEIdVs",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same tumbling toy shots (giraffe, panda); plain sky/white floor in A vs trees background in B"
+ }
+]

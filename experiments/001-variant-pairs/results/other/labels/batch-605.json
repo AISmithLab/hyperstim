@@ -1,0 +1,51 @@
+[
+ {
+  "a": "ikDCZNgeOlI",
+  "b": "G-KEL9hxPIY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Different thumbnail, frames identical; same length."
+ },
+ {
+  "a": "ikDCZNgeOlI",
+  "b": "f8NqKg9_1m8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Different thumbnail, frames identical; same length."
+ },
+ {
+  "a": "jyXo9Sj-PtU",
+  "b": "hfIHuzoOM9I",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same ABC animation; frame at 1/2 slightly offset (HI vs IJ), otherwise identical."
+ },
+ {
+  "a": "7-ZeCF9A13U",
+  "b": "6eVCU9fgnlk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical; same length."
+ },
+ {
+  "a": "8-LQWeL4gYo",
+  "b": "XA9XTYIHW-U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Frames identical; same length."
+ },
+ {
+  "a": "fZj9BjH38NE",
+  "b": "GfGu_nEzVMc",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Same number train animation; A has a title banner on top, B has none and is 4 s longer, frames shifted."
+ },
+ {
+  "a": "w-9sSOoCS6w",
+  "b": "OjWyZJxXSzE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same Om Nom phonics series intro and end card, but different letter scenes and backgrounds."
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "a": "clCc4_2DKsU",
+  "b": "SyJ5LQm65sY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "two shorts from the baboon song: A shows crocodile/giraffe shots, B the baboon-tree and yellow close-up shots; different parts"
+ },
+ {
+  "a": "LY1oAC1nUaw",
+  "b": "_LGI6AUm4OM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "shorts cut from one farm song: A goat/duck/horse shots, B cow thought-bubble shots; no shared frames seen"
+ },
+ {
+  "a": "LY1oAC1nUaw",
+  "b": "yUX2ZEDSS9A",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "shorts from one farm song: A goat/duck/horse, B girl-with-cat, pig, cow shots; different parts"
+ },
+ {
+  "a": "vwYyu4GNSpw",
+  "b": "LY1oAC1nUaw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "shorts from one farm song: A girl-with-cat, pig, cow, B goat/duck/horse; different parts"
+ },
+ {
+  "a": "ye8dE0ql2hA",
+  "b": "SyJ5LQm65sY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "baboon song shorts; one yellow close-up shot shared, otherwise A giraffe/close-ups vs B baboon-tree shots"
+ }
+]

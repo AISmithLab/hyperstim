@@ -1,0 +1,72 @@
+[
+ {
+  "a": "oMzmrp5Kdo0",
+  "b": "YxuyOB2rOzY",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same plain Johny Johny shots; B has balloons added in some Johny shots, different color intros"
+ },
+ {
+  "a": "oMzmrp5Kdo0",
+  "b": "vHEmf54bEa4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared plain Johny Johny shot; B adds marble-run intro and balloon-decorated Johny shots"
+ },
+ {
+  "a": "r2kNBcY1FQ8",
+  "b": "8JANkT69mGY",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same Johny Johny segment; different intros (Wheels on the Bus vs Halloween lollipop, gumball kitchen)"
+ },
+ {
+  "a": "NHJbVdRbLqs",
+  "b": "LIY8eV3Vu9E",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same plain Johny shots; B has slime intro and balloon-decorated shots"
+ },
+ {
+  "a": "9vvpX0A0dVQ",
+  "b": "vHEmf54bEa4",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Christmas-decorated Johny Johny vs balloon-decorated Johny Johny; no exact matching shot seen"
+ },
+ {
+  "a": "8J1Np9-BHf0",
+  "b": "lAhOynYFxNI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "identical Johny Johny shots; B adds dinosaur intro, A longer compilation"
+ },
+ {
+  "a": "oMzmrp5Kdo0",
+  "b": "NHJbVdRbLqs",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same plain Johny Johny shots; different color intros (lollipops vs balloons)"
+ },
+ {
+  "a": "YxuyOB2rOzY",
+  "b": "9vvpX0A0dVQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Christmas-decorated Johny Johny vs balloon version; same crib set, no exact matching shot seen"
+ },
+ {
+  "a": "aY3WYLvRBFU",
+  "b": "MuG2xxW6_xY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same LooLoo baby character, different songs (ducks vs monkeys)"
+ },
+ {
+  "a": "4fTdmRQZ2y0",
+  "b": "MuG2xxW6_xY",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Five Little Monkeys, different animation and characters"
+ }
+]

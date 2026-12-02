@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hhnd2fq25UQ",
+  "b": "9lLNTWl6Qig",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Bugs Bunny Builders episodes; different scenes and characters"
+ },
+ {
+  "a": "PKRY5fQ6-2g",
+  "b": "2oDodsIs9Hs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same interview series format, different athletes"
+ },
+ {
+  "a": "WZLfdS3ZBHs",
+  "b": "w7QFYdZ86MY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same interview series format and Paris backdrop, different athletes"
+ },
+ {
+  "a": "NaIiW5m_p0M",
+  "b": "KLyxRJZJ5cM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Builders episodes: underwater scenes vs Japan city scenes"
+ },
+ {
+  "a": "NaIiW5m_p0M",
+  "b": "2sjzb4tWRPk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Builders episodes: underwater scenes vs China trip scenes"
+ },
+ {
+  "a": "uBjeBh4Nfz8",
+  "b": "KLyxRJZJ5cM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Builders episodes: painting with Sylvester vs Japan city scenes"
+ },
+ {
+  "a": "RZ_qXZyS3VM",
+  "b": "ZGDGDw5k3SY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Builders episodes: road roller job vs Halloween garage"
+ },
+ {
+  "a": "aKo2fnjfdWk",
+  "b": "PNMxWdCazdM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Builders episodes: rocket launch vs dim sum restaurant"
+ },
+ {
+  "a": "uCn4N3GIXRM",
+  "b": "YTDHcEJs684",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Tom & Jerry episodes; shared backyard set, different shots"
+ },
+ {
+  "a": "2vrspN8dnYo",
+  "b": "xq05Ev7xzAY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Builders episodes: beach party boat vs mini golf"
+ }
+]

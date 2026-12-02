@@ -1,0 +1,51 @@
+[
+ {
+  "a": "PqGyem_k_sw",
+  "b": "8oLq1hwlWcI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, similar shots, different length (266s vs 253s)"
+ },
+ {
+  "a": "w9oS2XpK3IY",
+  "b": "-RgWDMJ1tuA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "wjdOzqzOPXg",
+  "b": "GlZIlVCs7Y8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "Cii9vCXYgmI",
+  "b": "fKXvFwZay6M",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "two of four frames identical, others differ; same length"
+ },
+ {
+  "a": "DBvhTawmxw8",
+  "b": "vzFHTMftFrw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "wjdOzqzOPXg",
+  "b": "ghfzqijcf5Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "GlZIlVCs7Y8",
+  "b": "ghfzqijcf5Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ }
+]

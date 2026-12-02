@@ -1,0 +1,72 @@
+[
+ {
+  "a": "EBpsqNuscuw",
+  "b": "IIt9xt91TOQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same title; doctor/red woman split shared, other clips differ"
+ },
+ {
+  "a": "8GU5ABJSxTs",
+  "b": "EwgT90BhbBg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song, different mashup clips"
+ },
+ {
+  "a": "_NYl2F-mMII",
+  "b": "ZkweIdBN0hU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song; mostly different clips"
+ },
+ {
+  "a": "yh3LBh_Z6HA",
+  "b": "IIt9xt91TOQ",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song; different mashup clips"
+ },
+ {
+  "a": "urTWvGhIRcs",
+  "b": "g4XrvNfPltg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same title; astronaut/robot split clip identical in both, other clips differ"
+ },
+ {
+  "a": "hkQoSoaep6Y",
+  "b": "Kv7LKZzznew",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same title; kid clip shared, rest differs"
+ },
+ {
+  "a": "WYJ0T7yagWA",
+  "b": "AhR_7HxdB9Q",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Cartoon kitchen clip shared, rest differs"
+ },
+ {
+  "a": "qEFttLxjxhE",
+  "b": "9Rs6P5yJRLw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same title; same kid clips and 3D monkeys section, order shifted"
+ },
+ {
+  "a": "1ThrRS5q6Xc",
+  "b": "Kv7LKZzznew",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Doctor/red woman split clips in both, other shots differ"
+ },
+ {
+  "a": "r4tqYED8kzQ",
+  "b": "qEFttLxjxhE",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song, different mashup clips"
+ }
+]

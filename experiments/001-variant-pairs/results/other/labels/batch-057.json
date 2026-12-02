@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9xsFU4spLkA",
+  "b": "0z40F6cFQPY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode title and length; 1/4 frame identical, other frames differ (frame sampling may vary)"
+ },
+ {
+  "a": "RgHNQrUPJOk",
+  "b": "45CRTvMeQaA",
+  "label": "re-upload",
+  "confidence": 0.45,
+  "note": "same episode title and length, but no shown frames match"
+ },
+ {
+  "a": "Wom8joZaSBo",
+  "b": "6G05YqfEhlI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode title and length; 1/4 frame identical"
+ },
+ {
+  "a": "OQsI8vkMCdY",
+  "b": "6G05YqfEhlI",
+  "label": "re-upload",
+  "confidence": 0.45,
+  "note": "same episode title and length, but no shown frames match"
+ },
+ {
+  "a": "8PG6JrPvHRc",
+  "b": "6G05YqfEhlI",
+  "label": "re-upload",
+  "confidence": 0.45,
+  "note": "same episode title and length, but no shown frames match"
+ },
+ {
+  "a": "Wom8joZaSBo",
+  "b": "8PG6JrPvHRc",
+  "label": "re-upload",
+  "confidence": 0.45,
+  "note": "same episode title and length, but no shown frames match"
+ },
+ {
+  "a": "OQsI8vkMCdY",
+  "b": "8PG6JrPvHRc",
+  "label": "re-upload",
+  "confidence": 0.45,
+  "note": "same episode title and length, but no shown frames match"
+ },
+ {
+  "a": "opSim4BQ2X8",
+  "b": "9f82UlTbsz0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode title and length; 1/2 and 3/4 frames identical"
+ },
+ {
+  "a": "ABsvvR9tI6I",
+  "b": "de9bIponCqA",
+  "label": "re-upload",
+  "confidence": 0.4,
+  "note": "same episode title, length 1384 s both; frames don't match, B's frames look like episode 106"
+ },
+ {
+  "a": "AX5z8tG4ppA",
+  "b": "nZXgOkBY5PQ",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode title and length; A's thumbnail matches B's 1/2 frame"
+ }
+]

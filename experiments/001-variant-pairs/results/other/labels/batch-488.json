@@ -1,0 +1,12 @@
+[
+{"a":"4hiwnrof2wc","b":"bkmZdbKuMPM","label":"same-template","confidence":0.6,"note":"same party-song format and similar framing, but different characters and scenes in every frame"},
+{"a":"cwBrhUl3Kxc","b":"I4NbBZ0eNeI","label":"re-upload","confidence":0.9,"note":"all four frames identical, only title changed"},
+{"a":"HLCUfTVjznk","b":"Z5f2l4V0rqs","label":"re-edit","confidence":0.55,"note":"same rafting footage, B shorter (40 vs 55 s) with shots reordered, one new raft shot, one A shot missing"},
+{"a":"gHUriQcx6n0","b":"IoQqtujZaDA","label":"re-upload","confidence":0.9,"note":"all four frames identical"},
+{"a":"gJSPalFqaZo","b":"K2IxD9TLj-A","label":"re-upload","confidence":0.9,"note":"all four frames identical, new title"},
+{"a":"VRGvq5peBHc","b":"xOb4sL1w500","label":"re-edit","confidence":0.5,"note":"frames identical except the mom shot: heavy purple makeup eyes closed vs light makeup eyes open; maybe a patched shot"},
+{"a":"jGUQUPcoq3c","b":"mh3HzB02aHE","label":"same-template","confidence":0.6,"note":"same characters and park set, cowgirl dance vs parade; poses and shots differ"},
+{"a":"6ehW-7E53L0","b":"CgU6m5XDypQ","label":"same-template","confidence":0.65,"note":"two different fairy-tale song compilations of the series, no shared shots seen"},
+{"a":"GgkM0T7LsXw","b":"cy0_XJjk74U","label":"re-upload","confidence":0.9,"note":"all four frames identical"},
+{"a":"Ktz87jf77OY","b":"gG9mQ_VXzXk","label":"re-upload","confidence":0.9,"note":"all four frames identical"}
+]

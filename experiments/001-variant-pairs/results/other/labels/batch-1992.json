@@ -1,0 +1,72 @@
+[
+ {
+  "a": "D7A6Vzn7oso",
+  "b": "-PO5i8VduCA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same title and length, but all three frames show different shots (helmet boy/dog/worm vs bike girl/baby/dog nose); likely another cut"
+ },
+ {
+  "a": "D7A6Vzn7oso",
+  "b": "wKRWBcz_2fg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same title and length, frames show different shots (helmet boy/dog vs bike girl/baby); likely another cut of the song"
+ },
+ {
+  "a": "O4RopmUQUPY",
+  "b": "MIOFCEBr0cQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only title changed"
+ },
+ {
+  "a": "dDzLFxEbeI8",
+  "b": "e-h6YMgjGFE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same shots at 1/4 and 1/2; 3/4 differs (baby alone vs girl and baby), maybe reordered or offset"
+ },
+ {
+  "a": "Ket_5bINm2w",
+  "b": "rxziQnUCfqA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same shots, but the copy is zoomed/cropped closer (robot and girl framed tighter); no new look"
+ },
+ {
+  "a": "Ueq4xrRwIuM",
+  "b": "jT5li6Q0Eo0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical; title adds Christmas tags"
+ },
+ {
+  "a": "Jx6DsbBhzoQ",
+  "b": "ezA6TrbdfZE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and opening shots; 3/4 shows wide shot instead of close-up, maybe shots swapped"
+ },
+ {
+  "a": "xs6CvtZjohI",
+  "b": "fLbl53LT0aQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same shots, but 3/4 frame differs (baby at xylophone vs balloon); maybe shots reordered"
+ },
+ {
+  "a": "ODenF9I2c_4",
+  "b": "4rCpy_FMfaM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same shots at all frames; 1/4 differs slightly in moment; title adds Christmas tags"
+ },
+ {
+  "a": "9YUMI8FCN8o",
+  "b": "BL9qBgolOH4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same shots at 1/2 and 3/4; 1/4 moment slightly different; title adds Christmas tags"
+ }
+]

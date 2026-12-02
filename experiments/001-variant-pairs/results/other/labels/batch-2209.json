@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YNtKpwE1Pv4",
+  "b": "8zGbNOyOCXs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same hen counting animation, same look; B longer with outro reached earlier, cut differently"
+ },
+ {
+  "a": "Soa4S3gUMss",
+  "b": "KnpIosWkaPE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same title, length and frames; nothing visibly changed"
+ },
+ {
+  "a": "lR_D17KNFLI",
+  "b": "wSfnmNIr6wQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "App trailers on one template, different game content"
+ },
+ {
+  "a": "WOb60OcSsgU",
+  "b": "5NXEo3CgUCM",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Worksheet series sharing same stock footage of kids; different intro card and worksheets"
+ },
+ {
+  "a": "R8d9pQHtjAg",
+  "b": "64IKO5YacV8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Grade 2 worksheet lessons, same layout, different topic"
+ },
+ {
+  "a": "YCPxHiv1Fns",
+  "b": "evzlQJlyYVI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Read-aloud series, different books, same outro card"
+ },
+ {
+  "a": "GcqnFEMNnEw",
+  "b": "J6DNcGrZO-0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Easter DIY series, same intro card, different craft"
+ },
+ {
+  "a": "scNTOhI0dew",
+  "b": "SVV2MrWrv28",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Alphabet series, different letters"
+ },
+ {
+  "a": "-G0PS2KLnS8",
+  "b": "GkSoFt4uDQw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Worksheet series sharing same stock footage of kids; different intro card and worksheets"
+ },
+ {
+  "a": "nZxVRUqtSsw",
+  "b": "fPNfcAVzT-Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Phonics shorts on same frame template, different words"
+ }
+]

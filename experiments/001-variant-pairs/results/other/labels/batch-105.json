@@ -1,0 +1,72 @@
+[
+ {
+  "a": "o_OuzTWUG5s",
+  "b": "2nYlXYazWns",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bird clip style and length; frames show different birds at each point, likely reordered clips"
+ },
+ {
+  "a": "nq8iFCSUrMY",
+  "b": "2nYlXYazWns",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bird clip style and length; frames show different birds at each point, likely reordered clips"
+ },
+ {
+  "a": "O1LctIExUf8",
+  "b": "2nYlXYazWns",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bird clip style and length; frames show different birds at each point, likely reordered clips"
+ },
+ {
+  "a": "LIvJIkjLYcg",
+  "b": "2nYlXYazWns",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bird clip style and length; frames show different birds at each point, likely reordered clips"
+ },
+ {
+  "a": "D43RhQ3y92o",
+  "b": "2nYlXYazWns",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bird clip style and length; frames show different birds at each point, likely reordered clips"
+ },
+ {
+  "a": "3v2tHaKZO4M",
+  "b": "jQwM-yaYVHg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length; ocean-rainbow shot identical, other frames different weather scenes, likely reordered clips"
+ },
+ {
+  "a": "45Jc8XnuglA",
+  "b": "xnuUj1JObkw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail differs"
+ },
+ {
+  "a": "45Jc8XnuglA",
+  "b": "F5JeA5woRco",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same train shots and end grid; tram cutout replaced by live-action tram photo, freight label changed"
+ },
+ {
+  "a": "45Jc8XnuglA",
+  "b": "D9aF7EhQXzQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail differs"
+ },
+ {
+  "a": "7zpzQeK3W2c",
+  "b": "45Jc8XnuglA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same train shots and end grid; live-action tram shot vs tram cutout, freight label changed"
+ }
+]

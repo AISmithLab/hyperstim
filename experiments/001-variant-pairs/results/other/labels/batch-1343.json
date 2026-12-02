@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WW3GHrgUVk0",
+  "b": "5wFMwiopzrs",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ },
+ {
+  "a": "UP2Vd9fMOt4",
+  "b": "vUyPS-34AEc",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ },
+ {
+  "a": "yECdZPXNK0I",
+  "b": "aAvb6SPzYUo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ },
+ {
+  "a": "hkk7thM447o",
+  "b": "lpbHGs2Qooc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ },
+ {
+  "a": "2JxpqcOwVpI",
+  "b": "9wFuTWKmiSA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ },
+ {
+  "a": "CVpJZKenOgo",
+  "b": "X0hFtuUcWsw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same tune, Gecko's trucks vs Christmas Bobby bus; different shots"
+ },
+ {
+  "a": "yBdWgryykCo",
+  "b": "YaZ8JToWzjE",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ },
+ {
+  "a": "WW3GHrgUVk0",
+  "b": "Ixb965Qt6R8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ },
+ {
+  "a": "yECdZPXNK0I",
+  "b": "AMHkh-4X2qw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ },
+ {
+  "a": "2ifcLTiE7fE",
+  "b": "ioMz9rWXY2Q",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ }
+]

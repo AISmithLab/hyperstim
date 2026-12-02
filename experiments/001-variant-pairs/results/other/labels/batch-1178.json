@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0zoO3vIRS2s",
+  "b": "bm4V5iXQ_IU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different shorts of the planet series: space scene vs sports stadium"
+ },
+ {
+  "a": "vyt2OT0tj8A",
+  "b": "bm4V5iXQ_IU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different shorts: wooden stage singing Earth vs sports stadium"
+ },
+ {
+  "a": "GXXm8AYdl-c",
+  "b": "azmQN-R1y7M",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Planet Olympics long video vs soccer-field short; no matching shots seen"
+ },
+ {
+  "a": "YuKLXQitP_U",
+  "b": "M9YWIHSshPE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Halloween shorts: witch planet on broom vs Earth in castle, different content"
+ },
+ {
+  "a": "wbz2URqFokc",
+  "b": "0m4-HRV98Js",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Long size-comparison video vs short on same topic; short frames with real-photo backgrounds may be cut from it"
+ },
+ {
+  "a": "qu6oS8xOxHE",
+  "b": "x8t-D6q8jDs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Planet Order long video vs short version; similar space scenes, no exact shot match seen"
+ },
+ {
+  "a": "NfYZ1poI67A",
+  "b": "Dej-AIo3_pA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Planet Order Song long video vs short excerpt; same space style, lyric captions"
+ },
+ {
+  "a": "I31dYaVICCs",
+  "b": "BMRBnZib0QU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Planet School long vs short; same classroom set with desk and plant, short likely cut from long"
+ },
+ {
+  "a": "LYgtnDl3tcc",
+  "b": "EVOJ6ueFqts",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Planet Sports long vs short; both soccer field scenes, short likely excerpt"
+ },
+ {
+  "a": "QmJi89nSxI8",
+  "b": "I6JpfiyN3Z4",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Our Solar System long vs short; same space style, no clear matching shot"
+ }
+]

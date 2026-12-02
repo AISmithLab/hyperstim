@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_jhEAERN2OE",
+  "b": "CwIiW6W-o6M",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "0JGj6Pk9vLs",
+  "b": "e_8xiB78kQY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same Ten on the Shelf animation, frames match; thumbnail slightly differs"
+ },
+ {
+  "a": "NfoolX8Az_0",
+  "b": "_jhEAERN2OE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "HynGQgybqHc",
+  "b": "_jhEAERN2OE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "_jhEAERN2OE",
+  "b": "hnE69MEUOVs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "6vvst3luQeM",
+  "b": "QtgsfjHjVWw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same fruit song; plum shot similar but pear shelf scene differs and end card earlier; unclear"
+ },
+ {
+  "a": "4bNnePWBr6Q",
+  "b": "HynGQgybqHc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "brother verse (28s) vs baby verse (17s) on shared finger family template"
+ },
+ {
+  "a": "CqUao0TFaUw",
+  "b": "JsHjDoIEst4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same baby lollipop animation, frames identical; only title/thumbnail differ"
+ },
+ {
+  "a": "CqUao0TFaUw",
+  "b": "HynGQgybqHc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same baby lollipop animation, frames identical; only title/thumbnail differ"
+ },
+ {
+  "a": "7xuK58x2Vws",
+  "b": "NfoolX8Az_0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same brother lollipop animation in frames; only thumbnail differs"
+ }
+]

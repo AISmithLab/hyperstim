@@ -1,0 +1,72 @@
+[
+ {
+  "a": "3DZ6ujK8rrE",
+  "b": "rDdsV4K8GJE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a longer game show dance with Meekah; may reuse some dance footage from A, mostly different shots"
+ },
+ {
+  "a": "N6c71foUK6w",
+  "b": "a5yyqnsNSNM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi's Treehouse episodes, same set and hosts, different songs (speed vs dinosaur)"
+ },
+ {
+  "a": "QhgORhIMQYA",
+  "b": "pnYZDRIeJkk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same plane song; A is cartoon animation, B is mostly live-action footage"
+ },
+ {
+  "a": "jTlfkYEIe6M",
+  "b": "T1WDb7uJSLo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is 432 s vs 128 s and shares the face-in-circle shots; a longer version with much added"
+ },
+ {
+  "a": "adjUr_ArgNA",
+  "b": "C9LyZMWTIsA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same Recycling song, 1/2 and 3/4 frames identical; dropped Amazon Kids+ from title, new thumbnail"
+ },
+ {
+  "a": "i08kE4DYSIU",
+  "b": "TqCI_PE4NgY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same Excavator song, all frames identical; only title changed"
+ },
+ {
+  "a": "kFN_cHzHZFs",
+  "b": "GAY3Drhv_q8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same indoor playground footage at 1/2 and 3/4, B 13 s longer with a different 1/4 shot; maybe added shots"
+ },
+ {
+  "a": "IqjmkSt_EO4",
+  "b": "78SXm6DSRQg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Halloween party footage at 1/2, B has different transitions and thumbnail; 3 s longer"
+ },
+ {
+  "a": "eL0VpsCi8wQ",
+  "b": "SxfDdcL8TU0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Blippi/Meekah songs with similar length, different footage (ball pit vs snow day)"
+ },
+ {
+  "a": "uljbn6xeLks",
+  "b": "9xnMqJXZCd4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same animated short, identical frames; B 3 s longer, maybe added end"
+ }
+]

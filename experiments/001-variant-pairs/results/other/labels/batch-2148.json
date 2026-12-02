@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wKZk7LIVztA",
+  "b": "4bZUvLt1Ib0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames at all positions, same length"
+ },
+ {
+  "a": "Hvh-oQY6VmU",
+  "b": "S7wh1nOVjmg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames, same title and length; only thumbnail differs"
+ },
+ {
+  "a": "U2-HitWsMZs",
+  "b": "V8yEG1bNagM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same frames at 1/4, 1/2, 3/4; only thumbnail differs"
+ },
+ {
+  "a": "pycHjpTf9n8",
+  "b": "JrQxIYvCTLY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length; 3/4 frame identical but 1/4 and 1/2 show different shots"
+ },
+ {
+  "a": "WsCRkTuqOAM",
+  "b": "CpZOs5AOexo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same ice cream counting shots, B shorter (21 vs 28 s), likely cut down"
+ },
+ {
+  "a": "YERC-0_Z8CI",
+  "b": "zLry_LPeCBo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different good-habits shorts, different scenes"
+ },
+ {
+  "a": "LFeeOA2DWjQ",
+  "b": "9mtXDijDJYU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different good-habits shorts, different scenes"
+ },
+ {
+  "a": "LpIAFa9CWU8",
+  "b": "CS3419FQ0zs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different good-habits shorts, different scenes"
+ },
+ {
+  "a": "sZayaFm9KVs",
+  "b": "rNgmttRsmk8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different good-habits shorts, different scenes"
+ },
+ {
+  "a": "ijfCmazO8wA",
+  "b": "zLry_LPeCBo",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same library frames, same length; only thumbnail differs"
+ }
+]

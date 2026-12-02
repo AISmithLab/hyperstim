@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fMVSjPZcJ0g",
+  "b": "YRZ2z38R0Z0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song, shared bus set and bunny; different shots and lyric timing, horse swapped for elephant in other verse"
+ },
+ {
+  "a": "koQmBJMR1QI",
+  "b": "aWP8lXMNctU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same room set with bee and flower boat; some shots shared, B longer with other shots"
+ },
+ {
+  "a": "kHM1ykOuf8k",
+  "b": "nkFyXOQT1Ow",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song and characters; different shots (boy driving, bus vs elephant on playground)"
+ },
+ {
+  "a": "pxKmdMloW2I",
+  "b": "vEG4JfszGIE",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same ice cream song; A shows robots, B mostly girl close-ups; few shared shots"
+ },
+ {
+  "a": "Q0CVrbdGWuI",
+  "b": "YRZ2z38R0Z0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song, shared bus set and bunny; different shots and lyric timing"
+ },
+ {
+  "a": "xBnLzqe9c8I",
+  "b": "ywY3wQgoJXc",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "A is a 14-minute compilation sharing the lineup scene with B"
+ },
+ {
+  "a": "1lEFZQZTlhU",
+  "b": "KBJCfhj5PT8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same title; A robots and carrot bunny, B Halloween kids with ghost, different animation"
+ },
+ {
+  "a": "Gv2oJ_7_gCo",
+  "b": "PINHvWBEcO0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same bedtime set and boy in pajamas, similar shots in different order, B adds sad bear close-up"
+ },
+ {
+  "a": "MOUPgSlAACQ",
+  "b": "aWP8lXMNctU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same room set; A pink elephant and yellow egg, B bee and flowers"
+ },
+ {
+  "a": "nkFyXOQT1Ow",
+  "b": "8tmaO9iCuJU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same bus characters; Wheels vs Doors on the bus, different shots"
+ }
+]

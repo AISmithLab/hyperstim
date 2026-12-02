@@ -1,0 +1,72 @@
+[
+ {
+  "a": "E8AVqPmHyzg",
+  "b": "_YxVVt8TYwo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "hkOXxnnNLnU",
+  "b": "Gd4JtO3ivEQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "3f2W0871QoQ",
+  "b": "k98ndMQLpjw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "J6OZjt1Husc",
+  "b": "ZyMgQKBxPaM",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length, same chair-craft footage; one shot swapped (different doll scene vs Ken/Barbie with soda bottle)"
+ },
+ {
+  "a": "LYaWb9BrG9c",
+  "b": "3hxhGDuIgAw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same toy-organizer craft footage; B 5s longer with a different floor-toys shot at 1/4"
+ },
+ {
+  "a": "FIlBkL3ayes",
+  "b": "s8v329T0Q7k",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same emotion-faces and red slime footage; B 5s longer, likely added shots"
+ },
+ {
+  "a": "Yk8yNvbc8G4",
+  "b": "JQg2cbLiFCM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same nail-salon footage; B 8s shorter, cut down"
+ },
+ {
+  "a": "jQb5w5AVQy8",
+  "b": "TlyWyC3c_Rw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same M&M gift and card footage; B 5s shorter with some shots cut or reordered"
+ },
+ {
+  "a": "KMpe2WUFjKc",
+  "b": "XOgoUAvlj2s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "tqtHiH1TiI0",
+  "b": "52JHxsiutDw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same milk/cow craft footage; B 3s shorter, trimmed"
+ }
+]

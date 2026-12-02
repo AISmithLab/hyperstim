@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qVHkbS9HLg8",
+  "b": "cy0_XJjk74U",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same characters and room, different shots and song"
+ },
+ {
+  "a": "mh3HzB02aHE",
+  "b": "1BTMAxMZQ08",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "parade song with same costumes, different shots and lead girl"
+ },
+ {
+  "a": "Cgsnw9kvXmo",
+  "b": "v0dGM3xeKnc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "hot cross buns, different animation"
+ },
+ {
+  "a": "ML2O-SN64hY",
+  "b": "U0ld7iXuiZE",
+  "label": "captions",
+  "confidence": 0.8,
+  "note": "same shots; A adds on-screen joke text, B has none"
+ },
+ {
+  "a": "-lj3DGLqrDY",
+  "b": "HgRxDsNsVNg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "boo boo song, different animation and setting"
+ },
+ {
+  "a": "XxMVb5Mqfx4",
+  "b": "HtBteHasVAw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots at 1/2 and 3/4, different shot at 1/4 with caption; maybe recut or offset"
+ },
+ {
+  "a": "cHpaBcoQAuM",
+  "b": "lsdTKqLe2No",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "rain rain vs tears tears go away, same tune, different animation"
+ },
+ {
+  "a": "ftxHKYQROuo",
+  "b": "vUMjRGelp9A",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, small timing offsets"
+ },
+ {
+  "a": "lVxigCyFm7c",
+  "b": "85VHH1Zqj50",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, small pose offset at 1/4"
+ },
+ {
+  "a": "V3tSqrXUzms",
+  "b": "J84VXfCjDOc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Nb7RP5xSqrY",
+  "b": "RuXGaBjvdT0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, same length; one shot differs at 1/2 (tongue vs teeth), likely shots swapped or replaced"
+ },
+ {
+  "a": "NuXxByVCq1M",
+  "b": "tYACO58M5sk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only thumbnail and title code differ"
+ },
+ {
+  "a": "QDTwQJx7pvA",
+  "b": "jQwM-yaYVHg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length; 1/2 and 3/4 identical, 1/4 differs (tornado card vs scene), shots swapped or patched"
+ },
+ {
+  "a": "V4QF-ny1xp4",
+  "b": "lDzMBUVaqPc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "W-lLuUrPmLM",
+  "b": "nG9lBLkQNbQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "XJiEyuB4QnU",
+  "b": "tYACO58M5sk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length; 1/4 and 1/2 identical, 3/4 differs (sloth vs title card), shots reordered or swapped"
+ },
+ {
+  "a": "XgfaJJ7kKdE",
+  "b": "w5Yi0R4MVuw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "ZABrZISwDQo",
+  "b": "oJBfIL6ZB1g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; new thumbnail and slightly changed title"
+ },
+ {
+  "a": "bMVohjhYJYM",
+  "b": "wW0xwwFNMEM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "jQwM-yaYVHg",
+  "b": "bSG8ycDOhTY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only thumbnail and title code differ"
+ }
+]

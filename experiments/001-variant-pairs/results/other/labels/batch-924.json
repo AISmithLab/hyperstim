@@ -1,0 +1,44 @@
+[
+ {
+  "a": "JRiz_se-Ra4",
+  "b": "Wn53KYVB2OE",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same thumbnail and song, but all frames show different shots and settings"
+ },
+ {
+  "a": "BkmpcRcBV5k",
+  "b": "5OhHZqcs_qs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same thumbnail and end shot, different scenes at 1/4 and 1/2"
+ },
+ {
+  "a": "BkmpcRcBV5k",
+  "b": "RskSovpxIxU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same thumbnail and end shot, different classroom scenes at 1/4 and 1/2"
+ },
+ {
+  "a": "GObrKR7jQcA",
+  "b": "otvX6_gpNX0",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same thumbnail, different animation: dance floor vs paddling pool"
+ },
+ {
+  "a": "OFd_tDrRufw",
+  "b": "rI92sFYd1uo",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same thumbnail and song, different shots in all frames"
+ },
+ {
+  "a": "bFUwRK_BWtw",
+  "b": "SryzVbUUdEg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same thumbnail; one shared shot at 1/4, other frames differ"
+ }
+]

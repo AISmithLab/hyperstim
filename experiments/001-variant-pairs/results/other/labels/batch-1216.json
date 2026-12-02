@@ -1,0 +1,72 @@
+[
+ {
+  "a": "vvVMPfy-5Lg",
+  "b": "Oj_a98Q0mRQ",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different songs: rainbow colors vs ladybirds"
+ },
+ {
+  "a": "f5rpoxbWeOM",
+  "b": "aAZoEUEJHlU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, different thumbnail; published a minute apart, likely audio variant"
+ },
+ {
+  "a": "nLGQC3ESIyk",
+  "b": "OFzKCuI4PXY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Zed vs Zee version; first frames identical, 3/4 frame differs (Z letter vs animals)"
+ },
+ {
+  "a": "eFOu-RPXxi4",
+  "b": "xsYWsYPA4fE",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different songs: getting dressed vs number 4"
+ },
+ {
+  "a": "9lh9aLVlWuA",
+  "b": "WPIyYWUTqXs",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs with the same cat and mouse characters"
+ },
+ {
+  "a": "7d5M9_5h6Ts",
+  "b": "bj23SApUxPM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same bus song and city assets, but different shots in each frame"
+ },
+ {
+  "a": "vt36CGLZVrQ",
+  "b": "DZwXA0UoQBQ",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same bus shots and poses; B adds snowy streets, winter decor and changed bus interior"
+ },
+ {
+  "a": "OtiMJlLzbZk",
+  "b": "zKF97IQ4nV0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; Zed version differs only in audio"
+ },
+ {
+  "a": "YhMU4rWkWw8",
+  "b": "DqIRzBbFklo",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; Zed version differs only in audio"
+ },
+ {
+  "a": "xsYWsYPA4fE",
+  "b": "NAb3OcoO_Tc",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different songs: number 4 vs skip to my lou"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "VKIJ9GpBJf8",
+  "b": "M_17Uesbfs0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "JkGlWL_5kZw",
+  "b": "DFZAwqxawTg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same host, different content"
+ },
+ {
+  "a": "86Y0p-2GdQo",
+  "b": "nJTtLxczksI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same footage in all frames"
+ },
+ {
+  "a": "T0zaXYVsOxs",
+  "b": "aEADGLy3MkY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "_oYx9d1JWgY",
+  "b": "_ADZ7D9d7RU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "_oYx9d1JWgY",
+  "b": "8nq6kkFCpXA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "1wU8saECCo8",
+  "b": "O8kE6bcRSu0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared What's that sound shots and dino; B blurred/altered, Blippi vs Meekah"
+ },
+ {
+  "a": "_ADZ7D9d7RU",
+  "b": "8nq6kkFCpXA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "2u9BgmZSUVQ",
+  "b": "DyIAzq40tgY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "ucsuKmSUksc",
+  "b": "VIr35JS0qXc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ }
+]

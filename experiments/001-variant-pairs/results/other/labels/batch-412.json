@@ -1,0 +1,16 @@
+[
+ {
+  "a": "IuoiQsu45fM",
+  "b": "MqHGD_jnicM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames at all positions, same title, length differs by 1 s"
+ },
+ {
+  "a": "Y3PF__T8TI0",
+  "b": "tx3AG3UhRqw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dear Baby series; same format with text overlays, different footage and text"
+ }
+]

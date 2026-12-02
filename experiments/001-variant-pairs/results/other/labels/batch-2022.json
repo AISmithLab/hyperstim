@@ -1,0 +1,23 @@
+[
+ {
+  "a": "ilNgZWX6O_8",
+  "b": "Ka2NflQp01s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "live-action finger family toy video format, Hello Kitty vs Sofia toys; different footage"
+ },
+ {
+  "a": "cWqejcpD8I4",
+  "b": "RbMjH27kwgY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Play-Doh paint palette color videos; similar set-up but different footage and toys"
+ },
+ {
+  "a": "ARkTDkgy2zA",
+  "b": "6YUIMJ5na-I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "live-action body paint finger family, princess vs superhero toppers; different footage"
+ }
+]

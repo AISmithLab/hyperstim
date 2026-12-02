@@ -1,0 +1,8 @@
+[
+ {"a": "k4c1yx3j56Y", "b": "Img5B5-UC3A", "label": "same-template", "confidence": 0.55, "note": "Tayo toy play videos; amusement park playset vs bus garage playset, different footage seen"},
+ {"a": "EoMNT1TlxGE", "b": "-Rxb6E5n9Pc", "label": "shared-segments", "confidence": 0.75, "note": "B is the same birthday animation with bonus dance party footage added (longer version)"},
+ {"a": "-d5BXe7Inic", "b": "Qyp0nOnUHSE", "label": "same-template", "confidence": 0.8, "note": "toy play episodes with channel intro; different toys"},
+ {"a": "3Y4fzcwsCH8", "b": "V9BxrFh2tio", "label": "same-template", "confidence": 0.75, "note": "toy birthday cake videos; different cake sets and footage, B with child"},
+ {"a": "9fE5C656VlE", "b": "bCz8k8FjTg4", "label": "same-template", "confidence": 0.8, "note": "Spanish color-learning toy episodes; Paw Patrol vs Peppa Pig toys, different footage"},
+ {"a": "9fE5C656VlE", "b": "edaH5zyDTcY", "label": "same-template", "confidence": 0.75, "note": "Spanish color-learning toy episodes; different Paw Patrol/PJ Masks footage"}
+]

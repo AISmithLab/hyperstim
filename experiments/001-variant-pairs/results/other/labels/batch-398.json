@@ -1,0 +1,65 @@
+[
+ {
+  "a": "gq-XPlENAwg",
+  "b": "JdCjsqqXgMI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Nomad Kids \"where is my\" series; different scenes and characters in all frames"
+ },
+ {
+  "a": "gq-XPlENAwg",
+  "b": "4xs-HERTgbs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; different story and shots"
+ },
+ {
+  "a": "4xs-HERTgbs",
+  "b": "JdCjsqqXgMI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; different story and shots"
+ },
+ {
+  "a": "NGRRhDEGRxw",
+  "b": "uHBdsbmDX94",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same characters; rescue theme vs superhero kitchen story, no shared shots seen"
+ },
+ {
+  "a": "1963RaqNaXg",
+  "b": "JdCjsqqXgMI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template; different scenes throughout"
+ },
+ {
+  "a": "gq-XPlENAwg",
+  "b": "8VkYmZcEGl0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same characters; different story and shots"
+ },
+ {
+  "a": "_hfycnGxNFM",
+  "b": "tCeyGXJm6Io",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "PJ Masks short clips, different episodes; only shared Disney Junior end screen"
+ },
+ {
+  "a": "ZiaM_LA1fvk",
+  "b": "7HAgm9nLtRE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Roadster Racers episode clips; shared show branding only"
+ },
+ {
+  "a": "7HAgm9nLtRE",
+  "b": "XRwphKKtMCA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Roadster Racers clips (golf vs jungle); shared branding only"
+ }
+]

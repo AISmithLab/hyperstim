@@ -1,0 +1,44 @@
+[
+ {
+  "a": "lIdBkW_Aoc8",
+  "b": "y838QNcu7EI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same girl clip, slime shots differ"
+ },
+ {
+  "a": "J2frL5kQURk",
+  "b": "M0NhDD4iqiE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "M0NhDD4iqiE",
+  "b": "kPf9DLxTv6M",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "some same Barbie clips reused"
+ },
+ {
+  "a": "VwhNUcFEJSA",
+  "b": "STv0MSpiJGc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different content"
+ },
+ {
+  "a": "o7fUzUpFt-E",
+  "b": "Uc6UhH1rmUY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "oDxvTxmNoc0",
+  "b": "6DqJ_Obo_Wo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wCc1XyprU8c",
+  "b": "CWWb0fVHAdE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Bluey episodes"
+ },
+ {
+  "a": "0FbANjIJIEk",
+  "b": "8yNckemwVDU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baking with Bluey series, different character cookie"
+ },
+ {
+  "a": "FLfr8TLixp0",
+  "b": "PwdLk--eGc8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; thumbnail has FULL MINISODE badge"
+ },
+ {
+  "a": "L3mMInn8jXo",
+  "b": "fjAQ7Y-hQ6g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Bluey episodes"
+ },
+ {
+  "a": "pUIc4a5Rjk8",
+  "b": "p__DLTPPUtM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Bluey episodes"
+ },
+ {
+  "a": "K3ItU4Xgk5E",
+  "b": "ys_TEX1ysJw",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "both from Helicopter episode; highlight shows different scenes"
+ },
+ {
+  "a": "Q8-zWHdNIoE",
+  "b": "vC2ly7Ijo5E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baking with Bluey series, different character cookie"
+ },
+ {
+  "a": "FHvnq7uBoM8",
+  "b": "0-NMQJZDwcI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Bluey minisodes"
+ },
+ {
+  "a": "YvXvfgYKNEc",
+  "b": "fjAQ7Y-hQ6g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Bluey season 2 highlights"
+ },
+ {
+  "a": "-ZjhRZdNDkY",
+  "b": "QJnEcivvavE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Bluey episodes"
+ }
+]

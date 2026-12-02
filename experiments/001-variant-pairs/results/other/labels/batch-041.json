@@ -1,0 +1,15 @@
+[
+ {"a": "SOztqnzdr40", "b": "TCaIAZABlVs", "label": "re-skin", "confidence": 0.55, "note": "same car wash shot at 1/2 and thumbnail; 1/4 and 3/4 shots swapped or redrawn"},
+ {"a": "VVXJNX_WF2U", "b": "TCaIAZABlVs", "label": "re-skin", "confidence": 0.55, "note": "same car wash shot at 1/2 and thumbnail; 1/4 and 3/4 shots swapped or redrawn"},
+ {"a": "ZWXLldXbms8", "b": "UdGDpaIY-e8", "label": "re-upload", "confidence": 0.8, "note": "all frames identical, near-equal length; only title changed"},
+ {"a": "ZWXLldXbms8", "b": "z0RIKRbiq2k", "label": "re-skin", "confidence": 0.6, "note": "1/4 and 1/2 identical; 3/4 shot swapped for a sun scene"},
+ {"a": "ZWXLldXbms8", "b": "a9KZOS1yukI", "label": "re-skin", "confidence": 0.5, "note": "1/4 identical; 1/2 redrawn in bathroom with combs, 3/4 swapped for sun scene"},
+ {"a": "jUKWINXfLXU", "b": "aGQZm-gSwe4", "label": "re-skin", "confidence": 0.6, "note": "same bus interior shot with added ring effects; bus redrawn; 3/4 different characters"},
+ {"a": "bxOnFJv0ttw", "b": "eCnWw0eUlNo", "label": "re-upload", "confidence": 0.8, "note": "all frames identical, near-equal length; only title changed"},
+ {"a": "fFN2BYiz1zY", "b": "e0Qm21St9uI", "label": "re-skin", "confidence": 0.6, "note": "same cake and bathroom shots, ribbon removed; 3/4 shot swapped"},
+ {"a": "obhQrMsk_28", "b": "eCnWw0eUlNo", "label": "re-upload", "confidence": 0.75, "note": "all frames identical, near-equal length; only title changed"},
+ {"a": "rNZLWCc_pOk", "b": "-oK6KQu6QY4", "label": "re-skin", "confidence": 0.6, "note": "1/2 and 3/4 identical; 1/4 house shot swapped for cats on pink background"},
+ {"a": "-oK6KQu6QY4", "b": "z0RIKRbiq2k", "label": "re-skin", "confidence": 0.55, "note": "1/2 identical; 1/4 and 3/4 shots swapped (house, sun scene)"},
+ {"a": "-oK6KQu6QY4", "b": "UdGDpaIY-e8", "label": "re-skin", "confidence": 0.6, "note": "1/2 and 3/4 identical; 1/4 shot swapped for house scene"},
+ {"a": "-oK6KQu6QY4", "b": "Hk4-Gmk2m4g", "label": "re-skin", "confidence": 0.6, "note": "1/2 and 3/4 identical; 1/4 shot swapped for house scene"}
+]

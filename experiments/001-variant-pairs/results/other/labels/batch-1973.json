@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NZYfGtokXYo",
+  "b": "4UjAQ6iVp9Y",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Peppa Pig story clips, same Clip template"
+ },
+ {
+  "a": "4UjAQ6iVp9Y",
+  "b": "vSfLE3bAN44",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Peppa Pig story clips, same Clip template"
+ },
+ {
+  "a": "mWAw6a86RU4",
+  "b": "GiOtAXwC01U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Peppa Pig story clips, same Clip template"
+ },
+ {
+  "a": "mWAw6a86RU4",
+  "b": "re-UtFzPPQk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Peppa Pig story clips, same Clip template"
+ },
+ {
+  "a": "0V3z2ZjJfBU",
+  "b": "rlhJ8oe0a80",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same Bath Time Song, same length and bath shots; one frame differs (painting vs classroom), maybe shots swapped"
+ },
+ {
+  "a": "PlKLETWDcJI",
+  "b": "YjXlUijYPc8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Peppa Pig story clips, same Clip template"
+ },
+ {
+  "a": "z9gx_MEcuNI",
+  "b": "feRJnB6OBIg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Peppa Pig story clips (ballet vs princess bedtime)"
+ },
+ {
+  "a": "6M3my4H9r_I",
+  "b": "z3iHdMItkT8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Peppa Pig shorts with the same vertical blurred-border format"
+ },
+ {
+  "a": "2-vyvo12sec",
+  "b": "GILp6OYqqf8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Peppa Pig clips (pancakes vs picnic)"
+ },
+ {
+  "a": "yT8rNmomhHQ",
+  "b": "cZuhli-Msdc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Peppa Pig story clips, same Clip template"
+ }
+]

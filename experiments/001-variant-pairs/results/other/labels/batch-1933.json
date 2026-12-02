@@ -1,0 +1,12 @@
+[
+{"a":"8A3biQvMaO8","b":"Rdt3yhWPH00","label":"re-upload","confidence":0.6,"note":"same footage and intro; B 2s shorter, 3/4 frame at slightly different moment"},
+{"a":"IKt_uKrLfPA","b":"qbfJAKn2pDE","label":"re-upload","confidence":0.85,"note":"identical frames and length, only title changed"},
+{"a":"IeK2dl0d1iU","b":"UBeXTzs7chM","label":"re-upload","confidence":0.6,"note":"same footage; B 4s longer, 1/2 frame slightly shifted, maybe end card"},
+{"a":"LQK9RxB8peA","b":"9empNZJDRbY","label":"re-upload","confidence":0.55,"note":"same episode; 1/2 frame differs (wide vs close shot), 2s longer; maybe small re-cut"},
+{"a":"IeK2dl0d1iU","b":"Jkd-5DUYxB0","label":"re-upload","confidence":0.8,"note":"all frames identical; 4s longer, likely end card"},
+{"a":"myVvAtAUcQs","b":"Gs8Ev6wM5u4","label":"re-upload","confidence":0.85,"note":"identical short, only title changed"},
+{"a":"cvekexAaDpg","b":"BZ6Fk7LG5hw","label":"re-upload","confidence":0.85,"note":"identical short, only title changed"},
+{"a":"1XsJN55iSy0","b":"kyRg_tw93XM","label":"re-edit","confidence":0.55,"note":"same short, same length; 3/4 frame differs (candy bowl shot vs close-up), maybe shots swapped"},
+{"a":"JSx4AQSWF8c","b":"6G7r5q1HX_8","label":"re-upload","confidence":0.85,"note":"identical short, only title changed"},
+{"a":"B3OaVKcPRgQ","b":"MaLtFjhVlEs","label":"same-template","confidence":0.85,"note":"Morphle toy adventures series, different toys and content"}
+]

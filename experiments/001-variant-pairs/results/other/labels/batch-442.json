@@ -1,0 +1,72 @@
+[
+ {
+  "a": "bdzW69WIn5o",
+  "b": "pWpHMscvdSQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different sneak peeks from one series"
+ },
+ {
+  "a": "Tbb8s1xSWVg",
+  "b": "ImHPcyhpegs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different T.O.T.S. clips"
+ },
+ {
+  "a": "iC_S0_MqL00",
+  "b": "32ouomXpJTU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "YpF8ZrWfRnI",
+  "b": "nFKoa59wI48",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "QHb3rvJFqUU",
+  "b": "fY89OX7DHcs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "6tCtsui7jOw",
+  "b": "2x2dDKLCj9w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same pie-making footage, B cut differently with witch scenes, 12 s shorter"
+ },
+ {
+  "a": "9Y5dMY5tNNQ",
+  "b": "Du4oti_2AGM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "lullaby series template, different characters"
+ },
+ {
+  "a": "moPX_9NYM3A",
+  "b": "DvctJenVtH8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "Dyt5iYq3UPw",
+  "b": "2Yqqe6monNo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "spot the difference game, easy vs hard rounds"
+ },
+ {
+  "a": "4hMxHR_4tYA",
+  "b": "4-SLeF14j2E",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different episodes of one series"
+ }
+]

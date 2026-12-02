@@ -1,0 +1,72 @@
+[
+ {
+  "a": "D43RhQ3y92o",
+  "b": "_OZjAYLSBFc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length bird slideshow; no shared frame at 1/4-3/4 (eagle/duck/turkey vs peacock/pigeon/canary), likely same clips reordered"
+ },
+ {
+  "a": "D43RhQ3y92o",
+  "b": "MqQVq-x9ctY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length bird slideshow; no shared frame at 1/4-3/4 (eagle/duck/turkey vs peacock/pigeon/canary), likely same clips reordered"
+ },
+ {
+  "a": "Dq0FmT9i54E",
+  "b": "MDO7b4pwT5k",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All three frames identical; only thumbnail and title code differ"
+ },
+ {
+  "a": "wCgV7hyVtA8",
+  "b": "FzXgd0DfUOw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same-length sea animal slideshow; same turtle shot at 1/4, later frames show different animals, clips likely reordered"
+ },
+ {
+  "a": "itQxlzkHrcE",
+  "b": "FzXgd0DfUOw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same-length sea animal slideshow; same turtle shot at 1/4, later frames show different animals, clips likely reordered"
+ },
+ {
+  "a": "GGcxCEBTMA8",
+  "b": "FzXgd0DfUOw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same-length sea animal slideshow; same turtle shot at 1/4, later frames show different animals, clips likely reordered"
+ },
+ {
+  "a": "GGcxCEBTMA8",
+  "b": "fxhS87diRXY",
+  "label": "re-edit",
+  "confidence": 0.62,
+  "note": "Same slideshow clips; turtle and orca shots identical, 3/4 shows a different animal, segments reordered"
+ },
+ {
+  "a": "GGcxCEBTMA8",
+  "b": "ZVRZaF2VEZE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same-length sea animal slideshow; same turtle shot at 1/4, later frames show different animals, clips likely reordered"
+ },
+ {
+  "a": "I8SHfqPUWsA",
+  "b": "IglfkV0V2Lo",
+  "label": "re-edit",
+  "confidence": 0.62,
+  "note": "Same beetle and bedbug shots at 1/4, 1/2; 3/4 differs (collage vs snake), clips reordered"
+ },
+ {
+  "a": "zMSXW4rtTEo",
+  "b": "KYci04pKgXQ",
+  "label": "re-edit",
+  "confidence": 0.62,
+  "note": "Same shark and turtle shots at 1/4, 1/2; 3/4 differs (angelfish vs clownfish), clips reordered"
+ }
+]

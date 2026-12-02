@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fzx0AX1xN0s",
+  "b": "vYCRKskj_I4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same length; new title"
+ },
+ {
+  "a": "JEzUUHKtpAE",
+  "b": "PeToJkfIu3M",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same length; new title"
+ },
+ {
+  "a": "pmpFgx4HT_A",
+  "b": "BgtFGI1GZTk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same length; new title"
+ },
+ {
+  "a": "VuJTYmkyq30",
+  "b": "1YHpZmcOCyE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same length; new title"
+ },
+ {
+  "a": "X0AxCPmJ_MI",
+  "b": "fU_RqPu-Q6Y",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same length; new title"
+ },
+ {
+  "a": "KGRsiqNELG0",
+  "b": "ePt8Y7xmgNk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same length; new title"
+ },
+ {
+  "a": "Sw4rMoXM9Hc",
+  "b": "hI0EFxFY_8Y",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same length; new title"
+ },
+ {
+  "a": "ukZeeXdniHY",
+  "b": "5jketiS7CpI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same length; new title"
+ },
+ {
+  "a": "X0AxCPmJ_MI",
+  "b": "EAOl1bzBsx0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same length; new title"
+ },
+ {
+  "a": "sxArvfhVVPw",
+  "b": "K7fBnubf70w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length; 1/2 and 3/4 identical, 1/4 shows a different shot (princess scene) and new thumbnail"
+ }
+]

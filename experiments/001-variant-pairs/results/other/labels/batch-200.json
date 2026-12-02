@@ -1,0 +1,72 @@
+[
+ {
+  "a": "oU1-v1uqn-8",
+  "b": "MArDwqXhhCg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Ramadan Lesson episodes 24 and 29; same title card style, different story and scenes."
+ },
+ {
+  "a": "lNP_QsSQkoA",
+  "b": "IL-IJOYg6GE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Muhammad story episodes 2 and 30; shared series intro and recurring rabbit library scene, different story."
+ },
+ {
+  "a": "oPENjZ7D8pY",
+  "b": "dMknMYH0TBI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Quran Journey Tafsir for two different surahs; same template, different animation."
+ },
+ {
+  "a": "lNP_QsSQkoA",
+  "b": "opijK69R7o0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Muhammad story episodes 2 and 3; same series template, different scenes."
+ },
+ {
+  "a": "VPrROFaLoEA",
+  "b": "3Tfnt-DafPM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Muhammad story episodes 8 and 23; same series template, different story scenes."
+ },
+ {
+  "a": "opijK69R7o0",
+  "b": "IL-IJOYg6GE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Episodes 3 and 30; both include the recurring rabbit library segment, otherwise different story."
+ },
+ {
+  "a": "f59ktgGYw_w",
+  "b": "ZBff8J75s7c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Episodes 14 and 18; recurring rabbit library scene in A, different story scenes."
+ },
+ {
+  "a": "lNP_QsSQkoA",
+  "b": "laEQTyDFs-A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Episodes 2 and 24; same series template, different scenes."
+ },
+ {
+  "a": "NfOZSx0TdXs",
+  "b": "cKgzI4216D0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Kids Quran Tafsir for Surah Nasr vs Surah Quraish; same template, different animation."
+ },
+ {
+  "a": "cBJDiDGYo4g",
+  "b": "z_nwy7NpMl0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "World Tragedies episodes 2 and 3; shared Quran book scene, otherwise different content."
+ }
+]

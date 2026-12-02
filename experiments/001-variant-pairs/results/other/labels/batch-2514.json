@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ieeBFEJwxRw",
+  "b": "qGWZNUKzy94",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Bluey vs Paw Patrol count-to-100, same format; characters swapped, unsure of shared timing"
+ },
+ {
+  "a": "meKC93cHhjY",
+  "b": "kFYw3xbLOo8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "TS9yPWkO7nQ",
+  "b": "YSCzV6Yy_Sc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "DXZj4UpMdsU",
+  "b": "4Pn2f9WAr7o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "WtjZ34Y3uAI",
+  "b": "R3sfCXGBFk0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "rX9px9JpKWc",
+  "b": "3POFyEGFOF4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "OPS04A5Baxc",
+  "b": "xZCciasBK10",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "xZCciasBK10",
+  "b": "V2tM6_Pcn9o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "Bv1hWiT6dT4",
+  "b": "KaJKCO7zdt8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "KaJKCO7zdt8",
+  "b": "IRsS-UUUhqI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same hunt shots redrawn (duck pile vs ring pile, RUN), Mickey vs Sonic characters"
+ }
+]

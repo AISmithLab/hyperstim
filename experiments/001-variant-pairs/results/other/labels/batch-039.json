@@ -1,0 +1,20 @@
+[
+ {"a": "5gP3m3W4rTQ", "b": "BRG_Sew_iw4", "label": "re-skin", "confidence": 0.55, "note": "same thumb, 1/2 and 3/4 shots; 1/4 shot swapped (farm vs cats at window); likely re-edit"},
+ {"a": "7viU-KPVKR8", "b": "z0RIKRbiq2k", "label": "re-skin", "confidence": 0.55, "note": "same shots at 1/4 and 1/2; 3/4 shot swapped (sun and cloud vs two cats)"},
+ {"a": "7viU-KPVKR8", "b": "a9KZOS1yukI", "label": "same-song", "confidence": 0.5, "note": "same song; only 1/4 house shot shared, 1/2 and 3/4 differ"},
+ {"a": "7viU-KPVKR8", "b": "UdGDpaIY-e8", "label": "re-upload", "confidence": 0.6, "note": "same frames, small timing offset, 2 s shorter; nothing visibly changed"},
+ {"a": "7viU-KPVKR8", "b": "Hk4-Gmk2m4g", "label": "re-upload", "confidence": 0.6, "note": "same frames, small timing offset, 2 s shorter; nothing visibly changed"},
+ {"a": "TJhZYcLOI2M", "b": "8xBg0ubJM9s", "label": "same-song", "confidence": 0.6, "note": "same song and characters, different shots at 1/4, 1/2, 3/4"},
+ {"a": "A-BJkBTt6oE", "b": "L6hQJh6Ezis", "label": "same-song", "confidence": 0.6, "note": "same song and thumbnail, different shots in all frames"},
+ {"a": "GrNAQOEjtDk", "b": "MGtu5FRZEVw", "label": "same-song", "confidence": 0.55, "note": "same song, different shots order; glasses-cat close-up appears in both at different points"},
+ {"a": "XZpvRP5yXkM", "b": "JN6Ug1iDgQE", "label": "same-song", "confidence": 0.6, "note": "same song and thumbnail, different shots in all frames"},
+ {"a": "KB9pdS2kTA0", "b": "g8vuRtMQWW8", "label": "same-song", "confidence": 0.6, "note": "same song and thumbnail, different shots in all frames"},
+ {"a": "dgvg2yBPX24", "b": "KB9pdS2kTA0", "label": "same-song", "confidence": 0.5, "note": "1/4 stool shot shared, 1/2 and 3/4 different shots"},
+ {"a": "yMkDqP2LhsA", "b": "L6hQJh6Ezis", "label": "same-song", "confidence": 0.6, "note": "same song and thumbnail, different shots in all frames"},
+ {"a": "XZpvRP5yXkM", "b": "8xBg0ubJM9s", "label": "same-song", "confidence": 0.6, "note": "same song and thumbnail, different shots in all frames"},
+ {"a": "KB9pdS2kTA0", "b": "0N3GRTOJLnU", "label": "re-upload", "confidence": 0.5, "note": "same shots throughout; donut appears at 1/4 in B, likely timing offset; 2 s longer"},
+ {"a": "KB9pdS2kTA0", "b": "4V3Z64jxWkY", "label": "re-upload", "confidence": 0.6, "note": "same shots throughout, small timing offset, 2 s longer"},
+ {"a": "TJhZYcLOI2M", "b": "JN6Ug1iDgQE", "label": "same-song", "confidence": 0.6, "note": "same song and thumbnail, different shots in all frames"},
+ {"a": "KB9pdS2kTA0", "b": "L6hQJh6Ezis", "label": "re-upload", "confidence": 0.6, "note": "same shots throughout, small timing offset, 2 s longer"},
+ {"a": "kkMgF01OJ1k", "b": "UdGDpaIY-e8", "label": "re-upload", "confidence": 0.65, "note": "same frames throughout, small timing offset, 2 s longer"}
+]

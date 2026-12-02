@@ -1,0 +1,58 @@
+[
+ {
+  "a": "Nw_L75J5_R0",
+  "b": "IEUswtTTP2o",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames at 1/4, 1/2, 3/4; new thumbnail and title"
+ },
+ {
+  "a": "EAtYlGL6ff4",
+  "b": "TdXNQ9rNhtY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames incl. captions; new thumbnail and title"
+ },
+ {
+  "a": "kKxEGVW83BY",
+  "b": "QgkuLv21AyY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same title and length but different still images and captions; likely another part of the story"
+ },
+ {
+  "a": "KHkJw-ZwJCM",
+  "b": "-rovKiN9SbY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "ocean-theme ABC series, different letters"
+ },
+ {
+  "a": "tTiSnPhcIPM",
+  "b": "jxMspQZJRcg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "2D ABC series, different letters"
+ },
+ {
+  "a": "jllC5_PclnU",
+  "b": "2bN24fuslDA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy-box ABC series, different letters"
+ },
+ {
+  "a": "t4H5dWfjAOQ",
+  "b": "jxMspQZJRcg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Q and O shots identical at same times; last part differs (S vs PQRST), B covers more letters"
+ },
+ {
+  "a": "_KH_yZGjx-U",
+  "b": "3J4tPkPIhgM",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same letters G-N, B circus-themed cards with new art; slideshow, different timing"
+ }
+]

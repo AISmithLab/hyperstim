@@ -1,0 +1,72 @@
+[
+ {
+  "a": "PoWla82jXIc",
+  "b": "xEy_2tscOn8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same clip, identical frames throughout"
+ },
+ {
+  "a": "2-vyvo12sec",
+  "b": "z9gx_MEcuNI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Peppa Pig episode clips on the channel's clip template"
+ },
+ {
+  "a": "8SCj_tMbxts",
+  "b": "vSfLE3bAN44",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Peppa Pig episode clips on the channel's clip template"
+ },
+ {
+  "a": "HTqDh1htWmA",
+  "b": "Rhxfr8Uk9Gw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Peppa Pig episode clips on the channel's clip template"
+ },
+ {
+  "a": "GILp6OYqqf8",
+  "b": "zsH_SqlzNKg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Peppa Pig episode clips on the channel's clip template"
+ },
+ {
+  "a": "GILp6OYqqf8",
+  "b": "tqU62vGgYnw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Peppa Pig episode clips on the channel's clip template"
+ },
+ {
+  "a": "XcEQhLjPbPM",
+  "b": "KtSTZ1c4Va4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Peppa Pig episode clips on the channel's clip template"
+ },
+ {
+  "a": "NZYfGtokXYo",
+  "b": "YjXlUijYPc8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Peppa Pig episode clips on the channel's clip template"
+ },
+ {
+  "a": "2-vyvo12sec",
+  "b": "zsH_SqlzNKg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Peppa Pig episode clips on the channel's clip template"
+ },
+ {
+  "a": "O8KQpY4LFs0",
+  "b": "yT8rNmomhHQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Peppa Pig episode clips on the channel's clip template"
+ }
+]

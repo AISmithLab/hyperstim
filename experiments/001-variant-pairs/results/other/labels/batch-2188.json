@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZgMbXNwAffg",
+  "b": "uXS2gyg9aYw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same circus alphabet template, N-T vs U-Z; only a shared review card"
+ },
+ {
+  "a": "xrQ5PzjfkQo",
+  "b": "m9qr2jPuZJA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same alphabet template, farm G-O vs music band A-G; different letters and art"
+ },
+ {
+  "a": "jxMspQZJRcg",
+  "b": "-0qGl8bOcUs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "2D O-Y vs ocean Y-Z revision; different letters and art"
+ },
+ {
+  "a": "jxMspQZJRcg",
+  "b": "3gjkFnQtPEc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "2D O-Y vs farm Y-Z revision; different letters and art"
+ },
+ {
+  "a": "wKnASXC2Dik",
+  "b": "7gzrrthorPo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "dino O-U vs blur U-Z theme; different letters"
+ },
+ {
+  "a": "wKnASXC2Dik",
+  "b": "QDS4ebOlE0w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "dino O-U vs toy box U-Z; different letters"
+ },
+ {
+  "a": "wKnASXC2Dik",
+  "b": "ZgMbXNwAffg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "dino O-U vs circus N-T; overlapping letters (R rabbit) redrawn in new theme, timing differs"
+ },
+ {
+  "a": "7gzrrthorPo",
+  "b": "QDS4ebOlE0w",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same letters U-Z, blur vs toy box theme; new art, letters at different times; shared zebra clip"
+ },
+ {
+  "a": "LTqKSAlceoo",
+  "b": "xrQ5PzjfkQo",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same letters G-O, winter vs farm theme; new art, timing offset by a letter"
+ },
+ {
+  "a": "vNYKhEWMue4",
+  "b": "m9qr2jPuZJA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same letters A-G, 2D vs music band theme; new art, different letters at same times"
+ }
+]

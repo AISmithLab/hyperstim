@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pycHjpTf9n8",
+  "b": "xOOYrm5mLI0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Both on not opening the door to strangers, but different scenes: raccoon kid at door vs peephole view of other characters"
+ },
+ {
+  "a": "1RUff6EjZwI",
+  "b": "rNgmttRsmk8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Good-habits shorts: toys mess vs trash can, different scenes"
+ },
+ {
+  "a": "S-Z1gKQREZg",
+  "b": "2z-2VxQA9h8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Mermaid beach story vs sheriff day routine, different animation"
+ },
+ {
+  "a": "JrQxIYvCTLY",
+  "b": "xOOYrm5mLI0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Both on strangers at the door, but wolf burglar scenes vs peephole view, different animation"
+ },
+ {
+  "a": "fXplPYhoCIo",
+  "b": "7lLmpPM0avY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Both on sharing, but pizza and pie scenes vs car and market scenes, different animation"
+ },
+ {
+  "a": "7NV9rHZnj5k",
+  "b": "l5dT5Se4TEc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Both on sharing, park walk scenes vs indoor and police car scenes, different animation"
+ },
+ {
+  "a": "qeIR4A1bs3k",
+  "b": "YkxDeqJBwTk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cold drinks vs manhole covers, different safety stories"
+ },
+ {
+  "a": "HXQVIyeusL4",
+  "b": "Tax9qerNjWo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Bath time vs painting with Dobie, different content"
+ },
+ {
+  "a": "2G0AwR3I90U",
+  "b": "JcgZ14zrp2Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Snacks in bed vs going to bed early, different scenes"
+ },
+ {
+  "a": "_WwUGnMWcNk",
+  "b": "_HLNDMkuunY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Keepy uppy game vs soccer, different scenes and characters"
+ }
+]

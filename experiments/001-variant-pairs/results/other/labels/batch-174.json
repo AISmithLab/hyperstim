@@ -1,0 +1,51 @@
+[
+ {
+  "a": "1YLS9pqPoDo",
+  "b": "AUGzEdfO5RM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different content"
+ },
+ {
+  "a": "AUGzEdfO5RM",
+  "b": "g-Lz9tAH_9c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different content"
+ },
+ {
+  "a": "AUGzEdfO5RM",
+  "b": "QWnntnw_v1Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different content"
+ },
+ {
+  "a": "9MTbmhdBBbo",
+  "b": "jm8JTZpBxZg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "big box of fun series, different toys; B also has live-action city footage"
+ },
+ {
+  "a": "U2Xkrljqgrg",
+  "b": "90LfdWhiosk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical vertical frames, same title and length"
+ },
+ {
+  "a": "oZffyvHzma8",
+  "b": "QtdExMLMaLA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different content"
+ },
+ {
+  "a": "PhqehRzMpbs",
+  "b": "P8WqQM35ZGY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different content"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a":"GqNJSBXXUqU","b":"GsK1btQYRwE","label":"re-skin","confidence":0.5,"note":"same thumbnail and length; frames show same performers over different backgrounds, poses don't clearly match"},
+{"a":"tKjuGnc2IDQ","b":"fOEzZuOWJ5U","label":"same-song","confidence":0.8,"note":"same song and barn set, different performer (red hair vs black hair)"},
+{"a":"lI3TNBQVZ7U","b":"tuh-ERtW720","label":"same-song","confidence":0.8,"note":"Christmas finger family, different performers and backgrounds"},
+{"a":"nZrCNXeARZI","b":"1xURi-9-SUA","label":"same-template","confidence":0.6,"note":"family finger song vs animal finger song, same performer, different sets"},
+{"a":"5ItrgYEyQ6g","b":"MKK9P8RiCJU","label":"same-song","confidence":0.7,"note":"funny face song, different performers and scenes"},
+{"a":"abze7FrtV8g","b":"4aV9JP8nnug","label":"same-song","confidence":0.7,"note":"floor is lava song; futuristic city vs lava cave, different shots"},
+{"a":"RZm3hX5aHBo","b":"wN9aumEWrNc","label":"same-song","confidence":0.7,"note":"copy me song, different performers and scenes"},
+{"a":"OnQuoWzSW3g","b":"BmnHiXvqOh0","label":"same-song","confidence":0.7,"note":"here you are song, different shots and length"},
+{"a":"1xURi-9-SUA","b":"tKjuGnc2IDQ","label":"same-song","confidence":0.75,"note":"animal finger family, different performers, barn set shared"},
+{"a":"AwsC_NN34pU","b":"VG6g84JIunE","label":"same-song","confidence":0.5,"note":"draw me song, same cast and length, frames show different shots"}
+]

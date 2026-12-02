@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-DLXAVMZb6k",
+  "b": "NKcl1rilcHw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same-length compilation; two frames match, 3/4 shows a different episode"
+ },
+ {
+  "a": "B7Qh4Rmd2JU",
+  "b": "3P8OWRvy8fQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "qCJGQ9dheDo",
+  "b": "iK8EEycHfNo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same-length compilation; 1/2 matches, other episodes differ"
+ },
+ {
+  "a": "tFQa902nX9k",
+  "b": "-DLXAVMZb6k",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "compilations sharing one shot, different lengths and episodes"
+ },
+ {
+  "a": "PF_Gog_hudA",
+  "b": "-DLXAVMZb6k",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "compilations with shared Knock Knock episode, other frames differ"
+ },
+ {
+  "a": "qzqA0Ulbsec",
+  "b": "xOcfntbdNlY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "compilations share the elephant shot and balloon episode; other parts differ"
+ },
+ {
+  "a": "kisaEBRF1y4",
+  "b": "-DLXAVMZb6k",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 frames identical, 1/4 differs; reordered compilation"
+ },
+ {
+  "a": "uBVTlAu4j_Q",
+  "b": "17lqokwCgtw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 frames identical, 1/4 differs; reordered compilation"
+ },
+ {
+  "a": "mleXAtZclQ4",
+  "b": "9G4qYKAhG28",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Maisy compilations, no matching frames"
+ },
+ {
+  "a": "mleXAtZclQ4",
+  "b": "9NRO5f491MY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Maisy compilations, no matching frames"
+ }
+]

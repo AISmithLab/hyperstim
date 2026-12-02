@@ -1,0 +1,625 @@
+[
+ {
+  "a": "HDXfYo9vxxg",
+  "b": "TE_durpgxsY",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode title, one or two frames match, others offset"
+ },
+ {
+  "a": "3oMyrAMvxAE",
+  "b": "h1_Ztsp4WIo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "EbrdgBGGRbI",
+  "b": "r_szBs3P1FY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "halkNjw81tA",
+  "b": "olRaYdesvpE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "-9WsziQEtus",
+  "b": "Kkrj9aRvCUU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes; only the recurring tower establishing shot is shared"
+ },
+ {
+  "a": "MA7R9WVlb54",
+  "b": "4jbOqjCc5WQ",
+  "label": "re-upload",
+  "confidence": 0.45,
+  "note": "kitchen and muffin scenes look the same though titles differ; frames offset"
+ },
+ {
+  "a": "T3AGuBoZe0c",
+  "b": "whgf_q7AvZk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "Gget5TT4Qvc",
+  "b": "DJVwiQr5bsA",
+  "label": "re-upload",
+  "confidence": 0.4,
+  "note": "same title and length but frames differ; possibly different timing or segment order"
+ },
+ {
+  "a": "Gsr7AulLq0M",
+  "b": "vN5qnERKXyQ",
+  "label": "re-upload",
+  "confidence": 0.4,
+  "note": "same title and length but frames differ; possibly different timing or segment order"
+ },
+ {
+  "a": "Gsr7AulLq0M",
+  "b": "ez8JfHY7wec",
+  "label": "re-upload",
+  "confidence": 0.4,
+  "note": "same title and length but frames differ; possibly different timing or segment order"
+ },
+ {
+  "a": "-lbNSs7-Xb4",
+  "b": "PUPgCwC6ApA",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "-lbNSs7-Xb4",
+  "b": "JbEW7ZZncx0",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "-lbNSs7-Xb4",
+  "b": "A6qmvEky60c",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "HXQ8ghvy6oA",
+  "b": "0TuF2sK4HE8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "1cy7iW-IWkA",
+  "b": "0TuF2sK4HE8",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode title, shared tower and veggie-shop scenes, frames offset"
+ },
+ {
+  "a": "1cy7iW-IWkA",
+  "b": "5Aiz_p95OVQ",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode title, shared tower and veggie-shop scenes, frames offset"
+ },
+ {
+  "a": "3oMyrAMvxAE",
+  "b": "halkNjw81tA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "3oMyrAMvxAE",
+  "b": "aCv3w0TsVCM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "3oMyrAMvxAE",
+  "b": "ZxSs--Ii70g",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "HXQ8ghvy6oA",
+  "b": "5Aiz_p95OVQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "7LMuDdHYyHY",
+  "b": "NG2_5qIgDOo",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "iwIyj4LCEZE",
+  "b": "A6qmvEky60c",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "eLjaJ5QdIMY",
+  "b": "A6qmvEky60c",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "Kkrj9aRvCUU",
+  "b": "DgfSMNfb4FQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "fgkEeMhFwFE",
+  "b": "Dy5fQRbjcw0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "EbrdgBGGRbI",
+  "b": "halkNjw81tA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "GtKq-Idtggw",
+  "b": "fgkEeMhFwFE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, most frames match, one frame offset"
+ },
+ {
+  "a": "GtKq-Idtggw",
+  "b": "HXQ8ghvy6oA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "HXQ8ghvy6oA",
+  "b": "gUWTdQEb0fU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "iwIyj4LCEZE",
+  "b": "JbEW7ZZncx0",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "eLjaJ5QdIMY",
+  "b": "JbEW7ZZncx0",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "MA7R9WVlb54",
+  "b": "lbqhE9CXKG8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same story title, frames differ; A seems to hold a different muffin story"
+ },
+ {
+  "a": "iwIyj4LCEZE",
+  "b": "PUPgCwC6ApA",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "eLjaJ5QdIMY",
+  "b": "PUPgCwC6ApA",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "r_szBs3P1FY",
+  "b": "ZxSs--Ii70g",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "h1_Ztsp4WIo",
+  "b": "ZxSs--Ii70g",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "aCv3w0TsVCM",
+  "b": "halkNjw81tA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "h1_Ztsp4WIo",
+  "b": "aCv3w0TsVCM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "h1_Ztsp4WIo",
+  "b": "halkNjw81tA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "r_szBs3P1FY",
+  "b": "halkNjw81tA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "-lbNSs7-Xb4",
+  "b": "NG2_5qIgDOo",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "1cy7iW-IWkA",
+  "b": "gUWTdQEb0fU",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode title, shared tower and veggie-shop scenes, frames offset"
+ },
+ {
+  "a": "iwIyj4LCEZE",
+  "b": "NG2_5qIgDOo",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "eLjaJ5QdIMY",
+  "b": "NG2_5qIgDOo",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "0SMBSRRHn9c",
+  "b": "AjxQoqL88_8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "3oMyrAMvxAE",
+  "b": "r_szBs3P1FY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "EbrdgBGGRbI",
+  "b": "h1_Ztsp4WIo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "h1_Ztsp4WIo",
+  "b": "r_szBs3P1FY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "DgfSMNfb4FQ",
+  "b": "AjxQoqL88_8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "Dy5fQRbjcw0",
+  "b": "L5dwSOSlRFw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "EbrdgBGGRbI",
+  "b": "ZxSs--Ii70g",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "s5FmQKwCZNc",
+  "b": "aCv3w0TsVCM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the same series; shared sets and characters, different footage"
+ },
+ {
+  "a": "-E7PWisIgxQ",
+  "b": "DqtB3YIEktU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, most frames match, one frame offset"
+ },
+ {
+  "a": "iwIyj4LCEZE",
+  "b": "-lbNSs7-Xb4",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, most frames match, one frame offset"
+ },
+ {
+  "a": "eLjaJ5QdIMY",
+  "b": "-lbNSs7-Xb4",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, most frames match, one frame offset"
+ },
+ {
+  "a": "05AQmGd9o3U",
+  "b": "zi2bqyYnxB8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, frames match apart from small offset near end"
+ },
+ {
+  "a": "mgw3YXb56cA",
+  "b": "05AQmGd9o3U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "bhmBujAMN1o",
+  "b": "05AQmGd9o3U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "IcJfVrB5cz4",
+  "b": "05AQmGd9o3U",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, frames match apart from small offset near end"
+ },
+ {
+  "a": "Tm53sThVYMs",
+  "b": "05TaUpu-Jtk",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "0SMBSRRHn9c",
+  "b": "EnabXyOVmMA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "2vIZE6dXyuk",
+  "b": "n91vvLSzG6s",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode title, one or two frames match, others offset"
+ },
+ {
+  "a": "35P2y1Kl8lw",
+  "b": "wIUqSqMC3wA",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode title, one or two frames match, others offset"
+ },
+ {
+  "a": "754Dcz45Wbk",
+  "b": "35P2y1Kl8lw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "3AWVSm7ZRHo",
+  "b": "3Ival0DXjA0",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, most frames match, one frame offset"
+ },
+ {
+  "a": "LuvgZf1SQmo",
+  "b": "4bgofu2QfIQ",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "4jOWz2j2kmI",
+  "b": "ddQGAFLx4Pg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "754Dcz45Wbk",
+  "b": "wIUqSqMC3wA",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode title, one or two frames match, others offset"
+ },
+ {
+  "a": "7NrP70xkQsg",
+  "b": "sIgIyD7noH4",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode title, one or two frames match, others offset"
+ },
+ {
+  "a": "lCU-oJecPfQ",
+  "b": "7NrP70xkQsg",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, most frames match, one frame offset"
+ },
+ {
+  "a": "TE_durpgxsY",
+  "b": "7NrP70xkQsg",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, most frames match, one frame offset"
+ },
+ {
+  "a": "88OV-mDZhes",
+  "b": "UDKKZcCHmHE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "9Px-O8-8fkM",
+  "b": "GMw-gZKItLQ",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "A6qmvEky60c",
+  "b": "PUPgCwC6ApA",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "A6qmvEky60c",
+  "b": "JbEW7ZZncx0",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "AjxQoqL88_8",
+  "b": "L5dwSOSlRFw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "DgfSMNfb4FQ",
+  "b": "Dy5fQRbjcw0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, frames match apart from small offset near end"
+ },
+ {
+  "a": "EbrdgBGGRbI",
+  "b": "olRaYdesvpE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, most frames match, one frame offset"
+ },
+ {
+  "a": "EbrdgBGGRbI",
+  "b": "aCv3w0TsVCM",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "GWDH-dBCr18",
+  "b": "keI0naiJi_w",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, frames match apart from small offset near end"
+ },
+ {
+  "a": "IcJfVrB5cz4",
+  "b": "zi2bqyYnxB8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, frames match apart from small offset near end"
+ },
+ {
+  "a": "IcJfVrB5cz4",
+  "b": "mgw3YXb56cA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, frames match apart from small offset near end"
+ },
+ {
+  "a": "IcJfVrB5cz4",
+  "b": "bhmBujAMN1o",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, frames match apart from small offset near end"
+ },
+ {
+  "a": "PUPgCwC6ApA",
+  "b": "JbEW7ZZncx0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "z9BZHv8uMfE",
+  "b": "KaIw_dud2Gc",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, most frames match, one frame offset"
+ },
+ {
+  "a": "rHQHLqNFhh8",
+  "b": "KaIw_dud2Gc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, frames match; thumbnail or title differs"
+ },
+ {
+  "a": "LghsUUvN-QY",
+  "b": "lPfMsG5sUAY",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, most frames match, one frame offset"
+ },
+ {
+  "a": "LghsUUvN-QY",
+  "b": "Vaq6lQZLbZI",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode, frames offset by a few seconds; same scenes appear"
+ },
+ {
+  "a": "MA7R9WVlb54",
+  "b": "b_El5ecFUaA",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same story title, frames differ; A seems to hold a different muffin story"
+ }
+]

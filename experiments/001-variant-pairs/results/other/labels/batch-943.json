@@ -1,0 +1,23 @@
+[
+ {
+  "a": "cAeczbS0DQw",
+  "b": "GsaiQjHX6LI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same thumbnail and song; A shows different characters and rooms (red-haired girl, boy with headphones)"
+ },
+ {
+  "a": "hBkN-v17HOE",
+  "b": "VHNmyrV3QUk",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same thumbnail and characters; frames show different shots; B 5 s shorter, maybe recut"
+ },
+ {
+  "a": "0jG-cF51_iY",
+  "b": "xG9MQsyaBB4",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same thumbnail, same characters and sets; frames show different shots; B 5 s shorter"
+ }
+]

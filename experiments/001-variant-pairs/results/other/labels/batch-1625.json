@@ -1,0 +1,72 @@
+[
+ {
+  "a": "avQpTvP3F28",
+  "b": "JI6tatrAUEk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail and story, but none of the frames match; B adds a third sibling, likely remade animation"
+ },
+ {
+  "a": "-g2874ll-jk",
+  "b": "aOPgPD_oIlQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout; only title and date differ"
+ },
+ {
+  "a": "lhH7bT8W5AI",
+  "b": "IWzt00ywxiQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout; only title differs"
+ },
+ {
+  "a": "ShbYSnrcMZQ",
+  "b": "aOPgPD_oIlQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout; only title differs"
+ },
+ {
+  "a": "dVMz6BTfpv0",
+  "b": "bTT9pIZLv28",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same shots in same order; tiny timing difference at 1/2"
+ },
+ {
+  "a": "2fzrhw9IKsc",
+  "b": "1DY3grLpO5U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same opening shots, but 1/2 and 3/4 show different shots (red-haired adult vs yo-yo close-up); possibly different ending"
+ },
+ {
+  "a": "uCWsjtka_mw",
+  "b": "4NFNL9TEzsw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout; only title differs"
+ },
+ {
+  "a": "A2wfOQkeQrg",
+  "b": "6n9cSiJYxlA",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout; only title differs"
+ },
+ {
+  "a": "RbCy9bvrkKs",
+  "b": "_q5GhV1C10I",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and 1/2 shot; 1/4 and 3/4 show other shots of same scenes, possibly reordered"
+ },
+ {
+  "a": "fdb-rZhezOM",
+  "b": "bSBtJGXJXGw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; only thumbnail caption differs"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uDE3yHjCovE",
+  "b": "XUHlSeSv_YM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same read-aloud format on white fur, different books (Paw Patrol vs Peppa Pig); not the same footage"
+ },
+ {
+  "a": "EM9gv_OIrS4",
+  "b": "Wgawku9eHBA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same Peppa treasury book, different stories (Ambulance vs Long Train); different pages filmed"
+ },
+ {
+  "a": "p04r8rtTj_U",
+  "b": "QRqHRfy3RiU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same Mandy Mouse story, same yellow frame template; pages and hand positions look different, possibly separate footage"
+ },
+ {
+  "a": "HJACyXpR94k",
+  "b": "Wgawku9eHBA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same Peppa treasury, different stories (Mandy Mouse vs Long Train); different pages"
+ },
+ {
+  "a": "Pl0aIrQtAJk",
+  "b": "5sWK4ELBuQQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same Baby Shark Potty Time book, different pages shown; orange frame same, caption color differs"
+ },
+ {
+  "a": "5JRCDT_UJH4",
+  "b": "b1k4QOvZgUA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same Minnie book, different pages shown in the purple frame template"
+ },
+ {
+  "a": "s_mprUcwVoY",
+  "b": "Rf0KazpRa4w",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same Amazing Animals book, different pages (bird vs frog) in same green frame"
+ },
+ {
+  "a": "sogTbu4foUc",
+  "b": "VxCTpUTJqDc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Hush-a-Bye Baby Shark page filmed, same length and day; frames look the same, look unchanged"
+ },
+ {
+  "a": "26gNLzvpPPg",
+  "b": "pbkCSOk1Mb8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same Trip to London story, different footage and page; A adds bubble logo card, caption color differs"
+ },
+ {
+  "a": "hM03ZH5SoUY",
+  "b": "aWbJTYjuXSE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same Amazing Animals book, different pages (tiger vs elephant) in same green frame"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1tZuYmcIHTI",
+  "b": "CRArKOxl5pE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same-length 25-min compilations, likely same songs reordered; no sampled frame matches"
+ },
+ {
+  "a": "3NjD0otxD0k",
+  "b": "Qy5AB7PmuTc",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "both likely the same farm animation after different live studio openings (puppets vs violin); no sampled frame match"
+ },
+ {
+  "a": "1tZuYmcIHTI",
+  "b": "i5cb1RTOevw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same-length 25-min compilations, likely same songs reordered; no sampled frame matches"
+ },
+ {
+  "a": "N7JHiSVhMzo",
+  "b": "dB2K8xXjKaU",
+  "label": "new-intro",
+  "confidence": 0.75,
+  "note": "B adds a live studio violin opening; jungle animation frames identical"
+ },
+ {
+  "a": "ONrijR3XOHE",
+  "b": "Qy5AB7PmuTc",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "different live studio openings, likely same farm animation after; no sampled frame match"
+ },
+ {
+  "a": "mVktEUKBAfQ",
+  "b": "PckDYwhglP0",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "same-length 20-min compilation, two of three frames identical, middle differs: songs reordered"
+ },
+ {
+  "a": "t3FevssK_Tw",
+  "b": "Qy5AB7PmuTc",
+  "label": "new-intro",
+  "confidence": 0.75,
+  "note": "B adds a live studio violin opening; scarecrow and tractor animation identical"
+ },
+ {
+  "a": "4EgSgwbjn6w",
+  "b": "uZN2Y6SbFQU",
+  "label": "new-intro",
+  "confidence": 0.75,
+  "note": "B adds a live studio opening; bakery animation frames identical"
+ },
+ {
+  "a": "t3FevssK_Tw",
+  "b": "ONrijR3XOHE",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "B adds a long live studio opening, then farm animation; no sampled frame match"
+ },
+ {
+  "a": "VcF76iWHrPA",
+  "b": "yV6GCxwJfP8",
+  "label": "new-intro",
+  "confidence": 0.75,
+  "note": "B adds a live studio opening; duck pond animation frames identical"
+ }
+]

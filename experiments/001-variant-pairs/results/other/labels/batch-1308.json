@@ -1,0 +1,58 @@
+[
+ {
+  "a": "1dhzPuT6jm0",
+  "b": "NtUSMBzacQ0",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "0KXtxIiQ7gk",
+  "b": "NKAookrRV4s",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "NtUSMBzacQ0",
+  "b": "oWbY5EKys60",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "0KXtxIiQ7gk",
+  "b": "oWbY5EKys60",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "1dhzPuT6jm0",
+  "b": "0KXtxIiQ7gk",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "0KXtxIiQ7gk",
+  "b": "qE5HEeoVGb0",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "beaUUPPUT2Y",
+  "b": "qE5HEeoVGb0",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "0KXtxIiQ7gk",
+  "b": "6KXX6fCKWes",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ }
+]

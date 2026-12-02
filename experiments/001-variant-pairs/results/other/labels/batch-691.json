@@ -1,0 +1,23 @@
+[
+ {
+  "a": "_192ibdNOyw",
+  "b": "-g10fBMRypA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same title, length and frames; only thumbnail differs"
+ },
+ {
+  "a": "wiVXbHG49rY",
+  "b": "YJSNu7PQVyg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same channel format and characters, different scenes and content"
+ },
+ {
+  "a": "HiQAXm1aqCE",
+  "b": "KmzN3nDPuEE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same channel format and characters, different scenes and content"
+ }
+]

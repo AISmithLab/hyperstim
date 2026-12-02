@@ -1,0 +1,72 @@
+[
+ {
+  "a": "utCiQUMgJcw",
+  "b": "1oIdcfMaCpI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same tablet app demo setup, different sound and words on screen"
+ },
+ {
+  "a": "abB7f1eE4_E",
+  "b": "Hk-mTT8Mr-4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same spelling lesson layout and presenter, different words (nest vs ten)"
+ },
+ {
+  "a": "H7TIQOjf3Zs",
+  "b": "ra7Xc0QUkoY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same Ms Sam spelling template, different words (tent, clap vs frog, bend)"
+ },
+ {
+  "a": "xdQO-v5qROI",
+  "b": "DaV0mug3OXo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same tablet app demo, different word exercises and scenes"
+ },
+ {
+  "a": "x3iygIbB5Mg",
+  "b": "1oIdcfMaCpI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same tablet app demo setup, different letters and words shown"
+ },
+ {
+  "a": "utCiQUMgJcw",
+  "b": "x3iygIbB5Mg",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "frames look identical: same hand poses, same screens and background letters; titles differ"
+ },
+ {
+  "a": "bSxZHJmHEdI",
+  "b": "lUc78g540A8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same app screen layout, different sound sets and words (arise vs rigid)"
+ },
+ {
+  "a": "43Kjrzjf7zo",
+  "b": "K-2Yzt6NcUI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same word-list layout, different CVC words (cot/cub vs dad/den)"
+ },
+ {
+  "a": "zWuThmxvPfg",
+  "b": "K-2Yzt6NcUI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different border color and different CVC word lists"
+ },
+ {
+  "a": "mnhot0t9D9w",
+  "b": "oIcUE1ozJZM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same app recording format, different exercises and scenes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "p5BrD4XccuE",
+  "b": "vOntq69639Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, new title"
+ },
+ {
+  "a": "cMITpWQE8a8",
+  "b": "FvDa8TGpgW0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, new title"
+ },
+ {
+  "a": "q44GjkEoblM",
+  "b": "gbTA96ygIQk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, new title"
+ },
+ {
+  "a": "xrgxm90Nq5Y",
+  "b": "6cM9398E8a8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, new title"
+ },
+ {
+  "a": "OV86ItfWEng",
+  "b": "5jm0BaVB0j0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "sw1HfYbeKPo",
+  "b": "9MKM5rMkW9Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, new title"
+ },
+ {
+  "a": "4M1kZGZ9Dgs",
+  "b": "PCHX3-ocCU4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "vzdN_Bq8j48",
+  "b": "h7Cqc9CKvLE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same toy footage at 1/2 and 3/4; 1/4 shot differs (gems vs hay maze), maybe shot swapped"
+ },
+ {
+  "a": "-VfHvDHGHKY",
+  "b": "PCHX3-ocCU4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and length; only thumbnail differs"
+ },
+ {
+  "a": "7mLPY02ZuwU",
+  "b": "_lejYM7PsHw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, new title"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "YP6EfXEu5DI",
+  "b": "qX1o0PtjPKA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "58s short vs 600s Halloween video; witch planet in forest, lighting differs"
+ },
+ {
+  "a": "oLnEUjrAqhA",
+  "b": "oDIh3Xlnkzs",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Size comparison video vs planet sports short; different shots"
+ },
+ {
+  "a": "YP6EfXEu5DI",
+  "b": "TnkSR8Rpb8o",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "59s short from the 600s Halloween video; same witch planet flying shot"
+ },
+ {
+  "a": "s1Xo6h0kYHU",
+  "b": "oDIh3Xlnkzs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same sports-ball series; different planets and scenes"
+ }
+]

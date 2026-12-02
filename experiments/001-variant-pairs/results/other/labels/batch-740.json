@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gh2Cbihee-k",
+  "b": "CBbVIua-lDs",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same memory-game animation and Blippi poses, card faces dinosaurs vs vehicles, bunting added; may be just same template"
+ },
+ {
+  "a": "7Hc5QbREGzU",
+  "b": "hXniV1KeQ4w",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same ball-pit guessing setup, different toys found and different shots"
+ },
+ {
+  "a": "jhiSIi40tLA",
+  "b": "iTWdU0Z4hRA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames at 1/4, 1/2, 3/4 identical; only thumbnail differs"
+ },
+ {
+  "a": "cf-2bHo8b-Q",
+  "b": "biHXNd6a0Jk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; title differs"
+ },
+ {
+  "a": "ghiABl02bUI",
+  "b": "m9LdDSeQI9s",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sanrio episodes on same series template"
+ },
+ {
+  "a": "_lejYM7PsHw",
+  "b": "3b01DCY9Up4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; title differs"
+ },
+ {
+  "a": "m9LdDSeQI9s",
+  "b": "mCDLPeOBoyk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sanrio episodes on same series template"
+ },
+ {
+  "a": "6sRA3w_iAg0",
+  "b": "VBZUNzrP02g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sanrio episodes on same series template"
+ },
+ {
+  "a": "onrYy2lK8NY",
+  "b": "3aUznR3U5U0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical despite Halloween vs video game titles"
+ },
+ {
+  "a": "ik3hqxEsNMQ",
+  "b": "CKGwRrS4Hy8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; title differs"
+ }
+]

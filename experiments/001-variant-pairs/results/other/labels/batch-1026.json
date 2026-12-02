@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TXHniFwJIic",
+  "b": "gus0M0xN2qw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same Magic Museum set and host, different poses in every frame; series episodes"
+ },
+ {
+  "a": "KQ-NGPCAxz8",
+  "b": "PA8RdF6Ytc4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same 76 s length, same host and both backgrounds, but frames show different moments; maybe reordered cuts"
+ },
+ {
+  "a": "Mk44bBayu98",
+  "b": "hEnd0jPkunQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and style, different pose (turtle vs dog)"
+ },
+ {
+  "a": "S4-sXY47JCE",
+  "b": "slGjpFYWWOA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Animal Crossing series shorts, same host, different backgrounds and poses"
+ },
+ {
+  "a": "jDvHinRqU9o",
+  "b": "F_WC2bFxe5c",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: fish pose vs archer pose"
+ },
+ {
+  "a": "xW4aqoFR1-U",
+  "b": "G1RHWYMrnO8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same set, outfit and end card; different caption text and moments; possibly same footage cut differently"
+ },
+ {
+  "a": "5L0hUa8Wolw",
+  "b": "U8QoeGZ_uyY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same mummy dance set and outfit, similar moves; B 4 s longer with host talking segment"
+ },
+ {
+  "a": "s8JvVoES7kM",
+  "b": "gMUEBb8sj8I",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same footage and poses; B adds on-screen text ('LET'S...') and is 5 s shorter"
+ },
+ {
+  "a": "KCq6_YshxbE",
+  "b": "gMUEBb8sj8I",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same footage and poses; B adds on-screen text ('LET'S...') and is 5 s shorter"
+ },
+ {
+  "a": "MYfmNWvNz0A",
+  "b": "GwnoqVr5_vY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Moana vs Frozen themed yoga shorts, different costume and set"
+ }
+]

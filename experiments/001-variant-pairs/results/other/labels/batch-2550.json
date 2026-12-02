@@ -1,0 +1,72 @@
+[
+ {
+  "a": "I2LjgFwrojU",
+  "b": "22PflavfwLw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different poem"
+ },
+ {
+  "a": "u1lK9ikQtzc",
+  "b": "gvM5zEZ2c3c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different poem"
+ },
+ {
+  "a": "u1lK9ikQtzc",
+  "b": "LH0klLom6ks",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different poem"
+ },
+ {
+  "a": "crHl2uA7Wsw",
+  "b": "LH0klLom6ks",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different poem"
+ },
+ {
+  "a": "gvM5zEZ2c3c",
+  "b": "Qx0fXHPs15Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different poem"
+ },
+ {
+  "a": "u1lK9ikQtzc",
+  "b": "_pvGKlwBjN8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different poem"
+ },
+ {
+  "a": "sa-2X2pf38Y",
+  "b": "22PflavfwLw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different poem"
+ },
+ {
+  "a": "22PflavfwLw",
+  "b": "-36cjXJmUyg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different poem"
+ },
+ {
+  "a": "_pvGKlwBjN8",
+  "b": "Qx0fXHPs15Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different poem"
+ },
+ {
+  "a": "_pvGKlwBjN8",
+  "b": "LH0klLom6ks",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different poem"
+ }
+]

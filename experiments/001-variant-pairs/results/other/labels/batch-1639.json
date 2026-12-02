@@ -1,0 +1,23 @@
+[
+ {
+  "a": "mPhKGjwRDGY",
+  "b": "GgIUCW-6Otw",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "GgIUCW-6Otw",
+  "b": "RHwKY2_cW9E",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ },
+ {
+  "a": "R-j9oHOPOKM",
+  "b": "RHwKY2_cW9E",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different Timeless Classics songs, different animation and art style"
+ }
+]

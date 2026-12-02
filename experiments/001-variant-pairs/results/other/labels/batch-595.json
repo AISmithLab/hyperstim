@@ -1,0 +1,51 @@
+[
+ {
+  "a": "epvY0tFfiqI",
+  "b": "I_O8yeQ1tAc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: jobs vs cakes"
+ },
+ {
+  "a": "W1CGOFUPO6Y",
+  "b": "2rsH8sCB_mM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: vehicles vs farm animals"
+ },
+ {
+  "a": "w8OhMZQaRcc",
+  "b": "ih7jCfzDB04",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; new thumbnail and title"
+ },
+ {
+  "a": "akArVgIX_FA",
+  "b": "8ioCiBMi_fY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: farm animals vs vehicles"
+ },
+ {
+  "a": "-gNbvH-46KU",
+  "b": "w8OhMZQaRcc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: sports vs sea animals"
+ },
+ {
+  "a": "KRPIa79xPGE",
+  "b": "W1CGOFUPO6Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series: shapes vs vehicles"
+ },
+ {
+  "a": "FxmSrxF-qxE",
+  "b": "oWT2E97rMfU",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Same shots; word text lowercase vs uppercase, B pillarboxed with black bars"
+ }
+]

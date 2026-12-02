@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UgNbF7LehUI",
+  "b": "vNdhAvbHAE0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Magic Museum shorts: same set and some identical poses, other frames differ; may share footage"
+ },
+ {
+  "a": "Mk44bBayu98",
+  "b": "NrVQMYuUh5k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "Gy76WZnEJRU",
+  "b": "F_WC2bFxe5c",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "R5G16UxAgog",
+  "b": "NOFZ6kSJdLc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "kuQHDIIsO8U",
+  "b": "jDvHinRqU9o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "R5G16UxAgog",
+  "b": "MwkTE1wgmV4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "RIu6AYPwMe4",
+  "b": "NrVQMYuUh5k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "V1T1_sZeXTI",
+  "b": "5ywq_dsrMMA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "themed yoga flow shorts: same format, different set and costume (Rapunzel vs squirrel)"
+ },
+ {
+  "a": "V1T1_sZeXTI",
+  "b": "45RSPhzDfZw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "themed yoga flow shorts: same format, different set and costume (Rapunzel vs Sonic)"
+ },
+ {
+  "a": "45RSPhzDfZw",
+  "b": "_rJNxHSvW14",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "themed yoga flow shorts: Sonic vs Halloween, different sets and costumes"
+ }
+]

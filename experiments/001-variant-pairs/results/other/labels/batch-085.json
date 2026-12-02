@@ -1,0 +1,142 @@
+[
+ {
+  "a": "5ZqUgqEAKUI",
+  "b": "-Ml9ju-KBRg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "E3eBtkuQvL0",
+  "b": "SXKhrpp1hoQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "kMN9ShLWUs4",
+  "b": "87MvwfeBKmQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "makeup finger family template, different characters and props"
+ },
+ {
+  "a": "SXKhrpp1hoQ",
+  "b": "DlA8Vmdpn7c",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "qYuSPG7yx9Q",
+  "b": "JoQFX2weZyA",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "Nt2NfWvwlFA",
+  "b": "FfPqye7NVZQ",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same garage color animation and layout, Nobita kids swapped for Motu characters; mid frame differs, timing unsure"
+ },
+ {
+  "a": "5ZqUgqEAKUI",
+  "b": "eZz1-X5Ut1w",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "6SS7cDhQXu0",
+  "b": "JoQFX2weZyA",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "IhRx16NNN84",
+  "b": "SXKhrpp1hoQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "eZz1-X5Ut1w",
+  "b": "-Ml9ju-KBRg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "UhUxcrLnURo",
+  "b": "DlA8Vmdpn7c",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "qYuSPG7yx9Q",
+  "b": "6SS7cDhQXu0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "UhUxcrLnURo",
+  "b": "E3eBtkuQvL0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "UhUxcrLnURo",
+  "b": "IhRx16NNN84",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "bl0fIYzPRnY",
+  "b": "87MvwfeBKmQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "makeup finger family template, different characters and props"
+ },
+ {
+  "a": "UhUxcrLnURo",
+  "b": "SXKhrpp1hoQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "-Ml9ju-KBRg",
+  "b": "T405YUWGDCE",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "rO8E7eWKTWc",
+  "b": "87MvwfeBKmQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "makeup finger family template, different characters and props"
+ },
+ {
+  "a": "59YXMg7dZzY",
+  "b": "DlA8Vmdpn7c",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ },
+ {
+  "a": "E3eBtkuQvL0",
+  "b": "59YXMg7dZzY",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "finger family template, different characters, props and backgrounds"
+ }
+]

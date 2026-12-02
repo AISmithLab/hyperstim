@@ -1,0 +1,72 @@
+[
+ {
+  "a": "i26X7CUQDAo",
+  "b": "-PYAHLXwT1Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Do it Do it Languages episodes: shared intro and chorus shots, different vocabulary"
+ },
+ {
+  "a": "1YLu7tvxSGw",
+  "b": "i26X7CUQDAo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Do it Do it Languages episodes: shared intro and chorus shots, different vocabulary"
+ },
+ {
+  "a": "1YLu7tvxSGw",
+  "b": "-PYAHLXwT1Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Do it Do it Languages episodes: shared intro and chorus shots, different vocabulary"
+ },
+ {
+  "a": "-EKpi7aTc74",
+  "b": "rgZNMG6CXCk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Do it Do it Languages episodes: shared intro and chorus shots, different vocabulary"
+ },
+ {
+  "a": "-EKpi7aTc74",
+  "b": "V_z_vB6KDOM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Do it Do it Languages episodes: shared intro and chorus shots, different vocabulary"
+ },
+ {
+  "a": "1YLu7tvxSGw",
+  "b": "k6u6lj__H5Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Do it Do it Languages episodes: shared intro and chorus shots, different vocabulary"
+ },
+ {
+  "a": "w2MVuAUVA28",
+  "b": "rgZNMG6CXCk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Do it Do it Languages episodes: shared intro and chorus shots, different vocabulary"
+ },
+ {
+  "a": "-PYAHLXwT1Q",
+  "b": "s2O1uPFKNIE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Do it Do it Languages episodes: shared intro and chorus shots, different vocabulary"
+ },
+ {
+  "a": "-PYAHLXwT1Q",
+  "b": "j-VPH0zU2rU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Do it Do it Languages episodes: shared intro and chorus shots, different vocabulary"
+ },
+ {
+  "a": "-PYAHLXwT1Q",
+  "b": "LsuXwTE82CI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Do it Do it Languages episodes: shared intro and chorus shots, different vocabulary"
+ }
+]

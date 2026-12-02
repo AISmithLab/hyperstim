@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5vC9qaqsO0g",
+  "b": "sHYBeBf8sJM",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same shots and length; B adds a corner watermark; 3/4 frame differs slightly, maybe timing"
+ },
+ {
+  "a": "xGe0fGSoH-Y",
+  "b": "kaxR1ZSTeZE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same vehicle finger-family assets, trolley shot identical; other shots composed differently (submarine full scene vs on hand)"
+ },
+ {
+  "a": "MyjdXK5Wv-8",
+  "b": "WUUTb7pXQdA",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "Identical frames, same length; only title differs"
+ },
+ {
+  "a": "RfrYrJ3Mosg",
+  "b": "95C6k1Ib7wY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song and length, banjo scene indoors in A vs outdoors on train in B"
+ },
+ {
+  "a": "b_4QdNFl4q0",
+  "b": "akArVgIX_FA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger family series: shapes vs farm animals, different content"
+ },
+ {
+  "a": "ZlYTP46bbFE",
+  "b": "CkjQHxrmXZc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Shared ice cream assets, different backgrounds and timing per verse; unclear how much is shared"
+ },
+ {
+  "a": "ckkbntzHtYg",
+  "b": "GxdDV_CdHMk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same frames and length, new thumbnail with text"
+ },
+ {
+  "a": "-gNbvH-46KU",
+  "b": "L1qIsP2_3LU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same sports lineup shot at 1/2, other frames differ (logo bumper, hand shots); same length"
+ },
+ {
+  "a": "p-vXeif0Gms",
+  "b": "1Vtk_vZXUh8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same boat shot at 1/2, different shot at 3/4 (bear ringing bell); same length"
+ },
+ {
+  "a": "WuG2JYp-hg0",
+  "b": "TrLrhcmGYcY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same well scene at 1/2; other frames differ, A has lyric captions; similar length"
+ }
+]

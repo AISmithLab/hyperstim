@@ -1,0 +1,72 @@
+[
+ {
+  "a": "3NlF4tDBptI",
+  "b": "Cl1hV7EcNW0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Nanogirl lab episodes, different superpowers"
+ },
+ {
+  "a": "Cl1hV7EcNW0",
+  "b": "ZkYAjtA8Ub8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Nanogirl lab episodes, different superpowers"
+ },
+ {
+  "a": "vJpMPzi86sk",
+  "b": "Cl1hV7EcNW0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Nanogirl lab episodes, different superpowers"
+ },
+ {
+  "a": "vJpMPzi86sk",
+  "b": "gnfmuXAZJFU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Nanogirl lab episodes, different superpowers"
+ },
+ {
+  "a": "3NlF4tDBptI",
+  "b": "ZkYAjtA8Ub8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Nanogirl lab episodes, different superpowers"
+ },
+ {
+  "a": "gXN1iX8DZaI",
+  "b": "vJpMPzi86sk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Nanogirl lab episodes, different superpowers"
+ },
+ {
+  "a": "gXN1iX8DZaI",
+  "b": "Cl1hV7EcNW0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Nanogirl lab episodes, different superpowers"
+ },
+ {
+  "a": "gXN1iX8DZaI",
+  "b": "ZkYAjtA8Ub8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Nanogirl lab episodes, different superpowers"
+ },
+ {
+  "a": "vJpMPzi86sk",
+  "b": "3NlF4tDBptI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Nanogirl lab episodes, different superpowers"
+ },
+ {
+  "a": "gXN1iX8DZaI",
+  "b": "3NlF4tDBptI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Nanogirl lab episodes, different superpowers"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DWy5DL7LoNY",
+  "b": "OCI-KhVRDA8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "gKDRdkm0vqA",
+  "b": "yF5u-mT4n4c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "DWy5DL7LoNY",
+  "b": "O53JobB8F48",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "OnlQfMCYYnM",
+  "b": "yF5u-mT4n4c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "7QTr4JlswsQ",
+  "b": "OS-Xw15XVWk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "OnlQfMCYYnM",
+  "b": "gKDRdkm0vqA",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same puzzle toy footage, one is shorter cut"
+ },
+ {
+  "a": "0SyqMN9QA3Q",
+  "b": "eStPsZ_clk4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "SVki1ZJhqiw",
+  "b": "YOVcZ4wT42U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "G_dr0unojms",
+  "b": "A_3sQvg9B30",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "0SyqMN9QA3Q",
+  "b": "1RjTxlbnB0E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fj5CuWNzYpA",
+  "b": "NsxfdceivaY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "both surprise eggs videos, different eggs and content"
+ },
+ {
+  "a": "uvpl3QXZow0",
+  "b": "cTV209wUCFE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same lesson, 1/4 and 3/4 match, 1/2 shot differs"
+ },
+ {
+  "a": "JOhoOdEoH2k",
+  "b": "5_9vyaKj4Ag",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same story, 1/2 identical, other frames differ"
+ },
+ {
+  "a": "G3n6dLDDAOw",
+  "b": "aTSRY_BGXjE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "VteG4a_220g",
+  "b": "Qe_uWH6H1Xs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "B 20 s shorter cut of same animation; vegetables part missing at 3/4"
+ },
+ {
+  "a": "azjGN9IuNxs",
+  "b": "gegjMKkxOYk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail differs"
+ },
+ {
+  "a": "Yt4BCl2w9Nw",
+  "b": "DAVNKUfpHhY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "B shorter cut without intro, same magician chicks shots"
+ },
+ {
+  "a": "Ueyut5ppbz4",
+  "b": "msfad_QAQko",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "jg1-y0xsnE0",
+  "b": "Qe_uWH6H1Xs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "B 20 s shorter cut of same animation; vegetables part missing at 3/4"
+ },
+ {
+  "a": "ecfWz5D7URw",
+  "b": "f_gaKUj9CeY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail differs"
+ }
+]

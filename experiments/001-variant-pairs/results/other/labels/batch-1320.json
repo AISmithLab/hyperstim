@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8uCRUXDFDvY",
+  "b": "MaQqOWla8ik",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same video length, 1/4 and 1/2 identical, 3/4 a different shot with lyrics"
+ },
+ {
+  "a": "nO-0Doiwo4w",
+  "b": "N2wuy9HU-a8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 identical; 1/4 a different shot with finger-puppet inset and text"
+ },
+ {
+  "a": "6uI9UBiZY6k",
+  "b": "aIKuudlzs44",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different farm animal songs in one series"
+ },
+ {
+  "a": "nkwPNgHZjfg",
+  "b": "zvKWU71hl_0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different pet songs, same family characters"
+ },
+ {
+  "a": "RUjYh3MBxak",
+  "b": "XL7N2D8B4uw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same title, different shots throughout"
+ },
+ {
+  "a": "4s3nhFnl0aM",
+  "b": "7sUVgF5GEms",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different farm animal songs in one series"
+ },
+ {
+  "a": "Ehf19J9o5xc",
+  "b": "qZQTgndkAvk",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "two shorts cut from the Walking Walking episode, different shots"
+ },
+ {
+  "a": "GBMsVZOuGS4",
+  "b": "9Niu2aamy5o",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "line-up shorts with same characters, different scenes"
+ },
+ {
+  "a": "r1xhsk0sCjk",
+  "b": "ay9gzu1MZZ8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Wheels on the Bus shorts cut differently; one shared seat shot"
+ },
+ {
+  "a": "-H0zQP1xfcQ",
+  "b": "w-4-1Tn2Ljs",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a 27-minute live compilation led by A"
+ }
+]

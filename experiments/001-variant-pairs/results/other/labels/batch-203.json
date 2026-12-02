@@ -1,0 +1,72 @@
+[
+ {
+  "a": "weuIbFni4iA",
+  "b": "LNgc3xZNdUc",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same vertical short, identical frames; subtitle text placed/changed in the border"
+ },
+ {
+  "a": "7QJ0B9esZhM",
+  "b": "KzzsCuL-QEA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots at 1/4 and 1/2, border color cream vs green; 3/4 frame differs, slightly longer"
+ },
+ {
+  "a": "QCmvzQUpJ6I",
+  "b": "aYmSi8GQsCM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, new title card; shots appear at different positions (yoga, megaphone)"
+ },
+ {
+  "a": "qYZU6BYGbQ0",
+  "b": "aYmSi8GQsCM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Odo episodes, shared characters and set"
+ },
+ {
+  "a": "1tK0lomQ00g",
+  "b": "oB9YxjlK6C4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Odo episodes, shared characters"
+ },
+ {
+  "a": "Km6_IxoJ5Fc",
+  "b": "EelQnZMDHTo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same night-time shots, same length; swan and blue-owl scenes swapped in order, new title card"
+ },
+ {
+  "a": "NHDK8Xb77Zc",
+  "b": "L0F-eRmhCj0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different character episodes (mouse vs Thelma), same series"
+ },
+ {
+  "a": "QCmvzQUpJ6I",
+  "b": "w00IJCEab2s",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Odo episodes"
+ },
+ {
+  "a": "7ei32WCp4c8",
+  "b": "EelQnZMDHTo",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames at all positions, same length; only title and thumbnail differ"
+ },
+ {
+  "a": "TfjhC-wt3_4",
+  "b": "zQu0zbGfHZk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Odo compilations; one shared night-time shot possible"
+ }
+]

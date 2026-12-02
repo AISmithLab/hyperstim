@@ -1,0 +1,16 @@
+[
+ {
+  "a": "hNTd4tZz_pU",
+  "b": "COfcmgI5eaM",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "20-min compilations of episodes; no matching frames at the same positions, likely some shared episodes"
+ },
+ {
+  "a": "hNTd4tZz_pU",
+  "b": "zFfyUmcpVEY",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "both Umbrella compilations but no matching frames; B lengthier by 10 s"
+ }
+]

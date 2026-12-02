@@ -1,0 +1,135 @@
+[
+ {
+  "a": "N4m4LKPFnjo",
+  "b": "04UTPFmmvUg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "backing-track version; identical lyric frames"
+ },
+ {
+  "a": "tGACdwBRI7U",
+  "b": "nv6ube3P0qM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same music box template, different song"
+ },
+ {
+  "a": "p61z7a3sKEo",
+  "b": "4EyUc9ltOBk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different advent episodes, same set"
+ },
+ {
+  "a": "bPGiWUFrzLk",
+  "b": "6lqn1HcmM2E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different advent episodes"
+ },
+ {
+  "a": "A9M5zIX5h58",
+  "b": "p-Sdjoc1oYM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "backing-track version; identical frames, label on thumbnail"
+ },
+ {
+  "a": "Ey6OGHQeOuo",
+  "b": "LpV-_8mXpnk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "backing-track version; identical lyric frames"
+ },
+ {
+  "a": "iHfT9goixDM",
+  "b": "FEN6IIFteQc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different advent episodes"
+ },
+ {
+  "a": "lvgiGmq69aY",
+  "b": "YShlUz7oxow",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "backing-track version; lyric frames similar but different lines at sampled points"
+ },
+ {
+  "a": "MI8FAizDIDM",
+  "b": "4173AIb5N6M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different carols on same lyric-video template"
+ },
+ {
+  "a": "BpoavcomQtE",
+  "b": "ep579WVTYIY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "backing-track version; identical frames"
+ },
+ {
+  "a": "6lqn1HcmM2E",
+  "b": "iHfT9goixDM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different advent episodes"
+ },
+ {
+  "a": "6lqn1HcmM2E",
+  "b": "4EyUc9ltOBk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different advent episodes"
+ },
+ {
+  "a": "FEN6IIFteQc",
+  "b": "4EyUc9ltOBk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different advent episodes"
+ },
+ {
+  "a": "bPGiWUFrzLk",
+  "b": "FEN6IIFteQc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different advent episodes"
+ },
+ {
+  "a": "6lqn1HcmM2E",
+  "b": "FEN6IIFteQc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different advent episodes"
+ },
+ {
+  "a": "bPGiWUFrzLk",
+  "b": "iHfT9goixDM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different advent episodes"
+ },
+ {
+  "a": "j4QHI1Gm1f8",
+  "b": "h9r9AU2y5n8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lullaby template, different song"
+ },
+ {
+  "a": "nv6ube3P0qM",
+  "b": "Boz3tJdufVs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same music box template, different song"
+ },
+ {
+  "a": "5zfgFAOhWXw",
+  "b": "TI5gY0QEKOo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same lullaby template, different song"
+ }
+]

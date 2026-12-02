@@ -1,0 +1,72 @@
+[
+ {
+  "a": "y9vNkBBaOvg",
+  "b": "MwkTE1wgmV4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "kuQHDIIsO8U",
+  "b": "MwkTE1wgmV4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "R5G16UxAgog",
+  "b": "F_WC2bFxe5c",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "w7oUt5jUTNU",
+  "b": "WKQS6YWAmRc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "Gy76WZnEJRU",
+  "b": "MwkTE1wgmV4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "R5G16UxAgog",
+  "b": "NrVQMYuUh5k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "R5G16UxAgog",
+  "b": "y9vNkBBaOvg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "RIu6AYPwMe4",
+  "b": "Mk44bBayu98",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "Mk44bBayu98",
+  "b": "gdmD4xWdP_I",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "2mfrq_5kqWI",
+  "b": "V5pPUqSLFx8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Harry Potter sorting game short: frames identical at all positions, 60s vs 58s, new title"
+ }
+]

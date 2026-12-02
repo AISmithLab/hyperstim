@@ -1,0 +1,35 @@
+{
+ "at": "2026-11-18T22:23:42Z",
+ "pairs_within_channel": 5139072,
+ "positives_same_length": 155,
+ "cut_m": 0.09902811050415039,
+ "cut_i": 1.0924382209777832,
+ "m_kept": 86853,
+ "m_pos_kept": 152,
+ "i_kept": 39105,
+ "i_pos_kept": 151,
+ "look_train": 39048,
+ "look_top50_reskins": 49,
+ "features_m": [
+  "title_sim",
+  "title_words",
+  "desc",
+  "tags",
+  "dur_logratio",
+  "dur_fit",
+  "dur_min",
+  "days_log"
+ ],
+ "features_i": [
+  "title_sim",
+  "title_words",
+  "desc",
+  "tags",
+  "dur_logratio",
+  "dur_fit",
+  "dur_min",
+  "days_log",
+  "thumb_emb",
+  "thumb_outline"
+ ]
+}

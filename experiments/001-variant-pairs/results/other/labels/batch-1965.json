@@ -1,0 +1,72 @@
+[
+ {
+  "a": "3_FuBwe6SpE",
+  "b": "WqUJZWOB6Tg",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same toy footage and length; B adds Portuguese word captions"
+ },
+ {
+  "a": "J9xfwlZSgxc",
+  "b": "7EwDwHv2MqI",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "same video, Vietnamese version"
+ },
+ {
+  "a": "8EvfbX_cMa4",
+  "b": "CTulgsLcjeY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, same footage; one shot differs at 1/2"
+ },
+ {
+  "a": "ZfdJxxf5tYk",
+  "b": "M2_kJCfV8-s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same title and length"
+ },
+ {
+  "a": "kQO92LYDIJw",
+  "b": "iy71-WQu6xE",
+  "label": "shared-segments",
+  "confidence": 0.35,
+  "note": "same title, longer B; frames mostly different footage"
+ },
+ {
+  "a": "jfaFL3D2Lfg",
+  "b": "y6Fo4i_pLyc",
+  "label": "dub",
+  "confidence": 0.85,
+  "note": "English vs Spanish-colors version of the same video"
+ },
+ {
+  "a": "Ol_wcXhLW1w",
+  "b": "vNqKLSoVXNE",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "English vs Russian version, same footage"
+ },
+ {
+  "a": "-d5BXe7Inic",
+  "b": "iKEbZ0yW9uA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same opening shot; B much longer with more toys"
+ },
+ {
+  "a": "oRgsVwKTrfQ",
+  "b": "0wDuTuN6YxA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same opening shot; B much longer with other footage"
+ },
+ {
+  "a": "D_6BseU-b5M",
+  "b": "4CFZ7zb3Bis",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same opening; different lengths and different later footage"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "vT-DG3s88Gs",
+  "b": "7c8giTT_0UY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "LBB Junior songs, same characters, different songs and scenes"
+ },
+ {
+  "a": "Cg7ROghHQ8c",
+  "b": "rvkAXILI58I",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title differs"
+ },
+ {
+  "a": "WVa024CSKXo",
+  "b": "yAXMjbtM1Pw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Cody Time compilations, different episodes"
+ },
+ {
+  "a": "PUpeC9WW30g",
+  "b": "BhtlMLQ8bEM",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Cody Time compilations; 1/4 cowboy garden shot nearly identical, rest different"
+ },
+ {
+  "a": "-h7CuEwvByI",
+  "b": "pd-E19ehtes",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Gecko's Garage compilations, different episodes"
+ },
+ {
+  "a": "vkNl4iv9snw",
+  "b": "-h7CuEwvByI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Gecko's Garage compilations, different episodes"
+ },
+ {
+  "a": "cf7qJdX3v4k",
+  "b": "ZpatTfr6rMs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Baby Bum DIY episodes, different content"
+ },
+ {
+  "a": "PUpeC9WW30g",
+  "b": "p1u5oPN3AGY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Cody Time compilations, different episodes, same end card"
+ },
+ {
+  "a": "OuQOrpiCj78",
+  "b": "L04LvPOMluQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "LBB Junior episodes, different topics"
+ },
+ {
+  "a": "pGc9Qphvv5U",
+  "b": "Em2gy9imUvY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Baby Bum episodes, different content"
+ }
+]

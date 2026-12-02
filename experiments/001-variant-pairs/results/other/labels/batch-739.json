@@ -1,0 +1,72 @@
+[
+ {
+  "a": "PBq_XCMCse8",
+  "b": "IEF20zL_q_0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "qBomxr5TpxM",
+  "b": "MRkhNvyXKOM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same messy ice cream footage; frames at 1/4 and 3/4 differ (teal cone added, red shot moved), likely reordered"
+ },
+ {
+  "a": "STUC5SykyXI",
+  "b": "1V4WXPXEZlE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same shots of JJ and Cody with snowflakes in all frames; new title"
+ },
+ {
+  "a": "6sBouLXxyEs",
+  "b": "qwsnBXgMsac",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical; new title"
+ },
+ {
+  "a": "GXj5x2S0XwA",
+  "b": "edPR0UiRPvs",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical; new title"
+ },
+ {
+  "a": "-yYhbK93Mrs",
+  "b": "56X34aISSMY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical; new title"
+ },
+ {
+  "a": "OUWokWmginA",
+  "b": "rCETBiujxFY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical; new title"
+ },
+ {
+  "a": "p5GPJtGbvKg",
+  "b": "RFISg80TZME",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical; new title"
+ },
+ {
+  "a": "ubhf6885f0k",
+  "b": "2TZS3jnl2yE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and lava frames; at 3/4 A shows Blippi drawing, B clay triangle hands; possibly different later part"
+ },
+ {
+  "a": "AspRAgwHIvo",
+  "b": "iCthBUnhk1A",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical; new title"
+ }
+]

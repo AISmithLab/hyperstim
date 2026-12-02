@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Tsy4T6yb190",
+  "b": "9uDUjJZVLZw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same song, different footage (official vs backstage)"
+ },
+ {
+  "a": "AnyPYE2HZgc",
+  "b": "6dthc_GIvJU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Costume show series, different costumes"
+ },
+ {
+  "a": "Hq45GU_MD1Q",
+  "b": "Kp37SYt3BcY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same story, different girl"
+ },
+ {
+  "a": "7jwQY0AAV68",
+  "b": "AnyPYE2HZgc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Costume show series"
+ },
+ {
+  "a": "vb4siT5ycFM",
+  "b": "nY4e0XMEBgY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Hide and seek shorts share a clip"
+ },
+ {
+  "a": "nrqber0vMMg",
+  "b": "DSNUga_ChlI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same series, different play"
+ },
+ {
+  "a": "eYZV4eY5V_I",
+  "b": "6dthc_GIvJU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Costume show series"
+ },
+ {
+  "a": "eYZV4eY5V_I",
+  "b": "AnyPYE2HZgc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Costume show series"
+ },
+ {
+  "a": "7jwQY0AAV68",
+  "b": "6dthc_GIvJU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Costume show series"
+ },
+ {
+  "a": "c7rnFS7cSpw",
+  "b": "c9Ts6lLrgcQ",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Longer version shares playhouse shots, much added"
+ }
+]

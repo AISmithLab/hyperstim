@@ -1,0 +1,23 @@
+[
+ {
+  "a": "Z9XAwXwEd80",
+  "b": "yIQOq15swtQ",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "spider song vs car song, different animation"
+ },
+ {
+  "a": "8SxseV37DmA",
+  "b": "Z9XAwXwEd80",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "car song vs spider song, different animation"
+ },
+ {
+  "a": "nxiBBIxThyI",
+  "b": "4o3-tFunado",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "soldiers song vs ducks song, different animation"
+ }
+]

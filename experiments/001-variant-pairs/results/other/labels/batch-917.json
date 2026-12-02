@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4YqfsbbpFVA",
+  "b": "yVh6CA3kA3Q",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same poses and layout in thumb and middle frame; orange fruit redrawn as pink peach; some shots differ"
+ },
+ {
+  "a": "BeKl5w0fNyw",
+  "b": "GW25Ap9h0i4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "First half identical footage; B ends earlier on candy board with logo; thumbnail candies recolored"
+ },
+ {
+  "a": "vFEXual7tJA",
+  "b": "0z6qSK_wSYc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only title differs"
+ },
+ {
+  "a": "uFlZ3sadqck",
+  "b": "CwIiW6W-o6M",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames at 1/4, 1/2, 3/4 identical; only thumbnail differs"
+ },
+ {
+  "a": "-pKW7ISrle8",
+  "b": "gOCroEARZ6I",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same girl face close-up poses; B adds Santa hat and costume throughout; A has extra full-body shot; lengths differ"
+ },
+ {
+  "a": "zD4T6fahaFc",
+  "b": "ff4Pf_RMRo0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same dancing-stars machine; orange stars vs red stars; B twice as long, unclear if footage shared"
+ },
+ {
+  "a": "amTkoR-ApBE",
+  "b": "UXXmBXBzlc0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same characters and set, different song content: planting a tree vs apple tree"
+ },
+ {
+  "a": "qg4dhiHfDVI",
+  "b": "ff4Pf_RMRo0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "A is 111 s with green, red, orange star segments; B's red-star segment appears to match A's"
+ },
+ {
+  "a": "MXYJb9WGscY",
+  "b": "2zRpsUsGzzc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same space dancing-ball machine; B has orange segments plus a green one like A's"
+ },
+ {
+  "a": "Bat37hAH0m8",
+  "b": "a6DSXgan9Wo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same shapes series layout; share shape-board shot, otherwise different content (ball, house)"
+ }
+]

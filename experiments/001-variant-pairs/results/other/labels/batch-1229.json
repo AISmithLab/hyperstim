@@ -1,0 +1,12 @@
+[
+ {"a": "WB6oFCnwU4A", "b": "BeSyTR6h73M", "label": "re-upload", "confidence": 0.65, "note": "same frames at 1/4 and 1/2; 3/4 differs, likely only a changed end screen; new thumbnail"},
+ {"a": "XpqrHeBK53w", "b": "MGN7vgWrDiw", "label": "re-upload", "confidence": 0.85, "note": "all frames identical"},
+ {"a": "xUrFEyYHoZM", "b": "opZnb2EA-b0", "label": "same-song", "confidence": 0.5, "note": "same letter-word song (yak, zebra) at same times, but different set and layout: classroom board vs grey stage"},
+ {"a": "F9qcv8BJTmk", "b": "P-6FeMmjBsE", "label": "same-song", "confidence": 0.5, "note": "same letter-word song (whale at 1/2), different background and layout; other frames show different words"},
+ {"a": "n959W_4uGRI", "b": "CrFyNgWUt-I", "label": "re-upload", "confidence": 0.85, "note": "all frames identical"},
+ {"a": "WB6oFCnwU4A", "b": "MGN7vgWrDiw", "label": "same-song", "confidence": 0.5, "note": "both ABC songs but different animation, letters and style; not shared footage"},
+ {"a": "0umPYBgVWMI", "b": "_p3Q4j5LhOE", "label": "re-upload", "confidence": 0.85, "note": "all frames identical"},
+ {"a": "d61zQ8KS5cg", "b": "jk4nVCP-COk", "label": "re-upload", "confidence": 0.85, "note": "all frames identical"},
+ {"a": "fTY4MVQXLA0", "b": "2FHqDKqOZ4o", "label": "same-template", "confidence": 0.85, "note": "same stadium template, different letters (K vs M) and words"},
+ {"a": "yMTZZzeZvyg", "b": "YV-xE9IjU54", "label": "same-template", "confidence": 0.8, "note": "same letter-card template, different letters (R vs Y), words and background color"}
+]

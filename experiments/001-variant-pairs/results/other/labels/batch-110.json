@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_EGIspCWv88",
+  "b": "HTZNBi_tU_Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all three points; only the thumbnail differs"
+ },
+ {
+  "a": "Vm0jZUVaXsQ",
+  "b": "HTZNBi_tU_Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all three points; only the thumbnail differs"
+ },
+ {
+  "a": "SXfUHVN-z_A",
+  "b": "HTZNBi_tU_Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all three points; only the thumbnail differs"
+ },
+ {
+  "a": "M1kh7hp5s1o",
+  "b": "HTZNBi_tU_Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all three points; only the thumbnail differs"
+ },
+ {
+  "a": "nN0mLwVtAiw",
+  "b": "I8SHfqPUWsA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all three points; only the thumbnail differs"
+ },
+ {
+  "a": "I8SHfqPUWsA",
+  "b": "Xhb9S43Q1dg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length and title; bedbug frame same, but ant and snake shots replace beetle and collage: shots likely reordered or swapped"
+ },
+ {
+  "a": "rljc14D_3cU",
+  "b": "JXMDU-4YLL8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all three points; only the thumbnail differs"
+ },
+ {
+  "a": "JXMDU-4YLL8",
+  "b": "lv24IO_3ywM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all three points; only the thumbnail differs"
+ },
+ {
+  "a": "JXMDU-4YLL8",
+  "b": "iEZNJ65jWSg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all three points; only the thumbnail differs"
+ },
+ {
+  "a": "UG_-krBquSo",
+  "b": "JXMDU-4YLL8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all three points; only the thumbnail differs"
+ }
+]

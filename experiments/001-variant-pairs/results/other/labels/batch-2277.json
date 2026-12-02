@@ -1,0 +1,16 @@
+[
+ {
+  "a": "6WUizYH3L6Q",
+  "b": "-34L8Nm9cRk",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different videos, different content"
+ },
+ {
+  "a": "6WUizYH3L6Q",
+  "b": "0yu76SHp7vc",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different videos, different content"
+ }
+]

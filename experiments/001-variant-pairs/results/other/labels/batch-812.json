@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cSQiBIUg4fM",
+  "b": "zV47SbAyxCo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Om Nom Stories episodes, shared intro and title card style"
+ },
+ {
+  "a": "zL5uABc31p4",
+  "b": "qjCrR7HHkKw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Om Nom Stories episodes, shared intro and title card style"
+ },
+ {
+  "a": "9wWevTN2PZI",
+  "b": "cSQiBIUg4fM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Om Nom Stories episodes, shared intro and title card style"
+ },
+ {
+  "a": "3NsETTcbA_w",
+  "b": "zV47SbAyxCo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Om Nom Stories episodes, shared intro and title card style"
+ },
+ {
+  "a": "00ok0Okqa34",
+  "b": "tpLqnz8z2ps",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Om Nom Stories episodes, shared intro and title card style"
+ },
+ {
+  "a": "iGN0coyLn8Y",
+  "b": "Mq4sd5OKYxU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Om Nom Stories episodes, shared intro and title card style"
+ },
+ {
+  "a": "zV47SbAyxCo",
+  "b": "tUHOnuq1CDY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Om Nom Stories episodes, shared intro and title card style"
+ },
+ {
+  "a": "3NsETTcbA_w",
+  "b": "cSQiBIUg4fM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Om Nom Stories episodes, shared intro and title card style"
+ },
+ {
+  "a": "zL5uABc31p4",
+  "b": "JUZ7UTHPB9E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Om Nom Stories episodes, shared intro and title card style"
+ },
+ {
+  "a": "3NsETTcbA_w",
+  "b": "9wWevTN2PZI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Om Nom Stories episodes, shared intro and title card style"
+ }
+]

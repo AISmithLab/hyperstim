@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aK8Up7bfu0s",
+  "b": "o6Or-yAMbZw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length, 1/4 and 3/4 identical; at 1/2 a different JJ shot under the same lyric"
+ },
+ {
+  "a": "cag2_U-L1Oo",
+  "b": "aw6Z5NoAIL0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length, 1/4 and 3/4 identical; at 1/2 a different angle of the couch scene"
+ },
+ {
+  "a": "z_ZWeNgMai8",
+  "b": "cag2_U-L1Oo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Bingo set, characters and length, but all sampled shots differ; reordered cut or different animation"
+ },
+ {
+  "a": "u-3tYG7A_yY",
+  "b": "cag2_U-L1Oo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Bingo set, characters and length, but all sampled shots differ; reordered cut or different animation"
+ },
+ {
+  "a": "cag2_U-L1Oo",
+  "b": "Z_hbYPgZNhQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Bingo set, characters and length, but all sampled shots differ; reordered cut or different animation"
+ },
+ {
+  "a": "FB2oNy25YPc",
+  "b": "VNAB0MZI1iI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same frog song set and length but frames at 1/4, 1/2, 3/4 show different moments: shots reordered or swapped"
+ },
+ {
+  "a": "a6ng_L1a8T8",
+  "b": "VNAB0MZI1iI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same Speckled Frogs video, identical frames and length; new thumbnail"
+ },
+ {
+  "a": "o6Or-yAMbZw",
+  "b": "alXxfyMeZE0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Baa Baa video, identical frames and length; new thumbnail"
+ },
+ {
+  "a": "piR48F2Nl4Y",
+  "b": "o6Or-yAMbZw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song and set, 3/4 identical; 1/4 and 1/2 show different shots (B has logo, A doesn't)"
+ },
+ {
+  "a": "cag2_U-L1Oo",
+  "b": "rzmdmmHgYtY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Bingo set, characters and length, but all sampled shots differ; reordered cut or different animation"
+ }
+]

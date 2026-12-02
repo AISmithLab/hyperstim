@@ -1,0 +1,16 @@
+[
+ {
+  "a": "FpijJcG_zbI",
+  "b": "EmcAVP7iN4w",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Wheels on the bus single vs compilation; no matching frames visible"
+ },
+ {
+  "a": "hKa6bWGvwOY",
+  "b": "y0zpOKhhEMI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Bus songs, different shots; A has lyrics"
+ }
+]

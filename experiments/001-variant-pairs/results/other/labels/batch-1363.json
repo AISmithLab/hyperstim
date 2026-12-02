@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UtYwHdAQ20o",
+  "b": "S0sbPZvdAiY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail and title emoji differ"
+ },
+ {
+  "a": "itI1HhGI7oo",
+  "b": "yGof2Eb4Cx4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Kiwi & Strit episodes, same characters and set"
+ },
+ {
+  "a": "xF2gmdTU0f8",
+  "b": "yGof2Eb4Cx4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Kiwi & Strit episodes, same characters and set"
+ },
+ {
+  "a": "xF2gmdTU0f8",
+  "b": "Pcqd-zMPuFw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Kiwi & Strit episodes, same characters and set"
+ },
+ {
+  "a": "xF2gmdTU0f8",
+  "b": "SDRTFjnwPmU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Kiwi & Strit episodes, same characters and set"
+ },
+ {
+  "a": "SDRTFjnwPmU",
+  "b": "itI1HhGI7oo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Kiwi & Strit episodes, same characters and set"
+ },
+ {
+  "a": "xF2gmdTU0f8",
+  "b": "itI1HhGI7oo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Kiwi & Strit episodes, same characters and set"
+ },
+ {
+  "a": "9V9NzoSm98c",
+  "b": "tYYE2_Pg3uI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and exact length, but frames differ (summer vs winter house, different toy scenes); maybe reordered compilation"
+ },
+ {
+  "a": "SDRTFjnwPmU",
+  "b": "EL-D8JXWAuI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Kiwi & Strit episodes, same characters and set"
+ },
+ {
+  "a": "yGof2Eb4Cx4",
+  "b": "36lzXuUm9Pk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Kiwi & Strit episodes, same characters and set"
+ }
+]

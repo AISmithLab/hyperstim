@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kKLg18tYRrU",
+  "b": "SpZXzkQQ4Wg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "48s robots version vs 19s short; few frames match, similar boy and puppy shots"
+ },
+ {
+  "a": "-zQd1Bxund4",
+  "b": "A7z2yyh8I9o",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same 8s shapes animation, frames match apart from small timing offset"
+ },
+ {
+  "a": "e2uOWFHf4UM",
+  "b": "UyKGAjL3KyA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same 136s fire truck animation, logo and thumbnail changed; middle frame differs, likely timing"
+ },
+ {
+  "a": "Iqo4eX8wAWk",
+  "b": "k4O-rz2EFpk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same girl footage, B 9s longer with added or reordered shots"
+ },
+ {
+  "a": "akSqbrdigvg",
+  "b": "UPQnK1Lf6XA",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "13-min compilation vs 91s finger family song, same thumbnail"
+ },
+ {
+  "a": "hLklxtciCGc",
+  "b": "IMtcx_86J04",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Old MacDonald, A dogs and puppy, B pig and fence; different shots"
+ },
+ {
+  "a": "B9f6kzfvMTU",
+  "b": "hLklxtciCGc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same dog, puppy and farmer boy shots in same order"
+ },
+ {
+  "a": "PIs0mGs8adM",
+  "b": "0l69uWo6Sak",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Ocean Rescue episodes 1 and 2, same divers, different content"
+ },
+ {
+  "a": "VKlF7X6kzFs",
+  "b": "G9JijAfEag4",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "dentist songs, different shots: scared boy and tooth vs germs and dentist chair"
+ },
+ {
+  "a": "Iqo4eX8wAWk",
+  "b": "hMFd42WFfdU",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Baby Is Scared with girl vs boy and orange monster; similar framing, unsure shots match"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "KnIBhnAfztk",
+  "b": "4LpaHNbH2zE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "KnIBhnAfztk",
+  "b": "jQLpcFbqaK8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different dress-up games on the same game template; no shared shots visible"
+ },
+ {
+  "a": "KnIBhnAfztk",
+  "b": "oXj5Jg3lQDE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "ISUZonh7CR4",
+  "b": "jQLpcFbqaK8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different dress-up games on the same game template; no shared shots visible"
+ },
+ {
+  "a": "_JHKAKmOF_c",
+  "b": "ISUZonh7CR4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "FhhNmSuApDc",
+  "b": "m2V7B9dNLuQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same game; 32 s trailer vs gameplay video, both show the same street scene"
+ },
+ {
+  "a": "KnIBhnAfztk",
+  "b": "evlkcMTmBhE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "KnIBhnAfztk",
+  "b": "cY4QER_i6XE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "Qm-nrPwKvMk",
+  "b": "ISUZonh7CR4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different dress-up games, same template; longer video is a multi-game compilation, none of the other's shots visible"
+ },
+ {
+  "a": "R1SF6CCyz9c",
+  "b": "8olyev4mZFI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Cinderella game parts 3 and 5; different levels, shared map screen"
+ }
+]

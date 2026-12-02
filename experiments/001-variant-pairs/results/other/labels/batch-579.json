@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QC3HQEsUiUw",
+  "b": "7f3XaIoa35Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dog songs with same characters, different scenes and lengths"
+ },
+ {
+  "a": "1OVOacnSeoA",
+  "b": "YC9MUpBPUY8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song; B has logo bumper at 1/4 and different shots at other positions"
+ },
+ {
+  "a": "MejnQ9iyQJU",
+  "b": "YC9MUpBPUY8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song; B has logo bumper at 1/4, 1/2 similar shot, 3/4 differs"
+ },
+ {
+  "a": "XTTLU-YvkqM",
+  "b": "YC9MUpBPUY8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song; B has logo bumper at 1/4, 1/2 similar shot, 3/4 differs"
+ },
+ {
+  "a": "SSOhu51gXdY",
+  "b": "-3ZkZU-f-fI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ },
+ {
+  "a": "7f3XaIoa35Y",
+  "b": "GeYBzg4WhZk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dog songs with same characters, different scenes and lengths"
+ },
+ {
+  "a": "a6ng_L1a8T8",
+  "b": "-3ZkZU-f-fI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ },
+ {
+  "a": "FB2oNy25YPc",
+  "b": "-3ZkZU-f-fI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "A has logo bumper at 1/4, 1/2 identical, 3/4 different frog shot"
+ },
+ {
+  "a": "RVdRMvkDNQg",
+  "b": "PjdNdX9grjM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same animation and song, some shots at the same positions differ; possibly reordered or swapped"
+ },
+ {
+  "a": "RVdRMvkDNQg",
+  "b": "Y7Ai5XRHjkE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same animation and song, some shots at the same positions differ; possibly reordered or swapped"
+ }
+]

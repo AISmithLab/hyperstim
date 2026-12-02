@@ -1,0 +1,72 @@
+[
+ {
+  "a": "E1WaU6RqFQM",
+  "b": "Z64M_4Xn84g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "AVcRXDjeEGg",
+  "b": "RvlT9XtwTes",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "E1WaU6RqFQM",
+  "b": "RvlT9XtwTes",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "14zMrY0wBEI",
+  "b": "IKTNqDKP0SI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "_eAd1Aho7vc",
+  "b": "ZcmXfR3kaIo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different parts of the Puss in Boots short series in the same vertical frame template"
+ },
+ {
+  "a": "9xaXbBmxGC8",
+  "b": "twQa0-H35po",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different parts of the Puss in Boots short series in the same vertical frame template"
+ },
+ {
+  "a": "IQA7YrQsJ1c",
+  "b": "_eAd1Aho7vc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different parts of the Puss in Boots short series in the same vertical frame template"
+ },
+ {
+  "a": "KpYjcn37WSM",
+  "b": "IKTNqDKP0SI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "BTKv0X__5vM",
+  "b": "E1WaU6RqFQM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "BTKv0X__5vM",
+  "b": "IKTNqDKP0SI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ }
+]

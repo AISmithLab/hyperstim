@@ -1,0 +1,23 @@
+[
+ {
+  "a": "KRPIa79xPGE",
+  "b": "ylk4NQU2etI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "-gNbvH-46KU",
+  "b": "ylk4NQU2etI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ },
+ {
+  "a": "akArVgIX_FA",
+  "b": "ih7jCfzDB04",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Finger Family series template, different theme and characters"
+ }
+]

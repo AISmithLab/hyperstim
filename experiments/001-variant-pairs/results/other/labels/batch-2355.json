@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0lbGTznA5V0",
+  "b": "ucsuKmSUksc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "eg_KklUGGIA",
+  "b": "45gGG4bYISo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same group shot with eggs, different intro and cuts; same song redone"
+ },
+ {
+  "a": "XnKr9jmqRwM",
+  "b": "p6HP8Ri6Nr8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "yCO_chIJBkQ",
+  "b": "VIr35JS0qXc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "aEADGLy3MkY",
+  "b": "VLiMmU3LPek",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "cVJ-7oRDPdk",
+  "b": "8nq6kkFCpXA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "cVJ-7oRDPdk",
+  "b": "aEADGLy3MkY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "Jwt2mahsGGE",
+  "b": "l-J-MWxrkBk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "both Jurassic ride shorts, different footage"
+ },
+ {
+  "a": "_oYx9d1JWgY",
+  "b": "KTqIzZbhclQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "aEADGLy3MkY",
+  "b": "_ADZ7D9d7RU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ }
+]

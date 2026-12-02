@@ -1,0 +1,30 @@
+[
+ {
+  "a": "hveNwD5fTzw",
+  "b": "t2eZZ6IsXcg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same call-and-response game, different franchise"
+ },
+ {
+  "a": "9ylqpPkn3PE",
+  "b": "2ukeoZYqhzA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same series template, different rhythm content"
+ },
+ {
+  "a": "2L-I8vZVKF0",
+  "b": "zReGVTT2LYk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same series template, different rhythm"
+ },
+ {
+  "a": "9ylqpPkn3PE",
+  "b": "zReGVTT2LYk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same series template, different rhythm"
+ }
+]

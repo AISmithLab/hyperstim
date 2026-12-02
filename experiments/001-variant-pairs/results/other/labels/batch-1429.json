@@ -1,0 +1,72 @@
+[
+ {
+  "a": "T0r0-aQvKFw",
+  "b": "-zHsQ5eEO08",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same short, same frames (Zee cookie, Pogo glove, Pogo dream)"
+ },
+ {
+  "a": "EBD8HdJZ_PU",
+  "b": "ZMVk2Qro8No",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same short re-posted"
+ },
+ {
+  "a": "EBD8HdJZ_PU",
+  "b": "UU-yzaFbYZM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same short re-posted"
+ },
+ {
+  "a": "CWk5dB9r0-I",
+  "b": "-zHsQ5eEO08",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, title changed"
+ },
+ {
+  "a": "M_oi3L8w5Eg",
+  "b": "0inkGprk6yE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, same title"
+ },
+ {
+  "a": "M_oi3L8w5Eg",
+  "b": "wQfQUCXt_XI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, same title"
+ },
+ {
+  "a": "uHWNuJ1rNaU",
+  "b": "j2MQqrLLEus",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and on-screen text"
+ },
+ {
+  "a": "yCxj2AzKESI",
+  "b": "odJ6mtxYe1Y",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and on-screen text"
+ },
+ {
+  "a": "zlmDieQzV_U",
+  "b": "yZAyAHNcEVQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and on-screen text"
+ },
+ {
+  "a": "wQfQUCXt_XI",
+  "b": "0inkGprk6yE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, same title"
+ }
+]

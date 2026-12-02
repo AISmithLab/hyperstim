@@ -1,0 +1,23 @@
+[
+ {
+  "a": "h9cvWRJJeQw",
+  "b": "ay9gzu1MZZ8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Wheels on the Bus shorts cut differently; shared seat shot"
+ },
+ {
+  "a": "7sUVgF5GEms",
+  "b": "BqV4gCKOHFg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different farm animal songs in one series"
+ },
+ {
+  "a": "4s3nhFnl0aM",
+  "b": "6uI9UBiZY6k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different farm animal songs in one series"
+ }
+]

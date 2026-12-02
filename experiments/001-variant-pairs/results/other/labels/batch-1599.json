@@ -1,0 +1,44 @@
+[
+ {
+  "a": "Lqff4MCiYxk",
+  "b": "HkG3z_Y5QhA",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "horse-cart song, different rider and shots (other verse)"
+ },
+ {
+  "a": "wJ234TMkZ0M",
+  "b": "iVqrREcbR3s",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same Ants Go Marching scene, different verse (5 vs 8)"
+ },
+ {
+  "a": "wJ234TMkZ0M",
+  "b": "ov7YQ-lCoXM",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same Ants Go Marching scene, different verse (5 vs 9)"
+ },
+ {
+  "a": "xWpCv8AvdvA",
+  "b": "PVEY3C7yelA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "finger family series, baby vs auntie"
+ },
+ {
+  "a": "Ry68RA5NubM",
+  "b": "G7-PmriR7UU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "unicorn song; B different rider and unicorn, captions, different shots"
+ },
+ {
+  "a": "BcybCuNgQlM",
+  "b": "ILltq8_ry4I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "phonics series, letter F vs letter H"
+ }
+]

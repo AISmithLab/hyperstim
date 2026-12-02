@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5Hg85BTbVmI",
+  "b": "ahL0og7rfMg",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "same footage, only subject title card differs"
+ },
+ {
+  "a": "PcDCxsKpi9c",
+  "b": "UEgyromlOHI",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same video, English captions version vs plain"
+ },
+ {
+  "a": "ahL0og7rfMg",
+  "b": "1yxk28l6qac",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same presenter format, different subject"
+ },
+ {
+  "a": "5Hg85BTbVmI",
+  "b": "1yxk28l6qac",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same presenter format, different subject"
+ },
+ {
+  "a": "5Hg85BTbVmI",
+  "b": "-Gmvxx6OhPk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same presenter format, different subject"
+ },
+ {
+  "a": "1yxk28l6qac",
+  "b": "-Gmvxx6OhPk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same presenter format, different subject"
+ },
+ {
+  "a": "ahL0og7rfMg",
+  "b": "-Gmvxx6OhPk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same presenter format, different subject"
+ },
+ {
+  "a": "NHYw8FV3qRs",
+  "b": "cmkg8OQD_Lk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same presenter format, different subject"
+ },
+ {
+  "a": "hXNZS1mqWjU",
+  "b": "-NgERGyWAx4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same presenter format, different subject"
+ },
+ {
+  "a": "oQdXYRvK7Io",
+  "b": "-NgERGyWAx4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same presenter format, different subject"
+ }
+]

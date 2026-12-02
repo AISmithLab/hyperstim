@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7eqTqoNRrBc",
+  "b": "K01anRxUNB8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "One shared night sidewalk shot at 1/4; other frames differ; different spooky stories"
+ },
+ {
+  "a": "IfYhS1Ccsd4",
+  "b": "P9OkhPO5pck",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two ARPO season 4 episodes, different stories"
+ },
+ {
+  "a": "TTKjXvjEXd4",
+  "b": "EQ_z_Zq3xcY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Two ARPO episodes with squirrel, different shots"
+ },
+ {
+  "a": "azXhzdfdlBs",
+  "b": "jZBRs3ens14",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two ARPO season 4 episodes, different stories"
+ },
+ {
+  "a": "C2NxiNZG6w8",
+  "b": "cch7YqpHcuU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two ARPO season 4 episodes, different stories"
+ },
+ {
+  "a": "pFJx-M4Udho",
+  "b": "D8zG-W6SjkI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Shorts, same length; all frames identical"
+ },
+ {
+  "a": "IfYhS1Ccsd4",
+  "b": "jZBRs3ens14",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two ARPO season 4 episodes, different stories"
+ },
+ {
+  "a": "P9OkhPO5pck",
+  "b": "azXhzdfdlBs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two ARPO season 4 episodes, different stories"
+ },
+ {
+  "a": "tEJlYcDCQOY",
+  "b": "hTIfmGLn424",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same burger shot at 3/4, same kitchen set; other frames differ; may share a Fridge Nightmare segment cut differently"
+ },
+ {
+  "a": "IfYhS1Ccsd4",
+  "b": "qly3co2BIbw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two ARPO season 4 episodes, different stories"
+ }
+]

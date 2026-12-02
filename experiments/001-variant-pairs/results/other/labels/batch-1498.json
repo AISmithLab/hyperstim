@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MmSOAEFyXT0",
+  "b": "bR2Fx6-GkBA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two clip compilations of the series, different clips (Zig vs Sharko)"
+ },
+ {
+  "a": "1u8JSp3sLsA",
+  "b": "fAwWi6Q8Zsg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 shows a different shot (scream close-up vs pool), possibly cut differently"
+ },
+ {
+  "a": "Z_vLjN7rxiI",
+  "b": "RtQ_aTRrIGw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, new title"
+ },
+ {
+  "a": "Z16vofBHdVg",
+  "b": "bmonicEs858",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same ice-skating short, same length; 1/2 and 3/4 at slightly different moments of the same scenes"
+ },
+ {
+  "a": "kkHpkFt-hrI",
+  "b": "TLfMu67TPyQ",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same short, same length; 3/4 frame a moment apart, otherwise identical"
+ },
+ {
+  "a": "xljkKbPNuvA",
+  "b": "_IJ60Kw8auY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, new title"
+ },
+ {
+  "a": "Vk1D6giteuY",
+  "b": "GzicZDEl8xA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, near-identical title"
+ },
+ {
+  "a": "tfJrlvFsnEU",
+  "b": "cy9eB5ydsK4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, new title"
+ },
+ {
+  "a": "A9H8Aqm55Fc",
+  "b": "Y5aaa82Aqm8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same title without #Shorts"
+ },
+ {
+  "a": "Z3lBY1Z5CO4",
+  "b": "qWp1E7N5MRg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "two holiday clip compilations, different clips"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mLqrTh6v7j0",
+  "b": "aJESWlTp1_o",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same title and length; frames match closely, only slight timing differences"
+ },
+ {
+  "a": "h2L_CVYcil8",
+  "b": "wh2puW460_w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same song and length; some frames show different shots at same position, maybe reordered or just frame timing"
+ },
+ {
+  "a": "3no5871RsSA",
+  "b": "kZJDpW_F9js",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same title and length; all frames match"
+ },
+ {
+  "a": "52m-NY7bAbo",
+  "b": "AExEispSpUM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same song and length; 1/4 and 3/4 frames show different shots (dolphins vs whale), rest match"
+ },
+ {
+  "a": "G29UCpN8EoE",
+  "b": "geWMWjmIQ0M",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same song and length; two frames differ (food truck vs table), others same shots"
+ },
+ {
+  "a": "maJT0O-si3o",
+  "b": "qhSFM_8_7Cc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "eoalLRyTC90",
+  "b": "IhJWr7otQ-w",
+  "label": "captions",
+  "confidence": 0.8,
+  "note": "Same footage; A has burned-in lyric subtitles, B has none"
+ },
+ {
+  "a": "g_9uHD7x6oE",
+  "b": "_fMNDBaafGE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same title and length; frames match with slight timing shifts"
+ },
+ {
+  "a": "9AO1D8svh14",
+  "b": "m7mWFxJhGOk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song, length differs by 1 s; some shots shared, 3/4 frames differ"
+ },
+ {
+  "a": "6XDAnySORd4",
+  "b": "UC4qDI_1UM0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same title and length; frames match, one at shifted timing"
+ }
+]

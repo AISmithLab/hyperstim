@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MvxHRTHMa_I",
+  "b": "36T9h5zKhuA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "7viU-KPVKR8",
+  "b": "rgqXn5VnUKc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 identical; 1/4 shot differs (house vs brushing cats)"
+ },
+ {
+  "a": "_DabeLy6iCE",
+  "b": "BRG_Sew_iw4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "DZCDJRgliH4",
+  "b": "ubMT78eP0F0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "bSutc_gM8Do",
+  "b": "DZCDJRgliH4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "TJhZYcLOI2M",
+  "b": "DZCDJRgliH4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 same; 1/4 shot differs (princess vs shelf); 3/4 ice creams without swirl background"
+ },
+ {
+  "a": "G9qw-vv1DvE",
+  "b": "DZCDJRgliH4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 ice cream shot at different moment or variant"
+ },
+ {
+  "a": "c3ff3jix9NI",
+  "b": "GP8tk42qz4U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb same; 1/4 and 3/4 shots differ (barn, letters vs window, sofa); 1/2 similar"
+ },
+ {
+  "a": "VChPllmHaLQ",
+  "b": "Vylv0sbdqbY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb, 1/4, 1/2 same; 3/4 background changed (pink circles vs rainbow swirl)"
+ },
+ {
+  "a": "cN6X1rAn1Ho",
+  "b": "Vylv0sbdqbY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb, 1/4, 1/2 same; 3/4 background changed (pink circles vs rainbow swirl)"
+ }
+]

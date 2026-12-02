@@ -1,0 +1,72 @@
+[
+ {
+  "a": "RALrxHs8CBQ",
+  "b": "RLDmLLeZo8c",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames, same length; new thumbnail only"
+ },
+ {
+  "a": "uPTmnVjoLPk",
+  "b": "lRTe6sx7MWU",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same footage; 3/4 same scene at a slightly different moment; new thumbnail"
+ },
+ {
+  "a": "7WWCtsAcLdc",
+  "b": "_i-pY2Cj4Ts",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames, same length; new thumbnail only"
+ },
+ {
+  "a": "_i-pY2Cj4Ts",
+  "b": "VteG4a_220g",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same egg footage; 1/2 and 3/4 show different moments or shots"
+ },
+ {
+  "a": "kdMHIJHmFPU",
+  "b": "ByBUd9Z78S8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage; A ends with end screen at 3/4 where B shows more house animation"
+ },
+ {
+  "a": "-KZrtXUX4RY",
+  "b": "uPTmnVjoLPk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames, same length; thumbnail recolored"
+ },
+ {
+  "a": "jg1-y0xsnE0",
+  "b": "VteG4a_220g",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same footage; 3/4 veggie scene at a different moment, B with word label"
+ },
+ {
+  "a": "Oz4oBUuMCCE",
+  "b": "dP98j-gn2KA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Finger family: 1/2 and 3/4 identical, 1/4 different shot (space suit vs forest)"
+ },
+ {
+  "a": "Oz4oBUuMCCE",
+  "b": "5MOpOvE4qYk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Finger family: 1/2 and 3/4 identical, 1/4 different shot (space suit vs forest)"
+ },
+ {
+  "a": "S83NxIm0Myg",
+  "b": "eZa4qErOcyU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same tree story; 1/4 and 3/4 identical, 1/2 different shot"
+ }
+]

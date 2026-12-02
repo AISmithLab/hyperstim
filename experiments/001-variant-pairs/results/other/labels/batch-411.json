@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fLbseO8UF5M",
+  "b": "_gmZ7bbZEEc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Einstein Explorers series episodes; same characters and frame, different songs and scenes"
+ },
+ {
+  "a": "fLbseO8UF5M",
+  "b": "0y65UIUiBZc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Einstein Explorers series episodes; same characters and frame, different songs and scenes"
+ },
+ {
+  "a": "xAI4Mzt6w6A",
+  "b": "F6WoOjSMur4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Einstein Explorers series episodes; same characters and frame, different songs and scenes"
+ },
+ {
+  "a": "fLbseO8UF5M",
+  "b": "cjhjT_zjZe0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Einstein Explorers series episodes; same characters and frame, different songs and scenes"
+ },
+ {
+  "a": "fLbseO8UF5M",
+  "b": "6MpaZx24w-E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Einstein Explorers series episodes; same characters and frame, different songs and scenes"
+ },
+ {
+  "a": "g6Hy4oO6Xrc",
+  "b": "_gmZ7bbZEEc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Einstein Explorers series episodes; same characters and frame, different songs and scenes"
+ },
+ {
+  "a": "xAI4Mzt6w6A",
+  "b": "LsYIVPtqIOY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Einstein Explorers series episodes; same characters and frame, different songs and scenes"
+ },
+ {
+  "a": "fLbseO8UF5M",
+  "b": "g6Hy4oO6Xrc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Einstein Explorers series episodes; same characters and frame, different songs and scenes"
+ },
+ {
+  "a": "g6Hy4oO6Xrc",
+  "b": "cjhjT_zjZe0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Einstein Explorers series episodes; same characters and frame, different songs and scenes"
+ },
+ {
+  "a": "xAI4Mzt6w6A",
+  "b": "dv9ej7Za7SQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Baby Einstein Explorers series episodes; same characters and frame, different songs and scenes"
+ }
+]

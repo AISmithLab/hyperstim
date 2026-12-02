@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NcC9pCeI01w",
+  "b": "V17W1WPYqC0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Single song vs compilation starting with it"
+ },
+ {
+  "a": "zfk0QxJ3v4k",
+  "b": "qefqmFoghN8",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same monkeys short; frames match"
+ },
+ {
+  "a": "hhAfQjRKBRs",
+  "b": "ug-fkFTGSjo",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Baby Shark shorts series; grandma vs boy, different content"
+ },
+ {
+  "a": "jGsRpyxDk6Q",
+  "b": "halMisqU3pQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different short songs, same characters and format"
+ },
+ {
+  "a": "S8TEI-h4vcU",
+  "b": "cAPEQhNrXfE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same bus song; kid-in-bus shot shared, other frames differ (14 vs 16 s)"
+ },
+ {
+  "a": "pwugx6GIts8",
+  "b": "34kif6XO6r0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Pat a cake in a compilation vs single; different animation (chef kids vs baker man)"
+ },
+ {
+  "a": "W6mUxQKNWlA",
+  "b": "uOKtS2q373g",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Finger family compilation vs single; no shared frames visible"
+ },
+ {
+  "a": "ZWVyIPdJgT0",
+  "b": "2g7PWqsnZTs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Finger family shorts, daddy vs brother; different scenes"
+ },
+ {
+  "a": "ArelRKCmhvI",
+  "b": "L4CDwJHdB98",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Compilation vs single This Is the Way; night scene appears in both"
+ },
+ {
+  "a": "Gta0d9J1SNQ",
+  "b": "roJdscil4tE",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Baa Baa compilation vs colors version; different animation"
+ }
+]

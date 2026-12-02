@@ -1,0 +1,72 @@
+[
+ {
+  "a": "93wPRcAmcc0",
+  "b": "vwPnSgvNOdA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length, identical frames at 1/4 and 1/2, different segment at 3/4; compilation reordered, new thumbnail"
+ },
+ {
+  "a": "Zvp3LJxL0IY",
+  "b": "82fhcav7ezE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same-length compilations of same stories in different order"
+ },
+ {
+  "a": "CmiY0DoKj0g",
+  "b": "O5miVCRLK4Y",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, only thumbnail differs"
+ },
+ {
+  "a": "O5miVCRLK4Y",
+  "b": "YBjWx6hZo84",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, only thumbnail differs"
+ },
+ {
+  "a": "WK-Fx25yDcw",
+  "b": "82fhcav7ezE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same-length compilations of same stories in different order; identical frame at 1/2"
+ },
+ {
+  "a": "82fhcav7ezE",
+  "b": "HWcqOVykcpE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same-length compilations of same stories in different order"
+ },
+ {
+  "a": "63mc6WNyYCc",
+  "b": "T2kJS-5V2uI",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Heidi compilations, frames show different segments"
+ },
+ {
+  "a": "Utok1JbQ4xs",
+  "b": "XvcmiB645n8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Heidi-and-more compilations, frames show different segments"
+ },
+ {
+  "a": "XUgc8qPoZ-Q",
+  "b": "RHPeRwS69Og",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Thumbelina compilations, frames show different segments"
+ },
+ {
+  "a": "XUgc8qPoZ-Q",
+  "b": "vNsETw6H9tY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Thumbelina compilations, mostly different segments; one shared story"
+ }
+]

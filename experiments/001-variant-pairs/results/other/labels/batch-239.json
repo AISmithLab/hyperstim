@@ -1,0 +1,30 @@
+[
+ {
+  "a": "Xxetoi2fm2o",
+  "b": "RXnfSeE7c-o",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different song and scenes; only the ball row shared"
+ },
+ {
+  "a": "Xxetoi2fm2o",
+  "b": "YGgeHunYMJs",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same grinder template, popsicles instead of lollipops, indoor room instead of outdoors; shots may differ"
+ },
+ {
+  "a": "Xxetoi2fm2o",
+  "b": "4_Za8aOFghA",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same layout and grinder routine, room background, egg characters and new grinder; unclear shared share"
+ },
+ {
+  "a": "Xxetoi2fm2o",
+  "b": "on74iOXv1gQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same layout and grinder routine, toothbrushes, room background, egg characters; unclear shared share"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "a": "x_kT-sFVaKo",
+  "b": "j9w-CQhONa8",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Same GoGoBus Wheels on the Bus; B is a 17 s cut with different shots and YouTube end card, A 37 s."
+ },
+ {
+  "a": "j9w-CQhONa8",
+  "b": "-dJ4q9Zlo9Y",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "A is 17 s cut of the song; B 37 s longer version with other shots (kids in bus, chicks)."
+ }
+]

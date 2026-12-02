@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sl2R-Mxd7qo",
+  "b": "LC1sKzKWI4Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same stairs drawing short, identical frames and length; title changed"
+ },
+ {
+  "a": "gtyOxO9-UKg",
+  "b": "sl2R-Mxd7qo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same stairs drawing short, identical frames and length; title changed"
+ },
+ {
+  "a": "Z0Uo1FLJLqg",
+  "b": "jPQOTPZRb8o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same glitter hand drawing, identical frames and length; title changed"
+ },
+ {
+  "a": "G00I4QUhji8",
+  "b": "gUa1dkTishs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same Santa drawing on Christmas backdrop, identical thumbnail and frames; republished a year later"
+ },
+ {
+  "a": "xS19eDOMtLQ",
+  "b": "Eyjzi0kN8_g",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bee drawing and length, but frames show coloring stages in different order; possibly reordered or recut"
+ },
+ {
+  "a": "HikqgcCMDMI",
+  "b": "s66avpl-oc8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same Saturn drawing short, identical frames and length; title changed"
+ },
+ {
+  "a": "oUjIni4l_0I",
+  "b": "0ssH-Uy7nTU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same pop-it unicorn drawing short, identical frames and length; title changed"
+ },
+ {
+  "a": "HikqgcCMDMI",
+  "b": "8OP-IJy7bcU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same Saturn drawing short, identical frames and length; title changed"
+ },
+ {
+  "a": "TlSbvWU6QYs",
+  "b": "o1fUeaayV80",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "two drawing episodes in the same series style: chicken vs bananas"
+ },
+ {
+  "a": "NmixJG9dzFc",
+  "b": "8OP-IJy7bcU",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same Saturn drawing and length; A shows colored Saturn at 3/4 where B shows the end screen; ending likely changed (end card only: re-upload, human rule 2026-11-19)"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-9ULWqNSGiI",
+  "b": "1W6HN2aIV0k",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same animation, only thumbnail differs"
+ },
+ {
+  "a": "1W6HN2aIV0k",
+  "b": "t-SrdGtE0pY",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same animation, only thumbnail differs"
+ },
+ {
+  "a": "1W6HN2aIV0k",
+  "b": "sFVAT9LcPck",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same animation, only thumbnail differs"
+ },
+ {
+  "a": "5_YyxX-gUNE",
+  "b": "_f4Lu-aXavc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same animation, only thumbnail differs"
+ },
+ {
+  "a": "Y2uXiHEkwbo",
+  "b": "5_YyxX-gUNE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same animation, only thumbnail differs"
+ },
+ {
+  "a": "EVs5Z5ROTVo",
+  "b": "5_YyxX-gUNE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same animation, only thumbnail differs"
+ },
+ {
+  "a": "LzvDnADJJoM",
+  "b": "6LRyTlV0eY4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "some shared shots, others differ"
+ },
+ {
+  "a": "9GBAMobemOE",
+  "b": "mqvBkW7ZYNU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "some shared shots, others differ"
+ },
+ {
+  "a": "bUBJKbDFL8k",
+  "b": "9GBAMobemOE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same animation, only thumbnail differs"
+ },
+ {
+  "a": "9_C7PrVjV4o",
+  "b": "mqvBkW7ZYNU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "some shared shots, others differ"
+ }
+]

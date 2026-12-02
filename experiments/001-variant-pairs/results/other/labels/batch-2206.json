@@ -1,0 +1,16 @@
+[
+ {
+  "a": "xBQvLx6XADA",
+  "b": "c9J0zTZ5BtE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same characters and style, different scenes: apology song vs dog scene"
+ },
+ {
+  "a": "ZSDNGqOhf0w",
+  "b": "TakEMK2RCcA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same characters, guessing-game shorts with different eggs (chicks vs dragon)"
+ }
+]

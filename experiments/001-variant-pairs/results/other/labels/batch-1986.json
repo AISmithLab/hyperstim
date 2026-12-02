@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sM-SW_GL-mw",
+  "b": "QR_gzSiUr4w",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames throughout, only title hashtags differ"
+ },
+ {
+  "a": "vzKZBek-LQ8",
+  "b": "Yp81qeOIDkE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and first shot, Cleo pose and 3/4 shot differ; maybe shots reordered"
+ },
+ {
+  "a": "zAayw9yFTmo",
+  "b": "S99gvlxzrRQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Christmas re-post; 1/4 and 1/2 match, 3/4 shot differs"
+ },
+ {
+  "a": "yNcIN6IWmWg",
+  "b": "PKaooVXbOSw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, next-day re-post"
+ },
+ {
+  "a": "f6Z5ZFBXjtg",
+  "b": "qmKrhv6HGzo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "BT-eGtO3Ei0",
+  "b": "uCJfahmbdmE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song and bus scenes, frames at each point differ; baby driving shot shared at another position"
+ },
+ {
+  "a": "937VUQhzOEw",
+  "b": "EnwdRk-pJKA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Yeti short; some snow shots shared, dog-on-ice and Yeti close-up differ"
+ },
+ {
+  "a": "0LWWHJJHB3Q",
+  "b": "shAEoDR2J2o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "BT-eGtO3Ei0",
+  "b": "PwktAtTAe0I",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song and bus scenes, frames at each point differ; baby driving shot shared at another position"
+ },
+ {
+  "a": "L6GLuV2Cg2s",
+  "b": "BoKxRc0gCQM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song, same buses; frames differ at every point, possibly reordered shots"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "V4XpdPb56m4",
+  "b": "6YUIMJ5na-I",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "body paint finger family series, superhero heads vs ducks; different footage"
+ },
+ {
+  "a": "V4XpdPb56m4",
+  "b": "ARkTDkgy2zA",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "body paint finger family series, princess heads vs ducks; different footage"
+ },
+ {
+  "a": "ARkTDkgy2zA",
+  "b": "S-zKDobch_A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "body paint finger family series; different footage and lengths"
+ },
+ {
+  "a": "V4XpdPb56m4",
+  "b": "jtQHHliRURg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "body paint finger family series, Frozen heads; different footage"
+ }
+]

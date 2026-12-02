@@ -1,0 +1,72 @@
+[
+ {
+  "a": "S0sbPZvdAiY",
+  "b": "yGof2Eb4Cx4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Kiwi & Strit episodes, same characters and set, different story"
+ },
+ {
+  "a": "T1lSydpy-KU",
+  "b": "yGof2Eb4Cx4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "12-min compilation vs short episode; no shared frames seen"
+ },
+ {
+  "a": "tuFMSuXbPLY",
+  "b": "BhyGAVeYe4k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "ISAYrsylHmQ",
+  "b": "G3V99ORbeE0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "1yPgpx_LOwY",
+  "b": "BhyGAVeYe4k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "S0sbPZvdAiY",
+  "b": "itI1HhGI7oo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Kiwi & Strit episodes, same characters and set, different story"
+ },
+ {
+  "a": "ISAYrsylHmQ",
+  "b": "1yPgpx_LOwY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "1yPgpx_LOwY",
+  "b": "G3V99ORbeE0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "AwRVEo-c_ik",
+  "b": "1yPgpx_LOwY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ },
+ {
+  "a": "tuFMSuXbPLY",
+  "b": "AwRVEo-c_ik",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Miffy episodes, same series template, different story and scenes"
+ }
+]

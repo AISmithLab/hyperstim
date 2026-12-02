@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pnhlmHWvpE8",
+  "b": "LcSe2leka1Q",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the Bus, 3D-style bus interior vs underwater cartoon bus; different animation"
+ },
+ {
+  "a": "engdpcPQqEM",
+  "b": "d1h_ovbtJYQ",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Jungle safari bus song vs 11-minute compilation starting with it"
+ },
+ {
+  "a": "fTRb0S_sQ50",
+  "b": "CV4F2emLqu0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Baa Baa Black Sheep single vs 15-minute compilation; no matching frame seen"
+ },
+ {
+  "a": "0C0SCO83wCU",
+  "b": "Y3pcb_501Y8",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "11-minute compilation vs Johny Johny single; same kids frame at 1/4"
+ },
+ {
+  "a": "0W2HQOqNqh4",
+  "b": "JcdsZnypqto",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Five Little Ducks single vs 10-minute compilation with same duck character"
+ },
+ {
+  "a": "iMe3am2H69w",
+  "b": "IFA9KOTIOog",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Five little monkeys single vs 21-minute compilation; same monkeys frame"
+ },
+ {
+  "a": "XaSDmI1ejx0",
+  "b": "ZmkCwUeFEoY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "ABC song single vs 27-minute compilation; no matching frame seen"
+ },
+ {
+  "a": "pepzUOTzslI",
+  "b": "JCAB3kOq3uk",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Baa Baa single vs 10-minute compilation; same sheep-boy stage shot"
+ },
+ {
+  "a": "saqfGXxYtic",
+  "b": "pepzUOTzslI",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "12-minute compilation vs Baa Baa single; same stage shot at 1/4"
+ },
+ {
+  "a": "HtP06LN4VcA",
+  "b": "UOPdQRrJM4g",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Wheels on the bus numbers single vs 23-minute compilation"
+ }
+]

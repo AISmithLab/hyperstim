@@ -1,0 +1,128 @@
+[
+ {
+  "a": "DZVu_PuIPTo",
+  "b": "d5c1UdXBzOI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "wCSv9UW6l_k",
+  "b": "abwPNFOSocY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "2DGw_dOkVKI",
+  "b": "4oD2uu3HAc4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "GPIWwFIL33A",
+  "b": "8xfE_zLtt8o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "El8Xf3HFQIM",
+  "b": "cTg9r8um0Ec",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title, but frames show different scenes (zoo monkey vs chef, panda)"
+ },
+ {
+  "a": "2NUV1MuqHd4",
+  "b": "abwPNFOSocY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "d5c1UdXBzOI",
+  "b": "vUzT5BpNbaM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "qCX6kttAi3s",
+  "b": "92M-quPDZGY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title, but frames show different scenes (kids on sofa vs lion, man)"
+ },
+ {
+  "a": "Y7BJ4vcIW3o",
+  "b": "4oD2uu3HAc4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Cutians episodes; no shared frames visible"
+ },
+ {
+  "a": "El8Xf3HFQIM",
+  "b": "4ZbnLPP_kSs",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title, different scenes and shorter; no shared frames visible"
+ },
+ {
+  "a": "DZVu_PuIPTo",
+  "b": "-0CpdZwfrjY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "Y7BJ4vcIW3o",
+  "b": "2DGw_dOkVKI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Cutians episodes; long movie vs short, no shared frames visible"
+ },
+ {
+  "a": "cTg9r8um0Ec",
+  "b": "4ZbnLPP_kSs",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title, different scenes; no shared frames visible"
+ },
+ {
+  "a": "Y7BJ4vcIW3o",
+  "b": "8xfE_zLtt8o",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Cutians episodes; no shared frames visible"
+ },
+ {
+  "a": "-0CpdZwfrjY",
+  "b": "EnDU_GKF5MU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "2DGw_dOkVKI",
+  "b": "GPIWwFIL33A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "2DGw_dOkVKI",
+  "b": "8xfE_zLtt8o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "Y7BJ4vcIW3o",
+  "b": "GPIWwFIL33A",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Cutians episodes; no shared frames visible"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "a": "KnuhyVrGB-U",
+  "b": "BKKZ2A8I3y8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Blippi game shorts: floor is lava vs what's in the box"
+ },
+ {
+  "a": "qyOgyG0q9VY",
+  "b": "c7wO6djHIMs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Both Blippi mystery box shorts, different footage and box"
+ },
+ {
+  "a": "xgO_aC4Ncac",
+  "b": "Y3VSaurEubg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same Minions jail clip, B 24s shorter with different middle shots and no subtitles; same thumbnail and closing shot"
+ },
+ {
+  "a": "5ZZCTtBcG_E",
+  "b": "jyuImNJ9RUw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Dog Man clip, same length, identical frames; only title emoji added"
+ },
+ {
+  "a": "8jhnI1oP8Qw",
+  "b": "LF8-4uzVb8M",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Croods Family Tree trailers for different seasons; different footage"
+ },
+ {
+  "a": "xI2DXvXF3_Y",
+  "b": "4qpY9QBnVDs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different scenes from Trolls 3"
+ },
+ {
+  "a": "NUyHQStupSA",
+  "b": "POh6yGiOXDs",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "Same Minions trailer frames at all positions; B 16s longer, likely end card; retitled"
+ },
+ {
+  "a": "_f16uOMeFC8",
+  "b": "h33VBZKwgdY",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Trailers for two different movies"
+ }
+]

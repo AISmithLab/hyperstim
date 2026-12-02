@@ -1,0 +1,72 @@
+[
+ {
+  "a": "56dpF0BUWLg",
+  "b": "LfBCf6w375I",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different songs; shared Minno host segment and style, different animation"
+ },
+ {
+  "a": "hxZFpwkardE",
+  "b": "IRd-GteFaUY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "5 Minute Family Devotional episodes, different stories"
+ },
+ {
+  "a": "fsChq0cD1RY",
+  "b": "3cHaJYlTHvE",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "short vs song; same art style, different shots"
+ },
+ {
+  "a": "G_NhtXcThvA",
+  "b": "M1hgouQpTqo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Fruit of the Spirit devotional episodes, different content"
+ },
+ {
+  "a": "fOWhUpOfJnA",
+  "b": "56dpF0BUWLg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "pop vs preschool version; same sheep and crowd shots seem reordered, needs measuring"
+ },
+ {
+  "a": "DvRtDQzDnSo",
+  "b": "9euGADwJJR4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Micah's Super Vlog series, different episodes"
+ },
+ {
+  "a": "94gp4bhOUsk",
+  "b": "IRd-GteFaUY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "devotional episodes, different stories"
+ },
+ {
+  "a": "G_NhtXcThvA",
+  "b": "94gp4bhOUsk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "devotional episodes, different stories"
+ },
+ {
+  "a": "DvRtDQzDnSo",
+  "b": "XlwnPFNNmVk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Micah's Super Vlog series, different episodes"
+ },
+ {
+  "a": "G_NhtXcThvA",
+  "b": "v2pbZzx2w8k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "devotional episodes, different stories"
+ }
+]

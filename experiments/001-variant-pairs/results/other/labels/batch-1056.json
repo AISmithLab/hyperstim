@@ -1,0 +1,16 @@
+[
+ {
+  "a": "4h-dOBW-X_M",
+  "b": "7ch8KZkLc2M",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode, frames at 1/4 and 1/2 identical"
+ },
+ {
+  "a": "7Ruedvvlha8",
+  "b": "ACQU0ibO6Yc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same episode, frames at 1/2 and 3/4 identical"
+ }
+]

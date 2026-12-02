@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xtjpIawMjEw",
+  "b": "JvxuRjJfBIQ",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations"
+ },
+ {
+  "a": "x6tHR1_xR_c",
+  "b": "7iAOYjbJCHU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the Bus vs its remix; mostly different animation"
+ },
+ {
+  "a": "-saC-CpszRs",
+  "b": "abJ3n6EYHxg",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs in the same series"
+ },
+ {
+  "a": "AwEHrnekA-A",
+  "b": "Ki4KmqmeXc8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same songs; one ball-pit shot looks shared, other shots differ; needs measuring"
+ },
+ {
+  "a": "Dqg0vFQSaDY",
+  "b": "JvxuRjJfBIQ",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations"
+ },
+ {
+  "a": "vs-6A_mS4vk",
+  "b": "_RFkCULiXi8",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs in the same series"
+ },
+ {
+  "a": "ovdjNo0p97A",
+  "b": "IfqXSu02OU0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Zigaloo dance vs dino version; gift shot shared, rest different animation"
+ },
+ {
+  "a": "shc3UDYBZ30",
+  "b": "5fvVXtJPKY4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Five Little Ducks colors; similar pool scene but mostly different animation"
+ },
+ {
+  "a": "FU3PjbuAGkI",
+  "b": "8JANkT69mGY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "compilations sharing a Johny Johny grandpa shot; other segments differ"
+ },
+ {
+  "a": "5eJ9z0x3YYw",
+  "b": "xNbclf7ppS0",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is a 15 s vertical short cut from A's fire truck video"
+ }
+]

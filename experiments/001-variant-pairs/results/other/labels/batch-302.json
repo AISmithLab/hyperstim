@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LIvJIkjLYcg",
+  "b": "_OZjAYLSBFc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length bird slideshow; no shared frame at 1/4-3/4 (eagle/duck/turkey vs peacock/pigeon/canary), likely same clips reordered"
+ },
+ {
+  "a": "LIvJIkjLYcg",
+  "b": "MqQVq-x9ctY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length bird slideshow; no shared frame at 1/4-3/4 (eagle/duck/turkey vs peacock/pigeon/canary), likely same clips reordered"
+ },
+ {
+  "a": "nCtCkZfxF3g",
+  "b": "MDO7b4pwT5k",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Train shots at 1/2, 3/4 identical; 1/4 differs (roller coaster vs ride slide), clips reordered"
+ },
+ {
+  "a": "o_OuzTWUG5s",
+  "b": "MqQVq-x9ctY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length bird slideshow; no shared frame at 1/4-3/4 (eagle/duck/turkey vs peacock/pigeon/canary), likely same clips reordered"
+ },
+ {
+  "a": "nq8iFCSUrMY",
+  "b": "MqQVq-x9ctY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length bird slideshow; no shared frame at 1/4-3/4 (eagle/duck/turkey vs peacock/pigeon/canary), likely same clips reordered"
+ },
+ {
+  "a": "O1LctIExUf8",
+  "b": "MqQVq-x9ctY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length bird slideshow; no shared frame at 1/4-3/4 (eagle/duck/turkey vs peacock/pigeon/canary), likely same clips reordered"
+ },
+ {
+  "a": "O1LctIExUf8",
+  "b": "_OZjAYLSBFc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same-length bird slideshow; no shared frame at 1/4-3/4 (eagle/duck/turkey vs peacock/pigeon/canary), likely same clips reordered"
+ },
+ {
+  "a": "wCgV7hyVtA8",
+  "b": "ZVRZaF2VEZE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same-length sea animal slideshow; same turtle shot at 1/4, later frames show different animals, clips likely reordered"
+ },
+ {
+  "a": "itQxlzkHrcE",
+  "b": "ZVRZaF2VEZE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same-length sea animal slideshow; same turtle shot at 1/4, later frames show different animals, clips likely reordered"
+ },
+ {
+  "a": "rQhLsi7QEZk",
+  "b": "_OZjAYLSBFc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All three frames identical; only thumbnail and title code differ"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xbgTUZHg_D8",
+  "b": "0fiFsHq-6mk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length"
+ },
+ {
+  "a": "wgrYHyaoF7Q",
+  "b": "U9SyP1zLPvQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage in all frames, but B 17 s shorter; something cut"
+ },
+ {
+  "a": "3wwsuXbOaSM",
+  "b": "YkBUUhZPLxE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shots at 1/4 and 1/2, 3/4 differs, B 7 s shorter"
+ },
+ {
+  "a": "xVuvW4ktcos",
+  "b": "zAHmLb6tvQE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames and length, slight timing difference"
+ },
+ {
+  "a": "Ia7bpjR5cZc",
+  "b": "2ydwhjruqOE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames and length"
+ },
+ {
+  "a": "JuLakweKDb0",
+  "b": "KJvVcfdEcDQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames and length, new thumbnail"
+ },
+ {
+  "a": "9wmiquRhbJg",
+  "b": "ggMDJEglsOE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length, most shots same, but 3/4 shot differs (police girl vs traffic light)"
+ },
+ {
+  "a": "e8wGMK-HNa0",
+  "b": "ggMDJEglsOE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length, most shots same, but 3/4 shot differs (police girl vs traffic light)"
+ },
+ {
+  "a": "Edvw2Muiu-A",
+  "b": "K0ABkZYI0rs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length"
+ },
+ {
+  "a": "tZ59q_gQRhA",
+  "b": "31mKU_Z_VUs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length"
+ }
+]

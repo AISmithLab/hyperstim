@@ -1,0 +1,86 @@
+[
+ {
+  "a": "8-p_j8lBvbo",
+  "b": "t8x8ckuS3oI",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "live-action version vs 3D animated remake; different shots and poses"
+ },
+ {
+  "a": "8LtXMZE9V5A",
+  "b": "ktmMfCdhZbE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs with the same performers and costumes"
+ },
+ {
+  "a": "FVqD6hBFQ3E",
+  "b": "tmulb5sYm2I",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "live-action vs 3D animated remake; different shots"
+ },
+ {
+  "a": "tKjuGnc2IDQ",
+  "b": "Fek-qMwcJbA",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "finger family song; different performer, barn vs farm set, different shots"
+ },
+ {
+  "a": "8-p_j8lBvbo",
+  "b": "oifjfN_Xjp8",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song re-shot; different sets and shots"
+ },
+ {
+  "a": "fOEzZuOWJ5U",
+  "b": "Fek-qMwcJbA",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "finger family song; different performer and set"
+ },
+ {
+  "a": "iA4q0bJ4uog",
+  "b": "D1wVdVb0j1M",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different songs, same performers"
+ },
+ {
+  "a": "Cei1fNTb3bU",
+  "b": "BLI048Rau0U",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same layout of props and question-mark balls, but different performer and yellow vs blue background; may be a re-shoot"
+ },
+ {
+  "a": "zSuBFzgD6Yw",
+  "b": "UVvRYfDQTCA",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same song, different performer and sets (bathroom vs picnic)"
+ },
+ {
+  "a": "IQ5WoYf7OwI",
+  "b": "LFlYPntFV3s",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same performers, costumes and duster poses; background blue vs purple; possibly same footage re-keyed"
+ },
+ {
+  "a": "UVvRYfDQTCA",
+  "b": "7maJ0bsxNDQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, mostly different performers and shots"
+ },
+ {
+  "a": "BLI048Rau0U",
+  "b": "GqNJSBXXUqU",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "lollipop song re-shot in a candy shop set; different shots, longer"
+ }
+]

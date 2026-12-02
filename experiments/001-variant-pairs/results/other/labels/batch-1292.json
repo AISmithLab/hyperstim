@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fQPB09CZr14",
+  "b": "fZha1Ye0k5Q",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "15-min compilations sharing songs (bus, lion) at shifted positions"
+ },
+ {
+  "a": "fQPB09CZr14",
+  "b": "4AZDUNj-UBs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "compilations: 1/2 and 3/4 identical at same positions, 1/4 differs"
+ },
+ {
+  "a": "ya0faqYZUfo",
+  "b": "4BIwFHyuOnw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "number-song compilations, no shared frames seen"
+ },
+ {
+  "a": "P8aX8bsh0XA",
+  "b": "0fqg1W3bkKg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "phonics compilations, no shared frames seen"
+ },
+ {
+  "a": "SHrQZ5hp9ug",
+  "b": "fQPB09CZr14",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "phonics compilations, no shared frames seen"
+ },
+ {
+  "a": "DHQyfpn6AU0",
+  "b": "YxAExd1yBEo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "phonics compilations, no shared frames seen"
+ },
+ {
+  "a": "4AZDUNj-UBs",
+  "b": "fZha1Ye0k5Q",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "compilations sharing songs (lion, bus) at shifted positions"
+ },
+ {
+  "a": "S1IUX7RVZq4",
+  "b": "09ST64MezI4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations sharing the three-sharks song at different positions"
+ },
+ {
+  "a": "fQPB09CZr14",
+  "b": "0fqg1W3bkKg",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "compilations share bus song at 1/2, rest differs"
+ },
+ {
+  "a": "7Rxuqw7BvSo",
+  "b": "0fqg1W3bkKg",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "compilations share bus song at 1/2, rest differs"
+ }
+]

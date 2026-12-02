@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CMccijU6IbM",
+  "b": "cvvyNZRDkSg",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same CoComelon Cody video in a circle over new still art; circle shots match (man with box, bus toys)"
+ },
+ {
+  "a": "vo02REMy9ck",
+  "b": "HubXWv6kULk",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "B's circle shows a MyGo sign-language version; A shows CoComelon original; different source video"
+ },
+ {
+  "a": "Kzd7Gqf9NkI",
+  "b": "B5QHy84mHL0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "B is the newer LooLoo version of the song; circle shows different animation"
+ },
+ {
+  "a": "CwtbR8SzfL8",
+  "b": "e_17XuF3bpQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "B uses the 3D version; circle shots differ from A's"
+ },
+ {
+  "a": "zSsO4XdIWbQ",
+  "b": "Kj04nJYLQEM",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "A is the 2D Baby Shark Bus, B the 3D version; different animation"
+ },
+ {
+  "a": "LP7foVSeISg",
+  "b": "GZ3PuO1IofU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same source video in circle over new still art; some circle shots match (mom in room, mom face)"
+ },
+ {
+  "a": "rK6Istu4kdQ",
+  "b": "nACkyNbLGiI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "#2 copy with new still art; B mostly subscribe screens, only one circle frame comparable"
+ },
+ {
+  "a": "VQN4PYz5ajo",
+  "b": "PL3t8qTazwA",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "same farm-animals source in circle over new still art; circle shots match (horse, mouse)"
+ },
+ {
+  "a": "vUx2DnEhzgI",
+  "b": "8FI8BAoJICk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Draw-and-color series, different songs (duck hide and seek vs baby shark submarine)"
+ },
+ {
+  "a": "77ij3SwbgwE",
+  "b": "l_LW9NxbKkA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Noodle & Pals source in circle over new still art; circle shots largely match"
+ }
+]

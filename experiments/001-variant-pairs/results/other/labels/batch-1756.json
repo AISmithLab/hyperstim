@@ -1,0 +1,16 @@
+[
+ {
+  "a": "c8U6Uqk0HTk",
+  "b": "Ey1xmpv9qqU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same ball pit activity but filmed in a different set (green vs pink walls); different footage"
+ },
+ {
+  "a": "c8U6Uqk0HTk",
+  "b": "VhTy2h330qI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same ball pit activity but filmed in a different set (green vs pink walls); different footage"
+ }
+]

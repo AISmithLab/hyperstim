@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YP6EfXEu5DI",
+  "b": "YuKLXQitP_U",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Witch Planet long vs Halloween short; witch planet on broom, but different backgrounds (forest/stars vs teal)"
+ },
+ {
+  "a": "JVgzovEHH5k",
+  "b": "0m4-HRV98Js",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Two size-comparison shorts: Mars golf vs Saturn/soccer/basketball, different shots"
+ },
+ {
+  "a": "vyt2OT0tj8A",
+  "b": "I6JpfiyN3Z4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different shorts: singing Earth on stage vs planets in space"
+ },
+ {
+  "a": "NfYZ1poI67A",
+  "b": "vzZTdB1_bbA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Planet Order Song long vs short; similar planets in space, different lyric captions seen"
+ },
+ {
+  "a": "s1Xo6h0kYHU",
+  "b": "0m4-HRV98Js",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Two size-comparison shorts with different shots (Uranus on grass, Mars vs Saturn, soccer)"
+ },
+ {
+  "a": "qX1o0PtjPKA",
+  "b": "YuKLXQitP_U",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Witch planet on broom in both; orange forest background vs teal background, poses unclear"
+ },
+ {
+  "a": "JVgzovEHH5k",
+  "b": "wbz2URqFokc",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "Mars golf short vs long size-comparison video with different shots"
+ },
+ {
+  "a": "0zoO3vIRS2s",
+  "b": "vyt2OT0tj8A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different shorts: sun/Uranus in space vs singing Earth on stage"
+ },
+ {
+  "a": "oLnEUjrAqhA",
+  "b": "0m4-HRV98Js",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "Long size-comparison video in space vs short with photo backgrounds"
+ },
+ {
+  "a": "TnkSR8Rpb8o",
+  "b": "YuKLXQitP_U",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Witch planet on broom in both; dark forest/starry sky vs teal background, poses unclear"
+ }
+]

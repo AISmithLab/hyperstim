@@ -1,0 +1,51 @@
+[
+ {
+  "a": "mO9xl80bLSs",
+  "b": "lXg-C7fKMeA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Consecutive read-aloud parts of the same book; different pages."
+ },
+ {
+  "a": "U3nzwOmINnY",
+  "b": "zrDlavD7OAw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Consecutive read-aloud parts of the same book; different pages."
+ },
+ {
+  "a": "xpqj1mcPnSI",
+  "b": "-1FDcDo7axY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Consecutive read-aloud parts of the same book; different pages."
+ },
+ {
+  "a": "cMmRniJSnpo",
+  "b": "vEZSVjGnhxA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Consecutive read-aloud parts of the same book; different pages."
+ },
+ {
+  "a": "JqUh1DQadoo",
+  "b": "vwI7TmJhsiU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Two different Eric Carle book read-alouds in the same format."
+ },
+ {
+  "a": "Ais_4VXerbU",
+  "b": "6fLuvIyPN5M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Consecutive read-aloud parts of the same book; different pages."
+ },
+ {
+  "a": "4BFOrnrExts",
+  "b": "4qQ8YXVtMGE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Consecutive read-aloud parts of the same book; different pages."
+ }
+]

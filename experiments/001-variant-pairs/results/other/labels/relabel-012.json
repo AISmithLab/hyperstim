@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TCaIAZABlVs",
+  "b": "aQiK6an9qiw",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same car wash footage and look; 1/4 and 3/4 shots swapped (car interior vs bubbles, sun scene)"
+ },
+ {
+  "a": "fFN2BYiz1zY",
+  "b": "UQgt-OPIjOI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots and look; A has a ribbon transition at 1/4, small cut differences"
+ },
+ {
+  "a": "q21faqTXvFQ",
+  "b": "UdGDpaIY-e8",
+  "label": "re-edit",
+  "confidence": 0.75,
+  "note": "same look; 1/4 shot swapped (polka-dot scene vs house), rest same"
+ },
+ {
+  "a": "c_EIN7ahhsA",
+  "b": "h6E6Zh2x5ko",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same bus footage and look, shots differ at 3/4 (creatures), order shifted"
+ },
+ {
+  "a": "eCnWw0eUlNo",
+  "b": "qrC76YnduAo",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same look; beach shot shared, 1/4 and 3/4 shots swapped for other scenes"
+ },
+ {
+  "a": "FuRIy2iIS5k",
+  "b": "_kMLDchgnE8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "robot bunny shots same look; 1/4 sheep shot vs car shot, maybe sheep replaced"
+ },
+ {
+  "a": "zagQTBifY5A",
+  "b": "ZYF7iOr7-TI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Halloween bus: 1/2 and 3/4 identical with captions; 1/4 different character shot, new thumbnail"
+ },
+ {
+  "a": "3OUnu_mzHA0",
+  "b": "qyEwwSF2jiI",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "frames nearly identical, same child, tooth shots and look; thumbnail expression differs"
+ },
+ {
+  "a": "YW5Ig8-EAMs",
+  "b": "B9f6kzfvMTU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same farmer boy and dog shots, look unchanged; different dog shot at 3/4, order shifted"
+ },
+ {
+  "a": "CMcvSmwuAmQ",
+  "b": "kqDsWVuLQik",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same girl and farm set; shots in different order, outfit color varies by shot"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "a": "8uPEE0lyvY0",
+  "b": "7i3hZ_7o7OU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; new thumbnail and title"
+ },
+ {
+  "a": "YN_hUBOxIHc",
+  "b": "MI3AoktQYdw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; new thumbnail and title"
+ },
+ {
+  "a": "hZHy4Ek1c3s",
+  "b": "p43MBPcOQa0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same baby shots; B 7 s shorter, part cut; new thumbnail"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "a": "rCoAmf0vk5M",
+  "b": "fJ7hLFQoG54",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "perler bead series: Elsa then Anna, different craft"
+ },
+ {
+  "a": "0bxmnCZVrDU",
+  "b": "zdIK7nHnVIM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same clay unicorn, follow-up vote video with new footage"
+ },
+ {
+  "a": "2NLZx_gY7UE",
+  "b": "eBlm0btdmi0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "growing shark part 1 and update part 2, new footage"
+ },
+ {
+  "a": "UrMP5KXt0bI",
+  "b": "hUVrfkkag8M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "kawaii drawing collection part 1 and 2, different drawings"
+ },
+ {
+  "a": "0x4aMARWeG8",
+  "b": "hsEJdB0ATOw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "growing unicorn series, later part with new footage"
+ },
+ {
+  "a": "Xwj4j0V-3Qs",
+  "b": "eeV6DrsZpjs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same styling head product, different footage and makeup"
+ },
+ {
+  "a": "n4t_lbBaKF0",
+  "b": "6gB1TkWVUDM",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Playmobil Stella pet reveal; similar set, different shots at same points"
+ },
+ {
+  "a": "0x4aMARWeG8",
+  "b": "q3wYe_eTMxM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "growing unicorn part 1 and 2, new footage"
+ }
+]

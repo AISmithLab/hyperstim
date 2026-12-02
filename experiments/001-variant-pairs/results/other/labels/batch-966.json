@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yw9RWeYcgpU",
+  "b": "GEQQivf4klc",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "10-min compilation vs 76 s song; same face shot in both"
+ },
+ {
+  "a": "Wrg6HYGt0MU",
+  "b": "vEQyCyKMLqo",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Same doctor and tiger shots; B is a longer 5-min compilation"
+ },
+ {
+  "a": "vQfRi5JURZU",
+  "b": "6CmSN93WgqM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same host, different songs (boo boo vs helicopter)"
+ },
+ {
+  "a": "MzQ19DYOP3g",
+  "b": "xCNgKB7kHb0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same host, different songs (car vs head shoulders)"
+ },
+ {
+  "a": "lx6oj7e1dt8",
+  "b": "TxAxtlkK2cw",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "40 s vertical short cut from the full Deck the Halls video"
+ },
+ {
+  "a": "TK-uVnQogiw",
+  "b": "WN65woXYK28",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two greeting shorts with same host, different songs"
+ },
+ {
+  "a": "rLmMowzI6-U",
+  "b": "Mt7YCvh6lRw",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Same barn eie shot; B is a longer sing-along version with other footage"
+ },
+ {
+  "a": "3sgWUESB9fg",
+  "b": "xCNgKB7kHb0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "23 s short of the same song vs full video; frames do not clearly match"
+ },
+ {
+  "a": "T_RF86Ao7mA",
+  "b": "VMzQWWUfmKw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Jumping on the bed shorts, same host, different content"
+ },
+ {
+  "a": "p5HPB3kNxDc",
+  "b": "dwM5LQveHyU",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "24 s vertical short from the Ten Little Buses video; same rainbow scenes"
+ }
+]

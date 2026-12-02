@@ -1,0 +1,72 @@
+[
+ {
+  "a": "lVVcLLXuRk0",
+  "b": "WfFGP8pyPcU",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "B is a two-song compilation; its sampled frames don't show A's shots, may hold a different If You're Happy cut"
+ },
+ {
+  "a": "31mVCpeUUqA",
+  "b": "JfpCRUYzfFc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same beach shots of papa and sharks, same look; new thumbnail, slightly different caption punctuation"
+ },
+ {
+  "a": "MuG2xxW6_xY",
+  "b": "j9BDZlZLy8Q",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation: realistic monkeys vs plush toy monkeys, new sets"
+ },
+ {
+  "a": "F4tHL8reNCs",
+  "b": "8J1Np9-BHf0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B (278s) is a longer version containing A's grandpa and crib shots, with added captions and content"
+ },
+ {
+  "a": "a0Yx8Jea9nE",
+  "b": "2k2JimtFhvA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "two compilations sharing the Johny Johny segment (same grandpa doorway shot), other songs differ"
+ },
+ {
+  "a": "ptXUH9vhCmA",
+  "b": "Upo4EYQlDHg",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation: bedroom and ladybug vs sun and family breakfast"
+ },
+ {
+  "a": "HNTHgQiZNm4",
+  "b": "UZSRYKWHwkw",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation: hooded kids in forest vs wizard boy and kids on blocks"
+ },
+ {
+  "a": "UZSRYKWHwkw",
+  "b": "HQ5_LGxFGtY",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation and characters"
+ },
+ {
+  "a": "nrqcZZ1Nbw4",
+  "b": "Wqdm-N-BzZs",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation: farm animals vs purple monster and bear kid"
+ },
+ {
+  "a": "xaRxsNbZ-kY",
+  "b": "k173xnKXZn4",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a 13-minute mix likely starting with A's duck video; sampled B frames show other content"
+ }
+]

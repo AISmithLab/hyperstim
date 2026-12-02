@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QO_v39S71ao",
+  "b": "07CmYFt2gxw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance series; short vs long horizontal compilation, frames show different scenes and characters"
+ },
+ {
+  "a": "qTSGXtzAAgs",
+  "b": "h7NnXGPY0y0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance series; short vs long horizontal compilation, frames show different scenes and characters"
+ },
+ {
+  "a": "yX7GylrEHYE",
+  "b": "9uEV8eJ5j6o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "6jxViZdfDk4",
+  "b": "OoyqJN65F1k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance series; short vs long horizontal compilation, frames show different scenes and characters"
+ },
+ {
+  "a": "xXqrhjx8kQ4",
+  "b": "qTSGXtzAAgs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance series; short vs long horizontal compilation, frames show different scenes and characters"
+ },
+ {
+  "a": "qTSGXtzAAgs",
+  "b": "Jh7pLKgQUOw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "yjP7mD_vHnM",
+  "b": "qTSGXtzAAgs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "yjP7mD_vHnM",
+  "b": "yPcI8ATdr8w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "yX7GylrEHYE",
+  "b": "qTSGXtzAAgs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance template; different characters, poses and scenes in all frames"
+ },
+ {
+  "a": "qTSGXtzAAgs",
+  "b": "OoyqJN65F1k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same glowing fruit-dance series; short vs long horizontal compilation, frames show different scenes and characters"
+ }
+]

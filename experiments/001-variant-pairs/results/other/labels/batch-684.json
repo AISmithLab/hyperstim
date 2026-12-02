@@ -1,0 +1,44 @@
+[
+ {
+  "a": "EgJxhQdIQUQ",
+  "b": "Sr7jlGJn0Lk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "Sr7jlGJn0Lk",
+  "b": "FsKLdoesp7c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 match; 1/4 shows a later lyric line; maybe cut or shifted"
+ },
+ {
+  "a": "p89SJakMiEo",
+  "b": "VMTRhRKKPhs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "_A10bDVF_Kw",
+  "b": "RuKam-3RyuU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "uA8fkHNo3HU",
+  "b": "_A10bDVF_Kw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "2AeCBQwn4uo",
+  "b": "aHzAFo7_se0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ }
+]

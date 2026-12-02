@@ -1,0 +1,16 @@
+[
+ {
+  "a": "6-Zm-wyMmnw",
+  "b": "AzHtjRMHb4Q",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same doctor and bed shots, 1/4 frame differs; possibly reordered or offset"
+ },
+ {
+  "a": "gQpAwxBt5eY",
+  "b": "6-Zm-wyMmnw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same doctor and bed shots, 1/4 frame differs; possibly reordered or offset"
+ }
+]

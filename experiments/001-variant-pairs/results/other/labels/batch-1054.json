@@ -1,0 +1,65 @@
+[
+ {
+  "a": "WlY5S2WTHqw",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Caillou shorts in vertical format; different scenes"
+ },
+ {
+  "a": "GTtKJTr679o",
+  "b": "WlY5S2WTHqw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Caillou shorts in vertical format; different scenes"
+ },
+ {
+  "a": "HBu76WJ-3LM",
+  "b": "WlY5S2WTHqw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Caillou shorts in vertical format; different scenes"
+ },
+ {
+  "a": "8Xa2S26P0tQ",
+  "b": "WlY5S2WTHqw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Caillou shorts in vertical format; different scenes"
+ },
+ {
+  "a": "k4swlceyJ6g",
+  "b": "WlY5S2WTHqw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Caillou shorts in vertical format; different scenes"
+ },
+ {
+  "a": "PSCZEp1rjsQ",
+  "b": "tOCgtWo9NGc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ },
+ {
+  "a": "aTUHK-HMDCo",
+  "b": "h7NnXGPY0y0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ },
+ {
+  "a": "uLDlQQFgCiU",
+  "b": "aTUHK-HMDCo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ },
+ {
+  "a": "h7NnXGPY0y0",
+  "b": "tOCgtWo9NGc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same dancing-fruit template on black; frames show different arrangements and shots"
+ }
+]

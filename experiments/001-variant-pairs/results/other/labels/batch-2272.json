@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ax9onk2b3Vs",
+  "b": "5gymtn-f45Y",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same animation and shots; title and thumbnail differ"
+ },
+ {
+  "a": "omjsdjbVoK0",
+  "b": "LieEw0mwdl0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "3RJMmsm6jmY",
+  "b": "YRQdQAeGQrI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; title card placed differently, slightly different length"
+ },
+ {
+  "a": "rQ5ElBomYKg",
+  "b": "fhqDnwAtKOA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "LGP8w5T0sMs",
+  "b": "wqFtSKr8Viw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; title and end cards at different spots"
+ },
+ {
+  "a": "DkLRhKOXJwI",
+  "b": "OXU9Vy6jtG4",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same animation; added \"Count with Twinkles\" text"
+ },
+ {
+  "a": "3OVeyWXszyE",
+  "b": "7AJFFELQC1g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "GtUSkK9ltYQ",
+  "b": "An-ZFv1TiSQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "oOeCnjiLvyA",
+  "b": "qwD8SRpx2aw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "0vr2ZzSiRsg",
+  "b": "k8P_NNXriSE",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same channel style, different content"
+ }
+]

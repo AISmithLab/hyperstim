@@ -1,0 +1,13 @@
+[
+{"a":"v2noE3fbfhs","b":"KQSyn5wbABk","label":"re-upload","confidence":0.8,"note":"same frames; only channel watermark and thumbnail differ"},
+{"a":"ZrpU5sW6RsI","b":"PQNRdYVWV2s","label":"re-upload","confidence":0.85,"note":"identical frames and length"},
+{"a":"moJSLGoa0KY","b":"YXyLfIWIKs8","label":"re-upload","confidence":0.8,"note":"identical frames; only corner watermark differs"},
+{"a":"s5ZbxWRB2tw","b":"mpolVCbSg6o","label":"re-upload","confidence":0.85,"note":"identical frames and length"},
+{"a":"moJSLGoa0KY","b":"s5ZbxWRB2tw","label":"re-skin","confidence":0.5,"note":"elephant robot swapped for boy; door shot layout matches, other shots may differ"},
+{"a":"moJSLGoa0KY","b":"mpolVCbSg6o","label":"re-skin","confidence":0.5,"note":"elephant robot swapped for boy; door shot layout matches, other shots may differ"},
+{"a":"8_M4kklaQYQ","b":"d5mDU0c80A8","label":"re-upload","confidence":0.85,"note":"identical frames and length"},
+{"a":"ersOCjyySq0","b":"YtaOfJZav48","label":"re-upload","confidence":0.85,"note":"identical frames and length"},
+{"a":"6P1-MgCXnkU","b":"yTVLuF6NsZQ","label":"re-upload","confidence":0.8,"note":"same frames; new thumbnail and channel watermark"},
+{"a":"PQNRdYVWV2s","b":"IlB44xhyDWw","label":"same-song","confidence":0.6,"note":"same title, different characters and shots"},
+{"a":"YXyLfIWIKs8","b":"WGg-5OS-wUI","label":"re-upload","confidence":0.85,"note":"identical frames and length"}
+]

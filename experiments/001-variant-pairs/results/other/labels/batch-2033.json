@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QLPBXC225Cw",
+  "b": "xv6Werh6t-8",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "same episode, Hindi vs English title card and title; frames identical"
+ },
+ {
+  "a": "FCy8epbJT2w",
+  "b": "6QhULS1sB6s",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail and police/thief train story, similar length, but frames show different scenes and track sets"
+ },
+ {
+  "a": "N05vj96xNvE",
+  "b": "K3LpTU2dVt4",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "same episode, Hindi vs English title card; same shots"
+ },
+ {
+  "a": "SCbefwmhZVM",
+  "b": "mlO4YSRsoIo",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same thumbnail and bridge theme; B is twice as long with different scenes, likely extended version"
+ },
+ {
+  "a": "IBZE6Lra6-8",
+  "b": "_J0cl-BlQH8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same channel's toy train set style; different trains, track layouts and scenes"
+ },
+ {
+  "a": "KfepQvfBaAw",
+  "b": "MgKrCJU-VDo",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Lego train fail; same shot at 1/2 and same opening, A is 573s long version vs 154s"
+ },
+ {
+  "a": "r4PRZgcmFaA",
+  "b": "8dlVUWkM9Js",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "vehicle introduction series: police car vs ambulance, same intro card"
+ },
+ {
+  "a": "aJBjT-jitH0",
+  "b": "1KNn1kiGbic",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "toy train cartoons with different trains, sets and scenes"
+ },
+ {
+  "a": "pMVbX-_6738",
+  "b": "FR_0FGiXeOI",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same title; B is 574s, likely compilation; no shared frame visible"
+ },
+ {
+  "a": "8dlVUWkM9Js",
+  "b": "EqdqsLPGZ9U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "vehicle introduction series: ambulance vs JCB loader, same intro card"
+ }
+]

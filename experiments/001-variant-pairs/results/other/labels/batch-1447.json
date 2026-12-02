@@ -1,0 +1,16 @@
+[
+ {
+  "a": "NYQIkeJ8Jmk",
+  "b": "zMG2AimfSaE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animation"
+ },
+ {
+  "a": "oMUC6lawmLI",
+  "b": "UZDpd-QBbU8",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B medley includes the same Johny Johny dad shots as A"
+ }
+]

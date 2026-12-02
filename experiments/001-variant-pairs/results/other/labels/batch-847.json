@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6MIdJ6chWpM",
+  "b": "e1aleUYN4UY",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different songs and scenes"
+ },
+ {
+  "a": "D9DIVNmVfnE",
+  "b": "OiMsTdf3pEE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different songs and scenes"
+ },
+ {
+  "a": "3qq8aqVE9J0",
+  "b": "K4seGxrqH4I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe episodes, shared characters and set, different songs and scenes"
+ },
+ {
+  "a": "K-WDdjFK3YM",
+  "b": "OiMsTdf3pEE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "both Wheels on the Bus variants, different animation and characters"
+ },
+ {
+  "a": "LHvWQyNv7J4",
+  "b": "OiMsTdf3pEE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different songs and scenes"
+ },
+ {
+  "a": "FGsl7h0chfA",
+  "b": "REqqPxwpEXA",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Wheels on the Bus variants with shared animal cast, different shots"
+ },
+ {
+  "a": "5petctOwk1Y",
+  "b": "gRbtP1oqFKU",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different songs and scenes"
+ },
+ {
+  "a": "E2e5EqkPCUg",
+  "b": "qz7hcRfyN1k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "CoComelon JJ episodes, shared intro and characters, different content"
+ },
+ {
+  "a": "EgU5iHmIcC8",
+  "b": "4e242TK1rvw",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different songs and scenes"
+ },
+ {
+  "a": "kbMMTixebRE",
+  "b": "CqC6WuB3LBk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Wheels on the Bus variants, different animation and settings"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "a": "CLbAU5QbzgM",
+  "b": "vHXwwee2KMU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Baby Truck episodes, different settings (forest trip vs car wash)"
+ },
+ {
+  "a": "Rf8X5Z-pu3E",
+  "b": "vHXwwee2KMU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Gecko garage shorts, different stories and characters"
+ },
+ {
+  "a": "7f5F2sFXtX4",
+  "b": "bTyEfHAGH9Y",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Blippi race shorts, different props and sets"
+ },
+ {
+  "a": "TY5aM3T1iBg",
+  "b": "CLbAU5QbzgM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Baby Truck episodes, different settings and stories"
+ },
+ {
+  "a": "vHXwwee2KMU",
+  "b": "aqtgJjxABio",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Baby Truck episodes, car wash vs forest find-the-dummy"
+ },
+ {
+  "a": "BxEJjKVhuI4",
+  "b": "vHXwwee2KMU",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Live toy food play vs animated Gecko car wash"
+ }
+]

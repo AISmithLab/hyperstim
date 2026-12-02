@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_LSUpDGlFNE",
+  "b": "Y7Q83MjOe6g",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy unboxing format; play foam smiley faces, different session and toys"
+ },
+ {
+  "a": "AOrOo_fXlpQ",
+  "b": "22AGa3B03Ms",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "kinetic sand ice cream unboxing; different session and toys"
+ },
+ {
+  "a": "gjLCNr3azF8",
+  "b": "MuCUdclalaU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage at 1/2 and 3/4 (Barbie egg, Woody), B 9 s shorter; possibly trimmed"
+ },
+ {
+  "a": "hQ5ufkVyBDw",
+  "b": "8FKFQga7Hwk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "ice cream cups unboxing format; different session and toys"
+ },
+ {
+  "a": "ZrAYDciKlLA",
+  "b": "8vnKh5SS5K4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "kinetic sand cups unboxing; different session and toys"
+ },
+ {
+  "a": "LD9gkR5O4CM",
+  "b": "ytaMifTw-yM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "play foam cups unboxing; different session and toys"
+ },
+ {
+  "a": "QaI7Tlwp2vs",
+  "b": "_sCCUFfZZ6w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "play foam smiley faces unboxing; different session and toys"
+ },
+ {
+  "a": "ZrAYDciKlLA",
+  "b": "V7conYB1J-M",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "kinetic sand vs play doh cups; different session and toys"
+ },
+ {
+  "a": "e6IB8575Dfw",
+  "b": "wZVKmJZ7Q8w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "play doh cups with surprise eggs; different session and toys"
+ },
+ {
+  "a": "2PgJhpwYx9k",
+  "b": "22AGa3B03Ms",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "kinetic sand cups unboxing; different session and toys"
+ }
+]

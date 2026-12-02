@@ -1,0 +1,128 @@
+[
+ {
+  "a": "gKkIz3SnyTc",
+  "b": "utj0kgKuawU",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same performer, outfit and poses; new background (savanna vs mountain lake) and bird puppets instead of wild animals; may be new take"
+ },
+ {
+  "a": "1xURi-9-SUA",
+  "b": "gKkIz3SnyTc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same finger family series and studio template, different performers/puppets/background"
+ },
+ {
+  "a": "nZrCNXeARZI",
+  "b": "gKkIz3SnyTc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same finger family series and studio template, different performers/puppets/background"
+ },
+ {
+  "a": "nZrCNXeARZI",
+  "b": "fOEzZuOWJ5U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same finger family series and studio template, different performers/puppets/background"
+ },
+ {
+  "a": "F1-pGBRPTPM",
+  "b": "USgmQVMh7gM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Funny Face song, different shots and staging"
+ },
+ {
+  "a": "gKkIz3SnyTc",
+  "b": "tKjuGnc2IDQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same finger family series and studio template, different performers/puppets/background"
+ },
+ {
+  "a": "gKkIz3SnyTc",
+  "b": "fOEzZuOWJ5U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same finger family series and studio template, different performers/puppets/background"
+ },
+ {
+  "a": "utj0kgKuawU",
+  "b": "fOEzZuOWJ5U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same finger family series and studio template, different performers/puppets/background"
+ },
+ {
+  "a": "vabrn0bFIvA",
+  "b": "yhmzAsvHgWA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "companion songs (nose vs mouth) with same cast and set style, different content"
+ },
+ {
+  "a": "BmnHiXvqOh0",
+  "b": "x353YA3ewM0",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Here You Are song, different cast shots and staging"
+ },
+ {
+  "a": "1xURi-9-SUA",
+  "b": "fOEzZuOWJ5U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same finger family series and studio template, different performers/puppets/background"
+ },
+ {
+  "a": "1xURi-9-SUA",
+  "b": "utj0kgKuawU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same finger family series and studio template, different performers/puppets/background"
+ },
+ {
+  "a": "OnQuoWzSW3g",
+  "b": "x353YA3ewM0",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Here You Are song, different shots"
+ },
+ {
+  "a": "F1-pGBRPTPM",
+  "b": "5ItrgYEyQ6g",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Funny Face song, different cast and animation"
+ },
+ {
+  "a": "utj0kgKuawU",
+  "b": "tKjuGnc2IDQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same finger family series and studio template, different performers/puppets/background"
+ },
+ {
+  "a": "USgmQVMh7gM",
+  "b": "5ItrgYEyQ6g",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Funny Face song, different shots"
+ },
+ {
+  "a": "nZrCNXeARZI",
+  "b": "tKjuGnc2IDQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same finger family series and studio template, different performers/puppets/background"
+ },
+ {
+  "a": "USgmQVMh7gM",
+  "b": "MKK9P8RiCJU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Funny Face song, different shots and settings"
+ }
+]

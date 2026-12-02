@@ -1,0 +1,12 @@
+[
+ {"a":"hKbK4kvDW5Q","b":"enPs9hQ7B6A","label":"re-upload","confidence":0.85,"note":"same frames at all positions, same length; only title and thumbnail differ"},
+ {"a":"TRdWn6eOpck","b":"lpbHGs2Qooc","label":"re-upload","confidence":0.85,"note":"identical frames at 1/4, 1/2, 3/4, same length; new title and thumbnail"},
+ {"a":"Ixb965Qt6R8","b":"5wFMwiopzrs","label":"re-upload","confidence":0.85,"note":"identical frames, same length; new thumbnail and title"},
+ {"a":"-ipnzhsiPJc","b":"GzaXT_yeVWk","label":"re-upload","confidence":0.85,"note":"identical frames including lyric captions, same length; new title"},
+ {"a":"pcQPIhEvMGE","b":"vUyPS-34AEc","label":"re-edit","confidence":0.6,"note":"same footage and length but shots in different order (A 3/4 shot appears at B 1/2); new end shot"},
+ {"a":"yR6ibfD-Do4","b":"CkvUC0AJiR0","label":"re-upload","confidence":0.7,"note":"same shots at each position, same length; small timing offsets only; vehicles vs trucks title"},
+ {"a":"VutmvcwtcKM","b":"J2BKjNJb_iI","label":"re-upload","confidence":0.85,"note":"identical frames, same length; new title and thumbnail"},
+ {"a":"JcAWafa3mBM","b":"44PaIc4ZC4g","label":"re-skin","confidence":0.7,"note":"same bus shots and layout (road, fence side view, slide); rainbow-painted bus vs plain yellow bus with numbers; 120 vs 114 s"},
+ {"a":"2TZl48l5sUs","b":"1rO7_PEzJmg","label":"re-edit","confidence":0.55,"note":"Halloween song; 1/2 frame identical, bus face shot shared, other shots differ; similar length, possibly reordered or patched"},
+ {"a":"pIUqDChdo1g","b":"7QuuIJZk14A","label":"re-edit","confidence":0.5,"note":"same title and length, 1/2 frame identical; 1/4 and 3/4 show different vehicles, maybe swapped shots"}
+]

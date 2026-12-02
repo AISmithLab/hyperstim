@@ -1,0 +1,13 @@
+[
+ {"a": "Y2QyonAMgXY", "b": "lNX0Pc_7vSA", "label": "same-song", "confidence": 0.6, "note": "same title and boy character, but different shots and robot characters in every frame"},
+ {"a": "sVtny6Yoy0Q", "b": "A8QT1NpiVgY", "label": "re-upload", "confidence": 0.85, "note": "all four frames identical, same length"},
+ {"a": "WGb5KpzIWXY", "b": "2NbL-_jkjAE", "label": "re-skin", "confidence": 0.55, "note": "thumb and middle shot identical; 1/4 and 3/4 shots differ (elephant behind wipers, wide bus shot); some shots swapped?"},
+ {"a": "91on0ocnRYQ", "b": "pBvjeZobt20", "label": "shared-segments", "confidence": 0.5, "note": "same robot bunny shot in both; 48s vs 19s, other frames differ; B likely a short cut or different edit"},
+ {"a": "BtVW3cfuQWE", "b": "B6nPv6dqsBg", "label": "same-template", "confidence": 0.5, "note": "same pajama boy and bedroom set, different songs (monster vs ghost), different shots and lighting"},
+ {"a": "zbSHs7ioa84", "b": "RQroth0Z06I", "label": "re-upload", "confidence": 0.85, "note": "all four frames identical, same length, new title"},
+ {"a": "-oMT11AltgI", "b": "U11VAvHmOV0", "label": "re-upload", "confidence": 0.7, "note": "same shots in all frames, slight timing offset (8s vs 7s), nothing visibly changed"},
+ {"a": "buUKTRL_OKw", "b": "0qErwW3NUqA", "label": "re-skin", "confidence": 0.6, "note": "thumb, 1/4, 1/2 identical; at 3/4 A shows robot cow, B crawling baby; some shots swapped"},
+ {"a": "82yxx4bRQP0", "b": "lljTE3uanks", "label": "re-upload", "confidence": 0.85, "note": "all four frames identical, same length, Shorts title"},
+ {"a": "x_5Ye7uDQYk", "b": "PXH1Ox2L_lA", "label": "re-upload", "confidence": 0.8, "note": "same shots in all frames, tiny pose differences from timing, same length"},
+ {"a": "rFSsjYI76S0", "b": "A8QT1NpiVgY", "label": "re-skin", "confidence": 0.55, "note": "thumb and middle shot identical; 1/4 (elephant vs girl driving) and 3/4 (bunny vs bus) differ; some shots swapped?"}
+]

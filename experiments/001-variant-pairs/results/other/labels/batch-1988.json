@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FfaHAf19lOU",
+  "b": "aRzE8IkPD9U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "hvZfwY22VHE",
+  "b": "LQFF7POSqkk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "LQFF7POSqkk",
+  "b": "l2KgI9s8F5o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "5ztuYLFQrj4",
+  "b": "2AhDCcmMo5I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "QQfhXJmCsLo",
+  "b": "u23H4jzz8WY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB songs, different content"
+ },
+ {
+  "a": "bQkJQC-uqdY",
+  "b": "dATz5vhG9cI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Duplo travel episodes; airplane shot and character close-up shared, other shots differ"
+ },
+ {
+  "a": "aRzE8IkPD9U",
+  "b": "5ztuYLFQrj4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "uV2wdd39ZCM",
+  "b": "5GZrgp6GxsI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail differs"
+ },
+ {
+  "a": "LQFF7POSqkk",
+  "b": "H7SqNudg-Rs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "jxyolSV62ko",
+  "b": "kd-YQwS26WM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, new title"
+ }
+]

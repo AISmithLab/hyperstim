@@ -1,0 +1,72 @@
+[
+ {
+  "a": "63rivuvm--Y",
+  "b": "Mxq9_6afM3c",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 1/2 identical, same length; 3/4 shot differs (Elly vs Loula)"
+ },
+ {
+  "a": "63rivuvm--Y",
+  "b": "pheXG4BhhYA",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same animation with karaoke lyrics added; B 7 s longer, frames shifted"
+ },
+ {
+  "a": "4NjFRQHne9g",
+  "b": "1ykaV7Jj0q8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "five little monkeys series; number 5 vs number 2 episode"
+ },
+ {
+  "a": "pheXG4BhhYA",
+  "b": "Mxq9_6afM3c",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same animation; A karaoke with lyrics, 7 s longer"
+ },
+ {
+  "a": "KfcG7C-8IAQ",
+  "b": "tvhgMCQtaeM",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "all frames identical; new thumbnail, 2 s longer"
+ },
+ {
+  "a": "Wv0rcTV1G6Q",
+  "b": "f4EVkxXYYUE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Pocoyo song template; bath vs beach content"
+ },
+ {
+  "a": "U31aJH21suc",
+  "b": "wh7BLPRdqm0",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song; different animation (presents vs winter monster party)"
+ },
+ {
+  "a": "YgTw7g1u4NI",
+  "b": "EVzs8mLjc8M",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "karaoke lyrics added; 1/4 and 3/4 match, 1/2 differs"
+ },
+ {
+  "a": "5yMC3CLfMOM",
+  "b": "MkYHVNNeZo8",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Pocoyo party videos; different footage seen"
+ },
+ {
+  "a": "pheXG4BhhYA",
+  "b": "wOtGLBpWIuo",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song; B different, shorter animation"
+ }
+]

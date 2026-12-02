@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZxAcskGJRQ4",
+  "b": "URNaTkqAZ68",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same nutcracker drawing footage, different framing and cut, 2 s longer"
+ },
+ {
+  "a": "GdtbCD2_loo",
+  "b": "GVW3YjJ5EAk",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same train drawing footage; B letterboxed without title, different steps at each position"
+ },
+ {
+  "a": "oDbA153ehEk",
+  "b": "b9mfi2s7Kqg",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same pop art landscape drawing footage cut differently"
+ },
+ {
+  "a": "O3V3RYAm2EQ",
+  "b": "QBXzZUz4Vt0",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same LOVE block letters footage; A with title overlay, cut differently"
+ },
+ {
+  "a": "GWW6v6oqF7s",
+  "b": "U3FZLOgV3_c",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same Minecraft portrait footage cut differently; 3 s longer"
+ },
+ {
+  "a": "YGBw4DeVCL8",
+  "b": "POd66MEZO4E",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same football drawing footage cut differently"
+ },
+ {
+  "a": "Z4EM7ZJ8wNA",
+  "b": "AqcpJtMlWA8",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same fish head painting footage cut differently"
+ },
+ {
+  "a": "ul1YYZekzak",
+  "b": "4bhnV4NVdiY",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same snowman drawing footage; A with title overlay, cut differently"
+ },
+ {
+  "a": "9w_AnRLRUP0",
+  "b": "49hGEmKjxKU",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "short cut from the 9-minute Golden Gate Bridge lesson"
+ },
+ {
+  "a": "ZRRj4ookRow",
+  "b": "ifVjD9dBl1c",
+  "label": "unrelated",
+  "confidence": 0.65,
+  "note": "different elf drawings: elf vs elf on a shelf"
+ }
+]

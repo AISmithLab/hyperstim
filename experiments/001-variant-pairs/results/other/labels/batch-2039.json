@@ -1,0 +1,51 @@
+[
+ {
+  "a": "JvQFjBWjhsY",
+  "b": "QPDpD_625Pk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "live-action craft series, same set; playdough octopus vs mitten craft"
+ },
+ {
+  "a": "a2qpKjq1eZs",
+  "b": "8q1uM0DfIIM",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "vocabulary shorts: technology words vs opposites characters, different art"
+ },
+ {
+  "a": "JvQFjBWjhsY",
+  "b": "h8Wu7-XfbTY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same craft series; playdough octopus vs plant pot"
+ },
+ {
+  "a": "JvQFjBWjhsY",
+  "b": "z06foUOVMq0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same craft series; playdough octopus vs monster mask"
+ },
+ {
+  "a": "QuOjWcyn72k",
+  "b": "plc5x5BUoCE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Halloween storytime shorts: zoo animals vs dogs, different picture books"
+ },
+ {
+  "a": "IYTDR7HO4Vc",
+  "b": "Bp_kTP3H5BM",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "read-aloud shorts of different books: The Nine Leos vs Shapes"
+ },
+ {
+  "a": "GB4PC2oCmmI",
+  "b": "Bp_kTP3H5BM",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "read-aloud shorts of different books: The Eight Leos vs Shapes"
+ }
+]

@@ -1,0 +1,8 @@
+[
+{"a":"a0Yx8Jea9nE","b":"03m-jjNinvk","label":"shared-segments","confidence":0.5,"note":"share grandpa shot; A has amusement park scenes, B adds Baby Shark and other scenes"},
+{"a":"a0Yx8Jea9nE","b":"fc9QWMcjoM8","label":"shared-segments","confidence":0.5,"note":"share grandpa shot; A has amusement park scenes, B adds Baby Shark and candy-land scenes"},
+{"a":"vHEmf54bEa4","b":"jgA5DNUlQcs","label":"same-song","confidence":0.6,"note":"same song, B shows new marble-run animation throughout; A mostly balloon grandpa shots"},
+{"a":"2k2JimtFhvA","b":"03m-jjNinvk","label":"re-edit","confidence":0.5,"note":"same two songs in swapped order (Baby Shark first vs Johny first); Papa shark and grandpa shots shared"},
+{"a":"NHJbVdRbLqs","b":"vHEmf54bEa4","label":"re-edit","confidence":0.5,"note":"same grandpa shots; A has more balloon scenes, B new logo intro and marble thumbnail"},
+{"a":"2k2JimtFhvA","b":"fc9QWMcjoM8","label":"re-edit","confidence":0.5,"note":"same two songs in swapped order; Papa shark and grandpa shots shared, B adds candy-land scene"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gxuzKgZajck",
+  "b": "I9hTyZXu7K0",
+  "label": "unrelated",
+  "confidence": 0.4,
+  "note": "channel trailers, different footage"
+ },
+ {
+  "a": "_f6n8nF4LLw",
+  "b": "P2deMYzqQYE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same title, similar footage, 19s shorter; measure"
+ },
+ {
+  "a": "Z487Ix9ClKs",
+  "b": "Y4fIoQSx4Pw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same family series"
+ },
+ {
+  "a": "Dzh7mykhm4o",
+  "b": "MwnEFHfQ7OA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same family series"
+ },
+ {
+  "a": "-ipIvfnl8MI",
+  "b": "KfkKXu2oKac",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same family series"
+ },
+ {
+  "a": "x-jQ20e8akM",
+  "b": "jJoveeRpIsE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same family series"
+ },
+ {
+  "a": "aBcJsahJ374",
+  "b": "1Ir8qiDAzWk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same family series"
+ },
+ {
+  "a": "2b1e8Iu3z7Q",
+  "b": "AKCzKf3fdqA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same family series"
+ },
+ {
+  "a": "3z3qJtEmFKg",
+  "b": "x-jQ20e8akM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same family series"
+ },
+ {
+  "a": "8EgrX04vZxU",
+  "b": "x-jQ20e8akM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same family series"
+ }
+]

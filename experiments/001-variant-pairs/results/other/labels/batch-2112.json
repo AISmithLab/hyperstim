@@ -1,0 +1,58 @@
+[
+ {
+  "a": "YPRPTldnvbg",
+  "b": "xWN5zMLQ82M",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same frames at 1/4 and 1/2; 3/4 differs slightly"
+ },
+ {
+  "a": "tWVZQXCS84s",
+  "b": "YPRPTldnvbg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bath set; thumb shot shared but 1/4 and 3/4 differ; maybe re-cut"
+ },
+ {
+  "a": "4L50nGrOyYo",
+  "b": "2dDZYeyumJU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different album songs, same characters"
+ },
+ {
+  "a": "9glgKiKhQ6A",
+  "b": "Zj96XlFvFSA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song title; different clips in every frame"
+ },
+ {
+  "a": "9glgKiKhQ6A",
+  "b": "DQL3FKENge8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song title; different clips in every frame"
+ },
+ {
+  "a": "9glgKiKhQ6A",
+  "b": "bjnBZggTzvs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song title; different clips in every frame"
+ },
+ {
+  "a": "bjnBZggTzvs",
+  "b": "DQL3FKENge8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song title; different clips in every frame"
+ },
+ {
+  "a": "bjnBZggTzvs",
+  "b": "Zj96XlFvFSA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song title; different clips in every frame"
+ }
+]

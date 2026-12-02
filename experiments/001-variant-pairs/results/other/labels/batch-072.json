@@ -1,0 +1,11 @@
+[
+ {"a": "ZjcCrBDpYu0", "b": "c4AvTIEQYlM", "label": "re-edit", "confidence": 0.55, "note": "thumb, 1/4, 1/2 identical; at 3/4 A shows a four-letter grid, B a full-screen Seal shot"},
+ {"a": "ZzECtzxhp4s", "b": "yszYX-8NVp0", "label": "re-upload", "confidence": 0.75, "note": "all frames identical; only thumbnail differs (A-D grid vs E-H grid)"},
+ {"a": "xmK4xlnKUcU", "b": "an-k_RRgKc8", "label": "re-upload", "confidence": 0.75, "note": "frames identical, same length; thumbnail nearly the same"},
+ {"a": "eIzbw4sKJOQ", "b": "z47zS8oIGFs", "label": "re-upload", "confidence": 0.8, "note": "thumbnail and all frames identical, same length"},
+ {"a": "tP55oHM9Gyc", "b": "lcp7OrfYkwU", "label": "same-song", "confidence": 0.6, "note": "same vehicles ABC song; different vehicle pictures and layout (single letters vs grids)"},
+ {"a": "tJOoP5u3uxo", "b": "qSqV8vk_S3A", "label": "same-song", "confidence": 0.6, "note": "same sea animals ABC song; different animal pictures at each frame"},
+ {"a": "zGpxLYXUHhU", "b": "zN252-wyz9A", "label": "re-upload", "confidence": 0.8, "note": "thumbnail and all frames identical, same length"},
+ {"a": "LMarHuizCI8", "b": "Q3lJJ2LZp6U", "label": "same-song", "confidence": 0.6, "note": "same sea animals ABC song; different pictures and layouts at each frame"},
+ {"a": "_ft6slog9EE", "b": "kfGKmNAVV7Y", "label": "same-song", "confidence": 0.6, "note": "same Five Little Ducks song; different animation, new characters and sets, B longer"}
+]

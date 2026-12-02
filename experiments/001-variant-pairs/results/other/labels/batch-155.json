@@ -1,0 +1,65 @@
+[
+ {
+  "a": "-zOIveh6FuU",
+  "b": "byIHcVZ0EtE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Multiplication train series; same 3D train scene template, different times table"
+ },
+ {
+  "a": "7rZSdRRUR9Y",
+  "b": "4EF1bLskmvE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet coloring series template; different letter and object drawn"
+ },
+ {
+  "a": "VIYacxYEGPY",
+  "b": "ZhQVEY58-VM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet coloring series template; different letter and object drawn"
+ },
+ {
+  "a": "woqhaN0Nhyc",
+  "b": "RaPFx0Va6Fs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet coloring series template; different letter and object drawn"
+ },
+ {
+  "a": "3OZuJyaCnzA",
+  "b": "zcSaFW-n8Z0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet coloring series template; different letter and object drawn"
+ },
+ {
+  "a": "tRY73cQgrFA",
+  "b": "3OZuJyaCnzA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet coloring series template; different letter and object drawn"
+ },
+ {
+  "a": "IyHGOIo8Uow",
+  "b": "tuLJtVVVWqs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet coloring series template; different letter and object drawn"
+ },
+ {
+  "a": "tRY73cQgrFA",
+  "b": "zcSaFW-n8Z0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet coloring series template; different letter and object drawn"
+ },
+ {
+  "a": "5NSwWZlCCYc",
+  "b": "uIh2erArats",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Multiplication train series; same scene template, tables 13 vs 12"
+ }
+]

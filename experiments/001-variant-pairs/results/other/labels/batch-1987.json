@@ -1,0 +1,23 @@
+[
+ {
+  "a": "W1KuA4HiJqY",
+  "b": "L6GLuV2Cg2s",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 identical, 1/4 shows pink bus vs yellow bus; thumbnail bus color swapped"
+ },
+ {
+  "a": "DmnSz7X2Ipw",
+  "b": "shAEoDR2J2o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "CZfmr2pcdPU",
+  "b": "shAEoDR2J2o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ }
+]

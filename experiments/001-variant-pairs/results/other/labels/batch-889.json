@@ -1,0 +1,30 @@
+[
+ {
+  "a": "QjiOLFD4ge8",
+  "b": "_h3Cx8CdDWg",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "babies animation vs gray/real-photo buses, different content"
+ },
+ {
+  "a": "ZV-aQbxSqbA",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "pier animation vs Halloween house drawing"
+ },
+ {
+  "a": "ZV-aQbxSqbA",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "animation vs real popsicles footage"
+ },
+ {
+  "a": "dsdlymwWUbM",
+  "b": "QjiOLFD4ge8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same counting-song pattern, buses vs babies, different animation"
+ }
+]

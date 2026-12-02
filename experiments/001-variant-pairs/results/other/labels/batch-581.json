@@ -1,0 +1,16 @@
+[
+ {
+  "a": "hq_tGq-YbOA",
+  "b": "YcyfQdPfaFk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ },
+ {
+  "a": "gwaWQJXm2EY",
+  "b": "hq_tGq-YbOA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same fruit song title and thumbnail, but frames show different fruit scenes"
+ }
+]

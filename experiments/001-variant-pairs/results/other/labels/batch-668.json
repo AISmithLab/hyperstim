@@ -1,0 +1,72 @@
+[
+ {
+  "a": "S927RxrBaWA",
+  "b": "A1qMuE_MGvw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage; middle frame identical, but B has the watermelon intro at 1/4 and different verses at 1/4 and 3/4"
+ },
+ {
+  "a": "JiH4s5EYH9s",
+  "b": "aaXpASnolWQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same footage, same length; 3/4 shows mouse verse in A vs parents verse in B, rest identical"
+ },
+ {
+  "a": "tqXY719tDig",
+  "b": "JAyrOlBBiAg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only title changed"
+ },
+ {
+  "a": "1zYfu8KOCMA",
+  "b": "qdFxGZO7134",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; title slightly changed"
+ },
+ {
+  "a": "44_-6Rv7VoI",
+  "b": "1zYfu8KOCMA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; title slightly changed"
+ },
+ {
+  "a": "tsRCdOPm9so",
+  "b": "RuKam-3RyuU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song and length, but no frame matches; may be verses reordered, needs measuring"
+ },
+ {
+  "a": "tsRCdOPm9so",
+  "b": "uA8fkHNo3HU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song and length, but no frame matches; may be verses reordered, needs measuring"
+ },
+ {
+  "a": "aaXpASnolWQ",
+  "b": "FwPpBhib8jg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same footage; 3/4 shows parents verse in A vs mouse verse in B, rest identical"
+ },
+ {
+  "a": "ox7RLzjilmQ",
+  "b": "Nm6X3rBvXv8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same footage; 3/4 shows parents verse in A vs mouse verse in B, rest identical"
+ },
+ {
+  "a": "ZSI3-Py6gTA",
+  "b": "Nm6X3rBvXv8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same footage; 3/4 shows parents verse in A vs mouse verse in B, rest identical"
+ }
+]

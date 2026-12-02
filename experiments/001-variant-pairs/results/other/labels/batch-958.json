@@ -1,0 +1,16 @@
+[
+ {
+  "a": "8Cc4CkJbNSQ",
+  "b": "1boB9--55go",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "A is a 609 s compilation sharing shark-song shots with B"
+ },
+ {
+  "a": "yi4zvLkgGyI",
+  "b": "1boB9--55go",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "A is a 31 s vertical short with shark-song footage"
+ }
+]

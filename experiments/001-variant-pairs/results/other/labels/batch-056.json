@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-XtC85izVp0",
+  "b": "UOcdgttr04I",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical, same title and length"
+ },
+ {
+  "a": "sbFWbOn3cnI",
+  "b": "9TNLib7RzdE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; thumbnail shows a slightly different moment of the duck clip"
+ },
+ {
+  "a": "mG6f7Jsk-aI",
+  "b": "ugOlXIRIx7A",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "AqyM9Ozf_ps",
+  "b": "j5pQTLeOVBY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same bird alphabet song and letter layout, but mostly different bird clips and a different 3/4 frame"
+ },
+ {
+  "a": "uukgIsSdJc4",
+  "b": "VkD3hppOzAs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only the thumbnail photo differs"
+ },
+ {
+  "a": "2gCYzf5v8tw",
+  "b": "Q3lJJ2LZp6U",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "ZLCfSCP4oqw",
+  "b": "FCy09GWf-M0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; thumbnail letter pose slightly different"
+ },
+ {
+  "a": "ujkw_pC39GA",
+  "b": "YrOhsZtx8Ck",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames and thumbnail identical"
+ },
+ {
+  "a": "N3HB1vInBUg",
+  "b": "2ce6SlxYWXQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; thumbnail letter pose slightly different"
+ },
+ {
+  "a": "O0X_83-pMzw",
+  "b": "2nHUgEwp7iw",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same letter grid layout and timing; teal background swapped for beach, many letter clips replaced"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "st0pD2ZpVHU",
+  "b": "A7pSA_dviQ8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the Colour of Voices no-instruments series"
+ },
+ {
+  "a": "ek9SytVWzQw",
+  "b": "DsPi_waJ_V4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same vertical animation frames; frame border white to blue, new title text, B 5 s longer with different 3/4 shot"
+ },
+ {
+  "a": "A7pSA_dviQ8",
+  "b": "F9Q6d54VX0Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the same series"
+ },
+ {
+  "a": "FYwFFsOGpbs",
+  "b": "OHBkUoIayUg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different short episodes on the same vertical template"
+ },
+ {
+  "a": "27XMstTFU40",
+  "b": "31s6_FgQQVk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different short episodes on the same vertical template"
+ },
+ {
+  "a": "SVq3tGfCi0k",
+  "b": "SXZhdr_fxBw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared crying-boy shots with same lyrics; A longer with promo end card, B shorter cut, new title"
+ },
+ {
+  "a": "sxm6EollTvk",
+  "b": "woVbVVIuBks",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the Colour of Voices series"
+ },
+ {
+  "a": "HryNO_mn3_Y",
+  "b": "quXppe9ucKI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different short episodes on the same vertical template"
+ },
+ {
+  "a": "LWRvYY7vGd4",
+  "b": "fx2QideeJZc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different short episodes on the same vertical template"
+ },
+ {
+  "a": "GOYrRs55lFE",
+  "b": "KHk1NvIPXbs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different no-instruments songs, same series"
+ }
+]

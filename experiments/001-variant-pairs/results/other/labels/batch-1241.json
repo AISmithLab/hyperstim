@@ -1,0 +1,16 @@
+[
+ {
+  "a": "HSzmSSNrO_4",
+  "b": "pkzOe-Io5d4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "spot the long dog series, different episode clips"
+ },
+ {
+  "a": "HsLwzWuHtzY",
+  "b": "4k9PV9fEYbE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "magazine review series, different issues and pages"
+ }
+]

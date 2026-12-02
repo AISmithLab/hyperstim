@@ -1,0 +1,72 @@
+[
+ {
+  "a": "F9kk1QJQIak",
+  "b": "2JMu3IAYmJ0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same sheep and farmer shots; B is 8 s longer, extra or reordered shots"
+ },
+ {
+  "a": "6sBqfw5bISs",
+  "b": "NU1NXhRmXVU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Baby Shark short; boy vs girl character, different shots"
+ },
+ {
+  "a": "jGsRpyxDk6Q",
+  "b": "QA48XGwWDS8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same boy and set; different shots and song"
+ },
+ {
+  "a": "jGsRpyxDk6Q",
+  "b": "w8YzrAQA_y4",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same boy and pajamas; different scenes (mom, bed)"
+ },
+ {
+  "a": "Wgy05VQ_Znk",
+  "b": "IOBvli7XPaI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "alphabet series template; letter A vs B"
+ },
+ {
+  "a": "gZVDOX4VO10",
+  "b": "sHf8WMTUeM8",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; classroom vs bedroom animation"
+ },
+ {
+  "a": "L7hNzxhVito",
+  "b": "NqeOt_tFPCc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "shared dog and kids shots; B shorter with different later shots"
+ },
+ {
+  "a": "9qroevrAOdU",
+  "b": "NU1NXhRmXVU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same shots throughout, near-identical frames"
+ },
+ {
+  "a": "8OjyO2trN58",
+  "b": "I2_i8IwfgdE",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same bedroom, cribs and poses; monkey redesigned, doctor boy swapped for girl"
+ },
+ {
+  "a": "Rg-BEp_fGyc",
+  "b": "RP_CFrX0Qv4",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "cow/milk theme; different characters and shots"
+ }
+]

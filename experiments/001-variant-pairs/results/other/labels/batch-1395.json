@@ -1,0 +1,72 @@
+[
+ {
+  "a": "o6R2jpmyNKQ",
+  "b": "Zh15HKziNk4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode and frames, same length; only title changed"
+ },
+ {
+  "a": "jahv82Tfd2A",
+  "b": "SrT6q0rMzOM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode and frames, same length; only title changed"
+ },
+ {
+  "a": "WeHcGWZRkeY",
+  "b": "opak5y33Rik",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, same length; new thumbnail"
+ },
+ {
+  "a": "ffGWshK-boM",
+  "b": "j_6dDxibR_I",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a 107 s short cut of the 694 s full episode"
+ },
+ {
+  "a": "5jWg4S6AE4M",
+  "b": "kEjnoWka0KE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same length, 1/2 and 3/4 frames identical; 1/4 frame differs slightly in moment"
+ },
+ {
+  "a": "5p9AFQ6nvyw",
+  "b": "mDRLR3aErN0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same length, 1/2 and 3/4 frames identical; new thumbnail"
+ },
+ {
+  "a": "SgzezbIWMLs",
+  "b": "7OdrlwBp4uo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length, patchwork frame identical; other frames at different moments"
+ },
+ {
+  "a": "MuTm7FEcg7c",
+  "b": "8-8aWkjtf9w",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same episode and length; frames show different moments but same art and style"
+ },
+ {
+  "a": "E5V1OnNKu7g",
+  "b": "86cUgA6-Ruk",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same length, 1/4 and 1/2 frames identical; 3/4 a nearby moment"
+ },
+ {
+  "a": "8v6PEcqucTE",
+  "b": "dSb1FAnYufA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same length, 1/2 and 3/4 frames identical; new thumbnail"
+ }
+]

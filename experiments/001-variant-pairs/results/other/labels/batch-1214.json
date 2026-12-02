@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Oj_a98Q0mRQ",
+  "b": "tNBIcs2Gxao",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs and animation"
+ },
+ {
+  "a": "6XpoCGqCP34",
+  "b": "DTSWQGKUg_c",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; thumbnail says Autumn instead of Fall, perhaps lyrics only in audio"
+ },
+ {
+  "a": "vvVMPfy-5Lg",
+  "b": "fwUcvycyFL0",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs and animation"
+ },
+ {
+  "a": "hsFflKLxRFM",
+  "b": "Oj_a98Q0mRQ",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs and animation"
+ },
+ {
+  "a": "Oj_a98Q0mRQ",
+  "b": "fwUcvycyFL0",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs and animation"
+ },
+ {
+  "a": "fwUcvycyFL0",
+  "b": "gmbEmWUXsxw",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs and animation"
+ },
+ {
+  "a": "dVPP6EXlJHo",
+  "b": "tHACy9sFcNU",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different number songs, different animation"
+ },
+ {
+  "a": "hsFflKLxRFM",
+  "b": "uU28xfunzDo",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs and animation"
+ },
+ {
+  "a": "t5vEWwMiOh4",
+  "b": "T0bp0TF_RSo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length; 1/2 and 3/4 frames identical, 1/4 shows a different shot"
+ },
+ {
+  "a": "uBirUovxhSk",
+  "b": "2AI2M8wie6E",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs and animation"
+ }
+]

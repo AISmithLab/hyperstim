@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TSgYWOtueiQ",
+  "b": "N2RD2hDBmoU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, all frames identical, only title changed"
+ },
+ {
+  "a": "itmcBr8zlDw",
+  "b": "gyQFxPrDENo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, all frames identical, only title changed"
+ },
+ {
+  "a": "E-x_8YbRoSQ",
+  "b": "ad0tGKM6bqk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail, near-equal length, but all sampled frames differ; may be reordered or different animation"
+ },
+ {
+  "a": "-RlHZLWq5GQ",
+  "b": "i3U1xkiTt5o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, all frames identical, only title changed"
+ },
+ {
+  "a": "8OW-C6E3XDM",
+  "b": "LiqfyFdrQWo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, all frames identical, only title changed"
+ },
+ {
+  "a": "T6mtsh8vyGw",
+  "b": "xgZ3lcnqIi0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, all frames identical, only title changed"
+ },
+ {
+  "a": "t4EiZlIS7dU",
+  "b": "LjC6XATV6zM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, all frames identical, only title changed"
+ },
+ {
+  "a": "hkQ7j-4A0fc",
+  "b": "M8b_7QSrUPM",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "ABC song, same thumbnail, different animation in all frames"
+ },
+ {
+  "a": "a2-BBWR_KPs",
+  "b": "-wMYtt6putU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, all frames identical, only title changed"
+ },
+ {
+  "a": "5uM6OLrkQgk",
+  "b": "46Tajslczzo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, all frames identical, only title changed"
+ }
+]

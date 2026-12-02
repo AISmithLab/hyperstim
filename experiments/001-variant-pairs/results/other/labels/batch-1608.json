@@ -1,0 +1,37 @@
+[
+ {
+  "a": "kAqVLlEhs0o",
+  "b": "5-ojq0ZByPg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same shots at thumb, 1/4 and 3/4; 1/2 shows a different dance pose; maybe reordered."
+ },
+ {
+  "a": "Ma5dWncZ8_c",
+  "b": "1VSId2lw3yM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical."
+ },
+ {
+  "a": "dVMz6BTfpv0",
+  "b": "kAqVLlEhs0o",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same ABC dance format and backgrounds, but different characters with different poses."
+ },
+ {
+  "a": "BZos-WccdU8",
+  "b": "g6sjURTbH08",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical."
+ },
+ {
+  "a": "Ws2No7c7myQ",
+  "b": "WpdCKRqKDI0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same live-action footage and backgrounds; small pose differences look like timing only."
+ }
+]

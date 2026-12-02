@@ -1,0 +1,58 @@
+[
+ {
+  "a": "AV2-GcC7wCQ",
+  "b": "wi3vY53Ds2w",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same girl in pajamas and spooky song, different shots"
+ },
+ {
+  "a": "YbsfQu2_wOA",
+  "b": "u0IgU0tXoIE",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Boo Boo song, different characters and shots"
+ },
+ {
+  "a": "YbsfQu2_wOA",
+  "b": "ZrpU5sW6RsI",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Boo Boo song, different characters and shots"
+ },
+ {
+  "a": "YbsfQu2_wOA",
+  "b": "hP8bj63ZeyQ",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same Boo Boo song, different characters and shots"
+ },
+ {
+  "a": "p9HTGvZNMow",
+  "b": "6_GMahP5bk8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Old MacDonald song and boy, different scenes"
+ },
+ {
+  "a": "p9HTGvZNMow",
+  "b": "BjXdZ4MwSPY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Old MacDonald song and boy, different scenes"
+ },
+ {
+  "a": "BtVW3cfuQWE",
+  "b": "u0IgU0tXoIE",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "monster song in pajamas vs Boo Boo song with robot bunny"
+ },
+ {
+  "a": "wi3vY53Ds2w",
+  "b": "l_1HGgt_XP4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same spooky night song and girl, different shots"
+ }
+]

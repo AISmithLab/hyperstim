@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mjc5MamPhys",
+  "b": "6hM1YMDFrcg",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same episode title and length; 1/4 frame identical, other frames differ (storyboard timing); new thumbnail"
+ },
+ {
+  "a": "BWNMBl20Qak",
+  "b": "YXNckJbczdQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same title and length; 3/4 frame identical; new thumbnail"
+ },
+ {
+  "a": "LFx2fCyYdVA",
+  "b": "uJJ-BueryW8",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "Same episode title and length; sampled frames differ but same show; new thumbnail"
+ },
+ {
+  "a": "mjc5MamPhys",
+  "b": "11ksTBg9YeE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same episode title, length within 1 s; sampled frames differ, B shares a frame with other re-upload"
+ },
+ {
+  "a": "bebRH0rSs5k",
+  "b": "2nGWbIqkCZc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same episode title, length within 1 s; sampled frames differ; new thumbnail"
+ },
+ {
+  "a": "FXW6Dk-pipQ",
+  "b": "4RHausEfa9s",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same title, length within 1 s; frames differ, possibly segments in different order; new thumbnail"
+ },
+ {
+  "a": "bOTESVB1lZE",
+  "b": "8t0NmcP2y5k",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same title, length within 2 s; 3/4 night frame identical, hamster shot shared; new thumbnail"
+ },
+ {
+  "a": "bOTESVB1lZE",
+  "b": "DTVCoxuw5MI",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "Same title, length within 3 s; hamster shot shared; new thumbnail"
+ },
+ {
+  "a": "FXW6Dk-pipQ",
+  "b": "x5-10AlJ5Pw",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same title, length within 2 s; frames differ, possibly segments reordered; B frames match other re-upload"
+ },
+ {
+  "a": "FXW6Dk-pipQ",
+  "b": "QGRjBPfrTsE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same title, length within 3 s; frames differ, possibly segments reordered; B frames match other re-upload"
+ }
+]

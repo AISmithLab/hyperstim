@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Dq4CxNOQr04",
+  "b": "oHYp5Rg74G0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series of food challenge shorts; different content (box guessing vs fried food)"
+ },
+ {
+  "a": "DflAJPwm34A",
+  "b": "Dc0KTlNdJzI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same 'My Turn' sharing song; different animation and scenes"
+ },
+ {
+  "a": "-N1EjCwEBe0",
+  "b": "k2RzmrH8mNE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "sharing-is-caring shorts; farm animals vs baby with pizza, different content"
+ },
+ {
+  "a": "JkiX1LSiJNA",
+  "b": "uS1rRD8NsQs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "'Neo opens his own...' series; police vs kindergarten, different content"
+ },
+ {
+  "a": "0Y7FyQyhfVg",
+  "b": "JiVSBA2Xrgw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Five Little Monkeys both; different animation, B adds doctor cat scenes"
+ },
+ {
+  "a": "HF4MWBBn3zE",
+  "b": "cHLqzC4DDq4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Baby Shark boo boo song; A underwater costume kids, B different animation"
+ },
+ {
+  "a": "InchCUDmz-Q",
+  "b": "YmcxVIBZFcI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at 1/4, 1/2, 3/4, same length; only thumbnail and title differ"
+ },
+ {
+  "a": "oHYp5Rg74G0",
+  "b": "gn-91mUdMjw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "healthy habits challenge shorts; fried food vs cold/hot, different content"
+ },
+ {
+  "a": "-N1EjCwEBe0",
+  "b": "O88V4bxanSU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "sharing shorts; farm animals vs dinosaurs, different content"
+ },
+ {
+  "a": "i3QkGlQILZg",
+  "b": "R6NCILqAPIk",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "'Animals Version' song shorts; different songs and animation"
+ }
+]

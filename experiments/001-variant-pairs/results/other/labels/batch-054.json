@@ -1,0 +1,12 @@
+[
+{"a":"ZkyOUa5qeoc","b":"CbhLSIN3xaY","label":"re-edit","confidence":0.55,"note":"thumb, 1/4 and 1/2 identical footage and look; 3/4 shows different letter and fruit (Ximenia vs Tomato), maybe some shots swapped"},
+{"a":"RC8a63yY0Tw","b":"wJlRIiNsAjY","label":"re-upload","confidence":0.85,"note":"all four frames identical, same length; only title differs"},
+{"a":"B_DP2hiRGLI","b":"qyNC8UTadZ8","label":"re-upload","confidence":0.75,"note":"all frames show the same footage and letters; label text slightly differs in timing or style"},
+{"a":"B_DP2hiRGLI","b":"iS2Y7f61Byw","label":"re-upload","confidence":0.75,"note":"all frames show the same footage and letters; label text slightly differs in timing or style"},
+{"a":"U1lCZHSS2kI","b":"beAPeBjNVGY","label":"same-song","confidence":0.6,"note":"same sea animals ABC song and thumbnail clip, but different letters, animals and footage at 1/4, 1/2, 3/4"},
+{"a":"VO5zL0I8rRE","b":"0J8Bvo4x98M","label":"same-song","confidence":0.6,"note":"same sea animals ABC song, different animal set and footage in every frame"},
+{"a":"0Um-Dxg2qQ8","b":"yPvgxv1gols","label":"same-song","confidence":0.5,"note":"same thumbnail and opening grid, later frames show different letters and birds; partly shared clips, cut differently"},
+{"a":"39qlPFKMtGo","b":"ea94Zifgbos","label":"same-song","confidence":0.55,"note":"same vegetables ABC song; B letters on grass background, different footage and letter timing"},
+{"a":"tX5Ef6WmuM0","b":"UXZO1ypBJMA","label":"same-song","confidence":0.6,"note":"same fruit ABC song and apple thumbnail clip, different fruits and footage in other frames"},
+{"a":"YDIOL1kJnmU","b":"j5pQTLeOVBY","label":"same-song","confidence":0.55,"note":"same birds ABC song, similar bird list but mostly different clips and grid timing"}
+]

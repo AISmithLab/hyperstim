@@ -1,0 +1,30 @@
+[
+ {
+  "a": "0dLboo68Vjg",
+  "b": "-O7FosnvEW8",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different books"
+ },
+ {
+  "a": "Pful390Sy9w",
+  "b": "KvcaUkhHJ5o",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different books"
+ },
+ {
+  "a": "yQsk1j2jWEM",
+  "b": "EyM6nna3n1k",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Bluey books, same format"
+ },
+ {
+  "a": "yQsk1j2jWEM",
+  "b": "QfYmXlGZd80",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Bluey books, same format"
+ }
+]

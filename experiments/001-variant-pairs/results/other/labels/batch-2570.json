@@ -1,0 +1,51 @@
+[
+ {
+  "a": "BJeyPXTqcX0",
+  "b": "RXKNhvgXW3E",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same song and length; background redrawn, spider and cat similar"
+ },
+ {
+  "a": "v1_-vR9iT9Y",
+  "b": "QbF5LRpYNIg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared tractor farm scenes, different lengths"
+ },
+ {
+  "a": "sjOuiB4Tg1o",
+  "b": "fffzVrDMFV4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "_tDlxi2sXgk",
+  "b": "EvKnBierooo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "ugWhg5Z03EU",
+  "b": "1xZ924R9RwU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared egg scene, B longer with other scenes"
+ },
+ {
+  "a": "9isZeHhAiKQ",
+  "b": "a-675lP8Gbw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ },
+ {
+  "a": "quYXOuOH8Lc",
+  "b": "AgIlF5zlUeU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series/channel template, different content"
+ }
+]

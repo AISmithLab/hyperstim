@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rRv-vEZigJE",
+  "b": "pvthqHX8tW4",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "same number-mat footage with JJ and Cody, same length; frames shifted, title says fast intro; may be re-edit"
+ },
+ {
+  "a": "EgU5iHmIcC8",
+  "b": "D9StQhA65Mo",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four frames identical, only title changed"
+ },
+ {
+  "a": "Ei46GvFiOU8",
+  "b": "_h3Cx8CdDWg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same split-screen bus footage, three frames identical, 3/4 frame slightly different moment"
+ },
+ {
+  "a": "4-AftXUoag4",
+  "b": "yaX3iIRBvQs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Blippi Halloween footage; 1/4 shot swapped (cape vs man in patterned suit), rest identical"
+ },
+ {
+  "a": "4-AftXUoag4",
+  "b": "o8m5KI85v6Y",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same Blippi Halloween footage; 1/4 shows same cape scene at slightly different moment"
+ },
+ {
+  "a": "dsdlymwWUbM",
+  "b": "cXV4NHKM_KQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four frames identical, only title changed"
+ },
+ {
+  "a": "7yblS6r3108",
+  "b": "lOBiov9JgKk",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "all four frames identical (paper-craft puppies, animated puppy), only title changed"
+ },
+ {
+  "a": "fxunsOgDuKU",
+  "b": "HJGeLX8wTVo",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same Little Red Riding JJ frames throughout, only title changed"
+ },
+ {
+  "a": "rYMd-TIXLQ4",
+  "b": "QoV4Rr0knRo",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same ice cream song footage; B adds on-screen text ('Fresh fruit'), 1/2 frame differs so may be re-edit"
+ },
+ {
+  "a": "yaX3iIRBvQs",
+  "b": "o8m5KI85v6Y",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Blippi Halloween footage; 1/4 shot differs (patterned-suit man vs cape), rest identical"
+ }
+]

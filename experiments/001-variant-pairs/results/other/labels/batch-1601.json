@@ -1,0 +1,30 @@
+[
+ {
+  "a": "l1UzD-wDU8o",
+  "b": "PCPri78-qCw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same clay addition footage at 1/2 and 3/4; opening shots differ/reordered (girl at table vs girl in overalls)"
+ },
+ {
+  "a": "Qk1dIu1-WXU",
+  "b": "mvl7V9wNxx8",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Different crafts: Sprunki drawing squishy vs nanotape water drop"
+ },
+ {
+  "a": "a7oKTDzKyC0",
+  "b": "y7zj71rcFWk",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different kids, sets and color-learning content"
+ },
+ {
+  "a": "DUIWlGjG_HM",
+  "b": "0bEE_0IcaAE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same yarn-lamp footage at thumb and 1/4; later frames differ (sleeping girl vs lamp with ears)"
+ }
+]

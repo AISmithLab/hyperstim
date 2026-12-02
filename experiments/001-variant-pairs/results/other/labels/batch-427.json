@@ -1,0 +1,16 @@
+[
+ {
+  "a": "7ePyZJIIxis",
+  "b": "dEIuRVyId2Y",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames; new thumbnail and title (Nest vs Newt)"
+ },
+ {
+  "a": "m_Ez_diK1LE",
+  "b": "dEIuRVyId2Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames; only thumbnail and title differ"
+ }
+]

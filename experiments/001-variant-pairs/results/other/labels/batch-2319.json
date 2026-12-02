@@ -1,0 +1,23 @@
+[
+ {
+  "a": "eaTaofbyHM8",
+  "b": "1d_Yew2lFKw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same puppy-night scenes, reordered or different opening; measure"
+ },
+ {
+  "a": "3OVeyWXszyE",
+  "b": "PHpNT44hZww",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "lullaby shorts, different content"
+ },
+ {
+  "a": "7AJFFELQC1g",
+  "b": "PHpNT44hZww",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "lullaby shorts, different content"
+ }
+]

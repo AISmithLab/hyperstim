@@ -1,0 +1,16 @@
+[
+ {
+  "a": "0MtTqkq6a_o",
+  "b": "nz7zjRcz1h0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames; B only adds a small channel logo in a corner"
+ },
+ {
+  "a": "0MtTqkq6a_o",
+  "b": "p-vXeif0Gms",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames; B adds a small corner logo and a new thumbnail"
+ }
+]

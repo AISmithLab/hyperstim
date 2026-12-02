@@ -1,0 +1,65 @@
+[
+ {
+  "a": "zacaGk_pHEo",
+  "b": "eMHb8mgCW2U",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Roblox footage, near-identical title, similar shots"
+ },
+ {
+  "a": "Esluj12ggc4",
+  "b": "Nn4LeivdOCU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same game series, different run"
+ },
+ {
+  "a": "zacaGk_pHEo",
+  "b": "hL9ITbJLieU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared space scene; title swaps Thomas/James"
+ },
+ {
+  "a": "xwDF_VKESV4",
+  "b": "-hKXIqzuv-A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same game series, different run"
+ },
+ {
+  "a": "g4Xtt8kcIu0",
+  "b": "o0hdzqRXTXo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length, similar Percy scenes, later differ"
+ },
+ {
+  "a": "QinNZrqIQHA",
+  "b": "-hKXIqzuv-A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same game series, different run"
+ },
+ {
+  "a": "DpoGDCHEcEQ",
+  "b": "QinNZrqIQHA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same game series, different run"
+ },
+ {
+  "a": "XzaFqQp6OXg",
+  "b": "ZQ7MsMYAlyo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same game series, different run"
+ },
+ {
+  "a": "DpoGDCHEcEQ",
+  "b": "-hKXIqzuv-A",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared cliff scenes, measure"
+ }
+]

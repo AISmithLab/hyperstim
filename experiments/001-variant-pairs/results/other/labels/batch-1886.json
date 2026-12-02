@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aJfd3SfiHDM",
+  "b": "N70kcuLa4m0",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same episode and length; 1/2 and 3/4 frames match, 1/4 frame differs likely timing"
+ },
+ {
+  "a": "fWHMT4Ixktk",
+  "b": "q5RWUPmEYkY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout, both pillarboxed; only title and thumbnail differ"
+ },
+ {
+  "a": "gPmpG7uBV3s",
+  "b": "1YS7iLsY5jA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes"
+ },
+ {
+  "a": "fx9kdztmpeM",
+  "b": "Cay6BQA31ok",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same episode; A cropped to fill widescreen, B pillarboxed; frames sampled at different moments"
+ },
+ {
+  "a": "Sct5j7Quo54",
+  "b": "v08LG98cYvM",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same episode and length; shared shots appear at different sample points"
+ },
+ {
+  "a": "FIEzeGHgQ3Y",
+  "b": "OFy01gbrFmY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode; B 7s longer, likely added end card; party and toy shop shots match"
+ },
+ {
+  "a": "qkTIomx7NSY",
+  "b": "uav7zLXC6bQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title but sampled frames show different scenes; unclear whether same episode"
+ },
+ {
+  "a": "w5s8JJAsYMQ",
+  "b": "8RJKbvNhIm8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; B 9s longer, likely end card"
+ },
+ {
+  "a": "gr-nYzrEAvI",
+  "b": "vWkBlM3Bgec",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes"
+ },
+ {
+  "a": "XyfBQUC59mo",
+  "b": "8lc7nvBh7mg",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, same shots slightly offset; B 9s longer, likely end card"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "a": "wRTZruVcqpo",
+  "b": "mkbXVek11dc",
+  "label": "shared-segments",
+  "confidence": 0.35,
+  "note": "B compilation; no shared frames seen"
+ },
+ {
+  "a": "HwqSQRwvszI",
+  "b": "Pu-pmJjAXyQ",
+  "label": "shared-segments",
+  "confidence": 0.35,
+  "note": "A compilation; B different duck animation in frames"
+ }
+]

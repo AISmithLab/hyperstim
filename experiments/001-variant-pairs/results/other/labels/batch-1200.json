@@ -1,0 +1,16 @@
+[
+ {
+  "a": "ZK3EFhlL98o",
+  "b": "hQ1UjduWHOk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, identical 1/4 frame; other frames different shots of same tiki-taka play"
+ },
+ {
+  "a": "0M_UOvnXz1I",
+  "b": "Ghm8ZZEIkeo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two different best-moments compilations from the same show"
+ }
+]

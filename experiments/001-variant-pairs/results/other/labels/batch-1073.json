@@ -1,0 +1,12 @@
+[
+{"a":"6zopzyDAzQ8","b":"myPriwGa7aA","label":"re-upload","confidence":0.7,"note":"same full episode, length within 1 s; A's middle frame is B's thumbnail; other frames differ only by sampling"},
+{"a":"8qzdtB8DWYc","b":"7UYIFPUzv50","label":"re-upload","confidence":0.75,"note":"same episode, same title, length within 1 s; middle frames identical"},
+{"a":"hJSyxK30q0U","b":"7lapLRiptyI","label":"re-upload","confidence":0.6,"note":"same episode and title, length within 1 s; sampled frames don't line up but same look"},
+{"a":"Jdxfo6f48_w","b":"7lapLRiptyI","label":"re-upload","confidence":0.6,"note":"same episode and title, length within 2 s; sampled frames don't line up but same look"},
+{"a":"7sCO4GoB_ko","b":"SwSpZGBhu8E","label":"re-upload","confidence":0.8,"note":"same episode, length within 1 s; 1/4 and 1/2 frames identical"},
+{"a":"xZsBS3J2xd8","b":"7x8T1-tA6Rc","label":"re-upload","confidence":0.75,"note":"same Halloween episode, length within 1 s; shared shots, nothing changed in look"},
+{"a":"7x8T1-tA6Rc","b":"o66ZFuJfw2Q","label":"re-upload","confidence":0.85,"note":"same episode, all three frames identical, only thumbnail differs"},
+{"a":"EjRtoc_bA8c","b":"7x8T1-tA6Rc","label":"re-upload","confidence":0.6,"note":"same episode, B 11 s longer (maybe added intro/end card); same look in shared shots"},
+{"a":"82e1lgC1-3M","b":"sPtLkIFvAxU","label":"re-upload","confidence":0.7,"note":"same episode, length within 3 s; matching shot at 1/2, same look"},
+{"a":"82e1lgC1-3M","b":"EvRK1wLoD_w","label":"re-upload","confidence":0.75,"note":"same episode, length within 1 s; 1/2 frame identical, same look"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "OmoFPA3gXPM",
+  "b": "ePj0Jy3CxB0",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ },
+ {
+  "a": "bFUwRK_BWtw",
+  "b": "x__NrYqQ43Q",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ },
+ {
+  "a": "cjorkMSgHaI",
+  "b": "fJ495xnc5fg",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ },
+ {
+  "a": "lAZMRYDPhL0",
+  "b": "JhYLh4BNALY",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); 1/4 and 3/4 frames match, 1/2 differs"
+ },
+ {
+  "a": "SB7BwrdZYJc",
+  "b": "IG1IvPr02yk",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Same song, different animation: water park vs indoor duck scenes; different thumbnail"
+ },
+ {
+  "a": "qRNz7cRW3QI",
+  "b": "Ewe8zXdurIg",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same length, thumbnail and all frames identical including captions"
+ },
+ {
+  "a": "lAZMRYDPhL0",
+  "b": "rgX66bfsBIA",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); 1/4 and 3/4 frames match, 1/2 differs"
+ },
+ {
+  "a": "iZoKgumphK0",
+  "b": "BSUbI9HWpfI",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ },
+ {
+  "a": "iZoKgumphK0",
+  "b": "eLz1oddASMc",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ },
+ {
+  "a": "T0pBzw_5-fY",
+  "b": "T6mtsh8vyGw",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); 3/4 frame matches, others differ"
+ }
+]

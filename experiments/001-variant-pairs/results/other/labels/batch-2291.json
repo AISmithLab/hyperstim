@@ -1,0 +1,72 @@
+[
+ {
+  "a": "SZL68NGfV5A",
+  "b": "-qu6wIQq75E",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "okSYhGLbNe4",
+  "b": "3DSpm952CGI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same pumpkin carving shots, one shot differs"
+ },
+ {
+  "a": "D_AVB9fPwxg",
+  "b": "B3e7dsMCT0s",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Twinkle series, different episodes"
+ },
+ {
+  "a": "2X7D6s0T6-o",
+  "b": "a61OUJeKfaI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "QofiuIJ7BXk",
+  "b": "3cq8m-qm27M",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different nursery rhymes"
+ },
+ {
+  "a": "jI65o393OwY",
+  "b": "b3k9AeRfQ9w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same jello animation, one shot swapped for title card"
+ },
+ {
+  "a": "8Eo3vkOjfxI",
+  "b": "V4rXqVWyKHg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs, same channel style"
+ },
+ {
+  "a": "9uE7GkIDaDI",
+  "b": "VWHfbo2viBE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "jihKQDV9k9o",
+  "b": "1KxJLssrWic",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, maybe end card differs"
+ },
+ {
+  "a": "jJA3F93pMOM",
+  "b": "fukL2FHi95s",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, intro card only differs in thumbnail"
+ }
+]

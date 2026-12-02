@@ -1,0 +1,13 @@
+[
+{"a":"2SeHutPABeg","b":"oefSVtcdGqw","label":"same-song","confidence":0.7,"note":"same song mashup, different clips in all frames; no shared footage visible"},
+{"a":"1ebC2VeOFTg","b":"yKiOnehEo7I","label":"shared-segments","confidence":0.6,"note":"clip mashups sharing some clips (finger-puppet woman), otherwise different footage; recolored thumbnail monkeys"},
+{"a":"WYJ0T7yagWA","b":"oYUJ7aG_s3k","label":"same-song","confidence":0.6,"note":"same song mashup, different clips at every frame"},
+{"a":"I10nutLheEc","b":"nwI3m7wOsQg","label":"same-song","confidence":0.6,"note":"same song mashup, different clips at every frame"},
+{"a":"l1rDdhrRCpU","b":"vz0ReAAOtrc","label":"shared-segments","confidence":0.6,"note":"clip mashups sharing the granny-doctor clip, other clips differ"},
+{"a":"gP_KmmcD2Xs","b":"yh3LBh_Z6HA","label":"shared-segments","confidence":0.6,"note":"clip mashups sharing the costumed kid clip, other clips differ"},
+{"a":"hWGYHzO9Ies","b":"0Td_eGi1yGQ","label":"shared-segments","confidence":0.6,"note":"clip mashups sharing the costumed kid clip, other clips differ"},
+{"a":"Tm5zeqhHI2I","b":"idPiHviPPOM","label":"same-song","confidence":0.6,"note":"same song mashup, different clips at every frame"},
+{"a":"8GU5ABJSxTs","b":"AlaaOiZAYAA","label":"same-song","confidence":0.5,"note":"same song mashup, mostly different clips; possibly shared pool"},
+{"a":"Yo9Gv7lujRc","b":"MwwXLjOWYmo","label":"shared-segments","confidence":0.6,"note":"clip mashups sharing the granny-doctor clip, other clips differ"},
+{"a":"AlaaOiZAYAA","b":"yKiOnehEo7I","label":"shared-segments","confidence":0.6,"note":"clip mashups sharing the granny-doctor clip, other clips differ"}
+]

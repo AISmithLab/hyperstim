@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ab12cF9ZUEo",
+  "b": "2Mdhi65w4sI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing game template, panda vs turtle, different drawings"
+ },
+ {
+  "a": "rVKfWeSGH9c",
+  "b": "Ab12cF9ZUEo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing game template, baby doll vs panda, different drawings"
+ },
+ {
+  "a": "QJj0cWXtxEA",
+  "b": "yXn4MP2SDCU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "ABC drawing template, van for V vs whale for W"
+ },
+ {
+  "a": "pQK89jZfVHI",
+  "b": "yXn4MP2SDCU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "ABC drawing template, jellyfish for J vs whale for W"
+ },
+ {
+  "a": "O5AwbOvH4T8",
+  "b": "m4wji2GzJTI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing game template, sun vs unicorn, different drawings"
+ },
+ {
+  "a": "D3Xf8R3MsNs",
+  "b": "plGNm_I-Ja0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing game template, parrot vs sheep, different drawings"
+ },
+ {
+  "a": "TBxzlmBCvFQ",
+  "b": "DbiSpuHn_Xs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing game template, cow vs giraffe, different drawings"
+ },
+ {
+  "a": "TBxzlmBCvFQ",
+  "b": "PBoBDd0f8HQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing game template, cow vs jaguar, different drawings"
+ },
+ {
+  "a": "9uNcN-WmlMM",
+  "b": "jP7BXbJa6f4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "ABC drawing template, airplane for A vs frog for F"
+ },
+ {
+  "a": "D3Xf8R3MsNs",
+  "b": "2Mdhi65w4sI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing game template, parrot vs turtle, different drawings"
+ }
+]

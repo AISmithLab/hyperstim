@@ -1,0 +1,37 @@
+[
+ {
+  "a": "XjNLO9XjT-k",
+  "b": "LGpaUgdSlMU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same puzzle series, different content"
+ },
+ {
+  "a": "SwxsNE8WppM",
+  "b": "GOQEOsCDdb8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same puzzle series, different content"
+ },
+ {
+  "a": "OSn401ByVeY",
+  "b": "mdVd2jQ5KVs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same puzzle series, different content"
+ },
+ {
+  "a": "ruVt_SWEhZY",
+  "b": "LGpaUgdSlMU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same puzzle series, different content"
+ },
+ {
+  "a": "XjNLO9XjT-k",
+  "b": "ruVt_SWEhZY",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "shared octopus puzzle segment"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qSYXANuFcfI",
+  "b": "EqNI2hMR1WQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same thumb, same length; identical frames at 1/2, 3/4; 1/4 likely a different sampled moment of the same scene"
+ },
+ {
+  "a": "7tsqtvsnZvw",
+  "b": "AcuFFwCjykw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same thumb and length; 3/4 identical; 1/4 differs, likely sampling offset"
+ },
+ {
+  "a": "gt8OZ2QrMas",
+  "b": "fCBXYYO0F6g",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same thumb and length; 3/4 identical ladybug close-up; 1/4 ladybug shot at a slightly different moment"
+ },
+ {
+  "a": "WSEhh2y1TLE",
+  "b": "bXmE4Ofe2lA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; only title changed"
+ },
+ {
+  "a": "ciO6GYpQ0g4",
+  "b": "DRtVUPZu4mM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same thumb, length and shots; 1/4 same button scene at a different moment"
+ },
+ {
+  "a": "mrKAig6cK0w",
+  "b": "LuxtraHjjDU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same thumb, length; 1/4 identical; 3/4 differs, likely sampling offset"
+ },
+ {
+  "a": "dMTKGJYp5CA",
+  "b": "33cX0ssoxSI",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same title, thumb and length; 1/4 and 3/4 show different moments of same park scenes; likely plain re-upload"
+ },
+ {
+  "a": "dMTKGJYp5CA",
+  "b": "4JXTfA5ajS4",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same title, thumb and length; 1/4 and 3/4 differ from A but match the other copy; likely re-upload"
+ },
+ {
+  "a": "83df9SmQgOI",
+  "b": "SuG3ZpYGHfE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; only title changed"
+ },
+ {
+  "a": "mJIyMBIjEL4",
+  "b": "DfQGcrS-z6M",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same thumb, length; 3/4 identical; 1/4 differs, likely sampling offset"
+ }
+]

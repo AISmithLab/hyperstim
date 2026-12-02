@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BJSC2CRNL5E",
+  "b": "Uu4A07eUnKc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same live footage; 1/4 moment shifted and the 3/4 shot differs (Blippi on wall vs both cheering at end)"
+ },
+ {
+  "a": "DtEve27rNb4",
+  "b": "7ULFfW-f7EY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same sink-or-float footage; A adds 'Sink' text and Blippi peek, B shows a different shot at 1/2"
+ },
+ {
+  "a": "QfFfnh3Di5U",
+  "b": "PNfKQdSr8CU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same marble-race frames throughout, only tiny timing differences"
+ },
+ {
+  "a": "DtEve27rNb4",
+  "b": "LaKzYhQqNNE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same footage; A shows 'Sink' and cake close-up, B shows 'Float' text and Blippi shot at 1/2"
+ },
+ {
+  "a": "XG9GoUcgHX4",
+  "b": "QkxZzul5yyI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Two different Orphle episodes, same characters and set"
+ },
+ {
+  "a": "YeP_Q_F3Mrc",
+  "b": "BJSC2CRNL5E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same footage; B's 1/4 moment shifted and its 3/4 shot differs (Blippi on wall vs both cheering)"
+ },
+ {
+  "a": "DtEve27rNb4",
+  "b": "Qi_VRUw1Xc4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same footage mostly; B drops text, different shot at 1/2, blue balloon instead of spiky toy at 3/4"
+ },
+ {
+  "a": "BJSC2CRNL5E",
+  "b": "-oMd65uJ7P4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same footage; B's 3/4 shot differs (both cheering vs Blippi on wall)"
+ },
+ {
+  "a": "YeP_Q_F3Mrc",
+  "b": "-oMd65uJ7P4",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "All four frames identical"
+ },
+ {
+  "a": "XG9GoUcgHX4",
+  "b": "P5uBw6tl_eQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Two different Orphle episodes, same characters and set"
+ }
+]

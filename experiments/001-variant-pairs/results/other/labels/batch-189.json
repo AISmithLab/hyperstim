@@ -1,0 +1,107 @@
+[
+ {
+  "a": "NmixJG9dzFc",
+  "b": "s66avpl-oc8",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same drawing frames at thumb, 1/4, 1/2; B shows end card at 3/4 where A still shows colored Saturn (end card only: re-upload, human rule 2026-11-19)"
+ },
+ {
+  "a": "aYLAtbi1po0",
+  "b": "MIkbly1sYEY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length, new title"
+ },
+ {
+  "a": "Uho_PTmXcU4",
+  "b": "WTZlB5XEhxo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same balloon drawing and night-sky shot, but 1/2 frame differs (outline vs colored); thumbnail colors differ"
+ },
+ {
+  "a": "0ZmG0WzW9f4",
+  "b": "Z0Uo1FLJLqg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same glitter hand drawing, frames at 1/4, 1/2, 3/4 differ in order; B adds Glitter Hand title card"
+ },
+ {
+  "a": "sc_PgmIU-M4",
+  "b": "0ssH-Uy7nTU",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same drawing frames; different end card at 3/4 (end card only: re-upload, human rule 2026-11-19)"
+ },
+ {
+  "a": "ligQnfwzJXE",
+  "b": "0ssH-Uy7nTU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and end card, same length"
+ },
+ {
+  "a": "IYP6rsa0n_g",
+  "b": "0ssH-Uy7nTU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and end card, same length"
+ },
+ {
+  "a": "5SndDr498Xg",
+  "b": "0ssH-Uy7nTU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and end card, same length"
+ },
+ {
+  "a": "IYP6rsa0n_g",
+  "b": "qNP9zGimiJM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, different thumbnail"
+ },
+ {
+  "a": "oUjIni4l_0I",
+  "b": "qNP9zGimiJM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, different thumbnail"
+ },
+ {
+  "a": "sc_PgmIU-M4",
+  "b": "qNP9zGimiJM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same drawing frames; different end card at 3/4 (end card only: re-upload, human rule 2026-11-19)"
+ },
+ {
+  "a": "5SndDr498Xg",
+  "b": "qNP9zGimiJM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, different thumbnail"
+ },
+ {
+  "a": "ligQnfwzJXE",
+  "b": "qNP9zGimiJM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, different thumbnail"
+ },
+ {
+  "a": "s66avpl-oc8",
+  "b": "8OP-IJy7bcU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames and end card, same length"
+ },
+ {
+  "a": "NmixJG9dzFc",
+  "b": "HikqgcCMDMI",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same drawing frames at thumb, 1/4, 1/2; B shows end card at 3/4 where A still shows colored Saturn (end card only: re-upload, human rule 2026-11-19)"
+ }
+]

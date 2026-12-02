@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kBzC0AEPyOk",
+  "b": "TiV4s3iaK58",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Dress Up theme, different characters and scenes (babies vs shop with hippo)"
+ },
+ {
+  "a": "RohwOlHYEEE",
+  "b": "QQmEhMI8nEc",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same shots and layout, blue-haired kid in yellow swapped for red-haired kid in overalls; some frames differ"
+ },
+ {
+  "a": "yeRmg4PDKPQ",
+  "b": "RCHtFTNIDRE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same song and layouts, live-action performers redone as 3D animated heroes; check how much timing matches"
+ },
+ {
+  "a": "YeK_qy7vhQQ",
+  "b": "Y3qeJt6CvG8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Balloon pop theme, different characters and balloon designs, different shots"
+ },
+ {
+  "a": "qZV9uvgWdjU",
+  "b": "5NbRrO2hVWc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Christmas puzzle short, same baby close-up with blue hair swapped to red; other frames differ, maybe offset"
+ },
+ {
+  "a": "6hyhbNVrRrw",
+  "b": "FAq5-eUcTmY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song length; live-action dance vs animated chibi heroes, different shots"
+ },
+ {
+  "a": "lnWeP-S7wqU",
+  "b": "HW7AURwaFH0",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same compositions (silhouettes, duo, lineup) redrawn from 3D to anime style; B longer"
+ },
+ {
+  "a": "l6ZC3i1Ga4o",
+  "b": "_gyEb0KGiBM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Live-action balloon shorts with different lead performer, similar set"
+ },
+ {
+  "a": "1kjzX8mTFWE",
+  "b": "nZH-1mOFd-8",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Same easel/thief and guitar scenes redone with baby characters, new effects; 1/4 frame differs"
+ },
+ {
+  "a": "kbSb0uMI0Aw",
+  "b": "_SAyssykKi0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Wall-drawing shorts with different performers and drawings, same set"
+ }
+]

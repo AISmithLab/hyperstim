@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-J6_J0tCiMo",
+  "b": "3KR7Dq3VIuM",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Mashup from shared clip pool; costumed kid clip in both, rest different clips"
+ },
+ {
+  "a": "AlaaOiZAYAA",
+  "b": "yT6itpZ34sc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same title; mashups share the costumed kid clip, other shots differ"
+ },
+ {
+  "a": "AlaaOiZAYAA",
+  "b": "TOB4h_-L_fQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same title, both show kid and red-shirt woman clips in different order; recut mashup"
+ },
+ {
+  "a": "XizD_urWheE",
+  "b": "zCUfDaWV7vc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Doctor/woman split screen and kid clip shared, other shots differ"
+ },
+ {
+  "a": "3NzsUYlgCfw",
+  "b": "2Ll-8uCDFns",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Both use cartoon kitchen doctor clip; other shots differ"
+ },
+ {
+  "a": "ljYyT05m_xA",
+  "b": "vQlwJYmLA6Q",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Live-action dancers vs animated monkeys; same song, different footage"
+ },
+ {
+  "a": "EwgT90BhbBg",
+  "b": "TOB4h_-L_fQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same title; kid and red-shirt woman clips in both, recut mashup"
+ },
+ {
+  "a": "g4XrvNfPltg",
+  "b": "x2e7M707T3U",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song, different clips in mashups"
+ },
+ {
+  "a": "mIBjTgvR7gU",
+  "b": "9Rs6P5yJRLw",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song; mostly different clips, kid clip in B only"
+ },
+ {
+  "a": "wmOxyULnRNI",
+  "b": "6f3xFZHExr4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Kid clip shared, otherwise different mashup clips"
+ }
+]

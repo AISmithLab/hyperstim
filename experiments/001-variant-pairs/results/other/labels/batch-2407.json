@@ -1,0 +1,23 @@
+[
+ {
+  "a": "VPBLx7nICPc",
+  "b": "OCoqeYokY9s",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song format, different animation"
+ },
+ {
+  "a": "LQCKSkKOEKs",
+  "b": "noNhcEKp8WM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different shorts"
+ },
+ {
+  "a": "smV9HHxXolU",
+  "b": "VtG0rfw2iyM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same pumpkin dance animation, Jessup footage and title added"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "a": "G2NZeQCoAoQ",
+  "b": "zKrhzY8yX4g",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shots; only the 3/4 scene's background changed (pink spiral vs magenta rays); rest identical"
+ },
+ {
+  "a": "yaz7UdFQmL8",
+  "b": "LuE5CIhRWGs",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same thumbnail and 1/2 shot; 1/4 and 3/4 show different shots; same length, maybe reordered"
+ }
+]

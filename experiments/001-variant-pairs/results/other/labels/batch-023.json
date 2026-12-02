@@ -1,0 +1,12 @@
+[
+ {"a": "uFBG4XocqfM", "b": "fkcMoEiHZuE", "label": "same-template", "confidence": 0.85, "note": "same alphabet-writing format, but uppercase vs lowercase letters, different markers and sheet"},
+ {"a": "ZLWB8YxB0z8", "b": "ExWkjppZUnQ", "label": "same-template", "confidence": 0.8, "note": "numbers 1-15 tracing, square grid vs circles layout, different markers; separate recordings"},
+ {"a": "9aZEbTESXbw", "b": "s_RfegJqst0", "label": "same-template", "confidence": 0.8, "note": "fruit coloring series, different fruit sets on the page"},
+ {"a": "x1mHieLXaHA", "b": "jMPqVqgM5BM", "label": "same-template", "confidence": 0.8, "note": "fruit coloring series, different fruits and layout"},
+ {"a": "p2Upbxq2h0s", "b": "d-51ohXHyl8", "label": "same-template", "confidence": 0.8, "note": "fruit coloring series, different fruit sets"},
+ {"a": "S25j_NDYn0o", "b": "d-51ohXHyl8", "label": "same-template", "confidence": 0.8, "note": "fruit coloring series, different fruit sets"},
+ {"a": "p2Upbxq2h0s", "b": "jMPqVqgM5BM", "label": "same-template", "confidence": 0.8, "note": "fruit coloring series, different fruit sets"},
+ {"a": "fxYxZDptvcc", "b": "7QxqrPCsfFA", "label": "same-song", "confidence": 0.5, "note": "same 1-30 grid worksheet, filmed again: black vs colored numbers, different markers and hand; pacing similar"},
+ {"a": "bpuIJ9tq100", "b": "zvoyeOL1uRg", "label": "same-template", "confidence": 0.85, "note": "lowercase vs uppercase alphabet writing, separate recordings"},
+ {"a": "QJ0trwNNo6M", "b": "iz6ecwmtdNk", "label": "same-template", "confidence": 0.8, "note": "fruit coloring series, different fruit sets"}
+]

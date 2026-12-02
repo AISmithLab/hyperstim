@@ -1,0 +1,16 @@
+[
+ {
+  "a": "rSwLBN4E9fg",
+  "b": "dpzgakw5rYs",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "both episodes contain the same party-table segment; rest differs"
+ },
+ {
+  "a": "mMFBkxWT3SM",
+  "b": "rSwLBN4E9fg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes; only end screen shared"
+ }
+]

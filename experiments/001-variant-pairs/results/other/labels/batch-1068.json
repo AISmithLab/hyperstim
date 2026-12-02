@@ -1,0 +1,72 @@
+[
+ {
+  "a": "JXGZKkIAt1A",
+  "b": "4U5XsXFo8UA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same Snow White episode uploaded again, matching frames, near-equal length"
+ },
+ {
+  "a": "DuL9ZqVdyYw",
+  "b": "4hLZu3HLZlY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; frames at different moments but same scenes and characters"
+ },
+ {
+  "a": "4nM2cVI3rwI",
+  "b": "BCmJ7aDw0eI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same episode uploaded again, matching frames, near-equal length"
+ },
+ {
+  "a": "sSFYEumBmi8",
+  "b": "5JLn1uqlubg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same episode uploaded again, matching frames, near-equal length"
+ },
+ {
+  "a": "5PnpVl6ksYc",
+  "b": "WhibY1STMDc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Christmas episode and length; frames sampled at different moments, same scenes"
+ },
+ {
+  "a": "QxNM-XyEMS0",
+  "b": "5T-M1vBOJAs",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same episode and length; 3/4 frame identical, others different moments"
+ },
+ {
+  "a": "NAvzF1Xq0uQ",
+  "b": "5T-M1vBOJAs",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same episode and length; 3/4 frame identical, others different moments"
+ },
+ {
+  "a": "5XcmWjfZkY4",
+  "b": "EqgGVEfZp2U",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same episode uploaded again, matching frames, near-equal length"
+ },
+ {
+  "a": "5e4GsoKxtqs",
+  "b": "WHP6yr-ufe8",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode and length; 3/4 frame identical, others nearby moments"
+ },
+ {
+  "a": "mA3dBSSapAM",
+  "b": "6iHEtyLTuI0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same episode uploaded again, matching frames, near-equal length"
+ }
+]

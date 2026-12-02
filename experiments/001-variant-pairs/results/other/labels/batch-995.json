@@ -1,0 +1,12 @@
+[
+ {"a": "tMVYGvgGzxA", "b": "d3X2xe4sFtU", "label": "re-edit", "confidence": 0.5, "note": "Same bedtime monster footage and thumbnail, but frames at 1/4-3/4 fall on different shots; likely cut or reordered differently"},
+ {"a": "nQIGEdvTASw", "b": "aAB5kVsqIsM", "label": "same-template", "confidence": 0.6, "note": "Halloween shorts series, cupcakes vs costumes; different content"},
+ {"a": "zygaUouXTjc", "b": "2HHsslaCdtI", "label": "re-upload", "confidence": 0.9, "note": "Identical stop-motion birthday cake frames and thumbnail"},
+ {"a": "v4uLI-xhLR8", "b": "qNukJO5QRjM", "label": "same-template", "confidence": 0.6, "note": "'Caillou VS' shorts series, Teletubbies vs doctor; different content"},
+ {"a": "UnFmj578UKQ", "b": "7UMUGj9E7qc", "label": "re-edit", "confidence": 0.5, "note": "Same trick-or-treat animation (wizard shot matches), B has YouTube Shorts watermark; other frames differ, maybe reordered"},
+ {"a": "WARoceCVmxo", "b": "jtYmZJd5qw8", "label": "same-template", "confidence": 0.85, "note": "Guess-the-character template, different character silhouette and background"},
+ {"a": "-qrOJb5CnN8", "b": "iI4d095JElQ", "label": "re-edit", "confidence": 0.5, "note": "Same stealing-story footage; thumb, 1/4 and 3/4 match, 1/2 shows a different shot; possibly a small cut"},
+ {"a": "9ywEOLuE9ZI", "b": "xRLo7__qcbo", "label": "shared-segments", "confidence": 0.35, "note": "Different shorts (jackpot vs prank); a similar mom-in-green shot may be shared, rest differs"},
+ {"a": "MqPJaeiT8Mw", "b": "geKlPSOWoAc", "label": "same-template", "confidence": 0.85, "note": "Two different episodes of Caillou's New Adventures season 3"},
+ {"a": "tXhMKT0USDk", "b": "fR4Z7nX5w-o", "label": "re-upload", "confidence": 0.9, "note": "Identical pasta-making frames, new title"}
+]

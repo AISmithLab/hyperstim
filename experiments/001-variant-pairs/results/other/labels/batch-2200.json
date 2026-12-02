@@ -1,0 +1,72 @@
+[
+ {
+  "a": "X1kDiNj855E",
+  "b": "jsEV8u5yiAo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Guess-the-egg game episodes: bandit egg vs yellow egg and ladybug; different content"
+ },
+ {
+  "a": "vHIvH75PXcs",
+  "b": "umFyZK8QjLw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Shared dog and ending shots; bath shot differs (grandma vs woman); B shorter"
+ },
+ {
+  "a": "AHU84SIg650",
+  "b": "YNZIX9asEis",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Bath song; A man in shower and dog shots, B baby bath with mom; different animation"
+ },
+ {
+  "a": "btHi4fNyu9w",
+  "b": "5qUnL8oEvXw",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B short cut (12s vs 29s) sharing the litter-box shot, plus a store shot"
+ },
+ {
+  "a": "oZ8jx99PbQU",
+  "b": "xBQvLx6XADA",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Apology song; boy and dog indoors vs kids in garden; different animation"
+ },
+ {
+  "a": "ZSDNGqOhf0w",
+  "b": "86dN8xHdkCA",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Egg tray game, same layout; chicks vs crabs hatch; ending scene differs; unsure"
+ },
+ {
+  "a": "rQ6Db7fVEpg",
+  "b": "WU1nvG25Vio",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Handwashing song; boy replaced by girl in similar poses, same hands shot; unsure"
+ },
+ {
+  "a": "hcGuBFqO5_k",
+  "b": "G8yAG1X0l30",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Plaster song; helmet scene vs cycling close-ups; different animation"
+ },
+ {
+  "a": "1L3Y-NErqp4",
+  "b": "wWpTfPa2iAo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Sharing song; cat on sofa vs grandma in garden; different animation"
+ },
+ {
+  "a": "TwE0vKaYvqk",
+  "b": "4P_6dykjFWA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Toothbrush songs; family brushing vs germs on teeth; different animation"
+ }
+]

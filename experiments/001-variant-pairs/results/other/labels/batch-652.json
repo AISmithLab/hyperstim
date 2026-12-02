@@ -1,0 +1,72 @@
+[
+ {
+  "a": "e6VcNYj5uEA",
+  "b": "1_9yIZUUwvY",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Two different Justice League Action shorts; same series style and branding, different characters and story"
+ },
+ {
+  "a": "vWqN3dMaG1g",
+  "b": "ZaK3DZ3v-WM",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Two different Justice League Action shorts; same series style and branding, different characters and story"
+ },
+ {
+  "a": "yt9ywJjP5zs",
+  "b": "MHtD8w9HZZY",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Two different Justice League Action shorts; same series style and branding, different characters and story"
+ },
+ {
+  "a": "ge1mkjUwAYg",
+  "b": "e-DioNZdTFI",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Two different Justice League Action shorts; same series style and branding, different characters and story"
+ },
+ {
+  "a": "vWqN3dMaG1g",
+  "b": "egJwkG6-QcU",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Two different Justice League Action shorts; same series style and branding, different characters and story"
+ },
+ {
+  "a": "e6VcNYj5uEA",
+  "b": "vWqN3dMaG1g",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Two different Justice League Action shorts; same series style and branding, different characters and story"
+ },
+ {
+  "a": "ucAhY48qWj4",
+  "b": "WTJSRx8Mr9s",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Two different Justice League Action shorts; same series style and branding, different characters and story"
+ },
+ {
+  "a": "ge1mkjUwAYg",
+  "b": "1_9yIZUUwvY",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Two different Justice League Action shorts; same series style and branding, different characters and story"
+ },
+ {
+  "a": "vWqN3dMaG1g",
+  "b": "1_9yIZUUwvY",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Two different Justice League Action shorts; same series style and branding, different characters and story"
+ },
+ {
+  "a": "1_9yIZUUwvY",
+  "b": "e-DioNZdTFI",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Two different Justice League Action shorts; same series style and branding, different characters and story"
+ }
+]

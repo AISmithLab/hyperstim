@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HiOjtRTl7iI",
+  "b": "1gqb6xHCUKc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, same title and length; republished unchanged"
+ },
+ {
+  "a": "gQ0jP7q4Sm8",
+  "b": "AWvrgDgjyq0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, same title and length; republished unchanged"
+ },
+ {
+  "a": "Q7_hCRh6GPI",
+  "b": "xE_d2WBt5dw",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots at all frames, new title and thumbnail; 2 s length difference"
+ },
+ {
+  "a": "gmdYspzVcAA",
+  "b": "Yt1G_8NqriQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, same title and length; new thumbnail"
+ },
+ {
+  "a": "vGSu1wWVCtM",
+  "b": "MhzyXi6lCaQ",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same title and length, first two frames match; 3/4 frame differs, possibly timing; new thumbnail"
+ },
+ {
+  "a": "72DZtah0vRw",
+  "b": "w5s8JJAsYMQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes; same characters and clay set, different story"
+ },
+ {
+  "a": "Ptwe_YZ33YY",
+  "b": "VSsOqVjjELo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes; same characters and clay set, different story"
+ },
+ {
+  "a": "hIiPZkPRo_k",
+  "b": "PpXzTx1Z_CM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes; same characters and clay set, different story"
+ },
+ {
+  "a": "vGSu1wWVCtM",
+  "b": "OwUkHDnToXk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes; same characters and clay set, different story"
+ },
+ {
+  "a": "2iN8-wHtkDc",
+  "b": "gmdYspzVcAA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes; same characters and clay set, different story"
+ }
+]

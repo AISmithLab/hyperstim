@@ -1,0 +1,37 @@
+[
+ {
+  "a": "11DrvUQN31o",
+  "b": "9xQA76VeEdU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same surprise egg song: 2D cartoon vs live action; different animation"
+ },
+ {
+  "a": "jruo3dw787c",
+  "b": "jXFSmg6g67s",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Cha-Cha/Chicky song pattern, different themes and animation (trendy vs mini)"
+ },
+ {
+  "a": "jXFSmg6g67s",
+  "b": "bpvrhRTlmf4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same characters, different songs and animation (mini babies vs monster puzzle)"
+ },
+ {
+  "a": "KZf5xIX3UCc",
+  "b": "18YN9hrcbmU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Cha-Cha/Chicky song pattern, different themes and animation (clowns vs piggies)"
+ },
+ {
+  "a": "pcQrFx7Lzaw",
+  "b": "jXFSmg6g67s",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Cha-Cha/Chicky song pattern, different themes and animation (wooden vs mini)"
+ }
+]

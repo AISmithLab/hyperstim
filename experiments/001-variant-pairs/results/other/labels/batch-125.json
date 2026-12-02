@@ -1,0 +1,121 @@
+[
+ {
+  "a": "wuRE0eTp6pM",
+  "b": "j5NwYCLNqXo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Twinkle shorts series; night moon scene vs daytime star scene"
+ },
+ {
+  "a": "JrCwOpH5qfc",
+  "b": "diMslNJ6fBs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "ABC song shorts; different character and dance animation"
+ },
+ {
+  "a": "u8X-dnskxas",
+  "b": "1crNByRaj6k",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different parts of the Shape Street story series"
+ },
+ {
+  "a": "I457Tm70dck",
+  "b": "amK9QIKjd7U",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Wheels on the Bus shorts; bus interior similar, other scenes differ"
+ },
+ {
+  "a": "-uLtKx6jn6Q",
+  "b": "sV5KHV4JyVY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "recap short may reuse gym footage; frames mostly differ"
+ },
+ {
+  "a": "53MLz1g-HQk",
+  "b": "Bf84_hC9tOs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Shish the Sheep series parts; bus stop vs bus interior scenes"
+ },
+ {
+  "a": "sbRD_4gnL84",
+  "b": "Bf84_hC9tOs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Shish the Sheep series parts; kitchen vs bus interior scenes"
+ },
+ {
+  "a": "Gcp8YhmIsjs",
+  "b": "J-kEBoppkZw",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "short song inside a long playlist compilation"
+ },
+ {
+  "a": "iPD4MVnRzhM",
+  "b": "sbRD_4gnL84",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Shish the Sheep series parts; different scenes"
+ },
+ {
+  "a": "HQVSj-9BRXM",
+  "b": "e7FJA0fwfSA",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "short song vs long playlist compilation"
+ },
+ {
+  "a": "53MLz1g-HQk",
+  "b": "sbRD_4gnL84",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Shish the Sheep series parts; different scenes"
+ },
+ {
+  "a": "iPD4MVnRzhM",
+  "b": "53MLz1g-HQk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Shish the Sheep series parts; different scenes"
+ },
+ {
+  "a": "iPD4MVnRzhM",
+  "b": "Bf84_hC9tOs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Shish the Sheep series parts; different scenes"
+ },
+ {
+  "a": "DrsJwso08t4",
+  "b": "eS3vDhfiKr8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Twinkle shorts series; moon scene vs stars scene"
+ },
+ {
+  "a": "DrsJwso08t4",
+  "b": "j5NwYCLNqXo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Twinkle shorts series; night moon vs daytime star"
+ },
+ {
+  "a": "Bf84_hC9tOs",
+  "b": "amK9QIKjd7U",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Wheels on the Bus shorts series; different scenes and lyrics"
+ },
+ {
+  "a": "wuRE0eTp6pM",
+  "b": "eS3vDhfiKr8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Twinkle shorts series; sunset scene vs stars scene"
+ }
+]

@@ -1,0 +1,13 @@
+[
+{"a":"DLzxw508X9s","b":"iS2Y7f61Byw","label":"re-edit","confidence":0.5,"note":"same letter cards and IJKL car grid at 1/2, but other frames show different car clips and timing; look unchanged"},
+{"a":"z9g8VO16hMM","b":"wTBTsLGgyXk","label":"re-upload","confidence":0.85,"note":"all four images identical: ambulance, fire truck, quad bike, ZY grid"},
+{"a":"zdmUIWKGEeY","b":"_5c6Szzru7M","label":"same-song","confidence":0.6,"note":"same vehicles ABC song and card style, but different vehicles and clips in every frame"},
+{"a":"ImvZU-y85Ao","b":"h1jFxcDuz5o","label":"re-skin","confidence":0.6,"note":"same sea animal clips and ABCD grid; letter cards now on white instead of beach background"},
+{"a":"Qpv0lZJILRo","b":"Y_fqchVKQdI","label":"same-song","confidence":0.5,"note":"same beach template and song; kayak picture redrawn, other letters show different vehicles; unclear how much shared"},
+{"a":"rZIM3l1OEe8","b":"bvUUAhnWusI","label":"re-edit","confidence":0.5,"note":"same letter cards and foxglove clip; several flower clips swapped (amaryllis, orchid), look unchanged"},
+{"a":"ezkeIUDHYxo","b":"-6xl79-BH7M","label":"re-upload","confidence":0.85,"note":"all four images identical: Asian koel, EFGH grid, ocellated turkey, U bird"},
+{"a":"BI20qsMuQOA","b":"-6xl79-BH7M","label":"re-upload","confidence":0.55,"note":"same frames and look; 3/4 shows QRST grid vs U, small timing shift"},
+{"a":"tX5Ef6WmuM0","b":"-W94OQJkzfM","label":"re-edit","confidence":0.5,"note":"same apple, orange, yam clips and cards; 1/4 shows corn card vs EFGH grid, possibly recut"},
+{"a":"-wNYKpKIZwg","b":"UACJ1KxgD1k","label":"re-upload","confidence":0.85,"note":"all four images identical: octopus, ABCD grid, octopus, whale"},
+{"a":"BI20qsMuQOA","b":"ezkeIUDHYxo","label":"re-upload","confidence":0.55,"note":"same frames and look; 3/4 shows QRST grid vs U, small timing shift"}
+]

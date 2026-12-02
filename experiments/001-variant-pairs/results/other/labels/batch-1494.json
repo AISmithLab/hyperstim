@@ -1,0 +1,44 @@
+[
+ {
+  "a": "PSdHPp5y-K0",
+  "b": "83hEOT9PqLk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Thumb, 1/2, 3/4 identical; B's 1/4 frame shows a different shot instead of pink Marina; B watermarked."
+ },
+ {
+  "a": "lQvGqxEvQ0U",
+  "b": "I_hZSyohb0U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All four frames identical; only title changed."
+ },
+ {
+  "a": "-QaU9Uhn3rE",
+  "b": "nHNc1sthvzA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same baby-basket shots; 3/4 frame differs slightly in Sharko's pose, B has Shorts watermark."
+ },
+ {
+  "a": "-QaU9Uhn3rE",
+  "b": "51DHDxLKfZo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All four frames identical; only title changed."
+ },
+ {
+  "a": "51DHDxLKfZo",
+  "b": "nHNc1sthvzA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same baby-basket shots; 3/4 frame differs slightly in Sharko's pose, B has Shorts watermark."
+ },
+ {
+  "a": "HVRhYFhBg9E",
+  "b": "qdaZCgf7QSM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same series and characters, entirely different scenes (gym vs castle/volcano)."
+ }
+]

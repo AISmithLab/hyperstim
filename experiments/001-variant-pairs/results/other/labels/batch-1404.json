@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jFSpt8Ttcvg",
+  "b": "_rac7Eo--_A",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same monkey animation, same length; B adds lyric subtitles (none seen in A)"
+ },
+ {
+  "a": "o2OMiJPZvcQ",
+  "b": "B0as16Gv1ac",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames incl. captions, same length; new thumbnail"
+ },
+ {
+  "a": "mvpi8loZqm4",
+  "b": "b9nT3RBg2PY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different LooLoo songs sharing intro card and characters"
+ },
+ {
+  "a": "Nxk-hVqLiUg",
+  "b": "rX2rC-Ag8Zg",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Baby Shark, entirely different animation"
+ },
+ {
+  "a": "rX2rC-Ag8Zg",
+  "b": "hq54UzovyM8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "remix reuses same beach-town shots (balloon arch, shop, wave), cut differently, 8 s shorter"
+ },
+ {
+  "a": "9wLd1jwzJ6M",
+  "b": "gnvS_nn8o04",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different animation and characters mostly"
+ },
+ {
+  "a": "jmUOVj5LBhI",
+  "b": "Yru-yi9YT_M",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same medley footage and length; sampled shots in different order, maybe reordered"
+ },
+ {
+  "a": "FKhDBzFdPcs",
+  "b": "sAs1EWt6eLk",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same bus and marble-run shots; bus recolored blue to pink, fruit theme; partly different shots"
+ },
+ {
+  "a": "3fSo72QbZ-M",
+  "b": "V2zx6p70EuM",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Bingo, different animation (robot dog, new set)"
+ },
+ {
+  "a": "NYQIkeJ8Jmk",
+  "b": "nCqUYAnQF0o",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same rain animation; B adds on-screen lyric text, 6 s longer, maybe new intro"
+ }
+]

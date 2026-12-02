@@ -1,0 +1,16 @@
+[
+ {
+  "a": "unxIP1C5gj8",
+  "b": "EmNxqKcm9dM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames and lyrics captions at 1/4, 1/2, 3/4; only thumbnail differs."
+ },
+ {
+  "a": "ceLVB8qbHG0",
+  "b": "EmNxqKcm9dM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames and lyrics captions at 1/4, 1/2, 3/4; only thumbnail differs."
+ }
+]

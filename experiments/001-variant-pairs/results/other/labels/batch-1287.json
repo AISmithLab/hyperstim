@@ -1,0 +1,44 @@
+[
+ {
+  "a": "ERkIXp8HAus",
+  "b": "quXppe9ucKI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Omar & Hana shorts, different stories and scenes"
+ },
+ {
+  "a": "A7pSA_dviQ8",
+  "b": "woVbVVIuBks",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Colour of Voices series, different songs and animation"
+ },
+ {
+  "a": "A7pSA_dviQ8",
+  "b": "sxm6EollTvk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Colour of Voices series, different songs and animation"
+ },
+ {
+  "a": "st0pD2ZpVHU",
+  "b": "sxm6EollTvk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Colour of Voices series, different songs; shared end card only"
+ },
+ {
+  "a": "A7pSA_dviQ8",
+  "b": "QCtospoS93U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Colour of Voices series, different songs and animation"
+ },
+ {
+  "a": "sxm6EollTvk",
+  "b": "F9Q6d54VX0Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Colour of Voices series, different songs and animation"
+ }
+]

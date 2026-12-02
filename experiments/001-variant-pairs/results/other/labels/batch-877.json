@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rZ8mvYhKL9k",
+  "b": "LqqUbOivD_I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Rap, Sing, Play series on a shared template; different song and content"
+ },
+ {
+  "a": "j_MBlmPDdqg",
+  "b": "NF1F7Pj7-8A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Rap, Sing, Play series on a shared template; different song and content"
+ },
+ {
+  "a": "yWWTWOkeYfQ",
+  "b": "2CLz6REISNw",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "same Jingle Bells animation; English lyrics vs Chinese lyric version"
+ },
+ {
+  "a": "rZ8mvYhKL9k",
+  "b": "A8a4SxBThTI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Rap, Sing, Play series on a shared template; different song and content"
+ },
+ {
+  "a": "j_MBlmPDdqg",
+  "b": "Y7Zt9rdfasY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Rap, Sing, Play series on a shared template; different song and content"
+ },
+ {
+  "a": "rZ8mvYhKL9k",
+  "b": "NF1F7Pj7-8A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Rap, Sing, Play series on a shared template; different song and content"
+ },
+ {
+  "a": "rZ8mvYhKL9k",
+  "b": "Y7Zt9rdfasY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Rap, Sing, Play series on a shared template; different song and content"
+ },
+ {
+  "a": "pCRJdJeE4Tw",
+  "b": "-FZ8sGyEVjg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Rap, Sing, Play series on a shared template; different song and content"
+ },
+ {
+  "a": "NF1F7Pj7-8A",
+  "b": "47dUQdbdSaM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Rap, Sing, Play series on a shared template; different song and content"
+ },
+ {
+  "a": "LqqUbOivD_I",
+  "b": "NF1F7Pj7-8A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Rap, Sing, Play series on a shared template; different song and content"
+ }
+]

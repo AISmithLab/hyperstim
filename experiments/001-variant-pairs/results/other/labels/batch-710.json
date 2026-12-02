@@ -1,0 +1,44 @@
+[
+ {
+  "a": "YIGqhONqtjo",
+  "b": "f-Ex3g3YtP4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same duck and finger family shots; one shot differs (sheep vs hand)"
+ },
+ {
+  "a": "f-Ex3g3YtP4",
+  "b": "h8bBJ2B51Eo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same duck and hand shots; B has a cow shot where A shows the finger family"
+ },
+ {
+  "a": "yKZichB15aY",
+  "b": "tBUN1Bv12Pw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "pumpkin counting in both; A longer (122 s vs 80 s), bar layouts differ"
+ },
+ {
+  "a": "y3X7IH-JDBw",
+  "b": "R7RyuoKA1jo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same body-parts frames throughout; title changed"
+ },
+ {
+  "a": "lMKRQJg4GBU",
+  "b": "c4tL4QdzcEk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same 132 s length and shots, segments in a different order; new thumbnail"
+ },
+ {
+  "a": "71324mTFWY8",
+  "b": "Db91NKLxWgc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "vehicle color shorts with Om Nom; different scenes and lengths"
+ }
+]

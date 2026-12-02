@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gnJ7yfYWHIA",
+  "b": "dLEgUElRq9E",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same live footage at the house; countdown shot and graphics differ, B ends in a framed end segment"
+ },
+ {
+  "a": "L6f6XaQaveU",
+  "b": "IxSv5ua6K9c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song; shape-on-white shots with same Blippi pose, but different shapes and inserts at sampled points"
+ },
+ {
+  "a": "MiU1jmwRM4Y",
+  "b": "G_GIWIVp8f0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Meekah songs: excavator site vs cartoon jungle backdrop"
+ },
+ {
+  "a": "rOgAuXCnjb0",
+  "b": "-gnITQqd9fc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same green-screen footage (helmet bike shot, cartoon town); different shots at 1/4 and 3/4"
+ },
+ {
+  "a": "zCjGEXV8Yts",
+  "b": "H7SXG4W2c_U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4, same length; only title and thumbnail differ"
+ },
+ {
+  "a": "rsp0MRy498Y",
+  "b": "MHeBs8ifrHQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, pink train shot shared; other sampled shots differ (B adds graphic transitions)"
+ },
+ {
+  "a": "PlyZGWErW64",
+  "b": "BU9gdAD97Rc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 3/4 identical; middle frame differs (B adds crown graphic), B 3s longer"
+ },
+ {
+  "a": "i08kE4DYSIU",
+  "b": "FoEJpKul_eY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Treehouse songs (excavator vs train) on the same set"
+ },
+ {
+  "a": "FoEJpKul_eY",
+  "b": "zrWYiHX-O-E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same train song and set; shots at 1/2, 3/4 differ, other color grade, B adds overlay graphics"
+ },
+ {
+  "a": "TOwrQEC_WAQ",
+  "b": "H7SXG4W2c_U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "remix: shares the Tricerato shot at another point, A adds new shots (blue room, topiary)"
+ }
+]

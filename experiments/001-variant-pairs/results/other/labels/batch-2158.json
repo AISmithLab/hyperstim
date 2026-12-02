@@ -1,0 +1,23 @@
+[
+ {
+  "a": "sZayaFm9KVs",
+  "b": "1RUff6EjZwI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Snacking habits vs leaving toys everywhere, different scenes"
+ },
+ {
+  "a": "7NV9rHZnj5k",
+  "b": "7lLmpPM0avY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Both on sharing, park walk scenes vs car and market scenes, different animation"
+ },
+ {
+  "a": "K966W-l1a3U",
+  "b": "xOOYrm5mLI0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Both on strangers at the door, but shark-costume scenes vs peephole view, different animation"
+ }
+]

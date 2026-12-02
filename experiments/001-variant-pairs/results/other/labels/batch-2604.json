@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0fZK5QSHGTo",
+  "b": "Br98SBxyYmg",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "shared opening shots, B has extra faces segment"
+ },
+ {
+  "a": "9CZ6kuzWjYg",
+  "b": "hL9ITbJLieU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same opening shots, last part differs; B longer"
+ },
+ {
+  "a": "WUn9gdP41Cs",
+  "b": "HEr_rP7Sxno",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "s9hlOJVjCo0",
+  "b": "_aMdTRw3p18",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "M_vMW7_nrCM",
+  "b": "FKRF2l2rKbs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "QFlhQG_inY8",
+  "b": "tZa4tBGwauI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "XzaFqQp6OXg",
+  "b": "uPnqoYs8av8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "3XiWCeKBMys",
+  "b": "T4H8-40Ss7A",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "some shared shots, rest differs"
+ },
+ {
+  "a": "Tna8eSKhZJA",
+  "b": "nvwoFZxXxek",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "aGfTHXAfuqw",
+  "b": "zicHmOw8fY4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "B_SfGBWjui4",
+  "b": "6ZUxPJ8-o48",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same lollipop coloring layout and truck, lollipops redrawn as swirls; colour order may differ"
+ },
+ {
+  "a": "ttOg-xxZF4g",
+  "b": "FtFx9UVuMD4",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same popsicle coloring layout, popsicles redrawn as twin popsicles, new cart; frames at different colours"
+ },
+ {
+  "a": "ttOg-xxZF4g",
+  "b": "EouxJyIsOyQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a 767s compilation of popsicle/lollipop coloring clips; may include A"
+ },
+ {
+  "a": "e0IPOBGJnao",
+  "b": "ttOg-xxZF4g",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "coloring-page series template, different object (soft ice cream vs popsicle)"
+ },
+ {
+  "a": "apSl6Q8LLAI",
+  "b": "PAUVVoIQMYw",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same BBQ velcro toy set, re-filmed with different shots"
+ },
+ {
+  "a": "WlBsARZHXvM",
+  "b": "3Foet5DW4zA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "toy play series, different mixer and fruits, different footage"
+ },
+ {
+  "a": "g36G2o08984",
+  "b": "iX8Qe9ZfDAw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "slime smoothie series, different slimes and footage"
+ },
+ {
+  "a": "71Wt3RqM-xc",
+  "b": "y51UkmeKshY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "toy popsicle series, different toys and footage"
+ },
+ {
+  "a": "e0IPOBGJnao",
+  "b": "aCIpcKSw0qQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "coloring series, different ice cream drawings and length"
+ },
+ {
+  "a": "PRJgeGXJeos",
+  "b": "qhVTS0mhUho",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "glitter bath slime series, different footage"
+ }
+]

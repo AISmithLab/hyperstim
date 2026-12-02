@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5RBv6inUtX8",
+  "b": "t6puECkuQOA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi Wonders episodes, same style and characters, different story"
+ },
+ {
+  "a": "lOXbsxz8yos",
+  "b": "5RBv6inUtX8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi Wonders episodes, same style and characters, different story"
+ },
+ {
+  "a": "xPQtoIF0EgU",
+  "b": "0oAO6a-vrHA",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Different shorts, different footage"
+ },
+ {
+  "a": "mizW73Kz3kc",
+  "b": "YG_I-ryZFl0",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "lOXbsxz8yos",
+  "b": "ya5lKqEgNVU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi Wonders episodes, same style and characters, different story"
+ },
+ {
+  "a": "ya5lKqEgNVU",
+  "b": "-tqOoJjLmWo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi Wonders episodes, same style and characters, different story"
+ },
+ {
+  "a": "6TSFyHr9gy8",
+  "b": "hbCTqqTVT4U",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "Balloon sink-or-float idea, animated vs live-action, different footage"
+ },
+ {
+  "a": "ya5lKqEgNVU",
+  "b": "t6puECkuQOA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi Wonders episodes, same style and characters, different story"
+ },
+ {
+  "a": "q8S2ha1oPRI",
+  "b": "BZI2iFfzwHw",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ },
+ {
+  "a": "q8S2ha1oPRI",
+  "b": "bqUc8wXqdhs",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different content, no shared shots"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a":"Qe_uWH6H1Xs","b":"n3LcxxroGnE","label":"shared-segments","confidence":0.5,"note":"88 s surprise-egg sizes clip vs 433 s compilation of other Om Nom lessons; likely contains the short"},
+{"a":"4SI8S52aw_4","b":"9Rrj6Pux-EQ","label":"re-edit","confidence":0.5,"note":"same candy-color paper animation, same length; frames shifted in time, B shows hand and 'Pink' label; possibly recut"},
+{"a":"Vs_DYBgKdwE","b":"_Yl5S3xEGJg","label":"shared-segments","confidence":0.6,"note":"513 s compilation vs 167 s Candy Bean Tree episode; same thumbnail art"},
+{"a":"45smpgqL9aA","b":"-0ALUkaFezM","label":"re-upload","confidence":0.9,"note":"same title, length and identical frames; only thumbnail differs"},
+{"a":"-LDUoPO4BoQ","b":"JDBB09qPPUY","label":"re-upload","confidence":0.9,"note":"identical frames and length; new thumbnail and title"},
+{"a":"4PeWTh3YUdE","b":"ZK7rEiV16QQ","label":"re-upload","confidence":0.85,"note":"identical frames and length; new thumbnail and title"},
+{"a":"HwsuTpd68oA","b":"QluyxImiq14","label":"re-edit","confidence":0.5,"note":"same title and exact length but different episodes at each frame; maybe reordered compilation"},
+{"a":"ICJG20MHOOI","b":"K0x5Cb5puxs","label":"re-edit","confidence":0.5,"note":"same finger family title and exact length, different frames at each point; maybe reordered segments"},
+{"a":"JDBB09qPPUY","b":"wLueVqce9XU","label":"re-upload","confidence":0.9,"note":"identical frames and length; title and thumbnail swapped"},
+{"a":"Wl5na5Jgk1A","b":"pIVrzTwEXEg","label":"re-upload","confidence":0.9,"note":"same title, length and identical frames"}
+]

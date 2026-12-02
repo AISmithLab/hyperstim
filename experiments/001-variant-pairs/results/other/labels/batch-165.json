@@ -1,0 +1,128 @@
+[
+ {
+  "a": "4NagNhKNebw",
+  "b": "H2phobQN-oA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Peg + Cat bath series, different episode content"
+ },
+ {
+  "a": "rncO2KweXrg",
+  "b": "ILUI9j-loXM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Get Moving! series shared set and intro, different routine"
+ },
+ {
+  "a": "R8Qn2rMz7m0",
+  "b": "e5SXz9ZhjTU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Ready Jet Go! different episodes, same characters"
+ },
+ {
+  "a": "Ril3YXBcTCo",
+  "b": "Btz408bPsEw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Daniel Tiger clips, different scenes"
+ },
+ {
+  "a": "qoYmOC_lctg",
+  "b": "_KbBcbF5CiM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "What Did Bob Dog Bury series, same intro, different find"
+ },
+ {
+  "a": "jixO73o9VZA",
+  "b": "ILUI9j-loXM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Get Moving! series, different routine"
+ },
+ {
+  "a": "u4YPHZgnewg",
+  "b": "rncO2KweXrg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Get Moving! series, different routine"
+ },
+ {
+  "a": "3NDS7lqk3Z4",
+  "b": "YG-DMKPMw6Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jazzy Jams series, different song and animation"
+ },
+ {
+  "a": "xTMoA27RoOM",
+  "b": "RiKcuj0TE4w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jazzy Jams series, different song and animation"
+ },
+ {
+  "a": "hL0BK63Mp_g",
+  "b": "YG-DMKPMw6Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Jazzy Jams series, rooster in both but different song and shots"
+ },
+ {
+  "a": "k7arwPm8Qgg",
+  "b": "jixO73o9VZA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Get Moving! series, different routine"
+ },
+ {
+  "a": "R8Qn2rMz7m0",
+  "b": "I3UvTXEsrPU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Ready Jet Go! different episodes"
+ },
+ {
+  "a": "hL0BK63Mp_g",
+  "b": "RiKcuj0TE4w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jazzy Jams series, different song"
+ },
+ {
+  "a": "YG-DMKPMw6Q",
+  "b": "RiKcuj0TE4w",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Jazzy Jams series, different song and shots"
+ },
+ {
+  "a": "I3UvTXEsrPU",
+  "b": "e5SXz9ZhjTU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Ready Jet Go! different episodes"
+ },
+ {
+  "a": "Tto6wLqQ1MY",
+  "b": "_KbBcbF5CiM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "What Did Bob Dog Bury series, same intro, different find"
+ },
+ {
+  "a": "rncO2KweXrg",
+  "b": "jixO73o9VZA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Get Moving! Simon Says vs Simon Says Again, different animation frames"
+ },
+ {
+  "a": "qoYmOC_lctg",
+  "b": "W7ulm7a2tqI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "What Did Bob Dog Bury series, same intro, different find"
+ }
+]

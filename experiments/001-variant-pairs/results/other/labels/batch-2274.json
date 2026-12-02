@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wrYbXGs5oEg",
+  "b": "bNotr5JswOk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same frog shots (red and purple frogs, same scenes) appear in both, in a different order; looks like a recut."
+ },
+ {
+  "a": "LuYHQ9PwDAw",
+  "b": "fYlSDt8-DKY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same Hop Hop series and set, different toy content."
+ },
+ {
+  "a": "OgIepxTHp4w",
+  "b": "Ookj60_vD3w",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same series characters, different scenes and content."
+ },
+ {
+  "a": "npSz54BPxm4",
+  "b": "oF8rk1uGEFk",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Two long compilations with the same title; frames show different episodes, may share some segments."
+ },
+ {
+  "a": "zC_ADeX_UHE",
+  "b": "-WzuTTMBLdQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same series, different pinwheel and car content."
+ },
+ {
+  "a": "KVCgkbgYLP4",
+  "b": "IgxmFLivruk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same series and characters, different content."
+ },
+ {
+  "a": "yxVOG6Kfpto",
+  "b": "tP3vwX1GcQo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same series, different toy car episodes."
+ },
+ {
+  "a": "OgIepxTHp4w",
+  "b": "esGxfJLxx94",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same series; garage keys versus dump truck, different content."
+ },
+ {
+  "a": "U7OUqe3Zaq4",
+  "b": "gxQrysmaeLE",
+  "label": "shared-segments",
+  "confidence": 0.35,
+  "note": "Both toy truck shorts; B is longer; some truck shots look alike but unclear."
+ },
+ {
+  "a": "R6gqaXRLMOE",
+  "b": "tDusIYNVbGc",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Two long compilations of the same series, different episodes shown."
+ }
+]

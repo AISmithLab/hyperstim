@@ -1,0 +1,114 @@
+[
+ {
+  "a": "jqP0cf6lHSM",
+  "b": "SyYHGYPFNZg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "iLF68kkSZt4",
+  "b": "bOfNyGmQJws",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "-rCtwyrtBoQ",
+  "b": "g-Lz9tAH_9c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "-rCtwyrtBoQ",
+  "b": "AUGzEdfO5RM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "nYInpOa89Ls",
+  "b": "Xhd52YNSIH8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "SeD-VyZeOOk",
+  "b": "TN4V2m5AoPU",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B is a 15-min compilation starting with A's song"
+ },
+ {
+  "a": "9MTbmhdBBbo",
+  "b": "AUGzEdfO5RM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "g-Lz9tAH_9c",
+  "b": "QWnntnw_v1Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "xn9qTC5XmnM",
+  "b": "drLgngUAHE4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "1YLS9pqPoDo",
+  "b": "g-Lz9tAH_9c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "g-Lz9tAH_9c",
+  "b": "PhqehRzMpbs",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a 51s vertical short cut from A's color patterns footage"
+ },
+ {
+  "a": "9MTbmhdBBbo",
+  "b": "g-Lz9tAH_9c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "nYInpOa89Ls",
+  "b": "iLF68kkSZt4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "jm8JTZpBxZg",
+  "b": "QWnntnw_v1Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "gears activity; different footage, A includes live-action scenes"
+ },
+ {
+  "a": "9MTbmhdBBbo",
+  "b": "1YLS9pqPoDo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "-rCtwyrtBoQ",
+  "b": "9MTbmhdBBbo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ }
+]

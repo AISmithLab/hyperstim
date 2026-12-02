@@ -1,0 +1,72 @@
+[
+ {
+  "a": "IDHWFCa5HgQ",
+  "b": "0jt5P4wa2ko",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different TMNT movie clips (Leonardo vs Donatello scenes)"
+ },
+ {
+  "a": "7cihLQRJvjs",
+  "b": "L4gHNGPmCIw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Smurfs 2 candy store scene; B starts earlier and ends sooner, frames shifted"
+ },
+ {
+  "a": "xO5ojdcdwis",
+  "b": "q3QubvkPStA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different clips of the PAW Patrol Dino Movie"
+ },
+ {
+  "a": "7cihLQRJvjs",
+  "b": "V538Tq0VG7I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Smurfs 2 scenes"
+ },
+ {
+  "a": "Qt4Y03jqfsE",
+  "b": "IFcwB0ijEUQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Smurfs 2 scenes"
+ },
+ {
+  "a": "d3UYBAJlqsQ",
+  "b": "kXf2qvp79U0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Puss in Boots scenes"
+ },
+ {
+  "a": "LlyP2h4k58A",
+  "b": "zOe1KuiFaIk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Kung Fu Panda 3 scenes"
+ },
+ {
+  "a": "GPY3lPM6raE",
+  "b": "oc5aZk5ajPw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "clips from Kung Fu Panda 1 and 2, different scenes"
+ },
+ {
+  "a": "dZJkyyiZnEU",
+  "b": "GmnlR_2PU-I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different TMNT movie clips"
+ },
+ {
+  "a": "un2pFaAAVrA",
+  "b": "gqQjOd6XoDI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "adjacent Hidden World scenes; sunset shots look similar, maybe slight overlap"
+ }
+]

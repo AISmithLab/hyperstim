@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QmMK5S-o_wY",
+  "b": "puNCaO5e0_w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Angel series; makeup salon vs ice cream, different content"
+ },
+ {
+  "a": "4KFeyT73dKY",
+  "b": "puNCaO5e0_w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Baby John ice cream machine vs Jill ice cream song; different scenes"
+ },
+ {
+  "a": "WEgEO4E7RhM",
+  "b": "fQfNEwG5yw0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; dad with dollhouse vs girl dress-up, different content"
+ },
+ {
+  "a": "mh3HzB02aHE",
+  "b": "fQfNEwG5yw0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; marching parade vs dress-up, different content"
+ },
+ {
+  "a": "d2o6LpPb2_Q",
+  "b": "WwYu1sNpG58",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "21s short shares chef and mom shots with 54s video, adds POV caption"
+ },
+ {
+  "a": "yQnBhEj9w4s",
+  "b": "acOxdXYMsx8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; ballet dancers vs baby in blue dress, different content"
+ },
+ {
+  "a": "e-xb7PfZ9Es",
+  "b": "puNCaO5e0_w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Baby John ice cream truck vs Jill ice cream song; different scenes"
+ },
+ {
+  "a": "pGrHeddoH3s",
+  "b": "fQfNEwG5yw0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; ballerina song vs dress-up, different content"
+ },
+ {
+  "a": "acOxdXYMsx8",
+  "b": "mh3HzB02aHE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; dance party vs parade, different content"
+ },
+ {
+  "a": "G65_ckAwRAU",
+  "b": "bkmZdbKuMPM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; princess dress-up vs birthday party, different content"
+ }
+]

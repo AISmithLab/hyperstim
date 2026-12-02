@@ -1,0 +1,72 @@
+[
+ {
+  "a": "L5gN_PQ6ASA",
+  "b": "LM1A_vsJx8Y",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "sing-along vs karaoke, frames and lyrics identical; likely audio-only change"
+ },
+ {
+  "a": "t9mO7L9PMNs",
+  "b": "suLmQiuX7C8",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "same poses and layout, kids redrawn (girls instead of boys), new background colors"
+ },
+ {
+  "a": "-yPprT4MLYA",
+  "b": "LxE4DmFNJDQ",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same shots (spider, house, pipe, heart), autumn look replaced by winter decorations"
+ },
+ {
+  "a": "xP6J7cUMvQY",
+  "b": "xMoBohNRM6c",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "sing-along vs karaoke, frames identical, only thumbnail label differs"
+ },
+ {
+  "a": "HSQqMsfQMn4",
+  "b": "ERWHLV-0Ox8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "sing-along vs karaoke, same frames and lyrics"
+ },
+ {
+  "a": "brez4swp-As",
+  "b": "3ZkqiM4cQSA",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "same shots (pipe, spiders, hearts), pirate beach look vs Halloween night look; B 10 s longer"
+ },
+ {
+  "a": "MjOr075Qj5g",
+  "b": "Bi7N4ISRyfE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "sing-along vs karaoke, frames identical, new thumbnail"
+ },
+ {
+  "a": "brez4swp-As",
+  "b": "kwGBYOMKUcQ",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same series structure, pirate vs theme park look; shots less clearly matching"
+ },
+ {
+  "a": "40XZSHXEsVY",
+  "b": "1fSO9Q5ZVMo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared scenes (fireplace, Santa) at different positions, lyrics added in B; possibly reordered"
+ },
+ {
+  "a": "nlyRGJ61VXU",
+  "b": "RluIYyPd3g4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "times-table series, different content"
+ }
+]

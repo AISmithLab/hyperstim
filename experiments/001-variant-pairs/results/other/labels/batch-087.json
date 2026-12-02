@@ -1,0 +1,205 @@
+[
+ {
+  "a": "EfiGEg4Htw8",
+  "b": "qN745xKjbCE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "59YXMg7dZzY",
+  "b": "a4eMbygKj6A",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "ljdKz2G-cI4",
+  "b": "uu0dJ8BfU-U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "UhUxcrLnURo",
+  "b": "wP07EiEsjfo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "eZz1-X5Ut1w",
+  "b": "hkyEJRqgAJQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "gluIFoq_aas",
+  "b": "hswmzgd54ks",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same paint-tank set and claw-dip sequence, Doraemon figures swapped for Nobita family characters"
+ },
+ {
+  "a": "6SS7cDhQXu0",
+  "b": "uu0dJ8BfU-U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "qN745xKjbCE",
+  "b": "DBR8V5inwic",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "oqsfTkUppHQ",
+  "b": "qN745xKjbCE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "5ZqUgqEAKUI",
+  "b": "hkyEJRqgAJQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "oqsfTkUppHQ",
+  "b": "DBR8V5inwic",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "oqsfTkUppHQ",
+  "b": "EfiGEg4Htw8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "wP07EiEsjfo",
+  "b": "T405YUWGDCE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "UhUxcrLnURo",
+  "b": "a4eMbygKj6A",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "JoQFX2weZyA",
+  "b": "uu0dJ8BfU-U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "wP07EiEsjfo",
+  "b": "DlA8Vmdpn7c",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "wP07EiEsjfo",
+  "b": "59YXMg7dZzY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "EfiGEg4Htw8",
+  "b": "DBR8V5inwic",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "IhRx16NNN84",
+  "b": "a4eMbygKj6A",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "6SS7cDhQXu0",
+  "b": "ljdKz2G-cI4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "hkyEJRqgAJQ",
+  "b": "-Ml9ju-KBRg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "ljdKz2G-cI4",
+  "b": "JoQFX2weZyA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "IhRx16NNN84",
+  "b": "wP07EiEsjfo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "qYuSPG7yx9Q",
+  "b": "uu0dJ8BfU-U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "SXKhrpp1hoQ",
+  "b": "a4eMbygKj6A",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "qYuSPG7yx9Q",
+  "b": "ljdKz2G-cI4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "wP07EiEsjfo",
+  "b": "a4eMbygKj6A",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "hkyEJRqgAJQ",
+  "b": "T405YUWGDCE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ },
+ {
+  "a": "wP07EiEsjfo",
+  "b": "SXKhrpp1hoQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "wrong heads/clothes finger family series on shared background; different characters and content"
+ }
+]

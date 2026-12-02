@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9BaIWV8WGhY",
+  "b": "12FTT6syZxg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same RoboSquad series, different potty/rescue content"
+ },
+ {
+  "a": "ST-b8KNK_MM",
+  "b": "JzOgxPavpyI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "similar lost-color story with same characters, different shots"
+ },
+ {
+  "a": "zBvie-zaiBM",
+  "b": "12FTT6syZxg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same Choose the Right series format, different content"
+ },
+ {
+  "a": "JleEE6u7WeI",
+  "b": "i0FKcGewoWQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "potty theme, different scenes"
+ },
+ {
+  "a": "cAMRKEkWJn0",
+  "b": "yDcuVyyvSlk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same pipe-puzzle game format; police vs fire truck with different props and scenes"
+ },
+ {
+  "a": "90i_EP5uYMA",
+  "b": "bNae2w2-HSs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "sharing-is-caring series, different content"
+ },
+ {
+  "a": "ANytdfeJTVg",
+  "b": "LcI9-k8DA6M",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Where is my color series, different scenes"
+ },
+ {
+  "a": "oWmQ9x7_jyY",
+  "b": "5VgnapKde14",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same robot poses in thumbnail, tooth shot similar but other shots differ; needs measuring"
+ },
+ {
+  "a": "jnPu2inK1n0",
+  "b": "n7si0V2KDYU",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different stories and scenes"
+ },
+ {
+  "a": "amYGQlPnGbE",
+  "b": "AuRJWU4PPIU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "bus safety topic, different animation"
+ }
+]

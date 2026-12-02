@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ggNpoL3r7g0",
+  "b": "Ze7wDSxMT-I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "pE1R3qBnJGQ",
+  "b": "RJyL6_vd2yo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "DykYWGx2YXo",
+  "b": "RJyL6_vd2yo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "RJyL6_vd2yo",
+  "b": "FcNoXAQAi1o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "fJm1ZCwysb8",
+  "b": "Q7hKV14ThZQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; only title differs"
+ },
+ {
+  "a": "WC13wZ7vaKU",
+  "b": "Jw4cJmywAks",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same title and length"
+ },
+ {
+  "a": "cog8CJIz1pw",
+  "b": "NhGQvSJpXnY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same frames at 1/2; 1/4 and 3/4 differ (sun shot, end card) at same length; may be reordered"
+ },
+ {
+  "a": "fPpeATY9CCA",
+  "b": "izNuZnoHc9k",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same title and length"
+ },
+ {
+  "a": "lySC2ENIvRY",
+  "b": "pHERPHGD-Ek",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same title and length"
+ },
+ {
+  "a": "Xt_FJgOOYaA",
+  "b": "k7lUNkofsH8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same girl and owl shots, but 1/4 shows a pig instead of the girl; maybe shots swapped"
+ }
+]

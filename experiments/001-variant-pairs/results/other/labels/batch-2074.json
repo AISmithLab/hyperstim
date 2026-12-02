@@ -1,0 +1,30 @@
+[
+ {
+  "a": "ZWcneSMT5Xg",
+  "b": "9oTJVyK92zg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "jWT1t2eR-30",
+  "b": "yYjrSsPBP54",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "O6aqMJy19tM",
+  "b": "fer04i203us",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "40 s Baby Shark short vs full 181 s song; same beach family characters, short likely cut from the long video"
+ },
+ {
+  "a": "yHVoxgkaLcE",
+  "b": "u93dCfcgBBA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ }
+]

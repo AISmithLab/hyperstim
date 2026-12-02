@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gCgPo9hCy54",
+  "b": "N55KvfQvQQA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same drawing footage; A reaches end card earlier at 3/4, B still coloring; maybe trimmed, mostly unchanged"
+ },
+ {
+  "a": "b_mAvNl7Fxo",
+  "b": "yZHxiV8oIzs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title or thumbnail differs"
+ },
+ {
+  "a": "5r2m9SQiWx4",
+  "b": "JZqzt7wZ73g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same play-doh footage; only end card differs (B adds channel handle)"
+ },
+ {
+  "a": "doQC8ww_DCU",
+  "b": "oTAKdxbT12w",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title or thumbnail differs"
+ },
+ {
+  "a": "cY6RnbN_wXI",
+  "b": "AcGqKP0Pkcg",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title or thumbnail differs"
+ },
+ {
+  "a": "bnO8p6pdPZQ",
+  "b": "kxDRObb8wCI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames throughout; only title or thumbnail differs"
+ },
+ {
+  "a": "xXf6eRica_Q",
+  "b": "kxDRObb8wCI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames throughout; only title or thumbnail differs"
+ },
+ {
+  "a": "2lk6WkIfHpA",
+  "b": "rHYGKBJd1qE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same drawing footage; B reaches end card earlier at 3/4; maybe trimmed, otherwise unchanged"
+ },
+ {
+  "a": "rEIkwfKof5E",
+  "b": "NjRnOXdCEs0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title or thumbnail differs"
+ },
+ {
+  "a": "jrBYMvc3_10",
+  "b": "_Icn4bwhy0o",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title or thumbnail differs"
+ }
+]

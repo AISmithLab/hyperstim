@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cVJ-7oRDPdk",
+  "b": "kz9e-x1zYjQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same series"
+ },
+ {
+  "a": "_oYx9d1JWgY",
+  "b": "cVJ-7oRDPdk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs"
+ },
+ {
+  "a": "CHil_XUfoo4",
+  "b": "FXXN3ZyQS3U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different shorts"
+ },
+ {
+  "a": "ucsuKmSUksc",
+  "b": "yCO_chIJBkQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different experiments"
+ },
+ {
+  "a": "FqbkhHXlLAg",
+  "b": "uVkj3-W6bbc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different experiments"
+ },
+ {
+  "a": "F2AztwwABx4",
+  "b": "lbzmS98PUr0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different shorts"
+ },
+ {
+  "a": "_oYx9d1JWgY",
+  "b": "T0zaXYVsOxs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs"
+ },
+ {
+  "a": "kz9e-x1zYjQ",
+  "b": "aEADGLy3MkY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs"
+ },
+ {
+  "a": "KuAtDi2N06w",
+  "b": "s5ta93Kv5nc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Blippi shorts"
+ },
+ {
+  "a": "0lbGTznA5V0",
+  "b": "VIr35JS0qXc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different experiments"
+ }
+]

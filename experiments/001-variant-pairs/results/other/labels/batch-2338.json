@@ -1,0 +1,72 @@
+[
+ {
+  "a": "PoLeelKIhcU",
+  "b": "gYUBV-aaEBg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same set, different craft"
+ },
+ {
+  "a": "yg0XEdF3a1k",
+  "b": "pZLr0dYtS00",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same set, different topic"
+ },
+ {
+  "a": "50kCGALmKtc",
+  "b": "jZJ8stvHgPc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different craft"
+ },
+ {
+  "a": "vGCorXTEttI",
+  "b": "LWGNRLU7UCk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different content"
+ },
+ {
+  "a": "o5_pV_mh2e0",
+  "b": "hzh5zdTRadQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different craft"
+ },
+ {
+  "a": "qWZD8FOHugM",
+  "b": "W-DO-mprUyY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same pink-wig footage; A swaps in orange wig shots"
+ },
+ {
+  "a": "o9CViwB8URA",
+  "b": "50kCGALmKtc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different craft"
+ },
+ {
+  "a": "HSvIJPWwBXw",
+  "b": "DJNV2hWgJXE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames, slightly shorter"
+ },
+ {
+  "a": "HSvIJPWwBXw",
+  "b": "jqn_0TOXxnc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames, slightly shorter"
+ },
+ {
+  "a": "gULKBp47CHk",
+  "b": "9WrD4cR2Gdw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different content"
+ }
+]

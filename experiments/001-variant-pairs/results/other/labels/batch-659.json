@@ -1,0 +1,30 @@
+[
+ {
+  "a": "3gqEtxFatKE",
+  "b": "2AeCBQwn4uo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only the thumbnail differs"
+ },
+ {
+  "a": "U6-POYeiKAE",
+  "b": "2uGtupIzyVo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same opening spin shot; mid frames differ (dad alone vs wolf added, other lyrics); maybe reordered verses"
+ },
+ {
+  "a": "NvcMujXApsw",
+  "b": "7KyKnXGB7dE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song and characters; teacher version vs farmer-at-door version, shots differ at each point"
+ },
+ {
+  "a": "7KyKnXGB7dE",
+  "b": "GyaD7PfgXP0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 identical; 1/4 and 3/4 differ (farmer at door vs teacher, chicks); segments swapped"
+ }
+]

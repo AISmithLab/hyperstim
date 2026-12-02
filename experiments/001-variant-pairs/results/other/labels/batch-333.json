@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NbvgPRGgkuE",
+  "b": "YLV0JU6sMFs",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "compilation vs single ice cream song; frames differ, B may be one song from or remake of A's"
+ },
+ {
+  "a": "VKlF7X6kzFs",
+  "b": "nVbPH7O-akM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same dentist song, different shots and tooth character"
+ },
+ {
+  "a": "zx0wmjk4lTA",
+  "b": "Z21kXQmkn6A",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same robot bunny and boy shots, some frames reframed or in different order"
+ },
+ {
+  "a": "lUKrryDFM20",
+  "b": "Lxo9Hh43oDM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs with same characters and style"
+ },
+ {
+  "a": "6P1-MgCXnkU",
+  "b": "42PBEbAwAHM",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "single Halloween song vs 18-minute compilation"
+ },
+ {
+  "a": "u0HX2nAWUyI",
+  "b": "k7xZTpH0J5I",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "wheels on the bus; Halloween set vs playground, different shots"
+ },
+ {
+  "a": "Lxo9Hh43oDM",
+  "b": "lNX0Pc_7vSA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Johny Johny vs Knock Knock song, same characters"
+ },
+ {
+  "a": "FTDQqYn1gzU",
+  "b": "lPRmqP1CvVM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same planets song on same balcony set, different shots and characters"
+ },
+ {
+  "a": "HZXpH6PMRWY",
+  "b": "tVahuutzzSk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same knock knock song, different rooms and visitors"
+ },
+ {
+  "a": "IeDdD7ATYGA",
+  "b": "thv3eVfSVxc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "finger family; bee and girl vs finger puppets and robots"
+ }
+]

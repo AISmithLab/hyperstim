@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FuRIy2iIS5k",
+  "b": "Wjdn9YCGT40",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same robot bunny shots and look; 1/4 sheep shot vs car shot"
+ },
+ {
+  "a": "cEXxL8DR1Kg",
+  "b": "r_fOrw-r-E8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same robot and boy shots, look unchanged; 1/4 bike shot vs waving shot"
+ },
+ {
+  "a": "JY3zhDZOAG0",
+  "b": "wcBrAqoLjsI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same robot and bookshelf shots, look unchanged; 1/4 shot swapped"
+ },
+ {
+  "a": "VGtgmtqYAFA",
+  "b": "SGmoOjA-i3k",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same boy shots and look; 1/4 and 3/4 swapped (robot, dinosaur vs kitchen, bunny robot)"
+ },
+ {
+  "a": "BjXdZ4MwSPY",
+  "b": "kDXP7XIr7gE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same farmer boy shots and look; 1/4 and 3/4 swapped (door, horse vs butterfly, robot)"
+ },
+ {
+  "a": "bz10-V_k-Gw",
+  "b": "7NfW79BwVoA",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "different finger-family verses from one set: daddy verse with bear vs baby verse with bee"
+ },
+ {
+  "a": "moJSLGoa0KY",
+  "b": "s5ZbxWRB2tw",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song; robot elephant in A, boy in rain in B, different shots"
+ },
+ {
+  "a": "moJSLGoa0KY",
+  "b": "mpolVCbSg6o",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song; robot elephant in A, boy in rain in B, different shots"
+ },
+ {
+  "a": "wUyBovyT9qs",
+  "b": "CMcvSmwuAmQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same girl dance footage, look unchanged; B has a close-up shot at 1/2"
+ },
+ {
+  "a": "WGb5KpzIWXY",
+  "b": "2NbL-_jkjAE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same thumbnail, bunny and bus shots, look unchanged; 1/4 shot swapped"
+ }
+]

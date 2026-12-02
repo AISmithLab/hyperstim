@@ -1,0 +1,72 @@
+[
+ {
+  "a": "t-oWp5BZ4aE",
+  "b": "a5VCxyBjkBQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames and title card; thumbnail pose slightly different"
+ },
+ {
+  "a": "LnSssVJ7V-k",
+  "b": "CqTFckBaQzI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same scene and poses; some floating items and the 3/4 lifting shot differ"
+ },
+ {
+  "a": "wzE8M1Enbf8",
+  "b": "GTFEYIzwQBI",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames except bunny moment at 1/4 (crying vs smiling), likely timing"
+ },
+ {
+  "a": "NdnjMHh1_P8",
+  "b": "De1Muy1V5hI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; new title only"
+ },
+ {
+  "a": "O_xtR4ZVi3w",
+  "b": "HP-5bgkD7nM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same characters, cupcake set and frame; 1/4 and 1/2 shots differ, 3/4 similar"
+ },
+ {
+  "a": "qQck8PtNJAo",
+  "b": "IFQfGaKR2Ck",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; new title only"
+ },
+ {
+  "a": "ZJEaQSvyLRM",
+  "b": "qich5iT1CV8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames; 3/4 shot background differs (garden vs room), maybe timing"
+ },
+ {
+  "a": "nahQtPdIfuY",
+  "b": "iNS8WB1tlTw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, small pose differences from timing"
+ },
+ {
+  "a": "AbXnFS225z4",
+  "b": "Yli44nGY-_o",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, tiny timing differences"
+ },
+ {
+  "a": "UUENvMgLEHs",
+  "b": "IWVgq8Gj11k",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only the thumbnail changed"
+ }
+]

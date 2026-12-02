@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jIZgHLUA53E",
+  "b": "5t--g7p6j3U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "inBKM5O8ZPU",
+  "b": "Q6FaJTqUGFc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "QEZfC-mwEI8",
+  "b": "zlqBVSQWpf4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same game footage later frames, different intro card"
+ },
+ {
+  "a": "DoJCckkwc9c",
+  "b": "Jezj3Bm5Qwo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "inBKM5O8ZPU",
+  "b": "7EW9lVCmdEE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "5-gzHB5dnUA",
+  "b": "S1L37LIOvM8",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different games"
+ },
+ {
+  "a": "jIZgHLUA53E",
+  "b": "QIGkuUpQsKU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "C8mftqdvcWY",
+  "b": "8uGAdWOjefI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "P3OyTijJRAY",
+  "b": "Na21H447Flo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "second half same footage, start differs"
+ },
+ {
+  "a": "kg8DVNF7OsA",
+  "b": "YnRZunowYOI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ }
+]

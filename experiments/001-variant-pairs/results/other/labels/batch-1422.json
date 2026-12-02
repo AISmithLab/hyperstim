@@ -1,0 +1,72 @@
+[
+ {
+  "a": "566IDYcEoSc",
+  "b": "Yru-yi9YT_M",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "both medleys open with the same Johny Johny footage, then different second songs"
+ },
+ {
+  "a": "NHJbVdRbLqs",
+  "b": "XQKX1FNQMaQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same Johny Johny papa-at-door shots; B adds ball pit and balloon walls throughout"
+ },
+ {
+  "a": "nSvegtfGhoY",
+  "b": "MRlEida0tDw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different first songs (dragons vs ducks); Johny segments may share base animation with different props"
+ },
+ {
+  "a": "NQQMBQFye3E",
+  "b": "C74QKm0cvkY",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "same Baby Shark footage; B adds a Johny Johny segment"
+ },
+ {
+  "a": "oMzmrp5Kdo0",
+  "b": "9vvpX0A0dVQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "both Johny Johny; B has Christmas decorations on crib and set, A lollipop props"
+ },
+ {
+  "a": "nPbzmgPWCsY",
+  "b": "-__LVrssb_4",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same Wheels on the Bus street shots; different props intro (balloons vs surprise eggs)"
+ },
+ {
+  "a": "5v3DsAfEFrU",
+  "b": "gvspwu2-I3A",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, 2D cartoon vs 3D baby animation"
+ },
+ {
+  "a": "UZSRYKWHwkw",
+  "b": "lVVcLLXuRk0",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation styles and characters"
+ },
+ {
+  "a": "Yru-yi9YT_M",
+  "b": "QIZtQR5_4Vg",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is a longer compilation containing the same Johny and Wheels footage plus Baby Shark"
+ },
+ {
+  "a": "Yru-yi9YT_M",
+  "b": "bc1szir16k4",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "same Johny and Wheels footage; B longer with extra songs added"
+ }
+]

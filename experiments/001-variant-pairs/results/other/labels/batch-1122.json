@@ -1,0 +1,72 @@
+[
+ {
+  "a": "K7dbYQ4dQ78",
+  "b": "uzgekw94TkA",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "finger family shorts, likely cut from one long video; different shots (baby vs mom and baby)"
+ },
+ {
+  "a": "wHNTie73BAo",
+  "b": "K7dbYQ4dQ78",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "finger family shorts; different shots and characters, dad shot similar but not identical"
+ },
+ {
+  "a": "gJtsIprCZ2M",
+  "b": "zrmu3Zf5QDw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same characters, outdoor frog scene vs Christmas scene"
+ },
+ {
+  "a": "tW5qgOUSlh0",
+  "b": "jz5jeq-eMT0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same dino park roller coaster episode, but different shots and dinosaur"
+ },
+ {
+  "a": "vQKj2pJvfok",
+  "b": "zrmu3Zf5QDw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same characters, outdoor dog scene vs Christmas scene"
+ },
+ {
+  "a": "SbJJ02toJgU",
+  "b": "SmOcXuda-0U",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same characters, ducklings vs teddy bear scenes"
+ },
+ {
+  "a": "hwUfMjTuUsI",
+  "b": "GzDDPq6jllk",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same twinkle star costume episode, different shots"
+ },
+ {
+  "a": "gz7pA9YSBHY",
+  "b": "PK2I72SV2X0",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Wheels on the Bus, farm bus vs school bus, different animation"
+ },
+ {
+  "a": "zIPzz5m7gxo",
+  "b": "ugkxCH-mBLM",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same characters, different songs and scenes"
+ },
+ {
+  "a": "VlvDnloELFE",
+  "b": "y8kkT-_MV8c",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "ABCD song vs car wash song, different content"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a":"CVpJZKenOgo","b":"tFMh7V6tnD4","label":"re-upload","confidence":0.85,"note":"same frames at 1/4, 1/2, 3/4; only title and thumbnail differ"},
+{"a":"xRM4vCGdCAc","b":"xIN8WWpWI9c","label":"re-skin","confidence":0.75,"note":"same shots and poses, trucks repainted in rainbow colors, some shots redrawn"},
+{"a":"-b_-eunEMf0","b":"5WoFSDeGUYw","label":"re-upload","confidence":0.85,"note":"same painting short, identical frames; new title"},
+{"a":"2JxpqcOwVpI","b":"aAvb6SPzYUo","label":"same-template","confidence":0.85,"note":"Dr Poppy episodes, same vet set and character, different animal story"},
+{"a":"YaZ8JToWzjE","b":"2ifcLTiE7fE","label":"re-edit","confidence":0.6,"note":"same Halloween song footage; one shot shows baby truck instead of dump truck, rest looks identical"},
+{"a":"L8CIIbvTfSM","b":"wzUWzj0N450","label":"same-template","confidence":0.7,"note":"Go Buster episodes, same length and end screen, different scenes"},
+{"a":"0HcP-a4kH3Y","b":"VIzr8UUTgz0","label":"same-song","confidence":0.55,"note":"color train song, train shots look different; no clearly shared frames"},
+{"a":"L8CIIbvTfSM","b":"ruNyPq7ZsvY","label":"same-template","confidence":0.7,"note":"Go Buster episodes, same end screen, carwash vs desert cowboy story"},
+{"a":"UP2Vd9fMOt4","b":"ioMz9rWXY2Q","label":"unrelated","confidence":0.6,"note":"Blippi baby truck song vs Gecko recycling song; no shared shots"},
+{"a":"GD9Mzsg69jI","b":"tFMh7V6tnD4","label":"re-upload","confidence":0.85,"note":"same frames at 1/4, 1/2, 3/4; only title and thumbnail differ"}
+]

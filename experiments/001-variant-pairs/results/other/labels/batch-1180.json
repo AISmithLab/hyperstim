@@ -1,0 +1,23 @@
+[
+ {
+  "a": "0zoO3vIRS2s",
+  "b": "I6JpfiyN3Z4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different shorts of planet series: sun/Uranus vs Mercury/Uranus faces"
+ },
+ {
+  "a": "EVOJ6ueFqts",
+  "b": "0m4-HRV98Js",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Two sports-ball comparison shorts, different shots (soccer field vs gym, Saturn)"
+ },
+ {
+  "a": "s1Xo6h0kYHU",
+  "b": "wbz2URqFokc",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "Short vs long size-comparison video; different shots seen"
+ }
+]

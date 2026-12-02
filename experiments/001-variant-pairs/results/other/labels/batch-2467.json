@@ -1,0 +1,72 @@
+[
+ {
+  "a": "H4kgj5X5G4k",
+  "b": "uUcBGLFELlE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Chris videos"
+ },
+ {
+  "a": "kPG6jQ4V74g",
+  "b": "DKWad8Y2POY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Chris videos"
+ },
+ {
+  "a": "ow_i_V3qquo",
+  "b": "zlYPWtTyE4E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Chris videos"
+ },
+ {
+  "a": "h74NSU2EDeU",
+  "b": "hehEx4Cx__E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Chris videos"
+ },
+ {
+  "a": "DKWad8Y2POY",
+  "b": "oSvFqyqAsOI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Chris videos"
+ },
+ {
+  "a": "-mfzew_Xfgo",
+  "b": "kPG6jQ4V74g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Chris videos"
+ },
+ {
+  "a": "-mfzew_Xfgo",
+  "b": "DKWad8Y2POY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Chris videos"
+ },
+ {
+  "a": "-mfzew_Xfgo",
+  "b": "oSvFqyqAsOI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Chris videos"
+ },
+ {
+  "a": "1TbETm1jsG0",
+  "b": "iy-58KWDa6s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Chris videos"
+ },
+ {
+  "a": "aW48pDCqEeA",
+  "b": "k2HQQ6Kn520",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Chris videos"
+ }
+]

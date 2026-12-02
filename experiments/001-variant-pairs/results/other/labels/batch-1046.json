@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YIXppJAyKwM",
+  "b": "J4_05ls74qU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames; only thumbnail differs"
+ },
+ {
+  "a": "x8OzZPknDKU",
+  "b": "KxmjOX7xbTA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title and length but every frame differs; maybe wrong episode uploaded"
+ },
+ {
+  "a": "O7_3zqul2RQ",
+  "b": "_KtNvufA53E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length; 1/4 and 1/2 frames differ, tub scene at 3/4 similar"
+ },
+ {
+  "a": "ZWQluN9pyb8",
+  "b": "aio66sVg9ZU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames; new thumbnail and title"
+ },
+ {
+  "a": "zSr1ANBhUTs",
+  "b": "dE1BWJyzwCA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length; 1/2 identical, 1/4 and 3/4 show different scenes"
+ },
+ {
+  "a": "eEMqVmjFTTc",
+  "b": "dziOySj-eYs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, matching frames; new thumbnail"
+ },
+ {
+  "a": "fM-RXmsQOGI",
+  "b": "olvv4oAcVmQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same episode, identical frames; only thumbnail differs"
+ },
+ {
+  "a": "zJpvHCWbbuM",
+  "b": "q3A_36s7NSw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length; 1/4 identical, 1/2 and 3/4 differ"
+ },
+ {
+  "a": "iZbehXGBUhM",
+  "b": "7Ruedvvlha8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode; 1/2 and 3/4 identical, 1/4 slightly different moment at same house"
+ },
+ {
+  "a": "BMVKEaBgC4Y",
+  "b": "z5a4fN7LE1s",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length; 1/4 and 1/2 identical, 3/4 differs"
+ }
+]

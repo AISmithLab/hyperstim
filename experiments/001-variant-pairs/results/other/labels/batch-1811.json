@@ -1,0 +1,72 @@
+[
+ {
+  "a": "y5TIVATIy80",
+  "b": "Tl48uwSnUoE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "José Totoy episodes; magic juice vs magic story, different content"
+ },
+ {
+  "a": "w04T44PmCV0",
+  "b": "l8rV_UGwxWQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "José Totoy episodes; watermelon party vs breakfast, different content"
+ },
+ {
+  "a": "PiltWoEoqEU",
+  "b": "DLNp-1eUcKU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "José Totoy episodes; soup vs little bee, different content"
+ },
+ {
+  "a": "w04T44PmCV0",
+  "b": "PiltWoEoqEU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "José Totoy episodes; watermelon party vs soup, different content"
+ },
+ {
+  "a": "Tl48uwSnUoE",
+  "b": "bp3dCdsOAiI",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "José Totoy episodes; magic story vs magic book, different content"
+ },
+ {
+  "a": "Tl48uwSnUoE",
+  "b": "qT2RpSLuECk",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "José Totoy episodes; magic story vs Christmas story, different content"
+ },
+ {
+  "a": "8gD0-FRB3O4",
+  "b": "zoIZuHyYixo",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "24-minute episode compilations; no shared frames seen but may share episodes"
+ },
+ {
+  "a": "mEoItv_WH78",
+  "b": "ta9ytQzRkgI",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "15-minute episode compilations; no shared frames seen but may share episodes"
+ },
+ {
+  "a": "GiRgwmmdQGQ",
+  "b": "8gD0-FRB3O4",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "24-minute compilations (A Halloween episodes); no shared frames seen"
+ },
+ {
+  "a": "WYTSm94sX0Y",
+  "b": "GlmB74y8fsg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "José Totoy kitchen shorts; pizza vs Christmas cookies, different content"
+ }
+]

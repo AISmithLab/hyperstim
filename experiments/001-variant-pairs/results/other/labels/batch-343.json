@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7ZxdBofsXcY",
+  "b": "VH9XZa2Nxv4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout; same video uploaded again"
+ },
+ {
+  "a": "qX1mjmxnOeM",
+  "b": "7_LyaLwt3TE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; same video uploaded again"
+ },
+ {
+  "a": "jVALP1HsZHs",
+  "b": "7_LyaLwt3TE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail captured a different moment of the K animation"
+ },
+ {
+  "a": "q-NDZC7bedM",
+  "b": "8bh-lueLKag",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; same video uploaded again"
+ },
+ {
+  "a": "8h9Wy3n4KG4",
+  "b": "LwFMik3Oz34",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; same video uploaded again"
+ },
+ {
+  "a": "8hnmo3wBAws",
+  "b": "zcTaxsNt6zg",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; same video uploaded again"
+ },
+ {
+  "a": "9CJqq5x8CJw",
+  "b": "9NHkaaPCpIY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; same video uploaded again"
+ },
+ {
+  "a": "SjPYlLysOPs",
+  "b": "9agjtGhNYEY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail text style differs"
+ },
+ {
+  "a": "_cbr_Ofnfb4",
+  "b": "9kylKxPcWuE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; same video uploaded again"
+ },
+ {
+  "a": "B9hHZ-vqDx0",
+  "b": "A0nfNiVIK7k",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; same video uploaded again"
+ }
+]

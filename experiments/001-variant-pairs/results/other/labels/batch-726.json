@@ -1,0 +1,65 @@
+[
+ {
+  "a": "YPShlgWq2Gs",
+  "b": "AjlJ_WOg7Gw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same underwater ABC frames; child's face swapped in diver shot, pillarbox added, new thumbnail"
+ },
+ {
+  "a": "bg2_hIMsgUU",
+  "b": "9XgV2gYMcWs",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; different kitten cartoons and sets"
+ },
+ {
+  "a": "IrEBJ3c5EQY",
+  "b": "9XgV2gYMcWs",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; different kitten cartoons and sets"
+ },
+ {
+  "a": "hMMzltX3RcE",
+  "b": "EPXT7twQMm8",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same 3D farm style but different shots: cow/hippo vs farmer with sheep/tractor"
+ },
+ {
+  "a": "k7lUNkofsH8",
+  "b": "n2JePcaumFU",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same hooplakidz girl and animal set; B half length, frames differ, maybe a cut"
+ },
+ {
+  "a": "IDKtF49Mjw4",
+  "b": "9XgV2gYMcWs",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; different kitten cartoons and sets"
+ },
+ {
+  "a": "cOOVJfN_TLM",
+  "b": "hMRWxKWCvNk",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "balloon finger family series: all balloons vs blue balloon"
+ },
+ {
+  "a": "YDqVdV4ehCk",
+  "b": "hMMzltX3RcE",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; 3D baby boy vs 3D cow and farmer animation"
+ },
+ {
+  "a": "YDqVdV4ehCk",
+  "b": "Vc6OgmwVuLU",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; 3D baby boy vs 3D cow and farmer animation"
+ }
+]

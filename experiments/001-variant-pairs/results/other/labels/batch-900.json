@@ -1,0 +1,44 @@
+[
+ {
+  "a": "kZTHM03DWLc",
+  "b": "hnE69MEUOVs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "baby vs daddy lollipop finger family: purple lollipop on yellow, different verse, B longer"
+ },
+ {
+  "a": "kZTHM03DWLc",
+  "b": "dES_V6GdhpU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "baby vs daddy lollipop finger family: purple lollipop on yellow, different verse, B longer"
+ },
+ {
+  "a": "1HqZm9udktw",
+  "b": "O-mVLiPnx5U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same hand shot with four lollipops shared; B drops the green lollipop close-ups and stays on the hand"
+ },
+ {
+  "a": "2v9SZ64ruu4",
+  "b": "axVzsjTUAZc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "sister episode (red lollipop, two on hand) vs all-hand version with four lollipops"
+ },
+ {
+  "a": "2v9SZ64ruu4",
+  "b": "O-mVLiPnx5U",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "sister episode (red lollipop, two on hand) vs all-hand version with four lollipops"
+ },
+ {
+  "a": "1HqZm9udktw",
+  "b": "axVzsjTUAZc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same hand shot with four lollipops shared; B drops the green lollipop close-ups and stays on the hand"
+ }
+]

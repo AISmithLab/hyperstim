@@ -1,0 +1,58 @@
+[
+ {
+  "a": "zLN1zN41DxM",
+  "b": "ziU66469uz8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sago Mini songs, same characters and style"
+ },
+ {
+  "a": "uW6vBozSvl8",
+  "b": "H11hM5cqG_Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sago Mini songs, same characters and style"
+ },
+ {
+  "a": "coKCqPjvvoA",
+  "b": "KmFDBT66luc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mighty Express Minis episodes"
+ },
+ {
+  "a": "6avQDDDVKtc",
+  "b": "VuonrZmn48U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mighty Express Minis episodes"
+ },
+ {
+  "a": "_QG2jGt94Eg",
+  "b": "l70413rz6HI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mermaid High episodes"
+ },
+ {
+  "a": "mMw-qNL6ivs",
+  "b": "KmFDBT66luc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mighty Express Minis episodes"
+ },
+ {
+  "a": "mMw-qNL6ivs",
+  "b": "VuonrZmn48U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mighty Express Minis episodes"
+ },
+ {
+  "a": "KmFDBT66luc",
+  "b": "6avQDDDVKtc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Mighty Express Minis episodes"
+ }
+]

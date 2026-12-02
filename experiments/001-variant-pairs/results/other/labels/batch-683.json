@@ -1,0 +1,72 @@
+[
+ {
+  "a": "tosX3yYHTCE",
+  "b": "aHzAFo7_se0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "59YS2HwcAas",
+  "b": "WlpqCIKjsyI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same montage and bus shots; 1/4 frame shows a different shot (wolf vs sunglasses character)"
+ },
+ {
+  "a": "8rI5QLYx42Q",
+  "b": "FdDgCKzC6Ic",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "KXXfdfzX4xQ",
+  "b": "O4AV9wHasQc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "1zYfu8KOCMA",
+  "b": "gr4Y5jVxci4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same 1/4 eggs shot; 1/2 shows a different bird shot with lyric; may be re-cut"
+ },
+ {
+  "a": "VMTRhRKKPhs",
+  "b": "EgJxhQdIQUQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "VMTRhRKKPhs",
+  "b": "FsKLdoesp7c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 match; 1/4 shows a later lyric line; maybe cut or shifted"
+ },
+ {
+  "a": "p89SJakMiEo",
+  "b": "Sr7jlGJn0Lk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "ojcoR1Z-DOg",
+  "b": "_A10bDVF_Kw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "cw4aJNRdUic",
+  "b": "wP5Rq9TizMU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ }
+]

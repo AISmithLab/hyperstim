@@ -1,0 +1,14 @@
+[
+ {"a": "_NYl2F-mMII", "b": "d9eDPDDvxlI", "label": "shared-segments", "confidence": 0.6, "note": "mashup remixes from a shared clip pool; similar thumbnail monkeys, different clips at all frames"},
+ {"a": "JL3Xd4fNlUc", "b": "IzcX7lR3Wwo", "label": "shared-segments", "confidence": 0.6, "note": "mashups; kid in monkey suit vs doctor clips, little overlap in frames"},
+ {"a": "UP0qHDJ5V04", "b": "PWVfzyLNMSE", "label": "shared-segments", "confidence": 0.6, "note": "recolored thumbnail monkeys, but frames show different mashup clips; doctor-office clip shared"},
+ {"a": "9LQGNxF-8sU", "b": "idPiHviPPOM", "label": "shared-segments", "confidence": 0.6, "note": "mashups sharing some clips (doctor office), otherwise different clips"},
+ {"a": "WN8JJLjfsmQ", "b": "Vo5BfbsytIY", "label": "shared-segments", "confidence": 0.6, "note": "mashups sharing pinkfong clip; other frames differ"},
+ {"a": "Tm5zeqhHI2I", "b": "Yvrux7sx_kA", "label": "shared-segments", "confidence": 0.6, "note": "mashups sharing some clips (3D doctor, babies); order and clips differ"},
+ {"a": "_NYl2F-mMII", "b": "r4tqYED8kzQ", "label": "shared-segments", "confidence": 0.55, "note": "mashups with different clips at every frame; similar thumbnails"},
+ {"a": "p52e59H5uwg", "b": "XjgjCWdVV8M", "label": "shared-segments", "confidence": 0.5, "note": "same title and length, but all frames show different clips"},
+ {"a": "ed4MBl2-lcM", "b": "r4tqYED8kzQ", "label": "shared-segments", "confidence": 0.6, "note": "mashups sharing pinkfong clip; other clips differ"},
+ {"a": "YN9iQYIn5As", "b": "Ittvj-id31I", "label": "re-edit", "confidence": 0.5, "note": "same title and length; same doctor/phone clips appear but in different order, recolored thumbnail monkeys"},
+ {"a": "9LQGNxF-8sU", "b": "br5aaIIMiL4", "label": "shared-segments", "confidence": 0.6, "note": "mashups sharing doctor-office clip; other clips differ"},
+ {"a": "8GU5ABJSxTs", "b": "Ittvj-id31I", "label": "shared-segments", "confidence": 0.55, "note": "same title, mashups sharing the yellow-background singer clip; others differ"}
+]

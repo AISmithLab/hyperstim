@@ -1,0 +1,72 @@
+[
+ {
+  "a": "G5ik68nxfFo",
+  "b": "hUQX0Ze4yTQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail changed (farm vehicles vs farm animals)"
+ },
+ {
+  "a": "PjrcMqrcRwI",
+  "b": "hUQX0Ze4yTQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail changed (farm animals vs farm vehicles)"
+ },
+ {
+  "a": "UKtjoQvG-YE",
+  "b": "mCfCnTfyhxA",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail changed (farm vehicles vs farm animals)"
+ },
+ {
+  "a": "UKtjoQvG-YE",
+  "b": "hlRUGhuAPO4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail changed (farm vehicles vs farm animals)"
+ },
+ {
+  "a": "Zof9XQ1MD6I",
+  "b": "hUQX0Ze4yTQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail changed (farm vehicles vs farm animals)"
+ },
+ {
+  "a": "ZtRCOZVLCW4",
+  "b": "hUQX0Ze4yTQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail changed (farm vehicles vs farm animals)"
+ },
+ {
+  "a": "gYevm1n2z_A",
+  "b": "hUQX0Ze4yTQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail changed (farm vehicles vs farm animals)"
+ },
+ {
+  "a": "hIn27eOXnRg",
+  "b": "hUQX0Ze4yTQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail changed (farm vehicles vs farm animals)"
+ },
+ {
+  "a": "hUQX0Ze4yTQ",
+  "b": "swQQE0s2qKk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; only thumbnail changed"
+ },
+ {
+  "a": "hUQX0Ze4yTQ",
+  "b": "r5lupeD_zEI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, only thumbnail changed"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "1V9HRyliy8o",
+  "b": "WN65woXYK28",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Greeting shorts series, same host, different songs and sets"
+ },
+ {
+  "a": "Mt7YCvh6lRw",
+  "b": "44mI_5LGVwc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Old MacDonald sing-along vs freeze dance game; different animation"
+ },
+ {
+  "a": "FtGf56VOGeQ",
+  "b": "VMzQWWUfmKw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Both shorts show the same phone-call Tenny shot; A has cartoon monkeys added"
+ },
+ {
+  "a": "VMzQWWUfmKw",
+  "b": "yi4zvLkgGyI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Jumping on the bed shorts, monkeys vs sharks, different content"
+ }
+]

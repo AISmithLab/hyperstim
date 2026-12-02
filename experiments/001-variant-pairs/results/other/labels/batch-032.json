@@ -1,0 +1,13 @@
+[
+{"a":"A2f5FEyGVts","b":"Irh3rScbCuM","label":"re-upload","confidence":0.75,"note":"same shots and backgrounds, same length; no visible change"},
+{"a":"bSutc_gM8Do","b":"G2cZncMnH-w","label":"re-upload","confidence":0.85,"note":"identical frames and length"},
+{"a":"elLu4pQ_0ZU","b":"Irh3rScbCuM","label":"re-skin","confidence":0.6,"note":"same shots; slide scene background green bubbles vs blue tiles"},
+{"a":"elLu4pQ_0ZU","b":"UMRgjiyvrKc","label":"re-upload","confidence":0.7,"note":"same shots and backgrounds; only small timing differences"},
+{"a":"VEZH_o-dGBo","b":"UMRgjiyvrKc","label":"re-upload","confidence":0.75,"note":"same shots and backgrounds, same length"},
+{"a":"X7-QMhSNQp0","b":"VChPllmHaLQ","label":"same-song","confidence":0.55,"note":"same song and some shared shots, but different scene order and background colors; B matches Peek A Boo #2"},
+{"a":"X7-QMhSNQp0","b":"cN6X1rAn1Ho","label":"same-song","confidence":0.55,"note":"same song and some shared shots, but different scene order and background colors; B matches Peek A Boo #2"},
+{"a":"elLu4pQ_0ZU","b":"oaFiYsyuU2E","label":"re-skin","confidence":0.6,"note":"same shots; slide scene background green bubbles vs blue tiles"},
+{"a":"hiXMM5R1_wA","b":"xq1mrkjET_M","label":"re-skin","confidence":0.6,"note":"same shots and layout; held object changed (donut vs box), small differences"},
+{"a":"X7-QMhSNQp0","b":"62Bfq4AYnfQ","label":"same-song","confidence":0.6,"note":"Peek A Boo #1 vs #2: shared characters and some shots, different scene order"},
+{"a":"A2f5FEyGVts","b":"oaFiYsyuU2E","label":"re-upload","confidence":0.75,"note":"same shots and backgrounds, same length; no visible change"}
+]

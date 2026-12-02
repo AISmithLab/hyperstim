@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jg4-1N4k1yo",
+  "b": "3FIMJTQEOf8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different clips of the Ronja series; different scenes"
+ },
+ {
+  "a": "8IPJnMVRcvY",
+  "b": "aR8H0BbCQ7o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different clips of the Ronja series; different scenes"
+ },
+ {
+  "a": "8IPJnMVRcvY",
+  "b": "WXugpiWCMyk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different clips of the Ronja series; different scenes"
+ },
+ {
+  "a": "dDaEu9p-3N4",
+  "b": "2s7APSXn404",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different clips of the Ronja series; different scenes"
+ },
+ {
+  "a": "8IPJnMVRcvY",
+  "b": "3_HO1qxuL_Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different clips of the Ronja series; different scenes"
+ },
+ {
+  "a": "8IPJnMVRcvY",
+  "b": "B_in8y-904M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different clips of the Ronja series; different scenes"
+ },
+ {
+  "a": "dDaEu9p-3N4",
+  "b": "FqYGDbCZeP8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different clips of the Ronja series; different scenes"
+ },
+ {
+  "a": "jg4-1N4k1yo",
+  "b": "WXugpiWCMyk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different clips of the Ronja series; different scenes"
+ },
+ {
+  "a": "jg4-1N4k1yo",
+  "b": "2s7APSXn404",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different clips of the Ronja series; different scenes"
+ },
+ {
+  "a": "wNtq39cekWg",
+  "b": "FqYGDbCZeP8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different clips of the Ronja series; different scenes"
+ }
+]

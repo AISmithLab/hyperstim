@@ -1,0 +1,37 @@
+[
+ {
+  "a": "PBr2-uDHEIU",
+  "b": "VK5knJThoMc",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "both Old MacDonald, different animation: barn scene vs animal faces on black"
+ },
+ {
+  "a": "9FaHhM3gI1U",
+  "b": "nCwqctnq16E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs (Five Little Ducks vs Humpty Dumpty) with the same fruit characters"
+ },
+ {
+  "a": "dTRmCWOf_WQ",
+  "b": "jHvm-2A8GoU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Baby Shark single vs compilation led by a different Baby Shark animation; no shared shots seen"
+ },
+ {
+  "a": "u2CQROJN89U",
+  "b": "dTRmCWOf_WQ",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "both Baby Shark, different animation: underwater watermelon vs pumpkins with neon rings"
+ },
+ {
+  "a": "jHvm-2A8GoU",
+  "b": "5vHwz-1Vrec",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "two compilations from the same channel with different lead songs; may share songs"
+ }
+]

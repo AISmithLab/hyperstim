@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zRYASPfbwtU",
+  "b": "1EjKth06F3Y",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same story, sets and characters, but different shots at each position; maybe reordered or another cut"
+ },
+ {
+  "a": "md2wD4IoAJU",
+  "b": "ZJQ1_p4L-2E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "likely consecutive parts of one episode; different shots"
+ },
+ {
+  "a": "21coeE2wYbo",
+  "b": "aGlXN03k-n4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes of the same series"
+ },
+ {
+  "a": "dtWaEBhGBOQ",
+  "b": "yd8xel95h5Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Akbar and Birbal stories, same style"
+ },
+ {
+  "a": "ZJQ1_p4L-2E",
+  "b": "idQW73loHGs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "likely consecutive parts of one episode; different shots"
+ },
+ {
+  "a": "LuGCkcxGIzs",
+  "b": "ZJQ1_p4L-2E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "likely consecutive parts of one episode; different shots"
+ },
+ {
+  "a": "ABzzVpqffsc",
+  "b": "s6PNmTsEPZ8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "likely consecutive parts of the Thumbelina story; different shots"
+ },
+ {
+  "a": "TMnheXMWsso",
+  "b": "FILkPZemNUU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "likely consecutive parts of one episode; different shots"
+ },
+ {
+  "a": "0EvjnIgSdF4",
+  "b": "14nozBNfKG4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "likely consecutive parts of one episode; different shots"
+ },
+ {
+  "a": "IyHB0Payq9c",
+  "b": "if8WtukjAbI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "likely consecutive parts of the Ugly Duckling story; different shots"
+ }
+]

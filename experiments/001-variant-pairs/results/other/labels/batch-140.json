@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2xDSz6YnNO4",
+  "b": "4oW8mC9xHOg",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15 s vertical short of Hide and Seek app play; long video is full app gameplay, short may be cut from it"
+ },
+ {
+  "a": "kHmgm3BgDg0",
+  "b": "3ibuJVZ558c",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15 s vertical short of Hide and Seek app play; long video is full app gameplay, short may be cut from it"
+ },
+ {
+  "a": "a1HwwPa6TJo",
+  "b": "3ibuJVZ558c",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15 s vertical short of Hide and Seek app play; long video is full app gameplay, short may be cut from it"
+ },
+ {
+  "a": "TIk3i7dfAI8",
+  "b": "3ibuJVZ558c",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15 s vertical short of Hide and Seek app play; long video is full app gameplay, short may be cut from it"
+ },
+ {
+  "a": "PVWSDx6OjVA",
+  "b": "3ibuJVZ558c",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15 s vertical short of Hide and Seek app play; long video is full app gameplay, short may be cut from it"
+ },
+ {
+  "a": "ajBnfYDP5jM",
+  "b": "4oW8mC9xHOg",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15 s vertical short of Hide and Seek app play; long video is full app gameplay, short may be cut from it"
+ },
+ {
+  "a": "BsbzXYDgdgk",
+  "b": "4oW8mC9xHOg",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15 s vertical short of Hide and Seek app play; long video is full app gameplay, short may be cut from it"
+ },
+ {
+  "a": "BQLRFVrDR9Y",
+  "b": "4oW8mC9xHOg",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15 s vertical short of Hide and Seek app play; long video is full app gameplay, short may be cut from it"
+ },
+ {
+  "a": "Tv0oBgFI8sQ",
+  "b": "dYDH0qjGLjQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, identical frames at 1/4, 1/2, 3/4; only the thumbnail differs"
+ },
+ {
+  "a": "2o1XXKI-f9Y",
+  "b": "-5u3XYY89VY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same Endless Numbers app, different numbers and scenes; lengths 190 s vs 511 s"
+ }
+]

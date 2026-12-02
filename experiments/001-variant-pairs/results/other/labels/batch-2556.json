@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7SaVp1Wq_Q4",
+  "b": "_HyNpgqivIc",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same classroom animation, Russian lyric captions on one side only; measure"
+ },
+ {
+  "a": "Rd4iUroTgNU",
+  "b": "xKqIFvxmA_s",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "birthday episodes, shared door/grandpa shots, different songs"
+ },
+ {
+  "a": "glZRKnvndzs",
+  "b": "9dFOo-gHDpo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs, same series style"
+ },
+ {
+  "a": "2aIgPSlmX98",
+  "b": "obxkPfiumhs",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "B reuses birthday shots, different song"
+ },
+ {
+  "a": "rzNvnD_h7TQ",
+  "b": "oLhSZQg915c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs, same series"
+ },
+ {
+  "a": "rzNvnD_h7TQ",
+  "b": "ZBSBji1l6aY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs, same series"
+ },
+ {
+  "a": "QLo7VoXci48",
+  "b": "rzNvnD_h7TQ",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "share one dog shot, otherwise different songs"
+ },
+ {
+  "a": "qA5YuAeDCjo",
+  "b": "Tp991H51XYU",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "short looks identical in frames"
+ },
+ {
+  "a": "c1ml3_tz_6k",
+  "b": "Tp991H51XYU",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "short looks identical in frames"
+ },
+ {
+  "a": "_HyNpgqivIc",
+  "b": "9-KgzpDWars",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same classroom animation, Russian lyric captions on one side only; measure"
+ }
+]

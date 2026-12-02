@@ -1,0 +1,30 @@
+[
+ {
+  "a": "tTiSnPhcIPM",
+  "b": "-rovKiN9SbY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "t4H5dWfjAOQ",
+  "b": "tTiSnPhcIPM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same alphabet-song template, different letter range"
+ },
+ {
+  "a": "GY_mRQ2eq38",
+  "b": "KHkJw-ZwJCM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same A-G letters but space vs ocean theme with different timing at sampled positions"
+ },
+ {
+  "a": "jxMspQZJRcg",
+  "b": "-rovKiN9SbY",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same O-Y letters, O for orange at 1/4 in both; 2D look vs ocean-theme letter art"
+ }
+]

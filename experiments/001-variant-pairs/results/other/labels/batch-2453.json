@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ReCdSr4VGIg",
+  "b": "70Rn3C2DoS8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Billy episode, intro/order differs slightly; measure"
+ },
+ {
+  "a": "-n_IYPdZ71Q",
+  "b": "kgDyAD9F6Rc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same apples animation, supermarket shot inserted"
+ },
+ {
+  "a": "d4hDPkJnXXw",
+  "b": "MhM0sEJu8EM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song format, different animation"
+ },
+ {
+  "a": "7ebgzrfdy3E",
+  "b": "m_VDMbVxS2c",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode, frames identical, thumbnail differs"
+ },
+ {
+  "a": "68rgHW8UMnA",
+  "b": "o--Lf2prSSE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, crowd scene shifted; measure"
+ },
+ {
+  "a": "cuDGaqqmUxo",
+  "b": "x-RtVmuEHiA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song, live kids added in B; measure"
+ },
+ {
+  "a": "7TvSNXZ3sSM",
+  "b": "wJkbAZmpzD0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs, same series"
+ },
+ {
+  "a": "XgE9h-ICOts",
+  "b": "PhNaAoomQQ8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode, frames match, new thumbnail"
+ },
+ {
+  "a": "PhNaAoomQQ8",
+  "b": "PMrAk0wUyWw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, B 29s longer; measure"
+ },
+ {
+  "a": "3KgoSqGHQLg",
+  "b": "HaP5bhhcw_0",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "same episode, B slightly longer start; measure"
+ }
+]

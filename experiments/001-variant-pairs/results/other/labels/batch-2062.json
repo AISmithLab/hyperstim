@@ -1,0 +1,72 @@
+[
+ {
+  "a": "J0xx77arZNs",
+  "b": "jnx02hlUmv4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Topsy & Tim episodes, different live-action content"
+ },
+ {
+  "a": "HhqJFwoSwIU",
+  "b": "wI21ohMjyyU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Rev and Roll toyplay episodes; share opening/outro shots, different story"
+ },
+ {
+  "a": "mSk3vlFJOgU",
+  "b": "qg6et_FiIXE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Rev and Roll toyplay episodes, different scenes"
+ },
+ {
+  "a": "3_7Jyvtrdg4",
+  "b": "Vc5BXz1tGb4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Topsy & Tim episodes, different content"
+ },
+ {
+  "a": "3_7Jyvtrdg4",
+  "b": "52a1M9OEQSU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Topsy & Tim episodes, different content"
+ },
+ {
+  "a": "1hGQuJVJYPk",
+  "b": "xjW2v5fJ_lM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Rev and Roll toyplay episodes; shared logo and garage outro, different main scenes"
+ },
+ {
+  "a": "1hGQuJVJYPk",
+  "b": "wHJakfSX-MY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Rev and Roll toyplay episodes; shared logo and garage outro, different main scenes"
+ },
+ {
+  "a": "-Ya7-rfDCeQ",
+  "b": "52a1M9OEQSU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Topsy & Tim episodes, different content"
+ },
+ {
+  "a": "GfUCBDEWG1A",
+  "b": "qg6et_FiIXE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Rev and Roll toyplay episodes, different scenes"
+ },
+ {
+  "a": "3_7Jyvtrdg4",
+  "b": "H0KPmP7M-qk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Topsy & Tim episodes, different content"
+ }
+]

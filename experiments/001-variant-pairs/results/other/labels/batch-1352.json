@@ -1,0 +1,16 @@
+[
+ {
+  "a": "c_borlrTKC8",
+  "b": "zOe1KuiFaIk",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different scenes from the same movie"
+ },
+ {
+  "a": "c_borlrTKC8",
+  "b": "LlyP2h4k58A",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different scenes from the same movie"
+ }
+]

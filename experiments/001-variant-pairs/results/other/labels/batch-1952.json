@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LcpqVwycNyo",
+  "b": "ZZ1d6fEuPds",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Morphle episodes, same series and characters"
+ },
+ {
+  "a": "cJhlC5e1hyA",
+  "b": "B3OaVKcPRgQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Toy Adventures episodes (Chroma vs Gobblefrog)"
+ },
+ {
+  "a": "WjOMhuy62EU",
+  "b": "IMtMrpUqXv8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Mila short footage, new red side panels instead of blurred fill; one shot differs"
+ },
+ {
+  "a": "1ft8LTzp6Yk",
+  "b": "A0JQXaMUSRU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, only title changed"
+ },
+ {
+  "a": "cJhlC5e1hyA",
+  "b": "HKQO-xFohmw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at all three points, same length; new thumbnail and title"
+ },
+ {
+  "a": "9x3L_f7acNc",
+  "b": "B3OaVKcPRgQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes; only the shared red-car intro shot matches"
+ },
+ {
+  "a": "nkZX0LtVeDM",
+  "b": "RF0r2mGI9_k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Om Nom Stories episodes"
+ },
+ {
+  "a": "B3OaVKcPRgQ",
+  "b": "HKQO-xFohmw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Toy Adventures episodes"
+ },
+ {
+  "a": "9x3L_f7acNc",
+  "b": "HKQO-xFohmw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes; only the shared red-car intro shot matches"
+ },
+ {
+  "a": "42xD8HOS7zI",
+  "b": "9EXSMa-u-Xc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shorts share Mila-with-trophy shots, rest differs; likely cut from the same episode"
+ }
+]

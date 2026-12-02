@@ -1,0 +1,72 @@
+[
+ {
+  "a": "J0xx77arZNs",
+  "b": "3_7Jyvtrdg4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Topsy & Tim episodes, different live-action content"
+ },
+ {
+  "a": "mSk3vlFJOgU",
+  "b": "1hGQuJVJYPk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Rev and Roll toyplay episodes; shared logo and garage outro, different main scenes"
+ },
+ {
+  "a": "GfUCBDEWG1A",
+  "b": "xjW2v5fJ_lM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Rev and Roll toyplay episodes; shared logo and garage outro, different main scenes"
+ },
+ {
+  "a": "jnx02hlUmv4",
+  "b": "H0KPmP7M-qk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Topsy & Tim episodes, different live-action content"
+ },
+ {
+  "a": "jnx02hlUmv4",
+  "b": "52a1M9OEQSU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Topsy & Tim episodes, different live-action content"
+ },
+ {
+  "a": "GfUCBDEWG1A",
+  "b": "wHJakfSX-MY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Rev and Roll toyplay episodes; shared logo and garage outro, different main scenes"
+ },
+ {
+  "a": "mSk3vlFJOgU",
+  "b": "xjW2v5fJ_lM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Rev and Roll toyplay episodes; shared logo and garage outro, different main scenes"
+ },
+ {
+  "a": "mSk3vlFJOgU",
+  "b": "wHJakfSX-MY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Rev and Roll toyplay episodes; shared logo and garage outro, different main scenes"
+ },
+ {
+  "a": "wHJakfSX-MY",
+  "b": "xjW2v5fJ_lM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same Big Race episode uploaded twice, same length, frames identical"
+ },
+ {
+  "a": "GfUCBDEWG1A",
+  "b": "1hGQuJVJYPk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Rev and Roll toyplay episodes; shared logo and garage outro, different main scenes"
+ }
+]

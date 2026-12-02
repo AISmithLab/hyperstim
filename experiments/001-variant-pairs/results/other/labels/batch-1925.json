@@ -1,0 +1,12 @@
+[
+ {"a": "grbyFw7GcF4", "b": "507Dg_G_b8s", "label": "new-intro", "confidence": 0.6, "note": "different Om Nom Stories logo intro on tablet; other frames identical"},
+ {"a": "sUBcvLsNobg", "b": "CSBB9RLP9qU", "label": "re-upload", "confidence": 0.8, "note": "all frames identical, same length"},
+ {"a": "CSBB9RLP9qU", "b": "JSy4xEwWPnc", "label": "re-upload", "confidence": 0.8, "note": "all frames identical, same length"},
+ {"a": "EUzOFqKLINs", "b": "WqdAyEwJKOk", "label": "re-upload", "confidence": 0.8, "note": "all frames identical, same length; title differs slightly"},
+ {"a": "EUzOFqKLINs", "b": "Tn7EwE580SI", "label": "re-edit", "confidence": 0.55, "note": "same footage, but 3/4 shot differs: spaghetti nest vs cereal bowl; shots likely swapped"},
+ {"a": "Om48cIfYEnE", "b": "EUzOFqKLINs", "label": "re-edit", "confidence": 0.55, "note": "same footage, but 3/4 shot differs: cereal bowl vs spaghetti nest; shots likely swapped"},
+ {"a": "vga26JOE7uc", "b": "H4HDzH63r3s", "label": "re-edit", "confidence": 0.5, "note": "same bath footage; 1/2 and 3/4 frames differ slightly (hair dryer shot in B), maybe cut differently or offset"},
+ {"a": "H4HDzH63r3s", "b": "aG1nz2bHoyk", "label": "re-upload", "confidence": 0.8, "note": "all frames identical, same length"},
+ {"a": "sUBcvLsNobg", "b": "JSy4xEwWPnc", "label": "re-upload", "confidence": 0.8, "note": "all frames identical, same length"},
+ {"a": "UBeXTzs7chM", "b": "Jkd-5DUYxB0", "label": "re-edit", "confidence": 0.5, "note": "same delivery footage; 1/2 frame differs (Om Nom position by box), maybe cut differently or offset"}
+]

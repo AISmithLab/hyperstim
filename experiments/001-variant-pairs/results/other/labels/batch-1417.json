@@ -1,0 +1,12 @@
+[
+ {"a": "9s0dAxDf4XY", "b": "vs-6A_mS4vk", "label": "same-song", "confidence": 0.9, "note": "same song; flat 2D jungle monkeys vs 3D baby bedroom, entirely different animation"},
+ {"a": "ZOSLLWUVTFw", "b": "9AeV5AytdU0", "label": "shared-segments", "confidence": 0.5, "note": "B is a longer medley adding A Ram Sam Sam; may share the Johny Johny segment, frames show little overlap"},
+ {"a": "BfoDVEdI9AQ", "b": "EJWQp5QWTOw", "label": "re-edit", "confidence": 0.5, "note": "same slide/pinata shots, different color segments shown, B shorter; pinata green vs yellow may be a recolor"},
+ {"a": "SsScHqY2zkQ", "b": "xIJcjiASmzQ", "label": "same-song", "confidence": 0.8, "note": "same song; A outdoors with bunny and animals, B in a music store, different animation"},
+ {"a": "I7c6gC95aCQ", "b": "b-cKurWqPEM", "label": "shared-segments", "confidence": 0.55, "note": "both medleys share the Johny Johny Papa-at-door footage; finger family parts look different (farm vs kitchen)"},
+ {"a": "i2wOxSk413g", "b": "oMUC6lawmLI", "label": "re-edit", "confidence": 0.5, "note": "same Johny Johny base with Papa shots; color-learning inserts differ (slime vs gumball), share unclear"},
+ {"a": "OTT4kfNa79Q", "b": "wS-v33miLKU", "label": "re-edit", "confidence": 0.5, "note": "same Johny Johny Papa shots; animal theme differs, A has a car scene, B shorter; share unclear"},
+ {"a": "4fTdmRQZ2y0", "b": "j9BDZlZLy8Q", "label": "same-song", "confidence": 0.75, "note": "same song; A counting/trophy game scenes vs B monkey plush scenes, different animation"},
+ {"a": "2R5sDG10dEg", "b": "cCp_eH2RX2Q", "label": "shared-segments", "confidence": 0.5, "note": "both share the Johny Johny Papa shot; finger family halves differ (Halloween room vs fruits/palette)"},
+ {"a": "r2kNBcY1FQ8", "b": "nPbzmgPWCsY", "label": "re-skin", "confidence": 0.6, "note": "same bus and Papa shots, songs reordered; bus recolored blue vs yellow, balloons added in B"}
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "a": "C7dOtXNLa4g",
+  "b": "oG3epnEih28",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 3x compilation containing Guess the Eggs 3"
+ },
+ {
+  "a": "wYRiTcKf23A",
+  "b": "V1WbSTbi650",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Santa Mouse song; B shows Santa mouse with orange, different shots"
+ },
+ {
+  "a": "wYRiTcKf23A",
+  "b": "306w6OaK16c",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Santa Mouse; B mostly photographer/mice shots, one mouse-hole shot shared"
+ },
+ {
+  "a": "wYRiTcKf23A",
+  "b": "sVrF9iEa2Jc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shorter B shares mouse room shots, adds Santa mouse in snow"
+ },
+ {
+  "a": "2nY1ZrjVDmI",
+  "b": "oG3epnEih28",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 3x compilation containing original Guess the Eggs"
+ },
+ {
+  "a": "wYRiTcKf23A",
+  "b": "fEN0mvF8Wdw",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Santa Mouse song; B shows Santa mouse with orange, different shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "spQk1QofFLw",
+  "b": "_1X8tOAFBRU",
+  "label": "dub",
+  "confidence": 0.7,
+  "note": "same M&M footage, Romanian vs English version"
+ },
+ {
+  "a": "TwpXlnwlI6o",
+  "b": "JpWSUHMh97M",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and toys; A frames all show the same still, B labelled shots; unclear"
+ },
+ {
+  "a": "y_ai2nxJy1Y",
+  "b": "eRal7P8LhEI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Tayo toys, 2019 repost, frames at different moments, slightly shorter"
+ },
+ {
+  "a": "5VUA7Shro6Q",
+  "b": "QCjrwki6UZc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "blind bag openings, different sessions (different shirt)"
+ },
+ {
+  "a": "alOGlwClQFg",
+  "b": "3M8Z1TIEu9s",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same playground footage, slightly trimmed, frames nearly identical"
+ },
+ {
+  "a": "LZ9kV0wNDrY",
+  "b": "lV4diiXcQhA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "y32AP0I9sbY",
+  "b": "_1X8tOAFBRU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "A is a longer M&M video sharing the jar footage"
+ },
+ {
+  "a": "X15WGId-n-s",
+  "b": "0HbezFupXCY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Paw Patrol mall footage, B cut shorter"
+ },
+ {
+  "a": "4HZvsJ18Qow",
+  "b": "Li-miRhjjuc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Peppa beach footage, B shorter with number captions"
+ },
+ {
+  "a": "b7U7jvkOCuU",
+  "b": "HoqMTlndcx4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Spanish color videos, different toys (cars vs crayons), different lengths"
+ }
+]

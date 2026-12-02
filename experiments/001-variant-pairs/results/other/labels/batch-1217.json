@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fwUcvycyFL0",
+  "b": "tNBIcs2Gxao",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs: Jack Sprat vs ten little fingers"
+ },
+ {
+  "a": "Oj_a98Q0mRQ",
+  "b": "gmbEmWUXsxw",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs: ladybirds vs puppy"
+ },
+ {
+  "a": "vvVMPfy-5Lg",
+  "b": "NAb3OcoO_Tc",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs: rainbow colors vs skip to my lou"
+ },
+ {
+  "a": "WPIyYWUTqXs",
+  "b": "uU28xfunzDo",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs: rooster vs baa baa black sheep"
+ },
+ {
+  "a": "uU28xfunzDo",
+  "b": "gmbEmWUXsxw",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs: baa baa black sheep vs puppy"
+ },
+ {
+  "a": "Oj_a98Q0mRQ",
+  "b": "WPIyYWUTqXs",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs: ladybirds vs rooster"
+ },
+ {
+  "a": "NAb3OcoO_Tc",
+  "b": "tNBIcs2Gxao",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs: skip to my lou vs ten little fingers"
+ },
+ {
+  "a": "Oj_a98Q0mRQ",
+  "b": "tHACy9sFcNU",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs: ladybirds vs number 5"
+ },
+ {
+  "a": "vvVMPfy-5Lg",
+  "b": "eFOu-RPXxi4",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs: rainbow colors vs getting dressed"
+ },
+ {
+  "a": "6XpoCGqCP34",
+  "b": "tHACy9sFcNU",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "different songs: four seasons vs number 5"
+ }
+]

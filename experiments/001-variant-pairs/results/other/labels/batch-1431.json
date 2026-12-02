@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZLCUIpkZ7UM",
+  "b": "BavqiN_YIZc",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "Arabic vs Mandarin version, different presenter"
+ },
+ {
+  "a": "NG809Re-SIs",
+  "b": "stoD_0ozXuo",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "English vs Japanese colours and counting"
+ },
+ {
+  "a": "H3VzNcnSbHE",
+  "b": "pTOWQiquLow",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames look identical, same length; only title changed"
+ },
+ {
+  "a": "Gp414AfiT3M",
+  "b": "ddRcPtQyDw4",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "Mandarin vs Arabic version"
+ },
+ {
+  "a": "PrCwNp8I2rs",
+  "b": "MkCL6Gzhq0w",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same counting set and format, different Wiggle and fruit, refilmed"
+ },
+ {
+  "a": "DgIWNpHX810",
+  "b": "M-2JxrDJINA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Dorothy dance songs, different sets"
+ },
+ {
+  "a": "yMU8RaKOY5w",
+  "b": "xL7Yzwvg7NY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Animal song series, different animal and Wiggle"
+ },
+ {
+  "a": "GqrPdYkCGbQ",
+  "b": "gOFmQQXEcQM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wiggle House member songs, different Wiggle"
+ },
+ {
+  "a": "EQJOAIXWx4s",
+  "b": "x5QbW79NrW8",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same song, different footage and set"
+ },
+ {
+  "a": "575iKDjmikk",
+  "b": "qoUKDN6vRq4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames and length, title differs"
+ }
+]

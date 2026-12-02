@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YrDQt63I5wQ",
+  "b": "doLueEk2oVA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "color car song series, different car colors and different shots"
+ },
+ {
+  "a": "oKLFyymgh9I",
+  "b": "GYo6aAhZfs8",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "flower color songs, same template with different featured colors"
+ },
+ {
+  "a": "DhLWQXEassE",
+  "b": "T1dgYrXVGKc",
+  "label": "dub",
+  "confidence": 0.85,
+  "note": "same lesson in Korean vs Spanish"
+ },
+ {
+  "a": "3e_9pXwskkc",
+  "b": "al01iX5IC_U",
+  "label": "dub",
+  "confidence": 0.85,
+  "note": "same counting lesson in French vs Spanish"
+ },
+ {
+  "a": "_-uhOQJXJxc",
+  "b": "bHmYYZWHrCE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "English test clips on different topics, same template"
+ },
+ {
+  "a": "2ycLOMfdJT0",
+  "b": "fSoFLwjWq8w",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "plush toy ads with same thumbnail, different footage in frames"
+ },
+ {
+  "a": "BkyT9id4MDI",
+  "b": "l4FaJDHJf0E",
+  "label": "dub",
+  "confidence": 0.85,
+  "note": "same color lesson in French vs Chinese"
+ },
+ {
+  "a": "zsW1V9FfwjU",
+  "b": "MmQmRFIRFw0",
+  "label": "dub",
+  "confidence": 0.85,
+  "note": "same classroom lesson in French vs Chinese"
+ },
+ {
+  "a": "82yAgMjJqL0",
+  "b": "RzgeP9p9NF0",
+  "label": "dub",
+  "confidence": 0.85,
+  "note": "same lesson in French vs Spanish"
+ },
+ {
+  "a": "zORpjD-OvIA",
+  "b": "RzgeP9p9NF0",
+  "label": "dub",
+  "confidence": 0.85,
+  "note": "same lesson in Korean vs Spanish"
+ }
+]

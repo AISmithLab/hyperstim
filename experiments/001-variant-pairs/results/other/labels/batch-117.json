@@ -1,0 +1,100 @@
+[
+ {
+  "a": "kmkdq8Sya54",
+  "b": "cLkPY3MFrRs",
+  "label": "captions",
+  "confidence": 0.65,
+  "note": "same animation and timing; uppercase letters and words swapped for lowercase, nothing else changed"
+ },
+ {
+  "a": "ZKMUaPCF5L0",
+  "b": "zqAKir8FJL0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "review chant series on same stage template, different letter range"
+ },
+ {
+  "a": "ZKMUaPCF5L0",
+  "b": "6YYBLgedmmA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "review chant series on same stage template, different letter range"
+ },
+ {
+  "a": "JiJINk2YSNk",
+  "b": "2u4EeuWiZmw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "word family series template, different word family and scenes"
+ },
+ {
+  "a": "eEmXHJX7Wb0",
+  "b": "lURkIT4Wu8g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Turn and Learn letter series, different letter and scenes"
+ },
+ {
+  "a": "Cp_zGKaNGa0",
+  "b": "zqAKir8FJL0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "review chant series on same stage template, different letter range"
+ },
+ {
+  "a": "2u4EeuWiZmw",
+  "b": "uQG11wmgHzQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "word family series template, different word family and scenes"
+ },
+ {
+  "a": "Slc46q03x8c",
+  "b": "oG1hT1Fkcmo",
+  "label": "captions",
+  "confidence": 0.65,
+  "note": "same review song animation; uppercase letters replaced by lowercase, opening card differs"
+ },
+ {
+  "a": "SRycDOK-_eE",
+  "b": "zqAKir8FJL0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "review chant series on same stage template, different letter range"
+ },
+ {
+  "a": "GAXpFkyYEKg",
+  "b": "eg8CBMBYJDk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "word family series template, different word family and scenes"
+ },
+ {
+  "a": "Cp_zGKaNGa0",
+  "b": "6YYBLgedmmA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "review chant series on same stage template, different letter range"
+ },
+ {
+  "a": "7iGjnUW774Q",
+  "b": "6YYBLgedmmA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "review chant series on same stage template, different letter range"
+ },
+ {
+  "a": "GAXpFkyYEKg",
+  "b": "uQG11wmgHzQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "word family series template, different word family and scenes"
+ },
+ {
+  "a": "uQG11wmgHzQ",
+  "b": "eg8CBMBYJDk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "word family series template, different word family and scenes"
+ }
+]

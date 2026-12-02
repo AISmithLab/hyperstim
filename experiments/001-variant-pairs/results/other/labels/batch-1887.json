@@ -1,0 +1,16 @@
+[
+ {
+  "a": "Sct5j7Quo54",
+  "b": "Fe2YOXfwYas",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode; shots from A appear in B at different sample points, same length"
+ },
+ {
+  "a": "XyfBQUC59mo",
+  "b": "vGSu1wWVCtM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes"
+ }
+]

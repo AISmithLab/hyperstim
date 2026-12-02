@@ -1,0 +1,65 @@
+[
+ {
+  "a": "AwjDGB7t7v0",
+  "b": "1ncO2Kwuy5M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "ragiCjSmClU",
+  "b": "O6Of1kVFKWc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "1ncO2Kwuy5M",
+  "b": "OSVZnOFcDCc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "AwjDGB7t7v0",
+  "b": "OSVZnOFcDCc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "AwjDGB7t7v0",
+  "b": "MJLzum3zFrs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "1ncO2Kwuy5M",
+  "b": "MJLzum3zFrs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "MnpuE85Dw3c",
+  "b": "OSVZnOFcDCc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "O6Of1kVFKWc",
+  "b": "cl_oprR7rBU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ },
+ {
+  "a": "AwjDGB7t7v0",
+  "b": "MnpuE85Dw3c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TooToo Boy episodes on the same shorts template"
+ }
+]

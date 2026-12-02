@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Mg_-1wzjT9A",
+  "b": "aS2HcDvsVi4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length and title, frames differ at 1/4 and 1/2"
+ },
+ {
+  "a": "ZBX7DV1JyDc",
+  "b": "V9a4RAXiH1E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "sing-along songs, different content"
+ },
+ {
+  "a": "ZBX7DV1JyDc",
+  "b": "yeCtLq-TSI8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "sing-along songs, different content"
+ },
+ {
+  "a": "gOvDl40Es8Q",
+  "b": "Ijn0CyI2qW8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, only title differs"
+ },
+ {
+  "a": "Q_cGEa0e_e0",
+  "b": "yeCtLq-TSI8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "sing-along songs, different content"
+ },
+ {
+  "a": "bJZQgSBN-mI",
+  "b": "zljXjKyinzU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, only title differs"
+ },
+ {
+  "a": "wy0jcLldHnE",
+  "b": "QFmbF0PW_eA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames; only framing background differs"
+ },
+ {
+  "a": "m_s2EdblbH4",
+  "b": "QFmbF0PW_eA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, title differs"
+ },
+ {
+  "a": "wy0jcLldHnE",
+  "b": "m_s2EdblbH4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, title differs"
+ },
+ {
+  "a": "ddxOcQMM2zw",
+  "b": "1LEDEQx1Tv8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same theme song video, B inside banner frame"
+ }
+]

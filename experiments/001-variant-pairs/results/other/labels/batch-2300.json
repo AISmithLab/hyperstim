@@ -1,0 +1,16 @@
+[
+ {
+  "a": "tj2x3JzJnvE",
+  "b": "RKPPrjKVtK4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "multiplication tables"
+ },
+ {
+  "a": "pUnY4jyOPx0",
+  "b": "U9qKKRxKvjk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "multiplication tables"
+ }
+]

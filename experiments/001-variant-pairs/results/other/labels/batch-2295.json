@@ -1,0 +1,23 @@
+[
+ {
+  "a": "U_cpDVAj6Ec",
+  "b": "-34L8Nm9cRk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel style"
+ },
+ {
+  "a": "_8TpNbRzsy0",
+  "b": "tbsMjDcBdkY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel style"
+ },
+ {
+  "a": "U_cpDVAj6Ec",
+  "b": "0yu76SHp7vc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel style"
+ }
+]

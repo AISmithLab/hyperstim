@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cYts2NacNH8",
+  "b": "BysPZBclcco",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same Halloween set and outfit, but different poses at each point; maybe different cuts of one shoot"
+ },
+ {
+  "a": "kwkRbfRsYSc",
+  "b": "V52ZlJwKHrM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same Mary Poppins carousel short, all frames match; only title changed"
+ },
+ {
+  "a": "s8JvVoES7kM",
+  "b": "KCq6_YshxbE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same Pebbles the Panda short, all frames match; only title changed"
+ },
+ {
+  "a": "--xPrEHir5Y",
+  "b": "xY8-dSU2fH0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same Donatello short; frames match, only the end-card timing differs at 3/4"
+ },
+ {
+  "a": "-QgPdHbaCSA",
+  "b": "7C0GuAFD3ts",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same Ruby Broom set and outfit, different shots and expressions throughout"
+ },
+ {
+  "a": "EkM08mrbJxs",
+  "b": "CWXKHZJ7HK4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same hip-swings set; thumbnail matches but other frames differ, one shot with new background; maybe re-edit"
+ },
+ {
+  "a": "1i3SGr0nfLk",
+  "b": "coNo3Ja7bt0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Body scan short, all frames match; only title changed"
+ },
+ {
+  "a": "RMheCQDRPHE",
+  "b": "EoDRiOi7Dlc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same My Little Pony breathing short, all frames match"
+ },
+ {
+  "a": "-C3BYjTWhH0",
+  "b": "VFzoGgmvCjI",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same Animal Crossing set and outfit, different poses and close-ups"
+ },
+ {
+  "a": "iFfwIbVhLmY",
+  "b": "_rJNxHSvW14",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same Halloween warm-up flow, all frames match, republished a year later"
+ }
+]

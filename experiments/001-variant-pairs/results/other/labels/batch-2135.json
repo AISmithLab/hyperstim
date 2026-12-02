@@ -1,0 +1,72 @@
+[
+ {
+  "a": "w9gxmiYeRPM",
+  "b": "c4g81gvGJCw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames in all four positions; only title changed"
+ },
+ {
+  "a": "zTfIf34nn_w",
+  "b": "YCctj9WBQhA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail and title differ"
+ },
+ {
+  "a": "Lmm2sS7Haaw",
+  "b": "c4g81gvGJCw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series and characters, different gag (picnic vs broken nail); thumbnails similar"
+ },
+ {
+  "a": "eURD3bwiGrI",
+  "b": "IVKKnuiOi7Q",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout; only title changed"
+ },
+ {
+  "a": "Ci9aeXYILFM",
+  "b": "fFatD-Y6jUs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout; only title changed"
+ },
+ {
+  "a": "dUuFdqAOh0A",
+  "b": "WS-Yo_pUTJA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different stories (jungle trap vs brain characters)"
+ },
+ {
+  "a": "WipsZAPiOic",
+  "b": "t72ttFk_i5Y",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same title and length; wanted-poster shot shared at 1/4, other frames differ (crying Sharko, volcano); maybe recut"
+ },
+ {
+  "a": "6fbRuJO5s6I",
+  "b": "JHbokKeeJxo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical Christmas frames throughout; only title changed"
+ },
+ {
+  "a": "v6n7E2f4vmo",
+  "b": "dBJ6frgHbKg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different episodes (old Sharko vs Zig with antlers)"
+ },
+ {
+  "a": "HE4YLt9AnwE",
+  "b": "HC0ZTRlEMVA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different episodes (train with Marina vs Zig close-ups)"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BIisDfHsvmw",
+  "b": "EB4LX7ymRVo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different content"
+ },
+ {
+  "a": "oPTpVTfsROE",
+  "b": "6xnjFNYbeNc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same story; blood splatter and some shots differ"
+ },
+ {
+  "a": "phNJVWfbp-I",
+  "b": "QdlWVtGVtls",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same story, shots reordered/swapped"
+ },
+ {
+  "a": "ArlCuwH9TK8",
+  "b": "MJLKzT7k_bM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "Ipc2-u7OdeM",
+  "b": "AHTPj5YIxOk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same thumbnail-less copy; one shot differs, rest same"
+ },
+ {
+  "a": "288Np2F0qMc",
+  "b": "g87BR-krQA0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "4AVqiEvcilk",
+  "b": "C_0jY8smU3E",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "fheGPPZWfWg",
+  "b": "5ZYqErbNnfw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "8CCwZuqAziw",
+  "b": "iVR7tl9jQKo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "NSrPz5MUdEg",
+  "b": "97VMOBzi1D4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ }
+]

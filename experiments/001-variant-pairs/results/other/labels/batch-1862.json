@@ -1,0 +1,37 @@
+[
+ {
+  "a": "s2By1WD-pYs",
+  "b": "pfxtkYmuYys",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same girl character; spooky carnival night vs backyard bath with babies and muddy dog"
+ },
+ {
+  "a": "V9t7Ja2RXSI",
+  "b": "n5qm5ttku6c",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Baby John shorts; mud play with dog vs baking a cake"
+ },
+ {
+  "a": "n5qm5ttku6c",
+  "b": "apj5iGUGKek",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Baby John shorts; baking a cake vs mud play with dog"
+ },
+ {
+  "a": "Yt4PfaDGPvE",
+  "b": "s2By1WD-pYs",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Baby John shorts; stinky shoes vs spooky carnival"
+ },
+ {
+  "a": "qFqtT53YJyo",
+  "b": "s2By1WD-pYs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "both spooky carnival shorts with same cast, but no matching frames; skeleton boy vs face-painted girl and dino costume"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "Pbw7JoHvSPQ",
+  "b": "DX6P63Slkv0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Animal sound shorts: same barn background, cow vs pig"
+ },
+ {
+  "a": "o15JBZA1cMQ",
+  "b": "X_5ZjYRzRBU",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different songs and characters"
+ },
+ {
+  "a": "EK2SoiowW_A",
+  "b": "dnLxq4wATlo",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Different songs, same channel characters"
+ },
+ {
+  "a": "uTGw3cZsx14",
+  "b": "l7ydDKELE3Q",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same frames at 1/4 and 3/4, 1/2 differs; new thumbnail, 3 s shorter"
+ }
+]

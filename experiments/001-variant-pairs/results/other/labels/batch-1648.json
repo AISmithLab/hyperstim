@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Zqc1AjY6m7k",
+  "b": "Xhqdvo9z2l4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "YPj2oN3vpW4",
+  "b": "POT6a-191dw",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Same episode; A 199 s vs B 97 s ending in credits; A has much added"
+ },
+ {
+  "a": "njDWe1ZSuuI",
+  "b": "ScFWuZg9jP4",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Same episode; A 198 s vs B 108 s with credits; frames differ"
+ },
+ {
+  "a": "MYZ5dvgXT7o",
+  "b": "NIRModFfr5U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Build With Jason series: different builds (bunny vs train), shared ad/template"
+ },
+ {
+  "a": "qlYbPmeUKi4",
+  "b": "3nIHxFbYVYM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template: sand castle vs frog build"
+ },
+ {
+  "a": "5qPtbv_hWRs",
+  "b": "ztYeq2ms9kw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template: monster hand vs peanut butter cup"
+ },
+ {
+  "a": "ztYeq2ms9kw",
+  "b": "NIRModFfr5U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template: peanut butter cup vs train"
+ },
+ {
+  "a": "tMEoCuhnxPg",
+  "b": "dnWVu_iq9IY",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Same Mental Dental story; B 299 s vs A 104 s, likely longer version or compilation"
+ },
+ {
+  "a": "qlYbPmeUKi4",
+  "b": "V4HZl1nOXdM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template: sand castle vs ice cream"
+ },
+ {
+  "a": "qlYbPmeUKi4",
+  "b": "4H3R3WetP_4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series template: sand castle vs fossil"
+ }
+]

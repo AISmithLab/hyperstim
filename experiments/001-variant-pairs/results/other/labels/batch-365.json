@@ -1,0 +1,72 @@
+[
+ {
+  "a": "KQrl1a7LKVk",
+  "b": "225BIYbN5qo",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Color song template; girl shots recolored but mostly color-specific objects"
+ },
+ {
+  "a": "KQrl1a7LKVk",
+  "b": "uRnliLjav50",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Color song template; girl shots recolored but mostly color-specific objects"
+ },
+ {
+  "a": "dMyc9N137-0",
+  "b": "9ouIs6sm_Es",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different letter songs on shared template"
+ },
+ {
+  "a": "qQs8Ye43SzY",
+  "b": "IQQZxiAZTBA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different letter songs on shared template"
+ },
+ {
+  "a": "D65KMGlq9Bs",
+  "b": "6r5nh1hFjSc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different letter songs on shared template"
+ },
+ {
+  "a": "LvLO9t0g5Vo",
+  "b": "DnlcLP-ckXI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different letter songs on shared template"
+ },
+ {
+  "a": "9ouIs6sm_Es",
+  "b": "LvLO9t0g5Vo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different letter songs on shared template"
+ },
+ {
+  "a": "cAHtCYaalI8",
+  "b": "uRnliLjav50",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Color song template; girl shots recolored but mostly color-specific objects"
+ },
+ {
+  "a": "wlE7UWEH3xs",
+  "b": "D65KMGlq9Bs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different letter songs on shared template"
+ },
+ {
+  "a": "IQQZxiAZTBA",
+  "b": "D65KMGlq9Bs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different letter songs on shared template"
+ }
+]

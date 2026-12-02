@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ch0xrDmJfRs",
+  "b": "s7joFn0ZP0M",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same score layout, autumn vs winter look, different text"
+ },
+ {
+  "a": "Ex7A2KxdxyU",
+  "b": "wJjPz_FmmUk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different theme"
+ },
+ {
+  "a": "4yMYVIJvV2g",
+  "b": "V_4EZg3eSaQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different movie"
+ },
+ {
+  "a": "ri0Ovf-Lb9A",
+  "b": "amuvkLztxAg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different movie"
+ },
+ {
+  "a": "mMampmjE5PE",
+  "b": "ri0Ovf-Lb9A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different movie"
+ },
+ {
+  "a": "31uNqeZK7HE",
+  "b": "N8iMBQU3fi8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different season"
+ },
+ {
+  "a": "9ylqpPkn3PE",
+  "b": "2L-I8vZVKF0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format"
+ },
+ {
+  "a": "-O-7ZvrcORI",
+  "b": "jcizN_Yl-Hs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different movie"
+ },
+ {
+  "a": "-O-7ZvrcORI",
+  "b": "XriFtAQvLf4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different movie"
+ },
+ {
+  "a": "mMampmjE5PE",
+  "b": "jcizN_Yl-Hs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same format, different movie"
+ }
+]

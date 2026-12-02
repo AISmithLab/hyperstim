@@ -1,0 +1,12 @@
+[
+ {"a": "AlgvOfwFlkk", "b": "hqBeX-K-gKI", "label": "same-template", "confidence": 0.5, "note": "Two Halloween compilation shorts; no shared shots in the frames, same characters and format"},
+ {"a": "mh6G53eJJRs", "b": "8BUNSRmwSYk", "label": "same-template", "confidence": 0.5, "note": "Different compilation shorts (Down in the Jungle vs Down by the Bay); no shared shots seen"},
+ {"a": "i2ZIxEd16es", "b": "6cDiOqeKZ0Y", "label": "shared-segments", "confidence": 0.3, "note": "Both compilations with BINGO; frames show different shots, B uses split-screen collage"},
+ {"a": "8BUNSRmwSYk", "b": "SoMoDqqWMTU", "label": "same-template", "confidence": 0.5, "note": "Different compilation shorts (Down by the Bay vs Down in the Jungle); no shared shots seen"},
+ {"a": "7D53ujsXsXg", "b": "cyENvVDVB5Y", "label": "shared-segments", "confidence": 0.4, "note": "Both compilations include Five Little Ducks; duck scenes differ in frames, other songs differ"},
+ {"a": "lUjMxpqhcAU", "b": "rI91SONJjw8", "label": "shared-segments", "confidence": 0.5, "note": "Both compilations include the Ice Cream Song; same shot of kid on scoop at 1/2, other parts differ"},
+ {"a": "ZoZ37QXKjWU", "b": "aVHilXmImGM", "label": "shared-segments", "confidence": 0.3, "note": "Both compilations with If You're Happy; frames show different shots and songs"},
+ {"a": "cyENvVDVB5Y", "b": "EwR70pGoE2I", "label": "shared-segments", "confidence": 0.3, "note": "Both include Hickory Dickory Dock; different clock shots, B uses split-screen collage"},
+ {"a": "mh6G53eJJRs", "b": "SoMoDqqWMTU", "label": "shared-segments", "confidence": 0.4, "note": "Both include Down in the Jungle; same split jungle layout, different characters shown, other frames differ"},
+ {"a": "JKXWVJReKVo", "b": "jraIDYyJmWA", "label": "shared-segments", "confidence": 0.35, "note": "Both include Five Little Speckled Frogs; frog shots differ, other songs differ"}
+]

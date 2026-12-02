@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xCyenX5TWQs",
+  "b": "c2k5vwDCZKk",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "j3G2OuW-5OU",
+  "b": "c2k5vwDCZKk",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "FHL_aDKkngw",
+  "b": "G24BrQwaEi0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "2ZGdOoiGa8o",
+  "b": "rm71q8xykMc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "j3G2OuW-5OU",
+  "b": "rm71q8xykMc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "FHL_aDKkngw",
+  "b": "c2k5vwDCZKk",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "compilation c2k5 reuses FHL's ant-and-pie and dragon stories unchanged, plus another story"
+ },
+ {
+  "a": "2ZGdOoiGa8o",
+  "b": "c2k5vwDCZKk",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "same wolf-and-sheep story footage in both; otherwise different stories in a bedtime compilation"
+ },
+ {
+  "a": "FHL_aDKkngw",
+  "b": "_z3ppYgDo3s",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "xCyenX5TWQs",
+  "b": "_z3ppYgDo3s",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "same hunter-and-net pigeon story footage in both; other stories differ"
+ },
+ {
+  "a": "j3G2OuW-5OU",
+  "b": "_z3ppYgDo3s",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Wuav6ZmLOZQ",
+  "b": "MXYJb9WGscY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same dancing-ball machine; pink and yellow balls on plain frame vs green balls in space frame"
+ },
+ {
+  "a": "uFlZ3sadqck",
+  "b": "a2Q86gWsHdY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames identical; only thumbnail differs"
+ },
+ {
+  "a": "qg4dhiHfDVI",
+  "b": "s-d7nldmQKk",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "A is long compilation with green star segment; B is green stars only, looks like A's segment"
+ },
+ {
+  "a": "NfoolX8Az_0",
+  "b": "uFlZ3sadqck",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames identical; only thumbnail differs"
+ },
+ {
+  "a": "lMvREIJ--g4",
+  "b": "MXYJb9WGscY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same machine; pink then blue balls vs green balls with space border"
+ },
+ {
+  "a": "uFlZ3sadqck",
+  "b": "aEK_47lqX6E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same lollipop finger family set; different finger verse, purple daddy lollipop vs red/cyan lollipops"
+ },
+ {
+  "a": "PD5EXPrG5dg",
+  "b": "MXYJb9WGscY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same green-ball machine footage; B adds dotted space border and end screen; may be re-skin, needs measurement"
+ },
+ {
+  "a": "fyJRabsyDyI",
+  "b": "MXYJb9WGscY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same machine; pink and blue balls vs green balls"
+ },
+ {
+  "a": "EA2Q4CyQti8",
+  "b": "uFlZ3sadqck",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same finger family set; daddy verse with purple lollipop vs brother verse with red/cyan"
+ },
+ {
+  "a": "Ov647IOeAUg",
+  "b": "uFlZ3sadqck",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same finger family set; daddy verse with purple lollipop vs brother verse with red/cyan"
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {"a": "5AUhd5nP1rg", "b": "cVYqK8_qHrM", "label": "captions", "confidence": 0.5, "note": "same song and same static cover image; B adds an 'Instrumental Sing-A-Long' text banner, instrumental audio"},
+ {"a": "gQ3rsW2djtQ", "b": "cVYqK8_qHrM", "label": "same-template", "confidence": 0.85, "note": "different songs over the same static cover image with sing-along banner"},
+ {"a": "lfaACPYlVNk", "b": "6_1XnGNP8LQ", "label": "same-template", "confidence": 0.85, "note": "different lullabies over the same static Sleep Tight Baby image"},
+ {"a": "qjA1VtkaoBk", "b": "j-d07s2pGEc", "label": "same-template", "confidence": 0.85, "note": "different lullabies over the same static Sleep Tight Baby image"},
+ {"a": "Q5-mI337StU", "b": "zEnEfyWEeO0", "label": "re-upload", "confidence": 0.6, "note": "same animation and lyrics on screen, frames look identical; B is the instrumental sing-along audio"},
+ {"a": "XhqQAlSK45Y", "b": "cVYqK8_qHrM", "label": "same-template", "confidence": 0.85, "note": "different songs over the same static cover image with sing-along banner"},
+ {"a": "Uc-Bx5f5zEU", "b": "j-d07s2pGEc", "label": "same-template", "confidence": 0.85, "note": "different lullabies over the same static Sleep Tight Baby image"},
+ {"a": "hx0CJuV_WVk", "b": "2B_zoiVja3U", "label": "same-template", "confidence": 0.85, "note": "different lullabies over the same static Sleep Tight Baby image"},
+ {"a": "IHRMKVed4ME", "b": "R2raCI5Mi4Y", "label": "same-template", "confidence": 0.85, "note": "different lullabies over the same static Sleep Tight Baby image"},
+ {"a": "q3NLG__Su5I", "b": "TS9-vjv_SLI", "label": "same-template", "confidence": 0.85, "note": "different Christmas lyric videos on the same snowy reindeer background template"}
+]

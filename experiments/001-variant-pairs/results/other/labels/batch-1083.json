@@ -1,0 +1,23 @@
+[
+ {
+  "a": "KsZ3U8jFDWI",
+  "b": "xad0hgOCWW0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different karaoke songs, same series"
+ },
+ {
+  "a": "tEvw1L-9isM",
+  "b": "a7DUUTfIOb4",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same alien short, frames match; new title"
+ },
+ {
+  "a": "ragiCjSmClU",
+  "b": "AwjDGB7t7v0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same 58s short; 1/4 and 3/4 match but 1/2 and thumbnail differ; check by download"
+ }
+]

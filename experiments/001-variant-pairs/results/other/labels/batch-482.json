@@ -1,0 +1,37 @@
+[
+ {
+  "a": "sX2mAw0nVMI",
+  "b": "Z_hbYPgZNhQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song and animation, same length; frames at 1/4-1/2 show different moments, likely cut or shifted differently"
+ },
+ {
+  "a": "u-3tYG7A_yY",
+  "b": "Z_hbYPgZNhQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail/title differ"
+ },
+ {
+  "a": "aw6Z5NoAIL0",
+  "b": "Z_hbYPgZNhQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song and animation, same length; frames at 1/4-1/2 show different moments, likely cut or shifted differently"
+ },
+ {
+  "a": "jGEpa8UwrCw",
+  "b": "Z_hbYPgZNhQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song and animation, same length; frames at 1/4-1/2 show different moments, likely cut or shifted differently"
+ },
+ {
+  "a": "z_ZWeNgMai8",
+  "b": "Z_hbYPgZNhQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail/title differ"
+ }
+]

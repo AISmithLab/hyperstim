@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Oa-XMBmaEq0",
+  "b": "s5ZbxWRB2tw",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same rain shots of the boy (arms out, hand, close-up); same look"
+ },
+ {
+  "a": "Oa-XMBmaEq0",
+  "b": "82yxx4bRQP0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots (boy arms out, wet hand, close-up); only logo and thumbnail differ"
+ },
+ {
+  "a": "6ajdQt9A5ME",
+  "b": "PQNRdYVWV2s",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "shared characters but B shows baby with purple elephant and pink wolf; different shots"
+ },
+ {
+  "a": "6ajdQt9A5ME",
+  "b": "IlB44xhyDWw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; B baby with boo boo, orange creature, bee in garden; different animation"
+ },
+ {
+  "a": "bA-JjoiS7ZE",
+  "b": "IeDdD7ATYGA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family; A robot bunny, B bee and pink-haired girl; different shots"
+ },
+ {
+  "a": "Oa-XMBmaEq0",
+  "b": "moJSLGoa0KY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; A boy in rain, B pink robot elephant at window"
+ },
+ {
+  "a": "Zqaes0Bcn_g",
+  "b": "6_GMahP5bk8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same farmer boy; A sheep and bird, B butterfly and robot; different shots"
+ },
+ {
+  "a": "l4U_IkIB0b0",
+  "b": "Zqaes0Bcn_g",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same farmer boy; A dog and robot fox in barnyard, B running, sheep, bird"
+ },
+ {
+  "a": "gj-wU-7Cb5s",
+  "b": "PQNRdYVWV2s",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "A robot elephant on tracks, fox, ostrich; B baby with purple elephant, pink wolf; different shots"
+ },
+ {
+  "a": "bA-JjoiS7ZE",
+  "b": "An51Is9a624",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family; A robot bunny, B pink-haired girl and red bear; different animation"
+ }
+]

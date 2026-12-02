@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ILltq8_ry4I",
+  "b": "oC6RaUSok20",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "phonics series, letter H vs letter I"
+ },
+ {
+  "a": "PVEY3C7yelA",
+  "b": "_-I22DdxgnU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "finger family series, different family member and colors"
+ },
+ {
+  "a": "wJ234TMkZ0M",
+  "b": "7QOTYt2SeqE",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same Ants Go Marching scene, different verse (5 vs 7)"
+ },
+ {
+  "a": "wgwsmc7UspM",
+  "b": "qhsCAqpmasI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song and characters, different shots"
+ },
+ {
+  "a": "qAthKHHv6i0",
+  "b": "16kSNeSComA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "name-song series, different character"
+ },
+ {
+  "a": "Ry68RA5NubM",
+  "b": "8zFCHw3C3kY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same unicorn shots; B adds text overlay and a HAPPY HORSE title card"
+ },
+ {
+  "a": "O8WGy3yC0MY",
+  "b": "fQKyMqxwbzw",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song; B cockroach in skirt on pink, different poses; ring shot shared"
+ },
+ {
+  "a": "8f_S0MLELIs",
+  "b": "Lqff4MCiYxk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same horse-cart scene, different shots/verse"
+ },
+ {
+  "a": "r2G6YOqb3VE",
+  "b": "PVEY3C7yelA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "finger family series, sister vs auntie"
+ },
+ {
+  "a": "HBuHwaw1z-Y",
+  "b": "BN2sIZmg1yQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "guess-the-animal box series, different animal"
+ }
+]

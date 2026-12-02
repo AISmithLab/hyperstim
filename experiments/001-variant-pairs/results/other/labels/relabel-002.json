@@ -1,0 +1,12 @@
+[
+ {"a": "hiqOz2YnXew", "b": "ZDvv0zD-Kdk", "label": "same-song", "confidence": 0.55, "note": "same Veggie Dance remix; A is a dark leafy visualizer, B a cartoon girl in garden clip"},
+ {"a": "fxYxZDptvcc", "b": "7QxqrPCsfFA", "label": "re-skin", "confidence": 0.6, "note": "same number-tracing grid and hand writing, same length; black numbers recolored rainbow"},
+ {"a": "TDcWtlscBL0", "b": "Xh0929UR0dU", "label": "same-song", "confidence": 0.6, "note": "same song and title; different toy footage (orange excavator and tire vs yellow excavator and real digger)"},
+ {"a": "Xh0929UR0dU", "b": "vBuIlnLvKfQ", "label": "same-song", "confidence": 0.6, "note": "same song and title; different toy footage (yellow excavator vs orange excavator, tire, hard hat)"},
+ {"a": "ngvQ41KdhgY", "b": "4uEcD5kFeD0", "label": "re-skin", "confidence": 0.5, "note": "same characters shot at 1/2; food verse shots swapped (burritos box vs green lunchbox, veggies vs dancing burritos)"},
+ {"a": "ngvQ41KdhgY", "b": "_xjUR-yfN60", "label": "re-skin", "confidence": 0.5, "note": "same characters shot at 1/2; food verse shots swapped (toast, dancing burritos instead of burritos box, veggies)"},
+ {"a": "ngvQ41KdhgY", "b": "cBbSKwzKDig", "label": "re-skin", "confidence": 0.5, "note": "same characters shot at 1/2; food verse shots swapped (toast, dancing burritos instead of burritos box, veggies)"},
+ {"a": "ngvQ41KdhgY", "b": "jrXkEwUfgN8", "label": "re-skin", "confidence": 0.5, "note": "same characters shot at 1/2; food verse shots swapped (toast, dancing burritos instead of burritos box, veggies)"},
+ {"a": "ilAVK4L6EqQ", "b": "YFB9jjQIe10", "label": "re-skin", "confidence": 0.6, "note": "ducks and monster truck shots identical; dinosaur verse swapped for balloon helicopter"},
+ {"a": "ilAVK4L6EqQ", "b": "d04ziGXX2sI", "label": "re-skin", "confidence": 0.6, "note": "ducks and monster truck shots identical; dinosaur verse swapped for balloon helicopter"}
+]

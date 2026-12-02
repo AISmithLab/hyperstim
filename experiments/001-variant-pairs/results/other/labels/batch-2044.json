@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CgbNhYRL6kE",
+  "b": "c2k5vwDCZKk",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "rm71q8xykMc",
+  "b": "G24BrQwaEi0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "rm71q8xykMc",
+  "b": "c2k5vwDCZKk",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "j3G2OuW-5OU",
+  "b": "G24BrQwaEi0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "2ZGdOoiGa8o",
+  "b": "GTCbyOcBzeQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "CgbNhYRL6kE",
+  "b": "GTCbyOcBzeQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "FHL_aDKkngw",
+  "b": "GTCbyOcBzeQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "xCyenX5TWQs",
+  "b": "GTCbyOcBzeQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "rm71q8xykMc",
+  "b": "GTCbyOcBzeQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "j3G2OuW-5OU",
+  "b": "GTCbyOcBzeQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6gYtbj5Gui8",
+  "b": "slIsSWDkZfY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; only title and thumbnail differ"
+ },
+ {
+  "a": "YztyofbUMV8",
+  "b": "CywTDFh4zL8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "different episode compilations; B adds a rain episode, frames shown differ"
+ },
+ {
+  "a": "HG1JBbYuJVc",
+  "b": "yw_ELZJgZUE",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Christmas compilations with different frames; may share the cards episode"
+ },
+ {
+  "a": "apuGSJrjQQA",
+  "b": "MW-3dQ38Wy0",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "different episode compilations, B adds Library episode; frames differ"
+ },
+ {
+  "a": "REga42ff4tg",
+  "b": "oBH40q1q8Pc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "3/4 circus tent frame identical; other frames differ, B adds Playhouse episode"
+ },
+ {
+  "a": "YztyofbUMV8",
+  "b": "z6Xrh0SRbvE",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "different compilations; B adds a rain episode, frames differ"
+ },
+ {
+  "a": "iIPMskjhb4U",
+  "b": "t_dpJnGUisI",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "different episode compilations, B adds Bus episode; frames differ"
+ },
+ {
+  "a": "iIPMskjhb4U",
+  "b": "lnQZs_vzfQg",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "different episode compilations, B adds Bus episode; frames differ"
+ },
+ {
+  "a": "lm2wMATULPI",
+  "b": "oBH40q1q8Pc",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Playhouse compilation vs Harvest and Playhouse; frames differ"
+ },
+ {
+  "a": "-KnYEST-0vI",
+  "b": "XrlLG5g5yio",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 frames identical, 1/4 differs; B 20 s shorter, likely cut"
+ }
+]

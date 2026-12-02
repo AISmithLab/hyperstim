@@ -1,0 +1,37 @@
+[
+ {
+  "a": "uZwK3eWwEUQ",
+  "b": "GafVffqmBp0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "flip-along books, different books"
+ },
+ {
+  "a": "TEg-ddWt5ac",
+  "b": "hhDd6oUZ_RE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same author series, different books"
+ },
+ {
+  "a": "9zjOlGbl6L4",
+  "b": "to8D_62yug4",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different block toys"
+ },
+ {
+  "a": "2UHLC-9rCtM",
+  "b": "Xd2CMO-FGlw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Lea Michele short, different crop and length"
+ },
+ {
+  "a": "Pv1P0j2bktU",
+  "b": "SqHEVNtX6NA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "election shorts, different content"
+ }
+]

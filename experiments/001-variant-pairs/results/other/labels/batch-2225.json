@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Zc8QSDsLRsI",
+  "b": "pWwXL6maB30",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "0B4-KcGtusw",
+  "b": "pWwXL6maB30",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "3DgVfAVZNrQ",
+  "b": "JqS5Ffeg8fY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "OsLPolH2N_o",
+  "b": "pWwXL6maB30",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "Zc8QSDsLRsI",
+  "b": "OsLPolH2N_o",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "gaAWTtplfH4",
+  "b": "IWGjSqDJ1lk",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same title and topic; A blue gumball machine with color names, B white set with bursting balls"
+ },
+ {
+  "a": "Zc8QSDsLRsI",
+  "b": "0B4-KcGtusw",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "both open with a similar number-house toy, wooden vs colored texture; rest differs"
+ },
+ {
+  "a": "0B4-KcGtusw",
+  "b": "3DgVfAVZNrQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "Zc8QSDsLRsI",
+  "b": "3DgVfAVZNrQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "OsLPolH2N_o",
+  "b": "3DgVfAVZNrQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "29AXowKJ9t0",
+  "b": "4lGtLpBxJ7k",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots at 1/4 and 1/2, different scene at 3/4 (kitchen vs classroom); likely ending changed"
+ },
+ {
+  "a": "AbXnFS225z4",
+  "b": "cnT2ohOJxos",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "XBz_TRCK4uM",
+  "b": "WoObgPw02KI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same thumbnail"
+ },
+ {
+  "a": "0SR3XF3--gI",
+  "b": "oWRb2ws0YgA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same scenes but frames differ in moment; 3/4 shot differs (bunny close-up vs playground); maybe shots cut differently"
+ },
+ {
+  "a": "u6xsB-GWZUU",
+  "b": "oWRb2ws0YgA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 1/2 same scenes; 3/4 differs (bunny close-up vs playground wide shot)"
+ },
+ {
+  "a": "avYRYxEpfKc",
+  "b": "F8PICbAHdus",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same title and thumbnail; only the 1/2 shot shared, other frames differ"
+ },
+ {
+  "a": "4NFNL9TEzsw",
+  "b": "kkWu44k24GI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "zTf6sNnlYfs",
+  "b": "8K_Es0rooIQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 1/2 identical; 3/4 differs (angry girl vs cupboard shot)"
+ },
+ {
+  "a": "4xfbtzk0_BM",
+  "b": "scBn8YPEjhA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "6dFmTdG61G4",
+  "b": "8-NDIyHfa8w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same quiz/song template, different song (mommy vs superhero daddy)"
+ }
+]

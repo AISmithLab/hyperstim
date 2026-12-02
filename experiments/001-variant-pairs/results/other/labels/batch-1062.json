@@ -1,0 +1,72 @@
+[
+ {
+  "a": "51m_GH1cjBQ",
+  "b": "Gy76WZnEJRU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "z7_R_dQ2PCM",
+  "b": "MYfmNWvNz0A",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Moana yoga short: same presenter footage in most frames, 57s vs 63s, likely recut with added shots"
+ },
+ {
+  "a": "R5G16UxAgog",
+  "b": "Mk44bBayu98",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "NrVQMYuUh5k",
+  "b": "y9vNkBBaOvg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "-6A_VK3-NzE",
+  "b": "my6s9t3itK8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Dancing leopard pose short: same footage and poses, 61s vs 69s, shots in different order or added"
+ },
+ {
+  "a": "PEmYvbCx8Q8",
+  "b": "RE-3U1vaykU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Zen Den app previews: same cloud set and thumbnail layout, different topic"
+ },
+ {
+  "a": "a5f3OPnxxAk",
+  "b": "ll_1jz3AZUk",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "listening game: same set and presenter; B much longer (161s) with app promo end"
+ },
+ {
+  "a": "jaI3HL47yao",
+  "b": "sStysu_LFAg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "My Little Pony shorts: same set and costume, B shares the yoga scene but adds talk"
+ },
+ {
+  "a": "Mk44bBayu98",
+  "b": "MwkTE1wgmV4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "kuQHDIIsO8U",
+  "b": "Mk44bBayu98",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ }
+]

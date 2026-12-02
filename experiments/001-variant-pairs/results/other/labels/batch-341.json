@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fD2lrwyduh4",
+  "b": "64uELV5VpSU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout"
+ },
+ {
+  "a": "eMx4VMDbEZg",
+  "b": "64uELV5VpSU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout"
+ },
+ {
+  "a": "6FMCvT8Wi6M",
+  "b": "vxs3TIiYKCA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same thumbnail and clips (broccoli, sweet corn), but letters reach different points at 1/4 and 1/2; timing or order changed"
+ },
+ {
+  "a": "kupwN2f9abo",
+  "b": "6_zmWW4aIf0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only the last caption looks cut short"
+ },
+ {
+  "a": "tGH_x3n4X1U",
+  "b": "6bNjUdXZOsk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout"
+ },
+ {
+  "a": "77QG6D_Gz5U",
+  "b": "sIfUd3Fr9Ks",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same clips and frames at 1/2 and 3/4; at 1/4 one shows a recap grid, other a single letter"
+ },
+ {
+  "a": "aRrhxw89xtc",
+  "b": "787A9JI5BRc",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same flower ABC template and thumbnail, but different flowers per letter and different timing"
+ },
+ {
+  "a": "Dwbz2YnhJv4",
+  "b": "787A9JI5BRc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout"
+ },
+ {
+  "a": "Dtf8215UhxY",
+  "b": "7D1efLMYbtE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout"
+ },
+ {
+  "a": "ZmG5X1yuTrc",
+  "b": "7URA1Wu16OQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames throughout"
+ }
+]

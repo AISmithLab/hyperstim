@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ldxZYGoAyDA",
+  "b": "qleWW7LGxiQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same episode compilation, same length; 1/2 and 3/4 frames identical, 1/4 shows a different scene"
+ },
+ {
+  "a": "sPUSnqbV_IY",
+  "b": "ushL6zFSpVE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same length; 1/2 and 3/4 identical, 1/4 same camper scene at a slightly different moment"
+ },
+ {
+  "a": "FeawLFn_8Jo",
+  "b": "MFRbD2ZUZAE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody shorts cut from different classic episodes"
+ },
+ {
+  "a": "EJBRmuhotmA",
+  "b": "fgR1iN9sk0A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody shorts: Wally astronaut vs Woody lab scene"
+ },
+ {
+  "a": "jyN-02cEg5E",
+  "b": "Qtid8zJAQgo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody shorts, different episodes"
+ },
+ {
+  "a": "AA85u8HND_c",
+  "b": "8S_M7kP9_X8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody shorts, different episodes"
+ },
+ {
+  "a": "xyP6jNgrZ2A",
+  "b": "LkvkWTYaqOk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same title and length but 1/2 and 3/4 frames differ completely; possibly episodes reordered or swapped"
+ },
+ {
+  "a": "zKwn3yxkvVo",
+  "b": "jnM1YBJqEqE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same length; 1/2 identical, 1/4 and 3/4 same scenes at slightly shifted moments"
+ },
+ {
+  "a": "XLmEEOslpJo",
+  "b": "vr8eILuitzU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same length; 1/4 and 1/2 identical, 3/4 differs (episode swapped?)"
+ },
+ {
+  "a": "vZe-bN0d-2c",
+  "b": "peBpp9-g8p0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Woody shorts: shark vs sheriff"
+ }
+]

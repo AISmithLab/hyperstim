@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Mr3_qseSZSQ",
+  "b": "kc7nyIsiyTU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Om Nom Stories episodes"
+ },
+ {
+  "a": "FbVojnTtPkY",
+  "b": "UBeXTzs7chM",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Same Strange Delivery frames; B 16s longer, likely added end screen or segment"
+ },
+ {
+  "a": "UBeXTzs7chM",
+  "b": "errevtM_vWc",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Same Strange Delivery frames; A 16s longer, likely added end screen or segment"
+ },
+ {
+  "a": "FbVojnTtPkY",
+  "b": "Jkd-5DUYxB0",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Same Strange Delivery footage; B 16s longer, frames shifted"
+ },
+ {
+  "a": "Mr3_qseSZSQ",
+  "b": "PDSMQp6Hmnw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Om Nom Stories episodes"
+ },
+ {
+  "a": "kc7nyIsiyTU",
+  "b": "pLsOynzS-jk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Om Nom Stories episodes"
+ },
+ {
+  "a": "FbVojnTtPkY",
+  "b": "6bZlTQ3agGg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Strange Delivery episode, identical frames; thumbnail differs"
+ },
+ {
+  "a": "Jkd-5DUYxB0",
+  "b": "errevtM_vWc",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Same Strange Delivery footage; A 16s longer, frames shifted"
+ },
+ {
+  "a": "pLsOynzS-jk",
+  "b": "Tn7EwE580SI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Om Nom Stories episodes"
+ },
+ {
+  "a": "pLsOynzS-jk",
+  "b": "WqdAyEwJKOk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Om Nom Stories episodes"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "a": "jpPq9NvrDKI",
+  "b": "GbUNmF2oX5Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Finger Family song with different characters (fish vs bear), shared intro card"
+ },
+ {
+  "a": "RdrVKHtVJ58",
+  "b": "OrGKUHYb014",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Alphabet Journey F-J vs P-T, shared intro and end screen, different letters"
+ },
+ {
+  "a": "Wq-SyzL_yfI",
+  "b": "V9p-NnfkEVI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Part 3 vs Part 2 of same story, different scenes"
+ }
+]

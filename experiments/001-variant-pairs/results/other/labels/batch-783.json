@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rel8pw3E1sM",
+  "b": "5mfusM0ghK0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans series, different songs (ambulance vs garden bugs)"
+ },
+ {
+  "a": "IC_NLeKIZHA",
+  "b": "BzCEC4BJtbU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, archery vs bowling, different episode on the shared series template, different content"
+ },
+ {
+  "a": "A47OoRzA0ZQ",
+  "b": "G51aQ49P9Eg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "two Jumblikans feelings songs, different animation"
+ },
+ {
+  "a": "iAEPay2OA5Q",
+  "b": "tusiVgvN_pE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Wheels short: thumb, 1/4, 1/2 frames match; 3/4 shot differs (slide vs Humpty walking)"
+ },
+ {
+  "a": "xUiZdSZrygs",
+  "b": "IC_NLeKIZHA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, balloon vs archery"
+ },
+ {
+  "a": "DJhSNM_SFCo",
+  "b": "swyEV_CwOOE",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "seat belt song, other part with different scenes"
+ },
+ {
+  "a": "pg-uR2xFie0",
+  "b": "_uLGoC4jbrg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "football challenge vs challenge 2, different shots"
+ },
+ {
+  "a": "MMQx6ikEvA8",
+  "b": "yFN3OeOyZu0",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same Johny Johny healthy food song, different animation and characters"
+ },
+ {
+  "a": "_uLGoC4jbrg",
+  "b": "BzCEC4BJtbU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, football vs bowling"
+ },
+ {
+  "a": "18BL07vgwnA",
+  "b": "kuKmUG6J4x0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "two Jumblikans feelings songs, different animation"
+ }
+]

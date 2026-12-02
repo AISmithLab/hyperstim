@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9KZEijLsw9M",
+  "b": "SE9-VjahXUY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Positive vs negative versions of same lesson; same characters, different sentences"
+ },
+ {
+  "a": "UIDXP1zx6HI",
+  "b": "B86cE7vSb40",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "French vs Korean lesson; same video in another language"
+ },
+ {
+  "a": "VzWFrQ7CN4A",
+  "b": "R0xmS_k27W0",
+  "label": "re-skin",
+  "confidence": 0.8,
+  "note": "Same animation and poses; bus recolored black vs brown"
+ },
+ {
+  "a": "mC9k2FY72jU",
+  "b": "R0xmS_k27W0",
+  "label": "re-skin",
+  "confidence": 0.8,
+  "note": "Same animation and poses; bus recolored blue vs brown"
+ },
+ {
+  "a": "VzWFrQ7CN4A",
+  "b": "y07kUkafxos",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "Same animation; bus black vs white, B's 3/4 shows end screen"
+ },
+ {
+  "a": "eAM8H1HtcvU",
+  "b": "y07kUkafxos",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "Same animation; bus purple vs white, B's 3/4 shows end screen"
+ },
+ {
+  "a": "mC9k2FY72jU",
+  "b": "eAM8H1HtcvU",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "Same animation and poses; bus recolored blue vs purple"
+ },
+ {
+  "a": "mC9k2FY72jU",
+  "b": "y07kUkafxos",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "Same animation; bus blue vs white, B's 3/4 shows end screen"
+ },
+ {
+  "a": "SqoHNJFhFAU",
+  "b": "R0xmS_k27W0",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Green version framed differently with captions and end card; brown bus otherwise same song"
+ },
+ {
+  "a": "SqoHNJFhFAU",
+  "b": "y07kUkafxos",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Green version framed differently with captions; white bus; same song, layout may differ"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qFED7e0efRA",
+  "b": "8PC12H3A818",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same storybook short; first frames identical, B is 8s longer with an added 'OOPH!' page at the end"
+ },
+ {
+  "a": "GB4PC2oCmmI",
+  "b": "IYTDR7HO4Vc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "shorts from the same Leo book, different pages and text"
+ },
+ {
+  "a": "3UDqx4OQoMk",
+  "b": "E2qM_PQET1I",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "short cut from the full read-aloud; same title card and leaf-on-hill shot"
+ },
+ {
+  "a": "R6DJnlkE6W8",
+  "b": "8q1uM0DfIIM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "word-list shorts on one format: physics words vs opposites, different art"
+ },
+ {
+  "a": "sLMpPUS1KAA",
+  "b": "plc5x5BUoCE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Halloween storybook shorts on one blurred-frame format; different books and pages"
+ },
+ {
+  "a": "ns_xg5fmpfU",
+  "b": "_3sKp6_gA_w",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "short cut from the full read-aloud; same title art and roller coaster 'Here!' page"
+ },
+ {
+  "a": "3_-1M8eLa3o",
+  "b": "Bp_kTP3H5BM",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different books: digger story vs shapes"
+ },
+ {
+  "a": "h8Wu7-XfbTY",
+  "b": "QPDpD_625Pk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "arts and crafts series with same hosts and set; plant pot vs mitten craft"
+ },
+ {
+  "a": "xerWaQkMcoQ",
+  "b": "hHPHv1U8rtE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same topic and short format, but storybook dragon pages vs purple text card with lanterns"
+ },
+ {
+  "a": "WYv2tELlErg",
+  "b": "QPDpD_625Pk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "arts and crafts series with same hosts and set; sock puppet vs mitten craft"
+ }
+]

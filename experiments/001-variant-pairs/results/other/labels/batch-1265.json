@@ -1,0 +1,37 @@
+[
+ {
+  "a": "o9XgLY9I9G0",
+  "b": "2PpQfCpMC4Q",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "ll2BfxSiZXM",
+  "b": "hajAeDN1VqU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy series template, different character and content"
+ },
+ {
+  "a": "iVhfrf0rFYA",
+  "b": "03qCftz4Py8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy series template, different character and content"
+ },
+ {
+  "a": "iVhfrf0rFYA",
+  "b": "hajAeDN1VqU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy series template, different character and content"
+ },
+ {
+  "a": "03qCftz4Py8",
+  "b": "ll2BfxSiZXM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy series template, different character and content"
+ }
+]

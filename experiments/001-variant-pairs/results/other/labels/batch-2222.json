@@ -1,0 +1,72 @@
+[
+ {
+  "a": "c0Sp3LTEM2w",
+  "b": "9tEexGfoGN0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames and length; only thumbnail and title differ"
+ },
+ {
+  "a": "v--_uIbRsRE",
+  "b": "9dOrtzORTic",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same egg/dragon shots and length; dragon pose differs slightly at 1/2, check"
+ },
+ {
+  "a": "liUewFAXaLc",
+  "b": "3d2VX8D4TJQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song; shared hands shot, but B shows different girl/eating shots and is 4s longer"
+ },
+ {
+  "a": "d_acjzBVHpA",
+  "b": "5Rh28X-AjUk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same baboon song; B mostly new tree scene with many baboons instead of crocodile/giraffe shots"
+ },
+ {
+  "a": "TwE0vKaYvqk",
+  "b": "j7FeIZU1_6M",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same toothbrush song; B has germ monster and teeth shots, A family brushing; little shared"
+ },
+ {
+  "a": "ye8dE0ql2hA",
+  "b": "clCc4_2DKsU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same baboon, crocodile, giraffe shots but at different positions; possibly reordered or different intro"
+ },
+ {
+  "a": "AGvcCIy8kY8",
+  "b": "-U6jUQT4hIo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same baboon, crocodile, giraffe shots at different positions; possibly reordered or different intro"
+ },
+ {
+  "a": "KgEkZ43h1qI",
+  "b": "-DBOp1Gqa2Q",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song; A baby with bowl, B baby covered in chocolate and kids; different shots"
+ },
+ {
+  "a": "c0Sp3LTEM2w",
+  "b": "21WQWLSnHZM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same ant song; A car/bowl/hair dryer shots, B ants at socket and jam toast; B shorter"
+ },
+ {
+  "a": "21WQWLSnHZM",
+  "b": "9tEexGfoGN0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same ant song; A ants at socket and jam toast, B car/bowl/hair dryer shots"
+ }
+]

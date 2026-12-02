@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YM4VFkfXnvo",
+  "b": "kxoWLmK9IN0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same lyrics at same timing but different shots and scenes (park, chalkboard vs living room, door)"
+ },
+ {
+  "a": "3UHkskaiV98",
+  "b": "PSP41rFG1rs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all three frames identical incl. captions; only thumbnail and title differ"
+ },
+ {
+  "a": "8NZsU4k-lko",
+  "b": "vsVhkL2lyGM",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song length; different scenes (pink-wall room, mommy with cake vs wood-floor room)"
+ },
+ {
+  "a": "oPAHxWBh8RE",
+  "b": "G0uDB8xKg_0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/4 and 1/2 identical; 3/4 differs (bandaged hand vs doctor kit), some shots swapped"
+ },
+ {
+  "a": "VgLZ2IVU1G8",
+  "b": "qOeDfAfsZIk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title differs"
+ },
+ {
+  "a": "xjRhDD3MCEE",
+  "b": "D9hiPTEznf0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared shots (doctor baby with toys) at different positions; bed scene added, captions missing in B"
+ },
+ {
+  "a": "ZBp-sa_t9bw",
+  "b": "mknWHWrGSYg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical incl. captions; new thumbnail"
+ },
+ {
+  "a": "JQnYIEiVCqo",
+  "b": "cXbqy32ie9Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title differs"
+ },
+ {
+  "a": "x5DBKP0bU0E",
+  "b": "LLEkVrJNhj4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 1/2 identical; 3/4 differs (crib vs ice-pack shot), possibly a swapped shot"
+ },
+ {
+  "a": "psdL8W9pMQE",
+  "b": "n_5msNJLb4M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs (sick vs peekaboo) in the same Nina and Nico series"
+ }
+]

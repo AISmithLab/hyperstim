@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_J0Ms2Lqb74",
+  "b": "8z2Jy9YnXL4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "_UF9vWmOjWU",
+  "b": "XYAKRyqxuXE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same short; 1/4 frame slightly different pose, rest identical"
+ },
+ {
+  "a": "ioJlAXaUcFk",
+  "b": "M_FNpq6lR9E",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "MqkAUjjgTlI",
+  "b": "qbtQmb-qcSc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames except one end-card/logo frame; otherwise unchanged"
+ },
+ {
+  "a": "N7m7nCuUM54",
+  "b": "LzTCsruIwhA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "23gn8Px0jJA",
+  "b": "pjnk_BhRonY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "CD5UL59WqxA",
+  "b": "R7RyuoKA1jo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames except one end-card/logo frame; otherwise unchanged"
+ },
+ {
+  "a": "NEkMK9GdPiI",
+  "b": "M_FNpq6lR9E",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ },
+ {
+  "a": "QrhDMu3CJaU",
+  "b": "qbtQmb-qcSc",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames except one end-card/logo frame; otherwise unchanged"
+ },
+ {
+  "a": "VYnMoRxS_CM",
+  "b": "zXKaliHU6v8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images match; same video uploaded again"
+ }
+]

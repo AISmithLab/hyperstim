@@ -1,0 +1,44 @@
+[
+ {
+  "a": "_tCJaeAJ6Dg",
+  "b": "k46-yuPGL-s",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length; 1/4 and 3/4 shots match, middle shot differs; maybe retitled copy with a patched scene"
+ },
+ {
+  "a": "JsIHUGi287g",
+  "b": "8MwuQn2vih8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same 25s short; paint-mixing shots mostly match, one color shot (orange vs green) differs"
+ },
+ {
+  "a": "3X2UUwAiqrU",
+  "b": "hKWVpYz67DM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same length, all three frames identical; only thumbnail and title changed"
+ },
+ {
+  "a": "qs1klq1Kn50",
+  "b": "qvLjIQ98fzY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same length but frames all differ: winter yeti ice cream vs indoor ice cream episode"
+ },
+ {
+  "a": "nmmGhK_vlvE",
+  "b": "ottFeR4HooA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes of the series, shared intro and playroom set"
+ },
+ {
+  "a": "7ptKtpahukA",
+  "b": "cal-Fgpek-U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes: magic cave vs pillow fort, shared intro and set"
+ }
+]

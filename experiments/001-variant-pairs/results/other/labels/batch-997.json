@@ -1,0 +1,8 @@
+[
+ {"a": "NgT32rcsO2A", "b": "Xaq5TpIVC_o", "label": "unrelated", "confidence": 0.8, "note": "different cake shorts, different shots"},
+ {"a": "vNW8VS63kKs", "b": "lYRGFTKfnlI", "label": "unrelated", "confidence": 0.8, "note": "different scenes and content"},
+ {"a": "JLEjMibqqzs", "b": "6n8ylVGXgps", "label": "unrelated", "confidence": 0.8, "note": "different scenes and content"},
+ {"a": "JLEjMibqqzs", "b": "Nnzqg3UOY5U", "label": "unrelated", "confidence": 0.8, "note": "school vs doctor, different shots"},
+ {"a": "NsTSVYhjLp0", "b": "Nnzqg3UOY5U", "label": "unrelated", "confidence": 0.75, "note": "dentist vs doctor, different shots"},
+ {"a": "Q4GdJ_hwr38", "b": "EPH2WRydry4", "label": "unrelated", "confidence": 0.8, "note": "different cake shorts, different shots"}
+]

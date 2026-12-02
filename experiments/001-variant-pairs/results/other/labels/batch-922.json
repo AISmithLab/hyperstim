@@ -1,0 +1,72 @@
+[
+ {
+  "a": "T0pBzw_5-fY",
+  "b": "xgZ3lcnqIi0",
+  "label": "new-intro",
+  "confidence": 0.55,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); 3/4 frame matches, others differ"
+ },
+ {
+  "a": "cg3qvdmHpmY",
+  "b": "otvX6_gpNX0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length; 1/2 and 3/4 identical, thumbnail and 1/4 shot differ; maybe a shot swapped"
+ },
+ {
+  "a": "SB7BwrdZYJc",
+  "b": "cg3qvdmHpmY",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Same thumbnail but different animation: water park vs indoor rubber-duck scenes"
+ },
+ {
+  "a": "jU4dP2YVUQc",
+  "b": "3PcrLXKnrjI",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); 1/4 and 1/2 frames match, 3/4 differs"
+ },
+ {
+  "a": "IG1IvPr02yk",
+  "b": "FGBuZMiE_ic",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Same song, different animation: indoor/beach ducks vs water park; different thumbnail"
+ },
+ {
+  "a": "VWVyk9YaGW8",
+  "b": "hWz_OsebYwE",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ },
+ {
+  "a": "dbVnp_bPrj4",
+  "b": "hWz_OsebYwE",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); frames all differ, could be timing offset or re-cut"
+ },
+ {
+  "a": "Wn53KYVB2OE",
+  "b": "k1wLlpTx2qM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same thumbnail, different animation: park/playground cow vs beach scenes"
+ },
+ {
+  "a": "jU4dP2YVUQc",
+  "b": "fJ495xnc5fg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Two different Are You Sleeping animations: house/crib vs kitchen/chick door"
+ },
+ {
+  "a": "-wkxPXnxjv4",
+  "b": "R4dYOU7eLCE",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "Same thumbnail and song, B ~5 s shorter (intro likely cut); 1/2 frame matches, 1/4 similar"
+ }
+]

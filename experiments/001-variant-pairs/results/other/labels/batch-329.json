@@ -1,0 +1,11 @@
+[
+{"a": "V_YZVqdTQZA", "b": "JMKV3Oas1rs", "label": "re-edit", "confidence": 0.5, "note": "same insect ABC slideshow format and length, P praying mantis shared, but other letters' photos and timing differ; may be different picks"},
+{"a": "dGn1Vg_QeNw", "b": "KqbOpi_U9NM", "label": "re-skin", "confidence": 0.5, "note": "B shorter; same character grid seemingly with dark red tint and curtains; other shots unclear"},
+{"a": "zb0W12oDNEg", "b": "teIM-jU9MoM", "label": "same-song", "confidence": 0.6, "note": "same letter names song, different character designs and backgrounds"},
+{"a": "rCMwFxsRfbA", "b": "dGn1Vg_QeNw", "label": "same-song", "confidence": 0.6, "note": "same ABC song on stage, different character designs and scenes"},
+{"a": "93kbWUZ2E60", "b": "gZoQmEZBs70", "label": "re-skin", "confidence": 0.55, "note": "same alphabet grid layout and faded letters, B adds colored laser lights; later frames differ, B longer"},
+{"a": "s9Qg-LvndKA", "b": "teIM-jU9MoM", "label": "same-song", "confidence": 0.55, "note": "similar repeated-letter pattern style, but different character designs and colors"},
+{"a": "93kbWUZ2E60", "b": "M1bFnr8ewZ0", "label": "re-skin", "confidence": 0.55, "note": "same alphabet grid and faded background letters, B on red curtain backdrop; other shots differ, B longer"},
+{"a": "rCMwFxsRfbA", "b": "RkH1p4aLbh8", "label": "same-song", "confidence": 0.55, "note": "same grid layout of A-Z, but different character designs; red curtain vs purple laser background"},
+{"a": "Zq66nvsRQMw", "b": "PLWdCcjSsxo", "label": "same-song", "confidence": 0.5, "note": "both ABC shorts on red curtain, different letters and character designs shown"}
+]

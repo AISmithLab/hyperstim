@@ -1,0 +1,23 @@
+[
+ {
+  "a": "gGZkTQCjD4c",
+  "b": "y5d17H759_U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 match; at 1/4 A shows logo card, B a scene; new thumbnail"
+ },
+ {
+  "a": "leTUbSm0RaY",
+  "b": "7hN43UOjBUI",
+  "label": "new-intro",
+  "confidence": 0.5,
+  "note": "same animation; 3/4 A shows subscribe card, B a new mom scene; new thumbnail"
+ },
+ {
+  "a": "tfxHQe940Rc",
+  "b": "SeD-VyZeOOk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; new thumbnail"
+ }
+]

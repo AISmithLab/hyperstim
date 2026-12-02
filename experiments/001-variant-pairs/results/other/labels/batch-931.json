@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Wvpucqg6t3w",
+  "b": "ad0tGKM6bqk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same opening shots at thumb, 1/4, 1/2; ending differs (playground vs beach), B 19 s shorter"
+ },
+ {
+  "a": "Ajplje-XPfI",
+  "b": "6srp31dnkrc",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same frog thumbnail and song, but frames show different shots and scenes"
+ },
+ {
+  "a": "Ajplje-XPfI",
+  "b": "R12x3Nn1b2Y",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same frog thumbnail and song, mostly different animation in all frames"
+ },
+ {
+  "a": "8TYNVBdT0JU",
+  "b": "97lCKfrR6zs",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 differs (beach chair vs jungle kids), B 8 s shorter"
+ },
+ {
+  "a": "ysv2VyIPqwA",
+  "b": "-4zjicuNY0Q",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, same length"
+ },
+ {
+  "a": "97lCKfrR6zs",
+  "b": "6xD3f7K2aj4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Lola Cow part 1 vs part 2: same characters, different scenes"
+ },
+ {
+  "a": "GHWvpMaT4ag",
+  "b": "97lCKfrR6zs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "part 2 vs part 1 share playground and meadow shots at shifted positions; other shots differ"
+ },
+ {
+  "a": "Wvpucqg6t3w",
+  "b": "E-x_8YbRoSQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail and kitchen setting, but frames show different shots"
+ },
+ {
+  "a": "c-PzhxUzNNM",
+  "b": "-RlHZLWq5GQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four frames identical, B 5 s shorter (end card)"
+ },
+ {
+  "a": "KMMPeRTrquE",
+  "b": "itmcBr8zlDw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bus song, set and lyrics; frames show different shots, possibly reordered or cut"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "alXxfyMeZE0",
+  "b": "Z8UfMjK96rc",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same length; 1/4 and 3/4 identical, 1/2 another JJ shot on the same lyric line, likely tiny offset"
+ },
+ {
+  "a": "Fr0fPkP6om8",
+  "b": "mkBCh9uaXeU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, frames identical; only title and thumbnail changed"
+ },
+ {
+  "a": "alXxfyMeZE0",
+  "b": "mkBCh9uaXeU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same length; 1/4 and 3/4 identical, 1/2 another JJ shot on the same lyric line, likely tiny offset"
+ },
+ {
+  "a": "Hh1DVK8U7ZQ",
+  "b": "1e10bjOzpDc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, frames identical; only title and thumbnail changed"
+ },
+ {
+  "a": "J6RvyRukBUk",
+  "b": "CjjXJdNFDG4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, frames identical; only title and thumbnail changed"
+ },
+ {
+  "a": "piR48F2Nl4Y",
+  "b": "mkBCh9uaXeU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song and shots at 3/4; A lacks the mid-video logo bumper and shows other shots at 1/4 and 1/2"
+ },
+ {
+  "a": "eAxQEbQPURg",
+  "b": "Hh1DVK8U7ZQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, frames identical; only title and thumbnail changed"
+ },
+ {
+  "a": "_9K5JgkLWuY",
+  "b": "58eaL4ZXq90",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, frames identical; only title and thumbnail changed"
+ },
+ {
+  "a": "CmQmVGqoNYk",
+  "b": "kTKeDmeUf8Y",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same length; 1/4 and 3/4 identical, 1/2 another JJ shot on the same lyric line, likely tiny offset"
+ },
+ {
+  "a": "U4nBcXvT7Sg",
+  "b": "eAxQEbQPURg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, frames identical; only title and thumbnail changed"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "KGPK6FmPS10",
+  "b": "xx54VU-sNEs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "Rff_yive6-Q",
+  "b": "1N03B97zjp4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Cash College episodes, same comic-panel template"
+ },
+ {
+  "a": "jio_tzaHiPg",
+  "b": "zF3IysUaWHI",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same shots (Bo with paper, Shakes close-up); only the iPad screen content swapped to a different show"
+ },
+ {
+  "a": "W97puvT06kI",
+  "b": "1cJe64cbnRw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "7dRbalN5Ygs",
+  "b": "jy_P22UK9b4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "BDfzGFyHtbg",
+  "b": "fPNlJXCDMPk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "8Fkf0hCXw0o",
+  "b": "8j-HygnnREY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same scene, commentator shot identical; referee and Shakes shots differ in order/cut"
+ },
+ {
+  "a": "-A4Y5cJc3KQ",
+  "b": "YuujldcQKK0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same freestyle footage and faces; A adds trading-card frames, shots in different order"
+ },
+ {
+  "a": "G9KZwywmuKQ",
+  "b": "s7YOGNZzt5Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different shorts/episodes of the same series, different scenes"
+ },
+ {
+  "a": "HiLLkIAm0Y0",
+  "b": "lntBW7M73_g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different parts of the livestream series"
+ }
+]

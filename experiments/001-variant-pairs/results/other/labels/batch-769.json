@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zUBavdqZ0tg",
+  "b": "AicRUeyYmv0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "21s workout-card shorts on one template; different exercise lists and counts on the card"
+ },
+ {
+  "a": "zUBavdqZ0tg",
+  "b": "mKACgNPWa0o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "21s workout-card shorts on one template; different exercise lists and counts on the card"
+ },
+ {
+  "a": "0Kp-bk7X_RE",
+  "b": "JgxuN2W8TqE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "21s workout-card shorts on one template; different exercise lists and counts on the card"
+ },
+ {
+  "a": "8TSCseg_NGg",
+  "b": "jI8biI600lk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "21s workout-card shorts on one template; different exercise lists and counts on the card"
+ },
+ {
+  "a": "tXJ9-KfOlaY",
+  "b": "3nkqKwITSm4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "21s workout-card shorts on one template; different exercise lists and counts on the card"
+ },
+ {
+  "a": "fNVdaUpUX5M",
+  "b": "HT6SrLta6zY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "21s workout-card shorts on one template; different exercise lists and counts on the card"
+ },
+ {
+  "a": "f-CvcLjFVbk",
+  "b": "HT6SrLta6zY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "21s workout-card shorts on one template; different exercise lists and counts on the card"
+ },
+ {
+  "a": "3Pd_7wReuRs",
+  "b": "q0gW04mQXtU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "21s workout-card shorts on one template; different exercise lists and counts on the card"
+ },
+ {
+  "a": "zDZAZNZTqlA",
+  "b": "5IHscxV9fGQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "21s workout-card shorts on one template; different exercise lists and counts on the card"
+ },
+ {
+  "a": "t8VKk3Ae8gE",
+  "b": "GMxR8THUdEQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "21s workout-card shorts on one template; different exercise lists and counts on the card"
+ }
+]

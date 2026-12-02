@@ -1,0 +1,51 @@
+[
+ {
+  "a": "DuCFeXRquUU",
+  "b": "S-ggtizpkP4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "brain break shorts compilations; share Go Bananas segment, rest differs"
+ },
+ {
+  "a": "Pc9GfMy43SM",
+  "b": "CxlZLVEYwuI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "superhero race series: same host and split-screen race, Sonic vs Superman content"
+ },
+ {
+  "a": "S-ggtizpkP4",
+  "b": "wroQYCXWxqs",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "brain break shorts; share Jump Up and Go Bananas segments, rest differs"
+ },
+ {
+  "a": "DuCFeXRquUU",
+  "b": "csoNheXi7FM",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "brain break shorts compilations with different segments"
+ },
+ {
+  "a": "S-ggtizpkP4",
+  "b": "4wGa7FsYx94",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "brain break shorts; share Mario Jump Up segment, rest differs"
+ },
+ {
+  "a": "uMV33TNeFXQ",
+  "b": "HlImCQ0F6l8",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "floor-is-lava series: dinosaur jungle vs ninja room, different shots"
+ },
+ {
+  "a": "WKR82pWGbeY",
+  "b": "EEJdGd6u8T0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Minecraft fitness run series: same host and HUD, different worlds"
+ }
+]

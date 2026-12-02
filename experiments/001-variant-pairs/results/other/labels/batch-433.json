@@ -1,0 +1,51 @@
+[
+ {
+  "a": "5O1tRV94zKk",
+  "b": "_RM8fqcSU1o",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same xylophone footage, B 4 s shorter with intro logo at different point; likely trimmed or re-cut"
+ },
+ {
+  "a": "TXQtUaJDsbs",
+  "b": "q6jXOkOghKI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames at all positions, same length; only thumbnail and title differ"
+ },
+ {
+  "a": "xbbPtbKd-Ps",
+  "b": "gHbX2b3QfVA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames and length; new thumbnail only"
+ },
+ {
+  "a": "C1hckr01e1c",
+  "b": "YDN1Aed06Lc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same frames, 65 vs 64 s; thumbnail text styling differs only"
+ },
+ {
+  "a": "0voe9G55lWY",
+  "b": "aB1Gxb-zLYs",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames and length; new thumbnail and title"
+ },
+ {
+  "a": "YDN1Aed06Lc",
+  "b": "WSfQJCccjd8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; thumbnail differs"
+ },
+ {
+  "a": "YDN1Aed06Lc",
+  "b": "QIahCi__4s8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length; thumbnail differs"
+ }
+]

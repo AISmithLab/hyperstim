@@ -1,0 +1,72 @@
+[
+ {
+  "a": "EW4m4EASdi8",
+  "b": "xGqzPoeOq-U",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Same lollipop finger family shots and look; B is 27 s vs 12 s, a longer version with added verses"
+ },
+ {
+  "a": "FIQlAXbI2vA",
+  "b": "LAh_U5FK7l4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same fruit shelf set and watermelon shot; B has a bowl scene, A a coconut close-up; 71 s vs 51 s"
+ },
+ {
+  "a": "GDjNSdYMMd0",
+  "b": "kEwMmYWYN3s",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same pop-it board animation, ball recolored red to green; A shows fire-truck transform, B end screen; check"
+ },
+ {
+  "a": "1HqZm9udktw",
+  "b": "aEK_47lqX6E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same finger family hand and set, different lollipop character (green mommy vs purple daddy)"
+ },
+ {
+  "a": "cDp20cujE_Q",
+  "b": "6-o8s06zqh0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same dancing-balls machine and girl; B adds girl close-up and fruit balls; may share shots"
+ },
+ {
+  "a": "aGi8nIPwdJc",
+  "b": "KLBPcCmcKIg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Identical spider and candy frames; A 4 s, B 10 s longer version"
+ },
+ {
+  "a": "zxID5CZLez4",
+  "b": "O-mVLiPnx5U",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same finger family hand template; A purple daddy lollipop, B green lollipop; 27 s vs 12 s"
+ },
+ {
+  "a": "-0Mt2B7gxdc",
+  "b": "XM42MbhUH00",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same Old MacDonald frames, same length and look"
+ },
+ {
+  "a": "tTCXcTP9shY",
+  "b": "tpFp5lofzxk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same clock and mouse shots; balloon missing in B, girl shot added; same length"
+ },
+ {
+  "a": "jtBP5sIsU1g",
+  "b": "mcZfAGdYjfg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same soap and handwashing shots; B adds sink and duck shots, A ends with title card"
+ }
+]

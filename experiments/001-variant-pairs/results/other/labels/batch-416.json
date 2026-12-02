@@ -1,0 +1,37 @@
+[
+ {
+  "a": "cAeczbS0DQw",
+  "b": "LjC6XATV6zM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same thumbnail, but Part 2 shows different scenes from the other version"
+ },
+ {
+  "a": "OJzFBeXPTIw",
+  "b": "n2ugb77-RBM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Cozmo full episode vs a different clip, same characters"
+ },
+ {
+  "a": "aYd9RD1LJdE",
+  "b": "lAUY_AYxeoE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Art Ninja episodes, different projects"
+ },
+ {
+  "a": "aYd9RD1LJdE",
+  "b": "aaIQiX2KxtU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Art Ninja episodes, different projects"
+ },
+ {
+  "a": "OJzFBeXPTIw",
+  "b": "bmdTDlB5Eqw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Cozmo full episode vs a different clip, same characters"
+ }
+]

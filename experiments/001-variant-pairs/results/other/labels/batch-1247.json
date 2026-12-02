@@ -1,0 +1,16 @@
+[
+ {
+  "a": "FOaeV-Wi2V0",
+  "b": "y0NxUah04kI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "How-to-draw series; Baby Bluey vs Bluey cat"
+ },
+ {
+  "a": "y0NxUah04kI",
+  "b": "tq0x21NE460",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "How-to-draw series; Bluey cat vs Mum Bandit"
+ }
+]

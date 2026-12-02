@@ -1,0 +1,44 @@
+[
+ {
+  "a": "dZJkyyiZnEU",
+  "b": "0jt5P4wa2ko",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different TMNT movie clips"
+ },
+ {
+  "a": "0jt5P4wa2ko",
+  "b": "GmnlR_2PU-I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different TMNT movie clips (Donatello scenes)"
+ },
+ {
+  "a": "zOe1KuiFaIk",
+  "b": "Zp6qeuhzEmw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Kung Fu Panda 3 scenes"
+ },
+ {
+  "a": "IDHWFCa5HgQ",
+  "b": "GmnlR_2PU-I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different TMNT movie clips"
+ },
+ {
+  "a": "dI-3c32sGZ0",
+  "b": "zOe1KuiFaIk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Kung Fu Panda 3 scenes"
+ },
+ {
+  "a": "dZJkyyiZnEU",
+  "b": "IDHWFCa5HgQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different TMNT movie clips (Leonardo scenes)"
+ }
+]

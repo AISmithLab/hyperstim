@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HbRLdQTldW8",
+  "b": "SBVJ_0G_DGc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only title changed"
+ },
+ {
+  "a": "sh_apREYIjE",
+  "b": "b0Ou6aNOGcc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different Gecko episodes sharing intro"
+ },
+ {
+  "a": "yLmZLg4h5Ck",
+  "b": "xrnHMBktxLI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumb and 1/2; 1/4 different shot, 3/4 same helmet shot at another moment"
+ },
+ {
+  "a": "RQMtBiJjbmA",
+  "b": "jSP9NmDmQ0w",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same thumb and 1/2 frame; 1/4 and 3/4 show different shots (paint scenes in B)"
+ },
+ {
+  "a": "jV3-Zqqt6zk",
+  "b": "2yX2jXr0bt0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different birthday episodes, shared intro and characters"
+ },
+ {
+  "a": "PGlhP4HK1Pk",
+  "b": "1Vkh8VW_6R0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same episode title, 1s shorter, B adds corner logo; frames differ except near-same 3/4 shot"
+ },
+ {
+  "a": "WLvAN-bIf10",
+  "b": "uN10_Imgj9k",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Thumb, 1/4, 1/2 identical; 3/4 same truck shot"
+ },
+ {
+  "a": "7Rof8VKEWOs",
+  "b": "cg8qxQN8N5w",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only title changed"
+ },
+ {
+  "a": "m4cxq-5ZeCQ",
+  "b": "ABC5qbKcbsU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames match; only title changed"
+ },
+ {
+  "a": "H2ThOfJf0mA",
+  "b": "l4auCrrOT0w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same shots (robot, Gecko, truck) appear at different positions; possibly reordered or re-timed"
+ }
+]

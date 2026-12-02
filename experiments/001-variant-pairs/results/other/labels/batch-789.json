@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rATB1IYWsI4",
+  "b": "JciwN7x6mB8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same trailer uploaded twice; A in vertical format, frames at same points differ, maybe recut"
+ },
+ {
+  "a": "gfZmvllWVwY",
+  "b": "dw8Ou3KhtdY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dance Party episodes, different songs"
+ },
+ {
+  "a": "-rzG116pLbw",
+  "b": "udEJJh19v6E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same teaser trailer twice; B vertical format, similar shots at shifted points"
+ },
+ {
+  "a": "WSTcxQS15as",
+  "b": "w-Rn1VW4qNg",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same drawings of duck and dog, upper-case D and DUCK changed to lower-case d and duck"
+ },
+ {
+  "a": "JHEIKiiprqI",
+  "b": "TZOg8lbDZ_0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the bus variants, recycling vs fire truck; different animation"
+ },
+ {
+  "a": "hnsXHQf0DyA",
+  "b": "dw8Ou3KhtdY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dance Party episodes, different songs"
+ },
+ {
+  "a": "oLnd4G7dsHg",
+  "b": "dmmNlxbY3gQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the Bus school version vs dance party; different animation"
+ },
+ {
+  "a": "kCYont9fE9A",
+  "b": "FyUQhsveGc0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same painted elephant and bird art; lower-case e, added egg shots, different child at end"
+ },
+ {
+  "a": "X6RKia6abHM",
+  "b": "ia9vh2xV7mc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "This is the Way variants, doggy care vs dinnertime; different scenes"
+ },
+ {
+  "a": "LA2q3QwhG54",
+  "b": "dw8Ou3KhtdY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dance Party episodes, different songs"
+ }
+]

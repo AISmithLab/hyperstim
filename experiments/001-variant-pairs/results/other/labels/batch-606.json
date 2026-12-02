@@ -1,0 +1,72 @@
+[
+ {
+  "a": "a1FIjxEsoM4",
+  "b": "vLl0ZleOc7c",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Two different turkey drawings in the same drawing-lesson format."
+ },
+ {
+  "a": "PebA6gGRPBU",
+  "b": "ZxAcskGJRQ4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different subjects (tree vs nutcracker), same drawing-lesson format."
+ },
+ {
+  "a": "QXSXHXVOcF4",
+  "b": "6ecIJy8fQDk",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a short cut of the long squirrel lesson; same drawing, A has presenter intro."
+ },
+ {
+  "a": "X0dkuNj--9A",
+  "b": "VSc8jmsX2Gg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different bunny drawings in the same lesson format."
+ },
+ {
+  "a": "5CfG3Zt4U5Q",
+  "b": "rIhZzXPgcF8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Grinch hand drawing footage; B letterboxed without title text, shots in different order."
+ },
+ {
+  "a": "hhLJr5NJpY4",
+  "b": "ZxAcskGJRQ4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different subjects (Grinch vs nutcracker), same lesson format."
+ },
+ {
+  "a": "PebA6gGRPBU",
+  "b": "EUKrdNXJIns",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same Christmas tree drawing footage; B letterboxed short, shots in different order."
+ },
+ {
+  "a": "JS1_3usDSuM",
+  "b": "VrNatBNC2kw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different subjects (Baby Yoda vs valentine bear), same lesson format."
+ },
+ {
+  "a": "5CfG3Zt4U5Q",
+  "b": "9CsO7U1BJW0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different subjects (Grinch hand vs mouse), same lesson format."
+ },
+ {
+  "a": "uUovdeC1n9U",
+  "b": "VrNatBNC2kw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different bear drawings (polar bear vs valentine bear), same lesson format."
+ }
+]

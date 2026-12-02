@@ -1,0 +1,16 @@
+[
+ {
+  "a": "oT-aRkyEU0E",
+  "b": "vdBbknx90qM",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same beach characters; thumbnail and 1/2 elephant match, 1/4 and 3/4 different shots"
+ },
+ {
+  "a": "zJ0N3QN_l6o",
+  "b": "WpdCKRqKDI0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same presenter and shark set; 1/2 matches, other frames differ; 109 vs 117 s"
+ }
+]

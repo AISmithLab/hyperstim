@@ -1,0 +1,51 @@
+[
+ {
+  "a": "R5-4smh0Pdc",
+  "b": "Tbmd2PXWadI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots, letterboxed; word now in capitals and different child face composited in window"
+ },
+ {
+  "a": "awbdtun_RrI",
+  "b": "JTnNCRxMK3k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different letters (O owl vs A apple) on the same ABC template"
+ },
+ {
+  "a": "fcFNAdRaphg",
+  "b": "XWUAU4v9d5k",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "_wPCLsxrVu0",
+  "b": "vmpQa62bSK8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "lAZMRYDPhL0",
+  "b": "wFng5-IijBc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots, B 5 s shorter; frames match with small time offset"
+ },
+ {
+  "a": "cjorkMSgHaI",
+  "b": "r3KH5lhts8k",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail and song, but B frames show different scenes; 5 s shorter"
+ },
+ {
+  "a": "71E38NDS4Vg",
+  "b": "XL_Zsz2PQwg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same characters and sets (disco floor, pond), frames don't match; maybe reordered"
+ }
+]

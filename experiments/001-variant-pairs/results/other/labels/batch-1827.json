@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uoFve9xmysw",
+  "b": "2PgJhpwYx9k",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same toy-play format, different clay, toys and footage"
+ },
+ {
+  "a": "x_nCO5An0cs",
+  "b": "cYRmpLIeq6o",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same toy-play format, different clay, toys and footage"
+ },
+ {
+  "a": "LuZU9qFMOkY",
+  "b": "ytaMifTw-yM",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same toy-play format, different clay, toys and footage"
+ },
+ {
+  "a": "SQBNc1jTZew",
+  "b": "eK_CGYIr7S8",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same toy-play format, different clay, toys and footage"
+ },
+ {
+  "a": "WUWAxOX5BtE",
+  "b": "tPTY65ETNtI",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same toy-play format, different clay, toys and footage"
+ },
+ {
+  "a": "ZrAYDciKlLA",
+  "b": "F-QROiNMcBI",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same toy-play format, different clay, toys and footage"
+ },
+ {
+  "a": "WUWAxOX5BtE",
+  "b": "yujHQmanFYA",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same toy-play format, different clay, toys and footage"
+ },
+ {
+  "a": "7GJN5aSSxFk",
+  "b": "Y-0sOifs74Y",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same toy-play format, different clay, toys and footage"
+ },
+ {
+  "a": "rSrpiPmEPkg",
+  "b": "lZ50CUE3yTM",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same toy-play format, different clay, toys and footage"
+ },
+ {
+  "a": "6UdBGUQRz7Q",
+  "b": "yujHQmanFYA",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same toy-play format, different clay, toys and footage"
+ }
+]

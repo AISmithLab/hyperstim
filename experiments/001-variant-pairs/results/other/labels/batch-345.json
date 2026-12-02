@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Szwy1wXbNrU",
+  "b": "ZGNK05TpBLY",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same clay scenes, frames a moment apart; 1 s length difference"
+ },
+ {
+  "a": "cZYt796TCyU",
+  "b": "F9gVbKgRsts",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames; different thumbnail pose, possibly changed end card"
+ },
+ {
+  "a": "Pc3WsCrcwM8",
+  "b": "B_YDnqdPXuA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same scenes at each point, slightly offset moments"
+ },
+ {
+  "a": "l7BWb-5gGbs",
+  "b": "8edJhI4DwIg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same picnic scenes, frames slightly offset"
+ },
+ {
+  "a": "B8-xR_osmIQ",
+  "b": "XeYbUzr8U6c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same sand-pile scene, but 1/4 shot differs (seesaw vs slide) and A fades; maybe reordered shots"
+ },
+ {
+  "a": "2DexoK-F1yw",
+  "b": "kjlFrnBLCSo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series title, different surprise-egg unboxing footage"
+ },
+ {
+  "a": "QP_mTP9jBZA",
+  "b": "81_Hz-pmeZY",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same scenes; 1/4 box shot slightly different moment"
+ },
+ {
+  "a": "glDkzoVKmaE",
+  "b": "jvcBSOMlyjo",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same beach scenes at each point, slightly offset"
+ },
+ {
+  "a": "Awx9av7kXxU",
+  "b": "u_kuPXpSwgE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same title, different egg and unboxing footage"
+ },
+ {
+  "a": "mBwpOrTdr98",
+  "b": "4P8Ikh_rXYk",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "1/4 and 1/2 identical; B thumbnail and last frame show a Christmas Santa scene, likely end card"
+ }
+]

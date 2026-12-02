@@ -1,0 +1,12 @@
+[
+ {"a": "H59T2AOR2OA", "b": "_RR97edxh-8", "label": "re-upload", "confidence": 0.6, "note": "same frames and length; 1/4 frame a moment apart, possibly a slight timing shift"},
+ {"a": "uygpS9-mT68", "b": "-32W3px_u2A", "label": "re-upload", "confidence": 0.85, "note": "identical frames and length, new title"},
+ {"a": "aeS3PT9SrsI", "b": "XYc-orp1UXo", "label": "re-edit", "confidence": 0.55, "note": "same thumbnail, 1/2 and 3/4 frames; 1/4 shot differs (climbing wall vs boy on car), likely reordered shots"},
+ {"a": "s3CK6ewNUd4", "b": "u8hf3kTjeDA", "label": "re-upload", "confidence": 0.85, "note": "identical frames and length, new title"},
+ {"a": "fVsfn_cADdo", "b": "ZHRkg77PhOE", "label": "re-upload", "confidence": 0.85, "note": "identical frames and length, new title"},
+ {"a": "EsEHCEuzjJ0", "b": "YcQGjEgxYJM", "label": "re-skin", "confidence": 0.65, "note": "same shots and poses; purple dinosaur shape board redrawn as green tortoise, new shape colors, boy's clothes recolored"},
+ {"a": "Znn_M5nnLdM", "b": "2uVCAWUN7eQ", "label": "re-upload", "confidence": 0.9, "note": "identical frames, title and length"},
+ {"a": "27Duu8sZ0zE", "b": "jLNHp4iEQPw", "label": "re-upload", "confidence": 0.9, "note": "identical frames, title and length"},
+ {"a": "aksGZaXBg3Y", "b": "j8J9jzRAPzA", "label": "re-upload", "confidence": 0.85, "note": "identical frames and length, new title"},
+ {"a": "pSt_HkiC9pY", "b": "r5sFW78mB9g", "label": "re-edit", "confidence": 0.5, "note": "same set and boy; A shows pizza part, B burger part at same points; likely segments reordered"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "d67NXC7CXrg",
+  "b": "FXttXSd7B2A",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; short re-published with new title"
+ },
+ {
+  "a": "hHmb07UGung",
+  "b": "SrXRel4TFI0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; short re-published with new title"
+ },
+ {
+  "a": "AP0glKe-oPA",
+  "b": "JQN3AljwsYI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames throughout; short re-published with new title"
+ },
+ {
+  "a": "pjvasRQBa6I",
+  "b": "kbnCUXOrvAQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same trailer shots at 1/4 and 1/2; B ends on logo card where A shows a seal scene"
+ },
+ {
+  "a": "6Gb6qJ-uRL8",
+  "b": "28G3Du5vIvQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical; short re-published with new title"
+ },
+ {
+  "a": "5q_ODdwNm4w",
+  "b": "gIqkrEJVgg4",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Same thumbnail but different scenes at 1/4, 1/2, 3/4; likely a different cut from the same episode"
+ },
+ {
+  "a": "RPPb811ydxA",
+  "b": "geKlPSOWoAc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different episodes of the same series"
+ },
+ {
+  "a": "RvyO9BrG4wk",
+  "b": "hqkH71M6ooI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same length; similar doorway walk poses, but dark night lighting, red sweater; bounce house vs haunted house, unclear"
+ },
+ {
+  "a": "A4l8lSCK3wI",
+  "b": "AsMt-1u46DQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and similar close-ups; 1/4 shows different ninja scene, B 2s longer"
+ },
+ {
+  "a": "JLEjMibqqzs",
+  "b": "hxlLHy9h9JM",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same length and framing with pink pillars, but different character and pirate costumes; unclear whether same animation"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "KH2H5kS3yzc",
+  "b": "TV2NdA1SN3E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "yikLaaFUpRI",
+  "b": "p0O013Xj7Qk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "yikLaaFUpRI",
+  "b": "Aa7ADdJ9vXk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "kLF2NNOsVbw",
+  "b": "Aa7ADdJ9vXk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "KH2H5kS3yzc",
+  "b": "kLF2NNOsVbw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "Aa7ADdJ9vXk",
+  "b": "p0O013Xj7Qk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "TV2NdA1SN3E",
+  "b": "Aa7ADdJ9vXk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "KH2H5kS3yzc",
+  "b": "p0O013Xj7Qk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "Aa7ADdJ9vXk",
+  "b": "BIYNgzljStM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ },
+ {
+  "a": "TV2NdA1SN3E",
+  "b": "BIYNgzljStM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "How-to-draw series template, different subject"
+ }
+]

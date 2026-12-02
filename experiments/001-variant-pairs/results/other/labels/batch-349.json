@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ReQnaKf_8m0",
+  "b": "TiVLGMjZSKY",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "frames identical; title says lower-case letters, so on-screen letter text likely changed; thumbnail differs"
+ },
+ {
+  "a": "2rsH8sCB_mM",
+  "b": "RazbQ8NkSjs",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same animation; B adds big animal-name text (Chicken) and lyric captions differ at midpoint; other frames identical"
+ },
+ {
+  "a": "x_2EdlKmU9Q",
+  "b": "5VHd1m_8Qfw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same animation at 1/2 and 3/4; at 1/4 A shows logo bumper, B a Finger Family title card; timing shifted"
+ },
+ {
+  "a": "bLnM86zJWZs",
+  "b": "ciQmET2tV4M",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same train and stroller shots; beach bus shot replaced by taxi verse; vehicles swapped in"
+ },
+ {
+  "a": "e-IVgnDJThE",
+  "b": "I_O8yeQ1tAc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same cake characters and shots; lyrics differ (What are you?), different cake at 3/4; reordered or new verses"
+ },
+ {
+  "a": "GbbZhFRg6DU",
+  "b": "wwbsgHye6Hg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same art style and characters, same lyrics; B shows different shots at same lines, new red-helmet batter, foam fingers"
+ },
+ {
+  "a": "kteoG1ESi2k",
+  "b": "WYnAn0h-xjY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical"
+ },
+ {
+  "a": "XotMJbGtf0c",
+  "b": "7lvoDNlb4gw",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same animation; B pillarboxed and letter text changed (R vs r-ainbow); thumbnail differs"
+ },
+ {
+  "a": "R-eFZeutaJs",
+  "b": "vZbzGI8yEFA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail differs"
+ },
+ {
+  "a": "0tYitFenx2U",
+  "b": "YfBVxQuYMAM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail differs"
+ }
+]

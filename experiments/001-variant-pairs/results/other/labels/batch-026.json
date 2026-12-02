@@ -1,0 +1,12 @@
+[
+ {"a": "xs8nC-e7F8I", "b": "kN8rFZr1-KU", "label": "same-template", "confidence": 0.9, "note": "Tire Town School episodes 9 and 69; same characters and set, different scenes"},
+ {"a": "u3ZuAVGdPcg", "b": "lvcUDzlXjik", "label": "same-template", "confidence": 0.9, "note": "Tire Town School episodes 2 and 29; same characters, different story and shots"},
+ {"a": "fcAH7a2B7-k", "b": "V5uJ3qkzO0Q", "label": "same-template", "confidence": 0.75, "note": "same title, but A's frames show episode 4 Chinese Characters, B episode 1; different content on shared template"},
+ {"a": "x5Hg7p8jPZY", "b": "Rs-vQ5y5kOg", "label": "same-template", "confidence": 0.9, "note": "Tire Town School episodes 18 and 46; same characters, different scenes"},
+ {"a": "2BGDuAfu6p0", "b": "vMbNACJXiRg", "label": "same-template", "confidence": 0.9, "note": "Wacky Ricky episodes 36 and 96; same characters, different stories and settings"},
+ {"a": "ECj0ibz4mTw", "b": "02kdLRL4AUg", "label": "same-template", "confidence": 0.9, "note": "pinyin lessons on one template, final o vs final u; different letters and example words"},
+ {"a": "d-2MUB-ZZ8A", "b": "Bwd0ezog1O4", "label": "same-template", "confidence": 0.9, "note": "pinyin initials lessons, l vs c; same layout, different letters and words"},
+ {"a": "ECj0ibz4mTw", "b": "qOCrg0bDWT4", "label": "same-template", "confidence": 0.9, "note": "pinyin finals lessons, o vs i; same template, different content"},
+ {"a": "-mwSHQKorS0", "b": "x1VylHunvVA", "label": "same-template", "confidence": 0.9, "note": "pinyin initials lessons, q vs zh; same template, different letters and words"},
+ {"a": "pD-1yLV6hFU", "b": "-mwSHQKorS0", "label": "same-template", "confidence": 0.9, "note": "pinyin initials lessons, d vs q; same template, different letters and words"}
+]

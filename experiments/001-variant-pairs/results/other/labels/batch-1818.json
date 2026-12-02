@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-pucUDLYR5k",
+  "b": "qvPWt11TjP4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new title"
+ },
+ {
+  "a": "D-XPJRlqcNM",
+  "b": "L0sAIoeCYO8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, only the thumbnail differs"
+ },
+ {
+  "a": "JWVv-h4MQCM",
+  "b": "XpfTJ3R2aFk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new title"
+ },
+ {
+  "a": "yO3OFkZB0UE",
+  "b": "tQ39CP3G8lw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, tiny pose difference likely timing"
+ },
+ {
+  "a": "QG26chzL_4U",
+  "b": "7ll_arl2_5M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new title"
+ },
+ {
+  "a": "E52x0Givl0k",
+  "b": "Z_SNz0TuoUI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new title"
+ },
+ {
+  "a": "GwJ0_USX3hI",
+  "b": "pmst5sDr8Hg",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same Blippi balloon clip; thumbnail and one frame differ, maybe timing or small edit"
+ },
+ {
+  "a": "b560uI6Zdjs",
+  "b": "P_Rn_MgZIoc",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots; one frame shows a slightly different mermaid pose, likely timing"
+ },
+ {
+  "a": "eIKvbUwJzAc",
+  "b": "xIbDEZdQinM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new title"
+ },
+ {
+  "a": "6-JnGS1irO0",
+  "b": "JXbd-jD3T98",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new title"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "A-bqxapTefg",
+  "b": "5l6I4Z-9xw8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same thumbnail; different animation at all three frames"
+ },
+ {
+  "a": "GHWvpMaT4ag",
+  "b": "rIjdVbvCfMQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Part 2 vs Part 1; some shared shots in different order"
+ },
+ {
+  "a": "t4g4U4vaCd0",
+  "b": "tAgbdVie8Lk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same opening shots; mid and late frames differ"
+ },
+ {
+  "a": "6r2yS-w3cQ4",
+  "b": "IyhFqGkX9Ek",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 a different shot, later part recut"
+ },
+ {
+  "a": "XL_Zsz2PQwg",
+  "b": "wuaNzDbJcKQ",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same thumbnail, different animation throughout"
+ },
+ {
+  "a": "jy_PQ6dsltI",
+  "b": "Y-rtzXEiHRI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumb and 1/2 shot; 1/4 and 3/4 different shots"
+ },
+ {
+  "a": "rIjdVbvCfMQ",
+  "b": "8TYNVBdT0JU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "first half identical; later part swaps in other footage, 20 s longer"
+ },
+ {
+  "a": "FGBuZMiE_ic",
+  "b": "wuaNzDbJcKQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same length, identical frames; only thumbnail differs"
+ },
+ {
+  "a": "1GD2MluTiE0",
+  "b": "C6KLeN0qs7A",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail; all frames show different shots and lines"
+ },
+ {
+  "a": "d3_pP020WOo",
+  "b": "xQJPDa6Ihlk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same thumbnail; different animation in all frames"
+ }
+]

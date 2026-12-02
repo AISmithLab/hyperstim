@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Q_cGEa0e_e0",
+  "b": "V9a4RAXiH1E",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different animation shots"
+ },
+ {
+  "a": "tVM19veQcw4",
+  "b": "PNYsrm5BRnU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "vhnUYUWm0JQ",
+  "b": "JaFk9-JIL3o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "Kvz9mDpPhpE",
+  "b": "l_C81j2qc_c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "pq4eoj9Mf6w",
+  "b": "l_C81j2qc_c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "JaFk9-JIL3o",
+  "b": "6PIYwHvcEqA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "T5T7Dj1_Qek",
+  "b": "9aU9MaxKR1k",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "-k514GSg9-8",
+  "b": "vhnUYUWm0JQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different character, same quiz template"
+ },
+ {
+  "a": "pq4eoj9Mf6w",
+  "b": "-k514GSg9-8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "-k514GSg9-8",
+  "b": "l_C81j2qc_c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ }
+]

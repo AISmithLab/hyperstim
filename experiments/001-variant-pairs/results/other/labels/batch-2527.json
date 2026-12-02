@@ -1,0 +1,72 @@
+[
+ {
+  "a": "SEPFsmSQtzQ",
+  "b": "0HR-Yv7ZHO4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel template"
+ },
+ {
+  "a": "dDPOassGozA",
+  "b": "JiVx1l-5fmg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel template"
+ },
+ {
+  "a": "SEPFsmSQtzQ",
+  "b": "IkB9S0Hho-o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel template"
+ },
+ {
+  "a": "5R1WjLWaSU4",
+  "b": "_5Eg_9kogog",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title, different frames throughout"
+ },
+ {
+  "a": "7PZ0Ofke8p8",
+  "b": "Zng6CvEnyXA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same episode, same length, same frames"
+ },
+ {
+  "a": "iIchEQenfTI",
+  "b": "FhaNFOZ1b1s",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, same length, shared frames"
+ },
+ {
+  "a": "k9AeGJoefNg",
+  "b": "QhcU4oSYhUw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same triple episode, identical frames"
+ },
+ {
+  "a": "psPXg5OO1bI",
+  "b": "ZUm0vC_PiI4",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same episode, same length, shared frames"
+ },
+ {
+  "a": "O61_mxGLLo0",
+  "b": "bH6K6QYH4oQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "short clips of one robot episode, different shots"
+ },
+ {
+  "a": "7fBzlLKkEq8",
+  "b": "6ZLwHO68yZg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same channel template"
+ }
+]

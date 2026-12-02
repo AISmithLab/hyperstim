@@ -1,0 +1,5 @@
+[
+{"a": "XVJ7JLvEzDI", "b": "hhZZg11_Xfg", "label": "re-skin", "confidence": 0.6, "note": "bus song part: same bus, seat and driver shots, but night setting and clown driver; A adds finger family"},
+{"a": "N5YSbaUl9Y4", "b": "-xkhJSO9XTM", "label": "same-song", "confidence": 0.65, "note": "same duck colors song, different scenes (birdhouse/pond vs slides)"},
+{"a": "2gsgNw-R_jo", "b": "WEFlPlJkgso", "label": "same-template", "confidence": 0.5, "note": "ducks compilation vs elephants counting song; no shared shots seen"}
+]

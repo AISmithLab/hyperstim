@@ -1,0 +1,72 @@
+[
+ {
+  "a": "u4bvcmw3nX8",
+  "b": "fZO_XDlEHxQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same song, shared star shots, other shots differ"
+ },
+ {
+  "a": "leiY2cGdQlg",
+  "b": "O7uufd8G90w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "2ca4yhlqknU",
+  "b": "d7Y1dsMqLEo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "h9WwvSCq5kI",
+  "b": "BUTBoItkNcE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "SM2MA9gz9H8",
+  "b": "fcbsSN3K9w4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "67HOGtF65a8",
+  "b": "fcbsSN3K9w4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "1otMvh1GLTg",
+  "b": "b_fH8En1oQU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "k8P_NNXriSE",
+  "b": "wM_IsSCW3UI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "wqFtSKr8Viw",
+  "b": "htVd2rfsqLA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short vs long compilation, same pumpkin thumbnail"
+ },
+ {
+  "a": "lyrJhpNtd6k",
+  "b": "QKUQaQNYblU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ }
+]

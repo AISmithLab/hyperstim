@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ojZ4z69s38w",
+  "b": "7BPuCdjvIQg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same set and shots, 3/4 identical; 1/4 and 1/2 show different moments (doll on bed vs egg), likely cut differently"
+ },
+ {
+  "a": "BT-eGtO3Ei0",
+  "b": "kDoQS2AZm1k",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation, characters and length"
+ },
+ {
+  "a": "-a9NcLX6OcY",
+  "b": "6o_mUvBoEa0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Christmas repost; 1/2 identical sled shot, other frames different shots of same snow scene; likely reordered"
+ },
+ {
+  "a": "U2s3xv32VNM",
+  "b": "0PJVgEm_hYU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 identical; 1/4 shows a different finger puppet; possibly reordered or patched"
+ },
+ {
+  "a": "L3beytC5yE0",
+  "b": "1N5akriQEbI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 differs (cow car close-up vs baby in pink car)"
+ },
+ {
+  "a": "TYEskoYg17s",
+  "b": "PAh_ZmJBON4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "LxDB3EmD4TM",
+  "b": "eguoObRAJUU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Christmas repost; 1/2 same shot, other frames different shots of same ice scene"
+ },
+ {
+  "a": "3C14rsBjR_Y",
+  "b": "GYYuut4FRtw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots, slight timing offsets at 1/4 and 1/2; 3/4 identical; maybe trimmed differently"
+ },
+ {
+  "a": "h8oob8_79EE",
+  "b": "GYYuut4FRtw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "zZ0UfdXehr4",
+  "b": "dQ8B2eTIoxY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Christmas repost; 1/2 and 3/4 identical, 1/4 differs (sled vs snowboard shot)"
+ }
+]

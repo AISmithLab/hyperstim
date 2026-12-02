@@ -1,0 +1,37 @@
+[
+ {
+  "a": "GppI6-940Ac",
+  "b": "m_TV2XV876o",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames throughout; new thumbnail only"
+ },
+ {
+  "a": "zk6YWUh97Ls",
+  "b": "e_KsGrOi4bM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same footage at 1/4 and 1/2; 3/4 shows different moment, likely small timing shift; new title and thumbnail"
+ },
+ {
+  "a": "TiVLGMjZSKY",
+  "b": "yHUIFdvQ3ew",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; only thumbnail and title differ"
+ },
+ {
+  "a": "FNrNqcvwogE",
+  "b": "lXTy0BqxJQQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; only thumbnail and title differ"
+ },
+ {
+  "a": "GppI6-940Ac",
+  "b": "hYA2RSHXVB8",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames; 3/4 mouse shot at slightly different moment; new thumbnail"
+ }
+]

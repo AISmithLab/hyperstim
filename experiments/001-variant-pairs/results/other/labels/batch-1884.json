@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xAs2tQuSDxs",
+  "b": "8KAkDXF35KY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "first frames identical, 3/4 frame differs (dinosaur vs Blippi close-up): a shot swapped"
+ },
+ {
+  "a": "V3d_YNqK-7M",
+  "b": "GaE_SdMsYWo",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "TQaV35nbOf8",
+  "b": "e3tR8YsPJAQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, new title"
+ },
+ {
+  "a": "HqXAhCJJaTk",
+  "b": "Et7FRkrmhzw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "NWX2_gExa58",
+  "b": "iXm1lXhGUlA",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, different thumbnail"
+ },
+ {
+  "a": "lpiQBTEnGoY",
+  "b": "nREIH7r-eKI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "g9Mgy0TBGW4",
+  "b": "-tqOoJjLmWo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Blippi Wonders episodes"
+ },
+ {
+  "a": "6xEGfpsBj0I",
+  "b": "nREIH7r-eKI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "O9sh_2vtynk",
+  "b": "nREIH7r-eKI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "q8S2ha1oPRI",
+  "b": "c1w0uuJvi54",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ }
+]

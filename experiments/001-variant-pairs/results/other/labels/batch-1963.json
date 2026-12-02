@@ -1,0 +1,72 @@
+[
+ {
+  "a": "l6NJbfQ1Jdo",
+  "b": "-ES-HlVorEE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "pFOyiNFeCo8",
+  "b": "0ua54VMNF4I",
+  "label": "re-upload",
+  "confidence": 0.4,
+  "note": "slideshow: same pictures with redesigned hearts border and labels; items partly differ, shorter"
+ },
+ {
+  "a": "5WBbJeIekPo",
+  "b": "l6NJbfQ1Jdo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "5WBbJeIekPo",
+  "b": "FBq7j1IMuIo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "l6NJbfQ1Jdo",
+  "b": "9NcBvZMt88w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "GL6YbUCsSyI",
+  "b": "9NcBvZMt88w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "FBq7j1IMuIo",
+  "b": "zC4Q6myVwew",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "FBq7j1IMuIo",
+  "b": "GL6YbUCsSyI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "GL6YbUCsSyI",
+  "b": "l6NJbfQ1Jdo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ },
+ {
+  "a": "GL6YbUCsSyI",
+  "b": "c-eGACcmeqs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different drawing on the same channel template (intro, paper, hand)"
+ }
+]

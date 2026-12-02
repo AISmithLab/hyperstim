@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DW1rX_Avd08",
+  "b": "AWm7Qqgf3TI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "LzKLRmv7yGw",
+  "b": "wP9pTFaQ19c",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same animation, scenes reordered"
+ },
+ {
+  "a": "nWeuVTlproc",
+  "b": "R1RqiuXq-9c",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same animation, scenes reordered"
+ },
+ {
+  "a": "wP9pTFaQ19c",
+  "b": "5uJ-744-Ppk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same characters and scenes, order differs"
+ },
+ {
+  "a": "tUnZjLecBDQ",
+  "b": "x-RtVmuEHiA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots in different order"
+ },
+ {
+  "a": "DhNbYBNzELM",
+  "b": "ojVb1a-vrtM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "DW1rX_Avd08",
+  "b": "GNnHtgGowr8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, live kids vs cartoon"
+ },
+ {
+  "a": "GNnHtgGowr8",
+  "b": "AWm7Qqgf3TI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "tUnZjLecBDQ",
+  "b": "cuDGaqqmUxo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different footage"
+ },
+ {
+  "a": "sFRa4Rdse54",
+  "b": "RsYGFcr26w4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames; title card only in thumbnail"
+ }
+]

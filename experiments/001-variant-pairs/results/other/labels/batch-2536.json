@@ -1,0 +1,23 @@
+[
+ {
+  "a": "1T7txbb16pA",
+  "b": "h1bm0sEeQrs",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shorts footage (cab face, truck), cut differently, 56s vs 52s"
+ },
+ {
+  "a": "TdpdjTiNmss",
+  "b": "Zd5maY3o5Sk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same excavator/bulldozer shots, cut differently"
+ },
+ {
+  "a": "P9WGe-sOo9U",
+  "b": "uakYciS9xBo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ }
+]

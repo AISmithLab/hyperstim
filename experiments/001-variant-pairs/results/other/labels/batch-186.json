@@ -1,0 +1,100 @@
+[
+ {
+  "a": "qamhoUeKPYQ",
+  "b": "f5wJAj-DAZg",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "compilations sharing the fox story; later stories differ"
+ },
+ {
+  "a": "tQ7RDX7Wj2E",
+  "b": "p1VoJiPoUZU",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "compilations both with Happy Prince; other stories differ"
+ },
+ {
+  "a": "P1ry-gGHozI",
+  "b": "CMApdJ4WJ4w",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "same Shrek segment at 1/4, rest of compilation differs"
+ },
+ {
+  "a": "Ex4sdjuBDPs",
+  "b": "CTWJbwmgvc8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Hansel and Gretel compilations, different stories at sampled points"
+ },
+ {
+  "a": "t8phqdvM9Ek",
+  "b": "wrs0p9swhhM",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Puss in Boots compilations, other stories differ"
+ },
+ {
+  "a": "5w1g1u8OTNA",
+  "b": "MwlpYXemmJc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Tin Soldier compilations with different other stories"
+ },
+ {
+  "a": "E5RrCvatXis",
+  "b": "93wPRcAmcc0",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "same dwarves shot at 1/4; otherwise different stories in compilation"
+ },
+ {
+  "a": "L-_tXaHa_vY",
+  "b": "vzuYmSVhFWM",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Tom Thumb compilations, sampled frames from different stories"
+ },
+ {
+  "a": "pJvlgekMsnQ",
+  "b": "XvcmiB645n8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Heidi compilations, shared Heidi segment, other stories differ"
+ },
+ {
+  "a": "knKxLJzdn1w",
+  "b": "ktryrxUlOH8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Cinderella compilations, different other stories"
+ },
+ {
+  "a": "FHVbltY4NFc",
+  "b": "qamhoUeKPYQ",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "fox story compilations; same paper boat shot at 3/4, other parts differ"
+ },
+ {
+  "a": "aMc5Mk8iNvo",
+  "b": "P1ry-gGHozI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Shrek compilations, different other stories"
+ },
+ {
+  "a": "Utok1JbQ4xs",
+  "b": "pJvlgekMsnQ",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "Heidi compilations, Heidi wheelchair scene in both, others differ"
+ },
+ {
+  "a": "knKxLJzdn1w",
+  "b": "CMApdJ4WJ4w",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "different compilations (Cinderella vs Shrek); no shared frames seen"
+ }
+]

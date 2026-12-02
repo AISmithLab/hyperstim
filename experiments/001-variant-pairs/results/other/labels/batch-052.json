@@ -1,0 +1,12 @@
+[
+{"a":"BHwjKdzrSmY","b":"h_zPAkc9WeU","label":"same-template","confidence":0.85,"note":"same craft series and set, different pencil toppers (emoji vs unicorn/heart)"},
+{"a":"3sfnv674TTo","b":"zPv5tAh5zUA","label":"same-template","confidence":0.85,"note":"same origami series format, cat vs fish"},
+{"a":"LvRJfo8DncQ","b":"j_Cpx6rIOE4","label":"same-template","confidence":0.8,"note":"same set, different Father's Day crafts (mustache card vs shirt cards)"},
+{"a":"3KB3iGLDEkg","b":"2Vm3f3bGOl0","label":"same-template","confidence":0.85,"note":"same origami series, bird vs butterfly"},
+{"a":"x6d3g3a9jSI","b":"EMVnwRwtiKc","label":"same-template","confidence":0.85,"note":"same origami series, dog vs crab"},
+{"a":"fjK8yc7WlFc","b":"CC655RTlUrI","label":"same-template","confidence":0.8,"note":"Father's Day shorts, different crafts (mustache card vs shirt cards)"},
+{"a":"2HLE7Y6kzIE","b":"fo5EL_IKHtM","label":"same-template","confidence":0.8,"note":"Teachers Day card shorts, different card designs"},
+{"a":"3KB3iGLDEkg","b":"0EvsFzrxtSE","label":"shared-segments","confidence":0.7,"note":"B is a long bird compilation that appears to include A's pink/green bird"},
+{"a":"EMVnwRwtiKc","b":"3KB3iGLDEkg","label":"same-template","confidence":0.85,"note":"same origami series, crab vs bird"},
+{"a":"YPV1efenaEg","b":"xFAplDWOzqQ","label":"same-template","confidence":0.8,"note":"same origami series, star vs dolphin; same length only"}
+]

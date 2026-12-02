@@ -1,0 +1,16 @@
+[
+ {
+  "a": "LQAhSLpNQGs",
+  "b": "t8WVhl-yt_g",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Burger song, different performers and footage"
+ },
+ {
+  "a": "LQAhSLpNQGs",
+  "b": "mFyOGZpm6RY",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Burger song, different performer and footage"
+ }
+]

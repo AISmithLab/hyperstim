@@ -1,0 +1,72 @@
+[
+ {
+  "a": "EQpwL5n0blg",
+  "b": "ogcQeKtsc00",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Mother's Day vs Father's Day episodes; same family characters, different songs and shots."
+ },
+ {
+  "a": "78rSZ9iEQeo",
+  "b": "q44Wa11Bb-U",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Yes Papa Yes Mama twice (EP109, EP173), different animation and scenes."
+ },
+ {
+  "a": "RLRsSeEPgJY",
+  "b": "rQa0I9dd8r4",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Boo Boo Song remade (EP09 vs EP202), different animation and shots."
+ },
+ {
+  "a": "WLOw4VvvI_A",
+  "b": "QWsiz__B1aI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (Pat-a-Cake vs Thank You) with same characters and set."
+ },
+ {
+  "a": "mTmX9x7nCj0",
+  "b": "Qw15rxZ9ZAo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Two different Halloween songs with same characters."
+ },
+ {
+  "a": "EWhxSLru1S8",
+  "b": "l_qyieStjMI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dino Roar vs Walking Walking dance-along; different songs, same characters."
+ },
+ {
+  "a": "9UoaNIqKjoM",
+  "b": "2dUISktjyMs",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Yes Papa shorts in Halloween vs Christmas versions; different shots and poses throughout, not the same animation."
+ },
+ {
+  "a": "39P4ZZOHx3o",
+  "b": "QaNI91OS-mI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different shorts (picnic vs Baby Shark) with same characters."
+ },
+ {
+  "a": "8If8OG8hkLo",
+  "b": "YIpR_JYt4eg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different shorts (Music Man vs Velociraptor) with same characters."
+ },
+ {
+  "a": "Y0g_oRXK-Rg",
+  "b": "1n_s9vM2kqc",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Two Christmas shorts with same characters; different shots throughout."
+ }
+]

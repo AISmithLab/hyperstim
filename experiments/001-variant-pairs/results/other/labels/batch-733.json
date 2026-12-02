@@ -1,0 +1,12 @@
+[
+ {"a": "Htotuxteh6Y", "b": "UGw8mRL7N48", "label": "shared-segments", "confidence": 0.6, "note": "A (292s) longer video with surprise-egg segments; B (140s) vegetable-egg part, frames differ"},
+ {"a": "UGw8mRL7N48", "b": "kDzx9GzK1CY", "label": "shared-segments", "confidence": 0.6, "note": "B (292s) longer video with surprise-egg segments; A (140s) vegetable-egg part, frames differ"},
+ {"a": "GgHrUX3MwCE", "b": "Q0xf4KyiJPg", "label": "re-upload", "confidence": 0.85, "note": "same frames and length, only thumbnail and title differ"},
+ {"a": "RFw64Bf4g5U", "b": "F2_mE_Q0Lxo", "label": "shared-segments", "confidence": 0.55, "note": "A is a 13-min compilation, B a 2-min apple chase episode likely inside it"},
+ {"a": "cVQhF1jmkn4", "b": "8fo3glUq7VM", "label": "re-edit", "confidence": 0.5, "note": "same length and first frames; 3/4 frame differs, maybe a shot swapped or just timing"},
+ {"a": "P6Q-5b1RMlI", "b": "G_Alc9A2KpM", "label": "re-upload", "confidence": 0.55, "note": "same shots; A longer with watch-more end screen, B shows decorated tree at 3/4; maybe trimmed"},
+ {"a": "dP98j-gn2KA", "b": "HYpC17bnr4E", "label": "shared-segments", "confidence": 0.6, "note": "B is a 514s compilation with fruit finger family; A 143s profession version"},
+ {"a": "EK7wi-ZSr-w", "b": "H2chcojwAf4", "label": "re-upload", "confidence": 0.9, "note": "identical frames and length, only thumbnail and title differ"},
+ {"a": "H2chcojwAf4", "b": "Vs_DYBgKdwE", "label": "re-upload", "confidence": 0.9, "note": "identical frames and length, only thumbnail and title differ"},
+ {"a": "kX-yKudjWf8", "b": "DfOtGCR8x7A", "label": "shared-segments", "confidence": 0.6, "note": "B (200s) is A (133s) plus added surprise-egg segment"}
+]

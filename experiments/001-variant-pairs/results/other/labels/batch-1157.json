@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YdNp2GTqXvk",
+  "b": "w1yO2WMSlBA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two shorts with the baby, different shots"
+ },
+ {
+  "a": "cch7YqpHcuU",
+  "b": "jLbsgfVtHqE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ },
+ {
+  "a": "C2NxiNZG6w8",
+  "b": "azXhzdfdlBs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ },
+ {
+  "a": "bmY77EdkSKc",
+  "b": "3iWsGfJh_DY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ },
+ {
+  "a": "8eKyvy60NiQ",
+  "b": "BpGJP2w6_P0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ },
+ {
+  "a": "c5a9IcW27hQ",
+  "b": "eoOev6YAjhw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same short, all frames identical, new title"
+ },
+ {
+  "a": "skHEcAP4kSI",
+  "b": "4-SmDBpO3yU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ },
+ {
+  "a": "zTW1S6-ihsU",
+  "b": "5NQkTXqPPto",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same short, frames nearly identical, new title and thumbnail"
+ },
+ {
+  "a": "P9OkhPO5pck",
+  "b": "jZBRs3ens14",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ },
+ {
+  "a": "Eq8ST2uz4ng",
+  "b": "DQ-3jaey6I4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same short opening shots; 3/4 frame differs, maybe a different ending"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "GmYFI-HBRXI",
+  "b": "7heDHZptPfc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter O vs W cards, same layout, different content"
+ },
+ {
+  "a": "L1F54W-U5jo",
+  "b": "a6NnlK07CtU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "draw and color series with Noodle & Pals, different songs and drawings"
+ },
+ {
+  "a": "8u5Q9K_TMIk",
+  "b": "A6VL-MMmbWg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter D vs E cards, same layout, different content"
+ },
+ {
+  "a": "e31vY2veCB0",
+  "b": "ZZbm1cNO5tA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "finger family farm animals vs sea animals; circled animals differ"
+ },
+ {
+  "a": "BhAhKQ34fQk",
+  "b": "HoQwC85BuwM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "alphabet series, letter A vs E, different content"
+ },
+ {
+  "a": "C81PjGBMrCE",
+  "b": "nEsBn6L502Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter I vs T cards, same layout, different content"
+ },
+ {
+  "a": "a69Ff2jWoYg",
+  "b": "MTnemDDnVLY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "alphabet series, letter C vs F, different content"
+ }
+]

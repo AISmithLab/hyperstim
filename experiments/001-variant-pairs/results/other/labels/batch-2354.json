@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9fE5C656VlE",
+  "b": "IvL5Q5KbCNY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "Vno5BsAzuFg",
+  "b": "C_881Lucou0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "te-b35P0sLk",
+  "b": "CiU-lxVsWZU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "itFPNGi6Aqg",
+  "b": "DklThCgH-kU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "shares the pirate-girl and candy segments; B much longer"
+ },
+ {
+  "a": "TjftC41ci58",
+  "b": "HoqMTlndcx4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "tDbTtZ9ZZFo",
+  "b": "I7uZes3zstU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "edaH5zyDTcY",
+  "b": "IvL5Q5KbCNY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "IvL5Q5KbCNY",
+  "b": "Y3UU3suJN9A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "IvL5Q5KbCNY",
+  "b": "KKerdlB5BKY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "edaH5zyDTcY",
+  "b": "KKerdlB5BKY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ }
+]

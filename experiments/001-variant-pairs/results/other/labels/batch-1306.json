@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6KXX6fCKWes",
+  "b": "NKAookrRV4s",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "NtUSMBzacQ0",
+  "b": "qE5HEeoVGb0",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "beaUUPPUT2Y",
+  "b": "NKAookrRV4s",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "beaUUPPUT2Y",
+  "b": "oWbY5EKys60",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "beaUUPPUT2Y",
+  "b": "NtUSMBzacQ0",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "OGVbUgqp7LQ",
+  "b": "oWbY5EKys60",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "beaUUPPUT2Y",
+  "b": "0KXtxIiQ7gk",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "1dhzPuT6jm0",
+  "b": "OGVbUgqp7LQ",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "OGVbUgqp7LQ",
+  "b": "qE5HEeoVGb0",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ },
+ {
+  "a": "MbUIYnDZZ-M",
+  "b": "L8PdL8ydI28",
+  "label": "same-template",
+  "confidence": 0.95,
+  "note": "Same alphabet-song series template (presenter, white set, letter graphics), different letter and words."
+ }
+]

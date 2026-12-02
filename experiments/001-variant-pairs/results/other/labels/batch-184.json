@@ -1,0 +1,58 @@
+[
+ {
+  "a": "wCW2NfDw9rU",
+  "b": "My4-1Iweamo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same EBS song intro template, different songs and animation"
+ },
+ {
+  "a": "8otHH1iJoDo",
+  "b": "fyCqjIVkjhs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same EBS song template, different songs and animation"
+ },
+ {
+  "a": "QEb4Q8lGIzQ",
+  "b": "EJ-jq8_67uM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same EBS song template, different songs and animation"
+ },
+ {
+  "a": "xErQk0S9Ki4",
+  "b": "nfp5Y5nvIC0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same EBS song template, different songs and animation"
+ },
+ {
+  "a": "98ox4IjXqpU",
+  "b": "SRaYB0jA-LE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same EBS song template, different songs and animation"
+ },
+ {
+  "a": "VgjV7YYTCzY",
+  "b": "l3PoFFWGWHQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "KEMY sing-along series, same characters and set, different songs"
+ },
+ {
+  "a": "98ox4IjXqpU",
+  "b": "gJ9K7Rp2Bco",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same EBS song template, different songs and animation"
+ },
+ {
+  "a": "5bL3mL5IxiI",
+  "b": "XEIgCmubJxQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "KEMY sing-along series, same characters and set, different songs"
+ }
+]

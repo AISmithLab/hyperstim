@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5HGQkiYKGb4",
+  "b": "-48SscaAB58",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "different bus shorts on same 3D set and characters"
+ },
+ {
+  "a": "K0asgJ3LxdE",
+  "b": "mX2WFKHsr_g",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "B a compilation with animals version; no shared frames seen"
+ },
+ {
+  "a": "iTCfgnDvgSo",
+  "b": "UpLYVgTG60U",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "B longer, shares bus scene but adds baby and blue bus shots"
+ },
+ {
+  "a": "mkbXVek11dc",
+  "b": "uOKtS2q373g",
+  "label": "shared-segments",
+  "confidence": 0.35,
+  "note": "A compilation; no shared frames seen with B"
+ },
+ {
+  "a": "uGG1xsI8eVg",
+  "b": "qjgDg9nYk6Y",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same ducks short footage, shots in different order"
+ },
+ {
+  "a": "wRTZruVcqpo",
+  "b": "WCrjmSYWsFM",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "B compilation may contain A; no shared frames seen"
+ },
+ {
+  "a": "AVGfOsbGEAw",
+  "b": "ZXmtXokGZEY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different bus song shorts on same template"
+ },
+ {
+  "a": "w6lLzWfNCLQ",
+  "b": "HwqSQRwvszI",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "B compilation; no shared frames seen"
+ },
+ {
+  "a": "1Ow5o7809SU",
+  "b": "4QqlGeWdYkk",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different baby shark shorts, different shark characters"
+ },
+ {
+  "a": "WCrjmSYWsFM",
+  "b": "uOKtS2q373g",
+  "label": "shared-segments",
+  "confidence": 0.35,
+  "note": "A compilation; no shared frames seen with B"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "a": "aePBY1VFsEc",
+  "b": "GiWyc06iTmo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same barn and sheep shots with same lyrics, but 1/2 shows different scene; maybe shots swapped"
+ },
+ {
+  "a": "3ry8zVpZW1w",
+  "b": "AcHk7smPZq8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters at a pool, mermaid theme; different animation throughout"
+ },
+ {
+  "a": "TBxGDFDHtEM",
+  "b": "oduxgFALwxQ",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "both morning routine songs with Baby John; different animation, different lengths"
+ },
+ {
+  "a": "wIsSliHaVrA",
+  "b": "b7ZVJS89WTU",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same short, first frames identical; 3/4 differs, likely offset"
+ },
+ {
+  "a": "RdWzJ2MM6yo",
+  "b": "AnWKrX0l3SI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; new title"
+ }
+]

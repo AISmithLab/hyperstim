@@ -1,0 +1,16 @@
+[
+ {
+  "a": "ReLnx2Jt6NM",
+  "b": "soktG3CEV0E",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "A is a compilation of ABC and number songs; its number part resembles B but on a different stage background"
+ },
+ {
+  "a": "hrjgU8QsGuE",
+  "b": "g126he1U3Ig",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same counting song, different characters (plush, snail) and different shots"
+ }
+]

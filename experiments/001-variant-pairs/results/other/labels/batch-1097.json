@@ -1,0 +1,44 @@
+[
+ {
+  "a": "_LLw4ixcVio",
+  "b": "Rxu2H-TkDdc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same storybook loop (boy, ghost, haunted house), different story part (17 vs 3); B recolored purple with blue ghost"
+ },
+ {
+  "a": "_LLw4ixcVio",
+  "b": "yRcoJ7ZF9-0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same storybook loop (boy, ghost, haunted house), different story part (17 vs 16); different layout and crop"
+ },
+ {
+  "a": "II_Sx0en5Ss",
+  "b": "-YBnnQWAZEU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same storybook loop (boy, ghost, haunted house), different story part (7 vs 13); different ghost layout, B yellow-green"
+ },
+ {
+  "a": "oxexk7He3K8",
+  "b": "3kxO3iq8Bt0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same storybook loop (boy, ghost, haunted house), different story part (14 vs 2); B green tint, ghost placed differently"
+ },
+ {
+  "a": "YIpHcKIcBDs",
+  "b": "3kxO3iq8Bt0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same storybook loop (boy, ghost, haunted house), different story part (6 vs 2); B green tint, ghost placed differently"
+ },
+ {
+  "a": "II_Sx0en5Ss",
+  "b": "3kxO3iq8Bt0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same storybook loop (boy, ghost, haunted house), different story part (7 vs 2); B green tint, different ghost layout"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ik8SZLBDSJk",
+  "b": "caiSGiFarm8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same slide footage; frame at 1/2 shows a different moment, maybe trimmed or reordered"
+ },
+ {
+  "a": "ik8SZLBDSJk",
+  "b": "sQZN-v0O8qc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same slide footage; frame at 1/2 shows a different moment, maybe trimmed or reordered"
+ },
+ {
+  "a": "EN_GutJCIec",
+  "b": "T5f7RUozbnU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage; added exclamation sticker, frame at 1/2 differs; same end card"
+ },
+ {
+  "a": "hYWJfDGnExw",
+  "b": "RfyrIm_sznk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same dance footage; overlays moved, added Musical Chairs title overlay, shots shifted"
+ },
+ {
+  "a": "RaVubQTPce8",
+  "b": "jCHSKl4y2VM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same slide footage; frame at 1/2 shows a different moment, rest matches"
+ },
+ {
+  "a": "jCkapcndv58",
+  "b": "K-isIv5PZfU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "9IDZg2oxvto",
+  "b": "8TE6elmc9aY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same slime footage; frames at 1/2 and 3/4 show different moments, maybe reordered"
+ },
+ {
+  "a": "PzaCxaMG0lw",
+  "b": "ntcNUG4lXuk",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, tiny timing shift of the glow effect"
+ },
+ {
+  "a": "OnCzCT2ecck",
+  "b": "R_MX8yUWhbE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "H-DEdHX0hNg",
+  "b": "AkmAEZrz8VA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same block footage; frames at 1/4 and 3/4 show different shots, reordered or recut"
+ }
+]

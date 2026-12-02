@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Nsu6P10njuM",
+  "b": "7VrrJIWYDHE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same short, same length; three frames identical, 3/4 frame a nearby shot of the same scene"
+ },
+ {
+  "a": "5cM6rsbjSq0",
+  "b": "Rbnw6Fu6nHU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same footage first frames; B adds a corner logo, 3/4 shows different shot where A has end card"
+ },
+ {
+  "a": "wlimDo4uyIs",
+  "b": "GTLeUYPlLIE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same short and length; thumb, 1/4, 1/2 identical, 3/4 frame different shot"
+ },
+ {
+  "a": "uRa2e-T2LSE",
+  "b": "7KAhHWw7B0k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same short and length; 1/2 and 3/4 identical, 1/4 shows different shot (pig vs Shaun)"
+ },
+ {
+  "a": "KJHxMvhtnPg",
+  "b": "EDakmWmYzBI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same short and length; 1/2 identical, 1/4 and 3/4 different shots"
+ },
+ {
+  "a": "vPhEIdY1fmc",
+  "b": "7KAhHWw7B0k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same short and length; 1/2 and 3/4 identical, 1/4 shows different shot"
+ },
+ {
+  "a": "MfC8hn8abZE",
+  "b": "AdU15luFB8w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same short and length; 1/2 and 3/4 identical, 1/4 shows different shot"
+ },
+ {
+  "a": "o7SMcb125w8",
+  "b": "Vzd5H3JcnBM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same short and length; 1/2 and 3/4 identical, 1/4 shows different shot (target)"
+ },
+ {
+  "a": "uJHgQa9jT8Y",
+  "b": "H3dn3DY__gE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Clips of two different Season 6 episodes, same characters and set"
+ },
+ {
+  "a": "CZOH4gm6ZkU",
+  "b": "y3OExlXc1_I",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical, same length; new title only"
+ }
+]

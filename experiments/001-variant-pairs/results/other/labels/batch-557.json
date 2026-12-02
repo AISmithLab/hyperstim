@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ltjw0zKbzwc",
+  "b": "YV3Ys-6o1i4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same cow close-up and farm set; middle shots differ or swapped"
+ },
+ {
+  "a": "8-SCxaVpfxw",
+  "b": "2g7PWqsnZTs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family shorts; daddy vs brother, different shots"
+ },
+ {
+  "a": "tM4kXEKEdvo",
+  "b": "jrI0_3G8CnI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames at all points; new thumbnail"
+ },
+ {
+  "a": "8-SCxaVpfxw",
+  "b": "tyMRqXBy89A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family shorts; daddy vs mommy, different shots"
+ },
+ {
+  "a": "QfM3s6nguLc",
+  "b": "O8aF99yuU4E",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Baby Shark song; different animation"
+ },
+ {
+  "a": "QfM3s6nguLc",
+  "b": "uC4w4gMfMK8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Baby Shark song; different animation"
+ },
+ {
+  "a": "lWeEsmN910A",
+  "b": "8-SCxaVpfxw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family shorts; brother vs daddy"
+ },
+ {
+  "a": "jrI0_3G8CnI",
+  "b": "j0T1N77JeXc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "channel shorts on same set; different songs"
+ },
+ {
+  "a": "P5xxCgXqmG0",
+  "b": "uC4w4gMfMK8",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "long compilation vs single song; no shared frames visible"
+ },
+ {
+  "a": "tM4kXEKEdvo",
+  "b": "PEqvZtMpk6A",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "channel shorts; different songs and characters"
+ }
+]

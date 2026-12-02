@@ -1,0 +1,30 @@
+[
+ {
+  "a": "l4Z5rn3wuSw",
+  "b": "c5smY0IzSm8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Birthday alphabet series, A to G vs O to T"
+ },
+ {
+  "a": "AllDlR5OOIg",
+  "b": "c5smY0IzSm8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Birthday alphabet series, H to N vs O to T"
+ },
+ {
+  "a": "feAu2ZfM1ag",
+  "b": "juF1-llEcH4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Superhero alphabet series, G to N vs N to T"
+ },
+ {
+  "a": "PXjoZDDzY0U",
+  "b": "feAu2ZfM1ag",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet theme series, A to H dino vs G to N superhero"
+ }
+]

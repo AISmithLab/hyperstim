@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5AjO7Or4y4o",
+  "b": "2FAnm7v1JTg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing series, pear vs apple"
+ },
+ {
+  "a": "meVTaIKO3k8",
+  "b": "8z9DQoHc2hw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "XA9XTYIHW-U",
+  "b": "qY6AmLEMR24",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "hmk2Fr3VnXs",
+  "b": "_omIzXtrJDY",
+  "label": "captions",
+  "confidence": 0.8,
+  "note": "same animation, lyric text added in B"
+ },
+ {
+  "a": "oFCDHHOH-zM",
+  "b": "ycsrj9MMZaE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same apple chase shots in thumbnails, frames at 1/4 and 3/4 differ; maybe reordered"
+ },
+ {
+  "a": "K5Wm6qbdhhU",
+  "b": "5v8NaaPbKJ0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, small logo added on end screen"
+ },
+ {
+  "a": "eKy7qFOzzIw",
+  "b": "y3dWX-cHJXg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames; end frame differs slightly"
+ },
+ {
+  "a": "wWHHwxS_gZQ",
+  "b": "RjmifRUxhlk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "9sS8TsKqidA",
+  "b": "qY6AmLEMR24",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "uwWTG_3B4_s",
+  "b": "QoZ3DOCUpaw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ }
+]

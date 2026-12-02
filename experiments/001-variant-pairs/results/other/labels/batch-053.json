@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mSi6BxKqe6s",
+  "b": "VpDBZprIkII",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Listen & Blend series, same teacher and set; different words (red vs bell)"
+ },
+ {
+  "a": "9bohiFJp5sA",
+  "b": "SyQSgy1E-h4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Listen & Blend series, same set and format; different words (tap vs dog)"
+ },
+ {
+  "a": "qPzynYJtN9k",
+  "b": "WQx42zFlwi0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blend words series with same teacher, set, intro and outro; different letter and words"
+ },
+ {
+  "a": "4wQTHK6r3-o",
+  "b": "enOV_Rn8sxk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blend words series with same teacher, set, intro and outro; different letter and words"
+ },
+ {
+  "a": "4wQTHK6r3-o",
+  "b": "BMNnKit6ZS4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blend words series with same teacher, set, intro and outro; different letter and words"
+ },
+ {
+  "a": "VuR7xtXjB2E",
+  "b": "BMNnKit6ZS4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blend words series with same teacher, set, intro and outro; different letter and words"
+ },
+ {
+  "a": "XGRuwj0At1I",
+  "b": "1patVdyo_tI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blend words series with same teacher, set, intro and outro; different letter and words"
+ },
+ {
+  "a": "VuR7xtXjB2E",
+  "b": "4wQTHK6r3-o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blend words series with same teacher, set, intro and outro; different letter and words"
+ },
+ {
+  "a": "VuR7xtXjB2E",
+  "b": "jIgo8AVOwJQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blend words series with same teacher, set, intro and outro; different letter and words"
+ },
+ {
+  "a": "9bohiFJp5sA",
+  "b": "VpDBZprIkII",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Listen & Blend series, same set and format; different words (tap vs bell)"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BB0YKpHhGyY",
+  "b": "QwYxQcDL34o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "BDUPcMPMAFg",
+  "b": "bW1P_A08_SU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "BOmjCVgt-38",
+  "b": "lVyvdvrftFU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "C0Hp8BvibEs",
+  "b": "pej9NynXPD4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "DAdCYqdCdHw",
+  "b": "sgyG3UTPn3A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "LrAy4Jm7sdw",
+  "b": "E7sH3Ud85Yk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "F7D5LTsQpic",
+  "b": "gOBYoaiaXq4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "FDsMjMWQciE",
+  "b": "zTt6L6cJBvA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all four images identical"
+ },
+ {
+  "a": "oFkd9vohgHw",
+  "b": "F_tRU-Irjmo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 differs (Z/Yam grid vs S Strawberry shot), likely shots swapped"
+ },
+ {
+  "a": "FqGuRV2QxaU",
+  "b": "dDRSvwgds14",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; only thumbnail label text differs"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "wBXBcYWp82M",
+  "b": "PZej1iuWkig",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "h0cHJeNQc-M",
+  "b": "QzGDNdKUKQQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "RBxHubLVu80",
+  "b": "UidkibxUYAg",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "knoBTClRcXY",
+  "b": "RFrEO_Uctic",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ }
+]

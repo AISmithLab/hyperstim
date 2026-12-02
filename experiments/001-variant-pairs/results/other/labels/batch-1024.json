@@ -1,0 +1,37 @@
+[
+ {
+  "a": "gdmD4xWdP_I",
+  "b": "NOFZ6kSJdLc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes; dolphin vs eagle pose, different scenery"
+ },
+ {
+  "a": "jDvHinRqU9o",
+  "b": "NOFZ6kSJdLc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes; fish vs eagle pose, different scenery"
+ },
+ {
+  "a": "a5f3OPnxxAk",
+  "b": "NPxzyVaH3i8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same seated listening-game footage without captions; near-identical length"
+ },
+ {
+  "a": "TXHniFwJIic",
+  "b": "vNdhAvbHAE0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same Magic Museum set and host, different poses in the frames"
+ },
+ {
+  "a": "kuQHDIIsO8U",
+  "b": "3viYoYQuFsI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes; dragonfly vs mouse pose"
+ }
+]

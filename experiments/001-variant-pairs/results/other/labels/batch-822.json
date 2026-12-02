@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Rd1C8jnAhzo",
+  "b": "-nwQ3eD6hSQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "kLF2NNOsVbw",
+  "b": "BIYNgzljStM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "yikLaaFUpRI",
+  "b": "Rd1C8jnAhzo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "kLF2NNOsVbw",
+  "b": "Rd1C8jnAhzo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "yikLaaFUpRI",
+  "b": "TV2NdA1SN3E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "yikLaaFUpRI",
+  "b": "BIYNgzljStM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "FWOdqrz2LPg",
+  "b": "-1LvlbnDIk8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "TV2NdA1SN3E",
+  "b": "-nwQ3eD6hSQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "kLF2NNOsVbw",
+  "b": "-nwQ3eD6hSQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ },
+ {
+  "a": "BIYNgzljStM",
+  "b": "-nwQ3eD6hSQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series on the same template (hand, sketchbook, intro); different character drawn"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cOtmC8dzu6Q",
+  "b": "ulCw6XVMBSs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title changed"
+ },
+ {
+  "a": "3t-T5JrOswc",
+  "b": "sQS1yYk0JZI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same circus clip frames; new title"
+ },
+ {
+  "a": "5zi5lfH0o8M",
+  "b": "eRrR4WhLydQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; new title"
+ },
+ {
+  "a": "xeKG6V4DtkI",
+  "b": "sQS1yYk0JZI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same circus clip frames; new title"
+ },
+ {
+  "a": "DidgT-8Wrlo",
+  "b": "NbH7lF7EmSM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy series episodes; different character (Timmy vs Otus), different content"
+ },
+ {
+  "a": "PTEgsTA9Ez0",
+  "b": "o8CqfYYRNkY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; new title"
+ },
+ {
+  "a": "V1f-DvZ_j2Q",
+  "b": "dC97vCwicW8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; new title"
+ },
+ {
+  "a": "0-nNO8Du1UM",
+  "b": "CGnK5qrg4fE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode footage (bull mask, Shaun with mirror), but 1/2 and 3/4 frames show different shots; cut differently"
+ },
+ {
+  "a": "8zjmpn6skDA",
+  "b": "ZZBpDvCCO1w",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; new title"
+ },
+ {
+  "a": "_-_G9iJODC0",
+  "b": "xSOcscFOpks",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "first three frames identical; 3/4 shows striped duck vs plain duck, maybe cut differently or same shot later"
+ }
+]

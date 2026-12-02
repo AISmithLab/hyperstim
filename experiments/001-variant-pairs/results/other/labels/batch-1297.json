@@ -1,0 +1,44 @@
+[
+ {
+  "a": "FYwFFsOGpbs",
+  "b": "NALoxXkySdE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "vertical series clips, different scenes"
+ },
+ {
+  "a": "2XN5ZGh8C9w",
+  "b": "NALoxXkySdE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "vertical series clips, different scenes"
+ },
+ {
+  "a": "Eq42Zky7f0U",
+  "b": "woVbVVIuBks",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "No Instruments song series, different songs"
+ },
+ {
+  "a": "F9Q6d54VX0Y",
+  "b": "4b1R2j3Q7DE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "No Instruments song series, different songs"
+ },
+ {
+  "a": "woVbVVIuBks",
+  "b": "4b1R2j3Q7DE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "No Instruments song series, different songs"
+ },
+ {
+  "a": "OHBkUoIayUg",
+  "b": "NALoxXkySdE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "vertical series clips, different scenes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yN8rYxgfyts",
+  "b": "jxvAhdNj6DU",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same drawing footage, frames at slightly different moments"
+ },
+ {
+  "a": "9kbtCat3J94",
+  "b": "BnbOtkgg0yo",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same footage; A has a title text overlay, B has none"
+ },
+ {
+  "a": "xWYv9kSp6x8",
+  "b": "bmNwo9MNVKM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same dragon drawing footage, timing differs at 1/2"
+ },
+ {
+  "a": "6A8cLz2nLW0",
+  "b": "LIlkngIR-uY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same finished turtle; 1/2 shows pencil sketch in B vs inking in A, maybe re-cut"
+ },
+ {
+  "a": "tambDoJEpXI",
+  "b": "6IYM2nk9Dkw",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same footage; A has a title text overlay, B has none"
+ },
+ {
+  "a": "kpG4uKkXvPA",
+  "b": "P2cRDlvfJtw",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same gnome drawing footage"
+ },
+ {
+  "a": "vfi09UMzIUg",
+  "b": "PT7lmyFyvkY",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same bells drawing footage"
+ },
+ {
+  "a": "ZKsjLdwteNc",
+  "b": "p1rgpJUHAMk",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same hearts drawing footage"
+ },
+ {
+  "a": "uNetL-DUy4I",
+  "b": "81k02MHKXO0",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same George Washington drawing footage"
+ },
+ {
+  "a": "3i_JNlCrY0E",
+  "b": "5r5NnLVuPfg",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same frog footage; A has a title text overlay and white frame, B none"
+ }
+]

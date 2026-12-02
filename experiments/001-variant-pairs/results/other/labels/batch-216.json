@@ -1,0 +1,156 @@
+[
+ {
+  "a": "7lut97Fcu1I",
+  "b": "iVDP-LkFgb4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames; title spelling Maths vs Math only"
+ },
+ {
+  "a": "FJFBEGozRoM",
+  "b": "FucK0ybv6Kg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Numberblocks course episodes, different content"
+ },
+ {
+  "a": "kcx-3lCteTw",
+  "b": "H7ysmqYpNXw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "IzwyAckQKVY",
+  "b": "Og4iwZ_FGCM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only title and thumbnail logo differ"
+ },
+ {
+  "a": "6T0aQgmU_PM",
+  "b": "HiRMPHD71nA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Meet Number Two vs Three, same series format, different content"
+ },
+ {
+  "a": "tYUJV2EL-eY",
+  "b": "m6B6zkUleW4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Numberblocks course episodes, different content"
+ },
+ {
+  "a": "ucPue7KMdZo",
+  "b": "cZVkOHz2880",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Number Show vs Song, same length; 1/2 and end frames match, 1/4 differs; maybe recut"
+ },
+ {
+  "a": "LeRzevqXvD4",
+  "b": "hb7FhGMu-a8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "dftSRlzG09w",
+  "b": "ngBpiqaLmFo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "Lh6lRnWXSII",
+  "b": "dftSRlzG09w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "LeRzevqXvD4",
+  "b": "H7ysmqYpNXw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "LeRzevqXvD4",
+  "b": "dftSRlzG09w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "LeRzevqXvD4",
+  "b": "ngBpiqaLmFo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "dftSRlzG09w",
+  "b": "H7ysmqYpNXw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "Lh6lRnWXSII",
+  "b": "ngBpiqaLmFo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "dftSRlzG09w",
+  "b": "kcx-3lCteTw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "hb7FhGMu-a8",
+  "b": "Lh6lRnWXSII",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "Lh6lRnWXSII",
+  "b": "kcx-3lCteTw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "hb7FhGMu-a8",
+  "b": "H7ysmqYpNXw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "hb7FhGMu-a8",
+  "b": "dftSRlzG09w",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "Lh6lRnWXSII",
+  "b": "H7ysmqYpNXw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ },
+ {
+  "a": "LeRzevqXvD4",
+  "b": "Lh6lRnWXSII",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Numberblocks advent calendar episodes, same festive frame and template"
+ }
+]

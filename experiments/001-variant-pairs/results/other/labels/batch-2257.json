@@ -1,0 +1,51 @@
+[
+ {
+  "a": "4UyCrduiMRA",
+  "b": "j2J-Tv5jLXc",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "same series; only shared intro"
+ },
+ {
+  "a": "JBlSwtLoXAc",
+  "b": "mFXPJIfvqY0",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "frames identical, title differs"
+ },
+ {
+  "a": "OTSpiOwUJHk",
+  "b": "4UyCrduiMRA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "frames look identical; title differs"
+ },
+ {
+  "a": "OTSpiOwUJHk",
+  "b": "wND4jk-n01g",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same intro and burger scene; final scene differs"
+ },
+ {
+  "a": "kZCl6j2gV-A",
+  "b": "hykz3oNiG_4",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same series, different songs"
+ },
+ {
+  "a": "EJgDBZ5zuD0",
+  "b": "_v8cOIqewlc",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same series, different songs"
+ },
+ {
+  "a": "g8HZcJXGks4",
+  "b": "_v8cOIqewlc",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same series, different songs"
+ }
+]

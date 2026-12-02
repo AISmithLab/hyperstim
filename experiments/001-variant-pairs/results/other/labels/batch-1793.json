@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1YWJZ7GIzKw",
+  "b": "jhlO4LpAgcE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same good-habits shorts characters, different songs and scenes"
+ },
+ {
+  "a": "JGQO8dXG-Ko",
+  "b": "k2RzmrH8mNE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "both sharing songs, different scenes (swing vs pizza, baby)"
+ },
+ {
+  "a": "mP7eUh9YAYM",
+  "b": "0WbOsoego_4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song and characters, cake and boy shots; frames differ, maybe shots reordered"
+ },
+ {
+  "a": "h88dhozOLK8",
+  "b": "V4RH7htT2Ig",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same car-seat song layout; 16 s vs 38 s, different characters' verses shown"
+ },
+ {
+  "a": "jsumm_7C75U",
+  "b": "WfKt9B6E31o",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Christmas version of the cars song; no shared shots visible"
+ },
+ {
+  "a": "N07wCPhXcVA",
+  "b": "lRqGIw58ReE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song and layout, same police/fire boy costumes; shots differ, maybe reordered"
+ },
+ {
+  "a": "x-wliFXfaSg",
+  "b": "HF4MWBBn3zE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "baby shark safety songs; B is letterboxed group scenes, different shots"
+ },
+ {
+  "a": "RFWThQdY1wY",
+  "b": "hPVvpaP2H6k",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Neo episodes, dentist vs bedtime, different content"
+ },
+ {
+  "a": "i_FszE4NzwY",
+  "b": "5uTUK9esQR8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same slide set, different vehicles shown in each"
+ },
+ {
+  "a": "FvmNHrE0r2c",
+  "b": "YCfIl9lCXO0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length; B's middle frame matches A's thumbnail, other frames differ"
+ }
+]

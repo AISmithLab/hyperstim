@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hB-fr-XZ4iA",
+  "b": "XrrtRRVvgec",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Tenny live-action role-play shorts, firefighter vs helicopter; different content"
+ },
+ {
+  "a": "yuNDWCgvNpU",
+  "b": "MTilIJwBlLs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same-length 10-min compilations of Tenny hospital songs; frames show different segments, likely reordered shared parts"
+ },
+ {
+  "a": "6wOubZCmQFg",
+  "b": "VMzQWWUfmKw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Tenny live-action shorts on same format, different songs and backgrounds"
+ },
+ {
+  "a": "aDZXztRavto",
+  "b": "3R6p6bMeZew",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Tenny build-something shorts, different builds and sets"
+ },
+ {
+  "a": "DgcxFRIgRck",
+  "b": "GEQQivf4klc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same faster Baby Shark song; short may be cut from the long sing-along, frames not clearly shared"
+ },
+ {
+  "a": "NbC9N2-6cw0",
+  "b": "qf5Pyneh6_8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Dr Tenny Baby Shark boo boo shorts; A full animation, B split-screen with Tenny"
+ },
+ {
+  "a": "DgcxFRIgRck",
+  "b": "gbckR8U6o0k",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Faster sing-along shorts series, Baby Shark vs Chumbala Cachumbala"
+ },
+ {
+  "a": "mNTvAHhVX2c",
+  "b": "NbC9N2-6cw0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Dr Tenny shark boo boo shorts; A split-screen with Tenny, B full animation"
+ },
+ {
+  "a": "nInR52CrFmc",
+  "b": "Wst047n2VX0",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Short is a vertical cut of the full Jingle Bells animation, same characters and scenes"
+ },
+ {
+  "a": "BVdV4RsCIBY",
+  "b": "27H4qISTo_k",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Tenny ice cream shorts; dance vs making an ice cream tower, different content"
+ }
+]

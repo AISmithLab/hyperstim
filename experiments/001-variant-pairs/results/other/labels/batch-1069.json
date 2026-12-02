@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sD5m83GvmOM",
+  "b": "ufjOEivQDng",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "fruit dance party series, cumbia vs samba, different shots"
+ },
+ {
+  "a": "IEydkquXk1c",
+  "b": "SnzsDaBz_fc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "veggie dance shorts on shared template, different shots"
+ },
+ {
+  "a": "qTSGXtzAAgs",
+  "b": "yPcI8ATdr8w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "fruit and veggie dance shorts, different shots"
+ },
+ {
+  "a": "yX7GylrEHYE",
+  "b": "SnzsDaBz_fc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "fruit vs veggie dance shorts, different shots"
+ },
+ {
+  "a": "6jxViZdfDk4",
+  "b": "QO_v39S71ao",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "similar group layout, corn swapped for pineapple? unsure, may be same template"
+ },
+ {
+  "a": "SnzsDaBz_fc",
+  "b": "NG-cO9Aem7o",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same length, similar compositions with characters swapped (pumpkin to watermelon, pineapple); unsure"
+ },
+ {
+  "a": "o79uLZFLy3E",
+  "b": "gWB-4l4nJHk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "ice cream sensory shorts, different animation"
+ },
+ {
+  "a": "j89HMmJHfd8",
+  "b": "GLUAVfGXfJ4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Christmas sensory shorts, ornaments vs tree, different animation"
+ },
+ {
+  "a": "9uEV8eJ5j6o",
+  "b": "NG-cO9Aem7o",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "veggie party shorts, different shots"
+ },
+ {
+  "a": "xXqrhjx8kQ4",
+  "b": "07CmYFt2gxw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "cumbia fruit party videos, different animation and length"
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {"a": "exKn2rdDt0Y", "b": "QyRuGNWVDQ8", "label": "re-edit", "confidence": 0.5, "note": "Same thumbnail and length; 1/4 identical, 1/2 shows a different story scene (castle vs room), 3/4 near same; maybe different playthrough"},
+ {"a": "Ospxo3K0FsQ", "b": "5o1PikHFsDk", "label": "re-upload", "confidence": 0.9, "note": "Identical thumbnail and frames, same length; only the title changed"},
+ {"a": "xsrqDisVGB4", "b": "05stTnFN0ww", "label": "re-upload", "confidence": 0.85, "note": "Same thumbnail, same puzzle frames, same length; only the title changed"},
+ {"a": "5v-2RhRPHf4", "b": "_VWIsSp7aaM", "label": "same-template", "confidence": 0.8, "note": "Same coloring game template, different pictures (music scene vs crab)"},
+ {"a": "7RB5DnMDq10", "b": "zmRkTtogTVQ", "label": "same-template", "confidence": 0.7, "note": "Different games (fruit sorting vs word game) in the same Lingokids games format"},
+ {"a": "rIPecajxY0A", "b": "_gBiJkZIfCo", "label": "same-template", "confidence": 0.7, "note": "Same swimming race number game with podium, different questions and gameplay; lengths differ"},
+ {"a": "wDrkAb3GQo0", "b": "BnYiJiFMvfk", "label": "same-template", "confidence": 0.8, "note": "Tiny Tales story game, different characters and story (Cowy vs Lisa)"},
+ {"a": "kgbVS0a4-Ho", "b": "g8iseMRcHS0", "label": "same-template", "confidence": 0.7, "note": "Different sorting games (recycling vs Cowy's laboratory), same channel format"},
+ {"a": "uWokMUigxYY", "b": "gcxbOcdKdlg", "label": "same-template", "confidence": 0.75, "note": "NASA Unit 1 series, different games (UFO quiz vs tech runner)"},
+ {"a": "8QuhnNYbqyM", "b": "5bIonsTaoWI", "label": "re-edit", "confidence": 0.55, "note": "Same race game layout, timing and podium; question cards differ (eggs vs finger counting), extra 1+1 overlay in A"}
+]

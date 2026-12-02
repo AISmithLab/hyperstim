@@ -1,0 +1,12 @@
+[
+ {"a": "ngvQ41KdhgY", "b": "4uEcD5kFeD0", "label": "same-song", "confidence": 0.55, "note": "same song and table scene, but different food scenes (burritos lunchbox vs chips/toast lunchbox, hands vs dancing burritos)"},
+ {"a": "ngvQ41KdhgY", "b": "_xjUR-yfN60", "label": "same-song", "confidence": 0.55, "note": "same song and table scene, other food scenes (toast with carrots, burritos on red spiral)"},
+ {"a": "ngvQ41KdhgY", "b": "cBbSKwzKDig", "label": "same-song", "confidence": 0.55, "note": "same song and table scene, other food scenes (toast with carrots, burritos on red spiral)"},
+ {"a": "ngvQ41KdhgY", "b": "jrXkEwUfgN8", "label": "same-song", "confidence": 0.55, "note": "same song and table scene, other food scenes (toast with carrots, burritos on red spiral)"},
+ {"a": "ilAVK4L6EqQ", "b": "YFB9jjQIe10", "label": "re-skin", "confidence": 0.55, "note": "same thumbnail, chicks and truck shots; one scene swapped (dinosaur replaced by helicopter under balloon)"},
+ {"a": "ilAVK4L6EqQ", "b": "d04ziGXX2sI", "label": "re-skin", "confidence": 0.55, "note": "same thumbnail, chicks and truck shots; one scene swapped (dinosaur replaced by helicopter under balloon)"},
+ {"a": "E9wbTpCtlYA", "b": "jrXkEwUfgN8", "label": "re-skin", "confidence": 0.5, "note": "same toast/carrot and table shots; sandwich-on-purple scene replaced by burritos on red spiral"},
+ {"a": "E9wbTpCtlYA", "b": "cBbSKwzKDig", "label": "re-skin", "confidence": 0.5, "note": "same toast/carrot and table shots; sandwich-on-purple scene replaced by burritos on red spiral"},
+ {"a": "yhcjVg59WIw", "b": "cBbSKwzKDig", "label": "re-skin", "confidence": 0.5, "note": "burritos scene gets red spiral background, table shot same; lunchbox scene vs toast scene differ"},
+ {"a": "yhcjVg59WIw", "b": "jrXkEwUfgN8", "label": "re-skin", "confidence": 0.5, "note": "burritos scene gets red spiral background, table shot same; lunchbox scene vs toast scene differ"}
+]

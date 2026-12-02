@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DvU_XfYNwOU",
+  "b": "jK2xQGYuGek",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2 and 3/4; only title and thumbnail differ"
+ },
+ {
+  "a": "QfcNm6MKV9c",
+  "b": "jK2xQGYuGek",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2 and 3/4; only title and thumbnail differ"
+ },
+ {
+  "a": "QfcNm6MKV9c",
+  "b": "5NZb7jOCnrk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but some sampled frames show different shots; maybe reordered or offset, measure"
+ },
+ {
+  "a": "DvU_XfYNwOU",
+  "b": "QfcNm6MKV9c",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2 and 3/4; only title and thumbnail differ"
+ },
+ {
+  "a": "tldtY4cgfJE",
+  "b": "QfcNm6MKV9c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but some sampled frames show different shots; maybe reordered or offset, measure"
+ },
+ {
+  "a": "wxsE8tGXEG0",
+  "b": "4jVB96fgVFc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2 and 3/4; only title and thumbnail differ"
+ },
+ {
+  "a": "DvU_XfYNwOU",
+  "b": "tldtY4cgfJE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but some sampled frames show different shots; maybe reordered or offset, measure"
+ },
+ {
+  "a": "9QL3K6Kw7KI",
+  "b": "3EFANpC2r5s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2 and 3/4; only title and thumbnail differ"
+ },
+ {
+  "a": "3EFANpC2r5s",
+  "b": "tldtY4cgfJE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2 and 3/4; only title and thumbnail differ"
+ },
+ {
+  "a": "9QL3K6Kw7KI",
+  "b": "5NZb7jOCnrk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode and length, but some sampled frames show different shots; maybe reordered or offset, measure"
+ }
+]

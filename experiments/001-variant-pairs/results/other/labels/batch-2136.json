@@ -1,0 +1,72 @@
+[
+ {
+  "a": "N8wUVMMS-jo",
+  "b": "AMLRFww0qJg",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same fact-family song, timing and layout; number characters and numbers changed throughout (3,7,10 vs 4,9,13)"
+ },
+ {
+  "a": "dDVhQfNanCE",
+  "b": "N8wUVMMS-jo",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same fact-family song and scenes; different number characters (4,7,11 vs 3,7,10); frames offset"
+ },
+ {
+  "a": "dDVhQfNanCE",
+  "b": "AMLRFww0qJg",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same fact-family song and scenes; different number characters (4,7,11 vs 4,9,13)"
+ },
+ {
+  "a": "8NVmBwg9f8k",
+  "b": "W5-awaDiEJc",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "same counting animation, English vs Spanish version"
+ },
+ {
+  "a": "ENvhuFBHDSk",
+  "b": "YaP5ElvXnYs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "one-step vs two-step version; same characters and shots, math content and some shots differ"
+ },
+ {
+  "a": "JQUTVgT9RXY",
+  "b": "WMkY_uIku9Q",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different songs and styles: triangles rapper vs quadrilaterals camp"
+ },
+ {
+  "a": "cE-yrJv4TEs",
+  "b": "8hz0fAQV0ac",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "3-digit vs 2-digit version; same characters and layout, numbers redrawn, 3/4 shot shared"
+ },
+ {
+  "a": "8NVmBwg9f8k",
+  "b": "GMCn3JA57HQ",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "same counting animation, English vs Chinese version"
+ },
+ {
+  "a": "GMCn3JA57HQ",
+  "b": "W5-awaDiEJc",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "same counting animation, Chinese vs Spanish version"
+ },
+ {
+  "a": "WdF_vFAxwas",
+  "b": "LZAqhF_2vvs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same live-action times-table series, different tables (7 vs 5) and footage"
+ }
+]

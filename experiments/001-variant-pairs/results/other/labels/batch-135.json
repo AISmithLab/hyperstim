@@ -1,0 +1,191 @@
+[
+ {
+  "a": "fRUiSy_c5O4",
+  "b": "soqtpw71kBs",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "instrumental sing-along version, same length; lyrics text differs, B frames partly look like still images"
+ },
+ {
+  "a": "zUjkwdZjUYA",
+  "b": "Jp3jHwEd68A",
+  "label": "captions",
+  "confidence": 0.65,
+  "note": "instrumental sing-along version, same animation and length; on-screen lyric text changed"
+ },
+ {
+  "a": "Ntc_zmCp1Ug",
+  "b": "PBMiIxTXjs8",
+  "label": "captions",
+  "confidence": 0.65,
+  "note": "instrumental sing-along version, same animation and length; on-screen lyric text changed"
+ },
+ {
+  "a": "q3NLG__Su5I",
+  "b": "20S52C90oFg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Christmas lullaby lyric videos on the same winter background template, different songs"
+ },
+ {
+  "a": "20S52C90oFg",
+  "b": "TS9-vjv_SLI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Christmas lullaby lyric videos on the same winter background template, different songs"
+ },
+ {
+  "a": "qjA1VtkaoBk",
+  "b": "Uc-Bx5f5zEU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "H1cuEDUMTIU",
+  "b": "zYG46p5rIwg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "XhqQAlSK45Y",
+  "b": "SnrKScompLw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static channel artwork for instrumental sing-alongs of different songs"
+ },
+ {
+  "a": "2B_zoiVja3U",
+  "b": "fMzh5gzu4LU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "q5H6Lk7W6Sc",
+  "b": "a8-srvPLOSU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "hx0CJuV_WVk",
+  "b": "fMzh5gzu4LU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "j-d07s2pGEc",
+  "b": "6_1XnGNP8LQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "gQ3rsW2djtQ",
+  "b": "SnrKScompLw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static channel artwork for instrumental sing-alongs of different songs"
+ },
+ {
+  "a": "IHRMKVed4ME",
+  "b": "hx0CJuV_WVk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "XhqQAlSK45Y",
+  "b": "gQ3rsW2djtQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static channel artwork for instrumental sing-alongs of different songs"
+ },
+ {
+  "a": "lfaACPYlVNk",
+  "b": "j-d07s2pGEc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "IHRMKVed4ME",
+  "b": "2B_zoiVja3U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "cVYqK8_qHrM",
+  "b": "SnrKScompLw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static channel artwork for instrumental sing-alongs of different songs"
+ },
+ {
+  "a": "IHRMKVed4ME",
+  "b": "q5H6Lk7W6Sc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "IHRMKVed4ME",
+  "b": "qjA1VtkaoBk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "2B_zoiVja3U",
+  "b": "a8-srvPLOSU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "hx0CJuV_WVk",
+  "b": "a8-srvPLOSU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "R2raCI5Mi4Y",
+  "b": "qjA1VtkaoBk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "IHRMKVed4ME",
+  "b": "a8-srvPLOSU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "Uc-Bx5f5zEU",
+  "b": "6_1XnGNP8LQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "R2raCI5Mi4Y",
+  "b": "q5H6Lk7W6Sc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ },
+ {
+  "a": "H1cuEDUMTIU",
+  "b": "a8-srvPLOSU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same static Sleep Tight Baby image for music box versions of different songs"
+ }
+]

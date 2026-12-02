@@ -1,0 +1,16 @@
+[
+ {
+  "a": "hoX7BTtKaeE",
+  "b": "-UAb3ebAOx8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 identical, 3/4 same park scene; 1/4 differs (babies on couch vs dad with clown nose)"
+ },
+ {
+  "a": "hoX7BTtKaeE",
+  "b": "5Wjypf0Tay8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 identical, 3/4 same park scene; 1/4 differs (angry verse in playroom vs clown nose)"
+ }
+]

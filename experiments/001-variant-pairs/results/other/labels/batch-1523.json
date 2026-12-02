@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2QDXxiO11_s",
+  "b": "MFRbD2ZUZAE",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different classic cartoon clips (taxidermist vs other scenes)"
+ },
+ {
+  "a": "xdhLjGu4EVY",
+  "b": "_dgPvFlyheA",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "two tribute edits sharing some interview footage, mostly different shots"
+ },
+ {
+  "a": "eSVABM8_nf8",
+  "b": "zeMClT4gp-0",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same crocodile clip, same frames, same length; new title and thumbnail"
+ },
+ {
+  "a": "VgYH0sT7W6Y",
+  "b": "Ccm5eL7-8Mw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same green-Woody clip, same length; end frame identical but mid frames differ, maybe reordered"
+ },
+ {
+  "a": "IEtrMQT5E84",
+  "b": "ZN1FCf0lYjM",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different cartoon clips (smokehouse crow vs taxidermy)"
+ },
+ {
+  "a": "_nHbxstyHTo",
+  "b": "sydveiMsBHo",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different cartoon clips"
+ },
+ {
+  "a": "Qtid8zJAQgo",
+  "b": "ZZErrpa35Fw",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different cartoon clips"
+ },
+ {
+  "a": "jmXB1ydTZfM",
+  "b": "8S_M7kP9_X8",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "both about treasure, but different episodes/scenes"
+ },
+ {
+  "a": "3sCguNu2-PM",
+  "b": "cTOTLzEyqfA",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "documentary series pieces with interviews, different content"
+ },
+ {
+  "a": "Ls80sNncEyg",
+  "b": "DA0YTtHDjEk",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "two series promos, different shots mostly, share closing snow shot"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4qiuP-nYAwY",
+  "b": "PegiSE-9aS0",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same crosswalk set and traffic light shots; pink robot with boy swapped for blue robot with girl; staging partly differs"
+ },
+ {
+  "a": "RW7eZGA-xK0",
+  "b": "GZNTd-0s-sY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same 'five little' counting song pattern; robots in a park vs penguins in snow, different animation"
+ },
+ {
+  "a": "37MovDn_RjU",
+  "b": "nUG5NS2az-E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots of pink elephant robot and red-haired girl, appearing at different points; likely reordered"
+ },
+ {
+  "a": "vm2pv78W7h4",
+  "b": "1XhafOQ5uvs",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a 19-minute compilation that starts with the robot Baa Baa Black Sheep song"
+ },
+ {
+  "a": "wcBrAqoLjsI",
+  "b": "rryxpXTBUb8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; A has pink elephant robot and books, B has bee robot and flowers; different shots"
+ },
+ {
+  "a": "8diRsyzNERQ",
+  "b": "hRVhY_I6CWo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same shapes lesson with boy at table; different room, robot companions and shots"
+ },
+ {
+  "a": "WGb5KpzIWXY",
+  "b": "uhyxaT-9LFs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "different verses of the bus song; bunny on bus vs red-haired girl driver"
+ },
+ {
+  "a": "zQiqdIPPK5I",
+  "b": "LAo4PKoIU3Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series template with boy and robots; different counts, different shots"
+ },
+ {
+  "a": "pQAJ9HTU7rA",
+  "b": "_kMq2oF4Wyw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same short template with the boy; cookies vs books song, different shots"
+ },
+ {
+  "a": "cm7U8bzLues",
+  "b": "Gv2oJ_7_gCo",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same boy in pajamas, same bedroom and lamp; blue robot friend replaced by orange robot in some shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "tYvb-SbrLlw",
+  "b": "KUOaE3bNC7E",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same planet characters; track race vs weightlifting gym, different scenes"
+ },
+ {
+  "a": "QRjm1rqxv2U",
+  "b": "Y9gwIM1vFIo",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Short likely cut from the long size-comparison video; frames differ, vertical crop"
+ },
+ {
+  "a": "c78ugRzzUDA",
+  "b": "Lmol57fVt-U",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Short on the soccer-field match likely cut from the long dwarf-planet video"
+ },
+ {
+  "a": "2AUlb_nk92k",
+  "b": "WHEPg205N8c",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same planet characters in space; quiz with phone vs cake scene, different content"
+ },
+ {
+  "a": "TSM1qrLju04",
+  "b": "gnUEbc01Rt4",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "both planets vs dwarf planets soccer field; different shots and lengths"
+ },
+ {
+  "a": "AjucQRcCdjc",
+  "b": "Ywh5_mgt0Z0",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Short version of the rotations topic; vertical, frames don't clearly match the long video"
+ },
+ {
+  "a": "lTQW91O1wP8",
+  "b": "Fse1tfIU2M0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same planet characters; Mars close-ups vs Saturn/Earth ring scenes"
+ },
+ {
+  "a": "ixee8A3CK-U",
+  "b": "i8YX8BCIohc",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "same topic, different styles: toy/hands video vs realistic planets with balloons"
+ },
+ {
+  "a": "h5wSDwCOz9U",
+  "b": "VzWTSVCJX4M",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Short with Earth song lyrics, likely cut from the long Earth song"
+ },
+ {
+  "a": "nQSJCNOcOFs",
+  "b": "EPPqK0elLDQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same characters; Uranus with hard hat/classroom vs dinosaur museum"
+ }
+]

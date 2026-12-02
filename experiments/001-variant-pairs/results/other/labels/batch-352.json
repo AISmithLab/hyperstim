@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mowbsly92VM",
+  "b": "FBKW1yPkPeA",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation (pond ducks vs kids in bedroom)"
+ },
+ {
+  "a": "mowbsly92VM",
+  "b": "Pu-pmJjAXyQ",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "wRTZruVcqpo",
+  "b": "uOKtS2q373g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "uC4w4gMfMK8",
+  "b": "O8aF99yuU4E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shark-pool animation but 6 s shorter and frames shifted; maybe cut"
+ },
+ {
+  "a": "iFPYeEQUzAg",
+  "b": "Mq3TbUjeOak",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, short"
+ },
+ {
+  "a": "uOKtS2q373g",
+  "b": "PB3coMIYd2M",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation (indoor kids vs backyard picnic)"
+ },
+ {
+  "a": "-mj8qytXOn0",
+  "b": "qh4GKzp4X9I",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "TRp_aahOJ0Y",
+  "b": "gZVDOX4VO10",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames and captions, new thumbnail, 4 s shorter"
+ },
+ {
+  "a": "qh4GKzp4X9I",
+  "b": "7FHCCTjpNss",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames, new thumbnail"
+ },
+ {
+  "a": "HPoSzXVNkyc",
+  "b": "Ug-sME4i4Zw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Baby vs Mommy Shark shorts, similar setting, different characters and shots"
+ }
+]

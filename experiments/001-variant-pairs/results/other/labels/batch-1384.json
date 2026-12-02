@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wcxQBdqgfQY",
+  "b": "p_KU0km2QBU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "ll2BfxSiZXM",
+  "b": "wcxQBdqgfQY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "iVhfrf0rFYA",
+  "b": "DAayhl6JDn4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "ll2BfxSiZXM",
+  "b": "xPVe2SkQoY8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "iVhfrf0rFYA",
+  "b": "xPVe2SkQoY8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "NbH7lF7EmSM",
+  "b": "hajAeDN1VqU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "eJ3Ypfi6UPk",
+  "b": "f7KyoMwar3U",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Shaun the Sheep shorts, same vertical format, different scenes"
+ },
+ {
+  "a": "DAayhl6JDn4",
+  "b": "NbH7lF7EmSM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "DAayhl6JDn4",
+  "b": "p_KU0km2QBU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ },
+ {
+  "a": "ll2BfxSiZXM",
+  "b": "DAayhl6JDn4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Learning Time with Timmy episodes on the same template"
+ }
+]

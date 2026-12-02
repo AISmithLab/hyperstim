@@ -1,0 +1,12 @@
+[
+{"a":"YNcUH61Ju6U","b":"XAO_obrs4gE","label":"re-upload","confidence":0.85,"note":"same letter cards and vehicle footage at every frame; only title differs"},
+{"a":"pen7B0F0qas","b":"hGVLQIa-sxg","label":"re-upload","confidence":0.85,"note":"identical frames throughout; only title differs"},
+{"a":"pl9HdLlNMnU","b":"iMB09c0RYf0","label":"same-song","confidence":0.6,"note":"same vehicles ABC song, different vehicle photos and grid layout"},
+{"a":"pl9HdLlNMnU","b":"vWQpiQUR_o4","label":"same-song","confidence":0.6,"note":"same vehicles ABC song, different photos and letter cards"},
+{"a":"i9Tsn_ozcas","b":"PPTPd0zsOG4","label":"re-skin","confidence":0.5,"note":"white letter cards vs blue cards; some shared sea footage (diver) but timing and shots differ; unsure"},
+{"a":"14ozKsFevk4","b":"B99oyLh1FtU","label":"re-upload","confidence":0.75,"note":"same grids and jackfruit shot; 3/4 frame slightly offset (X vs Y), look unchanged"},
+{"a":"mZqAX1mRFi8","b":"JWIYIpytJjo","label":"re-upload","confidence":0.85,"note":"identical frames throughout"},
+{"a":"Q3CfQaixao8","b":"jO6zWvmioCM","label":"re-upload","confidence":0.85,"note":"identical frames throughout"},
+{"a":"rwp6_znjQ8I","b":"f2qCDPVmXzs","label":"same-song","confidence":0.6,"note":"same vehicles ABC song, different photos and sequence"},
+{"a":"-XtC85izVp0","b":"hGVLQIa-sxg","label":"re-upload","confidence":0.85,"note":"identical frames throughout; only title differs"}
+]

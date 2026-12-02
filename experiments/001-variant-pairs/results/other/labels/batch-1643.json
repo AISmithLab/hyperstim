@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wT9sLUEW5KE",
+  "b": "QW-5kUit0aE",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song and AI chick/hen characters, but different shots at matching moments (puddle, nest vs hen scenes)"
+ },
+ {
+  "a": "l7ssLGcZ04w",
+  "b": "hNp0B3h-OLU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same marching and tent shots; A zoomed in, 3/4 shot has tent background in A vs watchtower in B"
+ },
+ {
+  "a": "N9x2ZtaCoAA",
+  "b": "7wl2qPqrQf0",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "Vocal vs karaoke of same animation/art; frames at different moments (A has logo card), can't confirm shared shots"
+ },
+ {
+  "a": "whZhxxhaHns",
+  "b": "nz0AqsvossA",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "Same frames at same moments, B slightly zoomed/cropped; no new look"
+ },
+ {
+  "a": "LPVnQHeXFjo",
+  "b": "P0x1XaOsGkY",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same 3D shots (boy in cap, dad and girl) in a different verse order; B adds a sand scene"
+ },
+ {
+  "a": "Tr-nlrSQxcU",
+  "b": "-gY3Yre9gqM",
+  "label": "captions",
+  "confidence": 0.75,
+  "note": "Vocal vs karaoke: same frames at same moments, only the lyric captions restyled and karaoke badge on thumbnail"
+ },
+ {
+  "a": "LLipoLQ6Wm4",
+  "b": "ZtkPZtBQXgI",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "Karaoke vs vocal: same garden animation, same shots slightly shifted in time; lyric captions differ"
+ },
+ {
+  "a": "STflXSWShFM",
+  "b": "vUcVe_1QBo4",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same monkey/doctor shots; 3/4 frame differs, likely a small timing shift (101 vs 104 s)"
+ },
+ {
+  "a": "sLmgo7qQYRI",
+  "b": "hNp0B3h-OLU",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "Same frames incl. watchtower shot; A slightly zoomed/cropped; no new look"
+ },
+ {
+  "a": "f8DIvM0e8JU",
+  "b": "4zsbpP-1-aI",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "Vocal vs karaoke: same car and windmill shots at 1/2 and 3/4; karaoke two-line lyrics"
+ }
+]

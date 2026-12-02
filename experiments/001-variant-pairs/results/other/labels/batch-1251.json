@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HX-XLgex6kk",
+  "b": "oHnjKZKQ5lE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical; at 3/4 B shows end screen while A shows fruit scene"
+ },
+ {
+  "a": "mabcdr-XLf0",
+  "b": "V2YvTXV3hAA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Oscar's Oasis episodes"
+ },
+ {
+  "a": "oCvpLABTuew",
+  "b": "CpP3Qt4GAuc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Oscar's Oasis episodes"
+ },
+ {
+  "a": "K7UZois6cNU",
+  "b": "obBLxYECmYE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "all frames identical; B 19 s shorter, likely trimmed end card"
+ },
+ {
+  "a": "oO4tOBbxshw",
+  "b": "32WtKG863mc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode; 1/2 frame differs (rocket vs food pile), others identical"
+ },
+ {
+  "a": "FgBSdd7vGOI",
+  "b": "xV5ZyfSNXdo",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same length, both chicken episodes, but no matching frames"
+ },
+ {
+  "a": "qw5tow5V6Ts",
+  "b": "2XFRmtnVqGA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Oscar's Oasis episodes"
+ },
+ {
+  "a": "mabcdr-XLf0",
+  "b": "qw5tow5V6Ts",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Oscar's Oasis episodes"
+ },
+ {
+  "a": "r4FArZQth9Y",
+  "b": "QaLJX42x8zY",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "both chicken/egg episodes, same length, frames differ"
+ },
+ {
+  "a": "AZq4u4eItlY",
+  "b": "Hn7WFZ50g6I",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Oscar's Oasis episodes"
+ }
+]

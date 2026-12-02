@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pQza5ck6Uyw",
+  "b": "C9ZnZ1xOeGw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames at 1/4, 1/2, 3/4; only the thumbnail differs"
+ },
+ {
+  "a": "K5Wm6qbdhhU",
+  "b": "KMh9C6-I86o",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames; small logo badge on the final tree frame in B"
+ },
+ {
+  "a": "KMh9C6-I86o",
+  "b": "5v8NaaPbKJ0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames"
+ },
+ {
+  "a": "DOl9nTjhVV4",
+  "b": "c783DBjEo8A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames, new title"
+ },
+ {
+  "a": "3ghBRIwkhIo",
+  "b": "HDMG4tzGz70",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same opening shots; ending differs (A sits, B hangs grumpy); same length"
+ },
+ {
+  "a": "fZj9BjH38NE",
+  "b": "T0r4lAgS0kE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames; tunnel shot darker in B, likely just timing"
+ },
+ {
+  "a": "0RAxq3FrzMQ",
+  "b": "SFcWXwTQKn8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same first frames; 3/4 is letter C scene in A, promo title card in B"
+ },
+ {
+  "a": "QKgAX76rghg",
+  "b": "9c8_lpnxaxc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same frames"
+ },
+ {
+  "a": "J7L4v4NexzU",
+  "b": "7uAxRKqiH4s",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same frames"
+ },
+ {
+  "a": "uwWTG_3B4_s",
+  "b": "C62TVlwb9ak",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames"
+ }
+]

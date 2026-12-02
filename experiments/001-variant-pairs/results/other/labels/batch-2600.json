@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Agc6NAVqA98",
+  "b": "gaN3Adi89I0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same gaming format, different game/episode"
+ },
+ {
+  "a": "9RNbfzt795c",
+  "b": "3j-8a5tbctA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same gaming format, different game/episode"
+ },
+ {
+  "a": "gdds6s3H2Lk",
+  "b": "BmR4JEiBmwY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same gaming format, different game/episode"
+ },
+ {
+  "a": "ajQZ8D_hlVg",
+  "b": "XuyuKqmecJ8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same gaming format, different game/episode"
+ },
+ {
+  "a": "CGtdBFw7g2E",
+  "b": "skF11xErTbA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same gaming format, different game/episode"
+ },
+ {
+  "a": "aBAcRuh9Mso",
+  "b": "rQDPiip-3H0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same gaming format, different game/episode"
+ },
+ {
+  "a": "gaN3Adi89I0",
+  "b": "skF11xErTbA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same gaming format, different game/episode"
+ },
+ {
+  "a": "skF11xErTbA",
+  "b": "hHclCGiK5WQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same gaming format, different game/episode"
+ },
+ {
+  "a": "1SoE4X8kuxw",
+  "b": "gdds6s3H2Lk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same gaming format, different game/episode"
+ },
+ {
+  "a": "1SoE4X8kuxw",
+  "b": "XVXz4n7yDRE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same gaming format, different game/episode"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HynGQgybqHc",
+  "b": "JsHjDoIEst4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same baby lollipop animation, frames identical; only title/thumbnail differ"
+ },
+ {
+  "a": "JsHjDoIEst4",
+  "b": "a2Q86gWsHdY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "JsHjDoIEst4",
+  "b": "CwIiW6W-o6M",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "7xuK58x2Vws",
+  "b": "4bNnePWBr6Q",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same 28s brother lollipop animation, frames match; only title/thumbnail differ"
+ },
+ {
+  "a": "2zRpsUsGzzc",
+  "b": "nN7A4Ib6kGM",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same toy and ball layout; different background (space vs dots) and ball colors, lengths differ; needs measuring"
+ },
+ {
+  "a": "CqUao0TFaUw",
+  "b": "dES_V6GdhpU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "JsHjDoIEst4",
+  "b": "YgowRaiKHRM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same baby lollipop animation, frames identical; only title/thumbnail differ"
+ },
+ {
+  "a": "HynGQgybqHc",
+  "b": "hnE69MEUOVs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "HynGQgybqHc",
+  "b": "dES_V6GdhpU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family template; baby verse (17s) vs other family member verse, different lollipop and length"
+ },
+ {
+  "a": "lMvREIJ--g4",
+  "b": "fyJRabsyDyI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same toy and ball layout; different background (space vs dots) and ball colors, lengths differ; needs measuring"
+ }
+]

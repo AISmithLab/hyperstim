@@ -1,0 +1,12 @@
+[
+{"a":"Jh06uRapwc8","b":"hPsEbefZN84","label":"same-template","confidence":0.8,"note":"Let's Play volumes: same Day Show intro and end, different games and scenes"},
+{"a":"D7Pb5TQ02eE","b":"hPsEbefZN84","label":"same-template","confidence":0.8,"note":"Let's Play volumes: same Day Show intro, different games and scenes"},
+{"a":"Jh06uRapwc8","b":"D7Pb5TQ02eE","label":"same-template","confidence":0.8,"note":"Let's Play volumes: same Day Show intro, different games and scenes"},
+{"a":"ZNeQfWvgqdk","b":"87B0mU0BD-U","label":"re-upload","confidence":0.65,"note":"same frames; B adds a small free-gift QR badge in the corner and a new thumbnail"},
+{"a":"0W0dbOiVwm0","b":"sMq_r5vo5-Q","label":"re-upload","confidence":0.85,"note":"identical frames, only title changed"},
+{"a":"j0W1EK4kigs","b":"1McWxVuwWHY","label":"re-upload","confidence":0.75,"note":"same still teaser poster, slightly different color tint"},
+{"a":"1McWxVuwWHY","b":"CUjAgh99pik","label":"re-upload","confidence":0.55,"note":"still teaser poster card redesigned (purple vs orange art); no animation"},
+{"a":"j0W1EK4kigs","b":"CUjAgh99pik","label":"re-upload","confidence":0.55,"note":"still teaser poster card redesigned (pink vs orange art); no animation"},
+{"a":"wvBr3wSCsiM","b":"KTChqI3wRCM","label":"re-edit","confidence":0.55,"note":"same shots at 1/4 and 1/2, different shot at 3/4 (earth vs Jesus); new thumbnail"},
+{"a":"673qIv2TxEc","b":"hQfXTGqklAM","label":"same-template","confidence":0.75,"note":"clips 3 and 4 of a series: same host intro and title card, different footage"}
+]

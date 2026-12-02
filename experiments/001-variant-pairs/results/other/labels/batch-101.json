@@ -1,0 +1,8 @@
+[
+ {"a": "InGImXphsxU", "b": "LghsUUvN-QY", "label": "re-upload", "confidence": 0.6, "note": "same title and length; 1/2 and 3/4 frames identical, 1/4 differs slightly, likely small offset"},
+ {"a": "s1pkJ_5upZk", "b": "Tm53sThVYMs", "label": "re-upload", "confidence": 0.55, "note": "same title and length; 3/4 frame identical, other frames same episode scenes at slight offset"},
+ {"a": "GtKq-Idtggw", "b": "1cy7iW-IWkA", "label": "same-template", "confidence": 0.6, "note": "different episodes (117 vs 104) of the same series, same characters and set"},
+ {"a": "1cy7iW-IWkA", "b": "HXQ8ghvy6oA", "label": "re-upload", "confidence": 0.55, "note": "same episode 104, same length; 1/4 identical, 1/2 same scene, 3/4 differs (credits vs scene)"},
+ {"a": "Fhgwa84syo4", "b": "keI0naiJi_w", "label": "re-edit", "confidence": 0.5, "note": "same title and length; same tablet shot, but later frames shifted or in different order"},
+ {"a": "Fhgwa84syo4", "b": "GWDH-dBCr18", "label": "re-edit", "confidence": 0.5, "note": "same title and length; same tablet shot, but later frames shifted or in different order"}
+]

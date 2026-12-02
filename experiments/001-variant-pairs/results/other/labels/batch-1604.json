@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ShbYSnrcMZQ",
+  "b": "H8vlakjiej8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames in same order; new title only"
+ },
+ {
+  "a": "uaFOpENIbnc",
+  "b": "P0rgxp56WeY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; new title"
+ },
+ {
+  "a": "Fw-6PC_6Qrk",
+  "b": "tbYL-Vxx1UY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same shots; middle frame slight timing offset; new title"
+ },
+ {
+  "a": "Tm9-m6AArb8",
+  "b": "IG5IY2slnYg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "O4iVYI_f3fs",
+  "b": "dVMz6BTfpv0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same ABC dance format with glowing backdrop, but different characters and poses throughout"
+ },
+ {
+  "a": "DScQlULxtLc",
+  "b": "Y9SjfRgXsyo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "Dq0lYgaC4Wg",
+  "b": "45A_KhAjCAA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, only thumbnail differs"
+ },
+ {
+  "a": "ReLG2fsAcAU",
+  "b": "HgySS87QxbQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames; corner logo present only in A"
+ },
+ {
+  "a": "IK-lRVwV8_Q",
+  "b": "SMGj1rJNoIg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "sdmpSBRNnTs",
+  "b": "49V5uL5A-vQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames as the ugly duckling doll video; same thumbnail"
+ }
+]

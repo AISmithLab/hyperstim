@@ -1,0 +1,30 @@
+[
+ {
+  "a": "UGAJazdY6XY",
+  "b": "TWu8fhQkxWo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Good habits series, grow tall vs potty song"
+ },
+ {
+  "a": "ehFTucql4HU",
+  "b": "Tk07UzDI5kk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Dinosaur shorts, different scenes and characters"
+ },
+ {
+  "a": "UGAJazdY6XY",
+  "b": "lqPYmKbP0GY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Good habits series, grow tall vs vegetable song"
+ },
+ {
+  "a": "PRuDPl8BdNY",
+  "b": "_-DsNWJ-Dug",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "T-rex shorts, different backgrounds and shots"
+ }
+]

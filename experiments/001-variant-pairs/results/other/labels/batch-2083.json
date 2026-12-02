@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-4fCopNYh5Y",
+  "b": "hSGJxK4IX28",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "facts series template, babies vs dogs, different footage"
+ },
+ {
+  "a": "4bhPcSGMP7g",
+  "b": "UfvIlQNlBH4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "times table series, 6 vs 10, different scenes"
+ },
+ {
+  "a": "h1diG4j45Vk",
+  "b": "4NyjUF7N4ew",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "times table series, 8 vs 9, different scenes"
+ },
+ {
+  "a": "gjtpCzqaniU",
+  "b": "f41puRstL0s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "times table series, circus vs underwater, different content"
+ },
+ {
+  "a": "b1kf8Bna9Pw",
+  "b": "f41puRstL0s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "times table series, 3 vs 7, different scenes"
+ },
+ {
+  "a": "b1kf8Bna9Pw",
+  "b": "gjtpCzqaniU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "times table series, 3 vs 4, different scenes"
+ },
+ {
+  "a": "4bhPcSGMP7g",
+  "b": "lYf5y2Qvem4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "times table series, 6 vs 7, different scenes"
+ },
+ {
+  "a": "1xpQm0EPOjU",
+  "b": "PdFtF-kTTOs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same 46s short, new title; thumb, 1/2 and 3/4 identical, 1/4 shot differs"
+ },
+ {
+  "a": "tqMKfF8DD4Q",
+  "b": "UfvIlQNlBH4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "times table series, 4 vs 10, different scenes"
+ },
+ {
+  "a": "lYf5y2Qvem4",
+  "b": "UfvIlQNlBH4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "times table series, 7 vs 10, different scenes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UjhKES8hVoM",
+  "b": "GRpFgpP1VW8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different tricks, same show set"
+ },
+ {
+  "a": "JUT_qbZLjzI",
+  "b": "3HgHg2EUrag",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same game format, different kids"
+ },
+ {
+  "a": "JUT_qbZLjzI",
+  "b": "gEm7-_JiLhw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same game format, different kids"
+ },
+ {
+  "a": "UjhKES8hVoM",
+  "b": "w_nhnE1cZ3o",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different tricks, same show"
+ },
+ {
+  "a": "gEm7-_JiLhw",
+  "b": "3HgHg2EUrag",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "one boy segment shared, otherwise different"
+ },
+ {
+  "a": "w_nhnE1cZ3o",
+  "b": "GRpFgpP1VW8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different tricks, same show"
+ },
+ {
+  "a": "TkLWab3t18o",
+  "b": "EhbdnK1WpC0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "LZaSdpQiKTQ",
+  "b": "e2wsJFJ6p1Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different teasers, same show"
+ },
+ {
+  "a": "zmBNoWH20o0",
+  "b": "TkLWab3t18o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "TkLWab3t18o",
+  "b": "SyaGyL4bavw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ }
+]

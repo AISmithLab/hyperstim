@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Ak4V3cZYAfY",
+  "b": "ZDDAh7ut0mw",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same still cards, B reframed vertical with blur; no new look"
+ },
+ {
+  "a": "UegPCcccr8I",
+  "b": "QFDe-nDdJo4",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same still cards, B reframed vertical with blur; no new look"
+ },
+ {
+  "a": "cCbAgTJ0Oso",
+  "b": "wvgbhMy4KSE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same still cards, B reframed vertical with blur; no new look"
+ },
+ {
+  "a": "vhgIgCOBAKw",
+  "b": "5C-QRTpfGYo",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same still cards, B reframed vertical with blur; no new look"
+ },
+ {
+  "a": "Ak4V3cZYAfY",
+  "b": "cCbAgTJ0Oso",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same series card style"
+ },
+ {
+  "a": "FPa-3VXg6aE",
+  "b": "zDmtHnIxjmI",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same still cards, B reframed vertical with blur; no new look"
+ },
+ {
+  "a": "TOBufxwa4v8",
+  "b": "q5TWjgWhhZA",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same still cards, B reframed vertical with blur; no new look"
+ },
+ {
+  "a": "Ju3AsSnkiyA",
+  "b": "Z4Hp2Z_dgRE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same still cards, B reframed vertical with blur; no new look"
+ },
+ {
+  "a": "UegPCcccr8I",
+  "b": "cCbAgTJ0Oso",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same series card style"
+ },
+ {
+  "a": "Z4Hp2Z_dgRE",
+  "b": "zDmtHnIxjmI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs, same series card style"
+ }
+]

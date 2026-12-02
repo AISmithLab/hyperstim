@@ -1,0 +1,72 @@
+[
+ {
+  "a": "nb2ha2VvCAI",
+  "b": "yuNk9n--bXY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared song clips in compilations"
+ },
+ {
+  "a": "QjtuvCTcC_o",
+  "b": "LY20k70bLcg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared snowman clips"
+ },
+ {
+  "a": "RnkMNJMgrK8",
+  "b": "UZHF6GaX4jQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations share clips"
+ },
+ {
+  "a": "8XnTSwV7B20",
+  "b": "ezFED51GbA8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared tree clips"
+ },
+ {
+  "a": "RDyveaiewm4",
+  "b": "uMTUJNliOQ0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "karaoke compilations share clips"
+ },
+ {
+  "a": "YRHhB8BF0tc",
+  "b": "hxRBRGljMyE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared party clips"
+ },
+ {
+  "a": "F4d47gj09ZQ",
+  "b": "4dxjLJNpmYA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared clips"
+ },
+ {
+  "a": "kvmcKRY9rRg",
+  "b": "oP7pN6FiNdE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short song inside longer compilation"
+ },
+ {
+  "a": "PwOk9XAAO1s",
+  "b": "weuOmA3kP2M",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "GIiGN73mI2c",
+  "b": "ps0qbFdFWuc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared family clips"
+ }
+]

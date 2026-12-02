@@ -1,0 +1,12 @@
+[
+{"a":"YPRPTldnvbg","b":"XWJNSESQ96Y","label":"re-upload","confidence":0.85,"note":"same short, all frames match"},
+{"a":"XWJNSESQ96Y","b":"jvMMPKfWKew","label":"re-edit","confidence":0.5,"note":"same bath scene, frames show nearby but different moments and framing; recut"},
+{"a":"K8UVRUqmFdM","b":"ERrzU7vlnSQ","label":"re-upload","confidence":0.85,"note":"same short, all frames match"},
+{"a":"fa4aOMr_9YY","b":"9BqEb9lsyOY","label":"re-upload","confidence":0.85,"note":"same short, all frames match"},
+{"a":"ytA8PDF_nxA","b":"EoiEHp6eKbk","label":"re-upload","confidence":0.85,"note":"same short, all frames match"},
+{"a":"6Qa6IffTbk4","b":"K8UVRUqmFdM","label":"re-upload","confidence":0.85,"note":"same short, all frames match"},
+{"a":"u7chMGyI-XU","b":"jvMMPKfWKew","label":"re-edit","confidence":0.5,"note":"same bath episode, middle shots differ (monster vs sponge); recut"},
+{"a":"6Qa6IffTbk4","b":"RDUNTP6Se5I","label":"re-upload","confidence":0.8,"note":"same short, frames match"},
+{"a":"RDUNTP6Se5I","b":"ERrzU7vlnSQ","label":"re-upload","confidence":0.8,"note":"same short, frames match"},
+{"a":"tWVZQXCS84s","b":"u7chMGyI-XU","label":"re-upload","confidence":0.85,"note":"same short, all frames match"}
+]

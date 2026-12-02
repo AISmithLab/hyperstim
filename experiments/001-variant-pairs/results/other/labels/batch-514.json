@@ -1,0 +1,44 @@
+[
+ {
+  "a": "KRPIa79xPGE",
+  "b": "hmAdG838gGg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "finger family template; shapes vs fruits"
+ },
+ {
+  "a": "7lvoDNlb4gw",
+  "b": "BQjegziZX4A",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same rabbit/rainbow footage; letter text 'R' vs 'rainbow', A pillarboxed, raincoat shot framed differently"
+ },
+ {
+  "a": "e_KsGrOi4bM",
+  "b": "hmAdG838gGg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; new thumbnail and title"
+ },
+ {
+  "a": "GRaipONUvgQ",
+  "b": "uqVk4w58lT0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; new thumbnail"
+ },
+ {
+  "a": "hupMeEp2IJs",
+  "b": "GRaipONUvgQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; new thumbnail"
+ },
+ {
+  "a": "-gNbvH-46KU",
+  "b": "2rsH8sCB_mM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "finger family template; sports vs farm animals"
+ }
+]

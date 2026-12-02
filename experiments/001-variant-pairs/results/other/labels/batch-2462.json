@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2-EP3PCuuUU",
+  "b": "Revgqv-9Jyg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "series episodes"
+ },
+ {
+  "a": "VdN8TcYF8rg",
+  "b": "9RCd5C-lNcw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "series episodes"
+ },
+ {
+  "a": "2-EP3PCuuUU",
+  "b": "gK9IbXmQmZA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "series episodes"
+ },
+ {
+  "a": "Revgqv-9Jyg",
+  "b": "gK9IbXmQmZA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "series episodes"
+ },
+ {
+  "a": "MYaBiWnQPd4",
+  "b": "9RCd5C-lNcw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "series episodes"
+ },
+ {
+  "a": "OsTF7o4HXtk",
+  "b": "i1JFuikWWcY",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "short cut of challenge, different footage"
+ },
+ {
+  "a": "vDtanCaLORA",
+  "b": "-sPVIMqkXvk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "series episodes"
+ },
+ {
+  "a": "BYd_sVxme7U",
+  "b": "7I_YbDAYQ8M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "series episodes"
+ },
+ {
+  "a": "jUBXyfaDYfI",
+  "b": "9RCd5C-lNcw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "series episodes"
+ },
+ {
+  "a": "tRTCfXVSM8s",
+  "b": "5fBHFQv90VE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "series episodes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5X5gIzwtqIA",
+  "b": "tw3RuPftaFI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "dDtSrVg77QI",
+  "b": "vOUspD-1MUk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Om Nom Stories episodes sharing the bus intro shot"
+ },
+ {
+  "a": "Gs8Ev6wM5u4",
+  "b": "dhLiS4ZvEA8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "OLFLDguZBC8",
+  "b": "kyRg_tw93XM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "first three frames identical, 3/4 frame differs (candy pot vs Gobblefrog); maybe cut differently"
+ },
+ {
+  "a": "3zhzVnQDi6E",
+  "b": "-YDBAjywd4w",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "5dM6uddTTwU",
+  "b": "ZZ1d6fEuPds",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Morphle episodes"
+ },
+ {
+  "a": "myVvAtAUcQs",
+  "b": "dhLiS4ZvEA8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "E1k4N3Jrszc",
+  "b": "Ue6EA5aYiFg",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "identical frames, same title"
+ },
+ {
+  "a": "UzloUAy8oik",
+  "b": "ndrvra9GnXk",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "identical frames, same title"
+ },
+ {
+  "a": "UzloUAy8oik",
+  "b": "_KwuswtYDjo",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "identical frames, same title"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "n38kGst16sI",
+  "b": "GBNP3A7nbek",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Twinkle Twinkle; 2017 outdoor night animation vs 2025 bedroom version with mom"
+ },
+ {
+  "a": "oLnd4G7dsHg",
+  "b": "wqj1CFKYPqg",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Christmas bus version; bus and seats similar but no frame clearly matches; may be new animation"
+ },
+ {
+  "a": "VR63WBMi3Wo",
+  "b": "MiJVK3RulQc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Teddy bear song; living room vs kitchen/bathroom scenes, different animation"
+ },
+ {
+  "a": "3Hl-wwJRVm8",
+  "b": "TfH149mhpBo",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "Same umbrella and boy footage; upper-case vs lower-case letter version, likely only the letter shown differs"
+ },
+ {
+  "a": "QA48wTGbU7A",
+  "b": "MR7Iu0EELpo",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Head Shoulders Knees Toes; animal friends vs backyard family, different animation"
+ },
+ {
+  "a": "hqzvHfy-Ij0",
+  "b": "GBNP3A7nbek",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Twinkle Twinkle; outdoor night with stars vs bedroom with mom, different animation"
+ },
+ {
+  "a": "U5Inxa3jK0Y",
+  "b": "lkBlyggtYhA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dance Party series on watermelon stage; beach freeze dance vs train song"
+ },
+ {
+  "a": "gfZmvllWVwY",
+  "b": "hnsXHQf0DyA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dance Party series; Halloween dance vs Old MacDonald on watermelon stage"
+ },
+ {
+  "a": "w3dn5sbvypY",
+  "b": "3E7PQSfVs0U",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Animal dance songs; farm family scene vs plush animals dance floor, different animation"
+ },
+ {
+  "a": "QDbsz7Gjuok",
+  "b": "EvK3V86fjrg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same live costume shoot and set with number tiles; different numbers per frame, maybe other takes or order"
+ }
+]

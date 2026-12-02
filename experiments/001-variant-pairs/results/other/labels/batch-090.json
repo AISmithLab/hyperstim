@@ -1,0 +1,12 @@
+[
+{"a":"GMw-gZKItLQ","b":"z9BZHv8uMfE","label":"re-upload","confidence":0.7,"note":"same episode, same title and length; thumbnail differs, frames largely match with small timing offset"},
+{"a":"GMw-gZKItLQ","b":"rHQHLqNFhh8","label":"re-upload","confidence":0.8,"note":"same episode, same frames; only thumbnail changed"},
+{"a":"GMw-gZKItLQ","b":"KaIw_dud2Gc","label":"re-upload","confidence":0.8,"note":"same episode, same frames; only thumbnail changed"},
+{"a":"JiTDa8Hmf-o","b":"ddQGAFLx4Pg","label":"re-upload","confidence":0.85,"note":"same episode, identical frames; new thumbnail"},
+{"a":"Tz3ip_HJ6jY","b":"LuvgZf1SQmo","label":"re-upload","confidence":0.75,"note":"same episode; 1/2 and 3/4 frames identical, 1/4 slight offset; new thumbnail"},
+{"a":"mD-uE0L4LaQ","b":"Y8i-bqDsZ24","label":"re-upload","confidence":0.85,"note":"same episode, identical frames; new thumbnail"},
+{"a":"bGXRDW8Xl70","b":"irMxqYILjbk","label":"re-upload","confidence":0.6,"note":"same episode title and length, same characters and sets, but frames at different moments; likely same footage"},
+{"a":"mD-uE0L4LaQ","b":"dADJzbRSjVA","label":"re-upload","confidence":0.65,"note":"same episode, 1/4 and 1/2 identical; 3/4 shows credits in B, possibly different structure"},
+{"a":"mD-uE0L4LaQ","b":"j3I0SvkWgDo","label":"re-upload","confidence":0.65,"note":"same episode, 1/4 and 1/2 identical; 3/4 shows end card in B, possibly different structure"},
+{"a":"s5FmQKwCZNc","b":"h1_Ztsp4WIo","label":"same-template","confidence":0.85,"note":"episodes 1 and 9 of the same series, different content"}
+]

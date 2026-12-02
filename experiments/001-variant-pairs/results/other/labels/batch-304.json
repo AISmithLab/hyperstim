@@ -1,0 +1,72 @@
+[
+ {
+  "a": "gj-wU-7Cb5s",
+  "b": "YbsfQu2_wOA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same boo boo song; A robot elephant and fox, B red-haired baby and orange creature; different animation"
+ },
+ {
+  "a": "ZYF7iOr7-TI",
+  "b": "VGE4Np_57Q8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Halloween bus vs Christmas bus compilation; different scenes and characters throughout"
+ },
+ {
+  "a": "Oa-XMBmaEq0",
+  "b": "mpolVCbSg6o",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same rain shots of the boy (arms out, wet hand, close-up); same look, thumbnail differs"
+ },
+ {
+  "a": "Zqaes0Bcn_g",
+  "b": "BjXdZ4MwSPY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same farmer boy character, but different shots (sheep, bird vs door, horse)"
+ },
+ {
+  "a": "6ajdQt9A5ME",
+  "b": "u0IgU0tXoIE",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same boo boo song; A red-haired baby and robots, B blue bunny, car, first aid kit"
+ },
+ {
+  "a": "6ajdQt9A5ME",
+  "b": "hP8bj63ZeyQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; B boy and orange creature in kitchen, different animation"
+ },
+ {
+  "a": "6ajdQt9A5ME",
+  "b": "ZrpU5sW6RsI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "shared characters (red-haired baby, fox) but different shots with purple elephant and pink wolf"
+ },
+ {
+  "a": "bA-JjoiS7ZE",
+  "b": "7NfW79BwVoA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family; A robot bunny, B bee; pink-haired girl close-ups similar but not same shot"
+ },
+ {
+  "a": "FuRIy2iIS5k",
+  "b": "p-afcEtTWR0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same masked sheep appears, but A robot bunny vs B pink robot elephant; mostly different shots"
+ },
+ {
+  "a": "p9HTGvZNMow",
+  "b": "Zqaes0Bcn_g",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same farmer boy; A pig in mud shots, B running, sheep, bird; different animation"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9Cdehm3t1s0",
+  "b": "iS2MYzJDVkk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames throughout, same length"
+ },
+ {
+  "a": "RfrYrJ3Mosg",
+  "b": "pgP9oeoxSH8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song and train shot; mid frame shows different characters/shot, maybe reordered or redrawn"
+ },
+ {
+  "a": "uJRxKnuIaXQ",
+  "b": "seYWd6syUzI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same scenes (weasel, spinning wheel), small timing shift at 3/4"
+ },
+ {
+  "a": "2EDl5R7nmuc",
+  "b": "k-aMAiFm2vc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail and title"
+ },
+ {
+  "a": "fvO9WfnBi_c",
+  "b": "oxcP9hcrpZs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "akArVgIX_FA",
+  "b": "kaxR1ZSTeZE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "finger family series, farm animals vs vehicles"
+ },
+ {
+  "a": "2rsH8sCB_mM",
+  "b": "uulivsSU5Ko",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "finger family series, farm animals vs cakes"
+ },
+ {
+  "a": "YoeEM8drAmo",
+  "b": "vZbzGI8yEFA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames; B 4 s longer, maybe added intro/end"
+ },
+ {
+  "a": "cqqaF3hml3Q",
+  "b": "nSht1VSuER8",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots of girl on bike, slight timing shift"
+ },
+ {
+  "a": "vIoj5hcFcZg",
+  "b": "-7-e0W-jow0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same vehicles song; mid frame differs (van vs safari jeep), 3/4 same, possibly reordered shots"
+ }
+]

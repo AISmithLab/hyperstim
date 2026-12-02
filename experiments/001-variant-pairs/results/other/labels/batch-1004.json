@@ -1,0 +1,72 @@
+[
+ {
+  "a": "L1UFrzg2TbE",
+  "b": "PmhNaA0EJik",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Two different Caillou episodes, same compilation format"
+ },
+ {
+  "a": "k4swlceyJ6g",
+  "b": "HBu76WJ-3LM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Caillou shorts on the vertical template; jungle story vs feelings song, different animation"
+ },
+ {
+  "a": "k4swlceyJ6g",
+  "b": "KrBqzxHuW40",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Caillou shorts template; jungle story vs bike crash, different scenes"
+ },
+ {
+  "a": "ccUN2uxQcFE",
+  "b": "PGo81K64Nqw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Both slide-themed Caillou shorts but different characters and scenes; no shared frames seen"
+ },
+ {
+  "a": "j7uqKDntMvs",
+  "b": "hjnXfOO5mZ4",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Same fidget-spinner scene and length; B adds on-screen captions, frames at 1/2 differ, so maybe re-edited"
+ },
+ {
+  "a": "HBu76WJ-3LM",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Caillou shorts template; feelings song vs beanstalk story, different animation"
+ },
+ {
+  "a": "6eG56pa9Ev0",
+  "b": "EPH2WRydry4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Both cake-themed Caillou shorts, different scenes, B twice as long"
+ },
+ {
+  "a": "xVVMh-a7f9U",
+  "b": "Ta9k2MIj_FU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Caillou shorts template; train ride vs haircut, different scenes"
+ },
+ {
+  "a": "k4swlceyJ6g",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Caillou shorts template; jungle vs beanstalk, different animation"
+ },
+ {
+  "a": "8Xa2S26P0tQ",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Caillou shorts template; safe song vs beanstalk, different animation"
+ }
+]

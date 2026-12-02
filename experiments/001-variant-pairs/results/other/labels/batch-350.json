@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qVt8rT2SIDk",
+  "b": "L8dFvruS470",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "WTdbX7g8gsc",
+  "b": "LoYsXUxEar4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and most frames; 1/2 shows Mango instead of Jackfruit, letters swapped or reordered"
+ },
+ {
+  "a": "MMe5qrfLAoY",
+  "b": "Xj-t2kvkAQw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "zPgJTBXNhgs",
+  "b": "M_t6KiE2INY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same vehicles ABC template, mostly different words and clips (Armored Car, Jet Pack, Yawl)"
+ },
+ {
+  "a": "N2ZO3KfOsOc",
+  "b": "zd-N97YwfoA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same template and most frames; 1/2 shows Nurse instead of Orthoptists, some letters swapped"
+ },
+ {
+  "a": "WnEOLJ_9k8g",
+  "b": "NpLIxfz05BM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "g9DxxzwSoBY",
+  "b": "NsWisdwlyWY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "oGLR5w3-piE",
+  "b": "Nw9CXCKzjWo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "f1kg4-_bIuc",
+  "b": "OAbPVBTc1g8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "ixxNCrsycXM",
+  "b": "ONTFsgTz7h0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ }
+]

@@ -1,0 +1,7 @@
+[
+{"a":"tX5P-hZKulk","b":"JSy4xEwWPnc","label":"re-upload","confidence":0.85,"note":"identical frames; only title changed"},
+{"a":"EUzOFqKLINs","b":"Jkd-5DUYxB0","label":"same-template","confidence":0.8,"note":"different Om Nom Stories episodes sharing the series intro"},
+{"a":"Tn7EwE580SI","b":"Jkd-5DUYxB0","label":"same-template","confidence":0.8,"note":"different Om Nom Stories episodes sharing the series intro"},
+{"a":"aUkAhLezjHU","b":"33IfGmyWqYY","label":"captions","confidence":0.55,"note":"same Meekah sink-or-float footage and length; B adds text and emoji stickers, frames at different moments"},
+{"a":"ChRLnEl9E0A","b":"QFGHOK_UbpI","label":"re-edit","confidence":0.5,"note":"same length, shared 'Yellow' shot; other frames differ (ball pit, balloon pool), maybe reordered cut"}
+]

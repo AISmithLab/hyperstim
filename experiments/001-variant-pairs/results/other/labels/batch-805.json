@@ -1,0 +1,5 @@
+[
+ {"a": "2UvCl63vbQQ", "b": "pNWPqqqgJ6s", "label": "same-template", "confidence": 0.8, "note": "face puzzle shorts series, different performer on shared template"},
+ {"a": "pcQrFx7Lzaw", "b": "eIA6yU8F1hY", "label": "same-template", "confidence": 0.65, "note": "same characters, different songs and animation (wooden puppets vs babies)"},
+ {"a": "xujHllXMkiI", "b": "4Zm6Dmh7z2E", "label": "same-song", "confidence": 0.6, "note": "same beaver Trrr-Ra-Ta-Ta song, different sets and shots"}
+]

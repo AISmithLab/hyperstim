@@ -1,0 +1,12 @@
+[
+ {"a": "j3SBylAmkOo", "b": "49ADJ324IY0", "label": "re-edit", "confidence": 0.55, "note": "same drawing footage, same thumbnail; 1/2 frame at a different drawing stage, so cut or paced differently"},
+ {"a": "0-NDi5Cs_w0", "b": "AR3tmQbUe1Q", "label": "re-upload", "confidence": 0.85, "note": "all frames identical; only the title differs"},
+ {"a": "I8_5vfHhr6w", "b": "_-iWEGCdR8M", "label": "re-skin", "confidence": 0.6, "note": "same shots and poses with purple vs blue color grade; 3/4 frame a different take of the man"},
+ {"a": "N01VPaTnGb0", "b": "j-nbuFUenUU", "label": "re-skin", "confidence": 0.55, "note": "same footage at matching relative points, 56s vs 47s, so likely a sped-up copy; 1/2 frame slightly offset"},
+ {"a": "o7iprdZngo4", "b": "AR3tmQbUe1Q", "label": "re-upload", "confidence": 0.85, "note": "all frames identical; only the title differs"},
+ {"a": "0-NDi5Cs_w0", "b": "o7iprdZngo4", "label": "re-upload", "confidence": 0.85, "note": "all frames identical; only the title differs"},
+ {"a": "jqn_0TOXxnc", "b": "DJNV2hWgJXE", "label": "re-upload", "confidence": 0.85, "note": "all frames identical; only the title differs"},
+ {"a": "NEAxihu4RYw", "b": "aL6peFP7I7s", "label": "re-upload", "confidence": 0.75, "note": "same footage and length; 3/4 frame a moment apart, otherwise identical"},
+ {"a": "ZgiPgU2YvZk", "b": "-2GcpCwAc34", "label": "re-skin", "confidence": 0.6, "note": "identical frames at matching relative points though 47s vs 39s, suggesting a sped-up copy"},
+ {"a": "MTq4BDnatX8", "b": "B7m9iMx5k9k", "label": "re-upload", "confidence": 0.85, "note": "new thumbnail; all video frames identical"}
+]

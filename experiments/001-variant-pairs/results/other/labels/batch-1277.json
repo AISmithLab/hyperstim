@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6v0h5YVkplE",
+  "b": "2sfumbYxphk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "shorts on shared title-banner template, different scenes"
+ },
+ {
+  "a": "F_xncG_7F4c",
+  "b": "ZiQ1O01TKno",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "shared banner template, different scenes (spider vs other scare)"
+ },
+ {
+  "a": "Kezvloext1M",
+  "b": "kT4fBJFYSGY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same Laylat al Qadr song with lyrics; one similar shot, mostly different shots"
+ },
+ {
+  "a": "qZKH9CkPJtA",
+  "b": "ZiQ1O01TKno",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 differs (fence scene); 4 s shorter, new title"
+ },
+ {
+  "a": "HAiXtuGb7tg",
+  "b": "k70i8LU_t7w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "shared banner template, different content"
+ },
+ {
+  "a": "D1wKJaLLTAA",
+  "b": "5zLQoYbPv0k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "shared banner template, different content"
+ },
+ {
+  "a": "qZKH9CkPJtA",
+  "b": "F_xncG_7F4c",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "shared banner template, different scenes"
+ },
+ {
+  "a": "ERkIXp8HAus",
+  "b": "HryNO_mn3_Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "shared banner template, different content"
+ },
+ {
+  "a": "mspsUBpJzHY",
+  "b": "5zLQoYbPv0k",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "shared banner template, different scenes"
+ },
+ {
+  "a": "ERkIXp8HAus",
+  "b": "WA8DzGhHwAE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "shared banner template, different content"
+ }
+]

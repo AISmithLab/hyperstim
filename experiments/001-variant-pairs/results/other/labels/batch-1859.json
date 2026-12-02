@@ -1,0 +1,16 @@
+[
+ {
+  "a": "tEC1OrZMJBo",
+  "b": "Yt4PfaDGPvE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Baby John shorts (pool games vs stinky shoes); different scenes"
+ },
+ {
+  "a": "bKbxNWtc_0Q",
+  "b": "tEC1OrZMJBo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Baby John shorts (bubble machine vs pool games); different scenes"
+ }
+]

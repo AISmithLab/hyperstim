@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Efpk4PU8EbE",
+  "b": "_QTa7nlKl-c",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "NLRxaFVtois",
+  "b": "vVj0hQSkM8Y",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 frames identical, 1/4 shows a different shot; same length"
+ },
+ {
+  "a": "o4GIQlG028I",
+  "b": "z7zi2O3qqJA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical, 3/4 shows a different shot (farmer room vs sheep close-up)"
+ },
+ {
+  "a": "JBmk2czB9sY",
+  "b": "0c0tvvO3SIQ",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "DidgT-8Wrlo",
+  "b": "wcxQBdqgfQY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Learning Time with Timmy episodes, different character introduced"
+ },
+ {
+  "a": "Crl-nNMsRQw",
+  "b": "j18F7S4g7xk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "gLgY5tKEFtM",
+  "b": "60vKMiwly4U",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "0c0tvvO3SIQ",
+  "b": "JGyv2igK3Hw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same thumbnail, but frames show different judo-episode clips"
+ },
+ {
+  "a": "zD1VuDknM4w",
+  "b": "rRkBfGoFI0o",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "1C7mepX99z0",
+  "b": "rRkBfGoFI0o",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ }
+]

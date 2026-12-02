@@ -1,0 +1,72 @@
+[
+ {
+  "a": "03dKdmj3xx4",
+  "b": "mVFgsi7Umqg",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "two Top 10 mixes of equal length sharing the Johny grandpa shot; other frames differ"
+ },
+ {
+  "a": "FnCpxqJhD6Q",
+  "b": "KXaooNXcmWY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "two LooLoo shorts, different songs and scenes"
+ },
+ {
+  "a": "GzymACJJv1Q",
+  "b": "UVGFe7f19kA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs, same LooLoo characters and style"
+ },
+ {
+  "a": "FU3PjbuAGkI",
+  "b": "hdg6Wchb5Xc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short medley vs 12-min compilation; ball pit and Johny songs, Johny shots look different"
+ },
+ {
+  "a": "tN2nrNSwj-w",
+  "b": "P7souLD04dI",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "42s short cut from the full Rain Rain Go Away video; xylophone scene shared"
+ },
+ {
+  "a": "566IDYcEoSc",
+  "b": "lx2byRAPNj0",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "two medleys sharing the Johny Johny Yes Papa segment"
+ },
+ {
+  "a": "5v3DsAfEFrU",
+  "b": "v5MuuuMFKK4",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, completely different animation (emoji vs kids)"
+ },
+ {
+  "a": "Bvo-73ILr_A",
+  "b": "j4C2OuixLPg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, mostly different scenes; one crib shot shared"
+ },
+ {
+  "a": "chbhSyBOm6M",
+  "b": "LIY8eV3Vu9E",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "13s vertical slime short vs full slime and balloons Johny video"
+ },
+ {
+  "a": "aVVFBPa1AbE",
+  "b": "-qwtzShTZVc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Johny pretend play vs 11-min compilation with same grandpa doorway shots"
+ }
+]

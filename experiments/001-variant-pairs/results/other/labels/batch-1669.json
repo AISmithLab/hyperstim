@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hmWmSvH46sE",
+  "b": "ftrMX1zgHSA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same live-action frames throughout; only title changed."
+ },
+ {
+  "a": "yIEbZixVcRU",
+  "b": "_x1gx3tWgGY",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same bakery footage; frame at 1/4 shows a different shot, rest match."
+ },
+ {
+  "a": "yc1CTs_5lDg",
+  "b": "JuqCrX5Ik5o",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same Treehouse episode footage, 162 vs 149 s; frames at 1/4 and 3/4 differ, cut differently."
+ },
+ {
+  "a": "ZXb8RTOiyuE",
+  "b": "_HPr-5b8PfE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames throughout; only title changed."
+ },
+ {
+  "a": "8oQ1Wpw_yEk",
+  "b": "TP9U3ajz8_A",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Same monster truck stadium footage but different shots and lengths (161 vs 177 s)."
+ },
+ {
+  "a": "Pvu8SAz8NSA",
+  "b": "F2QyRM6HXf8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames throughout; only thumbnail and title changed."
+ },
+ {
+  "a": "Vn9kLBwzk9E",
+  "b": "LwrjmELsgdQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames throughout; only title changed."
+ },
+ {
+  "a": "u5CY08sbJW8",
+  "b": "lgAuNSS11hU",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same buddy song footage; A has hand-graphic frame at 1/4, 1/2, B shows different shots there."
+ },
+ {
+  "a": "t46KhV11L8I",
+  "b": "ZXb8RTOiyuE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames throughout; only title changed."
+ },
+ {
+  "a": "3mgrz-zj8a8",
+  "b": "m6Q3To1d9Og",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same dump truck footage; middle frame differs, 3/4 shot slightly different."
+ }
+]

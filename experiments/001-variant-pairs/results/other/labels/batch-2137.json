@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Q2rLM0s_xcQ",
+  "b": "4C3b6_nEfyw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "candy unboxing series, different candies and footage"
+ },
+ {
+  "a": "owvIpskWUck",
+  "b": "SNuzOzf6LB0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "candy unboxing series; shared Kinder egg, other items and footage differ"
+ },
+ {
+  "a": "YAH7CQ62SNc",
+  "b": "7ht6FjeXn6c",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "learn-sizes candy unboxing, different items (Spider-Man vs M&M tin)"
+ },
+ {
+  "a": "tVZilcgwSMA",
+  "b": "XpxEh4PDU1k",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "car toy unboxing series, different items and footage"
+ },
+ {
+  "a": "7D6bWxosuuQ",
+  "b": "4C3b6_nEfyw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "candy unboxing series, different candies and footage"
+ },
+ {
+  "a": "SQ0wyaIiJlE",
+  "b": "V1UvO_zZyh4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "learn-sizes series, green M&M tin vs yellow M&M and Skittles"
+ },
+ {
+  "a": "t2ef205fs9A",
+  "b": "9paJYwQNZ-k",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "candy unboxing series, different items and footage"
+ },
+ {
+  "a": "YAH7CQ62SNc",
+  "b": "SQ0wyaIiJlE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "learn-sizes series, Spider-Man vs green M&M tin"
+ },
+ {
+  "a": "dklFCvYRZMM",
+  "b": "koUpoGAcxPc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "candy unboxing series; similar items, different footage"
+ },
+ {
+  "a": "dklFCvYRZMM",
+  "b": "4C3b6_nEfyw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "candy unboxing series, different candies and footage"
+ }
+]

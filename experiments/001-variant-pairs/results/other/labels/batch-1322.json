@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DOP30uq_lHg",
+  "b": "-oMd65uJ7P4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Blippi floor-is-lava shorts; B is different footage with Meekah"
+ },
+ {
+  "a": "wPulk-pw2Y4",
+  "b": "P7IQPhBeCaE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a '+ more' cut sharing the pumpkin episode; other frames differ"
+ },
+ {
+  "a": "c_e8DbIVDNw",
+  "b": "E2AoLlIaOYg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different CoComelon Christmas songs"
+ },
+ {
+  "a": "fVIog92mz8c",
+  "b": "ckfEl6pm6iA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Gecko's Garage episodes, fire truck vs monster truck"
+ },
+ {
+  "a": "X3Fa9t90Opo",
+  "b": "xwKshVvDqmc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Go Buster Halloween episodes"
+ },
+ {
+  "a": "x0gBoNVtNQE",
+  "b": "wlL1DIZ6nr8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same carwash episode, matching frames at 1/2 and 3/4; B 20 s shorter with a pumpkin/excavator shot"
+ },
+ {
+  "a": "5OtGLklQsRg",
+  "b": "4mprkfuzmjo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different CoComelon Halloween songs"
+ },
+ {
+  "a": "fVIog92mz8c",
+  "b": "16bK7zk2E70",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Gecko's Garage monster truck episodes"
+ },
+ {
+  "a": "-LYhr8ic4CM",
+  "b": "PYMvz39SroM",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same candy-sort footage and length, identical frames, new title"
+ },
+ {
+  "a": "VP7Cmm1b4jU",
+  "b": "VG7XpJG-7KI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Minibods shorts"
+ }
+]

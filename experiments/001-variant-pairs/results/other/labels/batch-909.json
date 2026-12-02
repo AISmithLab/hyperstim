@@ -1,0 +1,72 @@
+[
+ {
+  "a": "OphXZ_P2D2Y",
+  "b": "mq_BpZYJHxs",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Sister lollipop: all frames match, same length"
+ },
+ {
+  "a": "z9z04LpCgLg",
+  "b": "5CoEOJGUa6c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same ball game footage; B adds color name text, dotted border, different cut and end card"
+ },
+ {
+  "a": "dES_V6GdhpU",
+  "b": "Ov647IOeAUg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Daddy lollipop: all frames match, same length"
+ },
+ {
+  "a": "mAGvdQ1t5X4",
+  "b": "mq_BpZYJHxs",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same layout and timing; mommy green on pink vs sister red on lime; maybe just another verse"
+ },
+ {
+  "a": "EA2Q4CyQti8",
+  "b": "dES_V6GdhpU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Daddy lollipop: all frames match, same length"
+ },
+ {
+  "a": "kZTHM03DWLc",
+  "b": "Ov647IOeAUg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Lollipop finger-family template; baby orange on blue vs daddy purple, 17 vs 27 s"
+ },
+ {
+  "a": "mq_BpZYJHxs",
+  "b": "98eZZT1hZos",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Sister lollipop: all frames match, same length"
+ },
+ {
+  "a": "EA2Q4CyQti8",
+  "b": "Ov647IOeAUg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Daddy lollipop: all frames match, same length"
+ },
+ {
+  "a": "2v9SZ64ruu4",
+  "b": "mq_BpZYJHxs",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Sister lollipop: frames match, only thumbnail differs"
+ },
+ {
+  "a": "2zRpsUsGzzc",
+  "b": "J8CdI0Ap5ns",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Same ball game toy; orange/green balls on dark vs pink balls with purple border, 36 vs 13 s"
+ }
+]

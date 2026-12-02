@@ -1,0 +1,72 @@
+[
+ {
+  "a": "jeDMcJhQhtA",
+  "b": "SvHyPgtxgAo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy reviews on white backdrop with same end card, different toy"
+ },
+ {
+  "a": "Zgs4pV3h9Hw",
+  "b": "Kkj2XeTplJA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy reviews on white backdrop with same end card, different toy"
+ },
+ {
+  "a": "Vpk6jmHpngA",
+  "b": "9Nr2gc4TS20",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy reviews on white backdrop with same end card, different toy"
+ },
+ {
+  "a": "mauhAs_MCJs",
+  "b": "JzOro-QfUWU",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same lullaby, different scene: island vs playground, different characters"
+ },
+ {
+  "a": "LxFkeQpgsYA",
+  "b": "xghMd7On0x4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy reviews on white backdrop with same end card, different toy"
+ },
+ {
+  "a": "SvHyPgtxgAo",
+  "b": "kubk7IyBOBA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy reviews on white backdrop with same end card, different toy"
+ },
+ {
+  "a": "Zgs4pV3h9Hw",
+  "b": "tD-SLG9ollM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy reviews on white backdrop with same end card, different toy"
+ },
+ {
+  "a": "jeDMcJhQhtA",
+  "b": "kubk7IyBOBA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy reviews on white backdrop with same end card, different toy"
+ },
+ {
+  "a": "Kkj2XeTplJA",
+  "b": "sFnhL7HNnk4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy reviews on white backdrop with same end card, different toy"
+ },
+ {
+  "a": "csbA3dlN8cE",
+  "b": "UjLeVa8bgCs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy reviews on white backdrop with same end card, different toy"
+ }
+]

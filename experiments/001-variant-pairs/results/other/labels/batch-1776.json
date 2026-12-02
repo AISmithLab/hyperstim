@@ -1,0 +1,72 @@
+[
+ {
+  "a": "3SrVVHsVSvI",
+  "b": "s3jp1v3kmZ8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 identical; B's early shot has a different top bar of food icons, maybe swapped opening shots"
+ },
+ {
+  "a": "MXMswWaQTrY",
+  "b": "otoNlguPblc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same dentist shots at 1/4 and 1/2; A is 9 s longer with a chair close-up where B shows cavity scene"
+ },
+ {
+  "a": "fodxLQrVKzk",
+  "b": "akeq8_v4owo",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "both Neo animal shorts, different animals and shots"
+ },
+ {
+  "a": "RFWThQdY1wY",
+  "b": "O37XEfI6YyE",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "dentist theme, different song and animation (baby version)"
+ },
+ {
+  "a": "gX8vxApM_Z8",
+  "b": "bO7n_ZVkdJw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "good-habits shorts with same Neo laughing shot, different content (handwashing vs teeth)"
+ },
+ {
+  "a": "cWTTv4KFU4E",
+  "b": "5QL6rctbMaE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/2 and 3/4 identical; B shows a four-panel title collage at 1/4 where A has an outdoor shot"
+ },
+ {
+  "a": "RFWThQdY1wY",
+  "b": "otoNlguPblc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical incl. lyrics, same length; new thumbnail and title"
+ },
+ {
+  "a": "JPtJZAK_uLk",
+  "b": "gs5vTRJ8VuQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames at 1/4, 1/2, 3/4 identical with same lyrics; only thumbnail changed"
+ },
+ {
+  "a": "bO7n_ZVkdJw",
+  "b": "8DlHXYbS7KA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "good-habits shorts, different content (teeth vs bath)"
+ },
+ {
+  "a": "8__i9FrkRZU",
+  "b": "9LYSP3sI3Jg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length, 1/2 identical; 1/4 and 3/4 show different shots (tablet scene, captioned close-up)"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "19FlvFAT6v0",
+  "b": "qtjV1ma_0P0",
+  "label": "dub",
+  "confidence": 0.85,
+  "note": "French version vs global version of the same Christmas song visualizer"
+ },
+ {
+  "a": "19FlvFAT6v0",
+  "b": "pgOB4g6Gips",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different songs on the same Christmas visualizer template"
+ },
+ {
+  "a": "19FlvFAT6v0",
+  "b": "lg8OXlfdXe0",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "French vs German version of the same song"
+ },
+ {
+  "a": "-y8afztp5iA",
+  "b": "vwNooKefIIc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different songs on the same KIDZ BOP visualizer template"
+ },
+ {
+  "a": "19FlvFAT6v0",
+  "b": "4osBl3lnqUI",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "French vs English version of the same song"
+ },
+ {
+  "a": "4osBl3lnqUI",
+  "b": "qtjV1ma_0P0",
+  "label": "dub",
+  "confidence": 0.75,
+  "note": "English vs global (multi-language) version; recolored visualizer"
+ },
+ {
+  "a": "4osBl3lnqUI",
+  "b": "lg8OXlfdXe0",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "English vs German version of the same song"
+ },
+ {
+  "a": "4osBl3lnqUI",
+  "b": "PA_UQwpJaXk",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "English vs Spanish version of the same song"
+ },
+ {
+  "a": "1ebRUNtkK3Q",
+  "b": "kr95p6W3TTo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different songs on the same KIDZ BOP visualizer template"
+ },
+ {
+  "a": "Q9yIygsmvwE",
+  "b": "kr95p6W3TTo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different songs on the same KIDZ BOP visualizer template"
+ }
+]

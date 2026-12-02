@@ -1,0 +1,44 @@
+[
+ {
+  "a": "fNzEE7z547A",
+  "b": "Yi39-y4vxMQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "similar duck shots (seesaw, pond) but city background swapped for forest; unclear how much is shared"
+ },
+ {
+  "a": "fNzEE7z547A",
+  "b": "kfGKmNAVV7Y",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different 3D animation with new duck designs"
+ },
+ {
+  "a": "Yi39-y4vxMQ",
+  "b": "kfGKmNAVV7Y",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation and characters"
+ },
+ {
+  "a": "fNzEE7z547A",
+  "b": "0TFvgvpu6V8",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation and pond setting"
+ },
+ {
+  "a": "fNzEE7z547A",
+  "b": "mVt5g1nAp_s",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different pond animation"
+ },
+ {
+  "a": "Yi39-y4vxMQ",
+  "b": "0TFvgvpu6V8",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation"
+ }
+]

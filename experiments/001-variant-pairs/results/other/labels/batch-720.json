@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DI_9qAPNsZc",
+  "b": "SngN89E3wXU",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is a compilation containing A; same dad-with-egg shot"
+ },
+ {
+  "a": "_KSz9GWdgik",
+  "b": "Mr0KxVDJTrI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same bath song, different bathroom and animation"
+ },
+ {
+  "a": "WKPMAt2dFHM",
+  "b": "V2PTP_1WaGo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "B compilation; its bus song frames differ from A's animation"
+ },
+ {
+  "a": "W6nv15gsJCE",
+  "b": "ltjw0zKbzwc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "A compilation (Christmas songs seen), B single cow song; overlap not visible"
+ },
+ {
+  "a": "gmSI9Vam0_8",
+  "b": "j0T1N77JeXc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same farm shots (girl, grandpa, watering can) in different order/cut"
+ },
+ {
+  "a": "qEqjv0I0H4g",
+  "b": "vnadh8gYqyg",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "A compilation, B single monkeys song; no shared frame visible"
+ },
+ {
+  "a": "GXT77_UoV3s",
+  "b": "qyzeCNFGqlo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two shorts with the same characters, different songs"
+ },
+ {
+  "a": "uw65sZJ-2HQ",
+  "b": "ua5shxm8q1g",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Same song, different animation (elephant/truck vs dinosaur farm)"
+ },
+ {
+  "a": "n992A2wUGzA",
+  "b": "fD9PkXXaVM8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "A compilation, B single Johny song; no shared frame visible"
+ },
+ {
+  "a": "wbkVKPPuyF0",
+  "b": "r1THZtchnQo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B compilation likely opening with the fish song; frames shown differ"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "b2ydrbhruJ4",
+  "b": "2aa5wmIojh4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "85xAp_QcFKw",
+  "b": "uioKjWNZ1PM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "YiPRq-llIVo",
+  "b": "0GXJcybXQm8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "CmLKtS3W2_w",
+  "b": "uioKjWNZ1PM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "S4MxI7U60Y4",
+  "b": "0GXJcybXQm8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, 3/4 frame and thumb differ"
+ },
+ {
+  "a": "0nsMwiCUWr4",
+  "b": "6sqNVJf2wYE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, different thumb"
+ },
+ {
+  "a": "EDSL-PY8wpQ",
+  "b": "cdBb6i5RroI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, emoji title only"
+ },
+ {
+  "a": "4TR_V9aUuag",
+  "b": "ayf6LAyoGTs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs, same style"
+ },
+ {
+  "a": "5x4ygkmZEN4",
+  "b": "0t2EzKcur7U",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, middle frame differs"
+ },
+ {
+  "a": "H-wsKHIWVDA",
+  "b": "qJEWUtxy1zI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ }
+]

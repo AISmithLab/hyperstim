@@ -1,0 +1,72 @@
+[
+ {
+  "a": "RA2fRC5fgOg",
+  "b": "mVKLGol-TE4",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "3-min ABC phonics song vs 27-min compilation that likely includes it"
+ },
+ {
+  "a": "wUaxMOMHi98",
+  "b": "jj_fZS4T9Z0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Hickory Dickory Dock shorts series; squirrel vs mouse, different gags and scenes on shared clock template"
+ },
+ {
+  "a": "wUaxMOMHi98",
+  "b": "adaVzDmVtgw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same clock template; squirrel in tree vs elephant with ladder, different action"
+ },
+ {
+  "a": "jj_fZS4T9Z0",
+  "b": "dPWZfMRclK4",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "mouse vs pig on same clock template; both seem to use a trampoline, maybe same timing with redrawn animal; unsure"
+ },
+ {
+  "a": "jj_fZS4T9Z0",
+  "b": "adaVzDmVtgw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "mouse vs elephant verses; different actions (ring vs ladder) on shared clock template"
+ },
+ {
+  "a": "HkfVy4ml2Kg",
+  "b": "GDhhKhlJvoA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "app promo videos: tracing letters vs tracing numbers, same intro and layout"
+ },
+ {
+  "a": "adWiSKGpikY",
+  "b": "adaVzDmVtgw",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "dog with scooter vs elephant with ladder, different action on shared clock template"
+ },
+ {
+  "a": "MgNQrTDUzHg",
+  "b": "UXFWNm_xh-4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "coloring app promos: princess vs Christmas theme, different content"
+ },
+ {
+  "a": "wUaxMOMHi98",
+  "b": "adWiSKGpikY",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "squirrel vs dog verses, different scenes on shared clock template"
+ },
+ {
+  "a": "2ZGdOoiGa8o",
+  "b": "j3G2OuW-5OU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "two different bedtime stories (lion/fox vs frog/king) in same series branding"
+ }
+]

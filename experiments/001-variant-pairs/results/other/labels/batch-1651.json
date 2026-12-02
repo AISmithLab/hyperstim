@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5DT2mws0QUU",
+  "b": "UBy0GdQ99z0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Cheetahboo episodes, different songs (walking vs snack), different scenes"
+ },
+ {
+  "a": "n8QVcE7IFes",
+  "b": "y0njhBeAcI0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same 29 s length; ambulance shots identical at 1/2 and 3/4, 1/4 differs (dump truck vs fire truck); maybe shared series template"
+ },
+ {
+  "a": "BD0BRT0zndg",
+  "b": "zAzvVXNBgVM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Shorts series template; police cars vs dinosaur world, different shots"
+ },
+ {
+  "a": "jKJir6x3DrM",
+  "b": "AzfQnOXDHZQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "dinosaur songs, same length but different scenes and song"
+ },
+ {
+  "a": "-5NCw3xdhO0",
+  "b": "cMqD2yYg_ps",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "construction vehicle lineup shot shared; 76 s vs 49 s, later shots differ"
+ },
+ {
+  "a": "fCmPJudJnw4",
+  "b": "LfojR9uIz1k",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "shared opening kids shot only; dino car scenes differ"
+ },
+ {
+  "a": "LfojR9uIz1k",
+  "b": "xHNaqiz6kGE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "dino car vs police car; different shots on shared shorts template"
+ },
+ {
+  "a": "B777SrTD9k4",
+  "b": "N2zxwUb1exE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "airplane song; pilot shot shared, airplane shots differ (clouds, different poses)"
+ },
+ {
+  "a": "lO4mvcxlK1g",
+  "b": "Zs4paHiC4-8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "baby dinosaurs vs dinosaur colors; different shots"
+ },
+ {
+  "a": "52wKynbsq30",
+  "b": "Xic1u0HKTYU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "rainbow poo song; kids shot and green poo shot shared, other shots differ (purple poo vs cheetah)"
+ }
+]

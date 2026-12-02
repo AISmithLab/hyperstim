@@ -1,0 +1,14 @@
+[
+ {"a": "ceL6OtmQpLE", "b": "RstSEweBWSg", "label": "re-skin", "confidence": 0.6, "note": "same plush letter grids (U, Y), space-bubble background replaced by black with confetti; timing partly shifted"},
+ {"a": "A2TETN95RWc", "b": "nBscIhw1FCA", "label": "same-template", "confidence": 0.5, "note": "same letter-grid layout, uppercase M-Z vs lowercase m-z characters; letters not aligned in time"},
+ {"a": "1zpBu_UhbJM", "b": "JHoGJTL5YKM", "label": "re-skin", "confidence": 0.6, "note": "same grid layout and timing (c, e, g, l at same points), letter characters redrawn with new designs and colors"},
+ {"a": "yaYhvttJ-9I", "b": "PLWdCcjSsxo", "label": "same-template", "confidence": 0.5, "note": "same curtain stage letter-grid template, uppercase vs lowercase characters, different later shots and lengths"},
+ {"a": "rHDGtoFk3M8", "b": "BWkZQFy-Cvg", "label": "same-song", "confidence": 0.6, "note": "same ABC and numbers song, different animation: stage grid characters vs big plain letters on black"},
+ {"a": "YsVqSiqD3E0", "b": "ITZpW6u5_-w", "label": "re-skin", "confidence": 0.6, "note": "same grid shots at same times (D, G), lowercase partner replaced by object pictures (duck, guitar, car)"},
+ {"a": "Wa68NBtD3JM", "b": "3pUHp9Q1YB8", "label": "re-skin", "confidence": 0.55, "note": "same structure and timing (title shot, grid), uppercase vs lowercase characters, space vs curtain background"},
+ {"a": "5uRgNJukYuA", "b": "PLWdCcjSsxo", "label": "same-template", "confidence": 0.5, "note": "same curtain stage lowercase grid template, different character designs and different shots, different lengths"},
+ {"a": "8YhN1Ib8TY8", "b": "fH3A0Nv5LzA", "label": "same-template", "confidence": 0.5, "note": "similar alphabet grid shorts on dark background, different characters and shots, different lengths"},
+ {"a": "PdjMhg6-6Ic", "b": "C1XpW2JTJEI", "label": "shared-segments", "confidence": 0.5, "note": "same number characters; shorts version rearranged in vertical spotlight shots, shares the superhero 10 shot"},
+ {"a": "rHDGtoFk3M8", "b": "oNBQiU2mdr4", "label": "same-song", "confidence": 0.6, "note": "same ABC and numbers song, different animation: stage grid characters vs big letter pairs on starfield"},
+ {"a": "CKX28iIZLiY", "b": "3pUHp9Q1YB8", "label": "same-template", "confidence": 0.5, "note": "same letter-build series on curtain stage, uppercase+lowercase vs lowercase, shots not aligned"}
+]

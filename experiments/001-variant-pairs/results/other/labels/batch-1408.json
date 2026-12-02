@@ -1,0 +1,51 @@
+[
+ {
+  "a": "YxuyOB2rOzY",
+  "b": "jgA5DNUlQcs",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same crib shot with candy bucket; balloons props vs marble run props"
+ },
+ {
+  "a": "9vvpX0A0dVQ",
+  "b": "LIY8eV3Vu9E",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same Johny Johny series; Christmas decor vs slime and balloons; no clear shared frame"
+ },
+ {
+  "a": "8JANkT69mGY",
+  "b": "oMUC6lawmLI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same grandpa-at-door shots; Halloween lollipop vs colorful balls gumball props"
+ },
+ {
+  "a": "Ja4186X5jsQ",
+  "b": "m_eHSJgRhrc",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Same song, outdoor garden animation vs indoor kindergarten animation"
+ },
+ {
+  "a": "566IDYcEoSc",
+  "b": "jmUOVj5LBhI",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Both Johny Johny medleys; second song differs (Five Little Ducks vs Wheels on the Bus)"
+ },
+ {
+  "a": "a0Yx8Jea9nE",
+  "b": "Yru-yi9YT_M",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Same grandpa-at-door shot; B adds Wheels on the Bus section"
+ },
+ {
+  "a": "9vvpX0A0dVQ",
+  "b": "oMUC6lawmLI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same Johny Johny series; Christmas decor vs colorful balls props; no clear shared frame"
+ }
+]

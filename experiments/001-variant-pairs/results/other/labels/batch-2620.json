@@ -1,0 +1,58 @@
+[
+ {
+  "a": "aDn0u-s_M7o",
+  "b": "8ag2dY_tFi0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "aDn0u-s_M7o",
+  "b": "fvxwmWuuq54",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "8ag2dY_tFi0",
+  "b": "fvxwmWuuq54",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "bthbLsLzLag",
+  "b": "zUx0_o8RlAg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "SaG7lGsSPWc",
+  "b": "zUx0_o8RlAg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "hGPH7dnP7dY",
+  "b": "Fag3pF4_Km8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "SaG7lGsSPWc",
+  "b": "bthbLsLzLag",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "594oeZ8lt1M",
+  "b": "m5BGQ8BZAFc",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different Roblox games"
+ }
+]

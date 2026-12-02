@@ -1,0 +1,44 @@
+[
+ {
+  "a": "ISAYrsylHmQ",
+  "b": "cn-YrMGT__8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "tuFMSuXbPLY",
+  "b": "Ihe4aHGdT5Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "tuFMSuXbPLY",
+  "b": "Lb3y9NYOFb4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "Lb3y9NYOFb4",
+  "b": "RsWLAShozC0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "tuFMSuXbPLY",
+  "b": "cn-YrMGT__8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "AwRVEo-c_ik",
+  "b": "Lb3y9NYOFb4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ }
+]

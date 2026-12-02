@@ -1,0 +1,11 @@
+[
+{"a": "-DHT3OMnZYQ", "b": "zVhCtIv-ZEM", "label": "same-song", "confidence": 0.85, "note": "Days of the week song; monster cartoon vs puppet-style kids animation, different shots"},
+{"a": "IcoZr1KfmgY", "b": "a6Qdjdn78kQ", "label": "same-song", "confidence": 0.85, "note": "Brush your teeth song; Super Simple cartoon vs Mother Goose Club live action"},
+{"a": "kH1P9IZA-IQ", "b": "-zmUAieTIX0", "label": "same-template", "confidence": 0.85, "note": "Two Bumble Nums episodes, shared intro and characters, different recipes"},
+{"a": "FFCsu0vWM4k", "b": "Rel7jR7_Swg", "label": "same-template", "confidence": 0.85, "note": "Two preschool lessons by same host on different community helpers"},
+{"a": "XvFlAhWdt2U", "b": "Qdn0zBS9L7E", "label": "same-template", "confidence": 0.85, "note": "Read-aloud series with shared intro and outro, different Tay books"},
+{"a": "VJz0x6rDsF0", "b": "Qdn0zBS9L7E", "label": "same-template", "confidence": 0.85, "note": "Read-aloud series with shared intro and outro, different Tay books"},
+{"a": "XvFlAhWdt2U", "b": "VJz0x6rDsF0", "label": "same-template", "confidence": 0.85, "note": "Read-aloud series with shared intro and outro, different Tay books"},
+{"a": "xbgl-QGrwZo", "b": "7_eNKFLjvrc", "label": "same-template", "confidence": 0.85, "note": "Read-aloud of two different Sunny books, shared channel template"},
+{"a": "K3CEd87YHho", "b": "zTuGQuDDqqg", "label": "same-template", "confidence": 0.8, "note": "Read-aloud of two companion quilt books, different illustrations and text"}
+]

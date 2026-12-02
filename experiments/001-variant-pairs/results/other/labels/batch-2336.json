@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-LVM2m5_0Ys",
+  "b": "Z9MMOOGg4_Y",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, possibly mirrored or tiny change"
+ },
+ {
+  "a": "HFT3lDnwPic",
+  "b": "Prt-AHnfMcQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "6wY9wHxwdkA",
+  "b": "_xc8vkIQWSg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots, middle shots differ"
+ },
+ {
+  "a": "4TWJFqbytns",
+  "b": "ALPIWp6oRs0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots, some swapped"
+ },
+ {
+  "a": "vTtJ1opyZe4",
+  "b": "IGC8l2krsD4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same opening and ending, middle shots differ, shorter"
+ },
+ {
+  "a": "9DUVR8aBK5Y",
+  "b": "WuXrqgNwzDU",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same footage, different caption text, ending slightly differs"
+ },
+ {
+  "a": "vbFpEqbLmq8",
+  "b": "SGXb5BF9WVw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "0X1GryTun7U",
+  "b": "lAZ8WDbIurY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots, stronger lightning effect added"
+ },
+ {
+  "a": "cCU_L-PN1Lk",
+  "b": "FZ_IbeUF3Yk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "0lbGTznA5V0",
+  "b": "yCO_chIJBkQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different experiments, same host"
+ }
+]

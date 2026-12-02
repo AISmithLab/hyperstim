@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sSSo-QdOMiU",
+  "b": "UZiKzv0JGe0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "finger family template, beavers vs penguins"
+ },
+ {
+  "a": "6-EhmzDoUIc",
+  "b": "SJz95InDmfs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "phonics level 1 template, letter h vs o"
+ },
+ {
+  "a": "EeKrOdPmIZo",
+  "b": "-Rj6qaGK-Hc",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "same lesson in Chinese vs Korean"
+ },
+ {
+  "a": "7TiBu2MiOY4",
+  "b": "gks52HdyWz4",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "same lesson in Chinese vs Korean"
+ },
+ {
+  "a": "pJ7nV34oRII",
+  "b": "kJHsmJYwKDk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "finger family surprise egg template, dolphins vs sharks"
+ },
+ {
+  "a": "jj3-cR67hBY",
+  "b": "pGZ0uYUcYC8",
+  "label": "dub",
+  "confidence": 0.85,
+  "note": "same instruments lesson in French vs Chinese"
+ },
+ {
+  "a": "g-iBJ8KJUKo",
+  "b": "-tC4TRCKGGQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "phonics level 1 template, letter c vs l"
+ },
+ {
+  "a": "PP9gLfvt8Sc",
+  "b": "5RpaWRMtCBc",
+  "label": "dub",
+  "confidence": 0.9,
+  "note": "same bedroom lesson in Chinese vs Korean"
+ },
+ {
+  "a": "ikr3oblSYRA",
+  "b": "1ONWTizP6k0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "alphabet chant series, G-L vs M-R"
+ },
+ {
+  "a": "-Sv-X-aWCAs",
+  "b": "TNPDUnaOs9g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "phonics level 1 template, letter d vs p"
+ }
+]

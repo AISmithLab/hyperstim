@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6k7I2nQQOt8",
+  "b": "bGC-s02FVY4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, same length; new title"
+ },
+ {
+  "a": "8Nyx7MtohqM",
+  "b": "UVG2RD01bFI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; new title"
+ },
+ {
+  "a": "aQ94RmrRor0",
+  "b": "Vg86YLXm_9Y",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, same length; new title"
+ },
+ {
+  "a": "Dofmb8brGoU",
+  "b": "2yDn8hy3p4E",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical; only thumbnail logo changed (Meekah to Blippi)"
+ },
+ {
+  "a": "Z7VuZj8wf5Q",
+  "b": "Y6oM41-Lpv4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same footage at 1/4, 1/2, 3/4 with added Blippi logo; B is 17 s longer"
+ },
+ {
+  "a": "ZOBOQ6LvmpU",
+  "b": "qCp0JqEGUDQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same nighttime song, different footage (puppets vs treehouse dance)"
+ },
+ {
+  "a": "7VWbS7kUD4U",
+  "b": "j1gvFCV0K4Q",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same Dove project series and hosts, different songs and footage"
+ },
+ {
+  "a": "V59ErTRiUpg",
+  "b": "YMJjak1_Iis",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Meekah footage at 1/2, but 1/4 differs and star animation shot missing in B"
+ },
+ {
+  "a": "7HGY99s83ZA",
+  "b": "AVoLsHUGc_0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, same length; new title"
+ },
+ {
+  "a": "G4_-eDRH-e0",
+  "b": "ucLIS-j7ZiU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, same length; new title"
+ }
+]

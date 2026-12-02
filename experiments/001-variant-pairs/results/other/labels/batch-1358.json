@@ -1,0 +1,23 @@
+[
+ {
+  "a": "UaETYGDrqM8",
+  "b": "dGvagMPiMXE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations; only the channel's lyric-video style is shared"
+ },
+ {
+  "a": "UaETYGDrqM8",
+  "b": "FBzAvL7liKs",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations; only the channel's lyric-video style is shared"
+ },
+ {
+  "a": "l48w81zUMKI",
+  "b": "FBzAvL7liKs",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and animations; only the channel's lyric-video style is shared"
+ }
+]

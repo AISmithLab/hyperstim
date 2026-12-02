@@ -1,0 +1,37 @@
+[
+ {
+  "a": "4twH0ZgHAOc",
+  "b": "qPnK9XzYQbw",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a 13-min compilation that includes A's doctor T-Rex segment (same shots at start)"
+ },
+ {
+  "a": "cKD-RqcBd9c",
+  "b": "4uEmMRXv2Jg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Both Tenny sing-along compilations; A farm live footage, B studio with cartoon animals; no shared frames seen"
+ },
+ {
+  "a": "7kEEicTHBIU",
+  "b": "X8EYsIYb0io",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Compilations sharing the same octopus/shark segments; B has different opening and other songs"
+ },
+ {
+  "a": "FM3tKj704_k",
+  "b": "mP3-pE900N4",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "Jobs compilations sharing the sailor-cat sink segment; B longer with lifeguard and other jobs added"
+ },
+ {
+  "a": "yJPX2O0NS9E",
+  "b": "RNedI-RRAzk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same frames at 1/4, 1/2, 3/4; B ~100 s longer and new thumbnail, likely extra segment added"
+ }
+]

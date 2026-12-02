@@ -1,0 +1,12 @@
+[
+{"a": "V_JbovcSL8c", "b": "I_bXPYjl5WA", "label": "re-edit", "confidence": 0.5, "note": "same song and length; 3/4 shot identical but B's other frames show new balloon-filled room shots; unclear share"},
+{"a": "z43u8dG43jQ", "b": "21ATt4cAEAs", "label": "re-upload", "confidence": 0.85, "note": "same frames throughout, only title changed"},
+{"a": "95LBhwjzlXs", "b": "2_FwVXoLmLA", "label": "re-upload", "confidence": 0.85, "note": "identical coloring video frames, new title"},
+{"a": "UuxcAoINKSo", "b": "FYvmwTqjxqY", "label": "re-upload", "confidence": 0.85, "note": "identical frames at all positions, new title"},
+{"a": "lg7YvQZpnYM", "b": "KNWu1iVFRSQ", "label": "re-upload", "confidence": 0.85, "note": "identical shape frames, new title"},
+{"a": "IzgihJ9wf6U", "b": "3d1bqIl42ok", "label": "re-edit", "confidence": 0.5, "note": "same length, thumbnail and 1/2 shot shared; 1/4 and 3/4 show different shots (puppy vs phone screen)"},
+{"a": "xfW1JWKt4Io", "b": "kl3326bgPzI", "label": "re-edit", "confidence": 0.55, "note": "same clay bus footage, but B's frames at other moments, some zoomed and without character overlay"},
+{"a": "JwSjdkpXQhQ", "b": "Yt4PfaDGPvE", "label": "re-upload", "confidence": 0.8, "note": "same frames at all positions, title changed"},
+{"a": "ddUewkSY590", "b": "94bnXac-IQg", "label": "re-upload", "confidence": 0.6, "note": "same puzzle footage and length; frames slightly offset in time, no visible change"},
+{"a": "geaJK4agJdQ", "b": "kQFlyuh8jYE", "label": "re-upload", "confidence": 0.85, "note": "identical shape frames, new title"}
+]

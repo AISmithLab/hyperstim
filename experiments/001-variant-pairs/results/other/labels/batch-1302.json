@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_OVOXfIIicQ",
+  "b": "ulQdmEX6aA0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes on the same template; different stories and shots"
+ },
+ {
+  "a": "QS5T0ULt4wg",
+  "b": "u1lJCYsYNKM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes on the same template; different stories and shots"
+ },
+ {
+  "a": "QS5T0ULt4wg",
+  "b": "sAK80GT5HOE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes on the same template; different stories and shots"
+ },
+ {
+  "a": "u1lJCYsYNKM",
+  "b": "sAK80GT5HOE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes on the same template; different stories and shots"
+ },
+ {
+  "a": "QS5T0ULt4wg",
+  "b": "ulQdmEX6aA0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes on the same template; different stories and shots"
+ },
+ {
+  "a": "0Z2GQ9z1qUE",
+  "b": "3bfFphfBHYc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes on the same template; different stories and shots"
+ },
+ {
+  "a": "lruJTXSCzQI",
+  "b": "Gk-ZBEcMZsA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes on the same template; different stories and shots"
+ },
+ {
+  "a": "yySrIJBgDn0",
+  "b": "KtULG-wAO88",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Short, identical frames and length; only title differs"
+ },
+ {
+  "a": "XFYfibn8gVQ",
+  "b": "vFDT5fpT5ks",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes on the same template; different stories and shots"
+ },
+ {
+  "a": "u1lJCYsYNKM",
+  "b": "ulQdmEX6aA0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes on the same template; different stories and shots"
+ }
+]

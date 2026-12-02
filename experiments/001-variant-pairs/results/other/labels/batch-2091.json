@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DHXSij4TZDY",
+  "b": "8u5Q9K_TMIk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter H vs D cards, same layout, different content"
+ },
+ {
+  "a": "H2dmkM-itoI",
+  "b": "cDjHjI9_CI8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "finger family people vs insects versions; circled scenes differ, characters different"
+ },
+ {
+  "a": "1rzMcFjwGmo",
+  "b": "nEsBn6L502Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter J vs T cards, same layout, different content"
+ },
+ {
+  "a": "nEsBn6L502Q",
+  "b": "7heDHZptPfc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter T vs W cards, same layout, different content"
+ },
+ {
+  "a": "GmYFI-HBRXI",
+  "b": "nEsBn6L502Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter O vs T cards, same layout, different content"
+ },
+ {
+  "a": "qX3yx-o7sA8",
+  "b": "7heDHZptPfc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter H vs W cards, same layout, different content"
+ },
+ {
+  "a": "ZZbm1cNO5tA",
+  "b": "cDjHjI9_CI8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "finger family sea animals vs insects; same hand layout, circled scenes differ"
+ },
+ {
+  "a": "051paAcU3Mo",
+  "b": "GmYFI-HBRXI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter L vs O cards, same layout, different content"
+ },
+ {
+  "a": "C81PjGBMrCE",
+  "b": "051paAcU3Mo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter I vs L cards, same layout, different content"
+ },
+ {
+  "a": "BhAhKQ34fQk",
+  "b": "H7di1G1cq4Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "alphabet series, letter A vs B, different content"
+ }
+]

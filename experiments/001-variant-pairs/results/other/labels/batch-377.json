@@ -1,0 +1,72 @@
+[
+ {
+  "a": "eig-tEAUR6k",
+  "b": "VFj9f_V8nqY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "wRTZruVcqpo",
+  "b": "PB3coMIYd2M",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different scenes (indoor vs garden)"
+ },
+ {
+  "a": "qyzeCNFGqlo",
+  "b": "j0T1N77JeXc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different shots"
+ },
+ {
+  "a": "vnadh8gYqyg",
+  "b": "q9bxLVmOqp0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different song, same characters and style"
+ },
+ {
+  "a": "YV3Ys-6o1i4",
+  "b": "l4diV6IK1Y0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "two of three frames same shots; 1/4 shot differs, length differs 139 vs 131s"
+ },
+ {
+  "a": "vnadh8gYqyg",
+  "b": "vFEMnnFp30c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "one shot shared, others differ in background or content; needs measurement"
+ },
+ {
+  "a": "FBKW1yPkPeA",
+  "b": "Pu-pmJjAXyQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, new thumbnail"
+ },
+ {
+  "a": "tyMRqXBy89A",
+  "b": "gQJTWzNbLq4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series shorts, different finger family verse"
+ },
+ {
+  "a": "volx6G9kJI4",
+  "b": "4QqlGeWdYkk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "28fA68_-hqs",
+  "b": "pYtlyXOLt54",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation"
+ }
+]

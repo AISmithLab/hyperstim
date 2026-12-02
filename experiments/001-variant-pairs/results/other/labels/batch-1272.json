@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1lto1k_iHzw",
+  "b": "zvO2nukIzUc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "C9ZM7hnfqn4",
+  "b": "ldX7h5HzGOs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "2kOkO4is9Q0",
+  "b": "a0Jk3w-8Yqk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "58uEURWD6qk",
+  "b": "cRPGjBhNwY8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "ro4Grn574S0",
+  "b": "f7KyoMwar3U",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "Y_9BWIrhTCo",
+  "b": "e8zruJuUoRk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "-FLLf9jUvog",
+  "b": "5zi5lfH0o8M",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "QXyQ2N--HCk",
+  "b": "V_cO6GjqiFk",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 a nearby moment of same scene"
+ },
+ {
+  "a": "3T4ibBbZBBY",
+  "b": "wdtlolivr9E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb and 1/2 identical; 1/4 and 3/4 show different shots of same scenes"
+ },
+ {
+  "a": "Sm7B-BcvIkM",
+  "b": "4l3HRmuE-LI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; only title changed"
+ }
+]

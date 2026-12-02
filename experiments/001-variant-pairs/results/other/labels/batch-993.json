@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Nnzqg3UOY5U",
+  "b": "qNukJO5QRjM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shorts footage; thumb, 1/4 and 1/2 frames match, 3/4 shot differs (doctor vs mom), so cut differently"
+ },
+ {
+  "a": "njcxKwWiBWM",
+  "b": "F0asoJB9C0Q",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same bedtime tooth-fairy scene and same 3/4 frame; 1/4 and 1/2 shots differ, maybe cut or timed differently"
+ },
+ {
+  "a": "CtNWzFcI4uI",
+  "b": "Q3hh72Xo-tQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "All frames identical night bedroom scene; same length, only title changed"
+ },
+ {
+  "a": "MqPJaeiT8Mw",
+  "b": "3mcmOHFJhHk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Consecutive episodes of Caillou's New Adventures, different stories"
+ },
+ {
+  "a": "i1JyDpXjuqM",
+  "b": "AhcWPQOm7E8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same sick-day footage; B adds captions and frames at 1/4 and 3/4 show different shots"
+ },
+ {
+  "a": "6Gb6qJ-uRL8",
+  "b": "XAC_fR-BGaU",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Same lost-at-fair footage; B adds captions; 3/4 frame differs, maybe slightly re-cut"
+ },
+ {
+  "a": "nQIGEdvTASw",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Caillou shorts, same length, different scenes and story"
+ },
+ {
+  "a": "nKC_PQPd014",
+  "b": "ZmLGQwUeqIU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Two Christmas shorts with the same lights border overlay, different scenes"
+ },
+ {
+  "a": "Xaq5TpIVC_o",
+  "b": "EPH2WRydry4",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Caillou shorts about cakes; no shared shots"
+ },
+ {
+  "a": "zNdnunH1LWw",
+  "b": "FEYperKXn2I",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same supermarket footage at thumb and 3/4; 1/4 and 1/2 show different shots, cut differently"
+ }
+]

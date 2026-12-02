@@ -1,0 +1,23 @@
+[
+ {
+  "a": "b3Sy4y7rvoc",
+  "b": "R9etVry0jRU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle series episodes, same characters and set, different stories"
+ },
+ {
+  "a": "b3Sy4y7rvoc",
+  "b": "P5uBw6tl_eQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle series episodes, same characters and set, different stories"
+ },
+ {
+  "a": "uQElrQlX2gg",
+  "b": "nDkgoxxW-ZE",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Blippi hide and seek in ball pit vs toy excavator ball pit, different footage"
+ }
+]

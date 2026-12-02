@@ -1,0 +1,7 @@
+[
+ {"a": "TRdWn6eOpck", "b": "UP2Vd9fMOt4", "label": "re-edit", "confidence": 0.6, "note": "1/2 and 3/4 frames identical; 1/4 shot differs (garage vs road), new thumbnail"},
+ {"a": "WW3GHrgUVk0", "b": "pcQPIhEvMGE", "label": "same-song", "confidence": 0.55, "note": "monster truck song; B adds Blippi live-action and the shots seen differ"},
+ {"a": "yBdWgryykCo", "b": "UP2Vd9fMOt4", "label": "re-upload", "confidence": 0.85, "note": "all three frames identical, only thumbnail and title changed"},
+ {"a": "f2MTPMxuO1U", "b": "mpxEYmwFDl4", "label": "same-song", "confidence": 0.55, "note": "same counting song and trucks, but frames show different shots"},
+ {"a": "l4cAG7_ZWRc", "b": "enPs9hQ7B6A", "label": "re-skin", "confidence": 0.5, "note": "same song and length; one shot identical, others show rainbow-painted trucks and different scenes; unclear how much is shared"}
+]

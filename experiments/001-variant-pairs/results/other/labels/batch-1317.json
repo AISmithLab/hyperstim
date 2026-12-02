@@ -1,0 +1,16 @@
+[
+ {
+  "a": "xsbR5jr6hAI",
+  "b": "X0gpVPm9caQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same boo-boo shots and bandage drawer, appearing at different moments; likely recut with new title"
+ },
+ {
+  "a": "dg7nk6_wdWs",
+  "b": "Cnk0Bn_L4ek",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Short jobs finger family episode included in the long compilation"
+ }
+]

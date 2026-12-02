@@ -1,0 +1,12 @@
+[
+{"a":"GZN1634ywS0","b":"1cwvRVsh0sQ","label":"re-upload","confidence":0.6,"note":"vocal vs karaoke version, same animation and lyrics, same length; frames differ only by moment"},
+{"a":"97kXssSDbc8","b":"dypVRxZ5Kbo","label":"re-edit","confidence":0.55,"note":"same cow-on-moon shorts footage; one shot differs (barn vs meadow), B 8 s longer"},
+{"a":"b5QZPWUqi7Y","b":"E3AIRfsa73A","label":"re-edit","confidence":0.55,"note":"same Auld Lang Syne footage and lyrics; Santa shot differs near the end"},
+{"a":"OxrAaAsKhNk","b":"_oV1cvkCZmQ","label":"re-upload","confidence":0.65,"note":"vocal vs karaoke, same animation and length; title card text slightly longer in B"},
+{"a":"crUI2F8iuCw","b":"zXiazG7yfKg","label":"re-edit","confidence":0.5,"note":"vocal vs karaoke, same animation; A has logo bumper and is 13 s longer"},
+{"a":"mGZVZaHvHQs","b":"iAP09JLnhLw","label":"re-upload","confidence":0.6,"note":"vocal vs karaoke, identical frames incl. logo bumper; B 11 s shorter"},
+{"a":"JoZTyCqa1PQ","b":"MhkWZqzT1vw","label":"re-edit","confidence":0.55,"note":"same Grand Old Duke footage, shots in different order"},
+{"a":"FJekAciJZHo","b":"HGBWO7bMrBM","label":"re-edit","confidence":0.5,"note":"same pigs song footage partly (swing shot), other shots differ; counting captions in A"},
+{"a":"7egZa4XmR8Y","b":"v9WGnSmpLPw","label":"re-upload","confidence":0.8,"note":"karaoke vs vocal, identical frames and length"},
+{"a":"sLmgo7qQYRI","b":"nxiBBIxThyI","label":"re-edit","confidence":0.55,"note":"same soldiers footage and length, shots reordered"}
+]

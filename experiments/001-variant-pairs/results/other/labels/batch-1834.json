@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9ZIN70ik8oQ",
+  "b": "mELOgpgkVYo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Vocabulary series template, shapes vs farm animals"
+ },
+ {
+  "a": "nvbIN3i8jeQ",
+  "b": "LTqKSAlceoo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Winter alphabet series, different letter ranges"
+ },
+ {
+  "a": "UKSGnGWvQUk",
+  "b": "feAu2ZfM1ag",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same G to N phonics song, blur vs superhero theme backgrounds; shared lion clip, letters at 1/4 differ"
+ },
+ {
+  "a": "M2ix9asmszk",
+  "b": "c5smY0IzSm8",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same O to T phonics song, kitchen vs birthday theme; same P parrot at 1/4, later letters differ"
+ },
+ {
+  "a": "Art8hEYDjNo",
+  "b": "2bN24fuslDA",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same N to T phonics song, plain vs toy box theme; Q and O frames align, 3/4 differs"
+ },
+ {
+  "a": "-OFL-3RAN-I",
+  "b": "juF1-llEcH4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same N to T phonics song, blur vs superhero theme; letters at 1/4 and 3/4 differ"
+ },
+ {
+  "a": "49kBSBLU-4A",
+  "b": "yG_KOEL2i8U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Winter alphabet series, O to Y vs Y to Z"
+ },
+ {
+  "a": "hKHxjzRn5W4",
+  "b": "vEC_ZyAop1c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Phonics song Part 1 vs Part 2, different words"
+ },
+ {
+  "a": "QECfUj_cCx4",
+  "b": "iKCjOldrMqQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Sea animal series, different animals"
+ },
+ {
+  "a": "LTqKSAlceoo",
+  "b": "49kBSBLU-4A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Winter alphabet series, G to O vs O to Y"
+ }
+]

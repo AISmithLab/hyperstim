@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yeiYhxshEMc",
+  "b": "SbogPKSGk9Y",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same toy-review footage at 1/4 and 1/2; B is a shorter cut with parts left out and a subscribe end screen"
+ },
+ {
+  "a": "z4MCaTh6iBI",
+  "b": "UFYA8j8t-0Q",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B is a much longer video (Halloween house added); same thumbnail, sampled frames differ"
+ },
+ {
+  "a": "bl3I1P5WVKE",
+  "b": "VuUX7sMneVM",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same vehicle animation shots; B over twice as long with more vehicles added"
+ },
+ {
+  "a": "ZFVS4PrTdSg",
+  "b": "WWizNDS4vMI",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same Pororo bus and house toy footage; B nearly twice as long with more toys"
+ },
+ {
+  "a": "axrKyHNAZeI",
+  "b": "XKbZJV1Ql4M",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "same painting toy car shots; B twice as long with Tayo playset segments added"
+ },
+ {
+  "a": "ZRiYNIqgeks",
+  "b": "fKdFDwhDrVY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same number puzzle toy, different filming of the girl"
+ },
+ {
+  "a": "oRgsVwKTrfQ",
+  "b": "aZLoKy9c0GU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same toy car footage at 1/4 and 1/2; B drops the end screen and adds a cube segment"
+ },
+ {
+  "a": "lmnfVbOk2Sk",
+  "b": "eRal7P8LhEI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Tayo bus and garage footage; B shorter, shots cut and reordered"
+ },
+ {
+  "a": "km5L9nAc1iY",
+  "b": "fawe2BN83cY",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "B is a long compilation: barn animals plus food segment"
+ },
+ {
+  "a": "h_9ocSRrzJw",
+  "b": "tc_ocfB9ESo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same beehive toy footage, B a bit longer with cactus toy segment added"
+ }
+]

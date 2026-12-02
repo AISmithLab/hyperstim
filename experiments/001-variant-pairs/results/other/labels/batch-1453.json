@@ -1,0 +1,72 @@
+[
+ {
+  "a": "iewDEzSeyOQ",
+  "b": "4wwCJqdvQf0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same Pogo painting craft; frames suggest different recording or stage timing"
+ },
+ {
+  "a": "5TjVUtIC2iQ",
+  "b": "50PEGa7ApU4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Christmas short, identical frames; new title"
+ },
+ {
+  "a": "H3d_7uzRbF4",
+  "b": "hEPEWRZXCVc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Slick paper craft short, identical frames; new title"
+ },
+ {
+  "a": "h4YnIM1urB4",
+  "b": "TbBqDNsZsng",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same Pogo paper craft, frames match except a slightly shifted 1/4 moment"
+ },
+ {
+  "a": "t4nzhOVcoso",
+  "b": "syaAxccmqNc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Zee paper craft short, identical frames; new title"
+ },
+ {
+  "a": "cxIfUvqDy7s",
+  "b": "zXyGpLnzfRE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same Jeff door gag clip, same shots at slightly different moments; new title"
+ },
+ {
+  "a": "syMS7dcQG7g",
+  "b": "CMiDwlTPkVA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Faster Food short, identical frames; new title"
+ },
+ {
+  "a": "VBR0LfWqB9A",
+  "b": "4yAivhz3zMI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same ice-cream short, same title; one frame differs, likely timing"
+ },
+ {
+  "a": "4wwCJqdvQf0",
+  "b": "CDJd44hQ6aM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Pogo painting video, identical frames; new title"
+ },
+ {
+  "a": "JMpRfSayz-U",
+  "b": "CDJd44hQ6aM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Pogo painting video, identical frames; new title"
+ }
+]

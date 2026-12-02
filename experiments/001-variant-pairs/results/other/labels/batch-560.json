@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Na5RmaC4OTs",
+  "b": "u6GatvmKd3s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only thumbnail differs"
+ },
+ {
+  "a": "6t4W1-SuvY8",
+  "b": "FdDgCKzC6Ic",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only thumbnail differs"
+ },
+ {
+  "a": "W3XSrmswi4g",
+  "b": "yvAeMMynJeM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same scenes; 1/2 frame shows a different moment with lyrics; timing or order shifted"
+ },
+ {
+  "a": "di17iC0dV6E",
+  "b": "W3XSrmswi4g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only thumbnail differs"
+ },
+ {
+  "a": "ceLVB8qbHG0",
+  "b": "niaY7JeFQFI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only thumbnail differs"
+ },
+ {
+  "a": "rxIrk4_o6D0",
+  "b": "niaY7JeFQFI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same footage at 1/2 and 3/4; A shows a logo bumper at 1/4"
+ },
+ {
+  "a": "PuleZqatEGQ",
+  "b": "GeYBzg4WhZk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only thumbnail differs"
+ },
+ {
+  "a": "rxIrk4_o6D0",
+  "b": "Mhc4cY0ywlE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same footage at 1/2 and 3/4; A shows a logo bumper at 1/4"
+ },
+ {
+  "a": "go8x0fvPfWU",
+  "b": "PuleZqatEGQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only thumbnail differs"
+ },
+ {
+  "a": "QC3HQEsUiUw",
+  "b": "PuleZqatEGQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames; only thumbnail differs"
+ }
+]

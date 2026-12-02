@@ -1,0 +1,16 @@
+[
+ {
+  "a": "3-JYNPK_e6g",
+  "b": "HEHexcVNbwQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ },
+ {
+  "a": "3-JYNPK_e6g",
+  "b": "pcFckBZEjRo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Orphle episodes on the same template, different story and shots"
+ }
+]

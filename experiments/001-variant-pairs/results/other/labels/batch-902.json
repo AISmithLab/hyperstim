@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7igRNkJk3G4",
+  "b": "HLHB56Cni7M",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same firefly scene with baby and red bear; B is a 12 s cut with lyrics on screen"
+ },
+ {
+  "a": "-q_E4REKZCQ",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "ring stacking toy vs popsicle drawing"
+ },
+ {
+  "a": "-q_E4REKZCQ",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "ring stacking toy vs Halloween house drawing"
+ },
+ {
+  "a": "ffuhzMZuCyE",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "fruit song vs Halloween house drawing"
+ },
+ {
+  "a": "SJShSDGUrTI",
+  "b": "0Hmkrefjs44",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Cece's dance vs Halloween house drawing"
+ },
+ {
+  "a": "b-nb2dNC7f0",
+  "b": "JPhWNT2Tg4Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family series, different characters and scenes"
+ },
+ {
+  "a": "uiP7PaEZ30U",
+  "b": "fPh5pq_ArdU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different animation: vehicles in city vs girl on bike"
+ },
+ {
+  "a": "SJShSDGUrTI",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.95,
+  "note": "Cece's dance vs popsicle drawing"
+ },
+ {
+  "a": "JMBggYAlFkY",
+  "b": "JLseM3xmbGs",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "teddy bear song, different shots and scenes"
+ },
+ {
+  "a": "Dk70sCspko8",
+  "b": "35ouXvm6kIg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "wheels on the bus, 3D underwater vs coloring-page drawing"
+ }
+]

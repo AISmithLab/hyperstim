@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BT6MTHHx3Do",
+  "b": "iLoZsaUt3JM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same length; only title/thumbnail differ"
+ },
+ {
+  "a": "3fjVtUsCNGo",
+  "b": "9QL3K6Kw7KI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Mix Up episode and look, same length, but frames at 1/4-3/4 show shifted shots; likely cut or ordered differently"
+ },
+ {
+  "a": "tldtY4cgfJE",
+  "b": "e8bh4wm3emU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same length; only title/thumbnail differ"
+ },
+ {
+  "a": "4GpxGsAVGPQ",
+  "b": "OZ9tCtKvr48",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same length; only title/thumbnail differ"
+ },
+ {
+  "a": "tNC07Y0Jbkw",
+  "b": "yCmQoONObH0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same school-trip whale episode, B 10 s longer with different shots at sampled points; possibly recut"
+ },
+ {
+  "a": "zRhTOAo_aGc",
+  "b": "jhQvFZ7yTMU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; only thumbnail and title differ"
+ },
+ {
+  "a": "gzEiRtVKbow",
+  "b": "AptgkCjW1Is",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same shots, A 4:3 pillarboxed, B cropped/zoomed to full width; no new look"
+ },
+ {
+  "a": "y5Sl0x8vVKA",
+  "b": "iewEiY8tSfc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and length; only thumbnail differs"
+ },
+ {
+  "a": "2iN8-wHtkDc",
+  "b": "1hg4ai5H06I",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same length; only title/thumbnail differ"
+ },
+ {
+  "a": "Z60dUmtdZHQ",
+  "b": "twenE1mYG60",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same shots, A 4:3 pillarboxed, B cropped/zoomed to full width; no new look"
+ }
+]

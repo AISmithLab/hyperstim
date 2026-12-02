@@ -1,0 +1,16 @@
+[
+ {
+  "a": "P8aX8bsh0XA",
+  "b": "4AZDUNj-UBs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "phonics compilations, no shared frames seen"
+ },
+ {
+  "a": "DHQyfpn6AU0",
+  "b": "fZha1Ye0k5Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "phonics compilations, no shared frames seen"
+ }
+]

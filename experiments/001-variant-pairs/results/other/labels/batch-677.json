@@ -1,0 +1,23 @@
+[
+ {
+  "a": "q7IxPVPV2Rw",
+  "b": "aO0DTwx2Lb0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "d6oBhSFOZIg",
+  "b": "dvR92_FatRI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same lego tower concept, blue police truck swapped for red fire truck, layout mirrored; unsure if same animation"
+ },
+ {
+  "a": "pC1ApsWKRcU",
+  "b": "Ore5vJVJyPI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different scenes and length"
+ }
+]

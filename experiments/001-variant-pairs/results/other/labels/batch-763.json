@@ -1,0 +1,72 @@
+[
+ {
+  "a": "vBVcxFe2aQo",
+  "b": "6z1P07Eoo2U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, same title"
+ },
+ {
+  "a": "8awHRz_EPfQ",
+  "b": "6AmsVWNs_Jg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same owl craft footage, 4 s shorter, later frames shift: trimmed cut"
+ },
+ {
+  "a": "qd8nmQH9104",
+  "b": "njg08dtUQeI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Christmas card footage, 9 s shorter: trimmed cut"
+ },
+ {
+  "a": "AXIAudLksDA",
+  "b": "7HfSHpldwXw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same garland footage, B adds watermark and a different finished-art shot"
+ },
+ {
+  "a": "Cl5ivShk1OA",
+  "b": "NY_4xu3--mo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same hippo craft footage, 3 s shorter, A has zoomed follow-button ending"
+ },
+ {
+  "a": "P9YKJU90RU8",
+  "b": "vCBeIkRmRdg",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same bird painting footage, logo overlay swapped and hearts added"
+ },
+ {
+  "a": "QXGbGEn7e38",
+  "b": "8oERstH2mZc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, same title"
+ },
+ {
+  "a": "O1beerFiWig",
+  "b": "Rn9JDUsuWoo",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same frames at same fractions but B twice as long: slowed down or looped"
+ },
+ {
+  "a": "ufEneWplOIg",
+  "b": "P7WSKBEOzPg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same drawing tutorial setup, different subject (cat vs Pikachu)"
+ },
+ {
+  "a": "JbWmEQ674CY",
+  "b": "P7WSKBEOzPg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same drawing tutorial setup, different subject (lion vs Pikachu)"
+ }
+]

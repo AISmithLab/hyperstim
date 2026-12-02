@@ -1,0 +1,30 @@
+[
+ {
+  "a": "akArVgIX_FA",
+  "b": "pqPRH6TUeS0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "finger family series; farm animals vs vehicles"
+ },
+ {
+  "a": "zk6YWUh97Ls",
+  "b": "akArVgIX_FA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "finger family series; fruits vs farm animals"
+ },
+ {
+  "a": "ICQF4K8rhuM",
+  "b": "8nfZ-9MX6H8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song and characters; mostly different shots, crowd shot redrawn with foam fingers"
+ },
+ {
+  "a": "5APfFrOfdOc",
+  "b": "I_O8yeQ1tAc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "finger family series; jobs vs cakes"
+ }
+]

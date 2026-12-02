@@ -1,0 +1,72 @@
+[
+ {
+  "a": "D6ucVig_rvo",
+  "b": "M0jboxBfsfA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different book, same read-aloud series"
+ },
+ {
+  "a": "K4QMl-B8dUI",
+  "b": "M0jboxBfsfA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different book, same read-aloud series"
+ },
+ {
+  "a": "ywNmap_5BME",
+  "b": "bqqqbJYXkbs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different book, same read-aloud series"
+ },
+ {
+  "a": "1_DIawokifU",
+  "b": "5thv0P8s1hQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different book, same read-aloud series"
+ },
+ {
+  "a": "FtWgj_xAQXc",
+  "b": "5thv0P8s1hQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different book, same read-aloud series"
+ },
+ {
+  "a": "TY3qVAgrMVg",
+  "b": "XPFluibj7ZY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different book, same read-aloud series"
+ },
+ {
+  "a": "K4QMl-B8dUI",
+  "b": "D6ucVig_rvo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different book, same read-aloud series"
+ },
+ {
+  "a": "FtWgj_xAQXc",
+  "b": "1_DIawokifU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different book, same read-aloud series"
+ },
+ {
+  "a": "ewyKhKrYH3g",
+  "b": "L5bvUw7ARpg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different book, same read-aloud series"
+ },
+ {
+  "a": "0PJ7g25XW4s",
+  "b": "ewNyVQFNfEE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different book, same read-aloud series"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "H_bsQyNlaX0",
+  "b": "HxFW8VMjsP0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same compound-word card layout and character poses; cards differ (icecream/milkshake vs sunflower/rainbow); may share footage"
+ },
+ {
+  "a": "_bXKijncsVw",
+  "b": "at23Tdn9J2Q",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same cat character and word-title format, different lesson"
+ },
+ {
+  "a": "x4YW2rQc2A0",
+  "b": "U9HDB-CuopA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same set and character, foil-brush shot in both; B adds a paper brush and reorders"
+ },
+ {
+  "a": "4BdlAC0-JGQ",
+  "b": "xeFknh9rLkg",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "different lessons, same cat character"
+ },
+ {
+  "a": "_bXKijncsVw",
+  "b": "8sH23lfw7-k",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "same cat character and title format, different lesson"
+ },
+ {
+  "a": "cV00d8kCU3w",
+  "b": "yMVjuXguXu0",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "counting series with same characters, different content"
+ },
+ {
+  "a": "9MOdhYbPg7s",
+  "b": "9dPeRb43JYk",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "learn-colors series, same character, different activity"
+ },
+ {
+  "a": "_XJuA3nzYNM",
+  "b": "yMVjuXguXu0",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same characters, different lesson"
+ },
+ {
+  "a": "inx0M5jz_Hc",
+  "b": "o_1RmHDmTG0",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "same characters, different animals and scenes"
+ },
+ {
+  "a": "tVJnd-IOBsM",
+  "b": "KUainVORr94",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "number cubes series, different numbers and scenes"
+ }
+]

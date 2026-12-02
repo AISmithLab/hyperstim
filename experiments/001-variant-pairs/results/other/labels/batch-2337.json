@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Pim9vAklBQc",
+  "b": "3jaucs-78r8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes, same series"
+ },
+ {
+  "a": "GVOLHVQtYo8",
+  "b": "d2JE9wUy4ww",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "longer version contains shorter karaoke"
+ },
+ {
+  "a": "d2JE9wUy4ww",
+  "b": "oD6iXXk7e_8",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is 15 min compilation"
+ },
+ {
+  "a": "F4d47gj09ZQ",
+  "b": "W50se9gifLQ",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "long compilation vs short"
+ },
+ {
+  "a": "gKanG6Dd7dI",
+  "b": "yxYG1lTH3gQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same layout, different frog counts"
+ },
+ {
+  "a": "KzcnUrxK58s",
+  "b": "uFBfa1fbG_0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "fPE6zjwCdy8",
+  "b": "J73mpfnhc00",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "VrolS5PCN_Y",
+  "b": "rv-Sz49Ucf4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same tractor shots, some differ"
+ },
+ {
+  "a": "qLkPmiMD5Rw",
+  "b": "GAteDXQO5So",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same frog set, different content"
+ },
+ {
+  "a": "cnZDJmvHZgY",
+  "b": "HtgOnyVtG7M",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "some shared scenes in compilations"
+ }
+]

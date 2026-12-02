@@ -1,0 +1,23 @@
+[
+ {
+  "a": "S-BzDPU8tAM",
+  "b": "loJjzsuZuMM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "1nBSTxhnx9I",
+  "b": "S-BzDPU8tAM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "QV1Qi7iUbO4",
+  "b": "VDQYUA-4bws",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ }
+]

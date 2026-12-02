@@ -1,0 +1,14 @@
+[
+ {"a": "Yo9Gv7lujRc", "b": "w3JfLZ3E-vw", "label": "shared-segments", "confidence": 0.6, "note": "mashups of others' clips; share the kid-in-monkey-costume phone shot, other clips differ"},
+ {"a": "lrHSrlzHBZ4", "b": "DqH6d87-qCo", "label": "shared-segments", "confidence": 0.55, "note": "mashups of same song from many sources; few clips overlap, different selection"},
+ {"a": "0Y5m32peHzU", "b": "5EQcInbe8Ng", "label": "same-song", "confidence": 0.65, "note": "same song mashup, no frames in common"},
+ {"a": "oozhdT5GnP4", "b": "nwI3m7wOsQg", "label": "same-song", "confidence": 0.6, "note": "same song mashup, different clip selection"},
+ {"a": "EwgT90BhbBg", "b": "AlaaOiZAYAA", "label": "re-edit", "confidence": 0.5, "note": "same split-screen doctor and kid clips appear in both, in swapped order; other clips differ"},
+ {"a": "HuLUOIGDrp4", "b": "9Rs6P5yJRLw", "label": "shared-segments", "confidence": 0.55, "note": "both include kid-in-costume clips and AI monkeys, but different shots"},
+ {"a": "n-34Edxq4KA", "b": "lrHSrlzHBZ4", "label": "re-edit", "confidence": 0.6, "note": "same 3D doctor and kitchen clips, shifted earlier in B; B adds park clip, A has bed clip"},
+ {"a": "HTL9P_wFaPA", "b": "qEFttLxjxhE", "label": "shared-segments", "confidence": 0.5, "note": "mashups sharing the kid-in-costume and AI monkey style; mostly different clips"},
+ {"a": "PCwrTFxqwEw", "b": "A0MMsN1Ib6w", "label": "same-song", "confidence": 0.65, "note": "same song mashup, no shared frames"},
+ {"a": "_ZRVN5DO7Ao", "b": "j-6fif8YDLo", "label": "same-song", "confidence": 0.65, "note": "same song mashup, different clips"},
+ {"a": "HuLUOIGDrp4", "b": "qEFttLxjxhE", "label": "shared-segments", "confidence": 0.55, "note": "share kid-on-floor costume clip; other clips differ"},
+ {"a": "HTL9P_wFaPA", "b": "9Rs6P5yJRLw", "label": "same-song", "confidence": 0.5, "note": "same song mashup; little visible overlap"}
+]

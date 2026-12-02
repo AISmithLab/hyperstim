@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Sh0rGv1IUSY",
+  "b": "Jb9An1w0pOc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same frames at 1/4,1/2; 3/4 differs, maybe changed ending"
+ },
+ {
+  "a": "3TUgIOjnDDo",
+  "b": "RuBplkVAfZs",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames throughout"
+ },
+ {
+  "a": "2thEO6PAzzo",
+  "b": "Jb9An1w0pOc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same frames except 3/4, maybe changed ending"
+ },
+ {
+  "a": "2thEO6PAzzo",
+  "b": "Sh0rGv1IUSY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames throughout"
+ },
+ {
+  "a": "TdAyBiQqRHU",
+  "b": "h0a8Fa76HOs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different content"
+ },
+ {
+  "a": "1DWq5de4hPc",
+  "b": "bXLQ71wYxkw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different content"
+ },
+ {
+  "a": "W0lHJQi8V3A",
+  "b": "tNbxQumQql0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different content"
+ },
+ {
+  "a": "DpKt-r6foBU",
+  "b": "D5PyQc-aKk4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different content"
+ },
+ {
+  "a": "J1UcTPvVdhg",
+  "b": "4YH5HwIuiHE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same title and length; frames differ, maybe unchanged video"
+ },
+ {
+  "a": "2D2FSMpkTTI",
+  "b": "y66SA7APANY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames throughout, only thumbnail differs"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "iVhfrf0rFYA",
+  "b": "ll2BfxSiZXM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy 'Meet' episodes: different characters and content on a shared template"
+ },
+ {
+  "a": "RVyIHn6M194",
+  "b": "_7ZtAWU5cmo",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "same Barbour advert; B a vertical crop of A, some frames at other moments, no new look"
+ },
+ {
+  "a": "DKIAj0rgUaA",
+  "b": "6eS8wcumQ-M",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames at all positions; only title changed"
+ },
+ {
+  "a": "iVhfrf0rFYA",
+  "b": "p_KU0km2QBU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy 'Meet' episodes: different characters and content"
+ },
+ {
+  "a": "yRkHqz51Zxc",
+  "b": "1lto1k_iHzw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, thumb and 1/2 identical; 1/4 and 3/4 show different shots, maybe reordered or cut differently"
+ },
+ {
+  "a": "03qCftz4Py8",
+  "b": "hajAeDN1VqU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy 'Meet' episodes: different characters and content"
+ },
+ {
+  "a": "ll2BfxSiZXM",
+  "b": "p_KU0km2QBU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy 'Meet' episodes: different characters and content"
+ },
+ {
+  "a": "nj7pjsbwfvY",
+  "b": "tkfpMDZfh_4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same short, matching frames throughout; only title changed"
+ },
+ {
+  "a": "Mgpl34IZQoM",
+  "b": "AdU15luFB8w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same swimming short, thumb and 1/2 identical; 1/4 and 3/4 show other shots, maybe reordered"
+ },
+ {
+  "a": "yEpvxPM27MQ",
+  "b": "nTfJUtejWMs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Noisy Singalong 1 vs 2: same series template, different songs and animation"
+ }
+]

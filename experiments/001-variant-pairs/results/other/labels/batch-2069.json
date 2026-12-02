@@ -1,0 +1,72 @@
+[
+ {
+  "a": "V19JS4lUA48",
+  "b": "663sNthmC3k",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "different songs (Waipo bridge vs Goose poem) over the same puppet farmer footage; different title cards and lyrics"
+ },
+ {
+  "a": "V19JS4lUA48",
+  "b": "ZHTDpgjaRMI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "different songs (Waipo bridge vs Goose poem) over the same puppet farmer footage; different title cards and lyrics"
+ },
+ {
+  "a": "kD4RGH9ktAY",
+  "b": "1TNoPFAnviY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs (Jigong vs Moon hazy) with different animation, same series title card style"
+ },
+ {
+  "a": "Zf8YiKFfPb8",
+  "b": "1TNoPFAnviY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs (Jigong vs Moon hazy) with different animation, same series title card style"
+ },
+ {
+  "a": "663sNthmC3k",
+  "b": "NMM3osLwLoQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs (Goose poem vs Moon hazy) with different animation, same series title card style"
+ },
+ {
+  "a": "ZHTDpgjaRMI",
+  "b": "NMM3osLwLoQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs (Goose poem vs Moon hazy) with different animation, same series title card style"
+ },
+ {
+  "a": "kD4RGH9ktAY",
+  "b": "NMM3osLwLoQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs (Jigong vs Moon hazy) with different animation, same series title card style"
+ },
+ {
+  "a": "Zf8YiKFfPb8",
+  "b": "NMM3osLwLoQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs (Jigong vs Moon hazy) with different animation, same series title card style"
+ },
+ {
+  "a": "ZHTDpgjaRMI",
+  "b": "kD4RGH9ktAY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs (Goose poem vs Jigong) with different animation, same series title card style"
+ },
+ {
+  "a": "Zf8YiKFfPb8",
+  "b": "ZHTDpgjaRMI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different songs (Jigong vs Goose poem) with different animation, same series title card style"
+ }
+]

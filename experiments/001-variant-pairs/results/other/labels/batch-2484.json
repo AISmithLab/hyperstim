@@ -1,0 +1,37 @@
+[
+ {
+  "a": "seo1OUfx3Yg",
+  "b": "Ks6DuLCQluE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same title, different footage and kids"
+ },
+ {
+  "a": "QZqzEEmg_5U",
+  "b": "uA5JjiVNMfU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "GzVR5Wz9On0",
+  "b": "IX75VRKLpmw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same tabata template; recover shot identical, background differs, measure"
+ },
+ {
+  "a": "jm1PuVQAYsU",
+  "b": "u0NCTZ4Mtu8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "DO-R5EfG_N4",
+  "b": "wu--9fOkOJM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ }
+]

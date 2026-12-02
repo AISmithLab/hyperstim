@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uVjvoBVFo3E",
+  "b": "yYKiFmDp1oo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Wolverine claws episode and its sequel; different live-action footage"
+ },
+ {
+  "a": "B0_TyHi4I5U",
+  "b": "7HR9h4CIIWk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Lego Batman Shake Rumble episodes 1 and 2; same ring set, different matches"
+ },
+ {
+  "a": "B0_TyHi4I5U",
+  "b": "H7zwe7vowow",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Lego Batman Shake Rumble episodes 1 and 6; same ring set, different footage"
+ },
+ {
+  "a": "u4yGJh-4YV4",
+  "b": "KX59yPFBfm4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Heroes & Villains surprise egg game episodes; same hosts and format, different footage"
+ },
+ {
+  "a": "KX59yPFBfm4",
+  "b": "mJloajI5uh4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Heroes & Villains egg challenge episodes; same hosts and format, different footage"
+ },
+ {
+  "a": "u4yGJh-4YV4",
+  "b": "mJloajI5uh4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Heroes & Villains egg challenge episodes; same hosts and format, different footage"
+ },
+ {
+  "a": "TiiP-PFkV_A",
+  "b": "7ctvwIwTDwI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Shake Rumble tourney match 4 vs finals; same ring set, different matches"
+ },
+ {
+  "a": "uLl45IL7gso",
+  "b": "ByM1AlsmSd8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Shake Rumble episodes with different toy lines; same ring set"
+ },
+ {
+  "a": "qM1Ij7dpuuI",
+  "b": "25HUugbqssI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Shake Rumble tourney matches 3 and 6; same set and announcer figures, different matches"
+ },
+ {
+  "a": "EXuQWk1hjms",
+  "b": "cm9e_uPjjAM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Shake Rumble Avengers vs WWE episodes; same ring set, different toys"
+ }
+]

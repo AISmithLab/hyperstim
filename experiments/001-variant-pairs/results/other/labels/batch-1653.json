@@ -1,0 +1,72 @@
+[
+ {
+  "a": "b9vFQ-vpDHw",
+  "b": "keVZ6EdfOa0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same thumbnail; A slow-mo balloon clip, B longer 95 s with Steve presenting; likely contains A"
+ },
+ {
+  "a": "3DtzFXo4LPs",
+  "b": "KPDEIbVJ5oM",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "consecutive Deadly 60 caiman clips; different shots"
+ },
+ {
+  "a": "SOcHQlhno8U",
+  "b": "sfo4NO5aqHQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "puppy series episodes, different puppies"
+ },
+ {
+  "a": "UvKDbIHGWz0",
+  "b": "_ui0V6LUG38",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "great white shark clips, different footage"
+ },
+ {
+  "a": "hvgLsooXSmY",
+  "b": "xK_f7BRywmU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Big Cats Top Facts episodes, different content"
+ },
+ {
+  "a": "j4X4t4Tp7jk",
+  "b": "Tay32oxuj7Q",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Deadly 60 episodes, piranha vs conger eel"
+ },
+ {
+  "a": "SjCK0lRpX04",
+  "b": "NEK-EKlKbvU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same presenter series, different topics"
+ },
+ {
+  "a": "VhA_HPDw460",
+  "b": "7FoNnkTI2AY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "whale shark clips from one trip, different shots"
+ },
+ {
+  "a": "hvgLsooXSmY",
+  "b": "TwdvkDjy2E0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Big Cats Top Facts episodes, different content"
+ },
+ {
+  "a": "qBC-ZT1MvSw",
+  "b": "N1OwmPPFV8U",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "meerkat vs deer with birds shorts"
+ }
+]

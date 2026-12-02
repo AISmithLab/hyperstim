@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_a-VG3sCNcs",
+  "b": "Qp_AYrygDM4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same pumpkin carving footage and thumbnail; later frames show different moments and a lit ending"
+ },
+ {
+  "a": "sSlLQLMtzkM",
+  "b": "GqufmWCC2hg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, only title changed"
+ },
+ {
+  "a": "IgvMlGDLW-k",
+  "b": "GqufmWCC2hg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same morning routine short; one shot at 1/4 differs, rest identical"
+ },
+ {
+  "a": "8bH4IOy0nqg",
+  "b": "vhnXRl82PbE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same puzzle footage; ending confetti slightly different"
+ },
+ {
+  "a": "FhRaz2GNn30",
+  "b": "5bW6v-nG6s0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same dance short; different shots at 1/4 and 3/4 (Slick, bug character)"
+ },
+ {
+  "a": "5mAigEWfupU",
+  "b": "5bW6v-nG6s0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same dance short; different shots at 1/4 and 3/4 (Slick, bug character)"
+ },
+ {
+  "a": "-jlcISFohbs",
+  "b": "FMCZU4o_RaA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "frames identical despite Christmas title; no visible new look"
+ },
+ {
+  "a": "Fzm4V7I40Eg",
+  "b": "uZwqpn-aaQM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Day in the Life series, different characters and content"
+ },
+ {
+  "a": "FLCnxSyswqk",
+  "b": "uR8kZs54_b8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical Christmas frames, only title changed"
+ },
+ {
+  "a": "i_RuiJXuNkU",
+  "b": "Vs32WZ0eWVM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Zee and Pogo footage, shots appear in different order"
+ }
+]

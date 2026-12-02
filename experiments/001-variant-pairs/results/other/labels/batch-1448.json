@@ -1,0 +1,72 @@
+[
+ {
+  "a": "OYzt_aheewo",
+  "b": "OzzYiJM0fVE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "iewDEzSeyOQ",
+  "b": "yHN6g6LRB6w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Pogo painting footage, frames at same times differ; B ends on finished picture, likely recut"
+ },
+ {
+  "a": "iewDEzSeyOQ",
+  "b": "CDJd44hQ6aM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Pogo painting footage, frames at same times differ; B ends on finished picture, likely recut"
+ },
+ {
+  "a": "z_5LM_QTO9A",
+  "b": "xn2kvz4_Rgs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "GvfIA3sRN7E",
+  "b": "Q6QQ5rT9PJE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "first frames identical, 3/4 frame differs (Bubbles close-up), maybe recut"
+ },
+ {
+  "a": "GqufmWCC2hg",
+  "b": "nJsAzb9HcHU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames"
+ },
+ {
+  "a": "IzjaCdXgh-E",
+  "b": "7XhgDea_x7U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "first frames identical, 3/4 frame differs (added object behind Jeff), maybe recut"
+ },
+ {
+  "a": "xIQWOXYN8rc",
+  "b": "jQqgg6sJzHU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames including captions"
+ },
+ {
+  "a": "GqufmWCC2hg",
+  "b": "jvdHcX_QU-s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "yHN6g6LRB6w",
+  "b": "CDJd44hQ6aM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ }
+]

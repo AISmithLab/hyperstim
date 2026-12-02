@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2xh4q70diHg",
+  "b": "hlzwJ-c2-Hg",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same drawing tutorial footage, same length; frames match, only title/thumbnail differ"
+ },
+ {
+  "a": "YAMosbrtjyg",
+  "b": "hlzwJ-c2-Hg",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same drawing tutorial footage, same length; frames match, only title/thumbnail differ"
+ },
+ {
+  "a": "2xh4q70diHg",
+  "b": "yOz6ut14l7g",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same drawing tutorial footage, same length; frames match, only title/thumbnail differ"
+ },
+ {
+  "a": "YAMosbrtjyg",
+  "b": "yOz6ut14l7g",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same drawing tutorial footage, same length; frames match, only title/thumbnail differ"
+ },
+ {
+  "a": "ho_4BfJ1HXk",
+  "b": "yhh5TiZsad0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same car drawing footage, same length, frames match"
+ },
+ {
+  "a": "RG_dUhxsNao",
+  "b": "XK55A2cSwbw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same play doh snowflake footage, frames identical"
+ },
+ {
+  "a": "1cxNgWlEYoU",
+  "b": "Qm-UWnv0gwk",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same pineapple coloring footage; B ends with a Chiki Art end screen at 3/4, rest of drawing trimmed to fit (end card only: re-upload, human rule 2026-11-19)"
+ },
+ {
+  "a": "dN1XNipcdNs",
+  "b": "rOvscHGTrPU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical strawberry clay footage; only thumbnail differs"
+ },
+ {
+  "a": "4i_5v28B5cs",
+  "b": "wwbLHcIWkuA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same dinosaur coloring footage; B adds title header text, a HooplaKidz end screen and a different cut"
+ },
+ {
+  "a": "zaEJhDlJQSM",
+  "b": "Qm-UWnv0gwk",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same pineapple coloring footage; B ends with a Chiki Art end screen at 3/4, rest of drawing trimmed to fit (end card only: re-upload, human rule 2026-11-19)"
+ }
+]

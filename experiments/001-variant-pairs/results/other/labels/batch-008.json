@@ -1,0 +1,15 @@
+[
+ {"a": "4zJR2b_3pUM", "b": "vxF1jwhkDa4", "label": "shared-segments", "confidence": 0.45, "note": "two 10s shorts of the same Ram Sam Sam girl dance; B adds a drummer-bear shot, A more dusk-sky shots; likely different cuts"},
+ {"a": "oxU0JZp-Um0", "b": "yzDQut1j2P0", "label": "re-upload", "confidence": 0.6, "note": "same girl dance, set and shots; no visible change, new title"},
+ {"a": "OEPH2ZTX8js", "b": "3Dnm6LohUmA", "label": "same-template", "confidence": 0.6, "note": "same knock-knock short format and boy host; different jokes and scenes (robot, dinosaur vs puppet indoors)"},
+ {"a": "ctqgBYz8glU", "b": "hwqnrUF5SSs", "label": "re-upload", "confidence": 0.85, "note": "identical frames; title spelling fixed"},
+ {"a": "cEXxL8DR1Kg", "b": "r_fOrw-r-E8", "label": "re-skin", "confidence": 0.45, "note": "same robot elephant and boy shots at 1/2 and 3/4; 1/4 shot differs (boy on bike vs waving at door), scene swapped"},
+ {"a": "moJSLGoa0KY", "b": "WGg-5OS-wUI", "label": "re-upload", "confidence": 0.85, "note": "identical frames; new title as short"},
+ {"a": "BjXdZ4MwSPY", "b": "6_GMahP5bk8", "label": "re-skin", "confidence": 0.5, "note": "same farmer boy shots; horse lying by fence becomes robot pony, door scene replaced by butterfly"},
+ {"a": "-R4KvI2ZTw0", "b": "CnnNOMmleGg", "label": "re-upload", "confidence": 0.85, "note": "identical frames and title"},
+ {"a": "JY3zhDZOAG0", "b": "wcBrAqoLjsI", "label": "re-skin", "confidence": 0.5, "note": "same elephant and bookshelf shots; boy's shots re-animated (standing reading vs sitting, shelf vs crawling)"},
+ {"a": "trZkkzDHHyE", "b": "wrNZd3syqoc", "label": "re-upload", "confidence": 0.6, "note": "same bus and girl driver shots, no visible change; new title"},
+ {"a": "iCtCy9idxjA", "b": "oxU0JZp-Um0", "label": "re-upload", "confidence": 0.45, "note": "same girl dance, set and length; 1/4 frame shows a different moment, otherwise same"},
+ {"a": "yzDQut1j2P0", "b": "vxF1jwhkDa4", "label": "shared-segments", "confidence": 0.6, "note": "B is a 10s short from the 19s girl dance, with a drummer-bear shot added"},
+ {"a": "oxU0JZp-Um0", "b": "vxF1jwhkDa4", "label": "shared-segments", "confidence": 0.6, "note": "B is a 10s short from the 19s girl dance, with a drummer-bear shot added"}
+]

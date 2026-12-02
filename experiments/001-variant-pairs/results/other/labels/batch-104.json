@@ -1,0 +1,72 @@
+[
+ {
+  "a": "KhyRPdFM6ak",
+  "b": "jNjMlVz7qig",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template; different letter sound and words (T vs P)"
+ },
+ {
+  "a": "TbT4pyrPjJY",
+  "b": "4Bn2DPmVjkI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template; different letter sound and words (C vs TH (Voiceless))"
+ },
+ {
+  "a": "Pe0qlLWALTs",
+  "b": "4Bn2DPmVjkI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template; different letter sound and words (F vs TH (Voiceless))"
+ },
+ {
+  "a": "4Ta2Fabtsfw",
+  "b": "gZ72-8QYFR4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template; different letter sound and words (i vs TH (Voiced))"
+ },
+ {
+  "a": "HqDrmqP18Ow",
+  "b": "gZ72-8QYFR4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template; different letter sound and words (A vs TH (Voiced))"
+ },
+ {
+  "a": "zUZBGFJ7zAw",
+  "b": "gZ72-8QYFR4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template; different letter sound and words (CK vs TH (Voiced))"
+ },
+ {
+  "a": "eFDSHYVIBw0",
+  "b": "4Bn2DPmVjkI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template; different letter sound and words (U vs TH (Voiceless))"
+ },
+ {
+  "a": "jCTGJu5Vnbo",
+  "b": "wawwlrbQtPE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template; different letter sound and words (Y vs Qu)"
+ },
+ {
+  "a": "4Ta2Fabtsfw",
+  "b": "zUZBGFJ7zAw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template; different letter sound and words (i vs CK)"
+ },
+ {
+  "a": "4Ta2Fabtsfw",
+  "b": "u5EGIsw3UhE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "flash-card series on one template; different letter sound and words (i vs G)"
+ }
+]

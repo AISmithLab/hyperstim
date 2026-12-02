@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yECdZPXNK0I",
+  "b": "kgSzGNjHbSE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ },
+ {
+  "a": "hkk7thM447o",
+  "b": "ioMz9rWXY2Q",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ },
+ {
+  "a": "yECdZPXNK0I",
+  "b": "TONsXtwWT34",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ },
+ {
+  "a": "0KSXh9HXBEo",
+  "b": "IWuitqJTTMg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Go Buster episodes: same bus character and style, different story and scenes"
+ },
+ {
+  "a": "hkk7thM447o",
+  "b": "UP2Vd9fMOt4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ },
+ {
+  "a": "L8CIIbvTfSM",
+  "b": "gCeWE1OUc6U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Go Buster episodes: same bus character and style, different story and scenes"
+ },
+ {
+  "a": "AMHkh-4X2qw",
+  "b": "kgSzGNjHbSE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Dr Poppy's Pet Rescue episodes: same vet set and characters, different animal and story"
+ },
+ {
+  "a": "o_keg5AgClE",
+  "b": "zSXGjEtVCVU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Go Buster episodes: same bus character and style, different story and scenes"
+ },
+ {
+  "a": "GD9Mzsg69jI",
+  "b": "JcAWafa3mBM",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same tune, fire trucks vs rainbow school bus; different shots"
+ },
+ {
+  "a": "YaZ8JToWzjE",
+  "b": "_U_g14PqO-s",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Gecko's Garage songs with shared characters and town, different song and scenes"
+ }
+]

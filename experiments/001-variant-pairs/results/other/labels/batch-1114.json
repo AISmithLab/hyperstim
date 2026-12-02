@@ -1,0 +1,72 @@
+[
+ {
+  "a": "iqUcw67ayX8",
+  "b": "V2K07V6Aeyk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Domi Kids songs (Skidamarink vs Yummy Yucky), same characters"
+ },
+ {
+  "a": "rO9jfYF4E5c",
+  "b": "ndezyxoP9Vk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (beauty salon vs sea animals), same characters and style"
+ },
+ {
+  "a": "b0cHW4IMfeE",
+  "b": "96BPLAx4PiU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (camping vs boo boo car), shared intro shot only"
+ },
+ {
+  "a": "ndezyxoP9Vk",
+  "b": "0ctN9C9rkSE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (sea animals vs baby shark), shared intro shot only"
+ },
+ {
+  "a": "8lOs9oT4eac",
+  "b": "geJCL-bJ7Bo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (thank you vs name song), shared intro shot only"
+ },
+ {
+  "a": "r5I0jqonS-w",
+  "b": "S7JwQ79l_1E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (hide and seek vs superhero), same characters"
+ },
+ {
+  "a": "FXfm_jTWX8M",
+  "b": "b0cHW4IMfeE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (bus safety vs camping), same characters"
+ },
+ {
+  "a": "S7JwQ79l_1E",
+  "b": "jnZ5vVm2xRc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (superhero vs emotions), same characters"
+ },
+ {
+  "a": "ndezyxoP9Vk",
+  "b": "4qa5LE2oOm8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs (sea animals vs rain rain), same characters"
+ },
+ {
+  "a": "-Zt6ZvicIew",
+  "b": "0Bpo4WEat4U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different counting songs (dinosaurs vs monkeys), same characters"
+ }
+]

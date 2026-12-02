@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kuQHDIIsO8U",
+  "b": "Gy76WZnEJRU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "w7oUt5jUTNU",
+  "b": "y9vNkBBaOvg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "_rJNxHSvW14",
+  "b": "cYts2NacNH8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two Halloween yoga shorts: same costume, different sets (pumpkins vs haunted house) and poses"
+ },
+ {
+  "a": "NrVQMYuUh5k",
+  "b": "Gy76WZnEJRU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "5ywq_dsrMMA",
+  "b": "_rJNxHSvW14",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "themed yoga flow shorts: squirrel vs Halloween, different sets and costumes"
+ },
+ {
+  "a": "V1T1_sZeXTI",
+  "b": "_rJNxHSvW14",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "themed yoga flow shorts: Rapunzel vs Halloween, different sets and costumes"
+ },
+ {
+  "a": "51m_GH1cjBQ",
+  "b": "y9vNkBBaOvg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "51m_GH1cjBQ",
+  "b": "9j4Y5EYlJwg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "w7oUt5jUTNU",
+  "b": "NOFZ6kSJdLc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ },
+ {
+  "a": "RIu6AYPwMe4",
+  "b": "WKQS6YWAmRc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes: same intro and set style, different pose and animal"
+ }
+]

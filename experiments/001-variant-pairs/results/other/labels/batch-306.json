@@ -1,0 +1,37 @@
+[
+ {
+  "a": "bA-JjoiS7ZE",
+  "b": "SE7DPk3odAo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family; A robot bunny, B pink-haired girl and red bear; different animation"
+ },
+ {
+  "a": "bA-JjoiS7ZE",
+  "b": "U11VAvHmOV0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family; A robot bunny, B pink-haired girl and bee; different animation"
+ },
+ {
+  "a": "YbsfQu2_wOA",
+  "b": "6ajdQt9A5ME",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "boo boo song; A baby in garden with orange creature, B baby with fox and ostrich robot"
+ },
+ {
+  "a": "Oa-XMBmaEq0",
+  "b": "YXyLfIWIKs8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; A boy in rain, B pink robot elephant at window"
+ },
+ {
+  "a": "gj-wU-7Cb5s",
+  "b": "IlB44xhyDWw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "A robot elephant, fox, ostrich robot; B baby in garden, orange creature, bee"
+ }
+]

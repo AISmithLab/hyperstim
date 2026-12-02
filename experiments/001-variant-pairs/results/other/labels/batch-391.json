@@ -1,0 +1,72 @@
+[
+ {
+  "a": "KnuEAWf_HqQ",
+  "b": "mf7QdjgtFXU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Finger family song; 1/4 shot identical, other shots differ but similar scenes"
+ },
+ {
+  "a": "I9vPpExaEC8",
+  "b": "7bPsWUjmIsI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Here You Are song, different shots"
+ },
+ {
+  "a": "pRPhdJDQOng",
+  "b": "s7ik0a7ayVw",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Two short cuts of the same frogs song, share one shot"
+ },
+ {
+  "a": "7bPsWUjmIsI",
+  "b": "iHqcd8iBiVE",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a compilation starting with the Here You Are song"
+ },
+ {
+  "a": "Ygpy0IH1HM0",
+  "b": "q7TYyzvf4Ng",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Dinosaur song; 1/2 shot identical, B shorter with other shots"
+ },
+ {
+  "a": "pRPhdJDQOng",
+  "b": "B6XJTb8vplc",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Frogs song shorts, different shots of the same costume scenes"
+ },
+ {
+  "a": "P3x44QlHd0w",
+  "b": "pGVn07vh_LU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Finger family color shorts, different verses (purple vs red)"
+ },
+ {
+  "a": "e5BEBCBOYCs",
+  "b": "ANhEZlPLq-s",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Haircut song; similar shots (hair from behind, hat at end) with girl and doll instead of boy and grandpa"
+ },
+ {
+  "a": "yoH8-blc8no",
+  "b": "q7TYyzvf4Ng",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "A is a 22-minute compilation containing the dinosaur song"
+ },
+ {
+  "a": "QQHXeaw2ZO8",
+  "b": "cbTmItNiz6g",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "B is a compilation starting with the seat belt song"
+ }
+]

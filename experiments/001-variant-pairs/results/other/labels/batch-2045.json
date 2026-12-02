@@ -1,0 +1,44 @@
+[
+ {
+  "a": "2ZGdOoiGa8o",
+  "b": "_z3ppYgDo3s",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "CgbNhYRL6kE",
+  "b": "_z3ppYgDo3s",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "CgbNhYRL6kE",
+  "b": "G24BrQwaEi0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "xCyenX5TWQs",
+  "b": "G24BrQwaEi0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ },
+ {
+  "a": "rm71q8xykMc",
+  "b": "_z3ppYgDo3s",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "same fairy/magic-tree boy story footage in both; _z3pp adds hunter-and-net story"
+ },
+ {
+  "a": "2ZGdOoiGa8o",
+  "b": "G24BrQwaEi0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "bedtime story compilations on the channel's template, different stories in all frames"
+ }
+]

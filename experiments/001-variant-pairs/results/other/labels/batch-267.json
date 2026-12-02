@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hlRUGhuAPO4",
+  "b": "Dq0FmT9i54E",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length, 1/2 and 3/4 identical; title card at 1/4 replaced by a ride shot, new thumbnail"
+ },
+ {
+  "a": "hlRUGhuAPO4",
+  "b": "nCtCkZfxF3g",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length, 1/2 and 3/4 identical; title card at 1/4 replaced by a ride shot, new thumbnail"
+ },
+ {
+  "a": "UKtjoQvG-YE",
+  "b": "0AMPLXt3iU8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/2 and 3/4, same length; only thumbnail differs"
+ },
+ {
+  "a": "mCfCnTfyhxA",
+  "b": "Dq0FmT9i54E",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length, 1/2 and 3/4 identical; title card at 1/4 replaced by a ride shot, new thumbnail"
+ },
+ {
+  "a": "UKtjoQvG-YE",
+  "b": "Dq0FmT9i54E",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length, 1/2 and 3/4 identical; title card at 1/4 replaced by a ride shot, new thumbnail"
+ },
+ {
+  "a": "UKtjoQvG-YE",
+  "b": "LLscS_7Gvds",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/2 and 3/4, same length; only thumbnail differs"
+ },
+ {
+  "a": "UKtjoQvG-YE",
+  "b": "SalYCjhvkbo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/2 and 3/4, same length; only thumbnail differs"
+ },
+ {
+  "a": "UKtjoQvG-YE",
+  "b": "ogdzUgNXyHU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length, 1/2 and 3/4 identical; title card at 1/4 replaced by a ride shot, new thumbnail"
+ },
+ {
+  "a": "UKtjoQvG-YE",
+  "b": "nCtCkZfxF3g",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length, 1/2 and 3/4 identical; title card at 1/4 replaced by a ride shot, new thumbnail"
+ },
+ {
+  "a": "mCfCnTfyhxA",
+  "b": "nCtCkZfxF3g",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length, 1/2 and 3/4 identical; title card at 1/4 replaced by a ride shot, new thumbnail"
+ }
+]

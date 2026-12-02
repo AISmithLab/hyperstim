@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UankpCV2Yys",
+  "b": "KHkJw-ZwJCM",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same A-G range, kitchen vs ocean art; only the apple-bowl shot shared, rest differs"
+ },
+ {
+  "a": "YY96YamXbPM",
+  "b": "xyM7luSFReU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range, new AI art and different objects/timing; only stock end clip or one shot shared"
+ },
+ {
+  "a": "tTiSnPhcIPM",
+  "b": "cu4U5vAd-5E",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range, new AI art and different objects/timing; only stock end clip or one shot shared"
+ },
+ {
+  "a": "Art8hEYDjNo",
+  "b": "ZgMbXNwAffg",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range, new AI art and different objects/timing; only stock end clip or one shot shared"
+ },
+ {
+  "a": "2FOxR5wFpS0",
+  "b": "kLvWDnLfsD8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same letter range, new AI art and different objects/timing; only stock end clip or one shot shared"
+ },
+ {
+  "a": "UKSGnGWvQUk",
+  "b": "-OFL-3RAN-I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range (Blur theme)"
+ },
+ {
+  "a": "-OFL-3RAN-I",
+  "b": "7gzrrthorPo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range (Blur theme)"
+ },
+ {
+  "a": "feAu2ZfM1ag",
+  "b": "2FOxR5wFpS0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range (Superhero theme)"
+ },
+ {
+  "a": "3J4tPkPIhgM",
+  "b": "ZgMbXNwAffg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range (Circus theme)"
+ },
+ {
+  "a": "UKSGnGWvQUk",
+  "b": "7gzrrthorPo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same ABC phonics template, different letter range (Blur theme)"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "tEC1OrZMJBo",
+  "b": "apj5iGUGKek",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Baby John shorts (pool games vs mud play); shared characters, different scenes"
+ },
+ {
+  "a": "xHJsiIc-bc0",
+  "b": "apj5iGUGKek",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Baby John shorts (lollipop vs mud play); shared characters, different scenes"
+ },
+ {
+  "a": "tEC1OrZMJBo",
+  "b": "xHJsiIc-bc0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Baby John shorts (pool games vs lollipop); different scenes"
+ },
+ {
+  "a": "V9t7Ja2RXSI",
+  "b": "xHJsiIc-bc0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Baby John shorts (mud play vs lollipop); different scenes"
+ },
+ {
+  "a": "R5Q-eEGCU-Q",
+  "b": "xVmOCVyiQrQ",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Same ice cream song, near-equal length; similar park shot, A has lyric captions, B none; some frames differ, measure"
+ },
+ {
+  "a": "VjKZcXNmD70",
+  "b": "0GVdo4CnWww",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Both lollipop songs; A indoor kitchen with frog, B outdoor with teacher and kids; different animation"
+ },
+ {
+  "a": "apj5iGUGKek",
+  "b": "pfxtkYmuYys",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Mud play vs bath time shorts; same girl and dog but different outfit, poses and scenes"
+ },
+ {
+  "a": "V9t7Ja2RXSI",
+  "b": "tEC1OrZMJBo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Baby John shorts (mud play vs pool games); different scenes"
+ },
+ {
+  "a": "V9t7Ja2RXSI",
+  "b": "pfxtkYmuYys",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Mud play vs bath time shorts; same girl and dog but different outfit, poses and scenes"
+ },
+ {
+  "a": "HOBavSP2XRU",
+  "b": "94bnXac-IQg",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same stick-puzzle craft layout and lollipop props; purple vs blue/green colors, Jill vs Baby John picture; may be a reshoot"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "a": "0rxHpdhKYos",
+  "b": "6MpaZx24w-E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Farm Explorers episodes, same characters and style, different scenes"
+ },
+ {
+  "a": "0rxHpdhKYos",
+  "b": "0y65UIUiBZc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Farm Explorers episodes, same characters and style, different scenes"
+ },
+ {
+  "a": "0y65UIUiBZc",
+  "b": "6MpaZx24w-E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Farm Explorers episodes, same characters and style, different scenes"
+ },
+ {
+  "a": "cjhjT_zjZe0",
+  "b": "0y65UIUiBZc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Farm Explorers episodes, same characters and style, different scenes"
+ },
+ {
+  "a": "cjhjT_zjZe0",
+  "b": "6MpaZx24w-E",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Farm Explorers episodes, same characters and style, different scenes"
+ },
+ {
+  "a": "dv9ej7Za7SQ",
+  "b": "TST-7oD5qBc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Ocean Explorers episodes; similar turtle shot but different content"
+ },
+ {
+  "a": "0rxHpdhKYos",
+  "b": "cjhjT_zjZe0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Farm Explorers episodes, same characters and style, different scenes"
+ },
+ {
+  "a": "dv9ej7Za7SQ",
+  "b": "F6WoOjSMur4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Ocean Explorers episodes, same characters, different content"
+ }
+]

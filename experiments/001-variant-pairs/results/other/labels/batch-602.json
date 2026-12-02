@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9svU4n6gtz4",
+  "b": "YoeNTBGNWe0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "balloon finger family series; different featured color finger"
+ },
+ {
+  "a": "DIeFnAx7vtA",
+  "b": "f775dCeuROE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames"
+ },
+ {
+  "a": "Cb14RiIzipA",
+  "b": "6Nyhgv72YY0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "color series episodes; different color character, different lengths"
+ },
+ {
+  "a": "9svU4n6gtz4",
+  "b": "QC766RdtqnQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "balloon finger family series; different featured color finger"
+ },
+ {
+  "a": "cOOVJfN_TLM",
+  "b": "Pz7hTSNrRo8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "balloon finger family series; different episode content"
+ },
+ {
+  "a": "IDKtF49Mjw4",
+  "b": "bg2_hIMsgUU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same kittens song, same art; mostly different shots, one shared end shot"
+ },
+ {
+  "a": "ihI0XyexIXU",
+  "b": "AXtxKz6cfeQ",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "142s vs 58s; shared opening shot, short cut of same song"
+ },
+ {
+  "a": "IDKtF49Mjw4",
+  "b": "IrEBJ3c5EQY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same kittens song, same art; mostly different shots, one shared end shot"
+ },
+ {
+  "a": "Azn84uXkqDY",
+  "b": "UBsotmD9TKo",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, different animation and branding"
+ },
+ {
+  "a": "KLcSxbgYUnQ",
+  "b": "LYIZzcA9eLs",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different animation and branding"
+ }
+]

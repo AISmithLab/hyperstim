@@ -1,0 +1,72 @@
+[
+ {
+  "a": "z-R3DShHbkA",
+  "b": "DY07hbd23oE",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different experiments compilations"
+ },
+ {
+  "a": "6tW4975As48",
+  "b": "EoqA2Nu9f34",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different experiments compilations"
+ },
+ {
+  "a": "EoqA2Nu9f34",
+  "b": "_AXcqs9SrHQ",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "longer compilation shares some experiments"
+ },
+ {
+  "a": "EoqA2Nu9f34",
+  "b": "20TY0osAy3Q",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different experiments compilations"
+ },
+ {
+  "a": "6tW4975As48",
+  "b": "_AXcqs9SrHQ",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different experiments compilations"
+ },
+ {
+  "a": "EoqA2Nu9f34",
+  "b": "DY07hbd23oE",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different experiments compilations"
+ },
+ {
+  "a": "z-R3DShHbkA",
+  "b": "EoqA2Nu9f34",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different experiments compilations"
+ },
+ {
+  "a": "z-R3DShHbkA",
+  "b": "_AXcqs9SrHQ",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different experiments compilations"
+ },
+ {
+  "a": "z-R3DShHbkA",
+  "b": "20TY0osAy3Q",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different experiments compilations"
+ },
+ {
+  "a": "20TY0osAy3Q",
+  "b": "X4XKZ8irrYQ",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different experiments compilations"
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {"a": "yy6ys4nJ-g8", "b": "OfwmIasDpys", "label": "same-template", "confidence": 0.7, "note": "same doctor game screen, different patient character and gameplay"},
+ {"a": "1VtnMfy1rsM", "b": "v1CtZ-fhPXo", "label": "same-template", "confidence": 0.6, "note": "part 1 and part 2 of one storybook, different pages"},
+ {"a": "7zf4JtazwsE", "b": "giMztQ6upp8", "label": "same-template", "confidence": 0.7, "note": "same puppy feeding game scene, different puppy and actions"},
+ {"a": "yy6ys4nJ-g8", "b": "i5jiGFzAX6U", "label": "same-template", "confidence": 0.7, "note": "same doctor game screen, cat vs dog patient, different gameplay"},
+ {"a": "zWs89JYJ6us", "b": "bPayAZydPsg", "label": "shared-segments", "confidence": 0.5, "note": "same title and length, intro frame identical, other frames show different scenes; likely reordered or partly shared gameplay"},
+ {"a": "i5jiGFzAX6U", "b": "OfwmIasDpys", "label": "same-template", "confidence": 0.7, "note": "same doctor game screen, dog vs purple patient, different gameplay"},
+ {"a": "VB76uIKmN8k", "b": "2Q2hpUy84LI", "label": "re-upload", "confidence": 0.8, "note": "same length, identical frames at 1/4, 1/2, 3/4; only title order and thumbnail changed"},
+ {"a": "kfaKi8brjIw", "b": "giMztQ6upp8", "label": "unrelated", "confidence": 0.6, "note": "new game gift reveal vs puppy feeding game, different content"},
+ {"a": "YYTmNsdxSjQ", "b": "TSS8EXOtUEg", "label": "shared-segments", "confidence": 0.4, "note": "full compilation includes bakery; storytime may be a cut, frames don't show overlap"},
+ {"a": "TSS8EXOtUEg", "b": "wY4HKHZfq9Q", "label": "shared-segments", "confidence": 0.5, "note": "bakery storybook pages appear in the longer full compilation"}
+]

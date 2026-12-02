@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qdXx2NktcLs",
+  "b": "Kt0-1oaPZXw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "Tu4CbRQjQ7s",
+  "b": "Kt0-1oaPZXw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "'pretending to be' episodes on the same dollhouse set and intro; different disguised pig, poses and lengths"
+ },
+ {
+  "a": "i7PPyTEnqWI",
+  "b": "QDVo0nwBd6E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same dollhouse series; Christmas episode with different rooms and story"
+ },
+ {
+  "a": "Tu4CbRQjQ7s",
+  "b": "QDVo0nwBd6E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same dollhouse series; Christmas episode with different rooms and story"
+ },
+ {
+  "a": "Tu4CbRQjQ7s",
+  "b": "wV-UedW363g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "'pretending to be' episodes on the same dollhouse set and intro; different disguised pig, poses and lengths"
+ },
+ {
+  "a": "n1QK0hB-fDo",
+  "b": "Tu4CbRQjQ7s",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "'pretending to be' episodes on the same dollhouse set and intro; different disguised pig, poses and lengths"
+ },
+ {
+  "a": "i7PPyTEnqWI",
+  "b": "wV-UedW363g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "qdXx2NktcLs",
+  "b": "i7PPyTEnqWI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "qdXx2NktcLs",
+  "b": "n1QK0hB-fDo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ },
+ {
+  "a": "qdXx2NktcLs",
+  "b": "wV-UedW363g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "crocodile hiding series on shared template, different setting and shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MBA-1XkfM4A",
+  "b": "6w33xLxjbrw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same host and fence set, different number graphics and lyrics"
+ },
+ {
+  "a": "fTUqzhpwcRg",
+  "b": "hFBk3jvUKr0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Mario phonics song, different letter words and animation"
+ },
+ {
+  "a": "nSmfWCT311Y",
+  "b": "4K5SyYRvkcw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Phonics song, crab vs cat versions, different words and images"
+ },
+ {
+  "a": "oI6u5NjjSIM",
+  "b": "CEYBs_IlLhs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Times table series, 1x vs 4x, same layout"
+ },
+ {
+  "a": "TfdRnbroRB8",
+  "b": "kg3ftl9hTi8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Letter blend series, CR vs FL"
+ },
+ {
+  "a": "FWejUGfK4qI",
+  "b": "AiYtxxvGn_4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Halloween phonics shorts, different letters"
+ },
+ {
+  "a": "uKpz5ytsqqc",
+  "b": "hkW6j974Ae4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Alphabet color song parts 1 and 2, different letters"
+ },
+ {
+  "a": "3VW09nlye98",
+  "b": "z0YKtLcgcRw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Phonics shorts part 2, different letters and themes"
+ },
+ {
+  "a": "nMndsF4Dqvw",
+  "b": "KnW-ZM95obs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "ABC game series, A-O vs P-Z"
+ },
+ {
+  "a": "-ACWaZ8AqaM",
+  "b": "itK9_lIjW_A",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Good phonics song remade; different animation and words"
+ }
+]

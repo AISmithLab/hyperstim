@@ -1,0 +1,23 @@
+[
+ {
+  "a": "7jrjzux31oM",
+  "b": "i4-fA1PtmtY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length; goose shot shared, B adds beach Cuquin shots and rubber duck instead of duckling"
+ },
+ {
+  "a": "7jrjzux31oM",
+  "b": "6KPvxFg4jYk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length; goose shot shared, B adds beach Cuquin shots and rubber duck instead of duckling"
+ },
+ {
+  "a": "xRuBIgoMUVA",
+  "b": "6XXu3gdPTDQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Two different songs from the same Fixies album series"
+ }
+]

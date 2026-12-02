@@ -1,0 +1,72 @@
+[
+ {
+  "a": "aaZ3xey9Xn0",
+  "b": "C6KLeN0qs7A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and captions, title changed"
+ },
+ {
+  "a": "FGBuZMiE_ic",
+  "b": "otvX6_gpNX0",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Five Little Ducks: water park vs inflatable pool, different animation"
+ },
+ {
+  "a": "swKB_TMKNGw",
+  "b": "LgSX3ph5zD4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and captions, title changed"
+ },
+ {
+  "a": "Yhf2Nxje0TA",
+  "b": "nAAbT1Au1UE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and captions, title changed"
+ },
+ {
+  "a": "__yt9_VA5b8",
+  "b": "wR52ycEuEA8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, title changed"
+ },
+ {
+  "a": "vXa_M6-wSfU",
+  "b": "eH5LxcVKqjc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, title changed"
+ },
+ {
+  "a": "nKt5YNQX6wM",
+  "b": "xQJPDa6Ihlk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, title changed"
+ },
+ {
+  "a": "cAeczbS0DQw",
+  "b": "t4EiZlIS7dU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same thumbnail, but Part 2 shows different scenes from the other version"
+ },
+ {
+  "a": "U_AJRjKeVFs",
+  "b": "BkmpcRcBV5k",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same thumbnail, but Part 2 shows different scenes from the other version"
+ },
+ {
+  "a": "roy1zoJpvmI",
+  "b": "KbukHMkLudY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and captions, title changed"
+ }
+]

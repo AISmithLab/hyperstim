@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1tdwVlUAviU",
+  "b": "lw0WxZjs2Uc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "IlqSAHdKiNA",
+  "b": "Hb_R61V1mNs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "odLt07hjO5E",
+  "b": "EfwhSWzzoKM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "EfwhSWzzoKM",
+  "b": "DNX8fzyl0vM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "1tdwVlUAviU",
+  "b": "zHVBm2t2CuQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Hello Kitty skeleton idea, redrawn"
+ },
+ {
+  "a": "9PCOIymFUjo",
+  "b": "bZ3XfeWNnhQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "Noe92u_Poj8",
+  "b": "EfwhSWzzoKM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "VKgRBrxqoI0",
+  "b": "yEDGlhg8YOk",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same title, different cube drawing"
+ },
+ {
+  "a": "ZFCCgDtrW70",
+  "b": "9PCOIymFUjo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ },
+ {
+  "a": "EfwhSWzzoKM",
+  "b": "BTHKdrtgq6Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel series, different content"
+ }
+]

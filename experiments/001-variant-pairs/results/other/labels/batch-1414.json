@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-8eV53kBCp4",
+  "b": "57fNzSLRFqc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, same length; new thumbnail, slightly different end screen"
+ },
+ {
+  "a": "ktf2d0wa4xs",
+  "b": "W4QIko16iUA",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "same title and length, same thumbnail shot, but sampled frames show different moments; maybe reordered or offset"
+ },
+ {
+  "a": "eQjreQGWyyU",
+  "b": "w1HaVLL7jzc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and end screen, same length"
+ },
+ {
+  "a": "vcNIQWoNbRc",
+  "b": "eQjreQGWyyU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same thumbnail and frames at 1/4, 1/2; B shows end screen at 3/4, maybe longer end card"
+ },
+ {
+  "a": "DF3owdNdeBA",
+  "b": "9DuTIp3VfCE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same thumbnail and most frames; 1/4 frame differs slightly (barn shot), maybe small timing shift"
+ },
+ {
+  "a": "0dmFJAzauZ0",
+  "b": "AZg1rL9ptDA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and end screen, same length; slightly different thumbnail crop"
+ },
+ {
+  "a": "usoRPGMe-aI",
+  "b": "A-CgQsvmhN4",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same thumbnail and frames; 3/4 frame a nearby moment of the same shot"
+ },
+ {
+  "a": "vcNIQWoNbRc",
+  "b": "w1HaVLL7jzc",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same thumbnail and frames at 1/4, 1/2; B shows end screen at 3/4, maybe longer end card"
+ },
+ {
+  "a": "BHTv5ATjO2E",
+  "b": "g6Z_u7YT_a0",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same thumbnail, same farm and pig look; sampled frames at different moments, B reaches end screen sooner"
+ },
+ {
+  "a": "i_th7Qq-KVM",
+  "b": "Aiqj94FgHIA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and end screen; only thumbnail differs"
+ }
+]

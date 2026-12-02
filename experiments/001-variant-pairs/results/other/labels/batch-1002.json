@@ -1,0 +1,23 @@
+[
+ {
+  "a": "gUPQklNt5MI",
+  "b": "D3glLzaOBEk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same host and meadow shot at 3/4, but different set and pose at 1/4; shots swapped or reordered"
+ },
+ {
+  "a": "V1T1_sZeXTI",
+  "b": "-BekmamNDy8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Rapunzel set and outfit, same warrior pose at 3/4; frame at 1/4 differs, maybe trimmed or reordered"
+ },
+ {
+  "a": "w7oUt5jUTNU",
+  "b": "51m_GH1cjBQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Yoga Pose Universe episodes, same intro and layout, different pose"
+ }
+]

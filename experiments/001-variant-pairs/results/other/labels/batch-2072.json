@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yBRjA7aa2EI",
+  "b": "IJtHbvTrrys",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "poYTWeq0ZmA",
+  "b": "yYjrSsPBP54",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "2HOo5_Oi58o",
+  "b": "4nTHFbjeFg4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "poYTWeq0ZmA",
+  "b": "2HOo5_Oi58o",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "woZv5cvaDsQ",
+  "b": "yHVoxgkaLcE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "woZv5cvaDsQ",
+  "b": "2HOo5_Oi58o",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "ZWcneSMT5Xg",
+  "b": "IJtHbvTrrys",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "4nTHFbjeFg4",
+  "b": "yYjrSsPBP54",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "ZWcneSMT5Xg",
+  "b": "yYjrSsPBP54",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ },
+ {
+  "a": "woZv5cvaDsQ",
+  "b": "9oTJVyK92zg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different shorts of the same series, same characters, different content"
+ }
+]

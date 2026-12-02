@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wuElGdGct3I",
+  "b": "bNV1oW570Bk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same craft footage, shorter 2020 cut with title card"
+ },
+ {
+  "a": "9pzOz_91CXw",
+  "b": "BBz_s81KNBI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same coaster craft, shorter cut"
+ },
+ {
+  "a": "OMTanS6ZYxY",
+  "b": "v6cyIsInc3k",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same channel style, different craft"
+ },
+ {
+  "a": "P_0v-N-cZGU",
+  "b": "LkKXdC2V-KY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same channel style, different craft"
+ },
+ {
+  "a": "sa6pwS0JZyo",
+  "b": "Qdnf2s5bU_Q",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same channel style, different craft"
+ },
+ {
+  "a": "gD_4lhN1RC4",
+  "b": "OKVCgbmJ2mw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same channel style, different craft"
+ },
+ {
+  "a": "m61vckaB6Hk",
+  "b": "v6cyIsInc3k",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same channel style, different craft"
+ },
+ {
+  "a": "s6yptCKUhYY",
+  "b": "OMTanS6ZYxY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same channel style, different craft"
+ },
+ {
+  "a": "s6yptCKUhYY",
+  "b": "v6cyIsInc3k",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same channel style, different craft"
+ },
+ {
+  "a": "3Eb-ixqt4JE",
+  "b": "pc5rH1wdVXI",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different rakhi crafts"
+ }
+]

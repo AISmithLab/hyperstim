@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2ig7YY7Osvw",
+  "b": "kDnHQGY_3ug",
+  "label": "captions",
+  "confidence": 0.75,
+  "note": "same shots and timing (grandma scene, Caillou close-up, hand); B adds on-screen captions; thumbnail differs"
+ },
+ {
+  "a": "FcA1ZbjMHXk",
+  "b": "2ig7YY7Osvw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "geYaYNOaTk8",
+  "b": "hxlLHy9h9JM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "RvyO9BrG4wk",
+  "b": "7OqJe_yPwWs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "vNW8VS63kKs",
+  "b": "8Xa2S26P0tQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "7OqJe_yPwWs",
+  "b": "zNdnunH1LWw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "8Xa2S26P0tQ",
+  "b": "njcxKwWiBWM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "8Xa2S26P0tQ",
+  "b": "Xaq5TpIVC_o",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "lYRGFTKfnlI",
+  "b": "njcxKwWiBWM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ },
+ {
+  "a": "lYRGFTKfnlI",
+  "b": "22L6sX7Qc5c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Caillou clips from different episodes; different shots and content"
+ }
+]

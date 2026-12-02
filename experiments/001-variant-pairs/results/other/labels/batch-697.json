@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NcC9pCeI01w",
+  "b": "Gta0d9J1SNQ",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Single song vs compilation; blue sheep shot shared"
+ },
+ {
+  "a": "wRTZruVcqpo",
+  "b": "W6mUxQKNWlA",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Single finger family vs compilation; no shared frame visible"
+ },
+ {
+  "a": "ZWVyIPdJgT0",
+  "b": "gQJTWzNbLq4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same daddy finger short; 1/2 and 3/4 match, 1/4 differs, logo removed in B"
+ },
+ {
+  "a": "I2_i8IwfgdE",
+  "b": "zfk0QxJ3v4k",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same monkeys short layout; monkey colors and caller character differ, maybe timing offset"
+ },
+ {
+  "a": "a4zcz6g69mA",
+  "b": "6XiSMZvpZwA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only thumbnail differs"
+ },
+ {
+  "a": "cEkIfrR8g2w",
+  "b": "g1I4abWjjoo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Dance party series on same stage; different songs and animals"
+ },
+ {
+  "a": "S2HxN87Cctc",
+  "b": "DgfsEKrDI5I",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only thumbnail differs"
+ },
+ {
+  "a": "3xGrOBbnqZc",
+  "b": "Mj8edBrfwCQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only thumbnail differs"
+ },
+ {
+  "a": "cPUoSAlXF08",
+  "b": "gRHKm8bIHNY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only thumbnail differs"
+ },
+ {
+  "a": "aaXpASnolWQ",
+  "b": "-BTJYFyGXJk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only thumbnail differs"
+ }
+]

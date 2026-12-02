@@ -1,0 +1,72 @@
+[
+ {
+  "a": "W6nfdDnLfZg",
+  "b": "LdfSbqvurFI",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "single song vs 24-minute Christmas compilation starting with it"
+ },
+ {
+  "a": "owx3ao42kwI",
+  "b": "tBZkjjWdrsM",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same 3D animation frames with ASL signer inset added, shorter cut"
+ },
+ {
+  "a": "owx3ao42kwI",
+  "b": "QSaWPYb6_6k",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "same frames with lyrics added at bottom; shorter, possibly trimmed"
+ },
+ {
+  "a": "0TGPokt-Z3M",
+  "b": "hEnAEp3Pjmg",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "lyrics version; same characters and title, frames at same times differ, needs measuring"
+ },
+ {
+  "a": "b_QqVxLz9lA",
+  "b": "h5RlOoXSQyg",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "remix shorts uses abstract hearts graphics, other uses bunny and bear animation"
+ },
+ {
+  "a": "N8IeYDkUUgA",
+  "b": "2NVqdG12Cqs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "vertical shorts template, different songs"
+ },
+ {
+  "a": "fsU2NaQM-FY",
+  "b": "doup8sBovp8",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "lullaby vs 15-minute compilation that includes it"
+ },
+ {
+  "a": "AI4qbXlPRsI",
+  "b": "BDKXRwljHq4",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same robot and kids animation cropped into vertical short template"
+ },
+ {
+  "a": "67BbyPnz4b8",
+  "b": "X4ImblQhs7Q",
+  "label": "re-edit",
+  "confidence": 0.65,
+  "note": "same animal paint animation cropped into vertical template; lyrics only in A"
+ },
+ {
+  "a": "39byZ5RsM-Q",
+  "b": "2zGe_x5jkLI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "vertical shorts template, different songs"
+ }
+]

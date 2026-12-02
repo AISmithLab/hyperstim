@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BiSXkuLNhIo",
+  "b": "tv_QFAbLTVE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same alphabet shape parade concept, red curtain vs starry background; frames don't line up"
+ },
+ {
+  "a": "7U0U0RPg6dk",
+  "b": "KqbOpi_U9NM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "A\u2013G stack on curtain stage shot appears in both; other shots differ, B longer"
+ },
+ {
+  "a": "2SusLNO5xNM",
+  "b": "NkVK9dbTtKA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same curtain stage alphabet series, different letters and content"
+ },
+ {
+  "a": "KNRxRkkUYrs",
+  "b": "pLVKTKOuoIU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same A\u2013G stack shot on starry background in both; other shots differ"
+ },
+ {
+  "a": "L-woLCVUAyc",
+  "b": "5WIqicoH76Q",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same dark alphabet character series, different shots"
+ },
+ {
+  "a": "gZoQmEZBs70",
+  "b": "RWEb9Mz0UsE",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "alphabet character shorts, different shots and stages"
+ },
+ {
+  "a": "9MkzKI5z8pQ",
+  "b": "VgBkmmJuaII",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "A\u2013M vs N\u2013Z parts of one animals phonics series"
+ },
+ {
+  "a": "sXD-f4Q33FI",
+  "b": "Szebefn1Whw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same ABC song and length, different letter designs and timing"
+ },
+ {
+  "a": "yA-fy5S00AQ",
+  "b": "mDVlauhStvQ",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "similar alphabet grid opening; B longer with numbers song and outro added"
+ },
+ {
+  "a": "dfWe2jxB-_c",
+  "b": "Tp0nDQ0zGSE",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "similar alphabet grid layout with letter characters redrawn (big eyes); B longer"
+ }
+]

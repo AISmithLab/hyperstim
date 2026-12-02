@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1OVOacnSeoA",
+  "b": "56A0LtI1sYM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ },
+ {
+  "a": "u6GatvmKd3s",
+  "b": "3iZdgbFopts",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ },
+ {
+  "a": "MejnQ9iyQJU",
+  "b": "56A0LtI1sYM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same animation and song, some shots at the same positions differ; possibly reordered or swapped"
+ },
+ {
+  "a": "RVdRMvkDNQg",
+  "b": "JpCFszUKksA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same animation and song, some shots at the same positions differ; possibly reordered or swapped"
+ },
+ {
+  "a": "VNAB0MZI1iI",
+  "b": "-3ZkZU-f-fI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ },
+ {
+  "a": "MrtpIYilnwA",
+  "b": "1FnmVwQT1VU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical at all positions"
+ },
+ {
+  "a": "FWhBqRNqveQ",
+  "b": "FwkyE2rukTo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "one has logo bumper at 1/4 and different shots elsewhere, 1/2 frame identical"
+ },
+ {
+  "a": "kAn8Drw8ZUE",
+  "b": "Lw81b8A_SMM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 identical, 1/4 shot differs (deck vs ship)"
+ },
+ {
+  "a": "XTTLU-YvkqM",
+  "b": "56A0LtI1sYM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same animation and song, some shots at the same positions differ; possibly reordered or swapped"
+ },
+ {
+  "a": "go8x0fvPfWU",
+  "b": "7f3XaIoa35Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different dog songs with same characters, different scenes and lengths"
+ }
+]

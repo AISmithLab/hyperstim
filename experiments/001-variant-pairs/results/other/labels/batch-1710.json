@@ -1,0 +1,12 @@
+[
+{"a":"xm4jiAvvb58","b":"Jmg3DcIpFxI","label":"same-template","confidence":0.85,"note":"different songs, same studio dance series with mascots; different dancers and footage"},
+{"a":"w7twbSRnSek","b":"yg97YK6-DwM","label":"same-song","confidence":0.8,"note":"same song and set, newly filmed with different dancers and a mascot; not the same footage"},
+{"a":"oLfAEAuIrrI","b":"pymoe006THY","label":"same-template","confidence":0.85,"note":"different songs by same artist, same studio dance series template"},
+{"a":"k2LnQOo1CjY","b":"XXsR1iXI6zo","label":"same-song","confidence":0.75,"note":"same song and set, re-filmed with different dancers and outfits; live action, not same footage"},
+{"a":"k2LnQOo1CjY","b":"TmICCKoS9fs","label":"same-template","confidence":0.85,"note":"different songs, same dance series set"},
+{"a":"fYzvFXcRY4M","b":"tz33LVm2UT8","label":"same-song","confidence":0.85,"note":"same song, re-filmed on a different neon stage with different dancers"},
+{"a":"-5Pj8-8wlDY","b":"XfgSXNsm9Qw","label":"same-template","confidence":0.85,"note":"different songs, studio vs outdoor rooftop dance"},
+{"a":"qzXVI90IYVQ","b":"U6qZW0ocIBs","label":"same-template","confidence":0.85,"note":"different songs, same dance series, different backgrounds"},
+{"a":"XXsR1iXI6zo","b":"TmICCKoS9fs","label":"same-template","confidence":0.85,"note":"different songs, same dance series set"},
+{"a":"iAqJj2Yqin4","b":"qzXVI90IYVQ","label":"same-template","confidence":0.85,"note":"different songs, same dance series, green vs blue backdrop"}
+]

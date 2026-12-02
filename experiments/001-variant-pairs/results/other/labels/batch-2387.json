@@ -1,0 +1,37 @@
+[
+ {
+  "a": "Ye29EOjrouY",
+  "b": "wT6i2hWIgY8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "wT6i2hWIgY8",
+  "b": "bSC5Ww3ICdA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "f6NESWdhlME",
+  "b": "bSC5Ww3ICdA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "wnBSlBqgXAw",
+  "b": "BzjhKCneEpY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ },
+ {
+  "a": "wT6i2hWIgY8",
+  "b": "f6NESWdhlME",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different content, same series"
+ }
+]

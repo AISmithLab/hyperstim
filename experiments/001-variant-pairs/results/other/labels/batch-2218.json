@@ -1,0 +1,72 @@
+[
+ {
+  "a": "i08kE4DYSIU",
+  "b": "adjUr_ArgNA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "yc1CTs_5lDg",
+  "b": "qYLViIOXhJM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "N6c71foUK6w",
+  "b": "BmCVKtFtqOA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "7VWbS7kUD4U",
+  "b": "Kars37ovX70",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "i08kE4DYSIU",
+  "b": "BmCVKtFtqOA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "Kars37ovX70",
+  "b": "j1gvFCV0K4Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "a5yyqnsNSNM",
+  "b": "adjUr_ArgNA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "7VWbS7kUD4U",
+  "b": "RVjwHt420a0",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "N6c71foUK6w",
+  "b": "adjUr_ArgNA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "JuqCrX5Ik5o",
+  "b": "qCp0JqEGUDQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ }
+]

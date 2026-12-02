@@ -1,0 +1,16 @@
+[
+ {
+  "a": "TfUtg9llXF0",
+  "b": "eMhmUfA6g0g",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Officially Amazing series episodes; different record attempts and footage"
+ },
+ {
+  "a": "BGEedNDbbLQ",
+  "b": "THWcdVVm8OA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Cozmo & Friends episodes, same characters and style, different stories"
+ }
+]

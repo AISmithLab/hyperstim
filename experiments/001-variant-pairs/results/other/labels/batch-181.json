@@ -1,0 +1,13 @@
+[
+ {"a": "jCc3j4eFSN4", "b": "Z82THtUMvR0", "label": "re-edit", "confidence": 0.5, "note": "Same Rapunzel story, same length and style; 1/4 and 3/4 frames show different shots, 1/2 identical; unclear how much shared"},
+ {"a": "zzYONh_ZNpY", "b": "WC55i6mZCLE", "label": "shared-segments", "confidence": 0.55, "note": "Compilations both led by Pocahontas; later frames show different stories (gingerbread, crow vs Snow White)"},
+ {"a": "ww5GFI_-i8o", "b": "bFBV1I38qkM", "label": "shared-segments", "confidence": 0.55, "note": "Compilations both led by Peter Pan; other frames show different stories (Belle, fox vs Snow White, Elsa)"},
+ {"a": "pRdhKGJUNUs", "b": "bFBV1I38qkM", "label": "shared-segments", "confidence": 0.65, "note": "Same Peter Pan ship shot at 1/4; later frames different stories (ducks, mermaid vs Snow White, Elsa)"},
+ {"a": "iUx9b-wP5Gw", "b": "DJ4clqI7i3w", "label": "re-edit", "confidence": 0.55, "note": "Same Gingerbread Man animation and length; 1/2 and 3/4 identical, 1/4 shows table close-up vs kitchen wide shot"},
+ {"a": "iUx9b-wP5Gw", "b": "Gjev0d9AUr8", "label": "re-edit", "confidence": 0.55, "note": "Same Gingerbread Man animation and length; 1/2 and 3/4 identical, 1/4 shows table close-up vs kitchen wide shot"},
+ {"a": "qbCZklLtdQ0", "b": "iUx9b-wP5Gw", "label": "re-upload", "confidence": 0.8, "note": "All three frames identical, same length; only thumbnail and title differ"},
+ {"a": "iUx9b-wP5Gw", "b": "pd5SKpajAHs", "label": "re-edit", "confidence": 0.55, "note": "Same Gingerbread Man animation and length; 1/2 and 3/4 identical, 1/4 shows table close-up vs kitchen wide shot"},
+ {"a": "1TTddKs6dSk", "b": "XRHicEtoI6Q", "label": "shared-segments", "confidence": 0.6, "note": "Compilations share Jack and the Beanstalk shot at 1/4; later frames show different stories"},
+ {"a": "QqoU1m5u2Wk", "b": "B2X-JwREJ7U", "label": "shared-segments", "confidence": 0.5, "note": "Alice compilations; no frames match, other stories differ (Maleficent, lion vs Hunchback, castle)"},
+ {"a": "zzYONh_ZNpY", "b": "R_V6ga-HB8M", "label": "same-template", "confidence": 0.6, "note": "Fairy tale compilations in the same style, different stories (Pocahontas vs Cinderella); no shared frames"}
+]

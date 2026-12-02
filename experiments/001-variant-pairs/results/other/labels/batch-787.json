@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LzwL4uVg6GU",
+  "b": "BzCEC4BJtbU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, different games"
+ },
+ {
+  "a": "k8nmTrlmmvE",
+  "b": "H7gPKguOvro",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans episodes, different songs"
+ },
+ {
+  "a": "6GllDbnh8cE",
+  "b": "H7gPKguOvro",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans episodes, different songs"
+ },
+ {
+  "a": "H7gPKguOvro",
+  "b": "L3RYiRoO_MQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans episodes, different songs"
+ },
+ {
+  "a": "nQF9upxv8XI",
+  "b": "vDcMDzvMkOg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans episodes, different songs"
+ },
+ {
+  "a": "LzwL4uVg6GU",
+  "b": "xUiZdSZrygs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, different games"
+ },
+ {
+  "a": "t463SpYNGLY",
+  "b": "nQF9upxv8XI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans episodes, different songs"
+ },
+ {
+  "a": "LzwL4uVg6GU",
+  "b": "IC_NLeKIZHA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, different games"
+ },
+ {
+  "a": "CACSwHnaNuI",
+  "b": "nQF9upxv8XI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans episodes, different songs"
+ },
+ {
+  "a": "H7gPKguOvro",
+  "b": "vDcMDzvMkOg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Jumblikans episodes, different songs"
+ }
+]

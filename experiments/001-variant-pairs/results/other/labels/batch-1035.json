@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hH_LYAXgdOQ",
+  "b": "WrTLe7I6fd4",
+  "label": "re-upload",
+  "confidence": 0.95,
+  "note": "identical frames at all positions, only thumbnail differs"
+ },
+ {
+  "a": "oIHz-8T8XPY",
+  "b": "baSbTqh17EI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames incl. end card; only thumbnail and title differ"
+ },
+ {
+  "a": "Nnzqg3UOY5U",
+  "b": "Ta9k2MIj_FU",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "hxlLHy9h9JM",
+  "b": "6n8ylVGXgps",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "NsTSVYhjLp0",
+  "b": "Ta9k2MIj_FU",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "A4l8lSCK3wI",
+  "b": "qNukJO5QRjM",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "MJDbNjYXKmw",
+  "b": "lYRGFTKfnlI",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "FcA1ZbjMHXk",
+  "b": "kDnHQGY_3ug",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "XAC_fR-BGaU",
+  "b": "28G3Du5vIvQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical incl. captions; 3/4 frame differs, one second shorter"
+ },
+ {
+  "a": "NgIXjFGTmgE",
+  "b": "zF1ml9Mmn4Q",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same length holiday compilations, but frames differ at all positions; maybe reordered"
+ }
+]

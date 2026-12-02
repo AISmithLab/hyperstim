@@ -1,0 +1,72 @@
+[
+ {
+  "a": "SOZD_czKi3w",
+  "b": "2RYhmq6lfXg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; same length; nothing visibly changed"
+ },
+ {
+  "a": "lGSbjoW2k7Y",
+  "b": "4TCGRyg4tJA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Baby Shark short and length, but B shows different shark shots at 1/4 and 3/4; verses maybe reordered or swapped"
+ },
+ {
+  "a": "xURQuTW81Uc",
+  "b": "TnhSYbKY1WM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; same length; nothing visibly changed"
+ },
+ {
+  "a": "0PJVgEm_hYU",
+  "b": "4M0dwMntiiU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; same length; nothing visibly changed"
+ },
+ {
+  "a": "vwzme39DGa4",
+  "b": "4M0dwMntiiU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; same length; nothing visibly changed"
+ },
+ {
+  "a": "ns5zW6wbhCo",
+  "b": "4M0dwMntiiU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at 1/4, 1/2, 3/4; same length; nothing visibly changed"
+ },
+ {
+  "a": "q8kZV8etupw",
+  "b": "-JJtDpiKewI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same short, same 3/4 shot; different shot at 1/4 (sunglasses close-up vs chick on turntable); maybe cut differently or small offset"
+ },
+ {
+  "a": "4SuAViI4bYk",
+  "b": "TES50uKpRDI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same shots at 1/4, 1/2, 3/4 with small timing offset; only the thumbnail differs"
+ },
+ {
+  "a": "CwMm-7bdY3g",
+  "b": "rR2xFHMjvKk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same shots, tiny timing offset; nothing visibly changed"
+ },
+ {
+  "a": "jYN_wHAWPwA",
+  "b": "IFfcna33g_s",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same beach scene and 1/4 shot; 3/4 shot framed differently, maybe a small offset; new thumbnail"
+ }
+]

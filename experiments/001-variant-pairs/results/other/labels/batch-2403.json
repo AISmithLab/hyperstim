@@ -1,0 +1,72 @@
+[
+ {
+  "a": "y7iLJ2EHt-s",
+  "b": "YiTE3RDz1qI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different animals, same Jessup format"
+ },
+ {
+  "a": "8lRUsOCEz-E",
+  "b": "VDYjO0qYr1s",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different animals"
+ },
+ {
+  "a": "OCoqeYokY9s",
+  "b": "f2P9c_kctFM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different videos"
+ },
+ {
+  "a": "3DKNYOppEAw",
+  "b": "smV9HHxXolU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same pumpkin dance, guitarist overlay vs double pumpkin"
+ },
+ {
+  "a": "SnmLZqcLpiw",
+  "b": "0Til8z9JlJ4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "pumpkin character swapped for scarecrow, witch end"
+ },
+ {
+  "a": "9FeEt14nl5o",
+  "b": "YiTE3RDz1qI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same format"
+ },
+ {
+  "a": "dWn1s1WtPYI",
+  "b": "y7iLJ2EHt-s",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same format"
+ },
+ {
+  "a": "y7iLJ2EHt-s",
+  "b": "noNhcEKp8WM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same format"
+ },
+ {
+  "a": "oB0x_pY3zUg",
+  "b": "y7iLJ2EHt-s",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different videos"
+ },
+ {
+  "a": "oB0x_pY3zUg",
+  "b": "noNhcEKp8WM",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different videos"
+ }
+]

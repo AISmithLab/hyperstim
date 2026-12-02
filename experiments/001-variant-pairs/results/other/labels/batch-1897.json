@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WIgLl0wbSJY",
+  "b": "3nFTZWwVWVs",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Different shorts: Blippi vs kids race vs animal sounds toys"
+ },
+ {
+  "a": "gvLfM5DnuBA",
+  "b": "NxOjl9bYN7w",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Toy music video series, different songs and footage"
+ },
+ {
+  "a": "mizW73Kz3kc",
+  "b": "R_oxOtv_LPY",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different Roblox shorts, different games and footage"
+ },
+ {
+  "a": "NWX2_gExa58",
+  "b": "EY1NDZkvYwM",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Both Roblox ball pit/obby scenes; B longer colors short may reuse some gameplay, frames differ"
+ },
+ {
+  "a": "7oXgVbVqcfw",
+  "b": "xgHcKWB3Q-o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Blippi Wonders episodes with same intro, different stories"
+ },
+ {
+  "a": "rYhxiA1YUIo",
+  "b": "65PuARXizyM",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Different live-action shorts: movies vs water park"
+ },
+ {
+  "a": "Mgk0kN1bDak",
+  "b": "_E7nxWDaoIA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Blippi Wonders episodes, shared intro, different content"
+ },
+ {
+  "a": "Y8FMKyAUAUc",
+  "b": "ETgEi9wRHII",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Different live-action shorts: baking vs tractors"
+ },
+ {
+  "a": "M60yp1lJ6-Y",
+  "b": "aO2hjuvRyXY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same ball pit footage, same length; 1/4 and 3/4 identical, 1/2 frame differs, maybe slight re-cut"
+ },
+ {
+  "a": "C_Za0ZA6I3k",
+  "b": "zS9SkXAsnDA",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different videos: pretend play vs helicopter"
+ }
+]

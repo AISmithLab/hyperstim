@@ -1,0 +1,30 @@
+[
+ {
+  "a": "W32z8CFoxx0",
+  "b": "c6bTeZe3yKI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same DDR Disney template, different songs"
+ },
+ {
+  "a": "8iF72UDtk3s",
+  "b": "W32z8CFoxx0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same DDR Disney template, different songs"
+ },
+ {
+  "a": "8iF72UDtk3s",
+  "b": "oAGSGIqVqzE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same DDR Disney template, different songs"
+ },
+ {
+  "a": "LXLZjZbpCBs",
+  "b": "c6bTeZe3yKI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same DDR Disney template, different songs"
+ }
+]

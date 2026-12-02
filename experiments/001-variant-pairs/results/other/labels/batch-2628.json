@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8j_HKzPRYTU",
+  "b": "6SicTOTgeks",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same game, different play footage"
+ },
+ {
+  "a": "8LJfs3JXAIQ",
+  "b": "Cpb7HOfjeW0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game, different play"
+ },
+ {
+  "a": "8u1QeU2nLtM",
+  "b": "FusFwlXFKXU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game, different cars"
+ },
+ {
+  "a": "CALuOG8UQm8",
+  "b": "Cpb7HOfjeW0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game, different play"
+ },
+ {
+  "a": "wvNxOyZu8l4",
+  "b": "FusFwlXFKXU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game, different play"
+ },
+ {
+  "a": "P3OyTijJRAY",
+  "b": "aiF6vNyp_sE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same game series, different footage"
+ },
+ {
+  "a": "Q6FaJTqUGFc",
+  "b": "zMbBjculgtc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same painting game, different cars"
+ },
+ {
+  "a": "wvNxOyZu8l4",
+  "b": "loIFyEbX4ZI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same game, different play"
+ },
+ {
+  "a": "4Lv7ooz7X9A",
+  "b": "2_kOhi7M4Io",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Different apps and footage"
+ },
+ {
+  "a": "8LJfs3JXAIQ",
+  "b": "C8mftqdvcWY",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different games"
+ }
+]

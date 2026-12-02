@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TPLOjtyHerA",
+  "b": "zmp-9bbWpcU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same paper-doll Meekah craft set; puzzle without arms vs doll with moving arms, different craft"
+ },
+ {
+  "a": "c8U6Uqk0HTk",
+  "b": "U2gsMuIpWaE",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different ball pit footage and lengths, same host and format"
+ },
+ {
+  "a": "qEr-dZgTkNE",
+  "b": "iXnUKjI7xN8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different mystery boxes and footage, same format"
+ },
+ {
+  "a": "U9Zei-wfgzI",
+  "b": "ipjvE1Tj5gI",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different boxes and footage, same mystery box format"
+ },
+ {
+  "a": "3tjvDLbosB4",
+  "b": "au9g5Voqhgg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same charades footage and length; A shows added question-mark graphics, some frames differ; tiny-detail difference"
+ },
+ {
+  "a": "HPOVDZ-IYnc",
+  "b": "7Z4VgvifF-M",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different guessing games, same host and format"
+ },
+ {
+  "a": "RP3mBosPRUA",
+  "b": "_zzotUhSahk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same footage and length; only new thumbnail title card"
+ },
+ {
+  "a": "aq5s8sMvo30",
+  "b": "0n9rQsNSgGI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "counting trees vs counting cars, different footage"
+ },
+ {
+  "a": "aq5s8sMvo30",
+  "b": "gnDHbAJK8ZM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and length; only thumbnail text differs"
+ },
+ {
+  "a": "8fCcazIpXbE",
+  "b": "uHfRv_Hl-6o",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same costume footage and length; B has Halloween title and spider stickers, frames differ in moments"
+ }
+]

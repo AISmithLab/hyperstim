@@ -1,0 +1,12 @@
+[
+ {"a": "_8n7GMZkXqc", "b": "vEG4JfszGIE", "label": "re-upload", "confidence": 0.75, "note": "same frames throughout, same logo; only title differs, one second shorter"},
+ {"a": "F-GE9tuLjN8", "b": "NJx9_wVdLag", "label": "re-skin", "confidence": 0.6, "note": "same shots at 1/4 and 1/2, channel logo changed, 3/4 shot swapped (sheep vs elephant), new thumbnail"},
+ {"a": "WsQNX0iYGFc", "b": "l4U_IkIB0b0", "label": "same-song", "confidence": 0.55, "note": "same song and farm set, different shots and characters in all frames"},
+ {"a": "hwqnrUF5SSs", "b": "zD1qREdvgLc", "label": "same-song", "confidence": 0.55, "note": "same song, goat robot vs bunny robot in different settings and poses; only sheep-mouth shot similar"},
+ {"a": "hwqnrUF5SSs", "b": "3Aqc8qPohDI", "label": "re-upload", "confidence": 0.8, "note": "identical frames at 1/4, 1/2, 3/4; only thumbnail differs"},
+ {"a": "3Aqc8qPohDI", "b": "zD1qREdvgLc", "label": "same-song", "confidence": 0.55, "note": "same song, goat robot vs bunny robot in different settings and poses; only sheep-mouth shot similar"},
+ {"a": "l_1HGgt_XP4", "b": "833OOTKTh7Q", "label": "shared-segments", "confidence": 0.55, "note": "shares girl-in-bed shots, B shorter with silhouette shot added, logo changed"},
+ {"a": "EKbmw0_yLn8", "b": "adB-NodXYe4", "label": "shared-segments", "confidence": 0.65, "note": "B is an 8 s cut sharing the bear shots of A"},
+ {"a": "fMVSjPZcJ0g", "b": "BQg_re9IjlU", "label": "re-upload", "confidence": 0.8, "note": "identical frames and length; new title and thumbnail only"},
+ {"a": "RPUYhPWxnZ8", "b": "VOqBQrbWozY", "label": "shared-segments", "confidence": 0.65, "note": "B is longer (26 s vs 8 s), shares the baby shark bath shots, adds other characters"}
+]

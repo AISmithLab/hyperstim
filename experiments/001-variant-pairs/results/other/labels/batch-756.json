@@ -1,0 +1,10 @@
+[
+{"a":"tI_bXCKbd_4","b":"cok20uIVn_M","label":"same-template","confidence":0.6,"note":"same drawing tutorial format, monsters vs dinosaurs, different content"},
+{"a":"jOOp3Dj5Rk4","b":"-SvHewPxPYI","label":"re-upload","confidence":0.55,"note":"same craft footage; B slightly zoomed with new watermark and follow badge"},
+{"a":"faRuN24WaRo","b":"3MfXgneskxc","label":"re-edit","confidence":0.5,"note":"same spider craft footage; B adds web overlay and watermark, A has sticker decorations at 3/4, cut differs"},
+{"a":"jBShhvLNaWc","b":"Bb5ho0S2AH4","label":"re-edit","confidence":0.5,"note":"same flower card footage; A shows finished card at 1/4 where B shows cutting step, cut differs"},
+{"a":"QhuqHiHzYMo","b":"ByZPUlVINwU","label":"re-upload","confidence":0.7,"note":"all frames match; only title changed"},
+{"a":"Nu2fpVWNKUw","b":"S_o40nUcPOg","label":"re-upload","confidence":0.7,"note":"all frames match; only title changed"},
+{"a":"YlrsIWak29k","b":"gJ9Zw5QteY0","label":"re-upload","confidence":0.55,"note":"same penguin craft footage; B adds watermark and follow badge"},
+{"a":"ak4JvPt9FnY","b":"pbZOMw9-NMM","label":"re-upload","confidence":0.7,"note":"all frames match; only title changed"}
+]

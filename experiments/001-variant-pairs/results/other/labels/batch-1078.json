@@ -1,0 +1,12 @@
+[
+{"a":"2hLDRdRXKa8","b":"wwQYjwuG29Y","label":"same-template","confidence":0.9,"note":"JJ's Fantasy Animals karaoke series, different songs (Baby Shark vs Duck Duck Goose)"},
+{"a":"V4orXVg0YOk","b":"C9h4D7Vxhbo","label":"same-template","confidence":0.9,"note":"CoComelon Fantasy Animals karaoke series, different songs"},
+{"a":"mrJoAZnli-c","b":"F-sHjh9Jfbw","label":"same-song","confidence":0.65,"note":"Lellobee Wheels on the Bus, frames show different shots and scenes"},
+{"a":"2hLDRdRXKa8","b":"xad0hgOCWW0","label":"same-template","confidence":0.9,"note":"JJ's Fantasy Animals karaoke series, different songs"},
+{"a":"9wScGBxHZOE","b":"4zaWAz8dd3Q","label":"same-song","confidence":0.6,"note":"Little Baby Bum Wheels on the Bus, blue vs teal bus; frames show different shots (bridge, ducks)"},
+{"a":"wTHjn0KrJh4","b":"t8FUKKQESew","label":"re-edit","confidence":0.6,"note":"same length, 1/4 and 3/4 frames identical, 1/2 shows a different rainy bus shot; medley may swap a part"},
+{"a":"9JabD-OjyVg","b":"_jrF_Ayy4Yw","label":"re-upload","confidence":0.75,"note":"same short, same length, frames match; only title changed"},
+{"a":"Km8bci_pjd0","b":"9wScGBxHZOE","label":"same-song","confidence":0.6,"note":"Wheels on the Bus, purple vs blue bus; frames show different shots and scenes"},
+{"a":"6huubs4xH2U","b":"85-4D09xMco","label":"same-template","confidence":0.9,"note":"CoComelon Toy Play series, different songs"},
+{"a":"O5OzAc3O7TA","b":"C9h4D7Vxhbo","label":"same-template","confidence":0.9,"note":"CoComelon Fantasy Animals karaoke series, different songs"}
+]

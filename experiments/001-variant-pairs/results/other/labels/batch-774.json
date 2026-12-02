@@ -1,0 +1,72 @@
+[
+ {
+  "a": "I0lBlfY0gvI",
+  "b": "di5zU8ePd4o",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Two different trailers for the same karaoke challenge; different footage and length"
+ },
+ {
+  "a": "7snLbauKKzQ",
+  "b": "Pb4D9dtfZ20",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Lyrics vs karaoke version; frames and lyric layout identical, only title card wording differs (audio likely instrumental)"
+ },
+ {
+  "a": "EYb2QfjKe_4",
+  "b": "EIu4rurbgSs",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; movie-clip lyric video vs live-action kid cover"
+ },
+ {
+  "a": "jgno6Kyhv_U",
+  "b": "-hOO1epmf1A",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Karaoke vs sing-along version; frames identical, only thumbnail wording differs"
+ },
+ {
+  "a": "3Cv0OQy8MOo",
+  "b": "oINNvTgr-9g",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same hexagon template and movie, but different shots and lyrics at the same positions; same length"
+ },
+ {
+  "a": "t3kBK2b7zqY",
+  "b": "977gnub-SkU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Lyrics vs karaoke version; all frames identical, title card wording differs"
+ },
+ {
+  "a": "x4jX8RxmvOU",
+  "b": "pfLz26Crtp8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same template and opening; later frames show different shots and lyrics at same positions; same length"
+ },
+ {
+  "a": "zP_wHOjIrKY",
+  "b": "JxQXkJMwS_Q",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Animated sing-along vs live-action kids' cover with small animated inserts"
+ },
+ {
+  "a": "QvCOKWHw9mI",
+  "b": "JxQXkJMwS_Q",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Animated karaoke vs live-action kids' cover with small animated inserts"
+ },
+ {
+  "a": "xP0tUtoX-cM",
+  "b": "EIu4rurbgSs",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same song; movie-clip karaoke vs live-action kid cover"
+ }
+]

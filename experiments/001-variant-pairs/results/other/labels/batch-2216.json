@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FoEJpKul_eY",
+  "b": "TqCI_PE4NgY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Treehouse episodes, train vs excavator"
+ },
+ {
+  "a": "xPCadwqCof0",
+  "b": "VYXiOpflsFg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Meekah winter footage, end differs (Blippi shot added)"
+ },
+ {
+  "a": "0X4GT6Nwu0I",
+  "b": "b_WkWdP4ffk",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "20-min compilation vs 2-min Blippi Says song"
+ },
+ {
+  "a": "z_fjoB988y8",
+  "b": "b_WkWdP4ffk",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "compilation vs Blippi Says song"
+ },
+ {
+  "a": "HIMaUkhjPqY",
+  "b": "7Je5o4nSYdk",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "20-min Meekah compilation vs 2.5-min routine song"
+ },
+ {
+  "a": "JDx9EbWI6C0",
+  "b": "PftAvmVu2IU",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "fire truck song, animated vs live action"
+ },
+ {
+  "a": "XqVGutl7WbQ",
+  "b": "MiU1jmwRM4Y",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "space excavator vs Meekah excavator, different footage"
+ },
+ {
+  "a": "pjFylGWzqJM",
+  "b": "xFdD9ekedZA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "pizza song, different animated shots plus Blippi overlay in B"
+ },
+ {
+  "a": "PuhyZyjmMv4",
+  "b": "dLEgUElRq9E",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Halloween footage at 1/4, countdown numbers and promo bumper in B"
+ },
+ {
+  "a": "eL0VpsCi8wQ",
+  "b": "OunWdYbNwwo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B longer with added dinosaur parts, shares ball pit footage"
+ }
+]

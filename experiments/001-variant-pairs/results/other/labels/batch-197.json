@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0wrkmxutVkY",
+  "b": "2AgiAOlRmxM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lingo Show language songs: shared intro and template, different language and character featured"
+ },
+ {
+  "a": "AwCvnJy7pLY",
+  "b": "0wrkmxutVkY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lingo Show language songs: shared intro and template, different language and character featured"
+ },
+ {
+  "a": "AwCvnJy7pLY",
+  "b": "2AgiAOlRmxM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lingo Show language songs: shared intro and template, different language and character featured"
+ },
+ {
+  "a": "T9QQw0u3kf0",
+  "b": "KsBzIh9mrUw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Mr Bloom guess-the-veg series template, different vegetables"
+ },
+ {
+  "a": "AwCvnJy7pLY",
+  "b": "hKFP1GMUEkY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lingo Show language songs: shared intro and template, different language and character featured"
+ },
+ {
+  "a": "hKFP1GMUEkY",
+  "b": "2AgiAOlRmxM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lingo Show language songs: shared intro and template, different language and character featured"
+ },
+ {
+  "a": "AwCvnJy7pLY",
+  "b": "HxbLqvPQW1w",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lingo Show language songs: shared intro and template, different language and character featured"
+ },
+ {
+  "a": "-HSBIKpiAIk",
+  "b": "sPbfYnTSqOs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Swashbuckle make segments, same set and presenters, different craft"
+ },
+ {
+  "a": "QUZPJ6WQxOw",
+  "b": "z9138bBid6k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Family Finger Song series, different characters and presenter segments"
+ },
+ {
+  "a": "dJo8nt1F3GM",
+  "b": "pMPjJV8fH10",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphablocks Magic Words series, different letter episodes"
+ }
+]

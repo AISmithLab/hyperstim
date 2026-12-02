@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HuLUOIGDrp4",
+  "b": "mIBjTgvR7gU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song, different mashup clips"
+ },
+ {
+  "a": "WYJ0T7yagWA",
+  "b": "1B9oY1bEv0o",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Kid clip shared, other clips differ"
+ },
+ {
+  "a": "ljYyT05m_xA",
+  "b": "7ejnUgSlvYo",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Live dancers vs other clips; same song, different footage"
+ },
+ {
+  "a": "HTL9P_wFaPA",
+  "b": "mIBjTgvR7gU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song, different mashup clips"
+ },
+ {
+  "a": "Ittvj-id31I",
+  "b": "1ebC2VeOFTg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Yellow-shirt woman clip shared, rest differs"
+ },
+ {
+  "a": "TOB4h_-L_fQ",
+  "b": "lN9Wp2JWAKM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same title; kid and red-shirt woman clips in both, recut"
+ },
+ {
+  "a": "AlaaOiZAYAA",
+  "b": "lN9Wp2JWAKM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same title; kid and doctor/red woman split in both, recut"
+ },
+ {
+  "a": "_NYl2F-mMII",
+  "b": "9Rs6P5yJRLw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same song, different mashup clips"
+ },
+ {
+  "a": "TOB4h_-L_fQ",
+  "b": "yKiOnehEo7I",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "Same title; few clips overlap, mostly different"
+ },
+ {
+  "a": "2Zg_FqATqEA",
+  "b": "Lw7vYZIrVVs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Kid and red-shirt woman clips shared, rest differs"
+ }
+]

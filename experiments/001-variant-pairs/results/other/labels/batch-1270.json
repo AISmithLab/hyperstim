@@ -1,0 +1,72 @@
+[
+ {
+  "a": "74IFKmWBxho",
+  "b": "30QfgPoyxCU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song and length; 1/2 frame identical, 1/4 and 3/4 show different shots"
+ },
+ {
+  "a": "eP6BeP-UP20",
+  "b": "nwag7J_8lGo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nasheeds of same series and characters"
+ },
+ {
+  "a": "JlFLKu_54og",
+  "b": "kdfInNBmPVk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song; 1/4 and 1/2 identical, A shows end card at 3/4 where B still has animation"
+ },
+ {
+  "a": "woVbVVIuBks",
+  "b": "F9Q6d54VX0Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs of same series"
+ },
+ {
+  "a": "woVbVVIuBks",
+  "b": "QCtospoS93U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs of same series"
+ },
+ {
+  "a": "JlFLKu_54og",
+  "b": "f4xP_PayNyc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song and length, no-instruments version; 1/4 and 3/4 identical, 1/2 different shot"
+ },
+ {
+  "a": "st0pD2ZpVHU",
+  "b": "F9Q6d54VX0Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different songs of same series"
+ },
+ {
+  "a": "Jb5vf4rF7p0",
+  "b": "xX0PmoaEtl8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different shorts of same series, different scenes"
+ },
+ {
+  "a": "1N85LwoUXVY",
+  "b": "8ZxA142NtX4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different shorts of same series, different scenes"
+ },
+ {
+  "a": "ezUtvtr8pM4",
+  "b": "VrXUcE4LYqw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same short, same length, frames match; new title and thumbnail"
+ }
+]

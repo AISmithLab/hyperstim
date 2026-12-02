@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Y2YgYbWsB5w",
+  "b": "seCQ4LTB1oU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same trailer frames; only thumbnail text changed (coming soon vs start date)"
+ },
+ {
+  "a": "_M0Rjm-BJxQ",
+  "b": "kkx46d2zH88",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "first-look promos of one show, same title card template, different character"
+ },
+ {
+  "a": "g9bkeEqlZQ0",
+  "b": "kOwYvyrUnag",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different episodes of the same short series, same intro card"
+ },
+ {
+  "a": "b-qxn5n6SjI",
+  "b": "vkIIVwvIOa8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Honey Bunny episodes, same characters"
+ },
+ {
+  "a": "I_xMM56w0sU",
+  "b": "LlTK3VTE3JQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different minisodes with the same host and show branding"
+ },
+ {
+  "a": "As7SoTUbmBg",
+  "b": "8ZoTBmI0Pvw",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "promo vs snippets of the same show; shared end card, different clips"
+ },
+ {
+  "a": "b-qxn5n6SjI",
+  "b": "MK4lR1btvhY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Honey Bunny episodes, same characters"
+ },
+ {
+  "a": "b-qxn5n6SjI",
+  "b": "Pi5U5GPtvZc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Honey Bunny episodes, same characters"
+ },
+ {
+  "a": "1r5coPHdg00",
+  "b": "kOwYvyrUnag",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different episodes of the same short series, same intro card"
+ },
+ {
+  "a": "b-qxn5n6SjI",
+  "b": "uRTmCuSX6zA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Honey Bunny episodes, same characters"
+ }
+]

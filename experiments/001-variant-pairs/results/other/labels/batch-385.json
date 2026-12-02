@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sYjX8toRMvg",
+  "b": "BSLD2IB_uRQ",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same ball-bus song; A shows people, B animals, different images"
+ },
+ {
+  "a": "zs_AKdTFXeI",
+  "b": "nnICkOG2pWY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical; only title differs slightly"
+ },
+ {
+  "a": "QTKMmQfTMY8",
+  "b": "FMMAUHzoTo8",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same song, mostly different clips; one girl-with-phone shot shared"
+ },
+ {
+  "a": "IqagyiXECv8",
+  "b": "HVgCj9kSlqY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same title, different footage in all frames"
+ },
+ {
+  "a": "M04SBXdbPmI",
+  "b": "Tzpir60L_C0",
+  "label": "dub",
+  "confidence": 0.5,
+  "note": "Frames identical, but A titled Spanish version, B not; may be other-language audio"
+ },
+ {
+  "a": "M04SBXdbPmI",
+  "b": "Erm8_1fPS6A",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical; both Spanish version, retitled"
+ },
+ {
+  "a": "jIsly5JHjH4",
+  "b": "lqdnrKB1Ejc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; title punctuation only"
+ },
+ {
+  "a": "J-dz-dhJErA",
+  "b": "PTQPmYOb0aE",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same title, mostly different clips (Mickey costume shots differ)"
+ },
+ {
+  "a": "eAf0YIFJuJE",
+  "b": "XjydMLh-91E",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same title, different footage in all frames"
+ },
+ {
+  "a": "bluTOl65ZlE",
+  "b": "0AKCjyU21i0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same title, different footage in all frames"
+ }
+]

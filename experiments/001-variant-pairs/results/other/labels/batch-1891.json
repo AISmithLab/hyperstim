@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fBzv3fUOXJo",
+  "b": "F_K44NNKCv0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at every position; only title changed"
+ },
+ {
+  "a": "-tqOoJjLmWo",
+  "b": "AT9lwVbGHKc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Blippi Wonders episodes, kangaroo vs squirrel; different content"
+ },
+ {
+  "a": "U3RWREsf524",
+  "b": "wtCXh1xmPsw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same fidget board short, frames match at every position"
+ },
+ {
+  "a": "mxA7qmcFNRY",
+  "b": "yX7yYKV03Ok",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi and Gecko songs, different vehicles and scenes"
+ },
+ {
+  "a": "fRX_2pTJ7P0",
+  "b": "jgbqAzsNS_E",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same toy Blippi theme song footage; A adds karaoke lyric text, B none; B a few seconds shorter"
+ },
+ {
+  "a": "2EEn1klVLRk",
+  "b": "-tqOoJjLmWo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Blippi Wonders episodes, panda vs kangaroo"
+ },
+ {
+  "a": "GTTLs66Gb-A",
+  "b": "5RBv6inUtX8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Blippi Wonders episodes, snowflakes vs chocolate factory"
+ },
+ {
+  "a": "5RBv6inUtX8",
+  "b": "-tqOoJjLmWo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Blippi Wonders episodes, chocolate factory vs kangaroo"
+ },
+ {
+  "a": "2EEn1klVLRk",
+  "b": "5RBv6inUtX8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Blippi Wonders episodes, panda vs chocolate factory"
+ },
+ {
+  "a": "QnhViIhOmH4",
+  "b": "Lvr9yUw5En8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Blippi toy music videos, excavator vs fire truck; different footage"
+ }
+]

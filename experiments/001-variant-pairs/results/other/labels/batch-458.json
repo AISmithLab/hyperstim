@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kpG4uKkXvPA",
+  "b": "vfi09UMzIUg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same drawing tutorial series; gnome vs Christmas bells, different drawings."
+ },
+ {
+  "a": "P2cRDlvfJtw",
+  "b": "vfi09UMzIUg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same drawing tutorial series; gnome vs Christmas bells, different drawings."
+ },
+ {
+  "a": "wIsSliHaVrA",
+  "b": "xg8V_Zx6LIU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only the title differs."
+ },
+ {
+  "a": "Qms3OXlF8YY",
+  "b": "sR3p5FDEMQU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same frames throughout; 3/4 frame a moment apart, nothing visibly changed."
+ },
+ {
+  "a": "WEgEO4E7RhM",
+  "b": "jdBfbEdJhxk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames; 3/4 frame a moment apart, nothing visibly changed."
+ },
+ {
+  "a": "fQfNEwG5yw0",
+  "b": "bkmZdbKuMPM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; only the title differs."
+ },
+ {
+  "a": "Ooql1WOHHH8",
+  "b": "8yxV72O34Vk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Finger family song, different animation, characters and sets."
+ },
+ {
+  "a": "xg8V_Zx6LIU",
+  "b": "b7ZVJS89WTU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and 1/4 shot; 1/2 and 3/4 show different shots of the same scene, same length."
+ },
+ {
+  "a": "ERx6VRm7Rn4",
+  "b": "vPVgMZhDQtE",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Finger family song; emoji vs Easter versions, different live footage and outfits."
+ },
+ {
+  "a": "ILBTl3n0pyw",
+  "b": "vPVgMZhDQtE",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Finger family song; emoji vs Easter versions, different live footage and outfits."
+ }
+]

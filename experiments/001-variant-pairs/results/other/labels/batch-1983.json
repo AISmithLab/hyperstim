@@ -1,0 +1,30 @@
+[
+ {
+  "a": "kFBndRThZ0o",
+  "b": "62hg5pcHImk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions"
+ },
+ {
+  "a": "CZfmr2pcdPU",
+  "b": "0LWWHJJHB3Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions"
+ },
+ {
+  "a": "3YGsKgrtpfI",
+  "b": "PdzUU-erc6A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions"
+ },
+ {
+  "a": "3YGsKgrtpfI",
+  "b": "62hg5pcHImk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same pool song footage but different shots at each position; possibly reordered or recut"
+ }
+]

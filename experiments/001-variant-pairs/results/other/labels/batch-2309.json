@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Sjr-HUTK7IM",
+  "b": "LA5pw_BJ9Pc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, same title"
+ },
+ {
+  "a": "1-PmKFj5W9s",
+  "b": "JqSsq6Dy6Ao",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "_9ZyjGrhW_w",
+  "b": "KFdG7D49V7Q",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same animation and layout, Lily swapped for Boo, recolored"
+ },
+ {
+  "a": "WRhdeKZPt_4",
+  "b": "RdoN1w71NhM",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout and timing, characters redrawn (fox vs blue creature, other elf)"
+ },
+ {
+  "a": "NySoB8yMLQ8",
+  "b": "ZRKfGyOIELE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames and title"
+ },
+ {
+  "a": "gw1eN6M7UNQ",
+  "b": "1DY3grLpO5U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "rTNJDXpp6t4",
+  "b": "ODJ32p9iOBs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of one series"
+ },
+ {
+  "a": "X5ST9qXRnSI",
+  "b": "J0Ei1ZLgtSQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same fair and popcorn shots, ending differs"
+ },
+ {
+  "a": "lIVk_RBhL6o",
+  "b": "HHY3IE_gCgQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same bedtime shots, some added (wash face)"
+ },
+ {
+  "a": "KTRYEq8raEo",
+  "b": "RcjI4tveysk",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same juice scene and timing, character recolored green/red"
+ }
+]

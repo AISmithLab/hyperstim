@@ -1,0 +1,17 @@
+[
+ {"a": "qohs9Xls2yw", "b": "kqDsWVuLQik", "label": "re-upload", "confidence": 0.6, "note": "1/4, 1/2, 3/4 frames match (far shot, windmill, flower); only thumbnail and title differ"},
+ {"a": "iCtCy9idxjA", "b": "yzDQut1j2P0", "label": "re-skin", "confidence": 0.45, "note": "same dance poses at all points; B shows a red robot in the background at 1/4, new thumbnail"},
+ {"a": "YW5Ig8-EAMs", "b": "B9f6kzfvMTU", "label": "re-skin", "confidence": 0.45, "note": "same shot order (purple dog, boy at fence, rottweiler), some poses differ; boy gains a cap, new logo"},
+ {"a": "uY_Ill3auPM", "b": "ztIO33CPYV0", "label": "same-song", "confidence": 0.45, "note": "same emotions song and set; different emotions and poses at each point (angry vs laughing)"},
+ {"a": "PV_YTM3JCsw", "b": "N_6WPzuJG3E", "label": "re-upload", "confidence": 0.85, "note": "thumbnail and all frames identical; only title changed"},
+ {"a": "dSd3xLX0cLI", "b": "bEW30YYNZcY", "label": "re-upload", "confidence": 0.85, "note": "thumbnail and all frames identical"},
+ {"a": "CMcvSmwuAmQ", "b": "kqDsWVuLQik", "label": "same-song", "confidence": 0.4, "note": "same song, set and girl; A has a big close-up at 1/2 where B has a medium shot"},
+ {"a": "wUyBovyT9qs", "b": "kqDsWVuLQik", "label": "same-song", "confidence": 0.35, "note": "same song and set; similar far shot at 1/4 but other shots and poses differ"},
+ {"a": "FuRIy2iIS5k", "b": "Wjdn9YCGT40", "label": "re-skin", "confidence": 0.5, "note": "same thumbnail, 1/2 and 3/4 identical; 1/4 shot replaced (sheep vs robot bunny with car)"},
+ {"a": "FEwnXl4yirY", "b": "aicC-KFbvV4", "label": "same-song", "confidence": 0.45, "note": "same Boo Boo song and robot cast; boy lead vs girl lead, different scenes and lengths"},
+ {"a": "wUyBovyT9qs", "b": "CMcvSmwuAmQ", "label": "same-song", "confidence": 0.35, "note": "same song and set; shots at 1/2 and 3/4 differ (medium vs extreme close-up)"},
+ {"a": "wUyBovyT9qs", "b": "qohs9Xls2yw", "label": "same-song", "confidence": 0.35, "note": "same song and set; similar far shot at 1/4, other shots differ"},
+ {"a": "CMcvSmwuAmQ", "b": "qohs9Xls2yw", "label": "same-song", "confidence": 0.4, "note": "same song and set; A has a close-up at 1/2 where B has a medium shot"},
+ {"a": "dSd3xLX0cLI", "b": "F2NNVL7r3Yk", "label": "same-song", "confidence": 0.6, "note": "same Little Puppy title and length; entirely different shots and characters"},
+ {"a": "iCtCy9idxjA", "b": "kqDsWVuLQik", "label": "same-song", "confidence": 0.5, "note": "same song and set; A is a walking dance with no far shot, B differs"}
+]

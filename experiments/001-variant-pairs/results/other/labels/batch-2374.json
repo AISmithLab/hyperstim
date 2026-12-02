@@ -1,0 +1,72 @@
+[
+ {
+  "a": "inWlP3F7hNI",
+  "b": "oTjYsMBSjKY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel format, different content"
+ },
+ {
+  "a": "4nxO9hgH-8I",
+  "b": "0fFNOlpRhMk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same host and format, different animals"
+ },
+ {
+  "a": "XPhgsZl03Uo",
+  "b": "KB0eVZ3yEpY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "hygiene lessons, different shots"
+ },
+ {
+  "a": "M6fVuROC2Ok",
+  "b": "_4OshMm3Arw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different crafts"
+ },
+ {
+  "a": "M6fVuROC2Ok",
+  "b": "M6gcr67Zcdg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different crafts"
+ },
+ {
+  "a": "HDP3u_vnZHA",
+  "b": "68aWPErPtEY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different lessons, same format"
+ },
+ {
+  "a": "veegQOBZvdw",
+  "b": "F_CueM3j5NM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same topic, different actors and shots"
+ },
+ {
+  "a": "r_PCx48ZrAk",
+  "b": "d-g8sKSIwUU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different lessons, same format"
+ },
+ {
+  "a": "jGnv33rErVE",
+  "b": "CL5xMFx1mAk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "number lessons, different shots"
+ },
+ {
+  "a": "rqDg2Es0C5c",
+  "b": "TgTssYymY6c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "number lessons, different shots"
+ }
+]

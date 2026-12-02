@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZQ6Gku9HDEA",
+  "b": "f6FYlqWoi4Y",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same short, same frames and length; new title"
+ },
+ {
+  "a": "LdqADXIjNHQ",
+  "b": "wHA0i-PhfK8",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same short and length; 1/4 frame at a slightly different moment of same scene"
+ },
+ {
+  "a": "HpqUwJjUPMo",
+  "b": "0dSujOpvIyY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and length; new title"
+ },
+ {
+  "a": "1r1StFvGzjo",
+  "b": "Ks3NptBXaVo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and length; new title"
+ },
+ {
+  "a": "qAaNQPM-Q34",
+  "b": "JWZso9UfwGY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same beach clip and length; 3/4 frame differs, likely sampling; jerseys look slightly different at low resolution"
+ },
+ {
+  "a": "dPxvj8Vc90Y",
+  "b": "kCrtBWcTCCk",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same thumb and length; 1/4 and 3/4 frames show different shots, could be timing or a recut"
+ },
+ {
+  "a": "vkuB6CZgURs",
+  "b": "IemPiXpBP0o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same skydive clip and length; new title"
+ },
+ {
+  "a": "DxqTyiSUe8o",
+  "b": "XEbuumWL_l4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and length; new title"
+ },
+ {
+  "a": "6QECPjizCmg",
+  "b": "gSAS11zPcj0",
+  "label": "re-edit",
+  "confidence": 0.7,
+  "note": "same animation and length; sponsor star logo removed from jerseys, rest unchanged"
+ },
+ {
+  "a": "BV8N8bigLME",
+  "b": "KRyleN4ZB_c",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length; new title"
+ }
+]

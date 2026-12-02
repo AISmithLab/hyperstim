@@ -1,0 +1,72 @@
+[
+ {
+  "a": "yzwqz_1d0Mo",
+  "b": "06eV2nQM-GY",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same Bubbles Hotel short footage, new title"
+ },
+ {
+  "a": "ZTkuwR9VpCo",
+  "b": "9q_HINMaTnE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Om Nom Magic shorts, different stories"
+ },
+ {
+  "a": "i_kbwCYbcys",
+  "b": "ZTkuwR9VpCo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Om Nom Magic shorts, different stories"
+ },
+ {
+  "a": "esZtpxQeXCk",
+  "b": "VGnRj3jNrdM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Gazoon ostrich short, new title"
+ },
+ {
+  "a": "aBtUYiKQR_c",
+  "b": "XSV7xuBLUTc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Jingle Bells short, new title"
+ },
+ {
+  "a": "IlfS-cVVIf4",
+  "b": "jou_ROwg-oc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Om Nom Magic shorts, different stories"
+ },
+ {
+  "a": "IlfS-cVVIf4",
+  "b": "9q_HINMaTnE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Om Nom Magic shorts, different stories"
+ },
+ {
+  "a": "IlfS-cVVIf4",
+  "b": "ZTkuwR9VpCo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Om Nom Magic shorts, different stories"
+ },
+ {
+  "a": "I_UippBcexk",
+  "b": "M9vpe-Rl9b8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same Gazoon elephant short, new title"
+ },
+ {
+  "a": "cOZdnL8shW4",
+  "b": "1bFxWuSwdAw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Ballet Smash short, new title"
+ }
+]

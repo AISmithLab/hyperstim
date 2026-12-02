@@ -1,0 +1,72 @@
+[
+ {
+  "a": "acOxdXYMsx8",
+  "b": "jGUQUPcoq3c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; baby dance party vs cowgirl dance, different content"
+ },
+ {
+  "a": "yQnBhEj9w4s",
+  "b": "XH_2MRxlTiE",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "shorts series; ballet vs pink cowgirl tea party, different shots and costumes"
+ },
+ {
+  "a": "GgkM0T7LsXw",
+  "b": "qVHkbS9HLg8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "both 60s shoes song, same characters and room; no frame matches, maybe a different cut or different animation"
+ },
+ {
+  "a": "pGrHeddoH3s",
+  "b": "mh3HzB02aHE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; ballerina vs parade, different content"
+ },
+ {
+  "a": "yQnBhEj9w4s",
+  "b": "WEgEO4E7RhM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; ballet vs dollhouse with dad, different content"
+ },
+ {
+  "a": "puNCaO5e0_w",
+  "b": "gyciMIMMWuc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Jill episodes; ice cream vs spa party, different content"
+ },
+ {
+  "a": "XH_2MRxlTiE",
+  "b": "WEgEO4E7RhM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; cowgirl tea party vs dollhouse, different content"
+ },
+ {
+  "a": "gyciMIMMWuc",
+  "b": "R1_5cfpGPlg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Jill episodes; spa party vs lost doll picnic, different content"
+ },
+ {
+  "a": "jGUQUPcoq3c",
+  "b": "WEgEO4E7RhM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; cowgirl dance vs dollhouse, different content"
+ },
+ {
+  "a": "XH_2MRxlTiE",
+  "b": "acOxdXYMsx8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "shorts series; cowgirl tea party vs baby dance party, different content"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "a": "KITZZGl8l4c",
+  "b": "u-d6i8KGVaA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Emmie series; fashion show compilation vs hair song, different animation"
+ },
+ {
+  "a": "5M8GEmWmBBc",
+  "b": "95f3vVAFYCw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Emmie series; mermaid club vs friendship spelling compilation"
+ },
+ {
+  "a": "KITZZGl8l4c",
+  "b": "oNYNiARRQzU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Emmie series; fashion show compilation vs mermaid birthday song"
+ }
+]

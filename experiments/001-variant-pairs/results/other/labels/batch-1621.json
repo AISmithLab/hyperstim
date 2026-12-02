@@ -1,0 +1,72 @@
+[
+ {
+  "a": "iyM2dQxvwts",
+  "b": "JBbm27jkpoU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same title and song, but no matching shots seen; different scenes"
+ },
+ {
+  "a": "GR6lG0Uyu2I",
+  "b": "hEtu03ExttU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "some similar bus shots (blink blink), B longer; may be recut, check"
+ },
+ {
+  "a": "_wLUwnPD7nc",
+  "b": "XFgFOz3-fUk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "finger family song, different animation (beach vs balloon park)"
+ },
+ {
+  "a": "93Bs8ADIrmI",
+  "b": "TjHLIknNPn4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Twinkle twinkle, different scenes"
+ },
+ {
+  "a": "jXCFBJuc-7w",
+  "b": "76b50bp7n7Q",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 1/2 frames identical, endings differ; A is +More version"
+ },
+ {
+  "a": "Sq-lgkpRmeo",
+  "b": "vaWiPDB73uI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "balloon finger family, different shots"
+ },
+ {
+  "a": "9gVjPed7xFw",
+  "b": "MDsHDKSEdmU",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B is a 7-minute compilation; similar farm thumbnail"
+ },
+ {
+  "a": "_wLUwnPD7nc",
+  "b": "ysGmiDYZN5o",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B compilation contains the beach water balloon shot"
+ },
+ {
+  "a": "_wLUwnPD7nc",
+  "b": "q3DUVqevof0",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B compilation contains the beach water balloon shot"
+ },
+ {
+  "a": "_wLUwnPD7nc",
+  "b": "aYkd3ENKQlE",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B compilation with beach balloon shot and bus song"
+ }
+]

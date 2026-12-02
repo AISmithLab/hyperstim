@@ -1,0 +1,86 @@
+[
+ {
+  "a": "vvrRMNrCaMk",
+  "b": "JGYYzcPY03A",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same finger family song and length, different scenes: boy with RED letters vs egg characters and octopus"
+ },
+ {
+  "a": "6FFkhwK4U3E",
+  "b": "tPM8MgmXH9M",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same egg song, different animation: gray rock set vs blue cave with miner boy"
+ },
+ {
+  "a": "UumA0xfLMLo",
+  "b": "OzHqytDIomg",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song and length, different scenes: brown cave with spider vs torch cave with duck"
+ },
+ {
+  "a": "on74iOXv1gQ",
+  "b": "YGgeHunYMJs",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same length; matching close-up shots of boy at machine, but balls/eggs swapped for popsicles and different machines"
+ },
+ {
+  "a": "_euYC2JgO04",
+  "b": "Itlcfv9yqio",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same lollipop song, different shots and characters at each point"
+ },
+ {
+  "a": "4_Za8aOFghA",
+  "b": "YGgeHunYMJs",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same length; similar close-up framings of boy at machine, balls/lollipops swapped for popsicles, new machines"
+ },
+ {
+  "a": "GkTxl1JO4co",
+  "b": "enKxg2uOG8I",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same egg song, different animation: park and rock vs miner in cave"
+ },
+ {
+  "a": "LuLSm3LJmrs",
+  "b": "QpMrmsLl0AM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Baa Baa song, different animation: farm jelly sheep vs ball-pit sheep"
+ },
+ {
+  "a": "cwAFbfj3Vdg",
+  "b": "XsVzxWKIjtw",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "similar egg layouts on gray ground with cactus; B adds a girl character, other shots differ"
+ },
+ {
+  "a": "71dREHGj66w",
+  "b": "tPM8MgmXH9M",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same egg song, different animation: torch cave with sheep vs miner boy in crystal cave"
+ },
+ {
+  "a": "vvrRMNrCaMk",
+  "b": "RXnfSeE7c-o",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song and length, different animation: RED letters scenes vs egg characters"
+ },
+ {
+  "a": "Ynifr-La_RQ",
+  "b": "Itlcfv9yqio",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same lollipop song, different shots: park with monkey vs close-ups at home"
+ }
+]

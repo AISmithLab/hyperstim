@@ -1,0 +1,72 @@
+[
+ {
+  "a": "T_E09Mj7y3U",
+  "b": "VgCu0ehvhss",
+  "label": "captions",
+  "confidence": 0.75,
+  "note": "Same footage, title text overlay added in one"
+ },
+ {
+  "a": "sKmxBGCwrRQ",
+  "b": "BshVpJtR8sk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different backgrounds, same host"
+ },
+ {
+  "a": "yDXFtMBWP0Y",
+  "b": "F4Dcpq2ZxrU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same host"
+ },
+ {
+  "a": "kLOl2mVMLVQ",
+  "b": "GBxJNdTiEBE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same host"
+ },
+ {
+  "a": "SzjXoeYPkrg",
+  "b": "Ts0kFRcqcmM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same host"
+ },
+ {
+  "a": "GQ4iGA8155Q",
+  "b": "8kFkZRTKU0c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same host"
+ },
+ {
+  "a": "yDXFtMBWP0Y",
+  "b": "Cw5UTHQb7zY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same host"
+ },
+ {
+  "a": "H3Jw2vf2HVo",
+  "b": "GQ4iGA8155Q",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same host"
+ },
+ {
+  "a": "5z00ShyYbEg",
+  "b": "H3Jw2vf2HVo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same host"
+ },
+ {
+  "a": "F4Dcpq2ZxrU",
+  "b": "Cw5UTHQb7zY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same host"
+ }
+]

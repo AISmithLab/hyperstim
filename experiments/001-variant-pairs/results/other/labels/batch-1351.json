@@ -1,0 +1,72 @@
+[
+ {
+  "a": "g6kxSqSlsp8",
+  "b": "frlC_sL2gpw",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different scenes from the same movie"
+ },
+ {
+  "a": "Qt4Y03jqfsE",
+  "b": "aP3qANhOdLc",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different scenes from the same movie"
+ },
+ {
+  "a": "gg7eqioMmXs",
+  "b": "Xp7ia01kufI",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "two trailers for one movie; B adds a featurette with an actor"
+ },
+ {
+  "a": "IFcwB0ijEUQ",
+  "b": "aP3qANhOdLc",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different scenes from the same movie"
+ },
+ {
+  "a": "3qEuRjFZ8Zw",
+  "b": "ApK7UaEtHcQ",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "same scene shared; B is a longer best-scenes compilation"
+ },
+ {
+  "a": "dI-3c32sGZ0",
+  "b": "c_borlrTKC8",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different scenes from the same movie"
+ },
+ {
+  "a": "V538Tq0VG7I",
+  "b": "aP3qANhOdLc",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different scenes from the same movie"
+ },
+ {
+  "a": "SXAw8peVQhg",
+  "b": "fItKXkoSA0s",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "trailer 1 and 2 for one movie, likely some shared shots"
+ },
+ {
+  "a": "zhYg2eh9KNo",
+  "b": "C0KyWH2w3c0",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "different clips, monster characters appear in both"
+ },
+ {
+  "a": "uPxh7s-sU_c",
+  "b": "YqKsze5i1js",
+  "label": "unrelated",
+  "confidence": 0.65,
+  "note": "different scenes from the same movie"
+ }
+]

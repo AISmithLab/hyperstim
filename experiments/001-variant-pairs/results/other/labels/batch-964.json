@@ -1,0 +1,72 @@
+[
+ {
+  "a": "SdLjuPayJw0",
+  "b": "KixTKT9TnNc",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "ghost shot identical, other letters redrawn with different words (mummy vs monster); similar length, needs measuring"
+ },
+ {
+  "a": "R1pW6BJrAqI",
+  "b": "XikJElNA07E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same title but different words and background (candy vs meadow); same singer and ukulele format"
+ },
+ {
+  "a": "aTJ-SSvfvRQ",
+  "b": "PXiHDKdIgr0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Pikachu phonics song remade with different words and pictures"
+ },
+ {
+  "a": "Yb8_2_ARWQg",
+  "b": "oI6u5NjjSIM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different times tables on the same template"
+ },
+ {
+  "a": "bFRFY5sndcQ",
+  "b": "-JG--4l9KGM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Halloween phonics song remade; different scenes, words and singer shots"
+ },
+ {
+  "a": "SXZmxxRaMao",
+  "b": "I7GDQYGw31g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Guess the Word series, different letters"
+ },
+ {
+  "a": "AwOs9nf3vkI",
+  "b": "wGYbik8W5Lc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two Part 2 phonics shorts of different songs, same format"
+ },
+ {
+  "a": "hpFGrvgxcRY",
+  "b": "PvQ2rs2BH50",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Bluey phonics songs with different words, pictures and singer footage"
+ },
+ {
+  "a": "EQTaWaIlYq4",
+  "b": "OoalE3RUrPI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "N to Z alphabet template; different pictures, background and singer shirt"
+ },
+ {
+  "a": "hFBk3jvUKr0",
+  "b": "kZVCZuyjKxo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Mario phonics song remade with different words and layout"
+ }
+]

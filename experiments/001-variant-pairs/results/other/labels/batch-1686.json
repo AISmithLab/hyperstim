@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Dofmb8brGoU",
+  "b": "G_GIWIVp8f0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Meekah performance on same backdrops; 1/4 matches, 1/2 eagle shot vs jungle, 2s longer"
+ },
+ {
+  "a": "6fZ44lobv_Y",
+  "b": "Wz9MzFCCvic",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "same title and length but different shots: stairs vs dark close-ups"
+ },
+ {
+  "a": "3WxI423d-Vk",
+  "b": "WKQzLIS22Zc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Meekah dance at the house; B is a 24s cut of the 47s short"
+ },
+ {
+  "a": "N5ZIP5-e5T0",
+  "b": "giC5rLmMqZk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 shot identical; 1/2 and 3/4 shots differ, new thumbnail"
+ },
+ {
+  "a": "5bNYm_uYa50",
+  "b": "PftAvmVu2IU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same fire truck footage; 1/2 shot matches, other frames differ, 1s longer"
+ },
+ {
+  "a": "sDHxRRwcSkg",
+  "b": "2X7yh9M1egg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "8DMXtQ8VkaI",
+  "b": "Q6y85QalUiY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "9xnMqJXZCd4",
+  "b": "tpSltsqsYxU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "cXiF2CFSUzE",
+  "b": "LEHEp-PUKMY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "9iKnR-tEJZk",
+  "b": "DGPx1l3UaCs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same penguin footage but shots reordered and some different; B adds transitions"
+ }
+]

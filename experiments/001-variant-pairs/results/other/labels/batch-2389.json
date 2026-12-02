@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sDFnKk2MqCE",
+  "b": "bdOzwZ-Jzpk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "5bYnmv6LISQ",
+  "b": "zJs8kHwNBeg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots of girl and bricks, slightly different cut"
+ },
+ {
+  "a": "LqVTaXBL77w",
+  "b": "0n-HXF1FZTM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "SY_N6oZlcmQ",
+  "b": "eepSn5ChV8I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "y1Mfx1lSUB8",
+  "b": "gcLt016kR4Y",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "SY_N6oZlcmQ",
+  "b": "WSwWSvzyj8E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "etAa_KBMC1Q",
+  "b": "sJVo-o-gjjg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "7ihutfcZ8bU",
+  "b": "4RiD2H2aoIU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "hyr_dfH-jJg",
+  "b": "0n-HXF1FZTM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "dwJ9dzDwgXk",
+  "b": "1u0gitkWP1o",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different episodes"
+ }
+]

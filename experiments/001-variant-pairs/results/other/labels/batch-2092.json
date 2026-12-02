@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8u5Q9K_TMIk",
+  "b": "qX3yx-o7sA8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter D vs H cards, same layout, different content"
+ },
+ {
+  "a": "DHXSij4TZDY",
+  "b": "051paAcU3Mo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter H vs L cards, same layout, different content"
+ },
+ {
+  "a": "1rzMcFjwGmo",
+  "b": "051paAcU3Mo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter J vs L cards, same layout, different content"
+ },
+ {
+  "a": "051paAcU3Mo",
+  "b": "nEsBn6L502Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter L vs T cards, same layout, different content"
+ },
+ {
+  "a": "a69Ff2jWoYg",
+  "b": "Dgwwatjrzdc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "alphabet series, letter C vs D, different content"
+ },
+ {
+  "a": "6dxc8_Fh6LI",
+  "b": "7heDHZptPfc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter N vs W cards, same layout, different content"
+ },
+ {
+  "a": "e31vY2veCB0",
+  "b": "yZojYnwdAnU",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "finger family farm animals vs wild animals; same hand layout, circled animals differ"
+ },
+ {
+  "a": "ZZbm1cNO5tA",
+  "b": "H2dmkM-itoI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "finger family sea animals vs people; circled scenes differ"
+ },
+ {
+  "a": "A6VL-MMmbWg",
+  "b": "1rzMcFjwGmo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter E vs J cards, same layout, different content"
+ },
+ {
+  "a": "VLGLd-1HTXA",
+  "b": "TmQkaZtvxZY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "If You are Happy: puppet video vs animated animals at night in circle, different animation"
+ }
+]

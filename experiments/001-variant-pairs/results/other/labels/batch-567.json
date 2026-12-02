@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6mWklYXKGKo",
+  "b": "cHpaBcoQAuM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "1/4 and 1/2 identical; channel logo added; 3/4 different shot and lyric; new thumbnail"
+ },
+ {
+  "a": "Uv8gR0YIfb8",
+  "b": "d2o6LpPb2_Q",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same shots with slight timing shifts; apron print added at 3/4"
+ },
+ {
+  "a": "fQnfnUQlbew",
+  "b": "gt30lTY5D78",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots, slight timing shifts; title changed"
+ },
+ {
+  "a": "7SnBTer68E4",
+  "b": "sR4cjPviq6Y",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; title changed"
+ },
+ {
+  "a": "aGhQHH5BnZk",
+  "b": "kqVPWXi3N-8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical; title changed"
+ },
+ {
+  "a": "NPGGNYual8c",
+  "b": "GznT2FNS9qs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song; middle shot identical, 1/4 and 3/4 different shots; logo added; new thumbnail"
+ },
+ {
+  "a": "G65_ckAwRAU",
+  "b": "fQfNEwG5yw0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Jill princess shorts series; different scenes and content"
+ },
+ {
+  "a": "mh3HzB02aHE",
+  "b": "bkmZdbKuMPM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Jill princess shorts series; different scenes and content"
+ },
+ {
+  "a": "4hiwnrof2wc",
+  "b": "mh3HzB02aHE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Jill princess shorts series; different scenes and content"
+ },
+ {
+  "a": "G65_ckAwRAU",
+  "b": "mh3HzB02aHE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Jill princess shorts series; different scenes and content"
+ }
+]

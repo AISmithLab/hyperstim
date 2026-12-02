@@ -1,0 +1,72 @@
+[
+ {
+  "a": "viaOGuLyHOE",
+  "b": "QKY5pVIjenI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and opening shot; later frames show different shots of the song, maybe recut with other footage"
+ },
+ {
+  "a": "rIjdVbvCfMQ",
+  "b": "97lCKfrR6zs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "first half identical shots; later part swaps in a different song segment"
+ },
+ {
+  "a": "h7S7arXg-mA",
+  "b": "IyhFqGkX9Ek",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4, 1/2 identical; 3/4 a different shot, later part recut"
+ },
+ {
+  "a": "aTB-6KlYPg8",
+  "b": "d3_pP020WOo",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames throughout, slight timing shift; 5 s length difference, maybe intro/end card"
+ },
+ {
+  "a": "t2NS4kQXFnc",
+  "b": "t4g4U4vaCd0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same opening shots; mid and late frames differ, possibly other segments added"
+ },
+ {
+  "a": "jy_PQ6dsltI",
+  "b": "qFJiOUkchn4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumb and same 1/2 shot; 1/4 and 3/4 show different shots"
+ },
+ {
+  "a": "wuaNzDbJcKQ",
+  "b": "otvX6_gpNX0",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song, entirely different animation (water park vs toy pool)"
+ },
+ {
+  "a": "5l6I4Z-9xw8",
+  "b": "XqGK8dVtWJc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "No No song part 2, different animation and lyrics scenes"
+ },
+ {
+  "a": "1GD2MluTiE0",
+  "b": "aaZ3xey9Xn0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumbnail; all frames show different shots and lines"
+ },
+ {
+  "a": "yw3epH8LiUs",
+  "b": "5l6I4Z-9xw8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same thumb and a similar last shot; different lines and shots at 1/4 and 1/2"
+ }
+]

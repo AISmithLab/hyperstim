@@ -1,0 +1,12 @@
+[
+ {"a": "uY_Ill3auPM", "b": "ztIO33CPYV0", "label": "same-song", "confidence": 0.45, "note": "same boy on orange emotions set; frames show different expressions and poses throughout"},
+ {"a": "CMcvSmwuAmQ", "b": "kqDsWVuLQik", "label": "re-skin", "confidence": 0.5, "note": "same girl dance on farm set, 1/4 identical; 1/2 close-up face replaced by medium shot"},
+ {"a": "wUyBovyT9qs", "b": "kqDsWVuLQik", "label": "re-upload", "confidence": 0.65, "note": "same girl dance short, frames match at all points; only title changed"},
+ {"a": "FuRIy2iIS5k", "b": "Wjdn9YCGT40", "label": "re-skin", "confidence": 0.5, "note": "same short, 1/2 and 3/4 identical; 1/4 sheep shot replaced by robot bunny with car"},
+ {"a": "FEwnXl4yirY", "b": "aicC-KFbvV4", "label": "same-song", "confidence": 0.6, "note": "boo boo song; different lead child, sets and shots, different lengths"},
+ {"a": "cEXxL8DR1Kg", "b": "r_fOrw-r-E8", "label": "re-skin", "confidence": 0.5, "note": "1/2 pink robot and 3/4 boy shots identical; 1/4 boy on bike replaced by boy waving"},
+ {"a": "BjXdZ4MwSPY", "b": "6_GMahP5bk8", "label": "same-song", "confidence": 0.45, "note": "farmer boy shot shared at 1/2; other verses differ (door, horse vs butterfly, robot animal)"},
+ {"a": "JY3zhDZOAG0", "b": "wcBrAqoLjsI", "label": "re-skin", "confidence": 0.5, "note": "1/2 pink elephant robot and 3/4 bookshelf identical; 1/4 boy at shelf replaced by boy on floor"},
+ {"a": "wUyBovyT9qs", "b": "CMcvSmwuAmQ", "label": "re-skin", "confidence": 0.5, "note": "same girl dance on farm set, 1/4 and 3/4 match; 1/2 medium shot replaced by close-up face"},
+ {"a": "wUyBovyT9qs", "b": "qohs9Xls2yw", "label": "re-upload", "confidence": 0.45, "note": "same girl dance frames at 1/4 and 1/2, 3/4 pose slightly differs; new close-up thumbnail, title says Guli Guli"}
+]

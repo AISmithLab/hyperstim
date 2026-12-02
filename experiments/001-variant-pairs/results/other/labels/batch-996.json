@@ -1,0 +1,12 @@
+[
+ {"a": "vNW8VS63kKs", "b": "uyW1CapbReg", "label": "re-upload", "confidence": 0.6, "note": "thumb, 1/4 and 1/2 frames identical, 1s shorter; 3/4 frame differs, possibly a small cut"},
+ {"a": "WARoceCVmxo", "b": "jIhyddz_tXI", "label": "same-template", "confidence": 0.9, "note": "guess-the-character template, different character and set"},
+ {"a": "jIhyddz_tXI", "b": "jtYmZJd5qw8", "label": "same-template", "confidence": 0.9, "note": "guess-the-character template, different character and set"},
+ {"a": "qAch1rNiG74", "b": "gnN9L9575RY", "label": "same-template", "confidence": 0.7, "note": "different full episodes of the same series"},
+ {"a": "NgT32rcsO2A", "b": "EPH2WRydry4", "label": "re-upload", "confidence": 0.85, "note": "all frames identical, new title, 1s shorter"},
+ {"a": "NgT32rcsO2A", "b": "Q4GdJ_hwr38", "label": "unrelated", "confidence": 0.8, "note": "different cake shorts, different shots"},
+ {"a": "MqPJaeiT8Mw", "b": "BsZ_1tbSOAA", "label": "same-template", "confidence": 0.8, "note": "different episodes of the same series"},
+ {"a": "geYaYNOaTk8", "b": "6n8ylVGXgps", "label": "unrelated", "confidence": 0.8, "note": "different scenes and content"},
+ {"a": "Xaq5TpIVC_o", "b": "Q4GdJ_hwr38", "label": "re-upload", "confidence": 0.85, "note": "all frames identical, new title, 1s shorter"},
+ {"a": "JLEjMibqqzs", "b": "NsTSVYhjLp0", "label": "unrelated", "confidence": 0.8, "note": "different scenes: school vs dentist"}
+]

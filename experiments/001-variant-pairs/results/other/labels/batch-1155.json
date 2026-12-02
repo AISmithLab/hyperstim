@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-Crr-8AA7EI",
+  "b": "h_D5ctFeHjU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different counting vehicle songs, different animation on same Gecko's Garage set"
+ },
+ {
+  "a": "YJlIhg_B4BQ",
+  "b": "_vIn5HKYXNc",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "same baby truck finger family shots, trucks repainted rainbow; some frames differ in background"
+ },
+ {
+  "a": "k-BNzvpCTvc",
+  "b": "0_E3AmhYWlU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ },
+ {
+  "a": "_sVa6b2TrEY",
+  "b": "yECdZPXNK0I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ },
+ {
+  "a": "L8CIIbvTfSM",
+  "b": "IWuitqJTTMg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ },
+ {
+  "a": "XF2tKjDCI1w",
+  "b": "vnCStAjiRDQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different train songs, different animation and sets"
+ },
+ {
+  "a": "BBnmtrF8-HU",
+  "b": "CYdR8Rrhwg0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "similar counting trucks song, frames show different shots"
+ },
+ {
+  "a": "IWuitqJTTMg",
+  "b": "wzUWzj0N450",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes of the same series; different scenes"
+ },
+ {
+  "a": "p2_3rhU68rI",
+  "b": "ZwFTXQGFlUc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same song; 1/2 and 3/4 frames identical, 1/4 swaps animated farm shot for live-action Blippi"
+ },
+ {
+  "a": "h_D5ctFeHjU",
+  "b": "GrwzY3Hjhog",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a long compilation likely containing the buses song"
+ }
+]

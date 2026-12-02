@@ -1,0 +1,72 @@
+[
+ {
+  "a": "XH_2MRxlTiE",
+  "b": "jGUQUPcoq3c",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same cowgirl characters and farm set, different shots and scenes"
+ },
+ {
+  "a": "4xlTAQ7KVQc",
+  "b": "kKDIr5MGdcI",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "1/2 and 3/4 identical, B adds corner logo; 1/4 slightly different moment of same scene"
+ },
+ {
+  "a": "G65_ckAwRAU",
+  "b": "4hiwnrof2wc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same princess characters, different outfits, set and shots"
+ },
+ {
+  "a": "XxMVb5Mqfx4",
+  "b": "WLKzXjPcbuY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different songs (carnival vs superhero), different shots"
+ },
+ {
+  "a": "iMTWwiAv3n8",
+  "b": "waGQmdbiHVU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title changed"
+ },
+ {
+  "a": "7BElGs3rDvA",
+  "b": "6obxh79Id8E",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "both birthday songs, different animation (dino party vs pink party)"
+ },
+ {
+  "a": "u0-BqvQ9klo",
+  "b": "EHtjJJ3dIOA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail scene and 1/2 frame, 1/4 and 3/4 show different shots; possibly reordered cut"
+ },
+ {
+  "a": "pGrHeddoH3s",
+  "b": "acOxdXYMsx8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series of dance shorts, different characters, outfits and sets"
+ },
+ {
+  "a": "R1S54XFsciw",
+  "b": "xMA3fOntLzo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different adventures (egg vs underwater), different shots"
+ },
+ {
+  "a": "yh5YE5kk2CM",
+  "b": "aePBY1VFsEc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames and lyrics identical, B adds corner logo; new thumbnail"
+ }
+]

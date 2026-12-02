@@ -1,0 +1,16 @@
+[
+ {
+  "a": "hN0wzv2SBUY",
+  "b": "MEJ4Se_TSNA",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same dance song, different footage and performer"
+ },
+ {
+  "a": "vGMvJ3ST96w",
+  "b": "XqVGutl7WbQ",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "different songs: excavator vs space-center footage"
+ }
+]

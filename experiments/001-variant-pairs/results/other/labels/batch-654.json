@@ -1,0 +1,30 @@
+[
+ {
+  "a": "K1RrauLpi34",
+  "b": "sBTFPcPSJio",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Frames identical to the giraffe video; only gorilla thumbnail and title differ"
+ },
+ {
+  "a": "2ufDVoASyHs",
+  "b": "sBTFPcPSJio",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Frames identical to the giraffe video; only gorilla thumbnail and title differ"
+ },
+ {
+  "a": "lBSBxS0H9d8",
+  "b": "hupMeEp2IJs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Uppercase vs lowercase version: same party scene, kid face swapped (boy vs girl), different framing and bear shot"
+ },
+ {
+  "a": "gEJSRTr142Y",
+  "b": "Ekyz05RxdH8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same short, frames g, q, v identical; only title differs"
+ }
+]

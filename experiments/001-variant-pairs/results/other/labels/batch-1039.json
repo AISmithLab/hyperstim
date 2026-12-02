@@ -1,0 +1,72 @@
+[
+ {
+  "a": "k4swlceyJ6g",
+  "b": "Xaq5TpIVC_o",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "7OqJe_yPwWs",
+  "b": "Ta9k2MIj_FU",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "6eG56pa9Ev0",
+  "b": "2HHsslaCdtI",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "same title, but toy stop-motion cake making vs animated birthday scene"
+ },
+ {
+  "a": "RPPb811ydxA",
+  "b": "BsZ_1tbSOAA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes of the same series, shared look and end card"
+ },
+ {
+  "a": "zygaUouXTjc",
+  "b": "6eG56pa9Ev0",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "same title, but toy stop-motion cake making vs animated birthday scene"
+ },
+ {
+  "a": "AP0glKe-oPA",
+  "b": "NsTSVYhjLp0",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "both dentist shorts, different animation and scenes"
+ },
+ {
+  "a": "RPPb811ydxA",
+  "b": "3mcmOHFJhHk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes of the same series, shared look and end card"
+ },
+ {
+  "a": "MJDbNjYXKmw",
+  "b": "8Xa2S26P0tQ",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ },
+ {
+  "a": "-ZraK4-yvY4",
+  "b": "PmhNaA0EJik",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes of the same series, shared look and end card"
+ },
+ {
+  "a": "HBu76WJ-3LM",
+  "b": "SGasKyNNUlw",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different scenes and story"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "RbGkJjPinRU",
+  "b": "RZ1-mzu3SUo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a 12-minute compilation starting with the Meekah recycling song"
+ },
+ {
+  "a": "UNyQMnR97kg",
+  "b": "MEJ4Se_TSNA",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same Blippi dance song, newly filmed with different footage and performer"
+ },
+ {
+  "a": "8aW8L0mLcQs",
+  "b": "5CGUq_hugGc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "two different 18s teaser shorts for upcoming episodes"
+ },
+ {
+  "a": "31outbZrtpE",
+  "b": "u-FY-EzcwpQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different exercise songs with Blippi, different footage"
+ },
+ {
+  "a": "hN0wzv2SBUY",
+  "b": "UNyQMnR97kg",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same dance song, different footage"
+ },
+ {
+  "a": "WqzVdrMd8yY",
+  "b": "8oQ1Wpw_yEk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same monster truck footage; B adds number-graphic inserts"
+ },
+ {
+  "a": "pG0RBm4Jf5w",
+  "b": "2wtL36kCiJw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different performers and footage"
+ },
+ {
+  "a": "vXVTu95ovHE",
+  "b": "NOyCnnButwQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same months shots and graphics reordered; B adds new shots (snake)"
+ },
+ {
+  "a": "vGMvJ3ST96w",
+  "b": "ACAqwuaJcNk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same ball pit footage; B shorter and adds a counting insert"
+ },
+ {
+  "a": "kpaEy-1XeVM",
+  "b": "JIwHofMKRSY",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, slight timing offset"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "md2wD4IoAJU",
+  "b": "LuGCkcxGIzs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "consecutive short clips of the same episode, different footage"
+ },
+ {
+  "a": "ZJQ1_p4L-2E",
+  "b": "0jgspajQT4s",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "consecutive short clips of the same episode, different footage"
+ },
+ {
+  "a": "8Lr9odVdKxs",
+  "b": "XMoRELW6X8o",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Sleeping Beauty clips, different parts of the story"
+ },
+ {
+  "a": "V82nPz2HCSU",
+  "b": "IloqfSi4uns",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Wonder Forest episodes"
+ },
+ {
+  "a": "2_NdeMR9m_g",
+  "b": "if8WtukjAbI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Ugly Duckling clips, different parts of the story"
+ },
+ {
+  "a": "g63rrQV3MEY",
+  "b": "-0lIGJHa45A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Sleeping Beauty clips, different parts of the story"
+ },
+ {
+  "a": "FILkPZemNUU",
+  "b": "odyloQUarZc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "consecutive short clips of the same episode, different footage"
+ },
+ {
+  "a": "odyloQUarZc",
+  "b": "gLBc3w_1vLE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Wonder Forest episodes"
+ },
+ {
+  "a": "0jgspajQT4s",
+  "b": "idQW73loHGs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "consecutive short clips of the same episode, different footage"
+ },
+ {
+  "a": "mtkPoRoKe1M",
+  "b": "md2wD4IoAJU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "consecutive short clips of the same episode, different footage"
+ }
+]

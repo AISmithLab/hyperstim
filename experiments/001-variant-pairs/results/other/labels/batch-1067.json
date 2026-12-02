@@ -1,0 +1,51 @@
+[
+ {
+  "a": "R5G16UxAgog",
+  "b": "9j4Y5EYlJwg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro and set, different pose and animals"
+ },
+ {
+  "a": "y9vNkBBaOvg",
+  "b": "jDvHinRqU9o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro and set, different pose and animals"
+ },
+ {
+  "a": "cgwc32XHPMo",
+  "b": "4hea0bT-nvE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two Christmas yoga shorts, same host in Santa hat, different poses"
+ },
+ {
+  "a": "gdmD4xWdP_I",
+  "b": "9j4Y5EYlJwg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro and set, different pose and animals"
+ },
+ {
+  "a": "w7oUt5jUTNU",
+  "b": "gdmD4xWdP_I",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro and set, different pose and animals"
+ },
+ {
+  "a": "gdmD4xWdP_I",
+  "b": "F_WC2bFxe5c",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro and set, different pose and animals"
+ },
+ {
+  "a": "R5G16UxAgog",
+  "b": "RIu6AYPwMe4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro and set, different pose and animals"
+ }
+]

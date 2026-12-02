@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uLpMj0o9_ms",
+  "b": "wqXIgTOJ3Vs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same short"
+ },
+ {
+  "a": "-kzMMzKbnH4",
+  "b": "JecN3i6t6rs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different shorts, same series"
+ },
+ {
+  "a": "E0pZFLUfat8",
+  "b": "aNnwdwtQMBA",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same short"
+ },
+ {
+  "a": "oQOjVF00t_M",
+  "b": "arJFJpQAJ3o",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same short"
+ },
+ {
+  "a": "bBB6432lKyE",
+  "b": "arJFJpQAJ3o",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same short"
+ },
+ {
+  "a": "vsfDPzrQmx0",
+  "b": "0Sl1AbVefRM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same short"
+ },
+ {
+  "a": "TzTt_bk1OGo",
+  "b": "yfLcl2_igZU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short, one shot at 1/4 differs"
+ },
+ {
+  "a": "TzTt_bk1OGo",
+  "b": "wqXIgTOJ3Vs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same short"
+ },
+ {
+  "a": "iYPxWKkpLrw",
+  "b": "g747vrvU9nA",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same short"
+ },
+ {
+  "a": "oQOjVF00t_M",
+  "b": "YIrUoIJFGBE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same short, one shot at 1/2 differs"
+ }
+]

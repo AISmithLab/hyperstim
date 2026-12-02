@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ilC0eJvBxN0",
+  "b": "Sw9CerUiaW8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same shaker set and outfit, different follow-along instructions (Stop/Go vs Low/Shake); live action, not animation."
+ },
+ {
+  "a": "aplkVfReuiA",
+  "b": "2v_TmA7RAxk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "My Happy Song sung low vs faster; separate live-action takes."
+ },
+ {
+  "a": "bedf612doaE",
+  "b": "v0iIDt8tRoU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Ball pit puppet episodes, count to 10 vs count to 20; different shots."
+ },
+ {
+  "a": "b_3ZBMame88",
+  "b": "jmDPpjUmPEs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Caitie's Questions shorts; different kids answering different questions."
+ },
+ {
+  "a": "x0-2mwvdWQQ",
+  "b": "bzGPXsLnteY",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Ball pit puppet episodes, ABCs vs mixed topics; different shots."
+ },
+ {
+  "a": "v0iIDt8tRoU",
+  "b": "kQlyEGfJEIQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Ball pit puppet episodes, numbers vs shapes; different shots."
+ },
+ {
+  "a": "YEFNkMc6ZyQ",
+  "b": "2v_TmA7RAxk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "My Happy Song sung high vs faster; separate live-action takes."
+ },
+ {
+  "a": "EdD45vZYMDM",
+  "b": "b_3ZBMame88",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Caitie's Questions shorts; one shared boy shot but different questions and answers."
+ },
+ {
+  "a": "ELsOG0hvYVY",
+  "b": "D-zraGn6Pk4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Ball pit colors episodes, different colors and shots."
+ },
+ {
+  "a": "kQlyEGfJEIQ",
+  "b": "nwTW0Du4XiA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Ball pit puppet episodes, shapes vs alphabet; different shots."
+ }
+]

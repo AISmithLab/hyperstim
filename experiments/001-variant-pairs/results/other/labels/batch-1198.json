@@ -1,0 +1,58 @@
+[
+ {
+  "a": "qzqA0Ulbsec",
+  "b": "gS8kYVBJB5I",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "both include Balloons episode but frames differ; different compilations"
+ },
+ {
+  "a": "tFQa902nX9k",
+  "b": "NKcl1rilcHw",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "share Maisy-with-panda shot at 1/2; other frames differ"
+ },
+ {
+  "a": "PF_Gog_hudA",
+  "b": "NKcl1rilcHw",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Knock Knock compilations, frames differ"
+ },
+ {
+  "a": "PF_Gog_hudA",
+  "b": "kisaEBRF1y4",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "slide scene shared at different moments, other frames differ"
+ },
+ {
+  "a": "qzqA0Ulbsec",
+  "b": "kB3Y406L-OI",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "both include Balloons episode but frames differ; different compilations"
+ },
+ {
+  "a": "tFQa902nX9k",
+  "b": "kisaEBRF1y4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same slide and panda shots at 1/4, 1/2; B ~20 s shorter, 3/4 beach moment differs"
+ },
+ {
+  "a": "PF_Gog_hudA",
+  "b": "tFQa902nX9k",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "slide and beach shots shared at 1/4, 3/4 (different moments); 1/2 differs"
+ },
+ {
+  "a": "gS8kYVBJB5I",
+  "b": "xOcfntbdNlY",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same guitar shot at 3/4, earlier Balloons scenes differ; maybe reordered"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "e2BbxgyKwM4",
+  "b": "1nX-FRU2k7I",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same title and length; nothing visibly changed"
+ },
+ {
+  "a": "Rzys8iHCQzw",
+  "b": "C6n_OtBBwXs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same title and length; nothing visibly changed"
+ },
+ {
+  "a": "iW6x-AqAycg",
+  "b": "VEai38l6vxU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same title and length; nothing visibly changed"
+ },
+ {
+  "a": "fIxtbASLkwA",
+  "b": "xobKptxTt3I",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same title and length; nothing visibly changed"
+ },
+ {
+  "a": "kqAp55vPmuY",
+  "b": "rR2xFHMjvKk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same title and length; nothing visibly changed"
+ },
+ {
+  "a": "MiIIjJN1Jt8",
+  "b": "kDoQS2AZm1k",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same Wheels on the Bus shots and layout, bus recolored yellow to pink; poses slightly differ, 5 s longer; measure"
+ },
+ {
+  "a": "0E22p1sbBIs",
+  "b": "l1ibPgBbQyQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same ABC song frames at 1/4, 1/2, 3/4; only thumbnail differs"
+ },
+ {
+  "a": "0wimPpLDfdo",
+  "b": "Q-QXM_Ow9ew",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same swimming song and set, but different shots at every position"
+ },
+ {
+  "a": "Js1iqcM4fes",
+  "b": "iDHMp-6ThYw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames at all positions, same title and length; nothing visibly changed"
+ },
+ {
+  "a": "98N3MO0umZI",
+  "b": "-h6g9kXfa1Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at all positions, same length; only title wording changed"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cag2_U-L1Oo",
+  "b": "jGEpa8UwrCw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Bingo video, identical frames and length; only thumbnail and title punctuation differ"
+ },
+ {
+  "a": "go8x0fvPfWU",
+  "b": "2n71aeUwsdA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same shots and length, new thumbnail; lyric caption at 1/2 differs, maybe slight timing shift"
+ },
+ {
+  "a": "QC3HQEsUiUw",
+  "b": "2n71aeUwsdA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same shots and length, new thumbnail; lyric caption at 1/2 differs, maybe slight timing shift"
+ },
+ {
+  "a": "Ey97bxm1g5E",
+  "b": "TJdNBG-RgKE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Row Your Boat ant video, identical frames and length; new thumbnail"
+ },
+ {
+  "a": "MLnbwfsFZSE",
+  "b": "28YoU5gHD0s",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 3/4 identical; at 1/2 A counts up (4) while B counts down (3): verses possibly reordered"
+ },
+ {
+  "a": "W3XSrmswi4g",
+  "b": "FB2oNy25YPc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same frog song set and length but frames at 1/4, 1/2, 3/4 show different moments: shots reordered or swapped"
+ },
+ {
+  "a": "unxIP1C5gj8",
+  "b": "JskuaixnLuI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Ball Game video, identical frames and length; new thumbnail"
+ },
+ {
+  "a": "a6ng_L1a8T8",
+  "b": "W3XSrmswi4g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Speckled Frogs video, identical frames and length; new thumbnail"
+ },
+ {
+  "a": "JskuaixnLuI",
+  "b": "ceLVB8qbHG0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same Ball Game video, identical frames and length; new thumbnail"
+ },
+ {
+  "a": "o6Or-yAMbZw",
+  "b": "Fr0fPkP6om8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length, 1/4 and 3/4 identical; at 1/2 a different JJ shot under the same lyric"
+ }
+]

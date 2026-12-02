@@ -1,0 +1,72 @@
+[
+ {
+  "a": "VIzr8UUTgz0",
+  "b": "vnCStAjiRDQ",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "color train vs shapes train; different songs, characters and look"
+ },
+ {
+  "a": "ruNyPq7ZsvY",
+  "b": "41PpUHxVg_E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories and shots"
+ },
+ {
+  "a": "9wFuTWKmiSA",
+  "b": "uDTMzMA5Rgs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dr Poppy's Pet Rescue episodes, different animals"
+ },
+ {
+  "a": "aomdqSMh5Wk",
+  "b": "gCeWE1OUc6U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories and shots"
+ },
+ {
+  "a": "2ifcLTiE7fE",
+  "b": "lpbHGs2Qooc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Halloween baby truck vs Blippi baby truck dance; different shots"
+ },
+ {
+  "a": "k-BNzvpCTvc",
+  "b": "ioMz9rWXY2Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "baby truck birthday vs recycling truck song; different shots"
+ },
+ {
+  "a": "TONsXtwWT34",
+  "b": "kgSzGNjHbSE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dr Poppy's Pet Rescue episodes, different animals"
+ },
+ {
+  "a": "zSXGjEtVCVU",
+  "b": "41PpUHxVg_E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories and shots"
+ },
+ {
+  "a": "TRdWn6eOpck",
+  "b": "YaZ8JToWzjE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi baby truck song vs Halloween truck song at night; no matching shots seen"
+ },
+ {
+  "a": "2JxpqcOwVpI",
+  "b": "kgSzGNjHbSE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dr Poppy's Pet Rescue episodes, different animals"
+ }
+]

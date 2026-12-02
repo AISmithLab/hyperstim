@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-0p3qFouF4E",
+  "b": "dMLoRzDjPWE",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same popsicle-face craft footage and overlays in matching frames; only title differs"
+ },
+ {
+  "a": "EVXbs35BcJ0",
+  "b": "vJK0vC41_U4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same jewel counting with princess overlay"
+ },
+ {
+  "a": "KLRFNsilQf4",
+  "b": "0NQ_Qahw8xM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical mermaid craft frames"
+ },
+ {
+  "a": "kQFlyuh8jYE",
+  "b": "lg7YvQZpnYM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical playdoh shape frames"
+ },
+ {
+  "a": "zLT1YkMvUeE",
+  "b": "OIHoG20ykO8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same ice cream tower footage, but the animated character overlay switched boy to girl in some shots and number captions dropped"
+ },
+ {
+  "a": "wrc4VPGjfdw",
+  "b": "q3bbgELHWoU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same crochet doll footage and character, but frames at 1/2 and 3/4 show different moments; possibly reordered"
+ },
+ {
+  "a": "IzgihJ9wf6U",
+  "b": "Ng3g1MI2Kog",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical fashion show frames; only title differs"
+ },
+ {
+  "a": "Ng3g1MI2Kog",
+  "b": "3d1bqIl42ok",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same fashion show animation at 1/2 and 3/4, but B has a different live-action shot at 1/4"
+ },
+ {
+  "a": "PcxpCcOlplw",
+  "b": "kuDuG4Rt8FI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same animation and captions; only the thumbnail differs"
+ },
+ {
+  "a": "JvOe6ADIfgI",
+  "b": "94bnXac-IQg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same popsicle-stick puzzle setup, but a different picture on the puzzle (face vs lollipop)"
+ }
+]

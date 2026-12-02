@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MBnG15w3IxA",
+  "b": "81WUyp6_6VQ",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same scenes (donkey, Pato umbrella, hens and chicks), slight timing offset; new title and thumbnail"
+ },
+ {
+  "a": "czVBx3kGy4A",
+  "b": "aeuT7pFsgJQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "S2LH5niXrGI",
+  "b": "ZUrckqZmOeA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames; new thumbnail, 2 s longer"
+ },
+ {
+  "a": "wiIdTSQLgFA",
+  "b": "9oEPcFR26Ww",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song; purple letter shot appears at different points, other shots differ; possibly reordered cut"
+ },
+ {
+  "a": "b4_-hXluqJU",
+  "b": "1oEetiZu9y8",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different songs and animation (aliens doctor vs birds nest)"
+ },
+ {
+  "a": "H8G2HlIIAkU",
+  "b": "pZ8kLZ4Tths",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs and animation"
+ },
+ {
+  "a": "NLwtfCJxPOA",
+  "b": "Afn8l_N2wrg",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shorts footage; blurred side fill instead of black bars, different title"
+ },
+ {
+  "a": "qx-FhyQjnpE",
+  "b": "1oEetiZu9y8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames (nest, birds); new thumbnail, 2 s longer"
+ },
+ {
+  "a": "R3SnsHR9RZ8",
+  "b": "OuSQC8W_i8c",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "frames look identical despite different number titles"
+ },
+ {
+  "a": "1oEetiZu9y8",
+  "b": "AzHtjRMHb4Q",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different songs and animation (birds vs aliens)"
+ }
+]

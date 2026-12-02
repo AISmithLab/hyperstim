@@ -1,0 +1,12 @@
+[
+{"a":"Zsg9-mo6WuE","b":"Ds-fuacBLwQ","label":"re-edit","confidence":0.55,"note":"same live-action egg-opening footage and end card; B trimmed shorter, channel intro left out"},
+{"a":"OoMONAVtcDw","b":"G6-0yd8WAQ0","label":"shared-segments","confidence":0.7,"note":"B is a longer compilation adding a castle video to the same toy house footage"},
+{"a":"k6z4WrMo6nI","b":"HrxYILFeF-k","label":"re-edit","confidence":0.55,"note":"same toy bee footage, B cut shorter with a child segment added"},
+{"a":"w8OcCAJLAwE","b":"Huzhz8wahdk","label":"shared-segments","confidence":0.65,"note":"B is a long compilation adding toy farm footage to the zoo video"},
+{"a":"z4MCaTh6iBI","b":"LlwoWpvVpa4","label":"shared-segments","confidence":0.65,"note":"B is a longer compilation adding a shopping mall video"},
+{"a":"MdClLhoH9tc","b":"s9wMwTTq7DA","label":"shared-segments","confidence":0.65,"note":"B adds a car puzzle video to the pizza footage"},
+{"a":"NrSrdkgAGDM","b":"NXh8zjoOSis","label":"shared-segments","confidence":0.6,"note":"shared barn/cow footage; B much longer with locking barn toy"},
+{"a":"ivxNOxzRUb0","b":"NpOn1QRiyTE","label":"shared-segments","confidence":0.7,"note":"B compiles parts 1 and 2; this is part 2"},
+{"a":"aLMX6UnzUg4","b":"NpOn1QRiyTE","label":"shared-segments","confidence":0.7,"note":"B compiles parts 1 and 2; this is part 1"},
+{"a":"_7IACs3F1RY","b":"PdKiPUCcUO4","label":"re-edit","confidence":0.55,"note":"same title and toy footage, B cut to two thirds the length"}
+]

@@ -1,0 +1,12 @@
+[
+ {"a": "1upP9ad0SC0", "b": "-nWetJZRE70", "label": "same-template", "confidence": 0.5, "note": "Game playthrough, same challenge title, different thumbnails and lengths; frames mostly loading screens, likely separate playthroughs"},
+ {"a": "03Maly1zLiI", "b": "-nWetJZRE70", "label": "same-template", "confidence": 0.5, "note": "Same game challenge, different lengths and thumbnails; only loading screens and menus visible, likely separate playthroughs"},
+ {"a": "8xjG4sPuu_s", "b": "kJIREdZ_SW8", "label": "re-upload", "confidence": 0.7, "note": "Same game footage, same length, same 33-point game over at 1/2 and gameplay at 3/4; only thumbnail differs"},
+ {"a": "RkhMQo6D4vw", "b": "kJIREdZ_SW8", "label": "same-template", "confidence": 0.5, "note": "Same game and length, but 3/4 frame differs (39-point game over vs gameplay); likely another playthrough"},
+ {"a": "03Maly1zLiI", "b": "s2IDuq0RnlA", "label": "re-upload", "confidence": 0.5, "note": "Same challenge and exact length; loading screens alike, menu at 3/4 scrolled differently; uncertain"},
+ {"a": "bnq1AKRBd6Y", "b": "laARb_OtAs0", "label": "same-template", "confidence": 0.8, "note": "Same game, different Megazord challenges and gameplay"},
+ {"a": "NCmjXg_vEz4", "b": "1upP9ad0SC0", "label": "same-template", "confidence": 0.8, "note": "Same game, different challenges (Vast and Furious vs Critter Control)"},
+ {"a": "wL9-CRq9y40", "b": "-1YfLK4rj5A", "label": "same-template", "confidence": 0.8, "note": "Same game, different challenges and ranger gameplay"},
+ {"a": "NCmjXg_vEz4", "b": "HOTA5oKpX1M", "label": "same-template", "confidence": 0.8, "note": "Same game, different Megazord challenges"},
+ {"a": "H2OGeQm0De8", "b": "MJzjlQjcuqc", "label": "same-template", "confidence": 0.5, "note": "Same challenge, different lengths, intros and frames; likely separate playthroughs of the same level"}
+]

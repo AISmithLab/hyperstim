@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZBp-sa_t9bw",
+  "b": "UIZ0qG7r1Po",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 frames identical, 1 s shorter; 1/4 frame a different shot, maybe small trim or swap"
+ },
+ {
+  "a": "cUPFvh6wL7g",
+  "b": "Wnldsjj3JMI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song title and exact length, but every sampled frame is a different scene and caption"
+ },
+ {
+  "a": "smgvZ_ktI8E",
+  "b": "3_LjezcNps8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, new thumbnail"
+ },
+ {
+  "a": "yaDqsS-fzGY",
+  "b": "fsBJkwSlJVw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, 1 s shorter, retitled Angry Shark Dance with new thumbnail"
+ },
+ {
+  "a": "-3kffZ-hSN8",
+  "b": "_eDw4ZROVjk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shorts, same length; 1/2 and 3/4 identical, 1/4 shot differs (sweating baby vs bird); retitled January"
+ },
+ {
+  "a": "DYKydjqknWE",
+  "b": "ohlsnTuedvM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, new thumbnail and title"
+ },
+ {
+  "a": "GsuoiP2OCAQ",
+  "b": "X9s3FqYxNAc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, new thumbnail and title"
+ },
+ {
+  "a": "O3MxU3KzMG0",
+  "b": "qMuTFEMwt7Q",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same length; 1/4 and 1/2 identical, 3/4 shot differs (parents vs shark-hood baby), maybe sampling offset"
+ },
+ {
+  "a": "WKUoMRbr7O8",
+  "b": "IhiFe7Ng71w",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length, new thumbnail"
+ },
+ {
+  "a": "kEJaNmGEx6o",
+  "b": "faUpeoC5M_M",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same length; 1/2 and 3/4 identical, 1/4 shot differs (crib vs mom holding baby), maybe sampling offset"
+ }
+]

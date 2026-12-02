@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LGqfwrWyFf8",
+  "b": "sUb0CE6z0js",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B is a 23-min compilation; candy-bowl shots of A's song appear to recur in it"
+ },
+ {
+  "a": "N_oi26L_QfI",
+  "b": "5rgdqZvzHuY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same bedtime song, A shows bed scenes, B mostly different hippo close-ups"
+ },
+ {
+  "a": "3SrVVHsVSvI",
+  "b": "l4NhRWAo5Qo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same set and lollipop shot, same length; foods on plate differ at matching times; maybe reordered shots"
+ },
+ {
+  "a": "JGQO8dXG-Ko",
+  "b": "NMaUof7WPVg",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different good-habits shorts with shared characters"
+ },
+ {
+  "a": "AN8ewzD12r8",
+  "b": "LihARYwPx0E",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a 22-min compilation that likely contains the camping Ten in the Bed song"
+ },
+ {
+  "a": "nTl1ASlzLD0",
+  "b": "Xy-bpo_ohMM",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "same red shark shot; B is an 18-min compilation including the color sharks song"
+ },
+ {
+  "a": "TYRaaVrZ3hI",
+  "b": "41pFT_DGDSE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same 31s short, same shots (line-up, crown, ice cream machine); title words swapped"
+ },
+ {
+  "a": "ifvCEkr2--k",
+  "b": "OcLaiXuAiww",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different safety shorts, different scenes"
+ },
+ {
+  "a": "bmGNlauKJcM",
+  "b": "jequmTivJCs",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different shorts: donut thief vs color donuts, different shots"
+ },
+ {
+  "a": "rIOuRQGxYsY",
+  "b": "smlLAC3hggU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same title and topic, but different shots (cat and balls vs germ dial and candy bowl)"
+ }
+]

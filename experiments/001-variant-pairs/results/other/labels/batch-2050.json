@@ -1,0 +1,44 @@
+[
+ {
+  "a": "oRsP8eFvPLY",
+  "b": "06NcPLY-BvM",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same animation, karaoke lyrics added in place of small subtitle bar"
+ },
+ {
+  "a": "663sNthmC3k",
+  "b": "ZHTDpgjaRMI",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same puppet animation, karaoke lyric captions version"
+ },
+ {
+  "a": "De0F2h87ykI",
+  "b": "ubjcSDg_Dik",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same animation, karaoke lyric captions version; frames at different moments"
+ },
+ {
+  "a": "M5uVJ5M0ULM",
+  "b": "tPuV3KV3XLo",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same puppet animation, karaoke lyric captions version"
+ },
+ {
+  "a": "Zf8YiKFfPb8",
+  "b": "kD4RGH9ktAY",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same animation, karaoke lyric captions version"
+ },
+ {
+  "a": "ITZMy-TQ5vs",
+  "b": "K57DYmM4CDE",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same animation, karaoke lyrics; 3/4 frame of B a different card"
+ }
+]

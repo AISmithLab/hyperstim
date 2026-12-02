@@ -1,0 +1,23 @@
+[
+ {
+  "a": "yAHBMxUJyuQ",
+  "b": "WrzX2wtqmFg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same cake pop frames and end screen; candy vs lollipop title only"
+ },
+ {
+  "a": "IxOs-0KUoe4",
+  "b": "Wuav6ZmLOZQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same dancing machine and finger, hearts/stars instead of balls; motion match unclear"
+ },
+ {
+  "a": "zPioYNIt_0c",
+  "b": "Wuav6ZmLOZQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same machine and ball layout, space background and other ball colors; 42s vs 60s"
+ }
+]

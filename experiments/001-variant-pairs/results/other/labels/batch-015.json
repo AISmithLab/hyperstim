@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ujz5a3_4t4I",
+  "b": "P3Srp7hDpoE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same animation and shots; lyric version adds on-screen lyric captions, new title; otherwise unchanged"
+ },
+ {
+  "a": "HjwoRTvv6cg",
+  "b": "Lfbkdtl9xys",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same animation and shots; lyric version adds on-screen lyric captions, new title; otherwise unchanged"
+ },
+ {
+  "a": "b_piebii-nk",
+  "b": "wsnmZS_lE5E",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, thumbnail and title; same video uploaded again"
+ },
+ {
+  "a": "TroQZpI2IF4",
+  "b": "zE0J68nQz_8",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same animation and shots; lyric version adds on-screen lyric captions, new title; otherwise unchanged"
+ },
+ {
+  "a": "9NMXLiGObnc",
+  "b": "zE0J68nQz_8",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same animation and shots; lyric version adds on-screen lyric captions, new title; otherwise unchanged"
+ },
+ {
+  "a": "3WLsx3ZwRSU",
+  "b": "os2d_reSAec",
+  "label": "re-skin",
+  "confidence": 0.45,
+  "note": "same shots and length; lyric-video re-release, captions not visible in sampled frames; 3/4 frames show different moments"
+ },
+ {
+  "a": "9ZVPBKgLWDo",
+  "b": "h4clWomuLWM",
+  "label": "re-skin",
+  "confidence": 0.45,
+  "note": "same lollipop-stage shots and length; lyric-video re-release with a different intro scene"
+ },
+ {
+  "a": "gRkjtOEPLus",
+  "b": "Ef_beslEJjc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same animation and shots; lyric version adds on-screen lyric captions, new title; otherwise unchanged"
+ },
+ {
+  "a": "kFjQD5ywj8k",
+  "b": "P3Srp7hDpoE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same animation and shots; lyric version adds on-screen lyric captions, new title; otherwise unchanged"
+ },
+ {
+  "a": "UxDuUMgsRS4",
+  "b": "h4clWomuLWM",
+  "label": "re-skin",
+  "confidence": 0.45,
+  "note": "same lollipop-stage shots and length; lyric-video re-release with a different intro scene"
+ }
+]

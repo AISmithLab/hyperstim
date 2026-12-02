@@ -1,0 +1,72 @@
+[
+ {
+  "a": "i0FKcGewoWQ",
+  "b": "A0bihKDg58w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "pC1ApsWKRcU",
+  "b": "5VgnapKde14",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "brush teeth topic, different scenes"
+ },
+ {
+  "a": "93MeB6laPxc",
+  "b": "bNae2w2-HSs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "pizza sharing topic, different scenes"
+ },
+ {
+  "a": "9BaIWV8WGhY",
+  "b": "i0FKcGewoWQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "potty topic, different scenes"
+ },
+ {
+  "a": "zBvie-zaiBM",
+  "b": "i0FKcGewoWQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Choose the Right series, different content"
+ },
+ {
+  "a": "Ore5vJVJyPI",
+  "b": "5VgnapKde14",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "brush teeth topic, different scenes"
+ },
+ {
+  "a": "nI3d6bWOSno",
+  "b": "bNae2w2-HSs",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "pizza sharing topic, different scenes"
+ },
+ {
+  "a": "Zk93XmGSRes",
+  "b": "5VgnapKde14",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "3/4 brushing close-up looks shared, rest different"
+ },
+ {
+  "a": "nI3d6bWOSno",
+  "b": "90i_EP5uYMA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "sharing series, different content"
+ },
+ {
+  "a": "ANks5JBeEeg",
+  "b": "AuRJWU4PPIU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "road safety topic, different scenes"
+ }
+]

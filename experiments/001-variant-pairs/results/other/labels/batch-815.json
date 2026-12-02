@@ -1,0 +1,72 @@
+[
+ {
+  "a": "d0T-a2xsORs",
+  "b": "ZlGoDTZZqQM",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is a 15-min compilation starting with A's song; other frames are different songs"
+ },
+ {
+  "a": "KZf5xIX3UCc",
+  "b": "HNazIw40HzQ",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same clown cha-cha song; A is 3D animation, B is live action with real performers"
+ },
+ {
+  "a": "btOCXTR7yLc",
+  "b": "FAq5-eUcTmY",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same song; middle shot same layout (three kids holding grapes, carrot), 3D in A vs 2D in B; other frames differ"
+ },
+ {
+  "a": "6hyhbNVrRrw",
+  "b": "5gmZPGPj2iU",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same fruit song; A is live-action dance, B is 3D baby animation"
+ },
+ {
+  "a": "P6ynNO-oJ3E",
+  "b": "Nqr72NsME4w",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 10-min compilation built around A's karate song; other frames are other songs"
+ },
+ {
+  "a": "fNOIbzQ09bY",
+  "b": "nG2g8y1Xf2w",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "B is a 9-min compilation starting with A's Princess Lya-Lya song; same thumbnail and opening scene"
+ },
+ {
+  "a": "FAq5-eUcTmY",
+  "b": "5gmZPGPj2iU",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same fruit song, similar lemon and grapes setups; 2D cartoon vs 3D babies, shot match unclear"
+ },
+ {
+  "a": "c-JCGUreuYc",
+  "b": "KH3NtHPvGCk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same brush-your-teeth short, live action; different shots and cast in each version"
+ },
+ {
+  "a": "7baaaNqNs-g",
+  "b": "vjWKGUrGvgI",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 10-min compilation with A's rescue song first; later frames are other songs"
+ },
+ {
+  "a": "BEmJO0KXJjg",
+  "b": "kca-W1K9HFg",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 10-min compilation with A's police song first; later frames are other songs"
+ }
+]

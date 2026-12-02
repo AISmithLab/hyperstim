@@ -1,0 +1,65 @@
+[
+ {
+  "a": "Jt9X13aCjtM",
+  "b": "uNUE6SnnS5Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "8Qc9UHhuDlg",
+  "b": "ORHAhnBjzno",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "LPuYYtk4BYE",
+  "b": "j_Br2HFV5ko",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "2r8XqiPt32A",
+  "b": "ES-_i60z-Vs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "Eq9JGzG-Gp0",
+  "b": "L6RGhjCtPZ4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "xh7syiwalr8",
+  "b": "Jt9X13aCjtM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "kFDbOgCxwVw",
+  "b": "ES-_i60z-Vs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "xh7syiwalr8",
+  "b": "BTR-ZxKAE4U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ },
+ {
+  "a": "Jt9X13aCjtM",
+  "b": "BTR-ZxKAE4U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Curious George shorts, different content"
+ }
+]

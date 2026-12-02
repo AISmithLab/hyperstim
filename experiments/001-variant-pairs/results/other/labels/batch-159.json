@@ -1,0 +1,184 @@
+[
+ {
+  "a": "dKPlG6BozFQ",
+  "b": "hgjAKxgb2kk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Arty Party Shapes Dance editions: same shapes, set and end screen; different kids and dance shots"
+ },
+ {
+  "a": "13598gSw9eE",
+  "b": "pfwEIax-rk0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "dcUzIlDhfkE",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Arty Party Shapes Dance editions: same shapes, set and end screen; different kids and dance shots"
+ },
+ {
+  "a": "kOyf2kl2Vx4",
+  "b": "13598gSw9eE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "kOyf2kl2Vx4",
+  "b": "pfwEIax-rk0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "hWPoiKXNbYw",
+  "b": "O_ky0xSAXHw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "hWPoiKXNbYw",
+  "b": "kOyf2kl2Vx4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "RU5OdsvHvxU",
+  "b": "13598gSw9eE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "dKPlG6BozFQ",
+  "b": "9nhK8eO5Hm8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Arty Party Shapes Dance editions: same shapes, set and end screen; different kids and dance shots"
+ },
+ {
+  "a": "hWPoiKXNbYw",
+  "b": "RU5OdsvHvxU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "hWPoiKXNbYw",
+  "b": "13598gSw9eE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "kOyf2kl2Vx4",
+  "b": "O_ky0xSAXHw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "dKPlG6BozFQ",
+  "b": "zUvTK7S0lwQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Arty Party Shapes Dance editions: same shapes, set and end screen; different kids and dance shots"
+ },
+ {
+  "a": "hWPoiKXNbYw",
+  "b": "pfwEIax-rk0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "O_ky0xSAXHw",
+  "b": "13598gSw9eE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "kOyf2kl2Vx4",
+  "b": "RU5OdsvHvxU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "UlU2v0PkvFc",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Arty Party Shapes Dance editions: same shapes, set and end screen; different kids and dance shots"
+ },
+ {
+  "a": "O_ky0xSAXHw",
+  "b": "pfwEIax-rk0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "d7ko7EjFNtc",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Arty Party Shapes Dance editions: same shapes, set and end screen; different kids and dance shots"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Arty Party Shapes Dance editions: same shapes, set and end screen; different kids and dance shots"
+ },
+ {
+  "a": "6VJYEYFo8mY",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Arty Party Shapes Dance editions: same shapes, set and end screen; different kids and dance shots"
+ },
+ {
+  "a": "O_ky0xSAXHw",
+  "b": "RU5OdsvHvxU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "RU5OdsvHvxU",
+  "b": "pfwEIax-rk0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Hindi Shape Dance episodes: same shapes and set, different kids and pictures made"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "dKPlG6BozFQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Arty Party Shapes Dance editions: same shapes, set and end screen; different kids and dance shots"
+ },
+ {
+  "a": "dKPlG6BozFQ",
+  "b": "mY_1TWk89yc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same opening dance shot at 1/4 and same end screen; middle differs (Mister Maker dancing); may be a re-cut, check by download"
+ },
+ {
+  "a": "zUvTK7S0lwQ",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Arty Party Shapes Dance editions: same shapes, set and end screen; different kids and dance shots"
+ }
+]

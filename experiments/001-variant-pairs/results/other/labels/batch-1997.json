@@ -1,0 +1,30 @@
+[
+ {
+  "a": "Z-a2ILVX4Yc",
+  "b": "cgHCuG2c9xA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same don't-cry song, different animation (bath, toys and scenes redone)"
+ },
+ {
+  "a": "emvMGJgMdQQ",
+  "b": "VrMRZZvY7Bs",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "Same don't-cry song, different animation (animal version)"
+ },
+ {
+  "a": "XDK3VmgwfSU",
+  "b": "-MZy8FqUw9c",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Finger family song, different animation (lollipop version)"
+ },
+ {
+  "a": "XDK3VmgwfSU",
+  "b": "RbBxQvmyGdM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Finger family song, different animation (lollipop version)"
+ }
+]

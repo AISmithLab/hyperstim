@@ -1,0 +1,12 @@
+[
+ {"a": "15OpP69NNos", "b": "FAq5-eUcTmY", "label": "same-song", "confidence": 0.6, "note": "same fruit song, anime vs cartoon heroes; frames show different shots and poses"},
+ {"a": "fbczc_1HvhE", "b": "Z_hEP6fL6-I", "label": "re-skin", "confidence": 0.55, "note": "same drawings and layout (8-mouse board), adult performers replaced by Mini DB kids; likely re-shot, needs measuring"},
+ {"a": "Us8YIiF08hU", "b": "yfdxDWpq1cI", "label": "re-skin", "confidence": 0.6, "note": "same blue background, spoon and helicopter graphics, swaddled babies; performers replaced by puppets in some shots"},
+ {"a": "U21daU3majY", "b": "19Q-25lBW1Y", "label": "re-skin", "confidence": 0.6, "note": "same backgrounds (shark sea, purple paws, city fence), Mini DB kids replaced by Super Mini DB kids; likely re-shot"},
+ {"a": "rFG-7UaytJA", "b": "KZf5xIX3UCc", "label": "same-song", "confidence": 0.65, "note": "same Chicky song; live action vs 3D animated clowns, different shots"},
+ {"a": "JhiTgPiA3x0", "b": "nGtkncBdO0U", "label": "re-skin", "confidence": 0.5, "note": "same question-mark thumbnail concept, new kids; mid frames show different backgrounds, unclear how much is shared"},
+ {"a": "C2szf1cKZA4", "b": "wNcGOi7lJs0", "label": "re-upload", "confidence": 0.85, "note": "all four frames identical, only title changed"},
+ {"a": "L_SwcHbz2P0", "b": "Le_uMhh90aA", "label": "re-skin", "confidence": 0.6, "note": "same palm and orchard-fence sets and poses, Mini DB kids replaced by Super Mini DB kids"},
+ {"a": "KZf5xIX3UCc", "b": "J_aid5cj3Is", "label": "same-song", "confidence": 0.65, "note": "same Chicky song; 3D clowns vs live-action Mini DB kids, different shots"},
+ {"a": "LWSPNwNKuZg", "b": "A9quR4enVsA", "label": "re-edit", "confidence": 0.5, "note": "same blue hero puzzle shots at thumb and 1/2, other frames differ (red close-up, pink girl); possibly recut"}
+]

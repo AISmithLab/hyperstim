@@ -1,0 +1,72 @@
+[
+ {
+  "a": "bbBPcw91Lsk",
+  "b": "ZeUQlrKJSE8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "2gCqH5dw9t0",
+  "b": "jLoGX2SJrrY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same thumbnail and egg scenes; B is a 113s cut of the 306s video"
+ },
+ {
+  "a": "5xEoIO8bA0U",
+  "b": "5zhmTzRMbS4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, new thumbnail"
+ },
+ {
+  "a": "5AjO7Or4y4o",
+  "b": "TYSL3gz1WOI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "drawing series: pear vs orange"
+ },
+ {
+  "a": "LUUgMJnI-8s",
+  "b": "DQpMzivlx4U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same painted Om Nom shots; B adds Learn colors title card, different other shots"
+ },
+ {
+  "a": "mRoJEPurdMs",
+  "b": "tRFtAxAzWWc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, new thumbnail"
+ },
+ {
+  "a": "fDh3uLdoVBA",
+  "b": "JOhoOdEoH2k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different New Neighbors episodes"
+ },
+ {
+  "a": "9aWssuNOrp4",
+  "b": "YFZyVVamHHM",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same length, 1/2 and 3/4 identical; 1/4 differs slightly, new thumbnail"
+ },
+ {
+  "a": "AwgKgJF8jMo",
+  "b": "BHn8X1lbEH8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same-length compilation, frames at same positions differ; episodes likely reordered"
+ },
+ {
+  "a": "BvepW8eGHaM",
+  "b": "hg-1FlaK-xI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length, new thumbnail"
+ }
+]

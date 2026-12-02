@@ -1,0 +1,72 @@
+[
+ {
+  "a": "k_LwB8kixWE",
+  "b": "re6Gth0LmqQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same short, same length; three frames identical, 3/4 a slightly different moment of same scene"
+ },
+ {
+  "a": "X2a0J2x9vz4",
+  "b": "3MZUEEASDkM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Bobby the Bus short; all frames identical, new title"
+ },
+ {
+  "a": "WLvAN-bIf10",
+  "b": "bMTnYASl_0E",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Grandma short; all frames identical, new title"
+ },
+ {
+  "a": "l7XvW7PjOe4",
+  "b": "09pKvYyab_0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Dandy short; all frames identical, new title"
+ },
+ {
+  "a": "jkSbAKTk62k",
+  "b": "ml8kxe5w-uQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length, thumbnail and 1/2 identical; 1/4 and 3/4 different shots (kebab, green truck)"
+ },
+ {
+  "a": "QZTJkqQaqhM",
+  "b": "psKLp5wpebE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two visit episodes on the same template: fire truck vs recycling truck"
+ },
+ {
+  "a": "hIoRFJrFMVM",
+  "b": "PRMceeS9u30",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes with the same characters"
+ },
+ {
+  "a": "_HqRMXKDFes",
+  "b": "pRd30QfWmO8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes: Barry/Carrie buses vs Baby Truck"
+ },
+ {
+  "a": "S37-hYh7vLM",
+  "b": "Nkuu6hjkA-k",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same episode, same length; all three frames identical, only thumbnail and title changed"
+ },
+ {
+  "a": "bAbNqyfsIgI",
+  "b": "72rMQIeZIow",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Gecko's Garage episodes: Weasel sick vs Weasel's wheels"
+ }
+]

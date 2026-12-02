@@ -1,0 +1,44 @@
+[
+ {
+  "a": "gdmD4xWdP_I",
+  "b": "WKQS6YWAmRc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro, different poses."
+ },
+ {
+  "a": "51m_GH1cjBQ",
+  "b": "jDvHinRqU9o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro, different poses."
+ },
+ {
+  "a": "Gy76WZnEJRU",
+  "b": "gdmD4xWdP_I",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro, different poses."
+ },
+ {
+  "a": "Gy76WZnEJRU",
+  "b": "jDvHinRqU9o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro, different poses."
+ },
+ {
+  "a": "R5G16UxAgog",
+  "b": "jDvHinRqU9o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro, different poses."
+ },
+ {
+  "a": "R5G16UxAgog",
+  "b": "gdmD4xWdP_I",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro, different poses."
+ }
+]

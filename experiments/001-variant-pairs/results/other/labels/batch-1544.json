@@ -1,0 +1,30 @@
+[
+ {
+  "a": "1Vkh8VW_6R0",
+  "b": "pRd30QfWmO8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same Baby Truck episode, same length; frames identical, only thumbnail and title differ"
+ },
+ {
+  "a": "7sSuvlNY4gA",
+  "b": "fREkaZI911o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Total Dramarama episodes with shared intro card"
+ },
+ {
+  "a": "eH4H9F8yJz4",
+  "b": "Sf7lRiUumhw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Total Dramarama episodes with shared intro card"
+ },
+ {
+  "a": "0PVUQtPPdgk",
+  "b": "fXNz9xnFMdw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different Total Dramarama episodes with shared intro card"
+ }
+]

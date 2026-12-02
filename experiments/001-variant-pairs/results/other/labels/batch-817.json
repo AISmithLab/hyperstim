@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kLF2NNOsVbw",
+  "b": "p0O013Xj7Qk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series template, different character drawn"
+ },
+ {
+  "a": "KH2H5kS3yzc",
+  "b": "Aa7ADdJ9vXk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series template, different character drawn"
+ },
+ {
+  "a": "OJW-WVjZjao",
+  "b": "ZFNMwtQ5nio",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same promo, same length and most frames; one shot and watch face swapped (Smurf vs Smurfette)"
+ },
+ {
+  "a": "vfECF5X6xP0",
+  "b": "bivqmU2ui1Y",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series template, different character drawn"
+ },
+ {
+  "a": "vfECF5X6xP0",
+  "b": "lqJHFYU5a9E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series template, different character drawn"
+ },
+ {
+  "a": "nh_LHW_FES4",
+  "b": "MJZuGOVCgvo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same clip, frames identical; only the thumbnail's Season 2 logo and title differ"
+ },
+ {
+  "a": "lqJHFYU5a9E",
+  "b": "bivqmU2ui1Y",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "how-to-draw series template, different character drawn"
+ },
+ {
+  "a": "dFfNMG0sHFs",
+  "b": "t39W4ObAB48",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same launch trailer, same length, uploaded minutes apart; one frame shows a different shot"
+ },
+ {
+  "a": "CWM-UsmjiVw",
+  "b": "n7sRZnpHpwU",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same gameplay trailer, frames match; B 4 s shorter, likely a trimmed end card"
+ },
+ {
+  "a": "UDQj7hHmpeY",
+  "b": "iNk_QJbutUg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Smurfs' Village update ad template; different update theme and character"
+ }
+]

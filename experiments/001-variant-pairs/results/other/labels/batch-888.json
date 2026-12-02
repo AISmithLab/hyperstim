@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fPh5pq_ArdU",
+  "b": "jVr5BTRqM4U",
+  "label": "unrelated",
+  "confidence": 0.65,
+  "note": "different songs and animation: girl on bike vs rescue vehicles"
+ },
+ {
+  "a": "cVGnESkNZBY",
+  "b": "sT1g0fMcKfE",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short may be a cut from the long Twinkle Twinkle video; frames differ, unclear"
+ },
+ {
+  "a": "HC0vuwZECfQ",
+  "b": "0D_LdwAOoRA",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different bath animations and characters"
+ },
+ {
+  "a": "QjiOLFD4ge8",
+  "b": "cXV4NHKM_KQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same counting-song pattern, babies vs buses, different animation"
+ },
+ {
+  "a": "D8VBngtG328",
+  "b": "0D_LdwAOoRA",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "cooking vegetables vs bath song, different content"
+ },
+ {
+  "a": "ZV-aQbxSqbA",
+  "b": "0vmbGvUvSbQ",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different songs, pier scene vs underwater swimming"
+ },
+ {
+  "a": "MLlhDBOfgpw",
+  "b": "sWTc9VFj87c",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different animation: Halloween green bus vs yellow school bus"
+ },
+ {
+  "a": "PN6UlrWeqiQ",
+  "b": "aih-2IKujGs",
+  "label": "unrelated",
+  "confidence": 0.55,
+  "note": "different dance animations, shots don't match"
+ },
+ {
+  "a": "Tj1G85NY0TY",
+  "b": "n-d7hc_TqTQ",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "one shared shot (costume made just for me); B is a longer compilation"
+ },
+ {
+  "a": "QpKhKAtNWKk",
+  "b": "jVr5BTRqM4U",
+  "label": "unrelated",
+  "confidence": 0.65,
+  "note": "live-action Wheels on the Bus vs animated rescue vehicles"
+ }
+]

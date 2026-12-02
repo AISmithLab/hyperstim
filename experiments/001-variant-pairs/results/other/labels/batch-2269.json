@@ -1,0 +1,23 @@
+[
+ {
+  "a": "SyMS8o2ygk0",
+  "b": "tLFW6e6Y5LE",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "both Blippi toy shorts with different content"
+ },
+ {
+  "a": "6xEGfpsBj0I",
+  "b": "jgbqAzsNS_E",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "toy Blippi shorts, different content"
+ },
+ {
+  "a": "7DeB8qnPyAc",
+  "b": "1lPsOXZF52I",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "toy 3D animation vs live action; different content"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "imui2k7e3Eg",
+  "b": "rgWxSIbcaSM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, same length"
+ },
+ {
+  "a": "tWVZQXCS84s",
+  "b": "xWN5zMLQ82M",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same bath set; thumb shot shared but 1/4 and 3/4 differ; maybe re-cut"
+ },
+ {
+  "a": "R7cJz2pqxGE",
+  "b": "fyU7-CCAa2A",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, same length"
+ },
+ {
+  "a": "WWhlVENCvT8",
+  "b": "1yNaLKJT4dM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different karaoke songs, same series"
+ },
+ {
+  "a": "Ertu6ipM7eU",
+  "b": "UACqvFQjF-I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different karaoke songs, same series"
+ },
+ {
+  "a": "YPRPTldnvbg",
+  "b": "jvMMPKfWKew",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same frames at 1/4 and 1/2; 3/4 differs slightly"
+ },
+ {
+  "a": "RZfS-jVmemI",
+  "b": "gLyvDS5jgOM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same short and thumb; frames at same points differ, maybe reordered or recolored backgrounds"
+ },
+ {
+  "a": "GLxeZpUxN1g",
+  "b": "zBUqh-RYaX0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same song and length; B is vertical crop with different frames sampled"
+ },
+ {
+  "a": "lunCNCg4cEo",
+  "b": "D4P4TqH5EaQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, same length"
+ },
+ {
+  "a": "hVzmC0XJrok",
+  "b": "BGUJ_fCX0s8",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames except 3/4 (different finger)"
+ }
+]

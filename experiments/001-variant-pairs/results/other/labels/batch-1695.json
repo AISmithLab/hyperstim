@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BTKv0X__5vM",
+  "b": "KpYjcn37WSM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "RvlT9XtwTes",
+  "b": "Z64M_4Xn84g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "_eAd1Aho7vc",
+  "b": "twQa0-H35po",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different parts of the Puss in Boots short series in the same vertical frame template"
+ },
+ {
+  "a": "RvlT9XtwTes",
+  "b": "14zMrY0wBEI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "E1WaU6RqFQM",
+  "b": "IKTNqDKP0SI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "ZcmXfR3kaIo",
+  "b": "9xaXbBmxGC8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different parts of the Puss in Boots short series in the same vertical frame template"
+ },
+ {
+  "a": "K7gOrhrACRs",
+  "b": "aj94PyPYyO4",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same finger-family shots and poses; Christmas version adds Santa hats, red scarves, snow, tree and bell decorations"
+ },
+ {
+  "a": "RvlT9XtwTes",
+  "b": "IKTNqDKP0SI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "RvlT9XtwTes",
+  "b": "fxvqTfmaFiU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ },
+ {
+  "a": "fxvqTfmaFiU",
+  "b": "IKTNqDKP0SI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "iWonder 'What if' episodes with the same host character and template; different topics and scenes"
+ }
+]

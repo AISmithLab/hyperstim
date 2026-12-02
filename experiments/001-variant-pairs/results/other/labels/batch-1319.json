@@ -1,0 +1,30 @@
+[
+ {
+  "a": "iCd94AVGog8",
+  "b": "yFdq3e8EQo4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Arpo episode and length, first half identical, 3/4 shows a promo card instead of the spider scene"
+ },
+ {
+  "a": "rJucsmzKLDs",
+  "b": "XG9GoUcgHX4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes, same characters"
+ },
+ {
+  "a": "b3Sy4y7rvoc",
+  "b": "rJucsmzKLDs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes, same characters"
+ },
+ {
+  "a": "rJucsmzKLDs",
+  "b": "P5uBw6tl_eQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Orphle episodes sharing the magic intro shot"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YNwjKQE7FY0",
+  "b": "k-A2ZzsMqbc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Minecraft animation, one shot swapped"
+ },
+ {
+  "a": "7-psp0liNQU",
+  "b": "3Z82sDibL1w",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames, title differs"
+ },
+ {
+  "a": "XxfGNcF2Qi8",
+  "b": "7ISZikTbw-Y",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout and timing, characters redrawn blue vs purple"
+ },
+ {
+  "a": "jJP5oWR3-ls",
+  "b": "a1Hv5Vv-hJU",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames, only thumbnail differs"
+ },
+ {
+  "a": "h1NemCR5GoI",
+  "b": "C9vBIkq1Pcg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared opening, B longer with other shots and different content"
+ },
+ {
+  "a": "9RNVoz4PmC0",
+  "b": "GSnRN7Wg60U",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames, only title differs"
+ },
+ {
+  "a": "9RNVoz4PmC0",
+  "b": "YC0ZUVk03Ug",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames, only title differs"
+ },
+ {
+  "a": "Eg2sCYGjSWs",
+  "b": "GSnRN7Wg60U",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames, only title differs"
+ },
+ {
+  "a": "mvfUiat7fGQ",
+  "b": "uCP9EtHBSUM",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout and timing, characters redrawn, red girl instead of blue"
+ },
+ {
+  "a": "UkNl1MlyqNc",
+  "b": "sJ1sXLdoHik",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation, slightly shorter cut"
+ }
+]

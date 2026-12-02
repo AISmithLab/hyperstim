@@ -1,0 +1,51 @@
+[
+ {
+  "a": "vgsFRK1vUec",
+  "b": "E2aw_8E_9Hw",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short vs long compilation, same thumbnail"
+ },
+ {
+  "a": "bgqGCezH3Ag",
+  "b": "LveOzj0OETs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "0g97ZK336Vg",
+  "b": "x5K8JqUBPOM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "QKUQaQNYblU",
+  "b": "eI0eZeOlbas",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "B3e7dsMCT0s",
+  "b": "X61xUHLVo2c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "061kvvo-SWA",
+  "b": "TwgG9ywxDyM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "different animation"
+ },
+ {
+  "a": "A4UK21bCmuo",
+  "b": "xyZGFHb5WEo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ }
+]

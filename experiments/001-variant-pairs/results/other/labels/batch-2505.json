@@ -1,0 +1,65 @@
+[
+ {
+  "a": "6yot0v71xI0",
+  "b": "qxx3twEuvdg",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different crafts"
+ },
+ {
+  "a": "wHvJ0DtmDt0",
+  "b": "NueRxhrAScw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same craft, different footage"
+ },
+ {
+  "a": "W6IFu1toJP0",
+  "b": "rG4N3N5u0iE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same craft, different footage"
+ },
+ {
+  "a": "CTKCJ-L87Bg",
+  "b": "5S5d9GK643w",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same craft, different footage"
+ },
+ {
+  "a": "rBjX9RKNOh0",
+  "b": "NWtmrzF32KE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "one shared shot (kunai on pink mat), rest differs; measure"
+ },
+ {
+  "a": "UMT0D5aOa8I",
+  "b": "kfr0QwhlgPM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same craft, different footage"
+ },
+ {
+  "a": "EkR606H96BQ",
+  "b": "ILuazO9M_9A",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different weapons, same style"
+ },
+ {
+  "a": "rBjX9RKNOh0",
+  "b": "ckcUOC6SfiU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different knives"
+ },
+ {
+  "a": "kfr0QwhlgPM",
+  "b": "Ea2Bvkpw7ks",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different crafts"
+ }
+]

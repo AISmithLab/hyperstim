@@ -1,0 +1,72 @@
+[
+ {
+  "a": "kNQNIfNzgy0",
+  "b": "BXWeU3k0mig",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same episode, same length; all three frames identical, only thumbnail differs"
+ },
+ {
+  "a": "jYSEuIVx3Z8",
+  "b": "ChAxKyeJ_eY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same episode; 1/2 and 3/4 identical, 1/4 slightly different moment; only thumbnail differs"
+ },
+ {
+  "a": "Cix2ImqaXZs",
+  "b": "pa8zo1VEIhQ",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same episode and length; 1/2 and 3/4 identical, 1/4 shows a different scene"
+ },
+ {
+  "a": "mI6jQz4Pv7Q",
+  "b": "DIVjNGorjcw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same episode, same length; all frames identical, new thumbnail"
+ },
+ {
+  "a": "LN0iIXhbfvE",
+  "b": "DZ4nrr5F5_k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same title and exact length but all frames show different scenes; maybe segments reordered"
+ },
+ {
+  "a": "LZcnjVWhlwA",
+  "b": "EqgGVEfZp2U",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Same episode, same length; all frames identical, new thumbnail"
+ },
+ {
+  "a": "y6WgdG3sjso",
+  "b": "EwgfWGi4tuI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same episode and length; 3/4 identical, 1/4 and 1/2 different scenes; maybe segments reordered"
+ },
+ {
+  "a": "GIZnO4fTimI",
+  "b": "EwgfWGi4tuI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same episode and length; 3/4 identical, 1/4 and 1/2 different scenes; maybe segments reordered"
+ },
+ {
+  "a": "MoXIngz4Rzg",
+  "b": "VeGuhJr1kEg",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "Same episode and length; 1/4 and 1/2 identical, 3/4 shows a different Princess Presto scene"
+ },
+ {
+  "a": "qC4Zvnl7FCM",
+  "b": "P8UlLuqjD6Y",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same episode and length but all frames differ (live-action segment at 1/4 in A); maybe segments reordered"
+ }
+]

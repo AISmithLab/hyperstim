@@ -1,0 +1,72 @@
+[
+ {
+  "a": "RB-3lgMGDIE",
+  "b": "2N39oyerfPI",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the bus series: different bus and different scenes"
+ },
+ {
+  "a": "-4zM0lsUl-E",
+  "b": "RB-3lgMGDIE",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the bus series: different bus and different scenes"
+ },
+ {
+  "a": "dq8o5mPJDpc",
+  "b": "6ECxro5FX8E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Fire truck episodes, same characters, different scenes"
+ },
+ {
+  "a": "FWFNTnsogJc",
+  "b": "2N39oyerfPI",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the bus series: different bus, different scenes and lyrics"
+ },
+ {
+  "a": "8YoWCwpV6f0",
+  "b": "2N39oyerfPI",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the bus series: different bus, different scenes and lyrics"
+ },
+ {
+  "a": "FWFNTnsogJc",
+  "b": "RB-3lgMGDIE",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the bus series: different bus and different scenes"
+ },
+ {
+  "a": "8YoWCwpV6f0",
+  "b": "RB-3lgMGDIE",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the bus series: different bus and different scenes"
+ },
+ {
+  "a": "-4zM0lsUl-E",
+  "b": "2N39oyerfPI",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the bus series: different bus and different scenes"
+ },
+ {
+  "a": "8YoWCwpV6f0",
+  "b": "FWFNTnsogJc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the bus series: different bus, different scenes and lyrics"
+ },
+ {
+  "a": "mppbz7tOMpc",
+  "b": "DIZfJ4wv2OM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "3D fire truck shorts, same characters, different shots"
+ }
+]

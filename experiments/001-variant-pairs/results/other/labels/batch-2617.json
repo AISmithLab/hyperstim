@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9re80XP-9OU",
+  "b": "hKI6emg1ssI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same game footage, lengths differ"
+ },
+ {
+  "a": "nUjVH7Y0hAo",
+  "b": "BpE0PntB_9A",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "C3IgElOCSWQ",
+  "b": "LBhjHN3Vxz8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "some shared dino-truck footage"
+ },
+ {
+  "a": "fdQCiPYSIf8",
+  "b": "E7lHg5eO0kw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same frames reordered, different lengths"
+ },
+ {
+  "a": "i40eJ8E-1VA",
+  "b": "oItAlNsH2xw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "QmKtLUi1dgA",
+  "b": "FkEyTun4KZA",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different games"
+ },
+ {
+  "a": "Qd3wYKjiAP0",
+  "b": "LBhjHN3Vxz8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short shares footage with long video"
+ },
+ {
+  "a": "5t--g7p6j3U",
+  "b": "QIGkuUpQsKU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "_xEIDhf8hFg",
+  "b": "849UEZN67J0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same frames, slightly different length"
+ },
+ {
+  "a": "NA_fN29N2uI",
+  "b": "UQs5wgW38Kk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "similar screens, differ by length and some shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "mBjz7xDw4HA",
+  "b": "Lqau-DvjfNk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames throughout; only title changed."
+ },
+ {
+  "a": "HnglmoT6YFw",
+  "b": "Tsz2YRnqED8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Live-action slide clips; cartoon baby overlay removed, logo added, one slide shot swapped (orange vs red slide)."
+ },
+ {
+  "a": "-hpW87fKsLE",
+  "b": "Wnldsjj3JMI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames at 1/4, 1/2, 3/4; only thumbnail and title changed."
+ },
+ {
+  "a": "ZJ8SwGMS110",
+  "b": "UEw-5sWi4_0",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames throughout; title differs (Oopos and Bononos verse), picture unchanged."
+ },
+ {
+  "a": "YoYXLM8dG2Y",
+  "b": "niVc6Lu_XV4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Frames look identical despite 'Christmas Edition' title; any holiday change not visible."
+ },
+ {
+  "a": "zkjlhU7E2J4",
+  "b": "IJtHbvTrrys",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames throughout; only title changed."
+ },
+ {
+  "a": "q-eeUpsokRI",
+  "b": "bWl8v7VmPuo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same animation, 144 vs 150 s; middle frame shows a different shot, others identical."
+ },
+ {
+  "a": "6tLqFbegY5I",
+  "b": "-H30onXgZ0c",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same craft footage; cutout stage at 1/4 and animated shot at 3/4 differ."
+ },
+ {
+  "a": "slEZS_lffDU",
+  "b": "-sB9FmresK8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames throughout; only title changed."
+ },
+ {
+  "a": "ISINEFHgyYw",
+  "b": "sMQTY67oo3A",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same finger-puppet frames throughout; only title changed."
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a": "QBxzKVQ6Ff0", "b": "WjqjBzDT1_U", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, same length; only title differs (Minibyte vs Episode Clip)"},
+{"a": "N9pxqTQZugE", "b": "FCD2iFpdaLI", "label": "re-upload", "confidence": 0.9, "note": "all frames identical, same length; only title differs (Minibyte vs Episode Clip)"},
+{"a": "rnEC6P9ULIU", "b": "5krHjExI1ME", "label": "same-template", "confidence": 0.85, "note": "Agent P Under C episodes: same Monogram briefing intro, different missions (space vs soccer)"},
+{"a": "G7ivweh_vGM", "b": "ywtAkOG0T5w", "label": "same-template", "confidence": 0.9, "note": "Random Rings episodes: shared phone-call format, different calls and content"},
+{"a": "0m_45vIh2Hs", "b": "AOFFPdkSQV4", "label": "same-template", "confidence": 0.9, "note": "Look Hooo's Talking episodes: owl hosts and frame set shared, different content"},
+{"a": "hnt9uIMnPmI", "b": "JQAnH9ZZlos", "label": "same-template", "confidence": 0.9, "note": "DuckTales top-list shorts: same countdown format, different host and clips"},
+{"a": "GaueL4dux_0", "b": "-szXy0xhebA", "label": "same-template", "confidence": 0.9, "note": "Moon Girl's Lab Shorts episodes: same characters, different topics (plants vs light)"},
+{"a": "G7ivweh_vGM", "b": "u32hPP-m3es", "label": "same-template", "confidence": 0.9, "note": "Random Rings episodes: shared intro and end card, different calls and content"},
+{"a": "N42RoxARmis", "b": "TB2pcyGrCK4", "label": "same-template", "confidence": 0.9, "note": "Chibi Tiny Tales episodes: same characters, different stories (cheese monster vs mime statue)"},
+{"a": "JRFWPru2mtA", "b": "w42eD4f5x40", "label": "same-template", "confidence": 0.9, "note": "Look Hooo's Talking episodes: owl hosts and frame set shared, different content"}
+]

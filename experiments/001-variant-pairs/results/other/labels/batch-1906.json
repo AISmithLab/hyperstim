@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6TSFyHr9gy8",
+  "b": "FNlkfFTd4Fc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same balloon sink-or-float footage, same length, frames show different moments; likely reordered or recut"
+ },
+ {
+  "a": "_YlYArHJ7ss",
+  "b": "8yCh-F2rc-4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the Bus: live-action Blippi bus vs cartoon bus animation"
+ },
+ {
+  "a": "6xEGfpsBj0I",
+  "b": "e0FhX7KUPlQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames at all positions (helmet close-up, toy firefighter, framed fire truck); only thumbnail differs"
+ },
+ {
+  "a": "SeCW6txTSzc",
+  "b": "GaE_SdMsYWo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "excavator song: live-action Blippi at site vs toy-play excavator footage"
+ },
+ {
+  "a": "C_Za0ZA6I3k",
+  "b": "0oAO6a-vrHA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different pretend-play shorts, different sets and footage"
+ },
+ {
+  "a": "K6fHobiEgIE",
+  "b": "4JwTyOcbwUQ",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "confetti party vs painting a picture, different footage"
+ },
+ {
+  "a": "G4O93ZwGUgM",
+  "b": "K6fHobiEgIE",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "affirmations outdoors vs confetti party room, different footage"
+ },
+ {
+  "a": "FNlkfFTd4Fc",
+  "b": "C0r9_0gY7kc",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same footage and length; 1/2 and 3/4 identical, 'Float' text missing in one 1/4 frame, maybe caption or slight timing"
+ },
+ {
+  "a": "lOXbsxz8yos",
+  "b": "URSKk9dL6AU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Blippi Wonders episodes: ocean vs island, different content"
+ },
+ {
+  "a": "xgHcKWB3Q-o",
+  "b": "4Hg9b_DGXb4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Blippi Wonders episodes: sandcastle vs popsicle, different content"
+ }
+]

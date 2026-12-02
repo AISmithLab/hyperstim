@@ -1,0 +1,30 @@
+[
+ {
+  "a": "6AyEeNvAr30",
+  "b": "qich5iT1CV8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shots except 1/4 (boy with elephant vs girl with brush) and slightly different 3/4 background"
+ },
+ {
+  "a": "iNS8WB1tlTw",
+  "b": "Sf6_wodmc1I",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same shots except 1/4 (group on sofa vs blue creature alone); a shot swapped"
+ },
+ {
+  "a": "KAxktfTjDVU",
+  "b": "2fzrhw9IKsc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "First half identical; second half different shots (burst, red-haired mom); may be new ending"
+ },
+ {
+  "a": "KAxktfTjDVU",
+  "b": "6nWqfa34YjE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "First half identical; second half different shots (burst, red-haired mom); may be new ending"
+ }
+]

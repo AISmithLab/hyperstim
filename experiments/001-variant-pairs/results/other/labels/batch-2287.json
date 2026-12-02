@@ -1,0 +1,72 @@
+[
+ {
+  "a": "75NeRMWCOvg",
+  "b": "KbjaFWYstHA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "s9ZahUXolbo",
+  "b": "Dunkkf898qY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "OWHDNQqMUew",
+  "b": "nDv8xSpKdng",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same characters, different content"
+ },
+ {
+  "a": "ubTCsAjnbmA",
+  "b": "HOLQgAO0Hls",
+  "label": "re-skin",
+  "confidence": 0.8,
+  "note": "same shots and timing; 3D render instead of 2D, new colors"
+ },
+ {
+  "a": "GTFEYIzwQBI",
+  "b": "JeIVnatn9NM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation, framing/shots look patched or cropped differently"
+ },
+ {
+  "a": "wzE8M1Enbf8",
+  "b": "JeIVnatn9NM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation, framing/shots look patched or cropped differently"
+ },
+ {
+  "a": "2jAFX7Ii-uw",
+  "b": "1MJgKNbwBMQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames"
+ },
+ {
+  "a": "2jAFX7Ii-uw",
+  "b": "pBTPAievRBU",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames"
+ },
+ {
+  "a": "KmNQy_PAs-o",
+  "b": "2jAFX7Ii-uw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames"
+ },
+ {
+  "a": "KmNQy_PAs-o",
+  "b": "1MJgKNbwBMQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ }
+]

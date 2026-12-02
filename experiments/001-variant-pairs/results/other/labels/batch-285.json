@@ -1,0 +1,72 @@
+[
+ {
+  "a": "B-knleftwj4",
+  "b": "qk3D5ms-cwY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All sampled frames identical; only thumbnail/title differs"
+ },
+ {
+  "a": "JXMDU-4YLL8",
+  "b": "o73YfNPEitc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All sampled frames identical; only thumbnail/title differs"
+ },
+ {
+  "a": "kkymLGSWPy8",
+  "b": "Rh0nZGnHJHc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All sampled frames identical; only thumbnail/title differs"
+ },
+ {
+  "a": "l4dN6fCAaaI",
+  "b": "33gKqK6LcYc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All sampled frames identical; only thumbnail/title differs"
+ },
+ {
+  "a": "0AMPLXt3iU8",
+  "b": "bMQVyw5gcos",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same slideshow footage at 1/2 and 3/4; one segment near 1/4 differs; new thumbnail. Likely re-cut"
+ },
+ {
+  "a": "0AMPLXt3iU8",
+  "b": "WPYEgOkalaY",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same slideshow footage at 1/2 and 3/4; one segment near 1/4 differs; new thumbnail. Likely re-cut"
+ },
+ {
+  "a": "0AMPLXt3iU8",
+  "b": "AJwSCdvAUt4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same slideshow footage at 1/2 and 3/4; one segment near 1/4 differs; new thumbnail. Likely re-cut"
+ },
+ {
+  "a": "4WucZNJFQCE",
+  "b": "fG2krf-V_B4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same bear and collage shots at 1/2 and 3/4; 1/4 shot differs (giraffe vs monkey); likely re-cut"
+ },
+ {
+  "a": "4WucZNJFQCE",
+  "b": "aaY_nVZFkIA",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "Same channel template and length, but all sampled shots differ (lion, paws, panda); maybe reordered"
+ },
+ {
+  "a": "4by-dXIgy6c",
+  "b": "MBHPS01lMz0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same presenter-and-confetti template, same length; mail truck shot shared at 3/4, other trucks differ; maybe reordered"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hVSlEH0Lyxc",
+  "b": "wKrq0TyuwNg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same title and length, identical frames; only thumbnail differs"
+ },
+ {
+  "a": "hVSlEH0Lyxc",
+  "b": "ogngugYH7lo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same title and length, identical frames; only thumbnail differs"
+ },
+ {
+  "a": "ogngugYH7lo",
+  "b": "wKrq0TyuwNg",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same video, identical thumbnail and frames"
+ },
+ {
+  "a": "4maTiamk0uM",
+  "b": "oIscZ_H4cKk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same title and length, frames look identical"
+ },
+ {
+  "a": "3PjO_98T9H0",
+  "b": "R9zGSjG7ORQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, but frames at 1/2 and 3/4 differ; possibly shots reordered or changed"
+ },
+ {
+  "a": "Jqg8GDkFcTA",
+  "b": "ZJ8wkWZdOuo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, slot machine shows different object and 3/4 frame differs; possibly patched"
+ },
+ {
+  "a": "5iJfZ_LuQSs",
+  "b": "gGRWpjqkF-I",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length and scene, new title and thumbnail; 3/4 frame differs, possibly re-cut"
+ },
+ {
+  "a": "GplwzJ7m2-g",
+  "b": "Ve6q59G1KbM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "alphabet episodes A-E vs O-R, same slot-machine template, different letters"
+ },
+ {
+  "a": "0a5bNzkzyM4",
+  "b": "R9zGSjG7ORQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Dino series template, colors with balls vs alphabet K-N"
+ },
+ {
+  "a": "gdcmVF54TyE",
+  "b": "GplwzJ7m2-g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "alphabet episodes F-J vs A-E, same template, different content"
+ }
+]

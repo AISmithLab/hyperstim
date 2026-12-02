@@ -1,0 +1,4 @@
+[
+ {"a": "c_EIN7ahhsA", "b": "h6E6Zh2x5ko", "label": "re-skin", "confidence": 0.55, "note": "Look unchanged (same colors, background, characters); same thumbnail and bus-interior shot, but some shots swapped/reordered (1/2, 3/4 differ). Only shot selection changed."},
+ {"a": "eCnWw0eUlNo", "b": "qrC76YnduAo", "label": "re-skin", "confidence": 0.5, "note": "Look unchanged (same colors, characters); identical beach shot at 1/2, other shots differ. Only shot order/selection changed; share unclear, needs measurement."}
+]

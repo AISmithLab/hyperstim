@@ -1,0 +1,65 @@
+[
+ {
+  "a": "7mLPY02ZuwU",
+  "b": "3b01DCY9Up4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical"
+ },
+ {
+  "a": "VBZUNzrP02g",
+  "b": "m9LdDSeQI9s",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sanrio episodes on same series template"
+ },
+ {
+  "a": "VBZUNzrP02g",
+  "b": "mCDLPeOBoyk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sanrio episodes on same series template"
+ },
+ {
+  "a": "ghiABl02bUI",
+  "b": "6sRA3w_iAg0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sanrio episodes on same series template"
+ },
+ {
+  "a": "ghiABl02bUI",
+  "b": "VBZUNzrP02g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Sanrio episodes on same series template"
+ },
+ {
+  "a": "ezq0QfgqDQQ",
+  "b": "XaEMGFEP-G4",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical; title differs"
+ },
+ {
+  "a": "oNqeHEy0-80",
+  "b": "f-8aGEV_PVE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same title, length and thumbnail; frames close but poses differ slightly, maybe a re-cut"
+ },
+ {
+  "a": "aQoj_ksy_Ig",
+  "b": "M-ocKsrMEBE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Draw with Blippi episodes, rocket vs snake"
+ },
+ {
+  "a": "ChSxqYjCWt8",
+  "b": "HGbAmPyNMUs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Draw with Blippi episodes, stegosaurus vs monster"
+ }
+]

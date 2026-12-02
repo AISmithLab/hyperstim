@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MTVMvrmbu_A",
+  "b": "3yPO1Tv5SJ0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "surprise eggs series: same set and format, different animals (jungle vs farm)"
+ },
+ {
+  "a": "gQpAwxBt5eY",
+  "b": "b4_-hXluqJU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only thumbnail changed"
+ },
+ {
+  "a": "2NThbpq5FlU",
+  "b": "bRBzvR9YjS8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail and title"
+ },
+ {
+  "a": "RkLxGluoQ50",
+  "b": "QrsKBrWjtEQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; 2 s longer, new thumbnail"
+ },
+ {
+  "a": "2NThbpq5FlU",
+  "b": "CzeVfUIgR_Q",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "first frames identical, 3/4 frame shows a different shot (red character with thermometer); maybe a swapped segment"
+ },
+ {
+  "a": "ad1mYVwlius",
+  "b": "5caCkebWVnk",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different animation (sketchbook bus scenes vs 3D bus)"
+ },
+ {
+  "a": "Mxq9_6afM3c",
+  "b": "zQ2T3TTWDXg",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different songs (family finger vs family numbers), different scenes"
+ },
+ {
+  "a": "b4_-hXluqJU",
+  "b": "AzHtjRMHb4Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail and title"
+ },
+ {
+  "a": "xc8tYQP_5zw",
+  "b": "6tqlFtloev8",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "1/4 and 3/4 identical, 1/2 differs slightly; 2 s longer, possibly small offset or patch"
+ },
+ {
+  "a": "RIl_plw0f0A",
+  "b": "znQGXGCEg_U",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; 2 s longer, new thumbnail"
+ }
+]

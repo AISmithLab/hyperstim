@@ -1,0 +1,51 @@
+[
+ {
+  "a": "U2B5bEtIy24",
+  "b": "Rf8X5Z-pu3E",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different Gecko shorts (rain vs clumsy baby truck)"
+ },
+ {
+  "a": "g2mBLjW4i80",
+  "b": "F9JodsxGceA",
+  "label": "unrelated",
+  "confidence": 0.55,
+  "note": "animated ball pit rescue vs live-action ball pit bus playdate"
+ },
+ {
+  "a": "65h9BljOS5w",
+  "b": "90Vwb2hOq_s",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "two Nuton & Lola dinosaur compilations, similar length; no shared frames seen, may overlap"
+ },
+ {
+  "a": "EDB9-bT8hIU",
+  "b": "fOf3AbZh67Y",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "monster truck song in both, different lengths and different shots"
+ },
+ {
+  "a": "priMb_Imbns",
+  "b": "AVF1MiESXaA",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "ship song vs cookie song; different content"
+ },
+ {
+  "a": "xFTQn2_F02I",
+  "b": "EWE_Dc-AAvY",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "two T-Rex police compilations; same school bus dino shot at different positions"
+ },
+ {
+  "a": "MbwAfQFcoLw",
+  "b": "LwqjnywV8W8",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "potty song short vs long dinosaur song compilation that likely contains it"
+ }
+]

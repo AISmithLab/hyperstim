@@ -1,0 +1,72 @@
+[
+ {
+  "a": "EWno90qWnVE",
+  "b": "ir0zyWtAIAk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Inside Out 2 find-the-character game, easy vs medium level; same format, different scenes"
+ },
+ {
+  "a": "SUpBwx3Uir8",
+  "b": "f4ZPBtOXV1U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different T.O.T.S. songs; same characters and end screen, different content"
+ },
+ {
+  "a": "FgjtH1sMNSg",
+  "b": "6gzXgo69i7c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different PJ Masks songs; same series template, different scenes"
+ },
+ {
+  "a": "gnmyEYy9QGw",
+  "b": "vZh9Ln8iA4c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Two Mouk shorts (Zen vs The Bus); same characters, different sets and content"
+ },
+ {
+  "a": "4hMxHR_4tYA",
+  "b": "tEeHHj1-hXo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Roadster Racers episodes clips; same series template"
+ },
+ {
+  "a": "Qzs1IOBWq8E",
+  "b": "3_MupMAVNi8",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same Sofia Peace and Joy song clip, same shots; only end screen differs and B slightly shorter"
+ },
+ {
+  "a": "FyCtUFHRLpo",
+  "b": "4hMxHR_4tYA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Roadster Racers episode clips; same series template"
+ },
+ {
+  "a": "GwB4bnOh-9Q",
+  "b": "EtF0n799m-A",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Roadster Racers episode clips (golf vs pets/skateboards)"
+ },
+ {
+  "a": "K7qxCbR0cRo",
+  "b": "_UgVZAbSEL0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different Miles From Tomorrowland episode clips; same series template"
+ },
+ {
+  "a": "wzJfHo3KqoY",
+  "b": "AWdiQH2yd4w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different PJ Masks episode clips (Romeo's Remote vs Owlette's Tablet)"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "YtZoSZgTrfo",
+  "b": "MKf9DgEYhP4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, Playtime Mix vertical video with different animation and characters"
+ },
+ {
+  "a": "crCOskHpIUI",
+  "b": "T7fIx18UBJU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "instrumental version; all frames identical, only audio changed"
+ },
+ {
+  "a": "W_kucUlgXx0",
+  "b": "2zGe_x5jkLI",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs, different vertical animations; only channel framing shared"
+ },
+ {
+  "a": "doup8sBovp8",
+  "b": "OhWIHuy5SM4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "lullaby compilations sharing style and BIBLE end card, different songs and shots"
+ },
+ {
+  "a": "iW_V4-Z-aNY",
+  "b": "P3my94gq5WA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Christmas compilations; A includes the night-sky bunny/sheep song, otherwise different segments"
+ },
+ {
+  "a": "P3my94gq5WA",
+  "b": "DZAyqAouSqo",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "two Christmas compilations; B's frames show different songs, possibly some shared segments"
+ },
+ {
+  "a": "5UsXDvLHmA8",
+  "b": "P3my94gq5WA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "compilations share the girls' 'joyous strains' scene; A longer with other songs"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "a": "z2CB-smCvYY",
+  "b": "pkMVt5T_4Bc",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "1/4 shot same pose with new night-village background; other frames different shots; share unclear"
+ },
+ {
+  "a": "tN4O2fvl84I",
+  "b": "jruo3dw787c",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different songs with the same characters; night monsters vs fashion outfits"
+ }
+]

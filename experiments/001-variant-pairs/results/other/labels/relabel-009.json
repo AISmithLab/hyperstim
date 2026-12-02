@@ -1,0 +1,12 @@
+[
+{"a":"elLu4pQ_0ZU","b":"oaFiYsyuU2E","label":"re-edit","confidence":0.5,"note":"same look; frames match with small offsets, 3/4 background differs slightly; 1 s length change"},
+{"a":"hiXMM5R1_wA","b":"xq1mrkjET_M","label":"re-edit","confidence":0.55,"note":"same look; 1/2 and 3/4 identical, 1/4 donut shot slightly different; 1 s shorter"},
+{"a":"rNZLWCc_pOk","b":"thuNlhTw9Cw","label":"re-skin","confidence":0.6,"note":"same shots; 1/2 redrawn: wooden room with caps becomes tiled bathroom with combs, same poses"},
+{"a":"E9wbTpCtlYA","b":"4uEcD5kFeD0","label":"same-song","confidence":0.5,"note":"same chorus shot; verses show different foods (toast vs tray, sandwich vs burritos)"},
+{"a":"E9wbTpCtlYA","b":"_xjUR-yfN60","label":"re-edit","confidence":0.55,"note":"same look; toast and chorus shots match, 3/4 sandwich vs burrito verse"},
+{"a":"yhcjVg59WIw","b":"_xjUR-yfN60","label":"re-skin","confidence":0.55,"note":"burrito shot same with red swirl background added, chorus loses ray effects; 1/4 tray vs toast verse"},
+{"a":"2pea6KWuPAE","b":"NAAq8ji4KKw","label":"re-skin","confidence":0.5,"note":"bus shot same but swirl overlay removed; other shots differ, new backgrounds"},
+{"a":"A-BJkBTt6oE","b":"g8vuRtMQWW8","label":"re-edit","confidence":0.5,"note":"same look; cake shot identical, 1/4 and 1/2 different shots; 2 s longer"},
+{"a":"jUKWINXfLXU","b":"h6E6Zh2x5ko","label":"re-skin","confidence":0.5,"note":"bus interior shot same with yellow ring overlay added; 3/4 different shot"},
+{"a":"1TF8i_vjtyU","b":"-h2P34UXs3o","label":"re-edit","confidence":0.6,"note":"same look; 1/4 and 1/2 identical, 3/4 different shot"}
+]

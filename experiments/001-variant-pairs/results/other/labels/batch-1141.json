@@ -1,0 +1,72 @@
+[
+ {
+  "a": "S3v3ule4AQE",
+  "b": "AcYO9XReDw4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "AcYO9XReDw4",
+  "b": "YJ7KO53h94k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "S3v3ule4AQE",
+  "b": "FqvKj5-LRHQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "FqvKj5-LRHQ",
+  "b": "J11zwNquYto",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "AcYO9XReDw4",
+  "b": "J11zwNquYto",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "S3v3ule4AQE",
+  "b": "YJ7KO53h94k",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "J11zwNquYto",
+  "b": "wAPGH3tNapw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "wAPGH3tNapw",
+  "b": "FIGCzIivO4I",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "YJ7KO53h94k",
+  "b": "2hhY_qCjo3s",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ },
+ {
+  "a": "2hhY_qCjo3s",
+  "b": "wF7ZZmw3wI8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Two different songs of the Family Math series; shared collage style and title card, different shots and content."
+ }
+]

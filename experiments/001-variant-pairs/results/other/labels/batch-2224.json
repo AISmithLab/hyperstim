@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0B4-KcGtusw",
+  "b": "JqS5Ffeg8fY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; similar number house but different toy design and other segments"
+ },
+ {
+  "a": "xt3F_2IPQL0",
+  "b": "1NBQtehIzDw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "alphabet train series; lower vs upper case letters"
+ },
+ {
+  "a": "4Un7GFnS53c",
+  "b": "AmmQBPsbJk0",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same shots and layout (jumping on bed, bump, doctor call bubble), monkeys redrawn as pigs; B shorter"
+ },
+ {
+  "a": "OsLPolH2N_o",
+  "b": "JqS5Ffeg8fY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "3DgVfAVZNrQ",
+  "b": "pWwXL6maB30",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "JqS5Ffeg8fY",
+  "b": "ete_40opL-c",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "OsLPolH2N_o",
+  "b": "0B4-KcGtusw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "OwfAGs389qY",
+  "b": "UkizrZ5QTOI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "surprise-egg series with shared colored-pipes set; different content"
+ },
+ {
+  "a": "OsLPolH2N_o",
+  "b": "ete_40opL-c",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ },
+ {
+  "a": "Zc8QSDsLRsI",
+  "b": "ete_40opL-c",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "wooden toy series; different toys"
+ }
+]

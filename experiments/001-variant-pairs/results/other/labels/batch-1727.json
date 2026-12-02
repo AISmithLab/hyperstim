@@ -1,0 +1,16 @@
+[
+ {
+  "a": "FAPNlhzMXlk",
+  "b": "sR_VtyjaCVs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "I Spy series episodes, letter B vs letter A; same template, different objects and colors."
+ },
+ {
+  "a": "C_q8SKwXWuc",
+  "b": "9HWnRoobviE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames at all positions and same length; only title differs."
+ }
+]

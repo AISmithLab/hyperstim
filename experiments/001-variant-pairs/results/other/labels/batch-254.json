@@ -1,0 +1,72 @@
+[
+ {
+  "a": "G9JijAfEag4",
+  "b": "BtVW3cfuQWE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "dentist song vs monster song, same boy character, different content"
+ },
+ {
+  "a": "G9JijAfEag4",
+  "b": "qyEwwSF2jiI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "dentist songs, different shots: germs and chair vs scared boy and tooth"
+ },
+ {
+  "a": "hMFd42WFfdU",
+  "b": "k4O-rz2EFpk",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Baby Is Scared with boy vs girl; similar closeups, unsure shots match"
+ },
+ {
+  "a": "k4O-rz2EFpk",
+  "b": "B6nPv6dqsBg",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "girl version vs boy with pink robot monster; similar closeups, unsure"
+ },
+ {
+  "a": "hMFd42WFfdU",
+  "b": "B6nPv6dqsBg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "boy closeups match; orange monster shots replaced by pink robot monster"
+ },
+ {
+  "a": "Iqo4eX8wAWk",
+  "b": "B6nPv6dqsBg",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "girl version vs boy with pink robot monster; similar closeups, unsure"
+ },
+ {
+  "a": "kKLg18tYRrU",
+  "b": "91on0ocnRYQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same 48s length, robot puppy vs robot bunny; boy shots shared, order differs"
+ },
+ {
+  "a": "SpZXzkQQ4Wg",
+  "b": "bEW30YYNZcY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Little Puppy song, balloons and animals vs puppy on slide; different shots"
+ },
+ {
+  "a": "91on0ocnRYQ",
+  "b": "SpZXzkQQ4Wg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "48s robot bunny version vs 19s puppy short; boy shots similar"
+ },
+ {
+  "a": "SpZXzkQQ4Wg",
+  "b": "F2NNVL7r3Yk",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Little Puppy song, different shots with orange cat at bench"
+ }
+]

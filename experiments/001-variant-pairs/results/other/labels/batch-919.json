@@ -1,0 +1,23 @@
+[
+ {
+  "a": "dES_V6GdhpU",
+  "b": "uFlZ3sadqck",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same finger family set; daddy verse with purple lollipop vs brother verse with red/cyan"
+ },
+ {
+  "a": "zD4T6fahaFc",
+  "b": "s-d7nldmQKk",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same dancing-stars machine; orange stars vs green stars"
+ },
+ {
+  "a": "MXYJb9WGscY",
+  "b": "5CoEOJGUa6c",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same space dancing-ball machine; green balls vs pink and blue balls, different song"
+ }
+]

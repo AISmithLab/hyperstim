@@ -1,0 +1,58 @@
+[
+ {
+  "a": "aRzEPLs9cUY",
+  "b": "5WAcV14CE00",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same park, possibly shared clips"
+ },
+ {
+  "a": "nYisJpM_x1w",
+  "b": "Xzi9jUtycG0",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same series, different clips"
+ },
+ {
+  "a": "VqL54s8N7yA",
+  "b": "nYisJpM_x1w",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same series, different clips"
+ },
+ {
+  "a": "VqL54s8N7yA",
+  "b": "Xzi9jUtycG0",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same series, different clips"
+ },
+ {
+  "a": "KtLiPo8DzkY",
+  "b": "jo-P8g-Lfz0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared diver and Lego clips"
+ },
+ {
+  "a": "QMdTofB053s",
+  "b": "JaThAAPg8AM",
+  "label": "same-template",
+  "confidence": 0.3,
+  "note": "same location, different clips"
+ },
+ {
+  "a": "Fue9b8vV4bU",
+  "b": "KtLiPo8DzkY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared diver clips"
+ },
+ {
+  "a": "_0iN_gQBTpM",
+  "b": "TNvEeg6zmwg",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "same series, different clips"
+ }
+]

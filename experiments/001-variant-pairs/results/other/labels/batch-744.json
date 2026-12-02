@@ -1,0 +1,7 @@
+[
+{"a": "ghiABl02bUI", "b": "CUArpBpEHXY", "label": "same-template", "confidence": 0.8, "note": "Let's Go Sanrio episodes, same characters, different scenes"},
+{"a": "A79BPuDbSbs", "b": "rMqddGQH0gg", "label": "same-template", "confidence": 0.85, "note": "Draw with Blippi episodes, same set, different drawing (rocket vs racecar)"},
+{"a": "jfn4ODZxAYQ", "b": "n4MuE8j5Lxw", "label": "same-template", "confidence": 0.85, "note": "Draw with Blippi episodes, same set, different drawing (bag vs watch)"},
+{"a": "BOk_68vq4kk", "b": "QQB0ta_lkRE", "label": "same-template", "confidence": 0.85, "note": "Draw with Blippi episodes, same set, different drawing (spider vs TABBS)"},
+{"a": "xSBrekc_6CU", "b": "VAleFtjyi9s", "label": "same-template", "confidence": 0.85, "note": "Blippi Draws episodes, same set, different drawing (lizard vs sun)"}
+]

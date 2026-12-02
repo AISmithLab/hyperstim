@@ -1,0 +1,23 @@
+[
+ {
+  "a": "LPweeq_zXEo",
+  "b": "hli2mZUPY5Q",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same baby characters, planets vs other toys, different content"
+ },
+ {
+  "a": "j8jucpiWoM8",
+  "b": "M9ELDM_SPGU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "fruit learning shorts, magic box vs elephant ride, different content"
+ },
+ {
+  "a": "cJenAdWWG4M",
+  "b": "-32W3px_u2A",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same baby, birds book vs vehicles slider, different content"
+ }
+]

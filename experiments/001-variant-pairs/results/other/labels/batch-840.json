@@ -1,0 +1,72 @@
+[
+ {
+  "a": "R6hM_ealzJY",
+  "b": "gkVXklc0CMs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "step-by-step drawing series, different subject"
+ },
+ {
+  "a": "zzEJg7ZlfGU",
+  "b": "gcxbOcdKdlg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "NASA Unit 1 series, different games"
+ },
+ {
+  "a": "xUSjm2JeYbw",
+  "b": "6Lw2OpRBJ5U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Disney Adventures shorts template, Frozen vs Moana content"
+ },
+ {
+  "a": "_gjYguJdEm0",
+  "b": "3kHtgSDVMKk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "step-by-step drawing series, different subject"
+ },
+ {
+  "a": "_gjYguJdEm0",
+  "b": "M683YHPrm-Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "step-by-step drawing series, different subject"
+ },
+ {
+  "a": "R6hM_ealzJY",
+  "b": "M683YHPrm-Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "step-by-step drawing series, different subject"
+ },
+ {
+  "a": "_gjYguJdEm0",
+  "b": "gkVXklc0CMs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "step-by-step drawing series, different subject"
+ },
+ {
+  "a": "vjCCwbKWEMc",
+  "b": "M683YHPrm-Q",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "step-by-step drawing series, different subject"
+ },
+ {
+  "a": "vjCCwbKWEMc",
+  "b": "gkVXklc0CMs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "step-by-step drawing series, different subject"
+ },
+ {
+  "a": "8QuhnNYbqyM",
+  "b": "tcleX3vjrhI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Lingokids games template, counting eggs race vs sport numbers game"
+ }
+]

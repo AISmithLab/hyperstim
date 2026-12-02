@@ -1,0 +1,12 @@
+[
+{"a":"QKY5pVIjenI","b":"Zsz-nhebwkc","label":"re-upload","confidence":0.9,"note":"all frames identical, captions too"},
+{"a":"JhYLh4BNALY","b":"rgX66bfsBIA","label":"re-upload","confidence":0.9,"note":"all frames identical"},
+{"a":"VWVyk9YaGW8","b":"dbVnp_bPrj4","label":"re-upload","confidence":0.85,"note":"all frames identical"},
+{"a":"jOQI8A3PqfU","b":"3wMaO_MrrCk","label":"re-upload","confidence":0.9,"note":"all frames identical, captions too"},
+{"a":"hWz_OsebYwE","b":"d1VmiAfu_2w","label":"re-edit","confidence":0.5,"note":"same thumbnail, length and 1/2 frame; 1/4 and 3/4 show different shots in same playground set"},
+{"a":"wFng5-IijBc","b":"rgX66bfsBIA","label":"re-edit","confidence":0.5,"note":"thumb, 1/4, 3/4 identical; 1/2 shows a different mirror shot; maybe a swapped shot or small offset"},
+{"a":"FiVo3nHjGI8","b":"Bkce1oHx1jI","label":"re-upload","confidence":0.9,"note":"all frames identical, captions too"},
+{"a":"x__NrYqQ43Q","b":"SryzVbUUdEg","label":"re-edit","confidence":0.5,"note":"same thumbnail and length; inner frames show different shots of same set; A has lyrics captions"},
+{"a":"y7IZDLKq_vE","b":"rI92sFYd1uo","label":"re-edit","confidence":0.5,"note":"same thumbnail, length and 1/2 frame; 1/4 and 3/4 different shots"},
+{"a":"ZFx1LbPR4MU","b":"SryzVbUUdEg","label":"re-upload","confidence":0.85,"note":"all frames identical"}
+]

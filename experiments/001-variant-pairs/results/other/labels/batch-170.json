@@ -1,0 +1,72 @@
+[
+ {
+  "a": "nnItIIQFlZQ",
+  "b": "tBj2qfyxTAk",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same color-jump sequence and grid layout; school buses swapped for fire trucks"
+ },
+ {
+  "a": "tBj2qfyxTAk",
+  "b": "2lVoKWOhJGc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same fire truck color animation, shorter cut with different order"
+ },
+ {
+  "a": "TuWTNz_YHig",
+  "b": "qHF5xaiXBVc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same counting template; pink truck 1-10 vs red truck 1-20"
+ },
+ {
+  "a": "nnItIIQFlZQ",
+  "b": "-C8_XsAsmGc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same bus template; colors vs alphabet content"
+ },
+ {
+  "a": "I7TJqP_0BYY",
+  "b": "8ZyiZpKboZE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "BWhy2a9NpN0",
+  "b": "8ZyiZpKboZE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "I7TJqP_0BYY",
+  "b": "BWhy2a9NpN0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "I7TJqP_0BYY",
+  "b": "vCfNcWri2zc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "8ZyiZpKboZE",
+  "b": "vCfNcWri2zc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ },
+ {
+  "a": "BWhy2a9NpN0",
+  "b": "vCfNcWri2zc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different episodes on the same template"
+ }
+]

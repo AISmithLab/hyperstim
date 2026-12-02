@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_g0OLTxJgKk",
+  "b": "qIOGQYbT9Gs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different verses of a surah on the same text-slide template"
+ },
+ {
+  "a": "n1PtdlWcqQM",
+  "b": "_g0OLTxJgKk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different verses of a surah on the same text-slide template"
+ },
+ {
+  "a": "n1PtdlWcqQM",
+  "b": "qIOGQYbT9Gs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different verses of a surah on the same text-slide template"
+ },
+ {
+  "a": "n1PtdlWcqQM",
+  "b": "KdcuKTzLPaA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different verses of a surah on the same text-slide template"
+ },
+ {
+  "a": "nSfqFgQ8gx0",
+  "b": "woNPLlAvwxQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different verses of a surah on the same text-slide template"
+ },
+ {
+  "a": "6yiBHL5LdvU",
+  "b": "1I0cLXoVgx4",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same madhaha recited by a different child, different footage"
+ },
+ {
+  "a": "WsUvFCNF1ng",
+  "b": "4QXguayt2PE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "graduation performances by different children on the same stage set"
+ },
+ {
+  "a": "ihLOxJzILTM",
+  "b": "ZQ56jL-3bQk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different surahs on the same text-slide template"
+ },
+ {
+  "a": "awYsAX-etcc",
+  "b": "-NSFo2-ZO4I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different surahs on the same text-slide template"
+ },
+ {
+  "a": "8cNsTu6ltcE",
+  "b": "zcjlDO5BJPY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different surahs on the same text-slide template"
+ }
+]

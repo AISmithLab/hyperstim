@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sOUu1gsxbvU",
+  "b": "SOztqnzdr40",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "thumbnail, 1/4 and 1/2 identical; later part replaced with different footage"
+ },
+ {
+  "a": "UXP4gpMPFGs",
+  "b": "tE6bwK4pfXI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "family shot on redrawn background (pink gears vs spiral), glasses close-up shared; new kitchen shot"
+ },
+ {
+  "a": "sOUu1gsxbvU",
+  "b": "VVXJNX_WF2U",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "thumbnail, 1/4 and 1/2 identical; later part replaced with different footage"
+ },
+ {
+  "a": "xR7Xg2iigVc",
+  "b": "VyzRbN7JGgA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 frame (cats on checkered floor) identical; 1/4 and 3/4 show different shots"
+ },
+ {
+  "a": "es0PJuD0gKU",
+  "b": "XZpvRP5yXkM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same clean up song and characters; none of the three frames match (B matches the original version)"
+ },
+ {
+  "a": "nVLJDxCjsNI",
+  "b": "bxOnFJv0ttw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumbnail and 1/2 octopus beach frame identical; 1/4 and 3/4 show other shots"
+ },
+ {
+  "a": "f6zg41apBfc",
+  "b": "es0PJuD0gKU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same clean up song and characters; none of the three frames match"
+ },
+ {
+  "a": "nVLJDxCjsNI",
+  "b": "obhQrMsk_28",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumbnail and 1/2 octopus beach frame identical; 1/4 and 3/4 show other shots"
+ },
+ {
+  "a": "xR7Xg2iigVc",
+  "b": "v6kbqtuUMA4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 frame (cats on checkered floor) identical; 1/4 and 3/4 show different shots"
+ },
+ {
+  "a": "JpPIXzTG6h4",
+  "b": "c_EIN7ahhsA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 identical, 1/4 same shot with bubble effect added; 3/4 different characters"
+ }
+]

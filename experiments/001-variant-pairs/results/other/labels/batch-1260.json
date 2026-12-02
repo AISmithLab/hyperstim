@@ -1,0 +1,72 @@
+[
+ {
+  "a": "EuzI93pL2vk",
+  "b": "MpqXC9M-b6o",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same episode title; all sampled frames show different moments, maybe different cuts of the episode"
+ },
+ {
+  "a": "Wc3hjQSANtM",
+  "b": "GPzug5nveRQ",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode and length; 1/4 title card matches, 1/2 and 3/4 show nearby but different shots"
+ },
+ {
+  "a": "Z9edsGU65SU",
+  "b": "MpqXC9M-b6o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Oscar's Oasis episodes, same characters and desert set"
+ },
+ {
+  "a": "74-DxHVyG4s",
+  "b": "9iPhrVf2KgY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same length but all frames show different scenes; likely different episodes"
+ },
+ {
+  "a": "MnKAbcHSbuo",
+  "b": "19iXDZMW1kA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different episodes, same characters and set"
+ },
+ {
+  "a": "1YOsiER8vXg",
+  "b": "TXEauDGAGMk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames at all points; only title and thumbnail changed"
+ },
+ {
+  "a": "omEWaTTD9Yk",
+  "b": "khkBTIytZ9Q",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same length but frames show different scenes and characters"
+ },
+ {
+  "a": "dRLgTY_Ngao",
+  "b": "xCkRKb4DETg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "similar titles but frames show different scenes; B ends with end screen"
+ },
+ {
+  "a": "IAkMgIT18Rs",
+  "b": "vd_P1qz8B1o",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames at all points; new title and thumbnail"
+ },
+ {
+  "a": "CuQOYwUEiGY",
+  "b": "cu3jkfaWovA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same length but frames show different scenes; B ends with end screen"
+ }
+]

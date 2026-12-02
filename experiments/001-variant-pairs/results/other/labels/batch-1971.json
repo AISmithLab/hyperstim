@@ -1,0 +1,12 @@
+[
+{"a":"klauyadLzUQ","b":"h_9ocSRrzJw","label":"shared-segments","confidence":0.5,"note":"same live-action beehive toy footage at start; later parts differ (slime vs wooden vegetables), different lengths"},
+{"a":"xiQHO0HDo10","b":"obtkmhFhwnU","label":"shared-segments","confidence":0.7,"note":"B (947s) is a longer compilation adding Pororo segments to A's food toy footage"},
+{"a":"rG2tzBy0D5o","b":"t4-Bt_2fIYQ","label":"re-edit","confidence":0.55,"note":"same live-action Hello Kitty blind bag set and footage, B cut shorter"},
+{"a":"zr11gbnqtY8","b":"4kwdqonM74Y","label":"re-edit","confidence":0.6,"note":"same Frozen figure unboxing footage, B shorter cut with new thumbnail and end screen"},
+{"a":"bdmP20u6KN8","b":"OTL4UCOUhBU","label":"re-edit","confidence":0.55,"note":"same clock toy footage and title cards, B slightly shorter, frames match at different positions"},
+{"a":"RMPXU908ELA","b":"dc4YeE18_f0","label":"re-edit","confidence":0.55,"note":"same playground and lake home footage; B adds a car-seat shot, similar length"},
+{"a":"EHnQtlAfZVg","b":"mLJ20bdIusM","label":"re-edit","confidence":0.5,"note":"same egg shape-sorter footage; A English and Spanish, B English with added graphic overlays"},
+{"a":"u-tQsSeydbU","b":"940bRb4PMns","label":"same-template","confidence":0.6,"note":"same transforming-robot vehicle names format and set, different toys (Tobot vs other robots)"},
+{"a":"8VaqkjmH_sI","b":"CLD6lSMNDfw","label":"shared-segments","confidence":0.7,"note":"B (1409s) is a compilation including A's pound-a-ball toy footage"},
+{"a":"aq1Vl5_oSGQ","b":"BHQmAiPoCvY","label":"shared-segments","confidence":0.45,"note":"same princess birthday party toy theme, 2025 re-publish longer; frames differ, likely partly shared footage"}
+]

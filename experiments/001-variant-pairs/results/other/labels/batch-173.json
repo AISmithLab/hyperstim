@@ -1,0 +1,72 @@
+[
+ {
+  "a": "I7TJqP_0BYY",
+  "b": "8XV41E8HgII",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "multiplication table series, same template with a different table"
+ },
+ {
+  "a": "BWhy2a9NpN0",
+  "b": "8XV41E8HgII",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "multiplication table series, same template with a different table"
+ },
+ {
+  "a": "8ZyiZpKboZE",
+  "b": "qwcyv_kNmzc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "multiplication table series, same template with a different table"
+ },
+ {
+  "a": "BWhy2a9NpN0",
+  "b": "qwcyv_kNmzc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "multiplication table series, same template with a different table"
+ },
+ {
+  "a": "I7TJqP_0BYY",
+  "b": "qwcyv_kNmzc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "multiplication table series, same template with a different table"
+ },
+ {
+  "a": "vCfNcWri2zc",
+  "b": "qwcyv_kNmzc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "multiplication table series, same template with a different table"
+ },
+ {
+  "a": "8XV41E8HgII",
+  "b": "qwcyv_kNmzc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "multiplication table series, same template with a different table"
+ },
+ {
+  "a": "vCfNcWri2zc",
+  "b": "8XV41E8HgII",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "multiplication table series, same template with a different table"
+ },
+ {
+  "a": "8ZyiZpKboZE",
+  "b": "8XV41E8HgII",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "multiplication table series, same template with a different table"
+ },
+ {
+  "a": "gIeRPDeOMFQ",
+  "b": "DzG0tSq-YSs",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "B (497 s) is a longer version sharing A's vehicle shots (street sweeper, ice cream truck)"
+ }
+]

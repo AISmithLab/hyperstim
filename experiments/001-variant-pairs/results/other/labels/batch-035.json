@@ -1,0 +1,13 @@
+[
+{"a":"XzwlIYXO1RA","b":"Bb1nUZUkECM","label":"re-skin","confidence":0.7,"note":"same shots and length; robot shot at 3/4 swapped for a bee character"},
+{"a":"7qHq4kf9LJQ","b":"4bd7xKa8Zsk","label":"re-skin","confidence":0.5,"note":"same boy and bike scene, same length; guest character swapped (Spain vs French), framing differs in some shots"},
+{"a":"lUKrryDFM20","b":"Y2QyonAMgXY","label":"re-skin","confidence":0.55,"note":"same song and length, boy and bunny poses similar; room background changed, end character differs"},
+{"a":"VKlF7X6kzFs","b":"qyEwwSF2jiI","label":"re-skin","confidence":0.6,"note":"same girl mouth-open and glowing tooth shots, same length; boy shot swapped for tooth close-up"},
+{"a":"l4U_IkIB0b0","b":"BjXdZ4MwSPY","label":"re-skin","confidence":0.55,"note":"same boy, same length; farm background changed to forest, animals swapped"},
+{"a":"tVahuutzzSk","b":"3Dnm6LohUmA","label":"re-upload","confidence":0.85,"note":"all frames identical"},
+{"a":"tVahuutzzSk","b":"OEPH2ZTX8js","label":"re-skin","confidence":0.55,"note":"same boy shots at thumb and 1/2; other shots swapped for beach scene and dinosaur"},
+{"a":"apVbt55CZ20","b":"vxF1jwhkDa4","label":"re-skin","confidence":0.5,"note":"same girl dance shots; one shot swapped for bear drummer; B shorter (10s vs 14s)"},
+{"a":"_9o--Oy-0gY","b":"gSL1diKSGYs","label":"re-upload","confidence":0.8,"note":"same frames, same length; only tiny pose differences"},
+{"a":"JB-Vlmxo40Q","b":"jInBbuYc-5Y","label":"re-upload","confidence":0.85,"note":"all frames identical, new title"},
+{"a":"apVbt55CZ20","b":"yzDQut1j2P0","label":"shared-segments","confidence":0.5,"note":"same girl and set; B longer (19s vs 14s) with different poses, likely extended version"}
+]

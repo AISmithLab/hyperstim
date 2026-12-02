@@ -1,0 +1,9 @@
+[
+{"a":"R2-fCasNUDE","b":"agPVYfns2rI","label":"same-template","confidence":0.85,"note":"juicebox saint-story shorts; A live-action host by candlelight, B illustrated Guadalupe art; different content"},
+{"a":"GdhPnTQb7Yk","b":"Q1Vld1SdHns","label":"same-template","confidence":0.85,"note":"juicebox saint-story shorts with same host and caption style; different saints"},
+{"a":"vHi_85jheeM","b":"K4qIjOZlgPU","label":"same-template","confidence":0.85,"note":"Teaching Mass series episodes; same thumbnail layout and kids, different parts of the Mass"},
+{"a":"hb2l2GxqkqE","b":"R2-fCasNUDE","label":"same-template","confidence":0.85,"note":"juicebox shorts; A paper-doll animation of Fatima, B live-action host telling St. Barbara"},
+{"a":"Z3DCwYhEtXc","b":"R2-fCasNUDE","label":"same-template","confidence":0.85,"note":"juicebox shorts on different saints; doll/kid footage vs live-action host"},
+{"a":"2b1yi2ZT3o8","b":"vHi_85jheeM","label":"shared-segments","confidence":0.6,"note":"B (134 s) likely a short cut from the full 810 s teaching Mass A; same boy-in-pew shots"},
+{"a":"qxBE-4fIoPg","b":"zBiuioagWzQ","label":"same-template","confidence":0.85,"note":"'St. X did WHAT??' shorts; A illustrated St. Francis, B live-action host; different saints"}
+]

@@ -1,0 +1,12 @@
+[
+ {"a": "YqNoREjClxk", "b": "HM1_SRHZKIM", "label": "same-template", "confidence": 0.75, "note": "same Play-Doh egg unboxing set, different eggs and toys (SpongeBob vs Patrick/Shrek)"},
+ {"a": "f3mh3pyR_iw", "b": "B08DxkXcmSw", "label": "same-template", "confidence": 0.7, "note": "same three Christmas Kinder eggs in thumbnail, frames show different eggs and toys opened"},
+ {"a": "nRSIVPSLusM", "b": "dEJLu8_Pn5Q", "label": "same-template", "confidence": 0.8, "note": "same Play-Doh egg format, different eggs and toys (Smurf vs Squidward)"},
+ {"a": "RL9uF4NRFMw", "b": "Er86RgOgufM", "label": "re-edit", "confidence": 0.5, "note": "same Pocoyo/Pato clay eggs, same length; frames show different build stages, possibly same footage reordered or re-upload"},
+ {"a": "yK9KP0onYmY", "b": "J4pzTEuUDw8", "label": "re-edit", "confidence": 0.5, "note": "same Draculaura clay figure and lips shots, same look, frames appear in different order"},
+ {"a": "H8VfKV2sUxc", "b": "9BiCQaHWHIc", "label": "same-template", "confidence": 0.8, "note": "same Kinder egg unboxing format, different eggs and toys (wrestler vs Brave figure)"},
+ {"a": "nspbU8XcgY4", "b": "CW7mwGBYRX4", "label": "same-template", "confidence": 0.75, "note": "Christmas Kinder unboxing, different egg packs and toys"},
+ {"a": "1D6P_pdokPA", "b": "uL2hgpQaf_I", "label": "same-template", "confidence": 0.5, "note": "same Cars egg set and McQueen egg; frames show different moments, could share footage"},
+ {"a": "h6LVjof7mKM", "b": "qvtWn6zlVUU", "label": "same-template", "confidence": 0.8, "note": "same egg unboxing format, Planes vs Cars toys"},
+ {"a": "uJAjxVYKZ7s", "b": "wT87PNSakM0", "label": "same-template", "confidence": 0.8, "note": "same thumbnail collage and end screen, different eggs and toys opened"}
+]

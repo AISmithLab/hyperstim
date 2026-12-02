@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NfoolX8Az_0",
+  "b": "CwIiW6W-o6M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "zPioYNIt_0c",
+  "b": "5CoEOJGUa6c",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same dancing-balls game footage, A lacks end card and shows blue balls in different order"
+ },
+ {
+  "a": "0MSIM9NO7Nk",
+  "b": "CwIiW6W-o6M",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "lollipop finger family, baby verse blue lollipop, shorter; different content"
+ },
+ {
+  "a": "dES_V6GdhpU",
+  "b": "hnE69MEUOVs",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Daddy lollipop footage, shots at different times; possibly reordered"
+ },
+ {
+  "a": "a2Q86gWsHdY",
+  "b": "CwIiW6W-o6M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "4bNnePWBr6Q",
+  "b": "dES_V6GdhpU",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same lollipop and hand layout, lollipop recolored teal vs purple; may be different verse of template"
+ },
+ {
+  "a": "dES_V6GdhpU",
+  "b": "CwIiW6W-o6M",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same lollipop and hand layout, lollipop recolored purple vs teal; may be different verse of template"
+ },
+ {
+  "a": "dES_V6GdhpU",
+  "b": "YgowRaiKHRM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "lollipop finger family, daddy vs baby verse, different length and color"
+ },
+ {
+  "a": "NfoolX8Az_0",
+  "b": "hnE69MEUOVs",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same lollipop and hand layout recolored teal vs purple; shot timing differs; may be other verse"
+ },
+ {
+  "a": "hnE69MEUOVs",
+  "b": "CwIiW6W-o6M",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same lollipop and hand layout recolored purple vs teal; shot timing differs; may be other verse"
+ }
+]

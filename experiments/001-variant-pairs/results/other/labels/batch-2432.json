@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZyFkgXzBqew",
+  "b": "nsFxW0f4N2w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same family, different songs"
+ },
+ {
+  "a": "zaiw_nwY084",
+  "b": "lV6aFvALo9c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different dance videos"
+ },
+ {
+  "a": "FloNMlavYcg",
+  "b": "eovPjpj_M0E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same kid series"
+ },
+ {
+  "a": "lV6aFvALo9c",
+  "b": "815-bu8jP10",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same dancer, different backgrounds"
+ },
+ {
+  "a": "w4C_F5ct8v0",
+  "b": "fgC7SbvORzw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "saut\u00e9 vs tendu tutorial"
+ },
+ {
+  "a": "un-Ubyi93aM",
+  "b": "ycwmFMu_crE",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "frames identical"
+ },
+ {
+  "a": "s4tf5G6KPx4",
+  "b": "fVDhk5I49iM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same Elsa set, different content"
+ },
+ {
+  "a": "TnlBKjWBEZM",
+  "b": "JfR-wxuBRJM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same workout series"
+ },
+ {
+  "a": "wMRW119mWsA",
+  "b": "9EBqxXkaEAM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Inside Out workouts, different content"
+ },
+ {
+  "a": "Q25CCPYURM8",
+  "b": "PNTT41toZrs",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same footage, different warning text"
+ }
+]

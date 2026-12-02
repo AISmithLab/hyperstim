@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4VaaHIV0oLY",
+  "b": "4RwNGT3Z_A8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Wheels on the Bus song; Halloween costumes, different shots and settings; possibly partly reused animation"
+ },
+ {
+  "a": "BqFgwlLy0Fc",
+  "b": "jRSfJbjMofw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title or thumbnail differs"
+ },
+ {
+  "a": "kko6ZRC9Re4",
+  "b": "J-OHGjWBJbI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title or thumbnail differs"
+ },
+ {
+  "a": "I8OVE6lqo8o",
+  "b": "YG1vXZbwYKo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title or thumbnail differs"
+ },
+ {
+  "a": "gbBEmNd1_7Y",
+  "b": "S8ht0tjOois",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames despite different song titles; audio may differ"
+ },
+ {
+  "a": "ITxsCbdOl_4",
+  "b": "OSa2NBaFbZk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title or thumbnail differs"
+ },
+ {
+  "a": "NAxHMOmfmHs",
+  "b": "crLGqGiaFnE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames; only thumbnail differs"
+ },
+ {
+  "a": "o5qEK1ACKsg",
+  "b": "5Th1KL8Zoi0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same frames throughout; only title or thumbnail differs"
+ },
+ {
+  "a": "5BB1ut8ZsHA",
+  "b": "iYmp-8UUawc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same cupcake shots with different cupcake colors at same times; maybe reordered verses or recolored"
+ },
+ {
+  "a": "620NmYjyzqM",
+  "b": "GXzxizh7zvQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same baby and teddy shots, 1/4 and 1/2 differ; possibly shots reordered"
+ }
+]

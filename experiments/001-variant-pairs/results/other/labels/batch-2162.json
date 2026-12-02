@@ -1,0 +1,44 @@
+[
+ {
+  "a": "dubNiKUZcFs",
+  "b": "pJkU7nrKMe8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "Cdf5E1dy0TI",
+  "b": "KCD1Oxij6Wc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "SV19fzh5s4Y",
+  "b": "KCD1Oxij6Wc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "QWtFQMVdOkk",
+  "b": "KCD1Oxij6Wc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "Cdf5E1dy0TI",
+  "b": "Ql5gW8de2Ow",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ },
+ {
+  "a": "_1pU8TFBWXs",
+  "b": "kK3w7kNoWyE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Bubiloons episodes, shared intro and characters, different scenes"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "rVgIZ_-akvw",
+  "b": "Eq9sP6r3PzM",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song; 2018 animation vs Vicky green-screen version"
+ },
+ {
+  "a": "2drNSUPXJN8",
+  "b": "Tl19TKYez_I",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Incy Wincy series episodes visiting different places; may share song animation"
+ },
+ {
+  "a": "-19RFYJa4r4",
+  "b": "2drNSUPXJN8",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Incy Wincy series episodes visiting different places; may share song animation"
+ },
+ {
+  "a": "2drNSUPXJN8",
+  "b": "e7HZbGXe1eU",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Incy Wincy series episodes visiting different places; may share song animation"
+ },
+ {
+  "a": "WWM0L6aAi1A",
+  "b": "f4DMmau5xnY",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "compilation with alien saucer song; B a kids-in-saucer version sharing planet shot"
+ },
+ {
+  "a": "eUq7DYlw70A",
+  "b": "f4DMmau5xnY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilation with alien saucer song; B a kids-in-saucer version"
+ },
+ {
+  "a": "EYu9GO1oaRE",
+  "b": "pIXUsNqt7H4",
+  "label": "new-intro",
+  "confidence": 0.65,
+  "note": "both have toy-room intros, B's longer with cat; then same green-screen story shots"
+ }
+]

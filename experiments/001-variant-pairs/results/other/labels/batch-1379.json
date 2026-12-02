@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qpPKmYQIUzs",
+  "b": "ixcBLWr64bc",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song; animated version vs live-action kids video"
+ },
+ {
+  "a": "RdhnUp87KL4",
+  "b": "o0094JHgfdg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs in the Dance Party Remix series, same characters and style"
+ },
+ {
+  "a": "o1aX5LyV0TQ",
+  "b": "w6_S8G68UNU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs in the Dance Party Remix series"
+ },
+ {
+  "a": "AeCD5Sj2N1k",
+  "b": "cX8PGHIZ3uA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same birthday song, different scenes; B has logo intro and cake party animation"
+ },
+ {
+  "a": "8UO1uT8B6Jo",
+  "b": "3Ok9G4LTHDU",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song; animated version vs live-action kid version"
+ },
+ {
+  "a": "voH3sU_wWqA",
+  "b": "G53jH7Tk_1E",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same short, all frames identical"
+ },
+ {
+  "a": "o1aX5LyV0TQ",
+  "b": "o0094JHgfdg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs in the Dance Party Remix series"
+ },
+ {
+  "a": "w6_S8G68UNU",
+  "b": "o0094JHgfdg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs in the Dance Party Remix series"
+ },
+ {
+  "a": "HSWJH_RmLFk",
+  "b": "6UyXI91jlao",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "A is a promo with Leona Lewis talking plus clips; B is the full It's Okay song"
+ },
+ {
+  "a": "Ef6wI4cXHTk",
+  "b": "h52XUt4zw8Q",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song; remix has a new animation and sets"
+ }
+]

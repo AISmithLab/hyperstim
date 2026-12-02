@@ -1,0 +1,72 @@
+[
+ {
+  "a": "lvMWbI_4HQk",
+  "b": "P0qRtB7hD_0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames in all four positions; only title changed."
+ },
+ {
+  "a": "OKXjem1cBkQ",
+  "b": "0UXa2NflmBM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames throughout; same craft video re-published with new title."
+ },
+ {
+  "a": "bKbxNWtc_0Q",
+  "b": "ixOr8-5qjuo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same 50s length; 1/4 and 3/4 frames identical, 1/2 shows a different shot (face paint vs lab coat)."
+ },
+ {
+  "a": "OKXjem1cBkQ",
+  "b": "0NQ_Qahw8xM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames throughout; same craft video re-published with new title."
+ },
+ {
+  "a": "5dclHRaGD5Q",
+  "b": "e0aLCzbLBqg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wheels on the... series; different vehicles, scenes and animation."
+ },
+ {
+  "a": "kDGZzHPmRvc",
+  "b": "c0hM2tmJ9xE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "No No song series; bath vs swimming, different animation."
+ },
+ {
+  "a": "1j2dDeE3i6U",
+  "b": "d5rYM4hwWxw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same nutcracker and elf frames; only thumbnail differs."
+ },
+ {
+  "a": "_1ozKrLbPY4",
+  "b": "x_EJeDrjCO4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same length and character, but all frames differ (different outfits, rooms); likely different short."
+ },
+ {
+  "a": "Kh5TiDtFQUg",
+  "b": "naLS7yY46Io",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "School day songs; first day vs beach day, different animation."
+ },
+ {
+  "a": "Yt4PfaDGPvE",
+  "b": "NETrdgr_KsE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Baby John shorts; stinky shoes vs movie night, all frames differ."
+ }
+]

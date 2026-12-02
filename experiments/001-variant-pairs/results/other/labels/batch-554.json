@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2ufDVoASyHs",
+  "b": "zFeeeRgHCUg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same jungle footage; uppercase vs lowercase text, different child face, different animals shown"
+ },
+ {
+  "a": "fd8nYY1aD1w",
+  "b": "nTX7M7eIsBo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same ice-cream footage; text case changed, different child face, no pillarbox"
+ },
+ {
+  "a": "2bQJmn2Hmgo",
+  "b": "BWaWvrWyX9g",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all points"
+ },
+ {
+  "a": "akArVgIX_FA",
+  "b": "I_O8yeQ1tAc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "finger family series; farm animals vs cakes"
+ },
+ {
+  "a": "2rsH8sCB_mM",
+  "b": "pqPRH6TUeS0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "finger family series; farm animals vs vehicles"
+ },
+ {
+  "a": "-gNbvH-46KU",
+  "b": "pqPRH6TUeS0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "finger family series; sports vs vehicles"
+ },
+ {
+  "a": "fd8nYY1aD1w",
+  "b": "IzIHXQcAVDA",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames at 1/2 and 3/4; new thumbnail only"
+ },
+ {
+  "a": "Zoc06FOwYZY",
+  "b": "zFeeeRgHCUg",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same goat and jungle child frames; different thumbnail"
+ },
+ {
+  "a": "5APfFrOfdOc",
+  "b": "pqPRH6TUeS0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "finger family series; jobs vs vehicles"
+ },
+ {
+  "a": "KRPIa79xPGE",
+  "b": "5APfFrOfdOc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "finger family series; shapes vs jobs"
+ }
+]

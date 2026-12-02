@@ -1,0 +1,30 @@
+[
+ {
+  "a": "LPweeq_zXEo",
+  "b": "bZRiamnplg4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "planets vs vehicles, different content"
+ },
+ {
+  "a": "rkGYd72x304",
+  "b": "5YxeTrFKSCE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "number puzzle vs dog toy, different content"
+ },
+ {
+  "a": "5YxeTrFKSCE",
+  "b": "hli2mZUPY5Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "dog toy vs other learning, different content"
+ },
+ {
+  "a": "hli2mZUPY5Q",
+  "b": "bZRiamnplg4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different content on the same series template"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "a": "OV86ItfWEng",
+  "b": "bV1wdeJIg3k",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "ZrlUpK-DFGk",
+  "b": "5jm0BaVB0j0",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "ZrlUpK-DFGk",
+  "b": "tsIkc_GB7gE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "n2-yQoScz58",
+  "b": "apMSj8UgldI",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "n2-yQoScz58",
+  "b": "sMEXBwlvxZw",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "OV86ItfWEng",
+  "b": "tsIkc_GB7gE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "bV1wdeJIg3k",
+  "b": "tsIkc_GB7gE",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ },
+ {
+  "a": "apMSj8UgldI",
+  "b": "qz8DkH41qts",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Different shows or songs, different animation"
+ }
+]

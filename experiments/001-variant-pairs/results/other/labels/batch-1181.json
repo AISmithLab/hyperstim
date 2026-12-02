@@ -1,0 +1,72 @@
+[
+ {
+  "a": "bXA6-pgglao",
+  "b": "TfoZn75FyI8",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "#shorts vertical cut of the long Jupiter kitchen video; same kitchen floor and planets"
+ },
+ {
+  "a": "oVyJFTmeYLs",
+  "b": "oDIh3Xlnkzs",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "vertical short cut from the long planet sports video; bowling shots"
+ },
+ {
+  "a": "uSIAmIO_rh4",
+  "b": "3JRcmC-2hzI",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "vertical short cut from long planet size video; same Uranus/Earth shots with text"
+ },
+ {
+  "a": "Xj1BfJuflaE",
+  "b": "mrFh8tmPtPc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short vertical cut from long Ganymede video; Moon and Mars shot shared"
+ },
+ {
+  "a": "zWrnJFDJ-gY",
+  "b": "0m4-HRV98Js",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short vertical cut from long planets and sports balls video"
+ },
+ {
+  "a": "W5j5XZt3v0s",
+  "b": "P82IVlZNpqU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Christmas short vs long Space Christmas; snowy scenes may be cut from long one"
+ },
+ {
+  "a": "bXA6-pgglao",
+  "b": "ksJCw2zaIQ8",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "short version of the Jupiter kitchen video; frames shown are mostly space shots"
+ },
+ {
+  "a": "FGLD7iFN1V0",
+  "b": "ewuZCdRUWXI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short vertical cut from Spooky Side of Space; Mars face scenes"
+ },
+ {
+  "a": "KWoQ_rmVlz4",
+  "b": "Jd4wZEzbO08",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short from Venus Store video; Jupiter with crown shots not seen in long frames"
+ },
+ {
+  "a": "bIowDutpbPc",
+  "b": "I6JpfiyN3Z4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two planet shorts on the same vertical template, different planets and content"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HEHexcVNbwQ",
+  "b": "YTGrhGIj3KA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Orphle episodes on the shared series template (same characters, room, burst transition)"
+ },
+ {
+  "a": "9kTJEaFB6U4",
+  "b": "5dqjueJmqgQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Orphle episodes on the shared series template (same characters, room, burst transition)"
+ },
+ {
+  "a": "HxNB64V-okA",
+  "b": "PbyFBsbDjFo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Orphle episodes on the shared series template (same characters, room, burst transition)"
+ },
+ {
+  "a": "2zuP-oWshLc",
+  "b": "USohp40yvcM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Hobby Horse episode; B adds burst transition, frames shifted; 1/2 frame identical, close-up shot shared"
+ },
+ {
+  "a": "9kTJEaFB6U4",
+  "b": "YTGrhGIj3KA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Orphle episodes on the shared series template (same characters, room, burst transition)"
+ },
+ {
+  "a": "uGd9ncDZGgA",
+  "b": "5dqjueJmqgQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Orphle episodes on the shared series template (same characters, room, burst transition)"
+ },
+ {
+  "a": "HEHexcVNbwQ",
+  "b": "6ex-AwgBK_U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Orphle episodes on the shared series template (same characters, room, burst transition)"
+ },
+ {
+  "a": "2zuP-oWshLc",
+  "b": "PbyFBsbDjFo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Orphle episodes on the shared series template (same characters, room, burst transition)"
+ },
+ {
+  "a": "uGd9ncDZGgA",
+  "b": "YTGrhGIj3KA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Orphle episodes on the shared series template (same characters, room, burst transition)"
+ },
+ {
+  "a": "7X5tkwj6hZ4",
+  "b": "YTGrhGIj3KA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Orphle episodes on the shared series template (same characters, room, burst transition)"
+ }
+]

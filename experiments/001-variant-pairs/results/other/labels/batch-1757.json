@@ -1,0 +1,72 @@
+[
+ {
+  "a": "CDyzeMNMpQo",
+  "b": "1L3Y-NErqp4",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same sharing song and length, but B is a different couch/cat animation instead of candies and yard"
+ },
+ {
+  "a": "CmHlxY9MZJY",
+  "b": "6QPzX9vMTvU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "carrot and tomato shots shared, but grandma shots swapped for a boy shot; reordered"
+ },
+ {
+  "a": "UKF0KS6zIbU",
+  "b": "c9J0zTZ5BtE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots (box, dog, boy) but B is 8s longer; different thumbnail moment"
+ },
+ {
+  "a": "HvgdavcjTwE",
+  "b": "0eyTQxMxWKY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new title"
+ },
+ {
+  "a": "YwPA1TSEjZs",
+  "b": "N9tv5aG4VQY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same hug and rain-cloud shots; 1/4 shot differs (baby at table vs baby alone on yellow)"
+ },
+ {
+  "a": "WU1nvG25Vio",
+  "b": "0eyTQxMxWKY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; same video"
+ },
+ {
+  "a": "vHIvH75PXcs",
+  "b": "IZz6dZvT3Pg",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames; 1s length difference"
+ },
+ {
+  "a": "OcPTsB82hms",
+  "b": "1y12EeLNxlk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same monster and bathroom shots; 1/4 shot differs (monster vs girl at mirror)"
+ },
+ {
+  "a": "UKF0KS6zIbU",
+  "b": "XrI3QC25EZw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and title"
+ },
+ {
+  "a": "CDyzeMNMpQo",
+  "b": "ttrg2OX8vpw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots, B 3s shorter; some parts cut"
+ }
+]

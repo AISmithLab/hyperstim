@@ -1,0 +1,72 @@
+[
+ {
+  "a": "OTu4VVngAxg",
+  "b": "buHCs018AFc",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Vocal vs karaoke: frames identical with same lyrics; only thumbnail badge and audio differ"
+ },
+ {
+  "a": "0JCvVdcAOSY",
+  "b": "QbUbo2NOgEE",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same characters and opening shot, but 1/4 and 3/4 show different shots; mostly different animation"
+ },
+ {
+  "a": "HzLNXKSuink",
+  "b": "OhQaGVIpb0Y",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Karaoke vs vocal: all frames identical; only thumbnail badge and audio differ"
+ },
+ {
+  "a": "hGQUNUwqTsE",
+  "b": "5lFikjpQQJM",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same footage at thumbnail, 1/4, 1/2; 3/4 shows a different shot (car vs bedroom); shots swapped"
+ },
+ {
+  "a": "AfcCzX6QM5s",
+  "b": "RKcWro9PqKA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same street assets and characters, but shots differ (traffic light close-up vs car); share unclear"
+ },
+ {
+  "a": "e36rrWkU1G0",
+  "b": "ehC3vooHU8E",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "6mHtxcRwmJ4",
+  "b": "RsMyr00pPrk",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Lyrics vs karaoke: frames identical; only thumbnail badge and audio differ"
+ },
+ {
+  "a": "kD78Za3MqYM",
+  "b": "CD6bFPivGgk",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same green-screen dancer footage on new room backgrounds; 3/4 differs (bed vs dinosaurs)"
+ },
+ {
+  "a": "FWMiMGtQw6M",
+  "b": "l6DAtPh0Nwg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 identical; 1/4 a different shot; B 10 s shorter"
+ },
+ {
+  "a": "C-LzkY9_UaE",
+  "b": "tYW8jH-Qe9E",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Vocal vs karaoke; same footage but in a different order with a title card mid-video"
+ }
+]

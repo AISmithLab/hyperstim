@@ -1,0 +1,58 @@
+[
+ {
+  "a": "5K-7BOqbmQo",
+  "b": "BIEfFfEIFsI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; only an age number shot near the end differs"
+ },
+ {
+  "a": "5K-7BOqbmQo",
+  "b": "8125T2lMCrM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; only an age number shot near the end differs"
+ },
+ {
+  "a": "pJba_6M3Suc",
+  "b": "ueMsUEdDLcI",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same bus shots and poses; jungle animals replaced by sea creatures, ocean background"
+ },
+ {
+  "a": "0zZDs2AtOrg",
+  "b": "z6742G3Gv6s",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "same bus shots and poses; farm animals replaced by sea creatures, ocean background"
+ },
+ {
+  "a": "q94zP5r2TUk",
+  "b": "E2wAaSRAbG8",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same bus shots and motion; farm animals replaced by sea creatures, ocean background"
+ },
+ {
+  "a": "5K-7BOqbmQo",
+  "b": "EUVIIaFkobI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; only an age number shot near the end differs"
+ },
+ {
+  "a": "pJba_6M3Suc",
+  "b": "z6742G3Gv6s",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "same bus shots and poses; jungle animals replaced by sea creatures"
+ },
+ {
+  "a": "0zZDs2AtOrg",
+  "b": "ueMsUEdDLcI",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "same bus shots and poses; farm animals replaced by sea creatures"
+ }
+]

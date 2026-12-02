@@ -1,0 +1,72 @@
+[
+ {
+  "a": "adjUr_ArgNA",
+  "b": "TqCI_PE4NgY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "JuqCrX5Ik5o",
+  "b": "C9LyZMWTIsA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "jTlfkYEIe6M",
+  "b": "b_WkWdP4ffk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Blippi Says footage at 1/4 and 1/2; one shot with recolored background; play-along version 15 s longer"
+ },
+ {
+  "a": "a5yyqnsNSNM",
+  "b": "i08kE4DYSIU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "qYLViIOXhJM",
+  "b": "TqCI_PE4NgY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "H7SXG4W2c_U",
+  "b": "MEJ4Se_TSNA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "N6c71foUK6w",
+  "b": "i08kE4DYSIU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "N6c71foUK6w",
+  "b": "ZOBOQ6LvmpU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "yc1CTs_5lDg",
+  "b": "ZOBOQ6LvmpU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "N6c71foUK6w",
+  "b": "FoEJpKul_eY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ }
+]

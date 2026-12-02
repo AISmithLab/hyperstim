@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7L-PLm8NS_M",
+  "b": "7GkMrob6mcc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same ducks song, different animation"
+ },
+ {
+  "a": "x19cbOAxTWI",
+  "b": "HF8WmP0YgHc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "lollipop finger family, different animation"
+ },
+ {
+  "a": "WI3KP7jsMD4",
+  "b": "qmBfzohf6mg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "cave egg-hammer scene shared at 1/4; rest differs"
+ },
+ {
+  "a": "m3mHn_Yymuc",
+  "b": "CkBUdlsbcgQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "finger family, puppets vs bottles, different animation"
+ },
+ {
+  "a": "d62BoMatmyI",
+  "b": "7L-PLm8NS_M",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "ducks song, different animation"
+ },
+ {
+  "a": "d3DGQjJaSb0",
+  "b": "qmBfzohf6mg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "cave hammer scene similar; rest differs"
+ },
+ {
+  "a": "cA2iyAsm628",
+  "b": "HF8WmP0YgHc",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "lollipop song, different animation"
+ },
+ {
+  "a": "mz9twQrGpcU",
+  "b": "6jZWBd-lsHU",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same egg-slime series; B much longer with added scenes"
+ },
+ {
+  "a": "jiJwkm9XEqs",
+  "b": "ypG8wa10Azo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "farm eggs colors song, different scenes"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "c2OKt7dexP0",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "cave egg scene in both; B much longer with other content"
+ }
+]

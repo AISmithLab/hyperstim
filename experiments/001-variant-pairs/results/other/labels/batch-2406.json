@@ -1,0 +1,72 @@
+[
+ {
+  "a": "XYuFaw8FAp0",
+  "b": "F-9dfyAbf-M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Mr Bean episodes"
+ },
+ {
+  "a": "FnxN3_FcYi0",
+  "b": "gdffUa-9cPs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "SiXk-AiwXis",
+  "b": "LKSPbtJsDkM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "SyEjfd4CkhU",
+  "b": "NBKtfBQGRZw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "Oz1sgatBYk4",
+  "b": "OTT2XxDbWic",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "Oz1sgatBYk4",
+  "b": "Y5AEr6CzxiU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ },
+ {
+  "a": "nQv1Jk-ppec",
+  "b": "Sj3WlVP1wJU",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "compilations, different clips visible"
+ },
+ {
+  "a": "VG_F9idCUBk",
+  "b": "Sj3WlVP1wJU",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "similar scale clip, different numbers; compilations"
+ },
+ {
+  "a": "WCUa2ICsIMU",
+  "b": "zywI2rhTdoM",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations share car-luggage shot"
+ },
+ {
+  "a": "XYuFaw8FAp0",
+  "b": "gdffUa-9cPs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes"
+ }
+]

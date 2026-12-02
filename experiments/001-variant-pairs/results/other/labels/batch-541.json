@@ -1,0 +1,10 @@
+[{"a":"Jc0Z0tsAFuY","b":"Fsn7NukKgT0","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"Jc0Z0tsAFuY","b":"bH-mLFSMF94","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"Jc0Z0tsAFuY","b":"VX8h5Uhz5pQ","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"Jc0Z0tsAFuY","b":"cO2zcHJrHEM","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"4GAcHdUhK7M","b":"mSvX6ypfMbA","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"cO2zcHJrHEM","b":"DigUy6r4JK0","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"Fsn7NukKgT0","b":"DigUy6r4JK0","label":"unrelated","confidence":0.5,"note":"similar titles, different toys in frames"},
+{"a":"cO2zcHJrHEM","b":"Fsn7NukKgT0","label":"unrelated","confidence":0.6,"note":"different toys in all frames"},
+{"a":"BihhMsr4CCk","b":"4GAcHdUhK7M","label":"re-upload","confidence":0.9,"note":"identical thumbnail and frames, same title and length"},
+{"a":"YdZGVCNtUhI","b":"bH-mLFSMF94","label":"shared-segments","confidence":0.4,"note":"same title, similar ABC puzzle in both; other frames differ"}]

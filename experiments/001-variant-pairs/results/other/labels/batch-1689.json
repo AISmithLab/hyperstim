@@ -1,0 +1,44 @@
+[
+ {
+  "a": "SqoHNJFhFAU",
+  "b": "L0ZnLBr6YT0",
+  "label": "re-skin",
+  "confidence": 0.75,
+  "note": "Same animation, frames match; bus recolored green vs red"
+ },
+ {
+  "a": "L0ZnLBr6YT0",
+  "b": "eAM8H1HtcvU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same bus animation recolored red vs purple; older HD cut with end screen"
+ },
+ {
+  "a": "SqoHNJFhFAU",
+  "b": "VzWFrQ7CN4A",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same bus animation recolored green vs black; older HD cut with end screen"
+ },
+ {
+  "a": "L0ZnLBr6YT0",
+  "b": "VzWFrQ7CN4A",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same bus animation recolored red vs black; older HD cut with end screen"
+ },
+ {
+  "a": "SqoHNJFhFAU",
+  "b": "mC9k2FY72jU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same bus animation recolored green vs blue; older HD cut with end screen"
+ },
+ {
+  "a": "L0ZnLBr6YT0",
+  "b": "mC9k2FY72jU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same bus animation recolored red vs blue; older HD cut with end screen"
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {"a":"2jQZLlGYVlI","b":"s1EFQ6itpGM","label":"re-edit","confidence":0.55,"note":"same Roly Poly Roll animation; verses and close-ups appear in different order"},
+ {"a":"AKnUdOnsMWs","b":"0DqkEfKXT5Y","label":"unrelated","confidence":0.85,"note":"different school songs, different characters"},
+ {"a":"fPMjnlTEZwU","b":"yFrMF0ScN3Q","label":"same-template","confidence":0.8,"note":"Noodle & Pals episodes, same characters, different songs"},
+ {"a":"EULQrI3aVik","b":"Bd1yjm_zopI","label":"same-template","confidence":0.85,"note":"Mystery Box series, same box template, different items"},
+ {"a":"hXxHonmYz6c","b":"Cx7e729w4YE","label":"same-song","confidence":0.8,"note":"Open Shut Them, Noodle & Pals vs Finny the Shark animation"},
+ {"a":"Sa_zH0RXfvk","b":"jnfsPan6Qo4","label":"same-template","confidence":0.8,"note":"Treetop Family series, same characters, different songs"},
+ {"a":"Tm__D2tDJLk","b":"VK8t4-yzGog","label":"same-song","confidence":0.7,"note":"Down By The Bay tune, Halloween version with different animation"},
+ {"a":"frN3nvhIHUk","b":"Mfb--R1fhtQ","label":"same-template","confidence":0.75,"note":"same Do You Like format, different foods and art"},
+ {"a":"TCOUVbjcARc","b":"LnQA9McSOgA","label":"re-edit","confidence":0.5,"note":"Santa puppet skit, same set and title card; poses differ, 2 s longer, maybe re-cut"},
+ {"a":"Sa_zH0RXfvk","b":"I_qUVEUZyTU","label":"same-template","confidence":0.8,"note":"Treetop Family series, different songs"}
+]

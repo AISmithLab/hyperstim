@@ -1,0 +1,23 @@
+[
+ {
+  "a": "d-0_GQHgb_M",
+  "b": "aXC2bqTwyUM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ },
+ {
+  "a": "0JskBQFg89w",
+  "b": "BqXeRYmjErQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames and length; only end screen differs"
+ },
+ {
+  "a": "YuXTBMTJQTI",
+  "b": "aXC2bqTwyUM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same series template, different episode content"
+ }
+]

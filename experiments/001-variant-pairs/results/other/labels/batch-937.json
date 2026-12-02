@@ -1,0 +1,72 @@
+[
+ {
+  "a": "z9dJZ5d7038",
+  "b": "5uM6OLrkQgk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and song, B 5 s shorter; frames show same set and characters but shots differ in order; may be reordered cut"
+ },
+ {
+  "a": "_j2YtsB02BQ",
+  "b": "8OW-C6E3XDM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and song, B 5 s shorter; frames show same set and characters but shots differ in order; may be reordered cut"
+ },
+ {
+  "a": "EAWcgf8RA2c",
+  "b": "UgMmg7jCGjE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and song, B 5 s shorter; frames show same set and characters but shots differ in order; may be reordered cut"
+ },
+ {
+  "a": "JPa3DzOOYAg",
+  "b": "vXa_M6-wSfU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same thumbnail, B 5 s shorter; 1/2 frame identical, other frames different shots of same set; likely shots reordered"
+ },
+ {
+  "a": "Lq-1w2qSYHE",
+  "b": "M_dA6_ftkUo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same thumbnail, B 5 s shorter; 1/2 frame identical, other frames different shots of same set; likely shots reordered"
+ },
+ {
+  "a": "PCWGQX2v6RA",
+  "b": "swKB_TMKNGw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail, B 5 s shorter; A's 1/4 duck-toy shot appears at B's 1/2; shots reordered"
+ },
+ {
+  "a": "nE_4Hhi3tnM",
+  "b": "tq5w00cfA_I",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same thumbnail, B 5 s shorter; 1/2 frame identical, other frames different shots of same set; likely shots reordered"
+ },
+ {
+  "a": "1PC66F_Id20",
+  "b": "rnESYn_dxlc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumb, 1/4 and 1/2 frames identical; B 19 s longer, different shot at 3/4; footage added"
+ },
+ {
+  "a": "t4g4U4vaCd0",
+  "b": "FfX6M_Ql3TA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "thumb and 1/4 identical; B 16 s longer, later frames show other scenes (mirror); shots added or swapped"
+ },
+ {
+  "a": "t4g4U4vaCd0",
+  "b": "bXyg7Wb3JaA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same thumbnail; B 16 s longer with other scenes (disco, white background dance); shares some footage"
+ }
+]

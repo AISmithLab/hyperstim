@@ -1,0 +1,58 @@
+[
+ {
+  "a": "OgwGJkC2mmo",
+  "b": "pReeuKBy8PM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same birthday animation and timing; only the age number (cake candle, sung age) differs; 3/4 frame offset slightly"
+ },
+ {
+  "a": "jwrrEp5sUPE",
+  "b": "pReeuKBy8PM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same birthday animation and timing; only the age number (cake candle, sung age) differs; 3/4 frame offset slightly"
+ },
+ {
+  "a": "pt8WcA-FSeQ",
+  "b": "pReeuKBy8PM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same birthday animation and timing; only the age number (cake candle, sung age) differs; 3/4 frame offset slightly"
+ },
+ {
+  "a": "8125T2lMCrM",
+  "b": "OgwGJkC2mmo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same birthday animation and timing; only the age number (cake candle, sung age) differs; 3/4 frame offset slightly"
+ },
+ {
+  "a": "pReeuKBy8PM",
+  "b": "BIEfFfEIFsI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same birthday animation and timing; only the age number (cake candle, sung age) differs; 3/4 frame offset slightly"
+ },
+ {
+  "a": "BIEfFfEIFsI",
+  "b": "FT276S904Vw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same birthday animation and timing; only the age number (cake candle, sung age) differs; 3/4 frame offset slightly"
+ },
+ {
+  "a": "OgwGJkC2mmo",
+  "b": "pt8WcA-FSeQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same birthday animation and timing; only the age number (cake candle, sung age) differs; 3/4 frame offset slightly"
+ },
+ {
+  "a": "OgwGJkC2mmo",
+  "b": "jwrrEp5sUPE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same birthday animation and timing; only the age number (cake candle, sung age) differs; 3/4 frame offset slightly"
+ }
+]

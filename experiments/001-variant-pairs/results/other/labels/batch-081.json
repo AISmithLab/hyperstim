@@ -1,0 +1,13 @@
+[
+ {"a": "S2MYu0RKh8I", "b": "-fwvnjCZRBI", "label": "new-intro", "confidence": 0.55, "note": "same bubble-letter grids on black; B adds curtain 'ABC Song' title card, 5 s longer"},
+ {"a": "YJ1yB4yjtNM", "b": "qwj25kP4ujI", "label": "re-skin", "confidence": 0.5, "note": "same glossy 3D letters, green backgrounds replaced by white with 'Now I know my' text; unclear share"},
+ {"a": "HwRjqvYAUjQ", "b": "hQ1LKwPPj4A", "label": "re-skin", "confidence": 0.6, "note": "same 1-10 number grid layout and length; numbers recolored yellow with new faces and hats"},
+ {"a": "YiPau2TggKI", "b": "CL-_P85f1Jw", "label": "same-song", "confidence": 0.5, "note": "A plain bubble letters, B face characters with confetti; similar grid but different animation"},
+ {"a": "s9Qg-LvndKA", "b": "zb0W12oDNEg", "label": "same-song", "confidence": 0.45, "note": "same length; A repeated-letter grids on sparkles, B letter pairs on curtain stage; different shots"},
+ {"a": "zSLXK2-KUpc", "b": "QHHXoEt1-OI", "label": "re-skin", "confidence": 0.55, "note": "letters built from small faces in both; stage background replaced by black, colors changed"},
+ {"a": "je-Y2zzcGOo", "b": "Tp0nDQ0zGSE", "label": "re-edit", "confidence": 0.5, "note": "same alphabet character grid on stars; close-ups differ, B 8 s longer, possibly reordered"},
+ {"a": "12V4p2a7jNk", "b": "2YO3ES9FZD4", "label": "re-skin", "confidence": 0.55, "note": "same shape-built letters and layout; white background to black, animals swapped for foods"},
+ {"a": "piNOO0A4uR4", "b": "rCMwFxsRfbA", "label": "re-skin", "confidence": 0.5, "note": "same stage grid layout; letter character designs redrawn, close-ups differ"},
+ {"a": "m7iTnWDV7dQ", "b": "6pzo1SA3_GI", "label": "re-skin", "confidence": 0.6, "note": "same length, same Aa character poses; curtain stage replaced by starry/neon backgrounds"},
+ {"a": "-Zxs-DxxKfA", "b": "zSLXK2-KUpc", "label": "re-skin", "confidence": 0.55, "note": "same title and length; face-built letters on black vs on curtain stage"}
+]

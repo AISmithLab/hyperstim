@@ -1,0 +1,65 @@
+[
+ {
+  "a": "lfuE_N-MB48",
+  "b": "7QR4jkG0ZVg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Go Buster episodes"
+ },
+ {
+  "a": "BUTBoItkNcE",
+  "b": "B3e7dsMCT0s",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different shows"
+ },
+ {
+  "a": "qxq1XAxSuiE",
+  "b": "1oQVvq-SXKI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "multiplication tables, different numbers"
+ },
+ {
+  "a": "t4lU50gNr1s",
+  "b": "nYntLUViKZk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "multiplication tables"
+ },
+ {
+  "a": "U9qKKRxKvjk",
+  "b": "Z35fBYpbsi4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "multiplication tables"
+ },
+ {
+  "a": "NHFZhn-vKwU",
+  "b": "7Cc3cWH1PeE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "multiplication tables"
+ },
+ {
+  "a": "vrr6HsOJ328",
+  "b": "4F0jRqqTxQU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "multiplication tables"
+ },
+ {
+  "a": "Z35fBYpbsi4",
+  "b": "4F0jRqqTxQU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "multiplication tables"
+ },
+ {
+  "a": "U9qKKRxKvjk",
+  "b": "4F0jRqqTxQU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "multiplication tables"
+ }
+]

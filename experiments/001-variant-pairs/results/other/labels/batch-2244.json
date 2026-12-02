@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8ccG-bOkCac",
+  "b": "EsBvdImKrKA",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same gumball-machine shots and timing, characters redrawn (different kids and colors)"
+ },
+ {
+  "a": "8Aq38iXBWN4",
+  "b": "LnSssVJ7V-k",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots and layout, frames nearly identical; title differs"
+ },
+ {
+  "a": "DgdjL-Xl_oU",
+  "b": "BLS7mQtI3mA",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Minecraft footage, one shot swapped at 1/4"
+ },
+ {
+  "a": "4DebpoZCncY",
+  "b": "0MjosrZpgSM",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical"
+ },
+ {
+  "a": "1RJZdidbZzU",
+  "b": "_LnV61JC-os",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical"
+ },
+ {
+  "a": "_t7tI_gzG8A",
+  "b": "zoJD4rLIyrs",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical"
+ },
+ {
+  "a": "8DDkT-LXKs4",
+  "b": "eg7ziC6X-dM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage; tiny detail (ball color) differs in one shot"
+ },
+ {
+  "a": "zdGW6oL_OQs",
+  "b": "JqSsq6Dy6Ao",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same doll makeover thumbnail and characters, different length, partly different shots"
+ },
+ {
+  "a": "5vGlsnv9UsU",
+  "b": "TB_sx3ysEgA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation; one shot text and character differ (new vs bad)"
+ },
+ {
+  "a": "632910iyWpA",
+  "b": "Ycn54TlwRE8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same scenes, B framed tighter/zoomed and shorter"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "3Z7OPq1PrqY",
+  "b": "BV-IuerqW90",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames at all positions, same length and day; only title differs."
+ },
+ {
+  "a": "IXxkx8ni_WI",
+  "b": "qlc8mLx7uSk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames and length; vevo watermark gone in B and a BINGO title thumbnail; animation unchanged."
+ },
+ {
+  "a": "9AO1D8svh14",
+  "b": "C8DYqCFk3zs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same doctor animation (eye-chart shot shared), B 9 s shorter with lyric captions and other shots at 1/4; cut differently."
+ },
+ {
+  "a": "FAPNlhzMXlk",
+  "b": "Jw76gqxki48",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "I Spy series episodes, letter B vs letter C; same template, different objects."
+ },
+ {
+  "a": "sR_VtyjaCVs",
+  "b": "Jw76gqxki48",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "I Spy series episodes, letter A vs letter C; different color scheme and objects."
+ },
+ {
+  "a": "h12NBeA2aLU",
+  "b": "_qSvmVS5ei4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same boat, mountain and space shots at same positions, same length; only watermark/thumbnail differ."
+ },
+ {
+  "a": "_m5HAX4ZnDw",
+  "b": "fuNJVJJVM90",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same tiger shots at matching positions, same length; thumbnail differs."
+ },
+ {
+  "a": "TFY0_iwerp8",
+  "b": "3Z7OPq1PrqY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same ant marching shots, same length; frames a moment apart, no visible change in look."
+ },
+ {
+  "a": "YsmMWz2FE_c",
+  "b": "9HWnRoobviE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same panda song footage (E-cheer shot shared), B 9 s shorter with different shots at 1/2 and 3/4; looks re-cut."
+ },
+ {
+  "a": "YsmMWz2FE_c",
+  "b": "C_q8SKwXWuc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same panda song footage (E-cheer shot shared), B 9 s shorter with different shots at 1/2 and 3/4; looks re-cut."
+ }
+]

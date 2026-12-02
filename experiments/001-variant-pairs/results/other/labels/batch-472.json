@@ -1,0 +1,16 @@
+[
+ {
+  "a": "4AdDpxL6Q50",
+  "b": "bEsnRbM6CSg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage at 1/2 and end, but 1/4 shows a different shot (lamb on bed, no lyrics) instead of close-up with lyrics"
+ },
+ {
+  "a": "aVjIOW8GyBM",
+  "b": "bEsnRbM6CSg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage at 1/2 and end, but 1/4 shows a different shot (lamb on bed, no lyrics) instead of close-up with lyrics"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xQ6h-4lQXY8",
+  "b": "fBtgvcEzsZQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Christmas special and its sequel; different scenes"
+ },
+ {
+  "a": "N2Lh37BF8BY",
+  "b": "PIz3naOUF_U",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Pablo episodes, shared closing park shot"
+ },
+ {
+  "a": "Q7k3WOzV7cU",
+  "b": "HYr_JqEv3B8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Pablo episodes"
+ },
+ {
+  "a": "N2Lh37BF8BY",
+  "b": "kJYs0e1k-Q4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Pablo episodes, shared closing park shot"
+ },
+ {
+  "a": "N2Lh37BF8BY",
+  "b": "NrlakmokH0c",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Pablo episodes"
+ },
+ {
+  "a": "gyCdriJ2PQg",
+  "b": "Q7k3WOzV7cU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Pablo episodes"
+ },
+ {
+  "a": "OOv3ry2usP8",
+  "b": "NVtMTxdlcz4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "recipe series, different recipes"
+ },
+ {
+  "a": "hut5NAiS1OQ",
+  "b": "ShwEBko36d4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "countdown shorts with same end card, different clips"
+ },
+ {
+  "a": "GZqOX5Y63qM",
+  "b": "21xdXQRJo6c",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "trailer reuses opening song shots (identical 1/2 frame)"
+ },
+ {
+  "a": "NrlakmokH0c",
+  "b": "kJYs0e1k-Q4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "different Pablo episodes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "a5yyqnsNSNM",
+  "b": "ZOBOQ6LvmpU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "7HGY99s83ZA",
+  "b": "ucaVdLqKiBI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "school bus shorts, different verses (wipers vs horn) from the same shoot; different shots"
+ },
+ {
+  "a": "qCp0JqEGUDQ",
+  "b": "KUEdc53uxm8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "C9LyZMWTIsA",
+  "b": "TqCI_PE4NgY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "a5yyqnsNSNM",
+  "b": "FoEJpKul_eY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "C9LyZMWTIsA",
+  "b": "KUEdc53uxm8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "BmCVKtFtqOA",
+  "b": "zrWYiHX-O-E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "yc1CTs_5lDg",
+  "b": "i08kE4DYSIU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "yc1CTs_5lDg",
+  "b": "FoEJpKul_eY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ },
+ {
+  "a": "N6c71foUK6w",
+  "b": "TqCI_PE4NgY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different Blippi songs on the shared show set and cast; different content"
+ }
+]

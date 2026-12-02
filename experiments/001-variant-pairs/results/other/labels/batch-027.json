@@ -1,0 +1,100 @@
+[
+ {
+  "a": "YtaOfJZav48",
+  "b": "7nBMXeEyp-Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical, only title differs"
+ },
+ {
+  "a": "VGtgmtqYAFA",
+  "b": "SGmoOjA-i3k",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "first shots same; later shots swapped (dinosaur vs purple character)"
+ },
+ {
+  "a": "mONs9ElkYAo",
+  "b": "bT3gQFG33Oo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, new thumbnail"
+ },
+ {
+  "a": "SE7DPk3odAo",
+  "b": "An51Is9a624",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical"
+ },
+ {
+  "a": "BjXdZ4MwSPY",
+  "b": "kDXP7XIr7gE",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "farmer boy shots shared; other shots swapped (baby/horse vs butterfly/robot animal)"
+ },
+ {
+  "a": "7NfW79BwVoA",
+  "b": "U11VAvHmOV0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical"
+ },
+ {
+  "a": "9tLbMyznUIQ",
+  "b": "MjqXcq-6bcw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical"
+ },
+ {
+  "a": "nUG5NS2az-E",
+  "b": "yY3PzivMxsQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical"
+ },
+ {
+  "a": "Q0CVrbdGWuI",
+  "b": "BQg_re9IjlU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical, new thumbnail"
+ },
+ {
+  "a": "bz10-V_k-Gw",
+  "b": "7NfW79BwVoA",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same girl opening; bear shots replaced by bee shots"
+ },
+ {
+  "a": "SE7DPk3odAo",
+  "b": "bz10-V_k-Gw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "frames identical"
+ },
+ {
+  "a": "SE7DPk3odAo",
+  "b": "7NfW79BwVoA",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same girl opening; bear shots replaced by bee shots"
+ },
+ {
+  "a": "SE7DPk3odAo",
+  "b": "U11VAvHmOV0",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same girl opening; bear shots replaced by bee shots"
+ },
+ {
+  "a": "7NfW79BwVoA",
+  "b": "An51Is9a624",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same girl opening; bee shots replaced by bear shots"
+ }
+]

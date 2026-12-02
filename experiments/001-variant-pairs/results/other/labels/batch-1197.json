@@ -1,0 +1,72 @@
+[
+ {
+  "a": "H3woT29ve7w",
+  "b": "FVIa8Mbf8mg",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same compilation, identical frames at 1/4, 1/2, 3/4"
+ },
+ {
+  "a": "gS8kYVBJB5I",
+  "b": "kB3Y406L-OI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episodes in same order, B ~20 s shorter (trimmed); frames nearly aligned"
+ },
+ {
+  "a": "kB3Y406L-OI",
+  "b": "xOcfntbdNlY",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same length, shared guitar shot at 3/4, earlier frames differ (different Balloons scenes); maybe reordered"
+ },
+ {
+  "a": "cGSGyB3rFqs",
+  "b": "u1etP-7ebhM",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "two Christmas compilations sharing the slide shot; other frames differ"
+ },
+ {
+  "a": "pE53PvJUgqQ",
+  "b": "HzYastPmEN4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Maisy compilations with different episodes; no shared frames"
+ },
+ {
+  "a": "pE53PvJUgqQ",
+  "b": "IcZE2jvwu_g",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Maisy compilations with different episodes; no shared frames"
+ },
+ {
+  "a": "bD_zz-Eri5s",
+  "b": "4FWP7mL8-5A",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "compilations sharing the Hop episode (elephant field shot); rest differs"
+ },
+ {
+  "a": "lm2wMATULPI",
+  "b": "5u-xGXK39zs",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different Maisy compilations, no shared frames"
+ },
+ {
+  "a": "ApgRCe_dKkk",
+  "b": "MW-3dQ38Wy0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different Maisy compilations, no shared frames"
+ },
+ {
+  "a": "S5BSA5Vh-iA",
+  "b": "g3PLTXlJbrY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different Maisy compilations, no shared frames"
+ }
+]

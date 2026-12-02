@@ -1,0 +1,72 @@
+[
+ {
+  "a": "oHPVkpfTMEE",
+  "b": "kaxR1ZSTeZE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same finger-family hand template and title card, sea animals swapped for vehicles, new backgrounds; timing may match"
+ },
+ {
+  "a": "D6f8hHRZsPU",
+  "b": "oHPVkpfTMEE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames, only thumbnail differs"
+ },
+ {
+  "a": "oHPVkpfTMEE",
+  "b": "pKs2jq1oEm4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same finger-family hand template and title card, sea animals swapped for cakes, new backgrounds"
+ },
+ {
+  "a": "RkjYDYuUsqY",
+  "b": "-8M-c7GnBwE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "gfGqVOd17Tc",
+  "b": "HKeLYHjna98",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "1ZlewjJuB9Y",
+  "b": "7uAxRKqiH4s",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, different title"
+ },
+ {
+  "a": "HKeLYHjna98",
+  "b": "SFcWXwTQKn8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "gfGqVOd17Tc",
+  "b": "SFcWXwTQKn8",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length"
+ },
+ {
+  "a": "oq9DtkOmNOE",
+  "b": "qH69-_4jkhw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Om Nom finger family footage, verses in different order (purple vs cyan character at middle)"
+ },
+ {
+  "a": "-8M-c7GnBwE",
+  "b": "V_bqWz7oSQ4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same Om Nom shorts template, different content (expressions vs ABC phonics)"
+ }
+]

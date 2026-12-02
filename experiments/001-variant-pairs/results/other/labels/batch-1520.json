@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pTpB2b5BMw4",
+  "b": "bvG790xs4Hg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length, new title"
+ },
+ {
+  "a": "yhwVFIM2V1M",
+  "b": "yLvpCXaF_80",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length, new title"
+ },
+ {
+  "a": "Kw-kkWh7GF8",
+  "b": "Tjok0n7108M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Sanrio episodes"
+ },
+ {
+  "a": "a_sPHZ9iztY",
+  "b": "AvwrIKB9oDY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length, new title"
+ },
+ {
+  "a": "eMzB5LMZGTg",
+  "b": "LrQl6hBEjLw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length, new title"
+ },
+ {
+  "a": "xUTrPikepWI",
+  "b": "0I6RdIsNoII",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Emmie's Wonder Wardrobe episodes"
+ },
+ {
+  "a": "HpZKMBSGMbg",
+  "b": "0I6RdIsNoII",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Emmie's Wonder Wardrobe episodes"
+ },
+ {
+  "a": "DK8Mb1GneBE",
+  "b": "ekKl10rZHYU",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length, new title"
+ },
+ {
+  "a": "zNqua-xKMQc",
+  "b": "77TtA0eeXVA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length, new title"
+ },
+ {
+  "a": "nd7kLPP1LNc",
+  "b": "dWh_oylx_qI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames and length, new title"
+ }
+]

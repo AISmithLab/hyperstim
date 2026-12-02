@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6QxZRlBEvKY",
+  "b": "c7lDCfWYWlU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, new title"
+ },
+ {
+  "a": "fNiYvCipWsk",
+  "b": "5z75PhABCsE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Arpo episodes"
+ },
+ {
+  "a": "QS2_QOZY_dk",
+  "b": "6iFP3heDfJU",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, new title"
+ },
+ {
+  "a": "YzIZAsCtazM",
+  "b": "CySOmf6J-Do",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Arpo episodes"
+ },
+ {
+  "a": "C2NxiNZG6w8",
+  "b": "r663ODTCjf4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Arpo episodes"
+ },
+ {
+  "a": "YdNp2GTqXvk",
+  "b": "AyMR-Q-cjp0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "different Arpo shorts, different scenes"
+ },
+ {
+  "a": "11uetQihTjA",
+  "b": "1GXOMp3MJtI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, new title"
+ },
+ {
+  "a": "WP2iCsObDgQ",
+  "b": "eoOev6YAjhw",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, new title"
+ },
+ {
+  "a": "YzIZAsCtazM",
+  "b": "5z75PhABCsE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Arpo episodes"
+ },
+ {
+  "a": "PNXIZbJr8Os",
+  "b": "tiY4ieF3zxk",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "all frames identical, new title"
+ }
+]

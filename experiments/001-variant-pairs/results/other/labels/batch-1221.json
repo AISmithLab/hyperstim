@@ -1,0 +1,72 @@
+[
+ {
+  "a": "r8DsMvy8kGM",
+  "b": "5Xcwk5BvirU",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different songs and scenes; shared LBB characters only"
+ },
+ {
+  "a": "vt36CGLZVrQ",
+  "b": "yrTcKE5Ww6k",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "winter bus song; 1/2 frame identical, 1/4 shows different shot (garage vs street), 3/4 near-identical; likely recut"
+ },
+ {
+  "a": "FCuoBW_6mW0",
+  "b": "gmbEmWUXsxw",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "ladybirds song vs puppy song; different animation"
+ },
+ {
+  "a": "hUvTuFLl_ds",
+  "b": "ZnEeGlpvGi0",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "swimming pool song vs potty song; different animation"
+ },
+ {
+  "a": "z03mMoWwaUc",
+  "b": "ZnEeGlpvGi0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames throughout; nappy vs diaper wording in title, likely audio-only change"
+ },
+ {
+  "a": "0f95pPCdZpM",
+  "b": "0I75TRFph50",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Mia play time series; same characters, different content"
+ },
+ {
+  "a": "DZwXA0UoQBQ",
+  "b": "yrTcKE5Ww6k",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only thumbnail and title differ"
+ },
+ {
+  "a": "6utIBODMbvY",
+  "b": "O6PPDmgHBFs",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Rig a Jig Jig vs Dinosaur song; different animation"
+ },
+ {
+  "a": "A4AP3rsCtoE",
+  "b": "WX0NGxVM9kI",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Number 3 song vs Muffin Man; different animation"
+ },
+ {
+  "a": "26yFO5lnkgU",
+  "b": "g2p0iHQoy9I",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "Sixpence vs Yankee Doodle; different animation"
+ }
+]

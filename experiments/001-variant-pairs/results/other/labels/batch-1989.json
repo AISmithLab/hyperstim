@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hvZfwY22VHE",
+  "b": "H7SqNudg-Rs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "H7SqNudg-Rs",
+  "b": "5ztuYLFQrj4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "LQFF7POSqkk",
+  "b": "aRzE8IkPD9U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "hvZfwY22VHE",
+  "b": "kaCR0WL_Cpc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "u23H4jzz8WY",
+  "b": "x4A4_cRmhoA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB songs, different content"
+ },
+ {
+  "a": "kaCR0WL_Cpc",
+  "b": "5ztuYLFQrj4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "LQFF7POSqkk",
+  "b": "5ztuYLFQrj4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "hvZfwY22VHE",
+  "b": "5ztuYLFQrj4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "LQFF7POSqkk",
+  "b": "kaCR0WL_Cpc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB Junior songs, different content"
+ },
+ {
+  "a": "QQfhXJmCsLo",
+  "b": "2aYKegGf1yU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "LBB songs, different content"
+ }
+]

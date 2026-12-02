@@ -1,0 +1,37 @@
+[
+ {
+  "a": "FU3PjbuAGkI",
+  "b": "oMUC6lawmLI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "compilations sharing the Johny Johny grandpa segment"
+ },
+ {
+  "a": "FU3PjbuAGkI",
+  "b": "2R5sDG10dEg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "compilations sharing the Johny Johny grandpa segment"
+ },
+ {
+  "a": "FU3PjbuAGkI",
+  "b": "5fvVXtJPKY4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Five Little Ducks colors; different animation"
+ },
+ {
+  "a": "r2kNBcY1FQ8",
+  "b": "FU3PjbuAGkI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "compilations sharing the Johny Johny grandpa segment"
+ },
+ {
+  "a": "FU3PjbuAGkI",
+  "b": "zdZJYzy7sJY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "compilations sharing the Johny Johny grandpa segment"
+ }
+]

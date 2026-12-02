@@ -1,0 +1,72 @@
+[
+ {
+  "a": "XBOJaRmzwDM",
+  "b": "UahMkTCkm6U",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Miss Polly vs Muffin Man, different songs"
+ },
+ {
+  "a": "5-ko4McMtGw",
+  "b": "lEaI_TIH5eE",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Single frogs song inside compilation; dad walking and blue car frames identical"
+ },
+ {
+  "a": "m6h6uWIffyY",
+  "b": "y0zpOKhhEMI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Bus songs, different shots (mom shushing vs pink-haired kid)"
+ },
+ {
+  "a": "y0zpOKhhEMI",
+  "b": "2YeRAWWcIvM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Bus songs, different shots"
+ },
+ {
+  "a": "LUHgZQ5l9gE",
+  "b": "UahMkTCkm6U",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Alphabet song vs Muffin Man"
+ },
+ {
+  "a": "WKPMAt2dFHM",
+  "b": "FpijJcG_zbI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Wheels on the bus, different animation"
+ },
+ {
+  "a": "JBLaZqKhCQs",
+  "b": "y0zpOKhhEMI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "People on the bus, different shots; A has lyrics"
+ },
+ {
+  "a": "w6lLzWfNCLQ",
+  "b": "BOTNJM8bauY",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Single ducks song vs compilation titled with it; no matching frames visible"
+ },
+ {
+  "a": "BOTNJM8bauY",
+  "b": "mowbsly92VM",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Compilation titled with ducks vs single ducks song; no matching frames visible"
+ },
+ {
+  "a": "Roijhv6i59Y",
+  "b": "vFEMnnFp30c",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "Monkeys song inside compilation; identical garden frame"
+ }
+]

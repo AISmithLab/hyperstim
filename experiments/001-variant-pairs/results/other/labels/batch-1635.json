@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NVO1LfLJ9AY",
+  "b": "8Rd5u12Cuko",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "vocal vs karaoke; 1/2 identical, 1/4 and 3/4 show other shots of same video (title card, desert)"
+ },
+ {
+  "a": "saiD-XdnoT4",
+  "b": "oT-aRkyEU0E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same 3D beach characters; thumbnail and 1/2 elephant match, 1/4 and 3/4 different shots"
+ },
+ {
+  "a": "saiD-XdnoT4",
+  "b": "vdBbknx90qM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same beach shots: elephant and cat match, 1/4 bunny shot differs; possibly reordered"
+ },
+ {
+  "a": "IS-2rnI3csw",
+  "b": "ksGZzU3umVE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same cat, crow and bird shots in different order; captions differ in places"
+ },
+ {
+  "a": "gdD15Zkv7wc",
+  "b": "rAFFQEVOh2Q",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "karaoke vs lyrics; 1/2 and 3/4 identical, 1/4 differs (title in bedroom vs bath shot)"
+ },
+ {
+  "a": "zJ0N3QN_l6o",
+  "b": "Ws2No7c7myQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same presenter and shark set; 1/2 matches, other frames differ; 109 vs 117 s"
+ },
+ {
+  "a": "2feFbzWQ3GM",
+  "b": "MbyZrMyTpAA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "thumbnail, 1/4 and 1/2 identical (subscribe overlay added); 3/4 different elephant shot; 109 vs 118 s"
+ },
+ {
+  "a": "2feFbzWQ3GM",
+  "b": "Z9XAwXwEd80",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "same song and characters but no matching frames; spider drawn differently"
+ },
+ {
+  "a": "YEQ5zSNjrOc",
+  "b": "yWrH6Da7tv0",
+  "label": "captions",
+  "confidence": 0.7,
+  "note": "karaoke vs lyrics; all frames identical except lyric text at 1/2"
+ },
+ {
+  "a": "qAd-5gTmIQQ",
+  "b": "7rUotjK9tCI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots and lyrics; 1/2 and 3/4 swapped, may be repeated chorus; karaoke tag on thumbnail"
+ }
+]

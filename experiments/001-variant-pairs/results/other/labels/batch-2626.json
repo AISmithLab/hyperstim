@@ -1,0 +1,72 @@
+[
+ {
+  "a": "50FzZ3CTAuc",
+  "b": "Jezj3Bm5Qwo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same game series, different levels/content"
+ },
+ {
+  "a": "FusFwlXFKXU",
+  "b": "loIFyEbX4ZI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same game series, different levels/content"
+ },
+ {
+  "a": "Xw-PFIW-L9Y",
+  "b": "_xEIDhf8hFg",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different games/content"
+ },
+ {
+  "a": "R3CLITDc4Tc",
+  "b": "y8-QvEA2jgk",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different games/content"
+ },
+ {
+  "a": "SeUJye5C1vk",
+  "b": "VjI1jyiNbkQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same game series, different levels/content"
+ },
+ {
+  "a": "0dVyWoCh5zc",
+  "b": "CTSxsRQZ8hQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same game series, different levels/content"
+ },
+ {
+  "a": "8u1QeU2nLtM",
+  "b": "bNZqVz_EO5A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same game series, different levels/content"
+ },
+ {
+  "a": "Cpb7HOfjeW0",
+  "b": "nUjVH7Y0hAo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same game series, different levels/content"
+ },
+ {
+  "a": "J-TZPkZLJ9E",
+  "b": "IZ0K3taoXU4",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different games/content"
+ },
+ {
+  "a": "nUjVH7Y0hAo",
+  "b": "bNZqVz_EO5A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different car game content"
+ }
+]

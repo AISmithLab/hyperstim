@@ -1,0 +1,772 @@
+[
+ {
+  "a": "dKPlG6BozFQ",
+  "b": "6VJYEYFo8mY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "dcUzIlDhfkE",
+  "b": "9nhK8eO5Hm8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "J0gFPrxMZBI",
+  "b": "H7JpaMif_-4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mY_1TWk89yc",
+  "b": "UlU2v0PkvFc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "UlU2v0PkvFc",
+  "b": "9nhK8eO5Hm8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "20g4TR58YBg",
+  "b": "hGesuG8l0bE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "one-minute craft episodes on same set, different craft"
+ },
+ {
+  "a": "bzbPnqFiA9U",
+  "b": "w_gEOn5H8v0",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Shapes Dance episodes sharing stock shape shots, different picture made"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "zUvTK7S0lwQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "dcUzIlDhfkE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "9nhK8eO5Hm8",
+  "b": "6VJYEYFo8mY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "mY_1TWk89yc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "jmRXNvdhL7I",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "zUvTK7S0lwQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "xxBsxKqSbzw",
+  "b": "9nhK8eO5Hm8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "CZjl3tJ2G58",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "hgjAKxgb2kk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "hWPoiKXNbYw",
+  "b": "0P9RiaNQhso",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Hindi Mister Maker episodes: shared shapes intro and outro card, different kids and content"
+ },
+ {
+  "a": "mY_1TWk89yc",
+  "b": "Ad4I72MlX30",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "hgjAKxgb2kk",
+  "b": "UlU2v0PkvFc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "hgjAKxgb2kk",
+  "b": "d7ko7EjFNtc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mY_1TWk89yc",
+  "b": "dcUzIlDhfkE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "dKPlG6BozFQ",
+  "b": "dcUzIlDhfkE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "RU5OdsvHvxU",
+  "b": "0P9RiaNQhso",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Hindi Mister Maker episodes: shared shapes intro and outro card, different kids and content"
+ },
+ {
+  "a": "s5XB65HzltU",
+  "b": "TZIm7nOLtn8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Hindi Mister Maker episodes: shared shapes intro and outro card, different kids and content"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "wY1ouuELcsc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "zUvTK7S0lwQ",
+  "b": "UlU2v0PkvFc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "zUvTK7S0lwQ",
+  "b": "d7ko7EjFNtc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "mY_1TWk89yc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "kOyf2kl2Vx4",
+  "b": "0P9RiaNQhso",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Hindi Mister Maker episodes: shared shapes intro and outro card, different kids and content"
+ },
+ {
+  "a": "0P9RiaNQhso",
+  "b": "13598gSw9eE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Hindi Mister Maker episodes: shared shapes intro and outro card, different kids and content"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "6VJYEYFo8mY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "UlU2v0PkvFc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "hgjAKxgb2kk",
+  "b": "gwfayHLxJCc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "xxBsxKqSbzw",
+  "b": "Ad4I72MlX30",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "iOh104rmb7M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "Ad4I72MlX30",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "hgjAKxgb2kk",
+  "b": "dcUzIlDhfkE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "zUvTK7S0lwQ",
+  "b": "o3fyT8-aB0Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "RU5OdsvHvxU",
+  "b": "TZIm7nOLtn8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Hindi Mister Maker episodes: shared shapes intro and outro card, different kids and content"
+ },
+ {
+  "a": "mY_1TWk89yc",
+  "b": "CZjl3tJ2G58",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "O_ky0xSAXHw",
+  "b": "TZIm7nOLtn8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Hindi Mister Maker episodes: shared shapes intro and outro card, different kids and content"
+ },
+ {
+  "a": "mY_1TWk89yc",
+  "b": "6VJYEYFo8mY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "dcUzIlDhfkE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "9nhK8eO5Hm8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "4HNVuqeBJIA",
+  "b": "CZjl3tJ2G58",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "Ad4I72MlX30",
+  "b": "9nhK8eO5Hm8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "UlU2v0PkvFc",
+  "b": "gwfayHLxJCc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "o3fyT8-aB0Q",
+  "b": "jmRXNvdhL7I",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "jmRXNvdhL7I",
+  "b": "CZjl3tJ2G58",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "gwfayHLxJCc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "CZjl3tJ2G58",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "wY1ouuELcsc",
+  "b": "jmRXNvdhL7I",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "jmRXNvdhL7I",
+  "b": "iOh104rmb7M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mY_1TWk89yc",
+  "b": "d7ko7EjFNtc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "iOh104rmb7M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "J0gFPrxMZBI",
+  "b": "6VJYEYFo8mY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "d7ko7EjFNtc",
+  "b": "CZjl3tJ2G58",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "hgjAKxgb2kk",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "hgjAKxgb2kk",
+  "b": "xxBsxKqSbzw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "Hz7_1l0oCpI",
+  "b": "gwfayHLxJCc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "dcUzIlDhfkE",
+  "b": "o3fyT8-aB0Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "wY1ouuELcsc",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "hWPoiKXNbYw",
+  "b": "TZIm7nOLtn8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Hindi Mister Maker episodes: shared shapes intro and outro card, different kids and content"
+ },
+ {
+  "a": "dcUzIlDhfkE",
+  "b": "CZjl3tJ2G58",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "wY1ouuELcsc",
+  "b": "gwfayHLxJCc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "SbGtQaOwNnA",
+  "b": "2akTNWY5eBI",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Shapes Dance episodes sharing stock shape shots, different picture made"
+ },
+ {
+  "a": "0P9RiaNQhso",
+  "b": "TZIm7nOLtn8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Hindi Mister Maker episodes: shared shapes intro and outro card, different kids and content"
+ },
+ {
+  "a": "xxBsxKqSbzw",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "o3fyT8-aB0Q",
+  "b": "6VJYEYFo8mY",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "UlU2v0PkvFc",
+  "b": "Hz7_1l0oCpI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same kids dance footage at 1/4 and 1/2; different edition picture (monster vs fish) and thumbnail"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "o3fyT8-aB0Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "dKPlG6BozFQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "xxBsxKqSbzw",
+  "b": "o3fyT8-aB0Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "hgjAKxgb2kk",
+  "b": "Hz7_1l0oCpI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "9nhK8eO5Hm8",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "o3fyT8-aB0Q",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "wY1ouuELcsc",
+  "b": "Hz7_1l0oCpI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "dKPlG6BozFQ",
+  "b": "o3fyT8-aB0Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "9q8NsR_CWPI",
+  "b": "woieBryOueY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "one-minute craft episodes on same set, different craft"
+ },
+ {
+  "a": "wY1ouuELcsc",
+  "b": "o3fyT8-aB0Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "d7ko7EjFNtc",
+  "b": "9nhK8eO5Hm8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "dcUzIlDhfkE",
+  "b": "iOh104rmb7M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "dKPlG6BozFQ",
+  "b": "iOh104rmb7M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "o3fyT8-aB0Q",
+  "b": "d7ko7EjFNtc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "Ad4I72MlX30",
+  "b": "H7JpaMif_-4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "Hz7_1l0oCpI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "ISG1oL0zzKc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "2akTNWY5eBI",
+  "b": "RrR02eLGvkQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Shapes Dance episodes sharing stock shape shots, different picture made"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "wY1ouuELcsc",
+  "b": "H7JpaMif_-4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "H7JpaMif_-4",
+  "b": "CZjl3tJ2G58",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "6VJYEYFo8mY",
+  "b": "iOh104rmb7M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "UlU2v0PkvFc",
+  "b": "H7JpaMif_-4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "zUvTK7S0lwQ",
+  "b": "Hz7_1l0oCpI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "Hz7_1l0oCpI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mY_1TWk89yc",
+  "b": "jmRXNvdhL7I",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "d7ko7EjFNtc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "o3fyT8-aB0Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "J0gFPrxMZBI",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "Ad4I72MlX30",
+  "b": "gwfayHLxJCc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mY_1TWk89yc",
+  "b": "4HNVuqeBJIA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "d7ko7EjFNtc",
+  "b": "Ad4I72MlX30",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "o3fyT8-aB0Q",
+  "b": "Hz7_1l0oCpI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "ISG1oL0zzKc",
+  "b": "jmRXNvdhL7I",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "wY1ouuELcsc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "J0gFPrxMZBI",
+  "b": "dcUzIlDhfkE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "H7JpaMif_-4",
+  "b": "iOh104rmb7M",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "Hz7_1l0oCpI",
+  "b": "CZjl3tJ2G58",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "mESToTEOywE",
+  "b": "H7JpaMif_-4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ },
+ {
+  "a": "xxBsxKqSbzw",
+  "b": "gwfayHLxJCc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Arty Party shapes dance editions: same set and outro, different kids footage and shape picture"
+ }
+]

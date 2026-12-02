@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cYCvQuR3z3Y",
+  "b": "lOBiov9JgKk",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same paper puppy footage; B adds a CoComelon logo text overlay"
+ },
+ {
+  "a": "rYMd-TIXLQ4",
+  "b": "yjCSoxbKINA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same ice cream song footage, same length, shots appear in different order or cut"
+ },
+ {
+  "a": "ctV0_bmdWBs",
+  "b": "gWg_785imUw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title differs"
+ },
+ {
+  "a": "lrEcD5DbXNY",
+  "b": "MPm8Lmi8xV4",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Wheels on the Bus, different animation (bus ride vs playground)"
+ },
+ {
+  "a": "orypX2rI3Co",
+  "b": "5XUGyyaF2C4",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same Itsy Bitsy Spider short, frames match with small timing shifts"
+ },
+ {
+  "a": "WGgG3SOJfYA",
+  "b": "t2-6nch7siQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at all positions; only title differs"
+ },
+ {
+  "a": "XFnFtANG2fo",
+  "b": "v1vgdzmvAIc",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same Blippi marble run footage, small timing shifts"
+ },
+ {
+  "a": "TofO0kMDwd8",
+  "b": "ePs6Oc2PGgk",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same marble run footage; end shot framed slightly differently"
+ },
+ {
+  "a": "kbMMTixebRE",
+  "b": "REqqPxwpEXA",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Wheels on the Bus versions with different characters and animation"
+ },
+ {
+  "a": "P3KjKIs_8qI",
+  "b": "_D_OtRc6ah4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical mascot footage at all positions"
+ }
+]

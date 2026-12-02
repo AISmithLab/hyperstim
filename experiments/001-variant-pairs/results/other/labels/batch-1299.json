@@ -1,0 +1,58 @@
+[
+ {
+  "a": "plssIesoQO0",
+  "b": "shJQMi79fRI",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "compilations sharing the crayon 'Yeah! Yeah!' segment"
+ },
+ {
+  "a": "63_nACuVNKs",
+  "b": "fZha1Ye0k5Q",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "ABC compilations sharing the pink bus segment"
+ },
+ {
+  "a": "fQPB09CZr14",
+  "b": "LGuvB2BYAtw",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "compilations sharing the pink bus and lion segments"
+ },
+ {
+  "a": "shJQMi79fRI",
+  "b": "fQPB09CZr14",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "shape vs ABC compilations, no shared frames seen"
+ },
+ {
+  "a": "shJQMi79fRI",
+  "b": "fZha1Ye0k5Q",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "shape vs ABC compilations, no shared frames seen"
+ },
+ {
+  "a": "q2_n9hPr5Ug",
+  "b": "O-QmHcLmVVs",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "number compilations sharing the crayon segment"
+ },
+ {
+  "a": "plssIesoQO0",
+  "b": "UMgXduRA7TQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "number compilations, no shared frames seen"
+ },
+ {
+  "a": "hHcGptONE5M",
+  "b": "H4d6fiPqeRI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "number compilations, no shared frames seen"
+ }
+]

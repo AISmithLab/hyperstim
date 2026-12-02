@@ -1,0 +1,12 @@
+[
+{"a":"jUKWINXfLXU","b":"h6E6Zh2x5ko","label":"re-skin","confidence":0.6,"note":"same bus shots and poses; B adds yellow ring effects, bus redrawn, different characters at 3/4"},
+{"a":"1TF8i_vjtyU","b":"-h2P34UXs3o","label":"re-skin","confidence":0.5,"note":"same shots at 1/4 and 1/2, B 2s longer; 3/4 shot swapped for diving-mask scene"},
+{"a":"1TF8i_vjtyU","b":"0Ef5QG1ZIWs","label":"re-skin","confidence":0.5,"note":"same shots at 1/4 and 1/2, B 2s longer; 3/4 shot swapped for diving-mask scene"},
+{"a":"yMkDqP2LhsA","b":"0N3GRTOJLnU","label":"same-song","confidence":0.6,"note":"same song and thumbnail; frames show different scenes (yellow set, pie, splash vs kitchen, bowl, cake)"},
+{"a":"A-BJkBTt6oE","b":"0N3GRTOJLnU","label":"same-song","confidence":0.6,"note":"same song and thumbnail; frames show different scenes (yellow set, pie, splash vs kitchen, bowl, cake)"},
+{"a":"1TF8i_vjtyU","b":"uvGbirJ8rJI","label":"re-skin","confidence":0.5,"note":"same shots at 1/4 and 1/2, B 2s longer; 3/4 shot swapped for diving-mask scene"},
+{"a":"1TF8i_vjtyU","b":"G_zL1q7vxu8","label":"re-upload","confidence":0.55,"note":"all frames match, B 2s longer; small timing shift, maybe a changed intro"},
+{"a":"1TF8i_vjtyU","b":"FvvYclU8iGQ","label":"re-upload","confidence":0.55,"note":"all frames match, B 2s longer; maybe a changed intro"},
+{"a":"yMkDqP2LhsA","b":"4V3Z64jxWkY","label":"same-song","confidence":0.6,"note":"same song and thumbnail; frames show different scenes (yellow set, pie, splash vs kitchen, bowl, cake)"},
+{"a":"A-BJkBTt6oE","b":"4V3Z64jxWkY","label":"same-song","confidence":0.6,"note":"same song and thumbnail; frames show different scenes (yellow set, pie, splash vs kitchen, bowl, cake)"}
+]

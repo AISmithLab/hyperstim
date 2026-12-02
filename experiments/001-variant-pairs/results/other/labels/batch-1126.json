@@ -1,0 +1,12 @@
+[
+ {"a": "Hyt8ARuIV1k", "b": "9TO-VgtcG_A", "label": "re-edit", "confidence": 0.5, "note": "same length, same camping set, muddy family and characters; frames at same positions differ, maybe reordered shots or different animation; measure"},
+ {"a": "hK-Ah-r-2Jo", "b": "E8diQXBxEyU", "label": "re-upload", "confidence": 0.9, "note": "identical frames at all positions, same length; only title changed"},
+ {"a": "rU1ZA5N6DoI", "b": "CvlM6Kj5ziQ", "label": "re-upload", "confidence": 0.9, "note": "identical frames at all positions, same length; only title changed"},
+ {"a": "nzaWxXi1AMc", "b": "lchFVJgbf9Y", "label": "re-skin", "confidence": 0.5, "note": "same length, same bus interior; birthday decorations and party hats, but frames show different verses and shots; measure"},
+ {"a": "DCtwXn3KDuU", "b": "7u3-be5WfQs", "label": "re-upload", "confidence": 0.9, "note": "identical frames at all positions, same length; only title changed"},
+ {"a": "htZ8yHUhCTI", "b": "XwrPr8FUMOE", "label": "re-upload", "confidence": 0.9, "note": "identical frames at all positions, same length; only title changed"},
+ {"a": "OzQsT0MHFsM", "b": "lchFVJgbf9Y", "label": "same-song", "confidence": 0.6, "note": "Wheels on the Bus Halloween vs school; different lengths and different shots in all frames"},
+ {"a": "w2Uxa-pNYhM", "b": "oNYNiARRQzU", "label": "same-template", "confidence": 0.85, "note": "Emmie's Wonder Wardrobe episodes, soccer vs mermaid birthday; different content"},
+ {"a": "cccB7uXyNeE", "b": "mDU93ZzpcTc", "label": "re-upload", "confidence": 0.9, "note": "identical frames at all positions, same length; only title changed"},
+ {"a": "ULsUhqTHFX4", "b": "rf_f3-F2jlQ", "label": "re-edit", "confidence": 0.5, "note": "same length, same field and barn shots of baby; logo card and shots at different positions, lyrics differ; maybe reordered; measure"}
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "8ccG-bOkCac",
+  "b": "teky0HXYlM8",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same gumball-machine shots, characters redrawn"
+ },
+ {
+  "a": "EsBvdImKrKA",
+  "b": "teky0HXYlM8",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "frames identical; small logo overlay only"
+ },
+ {
+  "a": "8Aq38iXBWN4",
+  "b": "OWHDNQqMUew",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots and layout, nearly identical"
+ },
+ {
+  "a": "8Aq38iXBWN4",
+  "b": "CqTFckBaQzI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots and layout, nearly identical"
+ },
+ {
+  "a": "8Aq38iXBWN4",
+  "b": "tUiBUWi0Dns",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots and layout, nearly identical"
+ },
+ {
+  "a": "smCewuMMFcA",
+  "b": "zoJD4rLIyrs",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "frames identical"
+ },
+ {
+  "a": "8ccG-bOkCac",
+  "b": "N3M8FPMCkCI",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same shots as original; small text overlay at top"
+ }
+]

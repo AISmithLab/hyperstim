@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2fYP2URUgnw",
+  "b": "wVWYlcW36Vs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical letter frames, same length; only title changed"
+ },
+ {
+  "a": "ck77cJijYUQ",
+  "b": "5M8GEmWmBBc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Emmie's Wonder Wardrobe episodes, shared intro and characters"
+ },
+ {
+  "a": "w2Uxa-pNYhM",
+  "b": "QU1-PFSaRqI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Emmie episodes, shared intro"
+ },
+ {
+  "a": "lI6P3Q1R9T0",
+  "b": "QU1-PFSaRqI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Emmie episodes on the series template"
+ },
+ {
+  "a": "NCm_WC-BjMM",
+  "b": "IK9DV5yJvaY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same ABC balloon idea with JJ; frames show different letters and shots, maybe shared shots"
+ },
+ {
+  "a": "MtUKxsIkbyw",
+  "b": "UVUPbmbeJUY",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same soccer song animation; B adds lyric captions; middle frame differs, maybe a small timing shift"
+ },
+ {
+  "a": "bpjqS_HM_lM",
+  "b": "2dxjLXrpwS0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Morphle episodes, same characters"
+ },
+ {
+  "a": "QU1-PFSaRqI",
+  "b": "oNYNiARRQzU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Emmie episodes, shared characters and closing set"
+ },
+ {
+  "a": "QU1-PFSaRqI",
+  "b": "5M8GEmWmBBc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Emmie episodes, shared closing set"
+ },
+ {
+  "a": "ck77cJijYUQ",
+  "b": "w2Uxa-pNYhM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Emmie episodes, shared intro"
+ }
+]

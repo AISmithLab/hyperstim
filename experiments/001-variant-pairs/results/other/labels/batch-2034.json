@@ -1,0 +1,72 @@
+[
+ {
+  "a": "I4m2viHKmUo",
+  "b": "9XH368uC4Cs",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ABC song timing and layout (hero shot, letter grid, end screen); underwater monkey redrawn as space bunny"
+ },
+ {
+  "a": "0dtzFQ-_eOU",
+  "b": "I4m2viHKmUo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same ABC song, both underwater, but different art, letter grid and characters"
+ },
+ {
+  "a": "I4m2viHKmUo",
+  "b": "4U1l42lqJ20",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ABC song timing and layout; underwater monkey redrawn as bear in boat, fruit letters"
+ },
+ {
+  "a": "9XH368uC4Cs",
+  "b": "4U1l42lqJ20",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same ABC song timing and layout; space bunny redrawn as bear in boat, fruit letters"
+ },
+ {
+  "a": "adWiSKGpikY",
+  "b": "8Q3twVR--Vw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Hickory Dickory Dock shorts: dog vs cat verse, different actions; shared clock and bunny template"
+ },
+ {
+  "a": "MgNQrTDUzHg",
+  "b": "5y9y-3lfxos",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "coloring app promo videos on one template: princess vs unicorn book, different pages"
+ },
+ {
+  "a": "jj_fZS4T9Z0",
+  "b": "8Q3twVR--Vw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Hickory Dickory Dock shorts: different verse/animal with its own actions (scooter, balloons, acorns, trampoline); shared clock and bunny template"
+ },
+ {
+  "a": "wUaxMOMHi98",
+  "b": "dPWZfMRclK4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Hickory Dickory Dock shorts: different verse/animal with its own actions (scooter, balloons, acorns, trampoline); shared clock and bunny template"
+ },
+ {
+  "a": "jj_fZS4T9Z0",
+  "b": "adWiSKGpikY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Hickory Dickory Dock shorts: different verse/animal with its own actions (scooter, balloons, acorns, trampoline); shared clock and bunny template"
+ },
+ {
+  "a": "adWiSKGpikY",
+  "b": "dPWZfMRclK4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Hickory Dickory Dock shorts: different verse/animal with its own actions (scooter, balloons, acorns, trampoline); shared clock and bunny template"
+ }
+]

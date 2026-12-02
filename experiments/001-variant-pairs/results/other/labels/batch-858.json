@@ -1,0 +1,44 @@
+[
+ {
+  "a": "v1vgdzmvAIc",
+  "b": "cKmXc4SGTdM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same marble-run set and series, different shots (waterfall track vs rocks with balls)"
+ },
+ {
+  "a": "r_7GdQ02jzk",
+  "b": "35ouXvm6kIg",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same song; CoComelon Halloween animation vs coloring video"
+ },
+ {
+  "a": "5lQPvZGxmLI",
+  "b": "88fQrnSbtoM",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Bus song; CoComelon vs Little Angel ice-cream party bus"
+ },
+ {
+  "a": "ir3H4PzNVBc",
+  "b": "4798RQVuizM",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same song; live-action host vs CoComelon animation"
+ },
+ {
+  "a": "ir3H4PzNVBc",
+  "b": "gXS_4QV0gAY",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same song; live-action host vs mouse animation"
+ },
+ {
+  "a": "cKmXc4SGTdM",
+  "b": "TofO0kMDwd8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Same marble-run set, Blippi toy vs Jellybean toy, different shots"
+ }
+]

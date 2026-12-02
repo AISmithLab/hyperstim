@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rWondiowk5M",
+  "b": "STVnoXbf7Ug",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Boo boo song, different clip mix"
+ },
+ {
+  "a": "L0QHX3kCBKM",
+  "b": "MwUybYYRboY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same lullaby frames; instrumental"
+ },
+ {
+  "a": "tO0sDp49NUc",
+  "b": "cGoKzqMoRhw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same lullaby frames; instrumental"
+ },
+ {
+  "a": "7mN3POMvHJ8",
+  "b": "JrzkLzuDTq4",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Boo boo song, mixed clips"
+ },
+ {
+  "a": "f5x5STWexMA",
+  "b": "8435fiF2VRM",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "Same monkeys clips; lyric caption text appears in one"
+ },
+ {
+  "a": "NgXqngKrrZA",
+  "b": "Ygt2bwNal-M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames"
+ },
+ {
+  "a": "7vxRLmRt4ZY",
+  "b": "im0d87QskVo",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same lullaby frames; instrumental"
+ },
+ {
+  "a": "ollxMKvb5Rc",
+  "b": "l5FLXuWmzVY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames"
+ },
+ {
+  "a": "k0f-i-wLuRY",
+  "b": "AKwVGEIlxiM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same clips, shifted timing"
+ },
+ {
+  "a": "VEmzEiOzImU",
+  "b": "AKwVGEIlxiM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames"
+ }
+]

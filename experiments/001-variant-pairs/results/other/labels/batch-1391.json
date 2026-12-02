@@ -1,0 +1,16 @@
+[
+ {
+  "a": "2kOkO4is9Q0",
+  "b": "tUmZ1-M1Nds",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Shaun the Sheep shorts clips; Bitzer and monster vs sheep gymnastics, no shared shots"
+ },
+ {
+  "a": "tUmZ1-M1Nds",
+  "b": "xSOcscFOpks",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Shaun the Sheep shorts; gymnastics vs zebra duck prank, no shared shots"
+ }
+]

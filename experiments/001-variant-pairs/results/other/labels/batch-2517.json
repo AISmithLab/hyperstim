@@ -1,0 +1,16 @@
+[
+ {
+  "a": "UCBqFMIlfpE",
+  "b": "-SCzyaOoUJk",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same host and outro, different footage"
+ },
+ {
+  "a": "j8s1AodFWJQ",
+  "b": "ETbdQyaShBE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same host and outro, different footage"
+ }
+]

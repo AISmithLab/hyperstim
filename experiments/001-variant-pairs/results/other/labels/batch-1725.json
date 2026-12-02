@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QAYFy0MnTrE",
+  "b": "GUb0M18v6YI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same characters and style, different songs"
+ },
+ {
+  "a": "tBBRLhRKp6A",
+  "b": "nhOpgQjpIIc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Tickle song variants, different animation"
+ },
+ {
+  "a": "Q_RtNRgLBsQ",
+  "b": "nhOpgQjpIIc",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Compilation and a later song; no shared frames visible"
+ },
+ {
+  "a": "nhOpgQjpIIc",
+  "b": "SE-_lJGEhy0",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Compilation titled after Tickle Girl; likely contains it, no shared frame visible"
+ },
+ {
+  "a": "tBBRLhRKp6A",
+  "b": "Q_RtNRgLBsQ",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilation starting with Tickle Man; shared shots"
+ },
+ {
+  "a": "FI9U_vgZwXM",
+  "b": "hIBPSoIl3ks",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilation including Put On Your Shoes; same thumbnail and shots"
+ },
+ {
+  "a": "RJRgooRMTEs",
+  "b": "zZIsawpScJw",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilation including Police Rescue"
+ },
+ {
+  "a": "vCI-C0J3oc8",
+  "b": "8XQjyQMDT5A",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "Compilation including Don't Break Toys; same thumbnail art"
+ },
+ {
+  "a": "2wsKjx9m9dk",
+  "b": "GUb0M18v6YI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Compilation published before Buckle Up; different songs"
+ },
+ {
+  "a": "QAYFy0MnTrE",
+  "b": "2wsKjx9m9dk",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "Compilation including Check Up Song; same thumbnail art"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "a": "vcnFInFyEYA",
+  "b": "dMMMEbrdQTE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy episodes, different songs/topics"
+ },
+ {
+  "a": "dMMMEbrdQTE",
+  "b": "wcxQBdqgfQY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy episodes, different topics"
+ },
+ {
+  "a": "dMMMEbrdQTE",
+  "b": "DidgT-8Wrlo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Learning Time with Timmy episodes, different topics"
+ },
+ {
+  "a": "OyeUEL408m4",
+  "b": "WZ6ql5XX8KQ",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "same title and length but all sampled frames show different shots; unclear, needs measuring"
+ },
+ {
+  "a": "-13GHgIZKcs",
+  "b": "fEw5CvD6zmA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, midpoint frame identical, 1/4 and 3/4 differ; maybe reordered"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0fXlSWX-ZIs",
+  "b": "TrqKyRAQu60",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames at 1/4, 1/2, 3/4, same length; only thumbnail differs"
+ },
+ {
+  "a": "FRaXwvk6jQQ",
+  "b": "oDFh4lrl594",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same live-action compilation, same length; 1/4 and 1/2 identical, 3/4 a different animated segment"
+ },
+ {
+  "a": "FRaXwvk6jQQ",
+  "b": "nXmga1y20kI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, frames differ but share the loader footage; possibly reordered compilation"
+ },
+ {
+  "a": "FRaXwvk6jQQ",
+  "b": "QIWrWZDX7sc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, frames differ; possibly reordered or swapped compilation segments"
+ },
+ {
+  "a": "oDFh4lrl594",
+  "b": "QIWrWZDX7sc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, frames differ; possibly reordered or swapped compilation segments"
+ },
+ {
+  "a": "nXmga1y20kI",
+  "b": "QIWrWZDX7sc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same title and length; 3/4 identical animated excavator scene, 1/4 and 1/2 differ"
+ },
+ {
+  "a": "cMwiZew5ItU",
+  "b": "TrqKyRAQu60",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same title and length; 1/4 and safety-first shot identical, 1/2 differs (forklift vs go-kart)"
+ },
+ {
+  "a": "X_Ur7AB4us8",
+  "b": "xSXDL_RbL_0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, all frames differ; possibly reordered compilation segments"
+ },
+ {
+  "a": "X_Ur7AB4us8",
+  "b": "xO4uZri48Jc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and length, all frames differ; possibly reordered compilation segments"
+ },
+ {
+  "a": "2TEkQjmYZ88",
+  "b": "nr0IZnr3E14",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same title and length; police box and tools shots shared, other frames differ, likely reordered"
+ }
+]

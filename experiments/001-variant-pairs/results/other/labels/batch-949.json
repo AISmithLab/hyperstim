@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cKD-RqcBd9c",
+  "b": "OkchcabhT9k",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15-min compilation (farm) vs fast Baby Shark short; may share footage"
+ },
+ {
+  "a": "cKD-RqcBd9c",
+  "b": "GEQQivf4klc",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15-min compilation (farm) vs faster Baby Shark; may share footage"
+ },
+ {
+  "a": "EOe9OnXvqWw",
+  "b": "_VrssTfU6Rs",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "13 s vertical short cut from the sped-up Wheels on the Bus, same bus and rainbow shots"
+ },
+ {
+  "a": "uyjWuoijXVg",
+  "b": "qf5Pyneh6_8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Doctor Tenny boo boo shorts; mommy shark vs baby shark part 2, different scenes"
+ },
+ {
+  "a": "8Cc4CkJbNSQ",
+  "b": "yi4zvLkgGyI",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Long Doctor Tenny compilation vs short with Tenny, phone and shark; may share shots"
+ },
+ {
+  "a": "74SOSOmxFb8",
+  "b": "FMi8ilyRLGk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same host and shark backdrop, different songs (Five Little Sharks vs Baby Shark)"
+ },
+ {
+  "a": "FXkdMUGsMME",
+  "b": "uyjWuoijXVg",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Boo boo song: long video with other actress vs short with Tenny; different footage"
+ },
+ {
+  "a": "FXkdMUGsMME",
+  "b": "mNTvAHhVX2c",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Boo boo song: long video with other actress vs short; different footage"
+ },
+ {
+  "a": "FtGf56VOGeQ",
+  "b": "T_RF86Ao7mA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Jumping on the bed shorts: monkeys vs Tenny with shark, different footage"
+ },
+ {
+  "a": "FtGf56VOGeQ",
+  "b": "yi4zvLkgGyI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Jumping on the bed shorts: monkeys vs sharks, different footage"
+ }
+]

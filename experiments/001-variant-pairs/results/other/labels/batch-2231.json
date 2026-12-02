@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2cNVmCbPzZM",
+  "b": "IfxwLWlt-Uw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same alphabet-book template, uppercase vs lowercase letters, different content"
+ },
+ {
+  "a": "UkizrZ5QTOI",
+  "b": "CJEW3DtNGHM",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "3D toy/candy learning videos, different scenes; shapes vs colors"
+ },
+ {
+  "a": "OsLPolH2N_o",
+  "b": "yqBzMXLsAE0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "wooden hammer toy series, different toys and scenes"
+ },
+ {
+  "a": "hkdDw75Gu0M",
+  "b": "pfcNw6g4iWc",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "wooden toy series, different toys (truck, bowling vs marble track, shape bus)"
+ },
+ {
+  "a": "0B4-KcGtusw",
+  "b": "yqBzMXLsAE0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "wooden hammer series, numbers vs colors/shapes, different scenes"
+ },
+ {
+  "a": "Zc8QSDsLRsI",
+  "b": "yqBzMXLsAE0",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "wooden hammer series, different toys and scenes"
+ },
+ {
+  "a": "ULoKpHbgPhI",
+  "b": "zTR-TrPJfXo",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "alphabet with eggs and balls, but different sets and animation"
+ },
+ {
+  "a": "0B4-KcGtusw",
+  "b": "pfcNw6g4iWc",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "wooden toy series, different toys and scenes"
+ },
+ {
+  "a": "0B4-KcGtusw",
+  "b": "J27T_Zliykc",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "wooden toy series, numbers vs shapes with toy cars; different scenes"
+ },
+ {
+  "a": "pfcNw6g4iWc",
+  "b": "3DgVfAVZNrQ",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "wooden toy series, different toys and scenes"
+ }
+]

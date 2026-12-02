@@ -1,0 +1,72 @@
+[
+ {
+  "a": "vX1o4qsuQxQ",
+  "b": "fEEmP24GPsk",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 12-min compilation opening with A's Bingo song; same shots seen"
+ },
+ {
+  "a": "HiK5uOI2_4U",
+  "b": "q-T_s0tseP8",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 16-min compilation opening with A's Five Little Dinos; same shots seen"
+ },
+ {
+  "a": "wWTVB7WfPwQ",
+  "b": "KC4tF_t4cBY",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "long compilation vs short ice cream party clip; same characters, shared footage not clearly visible"
+ },
+ {
+  "a": "dTRmCWOf_WQ",
+  "b": "bq3I5jlI3Gw",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "both Baby Shark, different animation: pumpkins with neon rings vs snorkel fruits and sharks"
+ },
+ {
+  "a": "bq3I5jlI3Gw",
+  "b": "jHvm-2A8GoU",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "B is a compilation led by Baby Shark; thumbnail matches A, other frames from other songs"
+ },
+ {
+  "a": "W1mxGGCDsqk",
+  "b": "vX1o4qsuQxQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "both Bingo with same characters, but different layouts and shots (bones and letters vs paw prints)"
+ },
+ {
+  "a": "zNYR0pBcXsk",
+  "b": "5vHwz-1Vrec",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 22-min compilation; its frames show A's yellow-dog Bingo shots"
+ },
+ {
+  "a": "PBr2-uDHEIU",
+  "b": "NlyWATjNv98",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "both Old MacDonald, different animation: barn scene vs farm field with sheep and cows"
+ },
+ {
+  "a": "W1mxGGCDsqk",
+  "b": "zNYR0pBcXsk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "both Bingo; purple dog vs yellow dog with different shots and layouts"
+ },
+ {
+  "a": "mK8TfNE5hk0",
+  "b": "XY51udkQQ7w",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 10-min compilation containing A's surprise eggs shot (orange on duck float)"
+ }
+]

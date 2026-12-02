@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FnxTQIMXykQ",
+  "b": "bAuiTHG1wR8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song and similar backdrops, but 2018 animated kid vs Vicky composited with Humpty"
+ },
+ {
+  "a": "6yMohiOLA6M",
+  "b": "064wlXQ52Gk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; animated guards vs Vicky composited on guards backdrop"
+ },
+ {
+  "a": "awa8Ko0w45g",
+  "b": "EYu9GO1oaRE",
+  "label": "new-intro",
+  "confidence": 0.7,
+  "note": "B adds a toy-room intro, then same green-screen shots as A"
+ },
+ {
+  "a": "AGlVLMHhaow",
+  "b": "qZKuP9yiwbk",
+  "label": "new-intro",
+  "confidence": 0.7,
+  "note": "B adds a toy-room intro, then same weasel scenes as A"
+ },
+ {
+  "a": "FE7pKEDFyz0",
+  "b": "2drNSUPXJN8",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Incy Wincy series episodes visiting different places"
+ },
+ {
+  "a": "N7JHiSVhMzo",
+  "b": "Eq9sP6r3PzM",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "B adds a long toy-room intro, later the same jungle green-screen scene"
+ },
+ {
+  "a": "0Lm1zMe4dEk",
+  "b": "cuqOsYvXCZI",
+  "label": "new-intro",
+  "confidence": 0.6,
+  "note": "B adds a long toy-room intro, then same room animation as A"
+ },
+ {
+  "a": "CZfhMmZzUTE",
+  "b": "QYFa_cXSafU",
+  "label": "new-intro",
+  "confidence": 0.7,
+  "note": "B adds a toy-room intro, then same monkey jungle scenes as A"
+ },
+ {
+  "a": "iKHJbVLLkSg",
+  "b": "WWM0L6aAi1A",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a compilation that includes A"
+ },
+ {
+  "a": "iKHJbVLLkSg",
+  "b": "eUq7DYlw70A",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a compilation that includes A"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LHvWQyNv7J4",
+  "b": "e1aleUYN4UY",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different songs and scenes"
+ },
+ {
+  "a": "FGsl7h0chfA",
+  "b": "kbMMTixebRE",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Wheels on the Bus variants, different animation and casts"
+ },
+ {
+  "a": "5petctOwk1Y",
+  "b": "e1aleUYN4UY",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different songs and scenes"
+ },
+ {
+  "a": "88fQrnSbtoM",
+  "b": "4e242TK1rvw",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "both about ice cream but different songs and scenes"
+ },
+ {
+  "a": "6MIdJ6chWpM",
+  "b": "gRbtP1oqFKU",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different songs and scenes"
+ },
+ {
+  "a": "3qq8aqVE9J0",
+  "b": "L_qEkmIQoBg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Emmie's Wonder Wardrobe mermaid episodes, different scenes and songs"
+ },
+ {
+  "a": "5petctOwk1Y",
+  "b": "LHvWQyNv7J4",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different songs and scenes"
+ },
+ {
+  "a": "EgU5iHmIcC8",
+  "b": "LHvWQyNv7J4",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different songs and scenes"
+ },
+ {
+  "a": "REqqPxwpEXA",
+  "b": "CqC6WuB3LBk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Wheels on the Bus variants, different animation"
+ },
+ {
+  "a": "K-WDdjFK3YM",
+  "b": "LHvWQyNv7J4",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "different shorts, different songs and scenes"
+ }
+]

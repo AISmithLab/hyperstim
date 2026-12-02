@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zCNfdhhrFaY",
+  "b": "BEc8vKiaTLM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same shower drawing craft idea, but different drawings and footage; B adds live-action kid."
+ },
+ {
+  "a": "rAEmmum04rw",
+  "b": "qD5n80jtvQ0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sprunki magic trick template; bottle trick vs rubber band trick."
+ },
+ {
+  "a": "j_vUaT8edAM",
+  "b": "6HS4uaJZDYg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Italian brainrot crafts; toilet roll toy vs paper game, different footage."
+ },
+ {
+  "a": "teBQcv1raHc",
+  "b": "harWOuvUuik",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sprunki addictive series; paper clips vs hula hoops, different footage."
+ },
+ {
+  "a": "_QtDOEMhklQ",
+  "b": "8MW5KPeAv6c",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "Two compilations with same title; frames differ but likely overlap in crafts."
+ },
+ {
+  "a": "rAEmmum04rw",
+  "b": "PHZWKf64rew",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sprunki magic trick template; bottle trick vs finger-through-paper trick."
+ },
+ {
+  "a": "ECkL3tP97cU",
+  "b": "dbGwoZ6y4EI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sprunki trick template; paper finger trick vs cup trick, different footage."
+ },
+ {
+  "a": "PHZWKf64rew",
+  "b": "ksycYjyOmSs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Paper ring tutorials; cat ring vs heart ring, different folding footage."
+ },
+ {
+  "a": "rAEmmum04rw",
+  "b": "3DoGD-KMLP4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sprunki magic trick template; bottle trick vs coin trick."
+ },
+ {
+  "a": "rAEmmum04rw",
+  "b": "MYspDMvMd_4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Sprunki magic trick template; bottle trick vs ring trick."
+ }
+]

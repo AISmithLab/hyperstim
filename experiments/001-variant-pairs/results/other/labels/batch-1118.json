@@ -1,0 +1,72 @@
+[
+ {
+  "a": "x7pC2kOfd1w",
+  "b": "p96qdQGrZ90",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames and lyrics, slightly shifted timing, B 6 s shorter; new thumbnail"
+ },
+ {
+  "a": "ecMxNDpvj8g",
+  "b": "qp9ALx7GCB4",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same opening shots, then different scenes (mom with bottle vs dad and boy); cuts from Boo Boo song"
+ },
+ {
+  "a": "qdfKaRDCHKA",
+  "b": "31Twt4tNsvY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same cookie story and frame overlay, different shots (dog vs lamb)"
+ },
+ {
+  "a": "NSw2Lmy2xxM",
+  "b": "nArGajyMVjA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same bunny story scenes, different shots and poses; likely cut from same long video"
+ },
+ {
+  "a": "wHNTie73BAo",
+  "b": "uzgekw94TkA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same night scene, same dad shot at 3/4; other shots differ, maybe reordered"
+ },
+ {
+  "a": "9DPIOD-YwDs",
+  "b": "5yWsLnT7NOc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same play song set, baby with cart in both; mostly different shots"
+ },
+ {
+  "a": "itlR2CMtP5I",
+  "b": "YZ9E9MC0edw",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "birthday song: long version vs 43 s short cut with close-ups"
+ },
+ {
+  "a": "Vlwc2_GeDdI",
+  "b": "xlZtA82qYgk",
+  "label": "shared-segments",
+  "confidence": 0.7,
+  "note": "457 s compilation vs 132 s video; same thumb, bath scene in both"
+ },
+ {
+  "a": "GDMeHjq5jzc",
+  "b": "VlvDnloELFE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "ABCD song shorts, same room and stage set, different shots"
+ },
+ {
+  "a": "qMNb-F89t0E",
+  "b": "kRKKwEx1i44",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "bath song: 52 s vs 26 s, same bath scene, different moments"
+ }
+]

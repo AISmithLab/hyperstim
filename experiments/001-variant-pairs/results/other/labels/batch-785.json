@@ -1,0 +1,44 @@
+[
+ {
+  "a": "xUiZdSZrygs",
+  "b": "_uLGoC4jbrg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, balloon vs football 2"
+ },
+ {
+  "a": "tusiVgvN_pE",
+  "b": "iUuLmyOT40U",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Wheels song short; shares the green-dino and Humpty-face shots, other shots differ or reordered"
+ },
+ {
+  "a": "iAEPay2OA5Q",
+  "b": "LLMVzhhJnvE",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Wheels song short, mostly different shots (different verse clip)"
+ },
+ {
+  "a": "pg-uR2xFie0",
+  "b": "IC_NLeKIZHA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, football vs archery"
+ },
+ {
+  "a": "tusiVgvN_pE",
+  "b": "LLMVzhhJnvE",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Wheels song short, mostly different shots (different verse clip)"
+ },
+ {
+  "a": "xUiZdSZrygs",
+  "b": "pg-uR2xFie0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "BabyTaku challenge shorts, balloon vs football"
+ }
+]

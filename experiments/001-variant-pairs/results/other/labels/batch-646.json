@@ -1,0 +1,16 @@
+[
+ {
+  "a": "cjorkMSgHaI",
+  "b": "jU4dP2YVUQc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and characters; sampled frames show different scenes, maybe shots reordered"
+ },
+ {
+  "a": "jU4dP2YVUQc",
+  "b": "r3KH5lhts8k",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and characters; different scenes in sampled frames, maybe shots reordered"
+ }
+]

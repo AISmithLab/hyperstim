@@ -1,0 +1,44 @@
+[
+ {
+  "a": "3C14rsBjR_Y",
+  "b": "h8oob8_79EE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 match, 1/4 shows a different beach shot; possibly recut"
+ },
+ {
+  "a": "0PJVgEm_hYU",
+  "b": "Jgg1OwqEGHc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "ns5zW6wbhCo",
+  "b": "Jgg1OwqEGHc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "0PJVgEm_hYU",
+  "b": "ns5zW6wbhCo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "X51wfemvP8w",
+  "b": "vkUguYEdszc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots in different order, 99s vs 93s; recut of the same animation"
+ },
+ {
+  "a": "vkUguYEdszc",
+  "b": "AL1BT4Etlr4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same shots in different order, 93s vs 99s; recut of the same animation"
+ }
+]

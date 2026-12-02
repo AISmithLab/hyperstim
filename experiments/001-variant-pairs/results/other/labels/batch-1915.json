@@ -1,0 +1,51 @@
+[
+ {
+  "a": "bqhInQRrc08",
+  "b": "tgUDYOlgx1M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Treetop Family series, different songs and scenes"
+ },
+ {
+  "a": "EqEfTWx9n3c",
+  "b": "q66PesWESnQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Treetop Family series, different songs and scenes"
+ },
+ {
+  "a": "dXoxuEkoZTs",
+  "b": "TlRHqE6VodQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "10 Little series, bicycles vs dinosaurs, different animation"
+ },
+ {
+  "a": "bqhInQRrc08",
+  "b": "I_qUVEUZyTU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Treetop Family series, different songs and scenes"
+ },
+ {
+  "a": "T1oz_d0-HtE",
+  "b": "bqhInQRrc08",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Treetop Family series, different songs and scenes"
+ },
+ {
+  "a": "g64qCr3Y_QU",
+  "b": "dXoxuEkoZTs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "10 Little series, buses vs bicycles, different animation"
+ },
+ {
+  "a": "TjmGTbNLj6Q",
+  "b": "dXoxuEkoZTs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "10 Little series, buses vs bicycles, different animation"
+ }
+]

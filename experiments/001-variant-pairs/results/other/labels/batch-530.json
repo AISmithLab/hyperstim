@@ -1,0 +1,65 @@
+[
+ {
+  "a": "bjxbnSrbfGw",
+  "b": "kBFGgskfP6s",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "gvaxjwxfdAA",
+  "b": "in1xrj0Ovvk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same Halloween finger family series, different shots"
+ },
+ {
+  "a": "XcVqnj39_uE",
+  "b": "kfjQGdDMT-I",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "18 s short shares the robot shots of the 34 s video"
+ },
+ {
+  "a": "TV9-hrWSV5o",
+  "b": "7xzWAn9Ze6U",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song title, different live-action footage"
+ },
+ {
+  "a": "H_iyZPgUiFs",
+  "b": "vWSBCIAXkO8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same Halloween finger family series, different shots"
+ },
+ {
+  "a": "H_iyZPgUiFs",
+  "b": "zu1ozKM5aZI",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same elf costume, different poses and backgrounds; 3/4 differs"
+ },
+ {
+  "a": "vWSBCIAXkO8",
+  "b": "zu1ozKM5aZI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same Halloween finger family series, different shots"
+ },
+ {
+  "a": "7xzWAn9Ze6U",
+  "b": "pf5x8eyQdaw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song title, different footage"
+ },
+ {
+  "a": "H_iyZPgUiFs",
+  "b": "i2Sjb84xgNA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same Halloween finger family series, different shots"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fE7oAQThXcI",
+  "b": "zT5NK65mVbo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ },
+ {
+  "a": "mQZKgsvYw9Q",
+  "b": "fE7oAQThXcI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ },
+ {
+  "a": "i256ts8uR48",
+  "b": "fE7oAQThXcI",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Mickey app, sparkle, Moana coloring); 16 s cut vs 31 s longer version"
+ },
+ {
+  "a": "x_J8_kxzz7U",
+  "b": "gGCeN1wNlVU",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Moana app, games grid, coloring); 16 s cut vs 31 s version"
+ },
+ {
+  "a": "x_J8_kxzz7U",
+  "b": "mrT_w6CH2gY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Moana app, games grid, coloring); 16 s cut vs 31 s version"
+ },
+ {
+  "a": "oCbNDC-gzWs",
+  "b": "mrT_w6CH2gY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Disney app ad footage (Moana app, games grid, coloring); 16 s cut vs 31 s version"
+ },
+ {
+  "a": "zbImjgMcgLI",
+  "b": "1h5lfNXGgck",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Game of the Week promo template, different game"
+ },
+ {
+  "a": "gcxbOcdKdlg",
+  "b": "XA4yF0cE6ls",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "NASA Unit 1 series, different games"
+ },
+ {
+  "a": "zbImjgMcgLI",
+  "b": "LpKN9HB51mE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Game of the Week promo template, different game"
+ },
+ {
+  "a": "R6hM_ealzJY",
+  "b": "3kHtgSDVMKk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "step-by-step drawing series, different subject"
+ }
+]

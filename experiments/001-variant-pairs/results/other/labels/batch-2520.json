@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZJZ1KSTPsfY",
+  "b": "tGlZTE1kdec",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same giant egg video, 35s shorter; 1/2 and 3/4 frames identical, 1/4 differs; \"Updated\" re-cut"
+ },
+ {
+  "a": "jKwp9OAnBi0",
+  "b": "D4-prBx5WSA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same channel series and format, different content"
+ },
+ {
+  "a": "TmshoYQj86o",
+  "b": "D4-prBx5WSA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same channel series and format, different content"
+ },
+ {
+  "a": "IBVUmQMYYEI",
+  "b": "WSiu8JK9Aig",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same channel series and format, different content"
+ },
+ {
+  "a": "42EtB74n5FA",
+  "b": "jKwp9OAnBi0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same channel series and format, different content"
+ },
+ {
+  "a": "a5FGXWzGbow",
+  "b": "EYYZBVQGLcQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same channel series and format, different content"
+ },
+ {
+  "a": "1basNdDXIGg",
+  "b": "PIPQvZ3dxsI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same channel series and format, different content"
+ },
+ {
+  "a": "e-PYVKa20e8",
+  "b": "2baj773uWEw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same channel series and format, different content"
+ },
+ {
+  "a": "tUysK1uqrSY",
+  "b": "8jfWe1UKNrw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same channel series and format, different content"
+ },
+ {
+  "a": "fy6XWjODNjE",
+  "b": "8jfWe1UKNrw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same channel series and format, different content"
+ }
+]

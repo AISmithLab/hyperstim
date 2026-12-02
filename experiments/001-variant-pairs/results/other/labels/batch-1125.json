@@ -1,0 +1,51 @@
+[
+ {
+  "a": "hwUfMjTuUsI",
+  "b": "SbJJ02toJgU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "hwUfMjTuUsI",
+  "b": "GDMeHjq5jzc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "SmOcXuda-0U",
+  "b": "wHNTie73BAo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "jz5jeq-eMT0",
+  "b": "uzgekw94TkA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "SbJJ02toJgU",
+  "b": "K7dbYQ4dQ78",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "zrmu3Zf5QDw",
+  "b": "ugkxCH-mBLM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ },
+ {
+  "a": "zIPzz5m7gxo",
+  "b": "vQKj2pJvfok",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different nursery-rhyme shorts with the same recurring 3D characters; no shared shots."
+ }
+]

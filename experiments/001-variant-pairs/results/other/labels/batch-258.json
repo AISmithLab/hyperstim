@@ -1,0 +1,51 @@
+[
+ {
+  "a": "HfCIgRnnI8Q",
+  "b": "Pls49R2dUS8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same animation; one shot at 1/2 swapped (bathroom scene vs room scene)"
+ },
+ {
+  "a": "uvGbirJ8rJI",
+  "b": "KyFPBkURuyQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same animation for 1/4 and 1/2; 3/4 shot differs (diving mask vs cat with glasses)"
+ },
+ {
+  "a": "eCnWw0eUlNo",
+  "b": "KyFPBkURuyQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical"
+ },
+ {
+  "a": "fFN2BYiz1zY",
+  "b": "Pls49R2dUS8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same animation; ribbon transition added and 1/2 shot swapped"
+ },
+ {
+  "a": "TJhZYcLOI2M",
+  "b": "ubMT78eP0F0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation at 1/2 and 3/4; 1/4 shot differs (princess vs shelf scene)"
+ },
+ {
+  "a": "1TF8i_vjtyU",
+  "b": "KyFPBkURuyQ",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all frames identical"
+ },
+ {
+  "a": "62Bfq4AYnfQ",
+  "b": "6DJ_V_phcqg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots at 1/4 and 1/2; 3/4 spiral scene differs slightly, likely timing or small edit"
+ }
+]

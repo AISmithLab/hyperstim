@@ -1,0 +1,44 @@
+[
+ {
+  "a": "l4kxqmdKEqE",
+  "b": "OSVZnOFcDCc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes (kung fu vs Christmas wishes), shared shorts template"
+ },
+ {
+  "a": "cl_oprR7rBU",
+  "b": "l4kxqmdKEqE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes (sand castle vs kung fu), shared shorts template"
+ },
+ {
+  "a": "ragiCjSmClU",
+  "b": "l4kxqmdKEqE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes (beach vs kung fu), shared shorts template"
+ },
+ {
+  "a": "ZjQ32jYo-y8",
+  "b": "MJLzum3zFrs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes (basketball vs golden hand), shared shorts template"
+ },
+ {
+  "a": "ZjQ32jYo-y8",
+  "b": "OSVZnOFcDCc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes (basketball vs Christmas wishes), shared shorts template"
+ },
+ {
+  "a": "l4kxqmdKEqE",
+  "b": "MJLzum3zFrs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Different episodes (kung fu vs golden hand), shared shorts template"
+ }
+]

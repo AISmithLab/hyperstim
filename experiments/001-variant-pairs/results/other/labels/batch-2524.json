@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7fBzlLKkEq8",
+  "b": "F7fZIaJGJG8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same characters"
+ },
+ {
+  "a": "HDdFIIFJVOI",
+  "b": "FosUrYkFqx4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same characters"
+ },
+ {
+  "a": "SEPFsmSQtzQ",
+  "b": "8gCSsMI0Uso",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same characters"
+ },
+ {
+  "a": "y_RducStKYY",
+  "b": "2K0ttNgeRME",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same characters"
+ },
+ {
+  "a": "5n3SaeIUoRU",
+  "b": "C24_0o2xAGU",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "one shared Lucy shot; B shows small captions, other shots differ"
+ },
+ {
+  "a": "zopweYOaNLY",
+  "b": "vnmjw1dPzqo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same characters"
+ },
+ {
+  "a": "0HR-Yv7ZHO4",
+  "b": "vnmjw1dPzqo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same characters"
+ },
+ {
+  "a": "zopweYOaNLY",
+  "b": "0HR-Yv7ZHO4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same characters"
+ },
+ {
+  "a": "dDPOassGozA",
+  "b": "8gCSsMI0Uso",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same characters"
+ },
+ {
+  "a": "HDdFIIFJVOI",
+  "b": "8gCSsMI0Uso",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different episodes, same characters"
+ }
+]

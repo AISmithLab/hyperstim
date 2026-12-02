@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qfxf-Us4tro",
+  "b": "nuZdVe5yNKY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same alphabet template, different letter"
+ },
+ {
+  "a": "vjoGmX6Eqf8",
+  "b": "nuZdVe5yNKY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same alphabet template, different letter"
+ },
+ {
+  "a": "6iCwWdEzAj0",
+  "b": "nuZdVe5yNKY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same alphabet template, different letter"
+ },
+ {
+  "a": "i_6lOOWhC1M",
+  "b": "3p-O3AmpVf0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same alphabet template, different letter"
+ },
+ {
+  "a": "i_6lOOWhC1M",
+  "b": "qfxf-Us4tro",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same alphabet template, different letter"
+ },
+ {
+  "a": "vjoGmX6Eqf8",
+  "b": "6iCwWdEzAj0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same alphabet template, different letter"
+ },
+ {
+  "a": "YrZLcgvjjt8",
+  "b": "nuZdVe5yNKY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same alphabet template, different letter"
+ },
+ {
+  "a": "vjoGmX6Eqf8",
+  "b": "qfxf-Us4tro",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same alphabet template, different letter"
+ },
+ {
+  "a": "YrZLcgvjjt8",
+  "b": "vjoGmX6Eqf8",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same alphabet template, different letter"
+ },
+ {
+  "a": "vjoGmX6Eqf8",
+  "b": "i_6lOOWhC1M",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same alphabet template, different letter"
+ }
+]

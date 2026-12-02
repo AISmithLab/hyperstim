@@ -1,0 +1,51 @@
+[
+ {
+  "a": "-ES-HlVorEE",
+  "b": "c-eGACcmeqs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing series, pig vs taxi, different drawings"
+ },
+ {
+  "a": "HVlnVStwUYc",
+  "b": "zC4Q6myVwew",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing series, police car vs truck, different drawings"
+ },
+ {
+  "a": "zC4Q6myVwew",
+  "b": "c-eGACcmeqs",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing series, truck vs taxi, different drawings"
+ },
+ {
+  "a": "zC4Q6myVwew",
+  "b": "-ES-HlVorEE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "drawing series, truck vs pig, different drawings"
+ },
+ {
+  "a": "bzeqrzwjA6I",
+  "b": "iW4UVwHyunM",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same jello egg footage; B adds flower stickers on thumbnail and an end screen"
+ },
+ {
+  "a": "y32AP0I9sbY",
+  "b": "spQk1QofFLw",
+  "label": "dub",
+  "confidence": 0.75,
+  "note": "Romanian version of the M&M colors video, shorter"
+ },
+ {
+  "a": "BWDNugm3MAI",
+  "b": "xWZ7pBRil_U",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same thumbnail; B much shorter, jar-pouring parts only; A also unboxes toys"
+ }
+]

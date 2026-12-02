@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cbJIE5cuJeo",
+  "b": "jJP5oWR3-ls",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same thumbnail; B is a 59s vertical short, frames not clearly matching A's shots"
+ },
+ {
+  "a": "632910iyWpA",
+  "b": "bYWPGXWXCLo",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same layout, timing and poses at the table; cat and bunny redrawn in new colors, foods changed"
+ },
+ {
+  "a": "fp29bdMGa5k",
+  "b": "hp66fdclMDY",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same thumbnail; B shorter with a different baby, last shot of mom with plate similar"
+ },
+ {
+  "a": "U6XSMCsWJRI",
+  "b": "hUcCj-qPcD4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same characters and playground setting, different scenes (slide vs bike)"
+ },
+ {
+  "a": "smCewuMMFcA",
+  "b": "_t7tI_gzG8A",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames throughout, only a tiny timing offset"
+ },
+ {
+  "a": "coXaTvgtLv0",
+  "b": "O9U_plL80CI",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "u89sztJDNr8",
+  "b": "BvS9IdanKzw",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, last frame a slightly different moment"
+ },
+ {
+  "a": "IWAevlEiBSQ",
+  "b": "Kn58MVKA1PQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, new title"
+ },
+ {
+  "a": "sOzFkFEc-Ak",
+  "b": "3yOykZVWZg4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same mall police scene; B has a different shot at 1/4, possibly reordered"
+ },
+ {
+  "a": "c7_AE1_Fsuk",
+  "b": "hP7IFGDQuzQ",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames at 1/4 and 1/2; 3/4 differs, maybe timing or a changed ending"
+ }
+]

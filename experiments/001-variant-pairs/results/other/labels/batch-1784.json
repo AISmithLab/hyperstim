@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0VqYTVrhJ6M",
+  "b": "HswzLgBvbac",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same house and mice shots at 1/4 and 1/2, one shot at 3/4 differs; same length, new thumbnail"
+ },
+ {
+  "a": "jj0b-f-XozQ",
+  "b": "aEyisMIeoKw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; only title and thumbnail changed"
+ },
+ {
+  "a": "a5pJz7x7jwg",
+  "b": "ll2yuSCxjuw",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "ABC song shorts, 'ABC Song 2' shows different scenes (crib, letters vs window, bed, bus)"
+ },
+ {
+  "a": "AN8ewzD12r8",
+  "b": "wGLlkZo_ViY",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a 25-minute live compilation using A's thumbnail; frames from other songs"
+ },
+ {
+  "a": "-9Mn3GYHKnQ",
+  "b": "2yLSPDMfLNQ",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "two different firefighter songs with the same characters and fire truck"
+ },
+ {
+  "a": "rIOuRQGxYsY",
+  "b": "bO7n_ZVkdJw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different good-habits shorts (washing hands vs brushing teeth), different shots"
+ },
+ {
+  "a": "yEwHGuDuHII",
+  "b": "1qCyApJB6mg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a 17-minute compilation named after A's song; no A shots seen in frames"
+ },
+ {
+  "a": "i-emWzVvOmg",
+  "b": "xkBBSsXK6YQ",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same title, but frames show different scenes (sheep and cow vs bus and ducks)"
+ },
+ {
+  "a": "gX8vxApM_Z8",
+  "b": "rIOuRQGxYsY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same wash-hands song short, different animation (shark and paint vs tiger and gumballs)"
+ },
+ {
+  "a": "LGqfwrWyFf8",
+  "b": "U1E1S8IRceM",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different good-habits songs with the same characters, no shared shots"
+ }
+]

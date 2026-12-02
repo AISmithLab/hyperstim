@@ -1,0 +1,135 @@
+[
+ {
+  "a": "yCYAtFZW6m4",
+  "b": "uQG11wmgHzQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "HAzxr5ZTqrY",
+  "b": "InXkaxhaQR8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "PFz7RyZGtTA",
+  "b": "uQG11wmgHzQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "aXtXq3eFIqI",
+  "b": "uQG11wmgHzQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "kq66AaA8AWo",
+  "b": "6CFP7GiGQXQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same alphabet song, lowercase letters instead of uppercase; most shots same but some pictures swapped (magic carpet vs balloons)"
+ },
+ {
+  "a": "PFz7RyZGtTA",
+  "b": "vMJBXYEx0dg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "C17fUnxRCn8",
+  "b": "eg8CBMBYJDk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "eADGlv9k7IM",
+  "b": "JeLIo3JggO0",
+  "label": "captions",
+  "confidence": 0.65,
+  "note": "same animation, only on-screen letters changed from uppercase to lowercase"
+ },
+ {
+  "a": "_F_fH625We4",
+  "b": "BM_o8de1UBM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "2Ryas8KlfHA",
+  "b": "5j_dLYKbBrM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "HAzxr5ZTqrY",
+  "b": "eg8CBMBYJDk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "yCYAtFZW6m4",
+  "b": "eg8CBMBYJDk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "PFz7RyZGtTA",
+  "b": "InXkaxhaQR8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "yCYAtFZW6m4",
+  "b": "vMJBXYEx0dg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "vMJBXYEx0dg",
+  "b": "eg8CBMBYJDk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "HAzxr5ZTqrY",
+  "b": "vMJBXYEx0dg",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "PFz7RyZGtTA",
+  "b": "C17fUnxRCn8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "PFz7RyZGtTA",
+  "b": "HAzxr5ZTqrY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ },
+ {
+  "a": "2u4EeuWiZmw",
+  "b": "5j_dLYKbBrM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Turn & Learn series template, different word family or letter and different scenes"
+ }
+]

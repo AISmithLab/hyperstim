@@ -1,0 +1,72 @@
+[
+ {
+  "a": "3RFeL-dcKuo",
+  "b": "pYDkZyZuFQM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "_0VwBVLtUGc",
+  "b": "ZLA0PILILZs",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same easel drawing poses and layout, different drawing (mouse vs shark) and background; may be template only"
+ },
+ {
+  "a": "aJtLJ4YgOVo",
+  "b": "M3bqHedXitE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "MnD4oXdS_us",
+  "b": "QjmKx7WSPMo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "Z-iKZKAgAV4",
+  "b": "0V0lBbQLbpY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "bMyb2TLKMvs",
+  "b": "15C0XFxiRLU",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same counting poses and captions, strawberries instead of grapes, new background; may be template only"
+ },
+ {
+  "a": "aJtLJ4YgOVo",
+  "b": "sxTCHwDO55o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "48dWFvcHS6A",
+  "b": "0V0lBbQLbpY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series template and characters, different lesson content"
+ },
+ {
+  "a": "yHV5nsSTdbI",
+  "b": "_0VwBVLtUGc",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same easel drawing poses and layout, different drawing and background color; may be template only"
+ },
+ {
+  "a": "9yPtr8acQv8",
+  "b": "5Jkqtjnl5-c",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same color-mixing format, different colors and objects"
+ }
+]

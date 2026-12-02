@@ -1,0 +1,72 @@
+[
+ {
+  "a": "sX2mAw0nVMI",
+  "b": "aw6Z5NoAIL0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames, slight timing offset; new thumbnail"
+ },
+ {
+  "a": "z_ZWeNgMai8",
+  "b": "sX2mAw0nVMI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Bingo song and characters, different shots at every point; may share footage"
+ },
+ {
+  "a": "u-3tYG7A_yY",
+  "b": "sX2mAw0nVMI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same Bingo song and characters, different shots at every point; may share footage"
+ },
+ {
+  "a": "unxIP1C5gj8",
+  "b": "ceLVB8qbHG0",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames with same lyrics, slight offset; new thumbnail"
+ },
+ {
+  "a": "HehnJ0-rONc",
+  "b": "3wsZxcUVmWo",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "W3XSrmswi4g",
+  "b": "VNAB0MZI1iI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same frames and end card, slight offset at 1/4; new thumbnail"
+ },
+ {
+  "a": "U4nBcXvT7Sg",
+  "b": "mFTQU5-hKLs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "mFTQU5-hKLs",
+  "b": "NsGpz-9a_gE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "KRbDslyV7ZY",
+  "b": "3wsZxcUVmWo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 and 3/4 identical, 1/2 shows a different shot and lyric; maybe swapped shots"
+ },
+ {
+  "a": "unxIP1C5gj8",
+  "b": "Mhc4cY0ywlE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames; new thumbnail"
+ }
+]

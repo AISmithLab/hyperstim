@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5y90Ovn1tkQ",
+  "b": "_bWdZE9Teks",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same thumbnail and frames, only the title changed"
+ },
+ {
+  "a": "CBi-Sq3kFRY",
+  "b": "dduUIAIG7as",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Minibods character intro series: Bubbles vs Pogo, different content"
+ },
+ {
+  "a": "dduUIAIG7as",
+  "b": "ZBS0g-dO90Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Minibods character intro series: Pogo vs Fuse, different content"
+ },
+ {
+  "a": "p1u5oPN3AGY",
+  "b": "ujzeiQ9sCp4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "CoComelon Cody Time compilations with different songs"
+ },
+ {
+  "a": "8XulScCPDV0",
+  "b": "jyBZU6FYK0E",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same thumbnail, length and frames at 1/4 and 1/2; at 3/4 a logo bumper vs a sleeping shot, maybe reordered"
+ },
+ {
+  "a": "hieXnYDdXV0",
+  "b": "PlhILJqXd7E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "CoComelon Animal Time compilations with different songs"
+ },
+ {
+  "a": "fIGsn2qPDTU",
+  "b": "azzf5CVMBXc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Gecko's Garage episodes with different stories"
+ },
+ {
+  "a": "2aYKegGf1yU",
+  "b": "Zir6u8It96c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Baby Bum songs with the same family, different animation"
+ },
+ {
+  "a": "dNYplsDkSF4",
+  "b": "Ra3mhZyu3ig",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "CoComelon Animal Time compilations with different songs"
+ },
+ {
+  "a": "2aYKegGf1yU",
+  "b": "zCn6Mgzefmw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Little Baby Bum songs with the same family, different animation"
+ }
+]

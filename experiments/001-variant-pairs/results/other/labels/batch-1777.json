@@ -1,0 +1,16 @@
+[
+ {
+  "a": "RvSAHEL13kk",
+  "b": "kn99KqDTlFo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same shots and length; sheep in walker is fluffy in A, sheared in B; small detail differs"
+ },
+ {
+  "a": "28YYpmKNAJo",
+  "b": "9LYSP3sI3Jg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length, 1/2 identical; 1/4 and 3/4 show different shots (tablet scene, captioned close-up)"
+ }
+]

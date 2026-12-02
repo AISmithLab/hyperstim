@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MHeBs8ifrHQ",
+  "b": "z3exKdiu4Ng",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same opening, much longer version with other shots"
+ },
+ {
+  "a": "YK17i2YxOgk",
+  "b": "yGKS0ow4NSI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same firefighter footage, last shot differs"
+ },
+ {
+  "a": "8AoG3oS87JU",
+  "b": "IuULHSQ7yKg",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "same footage, caption text restyled"
+ },
+ {
+  "a": "-j0rzVMz0c0",
+  "b": "FQtRVRLZJW4",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "similar song, different footage mostly"
+ },
+ {
+  "a": "qguGao-z7hY",
+  "b": "KrrLocP4GnQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different part of the story"
+ },
+ {
+  "a": "iH49_H8i_PA",
+  "b": "XPbxvE0sf8I",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "pumpkin carving episodes, different carvings"
+ },
+ {
+  "a": "W5-m8ZxS2fU",
+  "b": "qYLViIOXhJM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treehouse episodes, different content"
+ },
+ {
+  "a": "oJz2pfmdYao",
+  "b": "gjqzdETx4Us",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "mashup reuses some shots of the song"
+ },
+ {
+  "a": "UL9WU_7h1Vo",
+  "b": "JnEhuO4XLOQ",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "longer version sharing the opening"
+ },
+ {
+  "a": "a5yyqnsNSNM",
+  "b": "W5-m8ZxS2fU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Treehouse episodes, different content"
+ }
+]

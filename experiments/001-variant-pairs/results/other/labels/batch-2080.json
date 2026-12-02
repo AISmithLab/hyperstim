@@ -1,0 +1,23 @@
+[
+ {
+  "a": "JcExM367TJ4",
+  "b": "B-XmhfqixRo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same short; 3/4 frame differs (Cuquin driving vs grandma in bus), rest same"
+ },
+ {
+  "a": "0E22p1sbBIs",
+  "b": "At2ruh6vH_k",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "new thumbnail, all frames identical"
+ },
+ {
+  "a": "9W_akb49SLM",
+  "b": "At2ruh6vH_k",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "new thumbnail; 1/4 shot differs (xylophone vs Cuquin close-up), rest same"
+ }
+]

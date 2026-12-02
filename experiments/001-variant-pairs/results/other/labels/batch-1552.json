@@ -1,0 +1,72 @@
+[
+ {
+  "a": "1_EaAsLOHxI",
+  "b": "x80t55jv018",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, retitled short"
+ },
+ {
+  "a": "H294SwW1bT8",
+  "b": "PddGFmOfbmo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, retitled short"
+ },
+ {
+  "a": "wOElXTewktc",
+  "b": "zHuNH12eOzM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, retitled short"
+ },
+ {
+  "a": "Xrw4HyFpgI4",
+  "b": "rhX_8qBmU98",
+  "label": "re-edit",
+  "confidence": 0.4,
+  "note": "Same title, length and thumbnail but frames differ; B shows a title card at 1/4; maybe re-cut"
+ },
+ {
+  "a": "-slh0JXgGMw",
+  "b": "fSTeIIxiGUc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail and 3/4 frame, 1/4 and 1/2 differ; possibly shots swapped"
+ },
+ {
+  "a": "8fK0p0MzQDY",
+  "b": "exRmBLeEYdk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Thumb, 1/4, 1/2 identical; 3/4 differs slightly (Santa scene); possibly patched"
+ },
+ {
+  "a": "xWVsAgjy1K8",
+  "b": "lF-2SOM87EI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, retitled short"
+ },
+ {
+  "a": "-SWD4FE1C5I",
+  "b": "9CH1C8sx4JE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two different Fiona Fire Truck episodes of Gecko's Garage"
+ },
+ {
+  "a": "CJeGVLBeQHQ",
+  "b": "d_WSHCb7oF4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, retitled short"
+ },
+ {
+  "a": "avq_E12NVNA",
+  "b": "HAkLjLDRNIg",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different Gecko's Garage episodes with Baby Truck"
+ }
+]

@@ -1,0 +1,3688 @@
+{
+ "name": "Oth-bz10-V_k-Gw-7NfW79BwVoA",
+ "pair": {
+  "a": "bz10-V_k-Gw",
+  "b": "7NfW79BwVoA"
+ },
+ "videos": {
+  "bz10-V_k-Gw": {
+   "title": "Daddy Finger Family | Nursery Rhymes & Kids Songs | YippiBox #nurseryrhymes #childrensongs",
+   "channel": "Happy Tots Preschool - Learn And Play",
+   "channel_id": "UCzbGTgro-zM9tvN6bODHkbg",
+   "published": "2025-07-28T11:30:28Z",
+   "duration_s": 7.0614,
+   "tags": [
+    "Robo Verse",
+    "nursery rhymes",
+    "kids songs",
+    "baby songs",
+    "children songs",
+    "rhymes",
+    "preschool songs",
+    "cartoon for kids",
+    "kids cartoons",
+    "videos for kids",
+    "kids videos",
+    "kids animation",
+    "kids education",
+    "kids music",
+    "toddler songs",
+    "sing along",
+    "Daddy Finger Family",
+    "Robo",
+    "Verse"
+   ],
+   "description": "Daddy Finger Family | Nursery Rhymes & Kids Songs | YippiBox #nurseryrhymes #childrensongs \n\nSubscribe Robo Verse For New Kids Songs Every Week:\nhttps://www.youtube.com/@happytotspreschoollearning\n\nAt Robo Verse, our goal is to create fun and educational 3D animated videos that bring joy to kids and families. Our catchy songs and vibrant animations help young children learn important concepts like letters, numbers, colors, shapes, and more.\n\n#RoboVerse #Rhymes #KidsMusic #KidsTv #CartoonsForKids #KidsCartoon",
+   "stats": {
+    "viewCount": 133668,
+    "likeCount": 824,
+    "commentCount": 0
+   },
+   "channel_created": "2024-08-03T11:00:35.340478Z",
+   "channel_subscribers": 76900,
+   "channel_videos": 522,
+   "channel_views": 93965959,
+   "channel_country": "US"
+  },
+  "7NfW79BwVoA": {
+   "title": "Baby Finger Family | Nursery Rhymes & Kids Songs | Happy Tots Preschool #nurseryrhymes",
+   "channel": "Happy Tots Preschool - Learn And Play",
+   "channel_id": "UCzbGTgro-zM9tvN6bODHkbg",
+   "published": "2025-07-29T11:30:09Z",
+   "duration_s": 7.0614,
+   "tags": [
+    "nursery rhymes",
+    "kids songs",
+    "baby songs",
+    "children songs",
+    "rhymes",
+    "preschool songs",
+    "cartoon for kids",
+    "kids cartoons",
+    "videos for kids",
+    "kids videos",
+    "kids animation",
+    "kids education",
+    "kids music",
+    "toddler songs",
+    "sing along",
+    "baby finger family",
+    "Baby finger song",
+    "Happy tots",
+    "Happy tots preschool"
+   ],
+   "description": "Baby Finger Family | Nursery Rhymes & Kids Songs | Robo Verse #nurseryrhymes #childrensongs \n\nSubscribe Happy Tots Preschool For New Kids Songs Every Week:\nhttps://www.youtube.com/@happytotspreschoollearning\n\nAt Happy Tots Preschool, our goal is to create fun and educational 3D animated videos that bring joy to kids and families. Our catchy songs and vibrant animations help young children learn important concepts like letters, numbers, colors, shapes, and more.\n\n#happytots #Rhymes #KidsMusic #KidsTv #CartoonsForKids #KidsCartoon",
+   "stats": {
+    "viewCount": 139713,
+    "likeCount": 836,
+    "commentCount": 0
+   },
+   "channel_created": "2024-08-03T11:00:35.340478Z",
+   "channel_subscribers": 76900,
+   "channel_videos": 522,
+   "channel_views": 93965959,
+   "channel_country": "US"
+  }
+ },
+ "alignment": {
+  "segments": [
+   {
+    "a0": 0.0464,
+    "a1": 7.0614,
+    "lag": -0.0464,
+    "score": 0.6785
+   }
+  ],
+  "speed": 1.0,
+  "lag": -0.0464,
+  "source": "audio",
+  "audio_share": 0.9934,
+  "frame_share": null,
+  "share": 0.9934
+ },
+ "signals": {
+  "metadata": {
+   "owner": {
+    "value": "same channel",
+    "fires": true,
+    "detail": {
+     "same_owner": true,
+     "strongest": "same channel",
+     "shared": {
+      "copyright": [],
+      "domain": [],
+      "app": [],
+      "email": []
+     },
+     "featured": {
+      "a_lists_b": false,
+      "b_lists_a": false,
+      "n_a": 0,
+      "n_b": 0
+     },
+     "evidence_a": {
+      "copyright": [],
+      "domain": [],
+      "app": [],
+      "email": []
+     },
+     "evidence_b": {
+      "copyright": [],
+      "domain": [],
+      "app": [],
+      "email": []
+     }
+    }
+   },
+   "timing_days": {
+    "per_set": {
+     "same_song": {
+      "n": 114,
+      "p1": 18.0,
+      "median": 826.0,
+      "hist": {
+       "counts": [
+        14,
+        6,
+        5,
+        4,
+        4,
+        19,
+        8,
+        6,
+        2,
+        1,
+        2,
+        4,
+        0,
+        2,
+        1,
+        1,
+        8,
+        2,
+        0,
+        1,
+        1,
+        5,
+        8,
+        3,
+        1,
+        0,
+        0,
+        4,
+        0,
+        2
+       ],
+       "lo": 0.9998,
+       "hi": 3681.0
+      },
+      "closer_than": 1.0
+     },
+     "same_channel": {
+      "n": 5000,
+      "p1": 4.0,
+      "median": 623.5,
+      "hist": {
+       "counts": [
+        789,
+        550,
+        514,
+        408,
+        383,
+        329,
+        288,
+        262,
+        197,
+        187,
+        158,
+        142,
+        111,
+        78,
+        79,
+        59,
+        66,
+        65,
+        66,
+        42,
+        41,
+        29,
+        34,
+        28,
+        27,
+        24,
+        17,
+        12,
+        8,
+        7
+       ],
+       "lo": 0.0,
+       "hi": 4074.0
+      },
+      "closer_than": 0.9936
+     },
+     "random": {
+      "n": 5000,
+      "p1": 20.99,
+      "median": 1142.0,
+      "hist": {
+       "counts": [
+        324,
+        341,
+        318,
+        344,
+        300,
+        305,
+        267,
+        268,
+        261,
+        237,
+        251,
+        186,
+        208,
+        200,
+        162,
+        122,
+        147,
+        140,
+        100,
+        85,
+        91,
+        78,
+        69,
+        47,
+        53,
+        27,
+        29,
+        23,
+        12,
+        5
+       ],
+       "lo": 0.0,
+       "hi": 4223.0
+      },
+      "closer_than": 0.9998
+     }
+    },
+    "threshold": 4.0,
+    "higher_is_closer": false,
+    "value": 0.9998,
+    "weak_baseline": false,
+    "fires": true,
+    "detail": {
+     "days": 0.9998,
+     "time_of_day_h": 0.0053,
+     "first": "a"
+    }
+   },
+   "timing_time_of_day": {
+    "per_set": {
+     "same_song": {
+      "n": 146,
+      "p1": 0.1024,
+      "median": 2.7444,
+      "hist": {
+       "counts": [
+        7,
+        8,
+        8,
+        10,
+        9,
+        6,
+        10,
+        11,
+        12,
+        8,
+        3,
+        6,
+        9,
+        5,
+        4,
+        7,
+        6,
+        3,
+        0,
+        2,
+        3,
+        2,
+        1,
+        3,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+       ],
+       "lo": 0.0039,
+       "hi": 9.9467
+      },
+      "closer_than": 0.9863
+     },
+     "same_channel": {
+      "n": 120,
+      "p1": 0.0016,
+      "median": 2.9337,
+      "hist": {
+       "counts": [
+        17,
+        6,
+        11,
+        10,
+        6,
+        3,
+        6,
+        5,
+        3,
+        4,
+        8,
+        2,
+        2,
+        1,
+        2,
+        0,
+        4,
+        1,
+        2,
+        1,
+        4,
+        2,
+        3,
+        1,
+        0,
+        3,
+        4,
+        4,
+        2,
+        3
+       ],
+       "lo": 0.0006,
+       "hi": 11.9939
+      },
+      "closer_than": 0.9667
+     },
+     "random": {
+      "n": 584,
+      "p1": 0.0019,
+      "median": 4.0049,
+      "hist": {
+       "counts": [
+        45,
+        35,
+        44,
+        33,
+        26,
+        26,
+        24,
+        22,
+        18,
+        11,
+        26,
+        20,
+        28,
+        19,
+        15,
+        26,
+        7,
+        14,
+        14,
+        6,
+        11,
+        4,
+        18,
+        14,
+        13,
+        15,
+        15,
+        11,
+        13,
+        11
+       ],
+       "lo": 0.0006,
+       "hi": 11.9872
+      },
+      "closer_than": 0.9795
+     }
+    },
+    "threshold": 0.0016,
+    "higher_is_closer": false,
+    "value": 0.0053,
+    "weak_baseline": false,
+    "fires": false
+   },
+   "title": {
+    "per_set": {
+     "same_song": {
+      "n": 114,
+      "p99": 0.5714,
+      "median": 0.3038,
+      "hist": {
+       "counts": [
+        2,
+        3,
+        1,
+        0,
+        2,
+        9,
+        1,
+        2,
+        11,
+        9,
+        7,
+        5,
+        5,
+        7,
+        9,
+        2,
+        14,
+        1,
+        8,
+        2,
+        4,
+        2,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        2,
+        1
+       ],
+       "lo": 0.0833,
+       "hi": 0.6
+      },
+      "closer_than": 0.0439
+     },
+     "same_channel": {
+      "n": 4980,
+      "p99": 0.4286,
+      "median": 0.0667,
+      "hist": {
+       "counts": [
+        1675,
+        804,
+        649,
+        559,
+        351,
+        284,
+        232,
+        109,
+        100,
+        49,
+        65,
+        28,
+        28,
+        6,
+        0,
+        16,
+        8,
+        0,
+        4,
+        1,
+        7,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "lo": 0.0,
+       "hi": 1.0
+      },
+      "closer_than": 0.7108
+     },
+     "random": {
+      "n": 5000,
+      "p99": 0.1538,
+      "median": 0.0,
+      "hist": {
+       "counts": [
+        3035,
+        0,
+        67,
+        649,
+        522,
+        219,
+        119,
+        105,
+        123,
+        28,
+        63,
+        19,
+        13,
+        14,
+        4,
+        5,
+        6,
+        2,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "lo": 0.0,
+       "hi": 0.375
+      },
+      "closer_than": 0.9734
+     }
+    },
+    "threshold": 0.5714,
+    "higher_is_closer": true,
+    "value": 0.125,
+    "weak_baseline": false,
+    "fires": false,
+    "detail": {
+     "song": "finger family nursery rhymes kids songs",
+     "rest_a": "daddy yippibox nurseryrhymes childrensongs",
+     "rest_b": "baby happy tots preschool nurseryrhymes",
+     "jaccard": 0.125,
+     "ratio": 0.4938,
+     "shared": [
+      "nurseryrhymes"
+     ],
+     "only_a": [
+      "childrensongs",
+      "daddy",
+      "yippibox"
+     ],
+     "only_b": [
+      "baby",
+      "happy",
+      "preschool",
+      "tots"
+     ]
+    }
+   },
+   "description": {
+    "per_set": {
+     "same_song": {
+      "n": 146,
+      "p99": 0.2702,
+      "median": 0.122,
+      "hist": {
+       "counts": [
+        12,
+        10,
+        15,
+        28,
+        36,
+        19,
+        13,
+        1,
+        10,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lo": 0.0,
+       "hi": 0.8621
+      },
+      "closer_than": 1.0
+     },
+     "same_channel": {
+      "n": 120,
+      "p99": 0.9665,
+      "median": 0.3308,
+      "hist": {
+       "counts": [
+        6,
+        6,
+        4,
+        13,
+        9,
+        6,
+        8,
+        3,
+        6,
+        3,
+        2,
+        8,
+        3,
+        1,
+        4,
+        1,
+        3,
+        4,
+        2,
+        0,
+        1,
+        1,
+        4,
+        0,
+        0,
+        0,
+        4,
+        6,
+        8,
+        4
+       ],
+       "lo": 0.0578,
+       "hi": 0.9872
+      },
+      "closer_than": 0.8167
+     },
+     "random": {
+      "n": 584,
+      "p99": 0.184,
+      "median": 0.0747,
+      "hist": {
+       "counts": [
+        54,
+        125,
+        186,
+        141,
+        51,
+        18,
+        4,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lo": 0.0,
+       "hi": 0.8621
+      },
+      "closer_than": 1.0
+     }
+    },
+    "threshold": 0.9665,
+    "higher_is_closer": true,
+    "value": 0.8621,
+    "weak_baseline": false,
+    "fires": false,
+    "detail": {
+     "description_words": 0.8621,
+     "description_lines": 0.1111,
+     "shared_lines": [
+      "https://www.youtube.com/@happytotspreschoollearning"
+     ],
+     "tags": 0.6522,
+     "shared_tags": [
+      "baby songs",
+      "cartoon for kids",
+      "children songs",
+      "kids animation",
+      "kids cartoons",
+      "kids education",
+      "kids music",
+      "kids songs",
+      "kids videos",
+      "nursery rhymes",
+      "preschool songs",
+      "rhymes",
+      "sing along",
+      "toddler songs",
+      "videos for kids"
+     ],
+     "only_a_tags": [
+      "daddy finger family",
+      "robo",
+      "robo verse",
+      "verse"
+     ],
+     "only_b_tags": [
+      "baby finger family",
+      "baby finger song",
+      "happy tots",
+      "happy tots preschool"
+     ],
+     "n_tags": [
+      19,
+      19
+     ]
+    }
+   },
+   "description_lines": {
+    "per_set": {
+     "same_song": {
+      "n": 146,
+      "p99": 0.0175,
+      "median": 0.0,
+      "hist": {
+       "counts": [
+        143,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "lo": 0.0,
+       "hi": 0.1111
+      },
+      "closer_than": 1.0
+     },
+     "same_channel": {
+      "n": 120,
+      "p99": 0.9342,
+      "median": 0.1,
+      "hist": {
+       "counts": [
+        42,
+        10,
+        6,
+        4,
+        6,
+        6,
+        0,
+        0,
+        0,
+        2,
+        5,
+        0,
+        4,
+        2,
+        0,
+        0,
+        3,
+        0,
+        1,
+        2,
+        3,
+        2,
+        2,
+        0,
+        1,
+        4,
+        2,
+        3,
+        5,
+        5
+       ],
+       "lo": 0.0,
+       "hi": 0.9355
+      },
+      "closer_than": 0.5167
+     },
+     "random": {
+      "n": 584,
+      "p99": 0.0,
+      "median": 0.0,
+      "hist": {
+       "counts": [
+        581,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "lo": 0.0,
+       "hi": 0.375
+      },
+      "closer_than": 0.9983
+     }
+    },
+    "threshold": 0.9342,
+    "higher_is_closer": true,
+    "value": 0.1111,
+    "weak_baseline": false,
+    "fires": false
+   },
+   "tags": {
+    "per_set": {
+     "same_song": {
+      "n": 146,
+      "p99": 0.381,
+      "median": 0.1463,
+      "hist": {
+       "counts": [
+        10,
+        14,
+        11,
+        13,
+        2,
+        17,
+        7,
+        19,
+        16,
+        8,
+        10,
+        3,
+        4,
+        0,
+        3,
+        4,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lo": 0.0,
+       "hi": 0.6522
+      },
+      "closer_than": 1.0
+     },
+     "same_channel": {
+      "n": 119,
+      "p99": 0.9769,
+      "median": 0.25,
+      "hist": {
+       "counts": [
+        20,
+        15,
+        6,
+        3,
+        6,
+        3,
+        4,
+        5,
+        5,
+        1,
+        7,
+        3,
+        3,
+        4,
+        2,
+        7,
+        6,
+        5,
+        3,
+        1,
+        4,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2
+       ],
+       "lo": 0.0,
+       "hi": 1.0
+      },
+      "closer_than": 0.916
+     },
+     "random": {
+      "n": 581,
+      "p99": 0.102,
+      "median": 0.0,
+      "hist": {
+       "counts": [
+        516,
+        33,
+        17,
+        4,
+        6,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lo": 0.0,
+       "hi": 0.6522
+      },
+      "closer_than": 1.0
+     }
+    },
+    "threshold": 0.9769,
+    "higher_is_closer": true,
+    "value": 0.6522,
+    "weak_baseline": false,
+    "fires": false
+   },
+   "duration": {
+    "per_set": {
+     "same_song": {
+      "n": 114,
+      "p1": 0.26,
+      "median": 75.0,
+      "hist": {
+       "counts": [
+        21,
+        6,
+        3,
+        3,
+        9,
+        8,
+        11,
+        6,
+        5,
+        5,
+        6,
+        2,
+        1,
+        1,
+        1,
+        1,
+        5,
+        2,
+        5,
+        2,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        3,
+        4
+       ],
+       "lo": 0.0,
+       "hi": 343.0
+      },
+      "closer_than": 0.9825
+     },
+     "same_channel": {
+      "n": 5000,
+      "p1": 1.0,
+      "median": 268.0,
+      "hist": {
+       "counts": [
+        1642,
+        714,
+        443,
+        362,
+        253,
+        210,
+        155,
+        116,
+        112,
+        117,
+        98,
+        77,
+        77,
+        80,
+        86,
+        63,
+        43,
+        41,
+        39,
+        37,
+        33,
+        39,
+        29,
+        29,
+        22,
+        19,
+        12,
+        20,
+        15,
+        17
+       ],
+       "lo": 0.0,
+       "hi": 3473.0
+      },
+      "closer_than": 0.9916
+     },
+     "random": {
+      "n": 5000,
+      "p1": 6.0,
+      "median": 574.5,
+      "hist": {
+       "counts": [
+        796,
+        491,
+        423,
+        404,
+        402,
+        298,
+        238,
+        186,
+        171,
+        170,
+        141,
+        127,
+        138,
+        132,
+        141,
+        100,
+        83,
+        73,
+        47,
+        65,
+        56,
+        55,
+        50,
+        46,
+        33,
+        32,
+        24,
+        29,
+        35,
+        14
+       ],
+       "lo": 0.0,
+       "hi": 3469.0
+      },
+      "closer_than": 0.9988
+     }
+    },
+    "threshold": 0.26,
+    "higher_is_closer": false,
+    "value": 0,
+    "weak_baseline": false,
+    "fires": true,
+    "detail": {
+     "diff_s": 0,
+     "ratio": 1.0,
+     "a": 7,
+     "b": 7
+    }
+   }
+  },
+  "visual": {
+   "thumbnail_embedding": {
+    "per_set": {
+     "same_song": {
+      "n": 146,
+      "p99": 0.7403,
+      "median": 0.4857,
+      "hist": {
+       "counts": [
+        4,
+        3,
+        5,
+        6,
+        4,
+        2,
+        3,
+        8,
+        7,
+        8,
+        7,
+        10,
+        10,
+        13,
+        12,
+        8,
+        9,
+        4,
+        6,
+        4,
+        5,
+        2,
+        0,
+        5,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lo": 0.189,
+       "hi": 0.8924
+      },
+      "closer_than": 1.0
+     },
+     "same_channel": {
+      "n": 120,
+      "p99": 0.9104,
+      "median": 0.5108,
+      "hist": {
+       "counts": [
+        4,
+        3,
+        3,
+        4,
+        0,
+        4,
+        4,
+        4,
+        5,
+        1,
+        7,
+        10,
+        5,
+        6,
+        11,
+        7,
+        8,
+        12,
+        8,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+       ],
+       "lo": 0.1334,
+       "hi": 0.942
+      },
+      "closer_than": 0.9833
+     },
+     "random": {
+      "n": 590,
+      "p99": 0.698,
+      "median": 0.3138,
+      "hist": {
+       "counts": [
+        3,
+        4,
+        14,
+        18,
+        34,
+        36,
+        28,
+        42,
+        31,
+        35,
+        36,
+        36,
+        35,
+        44,
+        27,
+        31,
+        30,
+        23,
+        26,
+        18,
+        12,
+        10,
+        5,
+        9,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lo": -0.0385,
+       "hi": 0.8924
+      },
+      "closer_than": 1.0
+     }
+    },
+    "threshold": 0.9104,
+    "higher_is_closer": true,
+    "value": 0.8924,
+    "weak_baseline": false,
+    "fires": false
+   },
+   "thumbnail_hash": {
+    "per_set": {
+     "same_song": {
+      "n": 146,
+      "p99": 0.7586,
+      "median": 0.5938,
+      "hist": {
+       "counts": [
+        2,
+        0,
+        0,
+        3,
+        1,
+        3,
+        6,
+        0,
+        9,
+        5,
+        9,
+        10,
+        10,
+        5,
+        0,
+        19,
+        7,
+        12,
+        6,
+        10,
+        6,
+        12,
+        0,
+        1,
+        7,
+        0,
+        1,
+        1,
+        0,
+        1
+       ],
+       "lo": 0.3906,
+       "hi": 0.7969
+      },
+      "closer_than": 0.9247
+     },
+     "same_channel": {
+      "n": 120,
+      "p99": 0.8594,
+      "median": 0.625,
+      "hist": {
+       "counts": [
+        1,
+        2,
+        0,
+        5,
+        2,
+        4,
+        9,
+        6,
+        8,
+        0,
+        11,
+        9,
+        10,
+        12,
+        9,
+        7,
+        4,
+        7,
+        0,
+        0,
+        1,
+        3,
+        3,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        1
+       ],
+       "lo": 0.4531,
+       "hi": 0.875
+      },
+      "closer_than": 0.825
+     },
+     "random": {
+      "n": 590,
+      "p99": 0.7656,
+      "median": 0.6094,
+      "hist": {
+       "counts": [
+        2,
+        0,
+        1,
+        1,
+        3,
+        9,
+        14,
+        14,
+        18,
+        38,
+        35,
+        44,
+        49,
+        54,
+        64,
+        54,
+        46,
+        44,
+        28,
+        25,
+        16,
+        8,
+        11,
+        4,
+        4,
+        2,
+        1,
+        0,
+        0,
+        1
+       ],
+       "lo": 0.3906,
+       "hi": 0.8438
+      },
+      "closer_than": 0.9203
+     }
+    },
+    "threshold": 0.8594,
+    "higher_is_closer": true,
+    "value": 0.7031,
+    "weak_baseline": false,
+    "fires": false
+   },
+   "storyboard": {
+    "per_set": {
+     "time_shift": {
+      "n": 8,
+      "p99": 0.5837,
+      "median": 0.5815,
+      "hist": {
+       "counts": [
+        4,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lo": 0.5802,
+       "hi": 0.5971
+      },
+      "closer_than": 1.0
+     }
+    },
+    "threshold": null,
+    "higher_is_closer": true,
+    "value": 0.5971,
+    "weak_baseline": true,
+    "fires": null,
+    "detail": {
+     "lag": -3.0,
+     "audio_lag": -0.0464,
+     "embedding": 0.5971,
+     "baseline_p99": 0.5837,
+     "baseline_median": 0.5815,
+     "edge_ssim": 0.5639,
+     "offsets": {
+      "lags": [
+       -30.0,
+       -29.5,
+       -29.0,
+       -28.5,
+       -28.0,
+       -27.5,
+       -27.0,
+       -26.5,
+       -26.0,
+       -25.5,
+       -25.0,
+       -24.5,
+       -24.0,
+       -23.5,
+       -23.0,
+       -22.5,
+       -22.0,
+       -21.5,
+       -21.0,
+       -20.5,
+       -20.0,
+       -19.5,
+       -19.0,
+       -18.5,
+       -18.0,
+       -17.5,
+       -17.0,
+       -16.5,
+       -16.0,
+       -15.5,
+       -15.0,
+       -14.5,
+       -14.0,
+       -13.5,
+       -13.0,
+       -12.5,
+       -12.0,
+       -11.5,
+       -11.0,
+       -10.5,
+       -10.0,
+       -9.5,
+       -9.0,
+       -8.5,
+       -8.0,
+       -7.5,
+       -7.0,
+       -6.5,
+       -6.0,
+       -5.5,
+       -5.0,
+       -4.5,
+       -4.0,
+       -3.5,
+       -3.0,
+       -2.5,
+       -2.0,
+       -1.5,
+       -1.0,
+       -0.5,
+       0.0,
+       0.5,
+       1.0,
+       1.5,
+       2.0,
+       2.5,
+       3.0,
+       3.5,
+       4.0,
+       4.5,
+       5.0,
+       5.5,
+       6.0,
+       6.5,
+       7.0,
+       7.5,
+       8.0,
+       8.5,
+       9.0,
+       9.5,
+       10.0,
+       10.5,
+       11.0,
+       11.5,
+       12.0,
+       12.5,
+       13.0,
+       13.5,
+       14.0,
+       14.5,
+       15.0,
+       15.5,
+       16.0,
+       16.5,
+       17.0,
+       17.5,
+       18.0,
+       18.5,
+       19.0,
+       19.5,
+       20.0,
+       20.5,
+       21.0,
+       21.5,
+       22.0,
+       22.5,
+       23.0,
+       23.5,
+       24.0,
+       24.5,
+       25.0,
+       25.5,
+       26.0,
+       26.5,
+       27.0,
+       27.5,
+       28.0,
+       28.5,
+       29.0,
+       29.5,
+       30.0
+      ],
+      "scores": [
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       0.5964,
+       0.5971,
+       0.5953,
+       0.5761,
+       0.577,
+       0.5807,
+       0.5783,
+       0.5824,
+       0.5824,
+       0.5806,
+       0.5806,
+       0.5837,
+       0.5837,
+       0.5802,
+       0.5802,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ]
+     },
+     "rough_cuts_a": [],
+     "rough_cuts_b": [],
+     "step_s": 1.0
+    }
+   },
+   "aligned_cuts": {
+    "per_set": {
+     "time_shift": {
+      "n": 40,
+      "p99": 0.0,
+      "median": 0.0,
+      "hist": {
+       "counts": [
+        40,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "closer_than": 0.0
+     }
+    },
+    "threshold": 0.0,
+    "higher_is_closer": true,
+    "value": 0.0,
+    "weak_baseline": false,
+    "fires": false,
+    "detail": {
+     "n_cuts_a": 2,
+     "n_cuts_b": 2,
+     "n_in_matched": 2,
+     "share_b": 0.0,
+     "cuts_a": [
+      1.32,
+      4.04
+     ],
+     "cuts_b": [
+      1.2,
+      3.28
+     ]
+    }
+   },
+   "motion_camera_x": {
+    "per_set": {
+     "time_shift": {
+      "n": 6,
+      "p99": 0.2782,
+      "median": 0.0062,
+      "hist": {
+       "counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "lo": -0.1918,
+       "hi": 0.2885
+      },
+      "closer_than": 0.3333
+     }
+    },
+    "threshold": null,
+    "higher_is_closer": true,
+    "value": -0.0683,
+    "weak_baseline": true,
+    "fires": null
+   },
+   "motion_camera_y": {
+    "per_set": {
+     "time_shift": {
+      "n": 6,
+      "p99": 0.5997,
+      "median": -0.0365,
+      "hist": {
+       "counts": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "lo": -0.3121,
+       "hi": 0.6209
+      },
+      "closer_than": 0.6667
+     }
+    },
+    "threshold": null,
+    "higher_is_closer": true,
+    "value": 0.0623,
+    "weak_baseline": true,
+    "fires": null
+   },
+   "motion_magnitude": {
+    "per_set": {
+     "time_shift": {
+      "n": 6,
+      "p99": 0.2353,
+      "median": -0.1427,
+      "hist": {
+       "counts": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "lo": -0.2974,
+       "hi": 0.2455
+      },
+      "closer_than": 0.6667
+     }
+    },
+    "threshold": null,
+    "higher_is_closer": true,
+    "value": -0.0178,
+    "weak_baseline": true,
+    "fires": null
+   },
+   "motion_objects": {
+    "per_set": {
+     "time_shift": {
+      "n": 6,
+      "p99": 0.3341,
+      "median": -0.061,
+      "hist": {
+       "counts": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "lo": -0.2194,
+       "hi": 0.3453
+      },
+      "closer_than": 0.6667
+     }
+    },
+    "threshold": null,
+    "higher_is_closer": true,
+    "value": 0.0962,
+    "weak_baseline": true,
+    "fires": null
+   },
+   "structure_gray": {
+    "per_set": {
+     "time_shift": {
+      "n": 5,
+      "p99": 0.5414,
+      "median": 0.3402,
+      "hist": {
+       "counts": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+       ],
+       "lo": 0.2831,
+       "hi": 0.5415
+      },
+      "closer_than": 0.6
+     }
+    },
+    "threshold": null,
+    "higher_is_closer": true,
+    "value": 0.3674,
+    "weak_baseline": true,
+    "fires": null
+   },
+   "structure_edges": {
+    "per_set": {
+     "time_shift": {
+      "n": 5,
+      "p99": 0.6408,
+      "median": 0.37,
+      "hist": {
+       "counts": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+       ],
+       "lo": 0.3153,
+       "hi": 0.6424
+      },
+      "closer_than": 0.6
+     }
+    },
+    "threshold": null,
+    "higher_is_closer": true,
+    "value": 0.3822,
+    "weak_baseline": true,
+    "fires": null
+   },
+   "frame_content": {
+    "per_set": {
+     "time_shift": {
+      "n": 5,
+      "p99": 0.4792,
+      "median": 0.4267,
+      "hist": {
+       "counts": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+       ],
+       "lo": 0.1756,
+       "hi": 0.4807
+      },
+      "closer_than": 0.4
+     }
+    },
+    "threshold": null,
+    "higher_is_closer": true,
+    "value": 0.3629,
+    "weak_baseline": true,
+    "fires": null
+   }
+  },
+  "audio": {
+   "level": "rerecorded",
+   "levels": [
+    {
+     "key": "exact",
+     "name": "Exact same audio",
+     "holds": false,
+     "evidence": {
+      "waveform_corr": 0.1583,
+      "gain_db": 0.2997,
+      "fingerprint_share": 0.0038
+     },
+     "longest": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "key": "adjusted",
+     "name": "Same audio, adjusted",
+     "holds": false,
+     "evidence": {
+      "waveform_corr": 0.1583,
+      "gain_db": 0.2997,
+      "speed": 1.0,
+      "spectrum_median": 0.6773
+     },
+     "longest": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "key": "backing",
+     "name": "Same backing, different overlay",
+     "holds": false,
+     "skipped": false,
+     "evidence": {
+      "backing_corr": 0.1933,
+      "vocals_corr": 0.0342,
+      "stem_corr": {
+       "drums": 0.2321,
+       "bass": 0.2132,
+       "other": -0.0074,
+       "vocals": 0.0342
+      },
+      "stem_gain_db": {
+       "drums": -0.0406,
+       "bass": 0.5191,
+       "other": -1.2372,
+       "vocals": 0.3929
+      }
+     },
+     "longest": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "key": "rerecorded",
+     "name": "Same song, re-recorded",
+     "holds": true,
+     "evidence": {
+      "chroma_median": 0.8146,
+      "key_a": "C major",
+      "key_b": "C major",
+      "tempo_a": 129.1992,
+      "tempo_b": 129.1992
+     },
+     "longest": [
+      1.0,
+      7.0,
+      6.0
+     ]
+    }
+   ],
+   "offset_s": -0.0464,
+   "speed": 1.0,
+   "gain_db": 0.2997,
+   "fingerprint": {
+    "share": 0.0038,
+    "offset_s": -0.0464
+   },
+   "waveform_corr": 0.1583,
+   "backing_corr": 0.1933,
+   "stem_corr": {
+    "drums": 0.2321,
+    "bass": 0.2132,
+    "other": -0.0074,
+    "vocals": 0.0342
+   },
+   "stem_gain_db": {
+    "drums": -0.0406,
+    "bass": 0.5191,
+    "other": -1.2372,
+    "vocals": 0.3929
+   },
+   "summaries": {
+    "waveform": {
+     "median": 0.2228,
+     "baseline_p99": 0.0779,
+     "baseline_median": 0.0058,
+     "longest": [
+      1.0,
+      6.0,
+      5.0
+     ]
+    },
+    "spectrum": {
+     "median": 0.6773,
+     "baseline_p99": 0.1799,
+     "baseline_median": 0.0478,
+     "longest": [
+      1.0,
+      7.0,
+      6.0
+     ]
+    },
+    "chroma": {
+     "median": 0.8146,
+     "baseline_p99": 0.351,
+     "baseline_median": 0.2352,
+     "longest": [
+      1.0,
+      7.0,
+      6.0
+     ]
+    },
+    "backing": {
+     "median": 0.2408,
+     "baseline_p99": 0.0946,
+     "baseline_median": -0.0016,
+     "longest": [
+      1.0,
+      6.0,
+      5.0
+     ]
+    },
+    "vocals": {
+     "median": -0.0234,
+     "baseline_p99": 0.0329,
+     "baseline_median": 0.0094,
+     "longest": [
+      2.0,
+      5.0,
+      3.0
+     ]
+    }
+   },
+   "curves": null,
+   "stems_skipped": false
+  },
+  "changes": {
+   "color": {
+    "saturation_a": 0.531,
+    "saturation_b": 0.4568,
+    "saturation_diff": -0.0741,
+    "lightness_diff": 11.6001,
+    "hue_hist_a": [
+     0.2284,
+     0.1424,
+     0.0342,
+     0.0206,
+     0.1135,
+     0.0718,
+     0.0044,
+     0.0017,
+     0.0012,
+     0.001,
+     0.0009,
+     0.0068,
+     0.129,
+     0.0591,
+     0.0027,
+     0.0002,
+     0.0004,
+     0.0001,
+     0.0001,
+     0.0003,
+     0.0003,
+     0.0099,
+     0.0623,
+     0.1089
+    ],
+    "hue_hist_b": [
+     0.0639,
+     0.0217,
+     0.0213,
+     0.1891,
+     0.1757,
+     0.0032,
+     0.0009,
+     0.0006,
+     0.0005,
+     0.0016,
+     0.0022,
+     0.0042,
+     0.017,
+     0.3361,
+     0.0213,
+     0.0044,
+     0.0024,
+     0.0009,
+     0.0009,
+     0.001,
+     0.0012,
+     0.0069,
+     0.0572,
+     0.0659
+    ],
+    "hue_hist_overlap": 0.4625,
+    "delta_e_mean": 57.0128,
+    "delta_e_curve": null,
+    "palette_a": [
+     {
+      "hex": "#a2999b",
+      "share": 0.3875
+     },
+     {
+      "hex": "#b0d5e3",
+      "share": 0.1738
+     },
+     {
+      "hex": "#d94b24",
+      "share": 0.1578
+     },
+     {
+      "hex": "#909f1f",
+      "share": 0.1268
+     },
+     {
+      "hex": "#911c2a",
+      "share": 0.1088
+     },
+     {
+      "hex": "#29382d",
+      "share": 0.0453
+     }
+    ],
+    "palette_b": [
+     {
+      "hex": "#e3d7dc",
+      "share": 0.3831
+     },
+     {
+      "hex": "#aca62b",
+      "share": 0.2466
+     },
+     {
+      "hex": "#88c5f6",
+      "share": 0.1788
+     },
+     {
+      "hex": "#958086",
+      "share": 0.0862
+     },
+     {
+      "hex": "#bb2a46",
+      "share": 0.0582
+     },
+     {
+      "hex": "#222531",
+      "share": 0.0471
+     }
+    ]
+   },
+   "area": {
+    "changed": 0.9011,
+    "recolored": 0.1011,
+    "reshaped": 0.8,
+    "moving_share": 0.3041,
+    "moving": {
+     "changed": 0.9206,
+     "recolored": 0.104,
+     "reshaped": 0.8166
+    },
+    "still": {
+     "changed": 0.8926,
+     "recolored": 0.0998,
+     "reshaped": 0.7927
+    }
+   },
+   "parts": {
+    "only_a": [],
+    "only_b": [],
+    "matched_a": [
+     [
+      0.0464,
+      7.0614
+     ]
+    ],
+    "matched_b": [
+     [
+      0.0,
+      7.0149
+     ]
+    ]
+   },
+   "features": {
+    "dataset_clip": {
+     "a": {
+      "cuts_per_min": null,
+      "inter_cut_dssim_mean": null,
+      "palette_change_per_min": null,
+      "lstar_flash_per_min": null,
+      "motion_frac": null,
+      "loudness_jumps_per_min": null,
+      "mean_saturation": null,
+      "mean_lstar": null,
+      "lufs": null,
+      "high_lufs_frac": null,
+      "build_resolve_per_min": null,
+      "loudness_jump_at_cut_per_min": null
+     },
+     "b": {
+      "cuts_per_min": null,
+      "inter_cut_dssim_mean": null,
+      "palette_change_per_min": null,
+      "lstar_flash_per_min": null,
+      "motion_frac": null,
+      "loudness_jumps_per_min": null,
+      "mean_saturation": null,
+      "mean_lstar": null,
+      "lufs": null,
+      "high_lufs_frac": null,
+      "build_resolve_per_min": null,
+      "loudness_jump_at_cut_per_min": null
+     }
+    },
+    "shared_part": {
+     "a": {
+      "cuts_per_min": null,
+      "inter_cut_dssim_mean": null,
+      "palette_change_per_min": null,
+      "lstar_flash_per_min": null,
+      "motion_frac": null,
+      "loudness_jumps_per_min": null,
+      "mean_saturation": null,
+      "mean_lstar": null,
+      "lufs": null,
+      "high_lufs_frac": null,
+      "build_resolve_per_min": null,
+      "loudness_jump_at_cut_per_min": null
+     },
+     "b": {
+      "cuts_per_min": null,
+      "inter_cut_dssim_mean": null,
+      "palette_change_per_min": null,
+      "lstar_flash_per_min": null,
+      "motion_frac": null,
+      "loudness_jumps_per_min": null,
+      "mean_saturation": null,
+      "mean_lstar": null,
+      "lufs": null,
+      "high_lufs_frac": null,
+      "build_resolve_per_min": null,
+      "loudness_jump_at_cut_per_min": null
+     }
+    }
+   },
+   "features_baseline": {
+    "cuts_per_min": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.0892,
+       "median": 9.6105
+      },
+      "same_channel": {
+       "n": 5000,
+       "p1": 0.0,
+       "median": 3.304
+      },
+      "random": {
+       "n": 5000,
+       "p1": 0.002,
+       "median": 8.198
+      }
+     },
+     "threshold": 0.0,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    },
+    "inter_cut_dssim_mean": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.0066,
+       "median": 0.1084
+      },
+      "same_channel": {
+       "n": 4289,
+       "p1": 0.0007,
+       "median": 0.0635
+      },
+      "random": {
+       "n": 4236,
+       "p1": 0.0017,
+       "median": 0.0992
+      }
+     },
+     "threshold": 0.0007,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    },
+    "palette_change_per_min": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.1765,
+       "median": 6.0685
+      },
+      "same_channel": {
+       "n": 5000,
+       "p1": 0.0,
+       "median": 2.8255
+      },
+      "random": {
+       "n": 5000,
+       "p1": 0.046,
+       "median": 5.0
+      }
+     },
+     "threshold": 0.0,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    },
+    "lstar_flash_per_min": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.0,
+       "median": 0.3447
+      },
+      "same_channel": {
+       "n": 5000,
+       "p1": 0.0,
+       "median": 0.2
+      },
+      "random": {
+       "n": 5000,
+       "p1": 0.0,
+       "median": 0.2434
+      }
+     },
+     "threshold": 0.0,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    },
+    "motion_frac": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.0042,
+       "median": 0.0849
+      },
+      "same_channel": {
+       "n": 5000,
+       "p1": 0.0,
+       "median": 0.0659
+      },
+      "random": {
+       "n": 5000,
+       "p1": 0.0021,
+       "median": 0.129
+      }
+     },
+     "threshold": 0.0,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    },
+    "loudness_jumps_per_min": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.0,
+       "median": 0.0
+      },
+      "same_channel": {
+       "n": 4992,
+       "p1": 0.0,
+       "median": 0.6134
+      },
+      "random": {
+       "n": 4995,
+       "p1": 0.0,
+       "median": 1.1998
+      }
+     },
+     "threshold": 0.0,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    },
+    "mean_saturation": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.8852,
+       "median": 45.08
+      },
+      "same_channel": {
+       "n": 5000,
+       "p1": 0.34,
+       "median": 23.38
+      },
+      "random": {
+       "n": 5000,
+       "p1": 0.8296,
+       "median": 37.545
+      }
+     },
+     "threshold": 0.34,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    },
+    "mean_lstar": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.2633,
+       "median": 10.005
+      },
+      "same_channel": {
+       "n": 5000,
+       "p1": 0.115,
+       "median": 8.1985
+      },
+      "random": {
+       "n": 5000,
+       "p1": 0.237,
+       "median": 13.062
+      }
+     },
+     "threshold": 0.115,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    },
+    "lufs": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.0656,
+       "median": 2.405
+      },
+      "same_channel": {
+       "n": 4992,
+       "p1": 0.02,
+       "median": 2.33
+      },
+      "random": {
+       "n": 4995,
+       "p1": 0.07,
+       "median": 5.06
+      }
+     },
+     "threshold": 0.02,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    },
+    "high_lufs_frac": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.0,
+       "median": 0.0151
+      },
+      "same_channel": {
+       "n": 5000,
+       "p1": 0.0003,
+       "median": 0.0432
+      },
+      "random": {
+       "n": 5000,
+       "p1": 0.0013,
+       "median": 0.0826
+      }
+     },
+     "threshold": 0.0,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    },
+    "build_resolve_per_min": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.0,
+       "median": 0.0
+      },
+      "same_channel": {
+       "n": 5000,
+       "p1": 0.0,
+       "median": 0.0
+      },
+      "random": {
+       "n": 5000,
+       "p1": 0.0,
+       "median": 0.0
+      }
+     },
+     "threshold": 0.0,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    },
+    "loudness_jump_at_cut_per_min": {
+     "per_set": {
+      "same_song": {
+       "n": 114,
+       "p1": 0.0,
+       "median": 0.0
+      },
+      "same_channel": {
+       "n": 5000,
+       "p1": 0.0,
+       "median": 0.0
+      },
+      "random": {
+       "n": 5000,
+       "p1": 0.0,
+       "median": 0.0
+      }
+     },
+     "threshold": 0.0,
+     "higher_is_closer": false,
+     "value": null,
+     "weak_baseline": false,
+     "fires": null
+    }
+   },
+   "features_dataset": {
+    "cuts_per_min": {
+     "p5": 0.0,
+     "p50": 11.0265,
+     "p95": 24.9903,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    },
+    "inter_cut_dssim_mean": {
+     "p5": 0.4801,
+     "p50": 0.7445,
+     "p95": 0.875,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    },
+    "palette_change_per_min": {
+     "p5": 0.2,
+     "p50": 6.6,
+     "p95": 17.6814,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    },
+    "lstar_flash_per_min": {
+     "p5": 0.0,
+     "p50": 0.1999,
+     "p95": 1.3998,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    },
+    "motion_frac": {
+     "p5": 0.0042,
+     "p50": 0.1629,
+     "p95": 0.4874,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    },
+    "loudness_jumps_per_min": {
+     "p5": 0.0,
+     "p50": 0.5662,
+     "p95": 4.4906,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    },
+    "mean_saturation": {
+     "p5": 48.037,
+     "p50": 118.325,
+     "p95": 177.39,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    },
+    "mean_lstar": {
+     "p5": 32.6464,
+     "p50": 58.2455,
+     "p95": 79.9886,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    },
+    "lufs": {
+     "p5": -24.53,
+     "p50": -14.78,
+     "p95": -8.3,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    },
+    "high_lufs_frac": {
+     "p5": 0.6471,
+     "p50": 0.9207,
+     "p95": 0.9947,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    },
+    "build_resolve_per_min": {
+     "p5": 0.0,
+     "p50": 0.0,
+     "p95": 0.1999,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    },
+    "loudness_jump_at_cut_per_min": {
+     "p5": 0.0,
+     "p50": 0.0,
+     "p95": 0.5998,
+     "a_pct": 0.0,
+     "b_pct": 0.0
+    }
+   },
+   "audience": {
+    "bz10-V_k-Gw": {
+     "viewCount": 133668,
+     "likeCount": 824,
+     "commentCount": 0
+    },
+    "7NfW79BwVoA": {
+     "viewCount": 139713,
+     "likeCount": 836,
+     "commentCount": 0
+    }
+   }
+  }
+ },
+ "curves": {
+  "audio": {
+   "times": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+   ],
+   "waveform": [
+    null,
+    0.3347,
+    0.13,
+    0.2228,
+    0.3944,
+    -0.085
+   ],
+   "spectrum": [
+    null,
+    0.7548,
+    0.781,
+    0.6773,
+    0.5484,
+    0.5794
+   ],
+   "chroma": [
+    null,
+    0.7605,
+    0.7334,
+    0.9279,
+    0.9264,
+    0.8146
+   ],
+   "backing": [
+    null,
+    0.4566,
+    0.1286,
+    0.2408,
+    0.5905,
+    -0.0889
+   ],
+   "vocals": [
+    null,
+    -0.0234,
+    0.1467,
+    0.1676,
+    -0.058,
+    -0.0596
+   ]
+  },
+  "align": {
+   "times": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0
+   ],
+   "score": [
+    null,
+    0.7379,
+    0.7548,
+    0.79,
+    0.781,
+    0.7491,
+    0.6773,
+    0.6106,
+    0.5484,
+    0.5567,
+    0.5794
+   ],
+   "threshold": 0.5
+  },
+  "frames": {
+   "times": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5
+   ],
+   "gray_ssim": [
+    0.4249,
+    0.4267,
+    0.4464,
+    0.4294,
+    0.4183,
+    0.4125,
+    0.3674,
+    0.3169,
+    0.3316,
+    0.3312,
+    0.3211,
+    0.2959,
+    0.3215
+   ],
+   "edge_ssim": [
+    0.4645,
+    0.4587,
+    0.4886,
+    0.4209,
+    0.3936,
+    0.4047,
+    0.3822,
+    0.3468,
+    0.3074,
+    0.3028,
+    0.3109,
+    0.2505,
+    0.2661
+   ],
+   "content": [
+    0.1543,
+    0.2468,
+    0.3361,
+    0.3509,
+    0.3629,
+    0.3112,
+    0.2819,
+    0.3907,
+    0.6178,
+    0.5564,
+    0.4935,
+    0.4808,
+    0.4849
+   ],
+   "delta_e": [
+    49.5965,
+    48.904,
+    45.8187,
+    45.1521,
+    44.9561,
+    45.8536,
+    54.5633,
+    57.8909,
+    75.7418,
+    70.3313,
+    69.1043,
+    67.2995,
+    65.9548
+   ],
+   "changed": [
+    0.9391,
+    0.9346,
+    0.8616,
+    0.8109,
+    0.8236,
+    0.8214,
+    0.9612,
+    0.9566,
+    0.9211,
+    0.9347,
+    0.9314,
+    0.9068,
+    0.9111
+   ],
+   "recolored": [
+    0.0994,
+    0.089,
+    0.1461,
+    0.1047,
+    0.0975,
+    0.0976,
+    0.0793,
+    0.0652,
+    0.1233,
+    0.1341,
+    0.1151,
+    0.0773,
+    0.0856
+   ],
+   "reshaped": [
+    0.8397,
+    0.8456,
+    0.7154,
+    0.7062,
+    0.7261,
+    0.7238,
+    0.8819,
+    0.8913,
+    0.7978,
+    0.8005,
+    0.8164,
+    0.8295,
+    0.8255
+   ]
+  },
+  "motion": {
+   "fps": 5,
+   "a": {
+    "dx": [
+     0.0,
+     0.0135,
+     -0.0104,
+     0.0004,
+     -0.0006,
+     -0.7355,
+     -1.574,
+     -3.113,
+     -3.5729,
+     -0.301,
+     -0.4538,
+     0.4264,
+     -0.2183,
+     -1.293,
+     -2.0804,
+     -0.0612,
+     -0.0074,
+     -0.0,
+     -0.0001,
+     -0.0001,
+     -0.0039,
+     -2.4328,
+     -3.6461,
+     -3.6916,
+     -0.4134,
+     -1.0967,
+     2.9091,
+     -2.6734,
+     1.2732,
+     1.9208,
+     -1.4658,
+     -0.4137,
+     0.2406,
+     0.0073,
+     0.7377
+    ],
+    "dy": [
+     0.0,
+     -0.1251,
+     0.3549,
+     -0.1097,
+     -0.1183,
+     0.2798,
+     0.5448,
+     1.6478,
+     1.1684,
+     -0.1329,
+     0.0539,
+     -0.0825,
+     -0.0562,
+     0.0819,
+     -0.1715,
+     0.1377,
+     -0.0087,
+     0.0001,
+     -0.0001,
+     0.0,
+     0.0003,
+     0.2145,
+     1.2817,
+     -0.4817,
+     -1.2663,
+     0.0865,
+     0.002,
+     0.0163,
+     0.0003,
+     0.9243,
+     -0.5512,
+     -0.4443,
+     0.0202,
+     0.821,
+     -0.596
+    ],
+    "magnitude": [
+     0.0,
+     1.3061,
+     1.1282,
+     0.8133,
+     0.7315,
+     3.5178,
+     4.6794,
+     5.2622,
+     4.477,
+     0.4788,
+     0.5572,
+     0.5532,
+     0.3241,
+     1.3043,
+     2.0088,
+     0.2623,
+     0.0645,
+     0.1713,
+     0.2664,
+     0.5592,
+     1.362,
+     2.7361,
+     3.8157,
+     3.2814,
+     2.145,
+     0.9217,
+     2.9196,
+     2.9274,
+     1.5367,
+     3.0725,
+     2.5768,
+     1.1612,
+     0.4901,
+     1.271,
+     2.1262
+    ],
+    "object": [
+     0.0,
+     0.3524,
+     0.3349,
+     0.1483,
+     0.2249,
+     0.6461,
+     0.9132,
+     0.9311,
+     0.8467,
+     0.029,
+     0.0377,
+     0.0219,
+     0.0199,
+     0.5341,
+     0.7766,
+     0.0115,
+     0.0,
+     0.0352,
+     0.1137,
+     0.2256,
+     0.3269,
+     0.8181,
+     0.8178,
+     0.6156,
+     0.5392,
+     0.2102,
+     0.6974,
+     0.7485,
+     0.3711,
+     0.598,
+     0.4806,
+     0.4023,
+     0.139,
+     0.4524,
+     0.5244
+    ]
+   },
+   "b": {
+    "dx": [
+     0.0,
+     3.1487,
+     0.8888,
+     -1.7948,
+     -2.7006,
+     -1.3851,
+     1.0135,
+     -0.8455,
+     -0.0866,
+     0.5281,
+     0.2435,
+     -0.6039,
+     -0.8642,
+     -0.0029,
+     0.6823,
+     0.2089,
+     -0.9254,
+     0.06,
+     0.0321,
+     0.0251,
+     0.8862,
+     2.2339,
+     0.2876,
+     0.0017,
+     -0.0621,
+     -0.0051,
+     0.0019,
+     0.6648,
+     0.3005,
+     -0.2454,
+     -0.6178,
+     0.1839,
+     -0.2164,
+     -0.5204,
+     0.5951
+    ],
+    "dy": [
+     0.0,
+     0.0202,
+     -0.0416,
+     -0.2494,
+     0.3426,
+     -0.0384,
+     1.3799,
+     -0.0172,
+     -0.0201,
+     0.0138,
+     0.035,
+     -0.0162,
+     -0.0027,
+     -0.0017,
+     0.0047,
+     0.06,
+     -0.0227,
+     0.0021,
+     0.0015,
+     0.0173,
+     -0.0004,
+     -0.4014,
+     0.8795,
+     0.9481,
+     -0.6713,
+     0.1569,
+     -0.1609,
+     -0.2419,
+     0.0019,
+     -0.0291,
+     -0.0068,
+     0.2167,
+     -0.0839,
+     -0.0043,
+     0.2864
+    ],
+    "magnitude": [
+     0.0,
+     3.1416,
+     1.5402,
+     1.7444,
+     2.7229,
+     1.5601,
+     6.8414,
+     1.3556,
+     0.1126,
+     0.688,
+     0.8337,
+     0.76,
+     1.2303,
+     0.1209,
+     0.8396,
+     0.5461,
+     1.0786,
+     0.9589,
+     1.6114,
+     2.7746,
+     1.5832,
+     3.2214,
+     1.8989,
+     1.5454,
+     1.3721,
+     1.0119,
+     1.1022,
+     0.8531,
+     1.2906,
+     0.6682,
+     0.9256,
+     1.0353,
+     0.8457,
+     1.1864,
+     1.1159
+    ],
+    "object": [
+     0.0,
+     0.7129,
+     0.2124,
+     0.4882,
+     0.5905,
+     0.4451,
+     0.9599,
+     0.2922,
+     0.0,
+     0.1053,
+     0.1981,
+     0.1103,
+     0.2189,
+     0.0,
+     0.1506,
+     0.1555,
+     0.2114,
+     0.3594,
+     0.4074,
+     0.487,
+     0.3931,
+     0.9197,
+     0.6041,
+     0.5806,
+     0.4949,
+     0.4985,
+     0.2652,
+     0.1062,
+     0.4186,
+     0.1388,
+     0.2415,
+     0.3671,
+     0.2525,
+     0.364,
+     0.2751
+    ]
+   }
+  },
+  "storyboard": [
+   {
+    "t_a": 3.0,
+    "t_b": 0.0,
+    "embedding": 0.5694
+   },
+   {
+    "t_a": 4.0,
+    "t_b": 1.0,
+    "embedding": 0.5262
+   },
+   {
+    "t_a": 5.0,
+    "t_b": 2.0,
+    "embedding": 0.6445
+   },
+   {
+    "t_a": 6.0,
+    "t_b": 3.0,
+    "embedding": 0.6923
+   },
+   {
+    "t_a": 7.0,
+    "t_b": 4.0,
+    "embedding": 0.5533
+   }
+  ],
+  "loudness": {
+   "rate": 10,
+   "a": [
+    -28.1,
+    -8.6,
+    -7.7,
+    -10.4,
+    -10.1,
+    -11.8,
+    -9.4,
+    -11.1,
+    -10.5,
+    -6.1,
+    -12.4,
+    -5.0,
+    -8.1,
+    -6.1,
+    -7.6,
+    -9.6,
+    -7.8,
+    -10.6,
+    -5.6,
+    -7.3,
+    -7.3,
+    -10.3,
+    -11.1,
+    -15.0,
+    -13.9,
+    -11.1,
+    -10.9,
+    -9.0,
+    -14.3,
+    -7.3,
+    -8.1,
+    -11.3,
+    -5.3,
+    -10.3,
+    -5.1,
+    -10.3,
+    -7.3,
+    -6.1,
+    -7.7,
+    -8.3,
+    -9.1,
+    -8.6,
+    -8.5,
+    -8.7,
+    -9.7,
+    -8.5,
+    -13.4,
+    -16.9,
+    -6.8,
+    -8.4,
+    -5.7,
+    -9.6,
+    -8.9,
+    -11.0,
+    -9.6,
+    -7.2,
+    -14.9,
+    -5.9,
+    -7.2,
+    -14.0,
+    -15.8,
+    -12.2,
+    -5.1,
+    -6.2,
+    -6.1,
+    -11.1,
+    -6.7,
+    -6.7,
+    -12.0,
+    -6.1
+   ],
+   "b": [
+    -32.5,
+    -6.0,
+    -10.8,
+    -9.8,
+    -10.9,
+    -10.5,
+    -8.5,
+    -9.5,
+    -7.0,
+    -7.0,
+    -10.5,
+    -5.4,
+    -10.6,
+    -6.1,
+    -11.6,
+    -7.9,
+    -9.2,
+    -7.8,
+    -8.5,
+    -9.5,
+    -6.4,
+    -7.8,
+    -6.8,
+    -8.0,
+    -8.1,
+    -9.4,
+    -8.3,
+    -10.4,
+    -15.8,
+    -5.4,
+    -10.1,
+    -6.0,
+    -7.6,
+    -8.2,
+    -5.1,
+    -12.5,
+    -4.7,
+    -6.6,
+    -5.8,
+    -9.6,
+    -7.8,
+    -7.8,
+    -8.6,
+    -8.4,
+    -9.7,
+    -9.1,
+    -18.6,
+    -7.8,
+    -8.1,
+    -7.6,
+    -8.1,
+    -11.2,
+    -9.3,
+    -11.8,
+    -5.7,
+    -14.1,
+    -11.8,
+    -5.7,
+    -9.4,
+    -13.3,
+    -20.2,
+    -7.2,
+    -6.6,
+    -6.0,
+    -7.1,
+    -16.6,
+    -4.4,
+    -8.2,
+    -7.5,
+    -6.9
+   ]
+  }
+ },
+ "sprites": {
+  "a": {
+   "file": "a.jpg",
+   "cols": 12,
+   "rows": 1,
+   "w": 384,
+   "h": 216,
+   "n": 7
+  },
+  "b": {
+   "file": "b.jpg",
+   "cols": 12,
+   "rows": 1,
+   "w": 384,
+   "h": 216,
+   "n": 7
+  },
+  "mask": {
+   "file": "mask.jpg",
+   "cols": 12,
+   "rows": 1,
+   "w": 384,
+   "h": 216,
+   "n": 7
+  },
+  "edges": {
+   "file": "edges.jpg",
+   "cols": 12,
+   "rows": 1,
+   "w": 384,
+   "h": 216,
+   "n": 7
+  },
+  "sb-a": {
+   "file": "sb-a.jpg",
+   "cols": 25,
+   "rows": 1,
+   "w": 160,
+   "h": 90,
+   "n": 8,
+   "times": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0
+   ]
+  },
+  "sb-b": {
+   "file": "sb-b.jpg",
+   "cols": 25,
+   "rows": 1,
+   "w": 160,
+   "h": 90,
+   "n": 8,
+   "times": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0
+   ]
+  }
+ },
+ "has_b": [
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "baseline_sizes": {
+  "sample_videos": 181,
+  "subject_how": "filled up by title similarity",
+  "subject_videos": 16,
+  "same_owner_left_out": [],
+  "dataset_pairs": {
+   "same_song": 114,
+   "same_channel": 5000,
+   "random": 5000
+  },
+  "sample_pairs": {
+   "same_song": 146,
+   "same_channel": 120,
+   "random": 600
+  }
+ }
+}

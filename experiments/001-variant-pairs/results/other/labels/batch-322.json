@@ -1,0 +1,23 @@
+[
+ {
+  "a": "A8QT1NpiVgY",
+  "b": "uhyxaT-9LFs",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same bus song with red-haired girl driving; bus and girl shots look different, elephant passenger in A"
+ },
+ {
+  "a": "uhyxaT-9LFs",
+  "b": "u0HX2nAWUyI",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Halloween version: purple bus side shot like the yellow one, carrot bunny robot, haunted house; other shots differ"
+ },
+ {
+  "a": "cm7U8bzLues",
+  "b": "PINHvWBEcO0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same bedroom footage, 1/2 frame identical; other frames show different shots (robot close-up, hands together)"
+ }
+]

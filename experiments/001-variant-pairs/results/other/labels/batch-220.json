@@ -1,0 +1,16 @@
+[
+ {
+  "a": "idPiHviPPOM",
+  "b": "br5aaIIMiL4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only thumbnail recolored (brown vs blue monkey)"
+ },
+ {
+  "a": "9_6HH-1xmIo",
+  "b": "l0gifwgUVvk",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Halloween mashups, thumbnail recolored; frames are different clips"
+ }
+]

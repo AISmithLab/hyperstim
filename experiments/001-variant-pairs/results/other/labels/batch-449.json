@@ -1,0 +1,72 @@
+[
+ {
+  "a": "GQqs9gkFt50",
+  "b": "vPVgMZhDQtE",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same girl footage (hands-on-head pose) with Easter backgrounds, emojis and color effects instead of emoji backgrounds"
+ },
+ {
+  "a": "GQqs9gkFt50",
+  "b": "ERx6VRm7Rn4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same finger family emoji song, girl in a different outfit, different shots and emojis"
+ },
+ {
+  "a": "ERx6VRm7Rn4",
+  "b": "ILBTl3n0pyw",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same red-outfit girl and blue-haired woman footage, emojis and backgrounds swapped; needs measuring"
+ },
+ {
+  "a": "ERx6VRm7Rn4",
+  "b": "BWnVJFCHF34",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different outfits and footage"
+ },
+ {
+  "a": "GQqs9gkFt50",
+  "b": "BWnVJFCHF34",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same yellow-outfit girl shoot, different emojis and backgrounds; matching shots not clearly visible"
+ },
+ {
+  "a": "BWnVJFCHF34",
+  "b": "vPVgMZhDQtE",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song and shoot, but no matching shots visible; Easter version of a sibling video"
+ },
+ {
+  "a": "GQqs9gkFt50",
+  "b": "ILBTl3n0pyw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, girl in a different outfit, different footage"
+ },
+ {
+  "a": "BWnVJFCHF34",
+  "b": "ILBTl3n0pyw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different outfits and footage"
+ },
+ {
+  "a": "zAe9mNL-hjo",
+  "b": "7xzWAn9Ze6U",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, different costumes and shots"
+ },
+ {
+  "a": "_Z6B5qxNzP4",
+  "b": "3JoXkk0mvvY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ }
+]

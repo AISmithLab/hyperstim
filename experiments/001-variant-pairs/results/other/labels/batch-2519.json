@@ -1,0 +1,72 @@
+[
+ {
+  "a": "m-Vzuvzt-Bc",
+  "b": "YhYXeJ37WKg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same word-card template, different words"
+ },
+ {
+  "a": "aVz88YQzhr4",
+  "b": "YhYXeJ37WKg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same word-card template, different words"
+ },
+ {
+  "a": "bH-9MyM6Rh0",
+  "b": "Il1vyLxvGWM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same word-card template, different words"
+ },
+ {
+  "a": "reQI2jLSTBQ",
+  "b": "YhYXeJ37WKg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same word-card template, different words"
+ },
+ {
+  "a": "aVz88YQzhr4",
+  "b": "m-Vzuvzt-Bc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same word-card template, different words"
+ },
+ {
+  "a": "fme-IIb2_7M",
+  "b": "YhYXeJ37WKg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same word-card template, different words"
+ },
+ {
+  "a": "7NcR01UWDKs",
+  "b": "YhYXeJ37WKg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same word-card template, different words"
+ },
+ {
+  "a": "IDqQWRqj7XU",
+  "b": "_ViFCoGg2Cs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same word-card template, different words"
+ },
+ {
+  "a": "QKNZcHr6txQ",
+  "b": "fme-IIb2_7M",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same word-card template, different words"
+ },
+ {
+  "a": "fme-IIb2_7M",
+  "b": "-8WzqrRxYFs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same word-card template, different words"
+ }
+]

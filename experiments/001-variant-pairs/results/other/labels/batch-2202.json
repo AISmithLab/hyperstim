@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wWpTfPa2iAo",
+  "b": "ttrg2OX8vpw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "YwPA1TSEjZs",
+  "b": "L4rFOivvkfY",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "short cuts of same song; share the grandma/baby scene, other shots differ"
+ },
+ {
+  "a": "T8THAryspuw",
+  "b": "hTS6Mcu3c8Y",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "btHi4fNyu9w",
+  "b": "T8THAryspuw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "share the cat-toilet man shot; rest different (baby, tiger vs store, spaceship)"
+ },
+ {
+  "a": "V1WbSTbi650",
+  "b": "sVrF9iEa2Jc",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "5qUnL8oEvXw",
+  "b": "o7ImgPMxyvg",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "share cat-toilet man shot; B longer with close-ups and baby"
+ },
+ {
+  "a": "WU1nvG25Vio",
+  "b": "yDlMpFuFMxM",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same poses and hands shot; girl character redrawn as boy, new background color"
+ },
+ {
+  "a": "306w6OaK16c",
+  "b": "sVrF9iEa2Jc",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "Cd1Ln12BBqU",
+  "b": "306w6OaK16c",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same song, different short cut; no shared shots seen"
+ },
+ {
+  "a": "oZ8jx99PbQU",
+  "b": "UKF0KS6zIbU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "share the dog-and-boy shot; other shots differ"
+ }
+]

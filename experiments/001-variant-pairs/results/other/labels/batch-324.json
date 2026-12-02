@@ -1,0 +1,72 @@
+[
+ {
+  "a": "OCnIj3JRSg0",
+  "b": "N91PdNtYGR4",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same letter clips; B reaches Snail by the middle, so order or timing differs"
+ },
+ {
+  "a": "tX5Ef6WmuM0",
+  "b": "VGwcl5D5mDw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same fruit ABC format and apple clip; other letters use different words and clips"
+ },
+ {
+  "a": "yCZ2HQoloOE",
+  "b": "zh5vNArm-xA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "1a25L4E4UgM",
+  "b": "_tkMyuJ9Ap0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "KRBaF7WlB8Y",
+  "b": "7KLumcEt3VI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title differs"
+ },
+ {
+  "a": "A8s4VnNGF4s",
+  "b": "Q9AfHpOC3FM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "R93OWC7qML8",
+  "b": "H_JQAGF0F8w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/2 and 3/4 identical; at 1/4 A shows the A-D recap grid, B shows Earth Mover"
+ },
+ {
+  "a": "T4oSeGINEJA",
+  "b": "L7rnX4JHDd0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title differs"
+ },
+ {
+  "a": "LO9cy9zC0PY",
+  "b": "MQzkV_bf6Y4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical"
+ },
+ {
+  "a": "XOm9Lw1JBPA",
+  "b": "NGkwgZbyOac",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title differs"
+ }
+]

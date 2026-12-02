@@ -1,0 +1,44 @@
+[
+ {
+  "a": "RjDS8CcMCXM",
+  "b": "gZJOwxOPDZo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "ABC shorts template: same melon character and layout, different letter (T vs U), background color and word"
+ },
+ {
+  "a": "gZJOwxOPDZo",
+  "b": "aPkIwgHZ454",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "ABC shorts template: same melon character and layout, different letter (U vs W), background color and word"
+ },
+ {
+  "a": "RjDS8CcMCXM",
+  "b": "aPkIwgHZ454",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "ABC shorts template: same melon character and layout, different letter (T vs W), background color and word"
+ },
+ {
+  "a": "aPkIwgHZ454",
+  "b": "M9w0ivVmaJo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "ABC shorts template: same melon character and layout, different letter (W vs X), background color and word"
+ },
+ {
+  "a": "M9w0ivVmaJo",
+  "b": "_72kdT7CQjM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "ABC shorts template: same melon character and layout, different letter (X vs Y), background color and word"
+ },
+ {
+  "a": "hk0xCIqrX2E",
+  "b": "aPkIwgHZ454",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "ABC shorts template: same melon character and layout, different letter (V vs W), background color and word"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "a": "poYwuJO6W2E",
+  "b": "EcaXd1dLDf0",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same organs topic, different footage"
+ },
+ {
+  "a": "k98ndMQLpjw",
+  "b": "XOgoUAvlj2s",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same paper phone craft, different actors"
+ },
+ {
+  "a": "GBHM6WAsfW0",
+  "b": "F_CueM3j5NM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same man face-parts footage, some shots swapped"
+ },
+ {
+  "a": "mvl7V9wNxx8",
+  "b": "Z1_W-N83apc",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different crafts"
+ },
+ {
+  "a": "k98ndMQLpjw",
+  "b": "YtA_rVfafYM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared phone footage, B longer with added segments"
+ },
+ {
+  "a": "ZgiPgU2YvZk",
+  "b": "YtA_rVfafYM",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "some paper phone footage may overlap, mostly different"
+ },
+ {
+  "a": "O9c95WB81Mw",
+  "b": "MTq4BDnatX8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same dough footage, recut and thumbnail changed"
+ },
+ {
+  "a": "N01VPaTnGb0",
+  "b": "EcaXd1dLDf0",
+  "label": "unrelated",
+  "confidence": 0.5,
+  "note": "different body-systems videos"
+ }
+]

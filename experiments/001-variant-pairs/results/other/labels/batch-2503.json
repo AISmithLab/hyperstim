@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MEYqssfEiZ8",
+  "b": "-wrOQdPM-t4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same skating scene, different day/story"
+ },
+ {
+  "a": "qizXe1SBO-Q",
+  "b": "CbvhbbHcAX0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same skating scene, different day"
+ },
+ {
+  "a": "CbvhbbHcAX0",
+  "b": "dpriRZBKQOs",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same skating scene, different day"
+ },
+ {
+  "a": "4fsJE-Y0RHk",
+  "b": "CbvhbbHcAX0",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same skating scene, different day"
+ },
+ {
+  "a": "MEYqssfEiZ8",
+  "b": "yN962BrozvE",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same looped skating scene, only thumb differs; measure"
+ },
+ {
+  "a": "MEYqssfEiZ8",
+  "b": "cwYzvhZz9rc",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same looped skating scene; measure"
+ },
+ {
+  "a": "yN962BrozvE",
+  "b": "-wrOQdPM-t4",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same looped skating scene; measure"
+ },
+ {
+  "a": "yN962BrozvE",
+  "b": "4fsJE-Y0RHk",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same looped skating scene; measure"
+ },
+ {
+  "a": "qizXe1SBO-Q",
+  "b": "4fsJE-Y0RHk",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "same looped skating scene; measure"
+ },
+ {
+  "a": "qizXe1SBO-Q",
+  "b": "L-pLWvmzaTE",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same skating scene, different day"
+ }
+]

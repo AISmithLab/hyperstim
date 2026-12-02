@@ -1,0 +1,16 @@
+[
+ {
+  "a": "usfwWEVKKWg",
+  "b": "rofBEJqbPTQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Zig & Sharko shorts, different scenes"
+ },
+ {
+  "a": "w-aEmUEoRSk",
+  "b": "dBJ6frgHbKg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Zig & Sharko shorts, different scenes"
+ }
+]

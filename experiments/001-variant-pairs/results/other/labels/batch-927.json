@@ -1,0 +1,12 @@
+[
+{"a":"7xC7dUvw5Dw","b":"QZq_1zBwjzo","label":"re-edit","confidence":0.5,"note":"same thumbnail, set and characters, 5 s shorter; frames show different shots, maybe reordered cut"},
+{"a":"LJUwTIY-SGw","b":"UyOvbzoM7Dg","label":"re-edit","confidence":0.5,"note":"same thumbnail and characters, 5 s shorter; sampled frames show different scenes, possibly recut"},
+{"a":"wHM0fkA9goA","b":"N2RD2hDBmoU","label":"re-edit","confidence":0.5,"note":"same thumbnail, same yard set and captions style; different shots at sampled points, 5 s shorter"},
+{"a":"1F0Jth-MC2M","b":"em3WGarz8Rc","label":"re-edit","confidence":0.45,"note":"same thumbnail and characters, 5 s shorter; sampled frames show different shots"},
+{"a":"kQ2NJ0n_35g","b":"ma1A_dQTMT8","label":"re-edit","confidence":0.5,"note":"same thumbnail and classroom set; frames differ partly, 5 s shorter, possibly recut"},
+{"a":"c57rgJd-MWQ","b":"EESqRAUATFU","label":"re-upload","confidence":0.85,"note":"identical frames and length; only thumbnail differs"},
+{"a":"ETxzk6GStxk","b":"EESqRAUATFU","label":"re-upload","confidence":0.85,"note":"identical frames and length; only thumbnail differs"},
+{"a":"A-bqxapTefg","b":"yw3epH8LiUs","label":"same-template","confidence":0.5,"note":"same thumbnail and characters, but frames show different scenes (indoor vs outdoor) and lyrics"},
+{"a":"Y19PoqpzhZI","b":"roy1zoJpvmI","label":"re-edit","confidence":0.5,"note":"same thumbnail and room set, 5 s shorter; sampled frames show different shots"},
+{"a":"cg0vqcNToZA","b":"uqapa4Xxy1s","label":"re-upload","confidence":0.8,"note":"identical frames with same captions, 5 s shorter (likely trimmed intro/end)"}
+]

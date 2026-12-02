@@ -1,0 +1,12 @@
+[
+{"a":"EUSZ0ESnOgA","b":"cXbqy32ie9Y","label":"re-edit","confidence":0.5,"note":"thumb, 1/4, 1/2 identical; 3/4 shows face close-up vs tent shot, possibly a swapped shot or timing shift"},
+{"a":"KNkjrZZthcs","b":"LLEkVrJNhj4","label":"same-song","confidence":0.5,"note":"same Sick Song, same characters and look, but different shots and lyrics at every position; may share some footage"},
+{"a":"L2_0fcUWKs4","b":"eQJLxG0z_pk","label":"re-upload","confidence":0.85,"note":"all frames identical, same title and length"},
+{"a":"SD890iRTAe4","b":"qMuTFEMwt7Q","label":"same-song","confidence":0.85,"note":"Bath Song with different animation: animals in bubbles vs babies with parents"},
+{"a":"TAxrBNwJHUY","b":"4CxNu3KZ7Ds","label":"re-upload","confidence":0.85,"note":"frames identical, only thumbnail differs"},
+{"a":"MFep_rJ0Pqw","b":"3i_D4GQZGxg","label":"re-upload","confidence":0.85,"note":"frames identical, only thumbnail and title differ"},
+{"a":"7ACpC64xA8U","b":"lbWh5NHBI1A","label":"same-song","confidence":0.5,"note":"one shared shot at 1/4; other frames different scenes and lyrics, same length"},
+{"a":"MFep_rJ0Pqw","b":"G0uDB8xKg_0","label":"re-edit","confidence":0.6,"note":"1/4 and 1/2 identical; 3/4 hand bandage shot replaced by doctor kit shot; new thumbnail"},
+{"a":"O6aqMJy19tM","b":"Mw7dNnrUNsU","label":"re-edit","confidence":0.5,"note":"same shark-float beach shots, appear at different positions; possibly reordered or shifted"},
+{"a":"x5DBKP0bU0E","b":"KNkjrZZthcs","label":"same-song","confidence":0.5,"note":"same Sick Song, same characters and look, different shots and lyrics at every position"}
+]

@@ -1,0 +1,12 @@
+[
+ {"a": "8yXiNWSAFnU", "b": "eXnDq-StOlY", "label": "re-skin", "confidence": 0.6, "note": "same shots at 1/4 and 1/2; B adds faces to the colored swaddles of the babies"},
+ {"a": "LL0c6W9LTOE", "b": "sn9wkBv1pGc", "label": "re-skin", "confidence": 0.55, "note": "same farm egg layout and shot order; paint bottles become tubes, egg colors and faces changed"},
+ {"a": "cX2Bg7ZVCe4", "b": "zLhZDv4-PP0", "label": "re-skin", "confidence": 0.55, "note": "same farm egg shots and layout; bottles become spring tubes, egg colors and expressions changed"},
+ {"a": "H2S2r-MQ4t0", "b": "XKO4vXaIeTc", "label": "re-skin", "confidence": 0.5, "note": "same blue ball shot at 1/4; later shots differ in color and props; partly shared animation"},
+ {"a": "zj1Bq1HmmVY", "b": "0C0PraSoJIQ", "label": "re-skin", "confidence": 0.5, "note": "same five little monkeys song and color order; colored balls replaced by egg characters, shots may differ"},
+ {"a": "sn9wkBv1pGc", "b": "Xfnqwyn9IOI", "label": "same-song", "confidence": 0.55, "note": "same colorful eggs farm song, but B shows different shots and barn angles"},
+ {"a": "zLhZDv4-PP0", "b": "sn9wkBv1pGc", "label": "re-skin", "confidence": 0.55, "note": "same farm egg layout and tube shot; tube style, egg colors and expressions changed"},
+ {"a": "SIQUUS3UzdU", "b": "TfUDgJ87fHI", "label": "re-skin", "confidence": 0.55, "note": "same bottle and big egg shots; B adds sun, new barn background, egg colors differ"},
+ {"a": "RXnfSeE7c-o", "b": "JGYYzcPY03A", "label": "re-skin", "confidence": 0.5, "note": "same red egg with RED text shot; ball patterns and egg faces changed; later frames differ"},
+ {"a": "pdqNH1FIzuo", "b": "jCQk5SgNuqY", "label": "same-song", "confidence": 0.5, "note": "same cave set, baby, ducks and numbered eggs, but frames show different moments; maybe re-edit"}
+]

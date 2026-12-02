@@ -1,0 +1,30 @@
+[
+ {
+  "a": "MoPKywgC8gg",
+  "b": "Iik6MjXXAPE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same elephant song footage and lyrics, but one has logo bumper at 1/4 and the other shows song there; arrangement differs"
+ },
+ {
+  "a": "_9K5JgkLWuY",
+  "b": "MoPKywgC8gg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same elephant song footage and lyrics, but one has logo bumper at 1/4 and the other shows song there; arrangement differs"
+ },
+ {
+  "a": "MoPKywgC8gg",
+  "b": "QaNwLW68kJI",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only thumbnail differs"
+ },
+ {
+  "a": "58eaL4ZXq90",
+  "b": "MoPKywgC8gg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same elephant song footage and lyrics, but one has logo bumper at 1/4 and the other shows song there; arrangement differs"
+ }
+]

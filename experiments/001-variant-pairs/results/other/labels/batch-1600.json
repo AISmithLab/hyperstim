@@ -1,0 +1,72 @@
+[
+ {
+  "a": "plOvudbWL5s",
+  "b": "IWzt00ywxiQ",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same shots and look; small expression/timing differences, new thumbnail"
+ },
+ {
+  "a": "6mPAIXPuNh8",
+  "b": "n8lUFSYH4AU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same shots and look, but expressions/poses differ at each point; maybe retimed"
+ },
+ {
+  "a": "Ma5dWncZ8_c",
+  "b": "632910iyWpA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "A9u2QcThWn4",
+  "b": "aPf3Rm_b4Bw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same thumbnail and most shots; 1/2 frame shows a different shot"
+ },
+ {
+  "a": "kSDRpH8WG9U",
+  "b": "26mKRyvsWio",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same title and length; only thumbnail shot shared, other shots differ"
+ },
+ {
+  "a": "Z1Ww8L3qmVI",
+  "b": "La2z5hsakcg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same title and length; only opening shot shared, other shots differ"
+ },
+ {
+  "a": "oVh2a3yXPqs",
+  "b": "b7Uymb_9Nvs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "P0rgxp56WeY",
+  "b": "BZos-WccdU8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "3 of 4 frames identical; 1/4 shot differs"
+ },
+ {
+  "a": "_Ab98DRjP8o",
+  "b": "He8Ys5ea6pc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; new thumbnail"
+ },
+ {
+  "a": "-g2874ll-jk",
+  "b": "H8vlakjiej8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length"
+ }
+]

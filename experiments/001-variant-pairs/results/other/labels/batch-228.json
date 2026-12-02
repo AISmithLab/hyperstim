@@ -1,0 +1,79 @@
+[
+ {
+  "a": "qEFttLxjxhE",
+  "b": "OuguA4ZIiLs",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "mashup compilations of clips from other channels; share some clips (e.g. boy in monkey hat) but mostly different footage"
+ },
+ {
+  "a": "olZ_0T5cslU",
+  "b": "LuYC8Sb_KIo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "mashup compilations of clips from other channels; share some clips (e.g. boy in monkey hat) but mostly different footage"
+ },
+ {
+  "a": "MF6ykZQjF4I",
+  "b": "kAwKV1CNX98",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "mashup compilations of clips from other channels; share some clips (e.g. boy in monkey hat) but mostly different footage"
+ },
+ {
+  "a": "pAORgaW_j9I",
+  "b": "4R6hzpn4tzE",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same title and length but different clips at each position; mashups sharing some segments"
+ },
+ {
+  "a": "WcnwLd8AiJQ",
+  "b": "UntloNqbXFM",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same title and length but different clips at each position; mashups sharing some segments"
+ },
+ {
+  "a": "2Zg_FqATqEA",
+  "b": "Jt9cIUCQURE",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "mashup compilations of clips from other channels; share some clips (e.g. boy in monkey hat) but mostly different footage"
+ },
+ {
+  "a": "siZnZEEm3TA",
+  "b": "1ThrRS5q6Xc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "mashup compilations of clips from other channels; share some clips (e.g. boy in monkey hat) but mostly different footage"
+ },
+ {
+  "a": "vVOzZs60Q4U",
+  "b": "7ejnUgSlvYo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "mashup compilations of clips from other channels; share some clips (e.g. boy in monkey hat) but mostly different footage"
+ },
+ {
+  "a": "siZnZEEm3TA",
+  "b": "vz0ReAAOtrc",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "mashup compilations of clips from other channels; share some clips (e.g. boy in monkey hat) but mostly different footage"
+ },
+ {
+  "a": "ZlnlvYkzUOw",
+  "b": "Jt9cIUCQURE",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "mashup compilations of clips from other channels; share some clips (e.g. boy in monkey hat) but mostly different footage"
+ },
+ {
+  "a": "WYJ0T7yagWA",
+  "b": "LuYC8Sb_KIo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "mashup compilations of clips from other channels; share some clips (e.g. boy in monkey hat) but mostly different footage"
+ }
+]

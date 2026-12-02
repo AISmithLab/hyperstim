@@ -1,0 +1,72 @@
+[
+ {
+  "a": "txDEwlZQAG0",
+  "b": "rofBEJqbPTQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Zig & Sharko short clips; no shared shots"
+ },
+ {
+  "a": "wDeOEwWsriM",
+  "b": "WgltxdiDmIc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Zig & Sharko short clips; no shared shots"
+ },
+ {
+  "a": "lTWdnele3ps",
+  "b": "KncF-xPFc1s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Zig & Sharko short clips; no shared shots"
+ },
+ {
+  "a": "BCttpFtwII8",
+  "b": "XrRdRngqEOg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Zig & Sharko short clips; no shared shots"
+ },
+ {
+  "a": "2tpVnbuoxMs",
+  "b": "Tmk1Y6SYzOw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Zig & Sharko short clips; no shared shots"
+ },
+ {
+  "a": "mJcMr3AOuSo",
+  "b": "GeY25LZIp6w",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different Zig & Sharko short clips; similar Sharko close-up but different scenes"
+ },
+ {
+  "a": "yEO2k7qUYRk",
+  "b": "cgfRuCMIMls",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Zig & Sharko short clips; no shared shots"
+ },
+ {
+  "a": "KncF-xPFc1s",
+  "b": "HC0ZTRlEMVA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Zig & Sharko short clips; no shared shots"
+ },
+ {
+  "a": "CG0Zunww5jI",
+  "b": "IVKKnuiOi7Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Zig & Sharko short clips; no shared shots"
+ },
+ {
+  "a": "s7giobYCxkE",
+  "b": "19VQ215Xvxc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Zig & Sharko short clips; no shared shots"
+ }
+]

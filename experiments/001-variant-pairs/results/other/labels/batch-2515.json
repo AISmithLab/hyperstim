@@ -1,0 +1,72 @@
+[
+ {
+  "a": "A38_aVYEsxM",
+  "b": "zWhcvDV7XYs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "Ng0CtRKZOVs",
+  "b": "A38_aVYEsxM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same mailbox footage, different length (49s vs 75s)"
+ },
+ {
+  "a": "WB4c9Gns8m0",
+  "b": "P8sZmaCCy2w",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Shared school bus footage, B much longer"
+ },
+ {
+  "a": "WB4c9Gns8m0",
+  "b": "Bnr-AGslzi0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Shared school bus footage, B longer"
+ },
+ {
+  "a": "_DvkfZOhwyY",
+  "b": "yykbRrp2R2U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "j8s1AodFWJQ",
+  "b": "BeXR7i4zXfs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "P8sZmaCCy2w",
+  "b": "Bnr-AGslzi0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Shared school bus footage, A longer"
+ },
+ {
+  "a": "P8sZmaCCy2w",
+  "b": "F133lcDFKYg",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Shared school bus footage, B shorter"
+ },
+ {
+  "a": "ngt8cIJSdzw",
+  "b": "uDXBgWC1Qpk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "F133lcDFKYg",
+  "b": "Bnr-AGslzi0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Shared school bus footage, different cuts"
+ }
+]

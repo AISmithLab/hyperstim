@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MVa4tfE1RdU",
+  "b": "SPo0L-TwtOk",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same still-image story frames and length; only B's thumbnail has a title overlay"
+ },
+ {
+  "a": "Mwm5LMU4VEM",
+  "b": "lzWTIyDj75s",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same art and length, but B is cropped/zoomed in throughout; unclear if anything else changed [crop/zoom only: re-edit per crop rule]"
+ },
+ {
+  "a": "PhtmRTIaEhE",
+  "b": "c_MTIo2IuOw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "frames look identical, same length; new title"
+ },
+ {
+  "a": "jIdS2a7HMj8",
+  "b": "6k99vM4mHFw",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same art in all frames, same length; retitled"
+ },
+ {
+  "a": "I_EqA9ctmlE",
+  "b": "tQTBHLxmhLQ",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same art and length; B adds 'listen to the full story on our channel' text, new thumbnail"
+ },
+ {
+  "a": "jIdS2a7HMj8",
+  "b": "lzWTIyDj75s",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Part 10 vs Part 11 of the same story with the same background art"
+ },
+ {
+  "a": "gzxKPjfmVvI",
+  "b": "ZQyBPH2XMyw",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same drummer boy art and length; small title text differences only"
+ },
+ {
+  "a": "TREvePOiA8w",
+  "b": "cJOQxhk2UKo",
+  "label": "captions",
+  "confidence": 0.5,
+  "note": "same story art and length; A has spoken-line captions, B none; frames at sampled times differ somewhat"
+ },
+ {
+  "a": "iNcB0HFoouE",
+  "b": "ml9zF9LbnXw",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "frames look identical, same length; retitled"
+ },
+ {
+  "a": "zReJETYA6CA",
+  "b": "yRcoJ7ZF9-0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same art and length, but B shows wider crop/pan of the scene; unclear"
+ }
+]

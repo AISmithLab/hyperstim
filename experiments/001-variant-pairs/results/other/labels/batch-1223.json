@@ -1,0 +1,72 @@
+[
+ {
+  "a": "iZedBCOyViE",
+  "b": "I9jtXg-Jchg",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same clip, Spanish vs Portuguese title and logo"
+ },
+ {
+  "a": "hkfwd79UjYk",
+  "b": "brxCEm2eZTM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wishes series; different wish, different scenes"
+ },
+ {
+  "a": "y46Il1ryyZQ",
+  "b": "4-QpD1XIIKI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wishes series; different wish, different scenes"
+ },
+ {
+  "a": "cnUPXfMJDl8",
+  "b": "8TJllrcVF3w",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wishes series; different wish, different scenes"
+ },
+ {
+  "a": "iXHLAKAZ9ts",
+  "b": "ojVEDDX1QDk",
+  "label": "dub",
+  "confidence": 0.95,
+  "note": "same clip, Spanish vs Portuguese title and logo"
+ },
+ {
+  "a": "zumxGqC8xmY",
+  "b": "et1rNdq7b1U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wishes series; different wish, different scenes"
+ },
+ {
+  "a": "R5cL9efmGlY",
+  "b": "l4OQh6j8e0c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wishes series; different wish, different scenes"
+ },
+ {
+  "a": "-NZz-c1jNhg",
+  "b": "et1rNdq7b1U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wishes series; different wish, different scenes"
+ },
+ {
+  "a": "Ssl12e3YrdI",
+  "b": "DQ3d9cJ9wJc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wishes series; different wish, different scenes"
+ },
+ {
+  "a": "B9cw9EOa61U",
+  "b": "NDAUmB7ERIY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Wishes series; different wish, different scenes"
+ }
+]

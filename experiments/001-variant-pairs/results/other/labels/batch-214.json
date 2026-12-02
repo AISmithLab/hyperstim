@@ -1,0 +1,13 @@
+[
+ {"a": "y6lQ1IaGBYg", "b": "xKnQrFmp2OY", "label": "same-song", "confidence": 0.75, "note": "same song re-shot: different costumes (striped shirt, purple wig), different poses and backgrounds"},
+ {"a": "IRjLtXL5CRY", "b": "KIgVTd1OxUY", "label": "same-song", "confidence": 0.8, "note": "live-action version vs AI-rendered 3D version with different scenes"},
+ {"a": "DyGNebng6z0", "b": "7osWEl6ToKg", "label": "shared-segments", "confidence": 0.5, "note": "B is a 25-min compilation opening with a watermelon song; thumbnail outfits differ slightly, other frames are other songs"},
+ {"a": "DyGNebng6z0", "b": "op7FEhYH_0A", "label": "same-song", "confidence": 0.7, "note": "different shoot: striped shirt and purple wig, gradient backgrounds, lollipops vs watermelons"},
+ {"a": "g4kkmiQLtLk", "b": "1JOKD2N-W3M", "label": "same-song", "confidence": 0.8, "note": "different performers, costumes and farm sets"},
+ {"a": "Qid1vnAta5E", "b": "fu9NVGd_tcA", "label": "same-song", "confidence": 0.8, "note": "live-action vs AI-rendered 3D characters, different scenes"},
+ {"a": "e_zRKYPc2XA", "b": "8uewBvAmX30", "label": "same-song", "confidence": 0.75, "note": "car vs helicopter theme, different shots and backgrounds"},
+ {"a": "U6pfTLtbWr0", "b": "kTVzDIsV5aU", "label": "same-song", "confidence": 0.7, "note": "same finger puppet graphic but re-shot with different costume and background colors"},
+ {"a": "7i8ImIbfCHU", "b": "woKuSHCNYYc", "label": "same-song", "confidence": 0.5, "note": "B compilation; escalator thumbnail pose similar but different outfits, so likely a re-shot version"},
+ {"a": "GsK1btQYRwE", "b": "cBHCW6MhtsA", "label": "same-song", "confidence": 0.6, "note": "same title, completely different shots, sets and costumes"},
+ {"a": "BLI048Rau0U", "b": "cBHCW6MhtsA", "label": "same-song", "confidence": 0.5, "note": "similar lollipop theme, entirely different footage and sets"}
+]

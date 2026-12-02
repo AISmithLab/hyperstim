@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qgUYNibH8VQ",
+  "b": "8NCZUESmOMk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same healthy-food song; live-action kids vs 3D animated characters, different shots"
+ },
+ {
+  "a": "tQPTon1BORI",
+  "b": "U3cbjaeeRyU",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Baby DB shorts with shared characters (beaver, baby); karate vs toothbrush content, different shots"
+ },
+ {
+  "a": "o_RAQR43CCs",
+  "b": "dHr09xluX1s",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same beat challenge format; new live-action footage with younger performers and different grid pictures"
+ },
+ {
+  "a": "Tl6q8VHIVS4",
+  "b": "wDSD0dADH6g",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same Gugu Gaga song and layout; live-action faces vs 3D monkey characters, different motion"
+ },
+ {
+  "a": "cAdIg1Rsr0M",
+  "b": "I79vUMuESpw",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "different songs: smoothie vs puzzle animation"
+ },
+ {
+  "a": "GUGhbMH8YDU",
+  "b": "KxaAv0kC2_Q",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same puzzle song and graphic layout, re-shot with different (younger) live-action performers"
+ },
+ {
+  "a": "1fgO65wDdM4",
+  "b": "7lHyl8P-RVc",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "animal sounds song; different live-action footage and sets"
+ },
+ {
+  "a": "_Ger1zFBpSk",
+  "b": "0iZjSgVfgtc",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "same snail/grasshopper fruit shots and layout; kids replaced by puppets, fruits swapped (raspberry, orange)"
+ },
+ {
+  "a": "qa03eBSjMv4",
+  "b": "WacDCYzi2vc",
+  "label": "re-skin",
+  "confidence": 0.8,
+  "note": "same shots, poses and backgrounds; boy redrawn with red hair and red outfit"
+ },
+ {
+  "a": "6f8m6TsO-9Q",
+  "b": "V0H9NUwVL2k",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same beaver karate song; different live-action shots, banana instead of hippo"
+ }
+]

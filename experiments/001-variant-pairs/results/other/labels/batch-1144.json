@@ -1,0 +1,72 @@
+[
+ {
+  "a": "SkbG6hH4Iao",
+  "b": "iKL38EMOKfc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "montage of Fortnite drawings, same length, updated version showing many different drawings; some likely shared"
+ },
+ {
+  "a": "jK3UnLJz6sc",
+  "b": "Uj3Gbte2GEs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing tutorials of one series, same intro and outro, different character drawn"
+ },
+ {
+  "a": "8WJPcnotMBI",
+  "b": "DHLtrW1I4iE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing tutorials of one series, same intro and outro, different character drawn"
+ },
+ {
+  "a": "8WJPcnotMBI",
+  "b": "Uj3Gbte2GEs",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing tutorials of one series, same intro and outro, different character drawn"
+ },
+ {
+  "a": "DghrwRMB8k0",
+  "b": "DHLtrW1I4iE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing tutorials of one series, same intro and outro, different character drawn"
+ },
+ {
+  "a": "8WJPcnotMBI",
+  "b": "jK3UnLJz6sc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing tutorials of one series, same intro and outro, different character drawn"
+ },
+ {
+  "a": "8WJPcnotMBI",
+  "b": "LYj3IHwvQpo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing tutorials of one series, same intro and outro, different character drawn"
+ },
+ {
+  "a": "jK3UnLJz6sc",
+  "b": "IPJYkAYJ6hA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing tutorials of one series, same intro and outro, different character drawn"
+ },
+ {
+  "a": "0f_Lfncx3K4",
+  "b": "l1y58avar-g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing tutorials of one series, same intro and outro, different character drawn"
+ },
+ {
+  "a": "Awm8fbS4Y5k",
+  "b": "l1y58avar-g",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "drawing tutorials of one series, same intro and outro, different character drawn"
+ }
+]

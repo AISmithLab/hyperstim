@@ -1,0 +1,44 @@
+[
+ {
+  "a": "Z_SNz0TuoUI",
+  "b": "7ll_arl2_5M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new title"
+ },
+ {
+  "a": "6-JnGS1irO0",
+  "b": "hI0EFxFY_8Y",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length; thumb and middle frame identical, two frames show different shots (close-ups)"
+ },
+ {
+  "a": "E52x0Givl0k",
+  "b": "7ll_arl2_5M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new title"
+ },
+ {
+  "a": "E52x0Givl0k",
+  "b": "QG26chzL_4U",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames, new title"
+ },
+ {
+  "a": "6-JnGS1irO0",
+  "b": "Sw4rMoXM9Hc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length; thumb and middle frame identical, two frames show different shots (close-ups)"
+ },
+ {
+  "a": "b560uI6Zdjs",
+  "b": "xfK9byxhpfY",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same shots; one frame shows a slightly different mermaid pose, likely timing"
+ }
+]

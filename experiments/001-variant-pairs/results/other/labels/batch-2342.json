@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hXkevViuiPs",
+  "b": "-9RSEyp7Y58",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, only thumbnail differs"
+ },
+ {
+  "a": "xTATZjioiXg",
+  "b": "0MzGmnCXHgk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "-9RSEyp7Y58",
+  "b": "D4-G97RtX8Y",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different DIY content"
+ },
+ {
+  "a": "2ztno5iBaac",
+  "b": "wdhx7p_8swg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "E5eLlot1Vyo",
+  "b": "YvvWrbgDTGM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "tOhy430iXkU",
+  "b": "GiAj5dy8XoA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "QttPRDsQW6g",
+  "b": "uTq2T3dlc0Q",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "DIY trick vs triangle song"
+ },
+ {
+  "a": "U_b9GcWCXaE",
+  "b": "vu_MZlyO7m8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "it-o8QDwJDM",
+  "b": "tJpvCzgDMTU",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different DIY content"
+ },
+ {
+  "a": "k98ndMQLpjw",
+  "b": "pxpfO9T5CX0",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different DIY content"
+ }
+]

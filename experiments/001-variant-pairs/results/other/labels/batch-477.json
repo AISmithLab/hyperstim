@@ -1,0 +1,30 @@
+[
+ {
+  "a": "yqc5_w1JUd0",
+  "b": "Mxq9_6afM3c",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same finger family song, different animation; B much longer"
+ },
+ {
+  "a": "Mxq9_6afM3c",
+  "b": "wOtGLBpWIuo",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same finger family song, different animation"
+ },
+ {
+  "a": "Qn6vfmi2LaU",
+  "b": "ZUrckqZmOeA",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "duck song, different animation (beach vs bath)"
+ },
+ {
+  "a": "Qn6vfmi2LaU",
+  "b": "b4_-hXluqJU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Pocoyo songs, same characters, different song and scenes"
+ }
+]

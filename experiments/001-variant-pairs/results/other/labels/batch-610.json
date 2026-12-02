@@ -1,0 +1,72 @@
+[
+ {
+  "a": "e6VcNYj5uEA",
+  "b": "UitYCjG8bnM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Justice League Action episodes."
+ },
+ {
+  "a": "e6VcNYj5uEA",
+  "b": "injc6wELp2A",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Justice League Action episodes."
+ },
+ {
+  "a": "8G9eyZvKd48",
+  "b": "e-DioNZdTFI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Justice League Action episodes."
+ },
+ {
+  "a": "QdY1tO8YUb4",
+  "b": "Lo38Y19qtqE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Kids React Super Friends episodes."
+ },
+ {
+  "a": "EWqYPxkyxI8",
+  "b": "0v9Cfi05utE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Amazing Facts series, same host set, different character."
+ },
+ {
+  "a": "WdDIXOiGEwU",
+  "b": "6-w-PI07ojw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same episode; Kids React adds small kid-reaction inset over some shots, rest identical."
+ },
+ {
+  "a": "pkbR4ee9s3A",
+  "b": "Lo38Y19qtqE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same episode; Kids React version identical early, later shot differs, likely reaction insert."
+ },
+ {
+  "a": "vWqN3dMaG1g",
+  "b": "NYlj9DyUSNQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Justice League Action episodes."
+ },
+ {
+  "a": "r9L26tyjznM",
+  "b": "Fywobem1cU4",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same episode; Kids React version shares shots, one later shot differs (reaction insert)."
+ },
+ {
+  "a": "vWqN3dMaG1g",
+  "b": "injc6wELp2A",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Justice League Action episodes."
+ }
+]

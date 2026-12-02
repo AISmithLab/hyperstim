@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FmspIsKkO7k",
+  "b": "XTEIQnsDMfA",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same thumbnail; B is much longer, sampled frames differ; B likely contains A's slime footage plus more"
+ },
+ {
+  "a": "IkXv28I2M4o",
+  "b": "jfJ0hbTWHPw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same toy-head slime series, different heads and different footage"
+ },
+ {
+  "a": "KH8oDceOBlI",
+  "b": "Ukc3acP1DGA",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same thumbnail; B much longer, frames differ; B likely includes A's fruit-cutting part plus more"
+ },
+ {
+  "a": "V4XpdPb56m4",
+  "b": "S-zKDobch_A",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same thumbnail; B longer with other segments; sampled frames differ"
+ },
+ {
+  "a": "cWqejcpD8I4",
+  "b": "VRYJkiaK56w",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same thumbnail; B longer with finger-family segment added; sampled frames differ"
+ },
+ {
+  "a": "krwx6k4QKU0",
+  "b": "ZuPUi0vzlHg",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Doraemon play-doh series, different thumbnails and footage"
+ },
+ {
+  "a": "n2SdHU4N99E",
+  "b": "rtAbJQC7Gco",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "smiley face surprise toys series, different footage"
+ },
+ {
+  "a": "7SmrhQzRsz4",
+  "b": "CuJ3e3JLe9E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same playset unboxing filmed separately with a different character figure"
+ },
+ {
+  "a": "ad8IGWhCs84",
+  "b": "AQYXBigZV8w",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "smiley face play-doh egg series, different footage"
+ },
+ {
+  "a": "IkXv28I2M4o",
+  "b": "SJl7E5upZjw",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same slime-head series, different heads and footage"
+ }
+]

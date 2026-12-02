@@ -1,0 +1,44 @@
+[
+ {
+  "a": "Vc6OgmwVuLU",
+  "b": "hMMzltX3RcE",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "P-YSAV8IHZo",
+  "b": "OqWuGEMZC1o",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "OqWuGEMZC1o",
+  "b": "SvAA7qXG46E",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "finger family with animals; duck redrawn with DUCK text, binoculars scene instead of sheep; same end card"
+ },
+ {
+  "a": "ez5bXxxCat0",
+  "b": "8hYsVPE5S90",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, different thumbnail"
+ },
+ {
+  "a": "OjWyZJxXSzE",
+  "b": "IQ3nSGZBjKA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same ABC phonics short format, different letters and scenes"
+ },
+ {
+  "a": "IQ3nSGZBjKA",
+  "b": "LPSp5Geo01Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same ABC phonics short format, different letters and scenes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "01wlDVW5BX8",
+  "b": "sdk6Jhr1mos",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Halloween bus ride vs Halloween costume party outdoors; different scenes, same holiday theme"
+ },
+ {
+  "a": "JpGanORY2jA",
+  "b": "zbKK46mlR6M",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two Little Angel episodes, same characters, different songs"
+ },
+ {
+  "a": "rlhPXQDv-1c",
+  "b": "01wlDVW5BX8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Both short cuts of the same Halloween bus episode (same costumes, seats); different shots seen, overlap unclear"
+ },
+ {
+  "a": "01wlDVW5BX8",
+  "b": "r_7GdQ02jzk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Both short cuts of the same Halloween bus episode; shots differ in frames, overlap unclear"
+ },
+ {
+  "a": "lrEcD5DbXNY",
+  "b": "4hSM5vOOAO0",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "Single Wheels on the Bus episode inside the 30-min compilation; same driver shot and lyric caption"
+ },
+ {
+  "a": "MPm8Lmi8xV4",
+  "b": "4hSM5vOOAO0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Playground bus episode likely included in the Every Wheels on the Bus compilation"
+ },
+ {
+  "a": "rYMd-TIXLQ4",
+  "b": "K3X0LfQm12s",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "CoComelon ice cream song vs Oddbods ice cream clip"
+ },
+ {
+  "a": "fcMh9yHuztU",
+  "b": "01wlDVW5BX8",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Halloween costume party outdoors vs Halloween bus ride; different scenes"
+ },
+ {
+  "a": "x9rQ5YuwqVA",
+  "b": "0pZbidzv_sg",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Pirate ship animation vs popsicle live-action footage"
+ },
+ {
+  "a": "yjCSoxbKINA",
+  "b": "K3X0LfQm12s",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "CoComelon ice cream song vs Oddbods ice cream clip"
+ }
+]

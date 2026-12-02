@@ -1,0 +1,72 @@
+[
+ {
+  "a": "BPOp8q0z94k",
+  "b": "RLIRL0gF2mk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same Roblox Thomas game, different crashes"
+ },
+ {
+  "a": "erKAhIteiVk",
+  "b": "UQ46mxIuaWY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same Roblox Thomas game, different crashes"
+ },
+ {
+  "a": "deTwvL5W4y4",
+  "b": "rsxfuycP4d4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same Roblox Thomas game, different crashes"
+ },
+ {
+  "a": "NQ1TbF9jxQc",
+  "b": "j1TBM4LdTQI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same Roblox Thomas game, different crashes"
+ },
+ {
+  "a": "mPuQJkO3pxs",
+  "b": "buqS5vv8INQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same Roblox Thomas game, different crashes"
+ },
+ {
+  "a": "9CZ6kuzWjYg",
+  "b": "B_z_wIkSlAk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same Roblox Thomas game, different crashes"
+ },
+ {
+  "a": "dpKtrav8f8Y",
+  "b": "Tna8eSKhZJA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same Roblox Thomas game, different crashes"
+ },
+ {
+  "a": "R373HL-TeZc",
+  "b": "rPWW6tGNf2s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same Roblox Thomas game, different crashes"
+ },
+ {
+  "a": "-kssqpYqG9M",
+  "b": "Nn4LeivdOCU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same Roblox Thomas game, different crashes"
+ },
+ {
+  "a": "zEqiy58Du8k",
+  "b": "S8A-FaLONOM",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same length, some shared Gordon shots, other frames differ; measure"
+ }
+]

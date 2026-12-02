@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hMRWxKWCvNk",
+  "b": "QC766RdtqnQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same where-are-you balloon layout and background, balloon recolored blue vs orange; shots may differ"
+ },
+ {
+  "a": "j9w-CQhONa8",
+  "b": "iLnAL1nS7ro",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same fire truck shot at 1/2, different shot at 1/4; same end screen"
+ },
+ {
+  "a": "_ULj1FpfCoU",
+  "b": "ivGVvev8elQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same bus footage, frames at slightly different moments or order; same length"
+ },
+ {
+  "a": "hq_tGq-YbOA",
+  "b": "KLcSxbgYUnQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same fruit song, different art style and layout"
+ },
+ {
+  "a": "KUazFnA-QrQ",
+  "b": "4tuZ7MmuWrQ",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Same hippo ice cream shot; B is a shorter cut with other shots"
+ },
+ {
+  "a": "3wmU4HQVAHM",
+  "b": "KLcSxbgYUnQ",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Different series and art (hippo fruits vs hooplakidz fruits)"
+ },
+ {
+  "a": "8pXdJlS6KXQ",
+  "b": "ivGVvev8elQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same bus footage, frames at slightly different moments or order; same length"
+ },
+ {
+  "a": "diAo16AOnMo",
+  "b": "YDqVdV4ehCk",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same song, 2D Kids Camp vs 3D baby animation"
+ },
+ {
+  "a": "wTbD_qgnISM",
+  "b": "8S5ghQ88w7I",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same song, flat 2D vs 3D animation"
+ },
+ {
+  "a": "1va9YWNHvTc",
+  "b": "XPdrfChWvb0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Kids Camp girl shorts, different songs (lollipops vs vegetables)"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8__i9FrkRZU",
+  "b": "3MhvRsyJHYo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage at 1/4 and 1/2, the 3/4 shot differs (crying baby scene replaced); same length"
+ },
+ {
+  "a": "pRR2QmIlxdM",
+  "b": "zupLR5u8f3o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title and thumbnail changed"
+ },
+ {
+  "a": "xC-7TILx6D4",
+  "b": "mths9vl4cpk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/4 and 3/4 identical, the 1/2 shot differs (shark scene changed); same length"
+ },
+ {
+  "a": "K5cjZjnqinU",
+  "b": "r6Tw9OPGl1M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only title and thumbnail changed"
+ },
+ {
+  "a": "akxzuFjSgbM",
+  "b": "LOVBWOop_YE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, 1/4 shot identical but 1/2 and 3/4 show different shots; could be partly new animation"
+ },
+ {
+  "a": "akxzuFjSgbM",
+  "b": "SBIdHV3gFBQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters and style, different story (dino egg vs toothache)"
+ },
+ {
+  "a": "2oAtEoG4fFM",
+  "b": "RBDlWZIztds",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "two shorts with same characters, different songs"
+ },
+ {
+  "a": "akxzuFjSgbM",
+  "b": "Z_LbpZZb2XU",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 20-minute compilation that starts with A"
+ },
+ {
+  "a": "QvqBvA9eV1o",
+  "b": "SBIdHV3gFBQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same characters, different episodes (baby care vs dino egg)"
+ },
+ {
+  "a": "Ef1Vwn4QOjo",
+  "b": "RP5mgRerVus",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "same characters, different color-learning songs and scenes"
+ }
+]

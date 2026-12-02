@@ -1,0 +1,37 @@
+[
+ {
+  "a": "C62TVlwb9ak",
+  "b": "QoZ3DOCUpaw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same frames"
+ },
+ {
+  "a": "T0r4lAgS0kE",
+  "b": "GfGu_nEzVMc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same watermelon shot; B 4 s longer, bright tunnel and pineapple 8 where A shows grapes 10"
+ },
+ {
+  "a": "jyXo9Sj-PtU",
+  "b": "KMh9C6-I86o",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same ABC animation, frames slightly shifted; logo badge on tree frame in B"
+ },
+ {
+  "a": "y_DBLgERio8",
+  "b": "KMh9C6-I86o",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames; small logo badge on final tree frame in B"
+ },
+ {
+  "a": "hfIHuzoOM9I",
+  "b": "KMh9C6-I86o",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same frames; small logo badge on final tree frame in B"
+ }
+]

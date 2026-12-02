@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9BZvFAce3mc",
+  "b": "rIP_hHHvFE8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; new title"
+ },
+ {
+  "a": "zOcY6WU6ZAc",
+  "b": "wUvZ_Y4HbCE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; new title"
+ },
+ {
+  "a": "2A9d3pTX8Bo",
+  "b": "Vm3hQFQpjco",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; new title"
+ },
+ {
+  "a": "Q7ZD-Cisqm0",
+  "b": "Qvk975UgdBg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; new title"
+ },
+ {
+  "a": "XNhN8DEoRng",
+  "b": "6Sv4hBeQPNA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, B adds a small Shorts watermark; new title"
+ },
+ {
+  "a": "BYK7CHyocqM",
+  "b": "m-Oe04lH1cE",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, B adds a small Shorts watermark; new title"
+ },
+ {
+  "a": "IBsL5B-ZF2s",
+  "b": "OgOx0Vjbc3o",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same length, 3 of 4 images match; A's 1/4 frame shows a couch shot where B shows the scream, maybe offset"
+ },
+ {
+  "a": "XROu9QdGjB8",
+  "b": "ww8lCTBp-8g",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length, opening shots match; 1/2 and 3/4 differ (beach vs boat, sand monster), possibly cut differently"
+ },
+ {
+  "a": "hU9b-RWh0bs",
+  "b": "HBC8NUFEdOY",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, B adds a small Shorts watermark; new title"
+ },
+ {
+  "a": "8NrBSogr7qM",
+  "b": "f38D1T1y9CM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same length; new title"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uESmgMUNcAg",
+  "b": "0A96yLaSxmg",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same bird song, different cast version; beach scenes drawn anew, no shared shots"
+ },
+ {
+  "a": "UcWNYdg3gB0",
+  "b": "vHGGff_XPJQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "EQrRIj64JYE",
+  "b": "YG-nn1x6qOY",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same cat song, orange cat vs white cat version; different scenes"
+ },
+ {
+  "a": "SxISI3Vq2U8",
+  "b": "XZvgHBXRWrk",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same school song, different shots (bus, playground, school) in each version"
+ },
+ {
+  "a": "f9PWWzwRLjU",
+  "b": "3zDKnPT3z38",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same crab song, different cast version; different scenes"
+ },
+ {
+  "a": "imD2aKQMTYA",
+  "b": "YG-nn1x6qOY",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same cat song, different versions; no frames match"
+ },
+ {
+  "a": "DKCw9E0EN8Y",
+  "b": "qNFLsB5yhF8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same caterpillar song; butterfly-field shot shared, other frames differ (egg, car vs cocoons, caterpillar bus)"
+ },
+ {
+  "a": "T-HNbSkr1ew",
+  "b": "jUzC9-Dai_U",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same elephant song, different cast version; different scenes"
+ },
+ {
+  "a": "N1LSLTxpWi4",
+  "b": "gQRMiht5Pr0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs in the channel's series: same recurring kid characters and 3D style, different scenes"
+ },
+ {
+  "a": "pOP8Npap1ao",
+  "b": "e_zTADsX6kE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different songs from the channel's older series, different characters and sets"
+ }
+]

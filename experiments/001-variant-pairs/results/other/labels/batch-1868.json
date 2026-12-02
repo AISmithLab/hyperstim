@@ -1,0 +1,44 @@
+[
+ {
+  "a": "KNOJSgmV2uU",
+  "b": "qNLuTH-zeN0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; A is 2D kids on bus, B is 3D monkeys and kids with new intro; different shots"
+ },
+ {
+  "a": "yng5YCoemkU",
+  "b": "SvCLyrZwhtQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same thumbnail and song; AI still images in frames differ (different scenes and poses)"
+ },
+ {
+  "a": "mBCIRDAwT7w",
+  "b": "gEzen5JGChg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical: same still images, same text, same order"
+ },
+ {
+  "a": "IMZ1ea9fUF8",
+  "b": "W7Csd9Ry-qk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song; A shows policeman with kids, B shows woman in blue at crossing with sign; different images"
+ },
+ {
+  "a": "lnf8ND8Viv4",
+  "b": "n0TCBf-XCdI",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same thumbnail and song; frames show different AI scenes (balcony, fireworks vs courtyard)"
+ },
+ {
+  "a": "tIIuJ9v2CUs",
+  "b": "imdGgxh4qpc",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same song and setting; mother and girl images similar but different poses and shots"
+ }
+]

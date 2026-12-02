@@ -1,0 +1,72 @@
+[
+ {
+  "a": "MzRQHYsrNYo",
+  "b": "h67eMAqAoVU",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "phonics song series: same format, different letters (Bb vs Ll)"
+ },
+ {
+  "a": "rwXi3at8lRo",
+  "b": "vzQTUefve90",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the same Little Fox series; same characters and title card, different story"
+ },
+ {
+  "a": "X4lduSrVMRU",
+  "b": "xtcSxZ5bVYw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the same Little Fox series; same characters and title card, different story"
+ },
+ {
+  "a": "csEkb11wzIY",
+  "b": "9OX08tZI8qw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the same Little Fox series; same characters and title card, different story"
+ },
+ {
+  "a": "qj6e6iNxr8g",
+  "b": "ss1QZtqGJuM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the same Little Fox series; same characters and title card, different story"
+ },
+ {
+  "a": "AXrWVgh5bFg",
+  "b": "5WGl4TtSNHk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the same Little Fox series; same characters and title card, different story"
+ },
+ {
+  "a": "sgPfK0QImWY",
+  "b": "x3wMCCL7b0E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the same Little Fox series; same characters and title card, different story"
+ },
+ {
+  "a": "962nUaSPzrc",
+  "b": "uD1-JKj5XcI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the same Little Fox series; same characters and title card, different story"
+ },
+ {
+  "a": "962nUaSPzrc",
+  "b": "Yw71fNIhkbY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the same Little Fox series; same characters and title card, different story"
+ },
+ {
+  "a": "Yw71fNIhkbY",
+  "b": "uD1-JKj5XcI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the same Little Fox series; same characters and title card, different story"
+ }
+]

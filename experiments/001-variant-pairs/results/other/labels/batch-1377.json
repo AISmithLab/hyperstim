@@ -1,0 +1,72 @@
+[
+ {
+  "a": "qQ8M_-9NElY",
+  "b": "EbtSPodYE4Q",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; title card and hyena shot match, 3/4 frame differs (likely frame pick)"
+ },
+ {
+  "a": "cpZDDLdmd1E",
+  "b": "EbtSPodYE4Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same length, all frames identical"
+ },
+ {
+  "a": "OvoKOxqED6k",
+  "b": "FcDnus6mpnI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; 1/2 and 3/4 frames match, 1/4 differs"
+ },
+ {
+  "a": "Fv7ntKw4t1U",
+  "b": "Qekn1buRes4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; 1/2 and 3/4 frames match, 1/4 differs"
+ },
+ {
+  "a": "iu00BPCOKtA",
+  "b": "Fw6m6wq59Z8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same length, all frames identical"
+ },
+ {
+  "a": "MbaWotL2Vtw",
+  "b": "dbTFPc323wY",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode title and length; frames show different moments, no visible restyle"
+ },
+ {
+  "a": "NgMrN4GtrHM",
+  "b": "jEz6_3lM0Tg",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode title and length; frames at different moments, same art style"
+ },
+ {
+  "a": "SrT6q0rMzOM",
+  "b": "TK3yp-nMpIE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; shared frames appear at shifted positions, same art"
+ },
+ {
+  "a": "qQ8M_-9NElY",
+  "b": "TJ7ueVqWE9E",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode and length; title card and hyena shot match, 3/4 frame differs"
+ },
+ {
+  "a": "cpZDDLdmd1E",
+  "b": "TJ7ueVqWE9E",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same length, all frames identical"
+ }
+]

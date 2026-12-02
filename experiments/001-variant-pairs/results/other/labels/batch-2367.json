@@ -1,0 +1,37 @@
+[
+ {
+  "a": "QjtuvCTcC_o",
+  "b": "jusDdxFmOGE",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same carol, different compilations"
+ },
+ {
+  "a": "j3tcYxm9p2c",
+  "b": "COdXqBr_Tpo",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared frog and hut shots, different compilation"
+ },
+ {
+  "a": "oD6iXXk7e_8",
+  "b": "1FcMsQeKl5Q",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "shared duck/hut shots, different compilation"
+ },
+ {
+  "a": "q4Jab34IBuo",
+  "b": "g6-g65ItiqU",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different stories"
+ },
+ {
+  "a": "a6V0uPoOobg",
+  "b": "OmQb6p6OYPs",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, mostly different animation"
+ }
+]

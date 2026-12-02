@@ -1,0 +1,58 @@
+[
+ {
+  "a": "rFHQE4OR2ZA",
+  "b": "f81lMsOAwYU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Rubble & Crew episodes: bathtub build vs movie theater build."
+ },
+ {
+  "a": "F85ReJF-Bhg",
+  "b": "9BBmt9ObKYU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same slime-guessing format, different pups and colors."
+ },
+ {
+  "a": "HC_vRX_sz04",
+  "b": "nYIl4LA-VFI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same franchise shorts, different content (Mix painting vs visiting PAW Patrol)."
+ },
+ {
+  "a": "47J00c4TWwk",
+  "b": "oivnOElqpws",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different episodes: playground build vs Motor playground story."
+ },
+ {
+  "a": "47J00c4TWwk",
+  "b": "NlMlN-En2oc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different episodes: playground build vs road repair for parade."
+ },
+ {
+  "a": "oivnOElqpws",
+  "b": "NlMlN-En2oc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different episodes: playground vs road repair for parade."
+ },
+ {
+  "a": "47J00c4TWwk",
+  "b": "FUthHjlJuqM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different episodes: playground vs skate park."
+ },
+ {
+  "a": "DNdwjxKuYu4",
+  "b": "poouCYRIqRY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different episodes: grocery store repair vs Grandpa's Day."
+ }
+]

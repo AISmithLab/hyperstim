@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Fe2YOXfwYas",
+  "b": "4jVB96fgVFc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length; only title differs"
+ },
+ {
+  "a": "DvU_XfYNwOU",
+  "b": "5NZb7jOCnrk",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same footage and length; one frame picked at a different moment, no visible change in look"
+ },
+ {
+  "a": "Fe2YOXfwYas",
+  "b": "wxsE8tGXEG0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length; only title differs"
+ },
+ {
+  "a": "5NZb7jOCnrk",
+  "b": "jK2xQGYuGek",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same footage and length; one frame picked at a different moment, no visible change in look"
+ },
+ {
+  "a": "3EFANpC2r5s",
+  "b": "QfcNm6MKV9c",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage and length, but 3/4 frame shows bed scene in one and clothesline scene in other; possibly reordered, needs measuring"
+ },
+ {
+  "a": "tldtY4cgfJE",
+  "b": "5NZb7jOCnrk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage and length, but 3/4 frame shows bed scene in one and clothesline scene in other; possibly reordered, needs measuring"
+ },
+ {
+  "a": "tldtY4cgfJE",
+  "b": "jK2xQGYuGek",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage and length, but 3/4 frame shows bed scene in one and clothesline scene in other; possibly reordered, needs measuring"
+ },
+ {
+  "a": "3EFANpC2r5s",
+  "b": "jK2xQGYuGek",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage and length, but 3/4 frame shows bed scene in one and clothesline scene in other; possibly reordered, needs measuring"
+ },
+ {
+  "a": "3EFANpC2r5s",
+  "b": "5NZb7jOCnrk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage and length, but 3/4 frame shows bed scene in one and clothesline scene in other; possibly reordered, needs measuring"
+ },
+ {
+  "a": "3EFANpC2r5s",
+  "b": "DvU_XfYNwOU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage and length, but 3/4 frame shows bed scene in one and clothesline scene in other; possibly reordered, needs measuring"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "a": "D-FWZczhfYg",
+  "b": "D6BQzGZcUgA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "shared panda/fox and vehicles shots; B has rocket shot, different length"
+ },
+ {
+  "a": "x0C2pCEQiiE",
+  "b": "69fXhqtkQXM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "HaP5bhhcw_0",
+  "b": "KPwafyf2uUc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different episodes"
+ },
+ {
+  "a": "viJQ5Lk5Kg0",
+  "b": "mqsmgIbeECU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different compilations"
+ }
+]

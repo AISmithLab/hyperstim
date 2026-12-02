@@ -1,0 +1,72 @@
+[
+ {
+  "a": "9EBqxXkaEAM",
+  "b": "yHi0yXm3yV4",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "frames identical"
+ },
+ {
+  "a": "PxlYsWRg-D4",
+  "b": "Cq0n0saKpiY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two parts, different footage"
+ },
+ {
+  "a": "3uK_c-ailpg",
+  "b": "JEUqZELnYSM",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different performances"
+ },
+ {
+  "a": "SdGXX8ovpXY",
+  "b": "nAA1KgpFv3Q",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, overlay text differs, cartoon added"
+ },
+ {
+  "a": "t6DSlrM1G5c",
+  "b": "-2tNm0sWMhE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, different ending and captions"
+ },
+ {
+  "a": "lIMIy38lLY0",
+  "b": "47TT04j6FAI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, witch intro added"
+ },
+ {
+  "a": "MDrwb4k9xWY",
+  "b": "VeuDiDyUcfc",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same dance footage, added toys and backgrounds"
+ },
+ {
+  "a": "lV6aFvALo9c",
+  "b": "b95K3UxoEgk",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same dancer and moves, different background art"
+ },
+ {
+  "a": "X4IhfwGGZHQ",
+  "b": "G5YIcor7wmU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different content"
+ },
+ {
+  "a": "E7bY_ReJxw8",
+  "b": "yiS3VHE2bUQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different challenges"
+ }
+]

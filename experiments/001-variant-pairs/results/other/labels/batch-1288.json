@@ -1,0 +1,72 @@
+[
+ {
+  "a": "4BIwFHyuOnw",
+  "b": "hHcGptONE5M",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same length compilation; two segments shared (number 1, leopard 16-20) at different positions, others differ"
+ },
+ {
+  "a": "SHrQZ5hp9ug",
+  "b": "RQihcA4eJY0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "15-minute phonics compilations; bus song drawn differently, other segments differ"
+ },
+ {
+  "a": "SHrQZ5hp9ug",
+  "b": "fZha1Ye0k5Q",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "15-minute alphabet compilations; no frames shared, bus song in different version"
+ },
+ {
+  "a": "Of5OQjCVV4w",
+  "b": "q2_n9hPr5Ug",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "number song compilations, different segments in all frames"
+ },
+ {
+  "a": "VyZ9rizUUfk",
+  "b": "fQfxR8a1ACQ",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different counting shorts: numbers on hills vs sheep"
+ },
+ {
+  "a": "wKiFND0jvcQ",
+  "b": "5xaMWl6uZp0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC shorts, different animation: monsters vs Christmas elves"
+ },
+ {
+  "a": "LawdFsoXWF8",
+  "b": "5xaMWl6uZp0",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC shorts, different animation: Halloween monsters vs Christmas elves"
+ },
+ {
+  "a": "wKiFND0jvcQ",
+  "b": "90D_hv1t_60",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC short vs Christmas ABC short, different animation"
+ },
+ {
+  "a": "oy1vGGdVnZA",
+  "b": "0fqg1W3bkKg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "phonics compilations, no shared segments visible"
+ },
+ {
+  "a": "-ux_CCAKRyE",
+  "b": "AYb--T8_vag",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Five little monkeys vs Christmas friends; different characters and animation"
+ }
+]

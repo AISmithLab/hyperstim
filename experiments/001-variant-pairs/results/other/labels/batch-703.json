@@ -1,0 +1,16 @@
+[
+ {
+  "a": "dFiM-IQ_49Y",
+  "b": "5VgnapKde14",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "brush teeth topic, different scenes"
+ },
+ {
+  "a": "YJSNu7PQVyg",
+  "b": "5VgnapKde14",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "brush teeth topic, different scenes"
+ }
+]

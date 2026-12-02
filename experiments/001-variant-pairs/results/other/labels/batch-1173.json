@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xGdc8K2lfLw",
+  "b": "wcIFpF-Jq-E",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same pirate ship set and planet shots in two frames; other frames differ; maybe re-cut or new episode on the same set"
+ },
+ {
+  "a": "i17Hnn92wtU",
+  "b": "YR9xsMmt3Ug",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Guess the Planet series: same eggs, hands and letters template, different planets"
+ },
+ {
+  "a": "TnkSR8Rpb8o",
+  "b": "M9YWIHSshPE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Halloween planet shorts; witch planet in forest vs planets at a house, different animation"
+ },
+ {
+  "a": "TnkSR8Rpb8o",
+  "b": "qX1o0PtjPKA",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same witch planet on broom pose, dark blue forest swapped for sunlit forest; one frame differs, share unclear"
+ },
+ {
+  "a": "09icMrJS0Eo",
+  "b": "i17Hnn92wtU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Guess the Planet series template (eggs, rocket, hands), different planets"
+ },
+ {
+  "a": "UsYxrotO_To",
+  "b": "i17Hnn92wtU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same channel's hand-held planet facts format, Pluto vs guess the planet, different content"
+ },
+ {
+  "a": "be0UUz1N_48",
+  "b": "iRh0zi7JaXU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Christmas planet song; different shots (Earth with Santa hat vs Uranus close-ups)"
+ },
+ {
+  "a": "IDVqh2h04lo",
+  "b": "DQS3yAyDsKg",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "short vertical cut from the long 'all planets had rings' video"
+ },
+ {
+  "a": "XYF-aj1cvKo",
+  "b": "kjM5V4Qt3Rk",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "short vertical cut from the long Pluto video"
+ },
+ {
+  "a": "-5qPl3fDkVQ",
+  "b": "Ebh-76dpuB8",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "short vertical cut of the Saturn song"
+ }
+]

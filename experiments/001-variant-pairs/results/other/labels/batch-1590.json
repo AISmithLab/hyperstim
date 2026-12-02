@@ -1,0 +1,72 @@
+[
+ {
+  "a": "3hpW6RiPwqs",
+  "b": "F8_rPSkbTd4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "potty-song shorts with same characters, different scenes"
+ },
+ {
+  "a": "WoPvJnXaF28",
+  "b": "llsjuWh6co0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "puzzle shorts on same template, different puzzle pictures"
+ },
+ {
+  "a": "JAC6_L3F27g",
+  "b": "XZ8wDDVphyo",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "potty-song shorts, different backgrounds and shots; same characters"
+ },
+ {
+  "a": "lJEAaWznos0",
+  "b": "-X8D9IX5rkg",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same train song animation and lyrics; B adds small corner logo, 4s shorter, new thumbnail"
+ },
+ {
+  "a": "4CtdFZjdyDI",
+  "b": "RktBTPljQ-Q",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same tooth-brushing song, mostly different shots and setting"
+ },
+ {
+  "a": "r2G6YOqb3VE",
+  "b": "_-I22DdxgnU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "finger family template; sister vs cousin, green vs purple, different characters"
+ },
+ {
+  "a": "rHPz7P3_38Q",
+  "b": "nEN392sA2EQ",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "color-candy series template; red vs blue episode, different dinosaur shots"
+ },
+ {
+  "a": "8zFCHw3C3kY",
+  "b": "G7-PmriR7UU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "unicorn song shorts, same characters, different scenes and text"
+ },
+ {
+  "a": "6DjpnUub9uo",
+  "b": "WCehxEVIrjY",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and length; only title differs"
+ },
+ {
+  "a": "7QOTYt2SeqE",
+  "b": "ov7YQ-lCoXM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Ants Go Marching, verse 7 vs verse 9; similar set, different shots"
+ }
+]

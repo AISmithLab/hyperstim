@@ -1,0 +1,72 @@
+[
+ {
+  "a": "En08siHjtT8",
+  "b": "Gh9UB0ut3hs",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same steady-beat layout and beats; Mickey fall vs Stitch Halloween characters"
+ },
+ {
+  "a": "_f4QbRRbTH0",
+  "b": "xGIc6anYDuk",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different content"
+ },
+ {
+  "a": "7BQXvw4hKEk",
+  "b": "_cUIiiS0kJ4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same grid layout, Stitch vs Bluey characters, different words"
+ },
+ {
+  "a": "Sp4XnuJSVxc",
+  "b": "jcizN_Yl-Hs",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same timing and layout, characters redrawn (Sing vs Lilo & Stitch)"
+ },
+ {
+  "a": "ndCmhVq5CG4",
+  "b": "m3oLvb5BEpM",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "same clap and mic shots, Bluey redrawn as Minion"
+ },
+ {
+  "a": "t2eZZ6IsXcg",
+  "b": "m3oLvb5BEpM",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "same clap and mic shots, Stitch instead of Minion"
+ },
+ {
+  "a": "PY5TENLkhag",
+  "b": "Bn3uYCc_l3s",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different pieces"
+ },
+ {
+  "a": "Sp4XnuJSVxc",
+  "b": "XriFtAQvLf4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different characters and beats"
+ },
+ {
+  "a": "FnrGrJQ363w",
+  "b": "py9kDfSQoC4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different body percussion content"
+ },
+ {
+  "a": "Ex7A2KxdxyU",
+  "b": "LOa5k7bR1vQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same series, different content"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rScOB80aGC8",
+  "b": "WFLeL9r0zRw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same intro and 1/4 shot; later frames show other scenes; maybe the song with different extra clips"
+ },
+ {
+  "a": "g20Hrf_TomU",
+  "b": "qRnD6hGLGpg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Thumb, 1/4 and 1/2 identical incl. lyrics; 3/4 differs, a different added segment"
+ },
+ {
+  "a": "EE89ZBojZOs",
+  "b": "I6GlMelAx6c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Two parts of one ghost short series, same characters and set, different shots"
+ },
+ {
+  "a": "jKmbJYPp7kw",
+  "b": "36w7Qkor4iM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Thumb and 1/4 mirror shot identical; 1/2 and 3/4 differ (cow vs lipstick, kitchen)"
+ },
+ {
+  "a": "GaMLLeEzWkA",
+  "b": "5OmaQeyZGYU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same thumb, kitchen table scene in both, other frames differ"
+ },
+ {
+  "a": "ytULINN7VIY",
+  "b": "XnxVNKZJdmg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 identical (balloons, Morning bells are ringing); 1/4 differs"
+ },
+ {
+  "a": "085MUp7fUOE",
+  "b": "9D3Mi7PYUjU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song, sets and characters, 5 s shorter; no frame matches exactly; may be re-cut or intro removed"
+ },
+ {
+  "a": "PBsFHXXPnsU",
+  "b": "CVgKfhI_bJI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song and characters, 5 s shorter; frames show consecutive lyrics, maybe shifted or re-cut"
+ },
+ {
+  "a": "vA7C6PNJ08M",
+  "b": "Dy2qUJtBi5w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song, sets and characters, 5 s shorter; no exact frame match; possibly shifted copy"
+ },
+ {
+  "a": "th1nLZJ0WqQ",
+  "b": "J_2KbtnABHM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same song, kitchen set and characters, 5 s shorter; no exact frame match; possibly shifted copy"
+ }
+]

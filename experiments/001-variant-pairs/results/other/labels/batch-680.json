@@ -1,0 +1,72 @@
+[
+ {
+  "a": "WKPMAt2dFHM",
+  "b": "dlBgKOFk57A",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "single Wheels on the Bus vs longer compilation; frames shown differ"
+ },
+ {
+  "a": "4mCvJRZmz_I",
+  "b": "uiUuaAtKcy4",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same duck baby shots, small timing shift between frames"
+ },
+ {
+  "a": "-ykHEQcd2Hg",
+  "b": "paW-gJGADuM",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same sick-baby song, shots mostly differ"
+ },
+ {
+  "a": "yaeeade3Fk4",
+  "b": "uOKtS2q373g",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "finger family compilation vs a different finger family animation"
+ },
+ {
+  "a": "Vr4ZYq13R1I",
+  "b": "VCacSBcwC2c",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "frogs compilation vs different speckled frogs colors video"
+ },
+ {
+  "a": "x0tk2bAkn84",
+  "b": "xIdcLOD5J2Y",
+  "label": "re-edit",
+  "confidence": 0.45,
+  "note": "same mom holding baby shot shared, other shots differ"
+ },
+ {
+  "a": "4mCvJRZmz_I",
+  "b": "PC6TUaqpHWM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "duck series on shared set and character, different counts"
+ },
+ {
+  "a": "YICwJ20MIng",
+  "b": "vnadh8gYqyg",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "monkeys compilation vs a different five little monkeys animation"
+ },
+ {
+  "a": "_KSz9GWdgik",
+  "b": "0KxJxM_m2S0",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "bath song, same set, different shots"
+ },
+ {
+  "a": "Zj6fPxgkzZ4",
+  "b": "Di6cg7z73jk",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "birthday song vs bus song, same baby character only"
+ }
+]

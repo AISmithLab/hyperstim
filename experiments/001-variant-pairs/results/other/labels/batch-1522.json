@@ -1,0 +1,44 @@
+[
+ {
+  "a": "DHXSij4TZDY",
+  "b": "C81PjGBMrCE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter-song series, H vs I"
+ },
+ {
+  "a": "DHXSij4TZDY",
+  "b": "nEsBn6L502Q",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter-song series, H vs T"
+ },
+ {
+  "a": "HoQwC85BuwM",
+  "b": "MTnemDDnVLY",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series, letter E vs letter F"
+ },
+ {
+  "a": "DHXSij4TZDY",
+  "b": "6dxc8_Fh6LI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter-song series, H vs N"
+ },
+ {
+  "a": "DHXSij4TZDY",
+  "b": "1rzMcFjwGmo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter-song series, H vs J"
+ },
+ {
+  "a": "8u5Q9K_TMIk",
+  "b": "051paAcU3Mo",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter-song series, D vs L"
+ }
+]

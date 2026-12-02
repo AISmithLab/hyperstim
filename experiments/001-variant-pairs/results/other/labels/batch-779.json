@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_-RiJZ1fzL0",
+  "b": "1RiA4DGIpXM",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation: teacher in park vs carnival dance"
+ },
+ {
+  "a": "r1KEQSW_q08",
+  "b": "vDcMDzvMkOg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jumblikans dinosaur series, same characters and set, different song and scenes"
+ },
+ {
+  "a": "_-RiJZ1fzL0",
+  "b": "_ac-ApHtz5Y",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation: teacher in park vs diverse kids exercise"
+ },
+ {
+  "a": "CACSwHnaNuI",
+  "b": "A47OoRzA0ZQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jumblikans dinosaur series, same characters and set, different song and scenes"
+ },
+ {
+  "a": "_ac-ApHtz5Y",
+  "b": "IWk295l43lQ",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation: diverse kids exercise vs 4K baby and teacher remake"
+ },
+ {
+  "a": "1RiA4DGIpXM",
+  "b": "IWk295l43lQ",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "same song, different animation: carnival dance vs 4K baby and teacher"
+ },
+ {
+  "a": "r1KEQSW_q08",
+  "b": "CACSwHnaNuI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jumblikans dinosaur series, same characters and set, different song and scenes"
+ },
+ {
+  "a": "r1KEQSW_q08",
+  "b": "t463SpYNGLY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jumblikans dinosaur series, same characters and set, different song and scenes"
+ },
+ {
+  "a": "vDcMDzvMkOg",
+  "b": "L3RYiRoO_MQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jumblikans dinosaur series, same characters and set, different song and scenes"
+ },
+ {
+  "a": "2yqJayTkigo",
+  "b": "vDcMDzvMkOg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Jumblikans dinosaur series, same characters and set, different song and scenes"
+ }
+]

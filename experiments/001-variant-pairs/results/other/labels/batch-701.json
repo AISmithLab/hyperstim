@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ItjeEH4WEu0",
+  "b": "12FTT6syZxg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Choose the Right series, different content"
+ },
+ {
+  "a": "i0FKcGewoWQ",
+  "b": "12FTT6syZxg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same potty choice story, different animation"
+ },
+ {
+  "a": "bNae2w2-HSs",
+  "b": "fOoDMVh-1wo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "sharing series, different content"
+ },
+ {
+  "a": "W5KxofyqwTg",
+  "b": "JzOgxPavpyI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "similar lost-color story, same characters, different shots"
+ },
+ {
+  "a": "90i_EP5uYMA",
+  "b": "fOoDMVh-1wo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "sharing series, different content"
+ },
+ {
+  "a": "pC1ApsWKRcU",
+  "b": "oWmQ9x7_jyY",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "brush teeth topic, different characters and scenes"
+ },
+ {
+  "a": "ItjeEH4WEu0",
+  "b": "i0FKcGewoWQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Choose the Right series, different content"
+ },
+ {
+  "a": "ANytdfeJTVg",
+  "b": "rVJCOQxxTF0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different scenes"
+ },
+ {
+  "a": "oWmQ9x7_jyY",
+  "b": "Zk93XmGSRes",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "brush teeth topic, different scenes"
+ },
+ {
+  "a": "wiVXbHG49rY",
+  "b": "5VgnapKde14",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "brush teeth topic, different scenes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "O4iVYI_f3fs",
+  "b": "bTT9pIZLv28",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same ABC dance layout and burst background; dancers redrawn (kids vs bunny/pink/purple girls). Unsure if just other letters."
+ },
+ {
+  "a": "uCWsjtka_mw",
+  "b": "kkWu44k24GI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same girl pose and food-tile animation; background foods differ in order."
+ },
+ {
+  "a": "mDncRaUdmP4",
+  "b": "sJlp7OMZ74M",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same kindergarten opening shots; B 13s shorter with new outdoor shot."
+ },
+ {
+  "a": "bTT9pIZLv28",
+  "b": "kAqVLlEhs0o",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same ABC dance layout; dancers redrawn (bunny/pink/purple vs kids). Unsure."
+ },
+ {
+  "a": "Yli44nGY-_o",
+  "b": "cnT2ohOJxos",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same frames throughout; title typo fixed."
+ },
+ {
+  "a": "_5aAHGSciW8",
+  "b": "TvXqgBFibgo",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same thumb and juice-cart scenes; B is a 25s short with different close-ups."
+ },
+ {
+  "a": "Kzkusu0eZk8",
+  "b": "4NFNL9TEzsw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same girl and food-tile animation; backgrounds/food order differ."
+ },
+ {
+  "a": "oWRb2ws0YgA",
+  "b": "U5N-Gqa0wP8",
+  "label": "captions",
+  "confidence": 0.6,
+  "note": "Same play scenes; B adds lyric captions and a different bunny close-up shot."
+ },
+ {
+  "a": "2H5mCrfEVXg",
+  "b": "dVMz6BTfpv0",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same ABC dance layout; dancers redrawn (kids vs bunny/pink/purple). Unsure."
+ },
+ {
+  "a": "XBz_TRCK4uM",
+  "b": "tHB7LDB4tZ0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same donut/car sharing shots; B 7s shorter, shots reordered."
+ }
+]

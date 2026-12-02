@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-QnOKnro3rk",
+  "b": "cOl-CWvV12I",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Zig & Sharko short clips"
+ },
+ {
+  "a": "67fto4bko1U",
+  "b": "usfwWEVKKWg",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Zig & Sharko short clips"
+ },
+ {
+  "a": "IVqs-EGYSpA",
+  "b": "nbXeYI0x5GI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Zig & Sharko short clips"
+ },
+ {
+  "a": "fc4uUp3UlUI",
+  "b": "nbXeYI0x5GI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Zig & Sharko short clips"
+ },
+ {
+  "a": "AOCVrNmdvdM",
+  "b": "ryPQpBYGFBk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same title and exact length (1275s); 1/4 identical, other frames differ, maybe reordered episodes"
+ },
+ {
+  "a": "uXEnTMeRFjM",
+  "b": "J7aF-2bTYsU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and exact length (1201s) but no shared frames; maybe reordered episodes"
+ },
+ {
+  "a": "SwE2YPoGe18",
+  "b": "JTG8YLEb8gA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same title and exact length (1289s); 1/4 identical, other frames differ"
+ },
+ {
+  "a": "jQGa7svMYSk",
+  "b": "b5HvDhWFuQU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same title and exact length (1284s) but no shared frames; maybe reordered episodes"
+ },
+ {
+  "a": "TcnxNIWEls0",
+  "b": "GeY25LZIp6w",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Zig & Sharko short clips"
+ },
+ {
+  "a": "WsaiboXuP00",
+  "b": "HC0ZTRlEMVA",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Zig & Sharko short clips"
+ }
+]

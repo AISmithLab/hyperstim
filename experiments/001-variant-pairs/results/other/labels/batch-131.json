@@ -1,0 +1,12 @@
+[
+ {"a": "_Q9wc5F0sYg", "b": "mcHfTzm445Y", "label": "re-edit", "confidence": 0.6, "note": "same burpees and high knee jacks clips, same look, order swapped"},
+ {"a": "_Q9wc5F0sYg", "b": "I3Y9uJl9kvY", "label": "re-edit", "confidence": 0.6, "note": "same burpees and high knee jacks clips, reordered, new thumbnail"},
+ {"a": "_Q9wc5F0sYg", "b": "VLBG-CiJjGc", "label": "re-edit", "confidence": 0.6, "note": "same burpees and high knee jacks clips, order swapped"},
+ {"a": "N8di7WvNBIs", "b": "VLBG-CiJjGc", "label": "re-edit", "confidence": 0.6, "note": "same burpees and high knee jacks clips, order swapped"},
+ {"a": "cts1qPmjWJM", "b": "q4cFtjiMnGs", "label": "same-template", "confidence": 0.7, "note": "same character and set, different exercises (back turn, arm circle vs hand clap)"},
+ {"a": "_Q9wc5F0sYg", "b": "N8di7WvNBIs", "label": "re-upload", "confidence": 0.6, "note": "frames look the same: burpees then high knee jacks; only thumbnail differs"},
+ {"a": "MmnxU94QIl0", "b": "u5LB3J3l4qE", "label": "re-edit", "confidence": 0.6, "note": "same arm crossover, back turn, burpees clips, reordered"},
+ {"a": "JZ43CsSg3Hg", "b": "PYRPPtY6g7k", "label": "same-template", "confidence": 0.6, "note": "same girl character and set, different exercises, different length"},
+ {"a": "JZ43CsSg3Hg", "b": "juoHErLJFwE", "label": "same-template", "confidence": 0.5, "note": "same characters and set; long compilation, visible exercises differ"},
+ {"a": "juoHErLJFwE", "b": "PYRPPtY6g7k", "label": "shared-segments", "confidence": 0.6, "note": "same arms-out exercise clip; one is a long compilation"}
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "X7TZZYU-3XM",
+  "b": "qjayjg6ZbdA",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song and characters; travel landmarks vs mushroom house, different shots"
+ },
+ {
+  "a": "WAcnEUJCKF4",
+  "b": "J3Czd_yJaEc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and length; title differs"
+ },
+ {
+  "a": "mthVdmMpcSs",
+  "b": "--9JfU24BCY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song theme, different shots"
+ },
+ {
+  "a": "LUzcMW2fVQo",
+  "b": "Xx4kCgVGKPQ",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs and shots"
+ },
+ {
+  "a": "eByGm8-WlBU",
+  "b": "CZPfW8k31xA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "similar family-love songs with the same characters, different shots"
+ },
+ {
+  "a": "3o8PPUD_LTk",
+  "b": "Xx4kCgVGKPQ",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs and shots"
+ },
+ {
+  "a": "CWnbWdxPyRA",
+  "b": "bir2_1T_JTI",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song; remix has a DJ stage animation, different shots"
+ },
+ {
+  "a": "gmLr20rAxV4",
+  "b": "kru7lD_GMSs",
+  "label": "same-song",
+  "confidence": 0.65,
+  "note": "same song, different animation: pastel boat with kid vs night river with bunny"
+ },
+ {
+  "a": "3o8PPUD_LTk",
+  "b": "LUzcMW2fVQo",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "different songs and shots"
+ },
+ {
+  "a": "l6aKzu0urBQ",
+  "b": "rc1HVHYIVWw",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song; blue bus vs yellow bus with different shots"
+ }
+]

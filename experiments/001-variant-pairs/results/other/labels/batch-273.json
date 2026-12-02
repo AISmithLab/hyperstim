@@ -1,0 +1,72 @@
+[
+ {
+  "a": "7NfW79BwVoA",
+  "b": "V3VRstuRLxg",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same baby-girl short series; A has bee shots, B robot and bunny; different content"
+ },
+ {
+  "a": "GVNifUoi6gs",
+  "b": "_DiK5DiB6pM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "ice cream song, different animation: A girl and bear eating, B girl with popsicle in another room"
+ },
+ {
+  "a": "9tT5lWSfWsU",
+  "b": "7r9T-aJFwVM",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 identical shots and captions; 1/4 shot differs (ATV vs house); new channel logo"
+ },
+ {
+  "a": "bo8L9vhlPfY",
+  "b": "UqxdbgERfds",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "1/4 identical; 1/2 and 3/4 different shots (sleigh vs elephant group, cloud santa); maybe same-song"
+ },
+ {
+  "a": "iPEYyfRW18k",
+  "b": "HZ9ds_41L_M",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B 26s longer version sharing girl-with-shark and orange cow shots of A 9s"
+ },
+ {
+  "a": "uRZ0qosFUtw",
+  "b": "1jrp6xeSQJU",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same monster/sleep song, boy in pajamas but different shots and characters"
+ },
+ {
+  "a": "XzwlIYXO1RA",
+  "b": "HZ9ds_41L_M",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "bath scene and orange cow shot shared; thumbnail and 3/4 shot differ (red bear robot vs bee)"
+ },
+ {
+  "a": "R0yemN-67Vc",
+  "b": "k7tyHzxTgbs",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "rain rain go away with pink elephant robot vs white goat robot; different shots"
+ },
+ {
+  "a": "IeDdD7ATYGA",
+  "b": "adB-NodXYe4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "finger family shorts: bee verse vs bear verse, girl in different shot"
+ },
+ {
+  "a": "-oMT11AltgI",
+  "b": "V3VRstuRLxg",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series as pair 1; A girl and bee, B girl and robot"
+ }
+]

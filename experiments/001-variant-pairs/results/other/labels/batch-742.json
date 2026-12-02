@@ -1,0 +1,16 @@
+[
+ {
+  "a": "8MIbUo7wDEU",
+  "b": "S2DXaM5_yMw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Draw with Blippi episodes, penguin vs bat; B has a different intro"
+ },
+ {
+  "a": "HGbAmPyNMUs",
+  "b": "2s-X2Ub01wk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Draw with Blippi episodes, monster vs T-Rex"
+ }
+]

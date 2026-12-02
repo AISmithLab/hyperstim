@@ -1,0 +1,23 @@
+[
+ {
+  "a": "6TifzK_rIfg",
+  "b": "LHvWQyNv7J4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, make-up time vs lollipop song"
+ },
+ {
+  "a": "GqlOcY6rLEw",
+  "b": "OiMsTdf3pEE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, construction play vs ambulance song"
+ },
+ {
+  "a": "zbKK46mlR6M",
+  "b": "OiMsTdf3pEE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Little Angel shorts, cookie story vs ambulance song"
+ }
+]

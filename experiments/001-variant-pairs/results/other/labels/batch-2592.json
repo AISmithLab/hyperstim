@@ -1,0 +1,58 @@
+[
+ {
+  "a": "Yp-RDwJPOs4",
+  "b": "xOVb3I3pnE0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dancing-fruit series, different episode"
+ },
+ {
+  "a": "E3dgNQuRymo",
+  "b": "Aa3k_eSU424",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dancing-fruit series, different episode"
+ },
+ {
+  "a": "XuNAVVR5jV8",
+  "b": "7GaagjGvSaE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dancing-fruit series, different episode"
+ },
+ {
+  "a": "YtTfTKc3_sU",
+  "b": "Aa3k_eSU424",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dancing-fruit series, different episode"
+ },
+ {
+  "a": "rOQDuN2xZ1M",
+  "b": "HCHdqxO3Dcs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dancing-fruit series, different episode"
+ },
+ {
+  "a": "ARdHv2LpH-Q",
+  "b": "E3dgNQuRymo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dancing-fruit series, different episode"
+ },
+ {
+  "a": "xOVb3I3pnE0",
+  "b": "YtTfTKc3_sU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dancing-fruit series, different episode"
+ },
+ {
+  "a": "ARdHv2LpH-Q",
+  "b": "Q9v359Vdku8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same dancing-fruit series, different episode"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "a": "hLQpuSxki5Q",
+  "b": "5B0AhjtCjGI",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "1/2 and 3/4 identical; 1/4 differs (duckling close-up vs baby duck)"
+ },
+ {
+  "a": "BfGEBEV6-Y8",
+  "b": "V0MPL01DSQc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same channel style, different songs (kittens vs piggy)"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Jq86Urd_j4Y",
+  "b": "FHCdTvi3biw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same animation, identical frames"
+ },
+ {
+  "a": "V5KF64nSm3w",
+  "b": "0e2s0SV-pPE",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation, one version zoomed/cropped closer"
+ },
+ {
+  "a": "u1nikKMn-ls",
+  "b": "V5KF64nSm3w",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "wide shots vs zoomed crop of same shots"
+ },
+ {
+  "a": "h8g_fCyCRt8",
+  "b": "rmD-JVEWp2U",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "same episode, frames differ by timing, borderline"
+ },
+ {
+  "a": "HyuhlwwWRL4",
+  "b": "Wu-DkQR6FYw",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "drawings-to-animation making-of, shared parts"
+ },
+ {
+  "a": "U77TuDvx3dk",
+  "b": "XtQU1n03VAA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same episode, same frames"
+ },
+ {
+  "a": "BDiEXuFUZ3Y",
+  "b": "XtQU1n03VAA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same episode, same frames"
+ },
+ {
+  "a": "p4W4aeR4z4k",
+  "b": "iA875VaKn_A",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different shorts"
+ },
+ {
+  "a": "ffTIdlbQ7uQ",
+  "b": "YLrXB6oznv0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same episode, same frames"
+ },
+ {
+  "a": "1X4s_vsj8no",
+  "b": "Z43YsUNtvbU",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same episode, slightly different length and cut"
+ }
+]

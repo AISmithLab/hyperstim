@@ -1,0 +1,72 @@
+[
+ {
+  "a": "s7ik0a7ayVw",
+  "b": "B6XJTb8vplc",
+  "label": "same-song",
+  "confidence": 0.45,
+  "note": "Two Shorts of the frog song; frames show different shots of the frog-suit baby"
+ },
+ {
+  "a": "6I0iP3wlMo8",
+  "b": "bmtMMAsrZ7g",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Finger Family Shorts series, different color verse and characters"
+ },
+ {
+  "a": "QQHXeaw2ZO8",
+  "b": "0P11NOSvYdQ",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B is a 20-min compilation with other songs; buckle-up part not seen in frames"
+ },
+ {
+  "a": "WKrX7RCgzPM",
+  "b": "HdqQhtdxklg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same finger family song; A at the beach, B in a garden, different shots"
+ },
+ {
+  "a": "ws0Wz-J1kpg",
+  "b": "nZJq2cAGxaw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Johny Johny; A horizontal room scenes, B vertical Short with different shots"
+ },
+ {
+  "a": "WKrX7RCgzPM",
+  "b": "M64wJ6g1epc",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B compilation starts with A's beach finger family (same 1/4 frame), then other songs"
+ },
+ {
+  "a": "aSM3b-5Ir_s",
+  "b": "GeUiUNLOfjI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Ten in the Bed camping; frames show different scenes, A longer with other songs"
+ },
+ {
+  "a": "q7TYyzvf4Ng",
+  "b": "7MFXCay426Q",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B compilation contains A's dinosaur shots (triceratops by tree), then other songs"
+ },
+ {
+  "a": "QQHXeaw2ZO8",
+  "b": "eLVAaq5N1HA",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Seat belt song; B compilation's car scene is a different animation"
+ },
+ {
+  "a": "HQDMn7sKXK4",
+  "b": "HdqQhtdxklg",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Finger family 'It is yellow'; A indoors with mom, B in garden with dad"
+ }
+]

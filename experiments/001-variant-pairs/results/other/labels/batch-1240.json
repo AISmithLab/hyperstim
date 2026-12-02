@@ -1,0 +1,72 @@
+[
+ {
+  "a": "TOQ3fqJeNuc",
+  "b": "eP72y6cUTm0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "puppet scene series, different episodes and sets"
+ },
+ {
+  "a": "mG0DyoxGwmE",
+  "b": "oWDHjVswW-Q",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "how-to-draw series, different characters drawn"
+ },
+ {
+  "a": "MhgUhRn6AOw",
+  "b": "pkzOe-Io5d4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "spot the long dog series, different episode clips"
+ },
+ {
+  "a": "-RpDqb_ixpI",
+  "b": "HsLwzWuHtzY",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "magazine review series, different issues and pages"
+ },
+ {
+  "a": "3y8ZJLoprO8",
+  "b": "xthuZ4ynTJg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "magazine review series, different issues and pages"
+ },
+ {
+  "a": "bmVjyA2-m4s",
+  "b": "CVmCtsicKww",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "toy pretend play with same figures; finals vs prediction, different scenes"
+ },
+ {
+  "a": "-RpDqb_ixpI",
+  "b": "4k9PV9fEYbE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "magazine review series, different issues and pages"
+ },
+ {
+  "a": "U8rveDMOUrk",
+  "b": "pkzOe-Io5d4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "spot the long dog series, different episode clips"
+ },
+ {
+  "a": "kVqSbHAdk00",
+  "b": "8vR0nLe_Ow4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "craft DIY series, different crafts"
+ },
+ {
+  "a": "Z_FVajMRrfw",
+  "b": "pkzOe-Io5d4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "spot the long dog series, different episode clips"
+ }
+]

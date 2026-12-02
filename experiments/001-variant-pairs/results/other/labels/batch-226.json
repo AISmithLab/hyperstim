@@ -1,0 +1,114 @@
+[
+ {
+  "a": "EBpsqNuscuw",
+  "b": "yh3LBh_Z6HA",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "loop mashups from one clip pool; one clip (kid in costume) shared, rest differ; thumbnail recolored"
+ },
+ {
+  "a": "gP_KmmcD2Xs",
+  "b": "IIt9xt91TOQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "mashups share the doctor/phone split clip; other clips differ; thumbnail recolored"
+ },
+ {
+  "a": "_lPceugMCkU",
+  "b": "WZGCRFur1Zc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "share the yellow-background woman clip; other clips differ"
+ },
+ {
+  "a": "vVOzZs60Q4U",
+  "b": "x2e7M707T3U",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song mashup, no shared clips visible; thumbnail recolored"
+ },
+ {
+  "a": "UP0qHDJ5V04",
+  "b": "ZkweIdBN0hU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song mashup, different clips; thumbnail recolored"
+ },
+ {
+  "a": "ldqMZzMbnFo",
+  "b": "BZMxXcBhdB4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "mashups from same clip pool; doctor/phone split and kid clips shared, one clip differs; check by download"
+ },
+ {
+  "a": "TOB4h_-L_fQ",
+  "b": "yT6itpZ34sc",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "kid and costume-couch clips shared, reordered; one clip differs; check by download"
+ },
+ {
+  "a": "9Rs6P5yJRLw",
+  "b": "3fMVGXpMnfU",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song mashup, different clips"
+ },
+ {
+  "a": "fzOlA6Qs6ms",
+  "b": "qHYRLivCIZw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song mashup, different clips; thumbnail recolored"
+ },
+ {
+  "a": "5sg0dtcOgMg",
+  "b": "lJqirCxOwbA",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Halloween-titled mashups, different clips"
+ },
+ {
+  "a": "yT6itpZ34sc",
+  "b": "yKiOnehEo7I",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same title, different clips in mashup; thumbnail recolored"
+ },
+ {
+  "a": "MRpD6QCmWwU",
+  "b": "BZMxXcBhdB4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "bear-suit and doctor/phone split clips shared, reordered; check by download"
+ },
+ {
+  "a": "9LQGNxF-8sU",
+  "b": "WZGCRFur1Zc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "kitchen clip shared, other clips differ"
+ },
+ {
+  "a": "yT6itpZ34sc",
+  "b": "lN9Wp2JWAKM",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "one kid clip shared, other clips differ"
+ },
+ {
+  "a": "zCUfDaWV7vc",
+  "b": "BZMxXcBhdB4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "doctor/phone split and kid clips shared, one clip differs; check by download"
+ },
+ {
+  "a": "XizD_urWheE",
+  "b": "BZMxXcBhdB4",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "doctor/phone split clip shared, others differ"
+ }
+]

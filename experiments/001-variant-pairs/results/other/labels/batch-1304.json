@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Xcyll6jHgk8",
+  "b": "N6V98eqs_Ks",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same Baby Shark song, different animation: other character designs and sets in all frames"
+ },
+ {
+  "a": "a_Jp2x60XWM",
+  "b": "abf2Vy_aen0",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same-title compilations; same opening song, other frames show different scenes"
+ },
+ {
+  "a": "FPvrPVJy5hs",
+  "b": "5I2O6M7dKig",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same-title compilations with mermaid/police lead; frames show different scenes"
+ },
+ {
+  "a": "BzJUZYfWemw",
+  "b": "jCv9ft2r7_Q",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same-title compilations; wolf-costume and police scenes in both, different moments"
+ },
+ {
+  "a": "LYu1o_RoErE",
+  "b": "7qJodDH1SFM",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same-title compilations of job songs; frames show different scenes"
+ },
+ {
+  "a": "PHLUQtSfwP8",
+  "b": "lUyW0SzX8FE",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same-title job compilations; shared police/woman scene seen in another video, frames differ"
+ },
+ {
+  "a": "OZ7AmTAWJZE",
+  "b": "wkjThefHCUc",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B (372s) contains the A fire-truck scene with firefighters; B is a longer version with more"
+ },
+ {
+  "a": "-iY8lQWfI1U",
+  "b": "fUU0bvkUcyk",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "same-title compilations; identical robber-with-bag shot at 1/4, other frames differ"
+ },
+ {
+  "a": "XxSd4t-j-_w",
+  "b": "yc6wJtehOCc",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Baa Baa Black Sheep, white vs black sheep; different shots and layouts beyond the shared Rosoo logo"
+ },
+ {
+  "a": "ZEfVxvOhGdg",
+  "b": "Bj-Vgin1ivc",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same-title compilations; ice cream song lead, other frames different scenes"
+ }
+]

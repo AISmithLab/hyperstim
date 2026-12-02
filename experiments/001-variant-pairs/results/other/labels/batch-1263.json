@@ -1,0 +1,72 @@
+[
+ {
+  "a": "GzvlonzESGk",
+  "b": "TlBsjVWgZD8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same series template, different words and pictures"
+ },
+ {
+  "a": "AhKGODbDEAE",
+  "b": "TlBsjVWgZD8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same series template, different words and pictures"
+ },
+ {
+  "a": "AhKGODbDEAE",
+  "b": "GzvlonzESGk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same series template, different words and pictures"
+ },
+ {
+  "a": "BXRiqWh8huc",
+  "b": "GzvlonzESGk",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same series template, different words and pictures"
+ },
+ {
+  "a": "AhKGODbDEAE",
+  "b": "BXRiqWh8huc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same series template, different words and pictures"
+ },
+ {
+  "a": "tTB6BK7VRUs",
+  "b": "5X70lEgH3ZA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same action-verbs template on beach, different verbs and drawings"
+ },
+ {
+  "a": "eahpYPXwoJk",
+  "b": "5X70lEgH3ZA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same action-verbs template on beach, different verbs and drawings"
+ },
+ {
+  "a": "LoX05TjFWN0",
+  "b": "5X70lEgH3ZA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same action-verbs template on beach, different verbs and drawings"
+ },
+ {
+  "a": "LetQqpOVsmI",
+  "b": "5X70lEgH3ZA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same action-verbs template on beach, different verbs and drawings"
+ },
+ {
+  "a": "FJQhvLit7YM",
+  "b": "5X70lEgH3ZA",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same action-verbs template on beach, different verbs and drawings"
+ }
+]

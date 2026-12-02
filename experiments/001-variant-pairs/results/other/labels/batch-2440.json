@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NIyBNpThrsI",
+  "b": "zlr_hUs0Hxo",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different elf clips"
+ },
+ {
+  "a": "0zPS179qJOY",
+  "b": "C9udGHBUw5g",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different content"
+ },
+ {
+  "a": "0aLAdd9OJpk",
+  "b": "fhDfv9vDK8g",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different content"
+ },
+ {
+  "a": "mZWGnOkUrWA",
+  "b": "g4SACz6RHGY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different content"
+ },
+ {
+  "a": "kTVfidbV9NA",
+  "b": "L41rLm1fo7M",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different content"
+ },
+ {
+  "a": "fhDfv9vDK8g",
+  "b": "yHi0yXm3yV4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different content"
+ },
+ {
+  "a": "DrrqFK-Axls",
+  "b": "HhVsoGTWl9c",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same workout format, different kids and settings"
+ },
+ {
+  "a": "TCB6DHxuDJw",
+  "b": "GUIsI9xoPK8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same workout format, different kid and outfit"
+ },
+ {
+  "a": "C9udGHBUw5g",
+  "b": "eovPjpj_M0E",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different content"
+ },
+ {
+  "a": "wMRW119mWsA",
+  "b": "yHi0yXm3yV4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "same series, different content"
+ }
+]

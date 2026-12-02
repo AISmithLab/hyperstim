@@ -1,0 +1,44 @@
+[
+ {
+  "a": "JpGanORY2jA",
+  "b": "phoj8EYGGQA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two Little Angel shorts, same vertical crop style, different songs and footage"
+ },
+ {
+  "a": "ESCuZr4GaFk",
+  "b": "GY0FmCbMhjQ",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "ABC board with JJ vs vehicles on rails; different animation"
+ },
+ {
+  "a": "MHvcjXdRKL8",
+  "b": "l2Stoo-fjVc",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Old MacDonald: live-action Blippi vs CoComelon animation"
+ },
+ {
+  "a": "D0XSYXKQZR8",
+  "b": "2FM3B-vXeBM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Both Blippi dance videos, different footage and set"
+ },
+ {
+  "a": "phoj8EYGGQA",
+  "b": "e1aleUYN4UY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Two Little Angel shorts, different songs and footage"
+ },
+ {
+  "a": "gwdZovvewZA",
+  "b": "rRv-vEZigJE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same mascot set and characters; letters vs numbers content"
+ }
+]

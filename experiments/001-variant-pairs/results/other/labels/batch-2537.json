@@ -1,0 +1,72 @@
+[
+ {
+  "a": "XhEwLkPnJyQ",
+  "b": "U6MBFZY_y2o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same template, different questions"
+ },
+ {
+  "a": "XhEwLkPnJyQ",
+  "b": "AbCsLxMTG-A",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same girl and bubbles, green snowy vs blue background, questions differ"
+ },
+ {
+  "a": "U6MBFZY_y2o",
+  "b": "AbCsLxMTG-A",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same girl and bubbles, green vs blue background"
+ },
+ {
+  "a": "kpNaXE8laBU",
+  "b": "3k7LXcWKpMQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs"
+ },
+ {
+  "a": "82I1bZ1s3tI",
+  "b": "IIjy25f6IVQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs"
+ },
+ {
+  "a": "iojDDIz4SCI",
+  "b": "82I1bZ1s3tI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs"
+ },
+ {
+  "a": "IIjy25f6IVQ",
+  "b": "rvp44gzaTsE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs"
+ },
+ {
+  "a": "Jc1s69cAW10",
+  "b": "AbCsLxMTG-A",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same girl and bubbles, white vs blue background"
+ },
+ {
+  "a": "Jc1s69cAW10",
+  "b": "XhEwLkPnJyQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same girl and bubbles, white vs green background"
+ },
+ {
+  "a": "fL1n-0Yaxb4",
+  "b": "8QoR6A04hWM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs"
+ }
+]

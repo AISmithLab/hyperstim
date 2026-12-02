@@ -1,0 +1,121 @@
+[
+ {
+  "a": "kZKDWkoBCPA",
+  "b": "y_PV2jZFbYw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different countdown episodes, shared title card template"
+ },
+ {
+  "a": "9RekbrGligY",
+  "b": "8kg-uytol9k",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Forest Camp compilations; no shared frames visible"
+ },
+ {
+  "a": "AFTFHI0lZLM",
+  "b": "6qyD5JS4_BU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "two promo variants with different clips"
+ },
+ {
+  "a": "3zUSBXprIww",
+  "b": "KzzsCuL-QEA",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "short vertical clips; similar owl and bird shots, B longer"
+ },
+ {
+  "a": "zsjzWZj9Lyc",
+  "b": "9zCOrkM3xWA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different countdown episodes"
+ },
+ {
+  "a": "BMNkYnes3lY",
+  "b": "9zCOrkM3xWA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different countdown episodes"
+ },
+ {
+  "a": "4MEb_HBpqi4",
+  "b": "y_PV2jZFbYw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different countdown episodes"
+ },
+ {
+  "a": "7QJ0B9esZhM",
+  "b": "3zUSBXprIww",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "vertical shorts on making friends; similar shots, A longer"
+ },
+ {
+  "a": "yUb36QjUMng",
+  "b": "8kg-uytol9k",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Forest Camp compilations; no shared frames visible"
+ },
+ {
+  "a": "F83qYtxHMVc",
+  "b": "zQu0zbGfHZk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different compilation episodes"
+ },
+ {
+  "a": "9RekbrGligY",
+  "b": "C7TETGk8CeU",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "compilations; B shares a shot with Forest Camp Fun, not visibly with A"
+ },
+ {
+  "a": "8kg-uytol9k",
+  "b": "9z2_W-PQVbs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Forest Camp compilations"
+ },
+ {
+  "a": "9RekbrGligY",
+  "b": "yUb36QjUMng",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Forest Camp compilations"
+ },
+ {
+  "a": "9RekbrGligY",
+  "b": "9z2_W-PQVbs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Forest Camp compilations"
+ },
+ {
+  "a": "2aeastpZe3c",
+  "b": "4MEb_HBpqi4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different countdown episodes"
+ },
+ {
+  "a": "kZKDWkoBCPA",
+  "b": "9zCOrkM3xWA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different countdown episodes"
+ },
+ {
+  "a": "zsjzWZj9Lyc",
+  "b": "kZKDWkoBCPA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different countdown episodes"
+ }
+]

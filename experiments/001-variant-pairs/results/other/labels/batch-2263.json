@@ -1,0 +1,72 @@
+[
+ {
+  "a": "c988VtU6i7o",
+  "b": "nX4GdLEiOnM",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different footage"
+ },
+ {
+  "a": "nREIH7r-eKI",
+  "b": "e0FhX7KUPlQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same footage, different thumbnail and title"
+ },
+ {
+  "a": "snZkae9hOhg",
+  "b": "mKVYgro6Kpo",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Toy lava vs live action lava, different footage"
+ },
+ {
+  "a": "SObGaIgoBIw",
+  "b": "59GqQydUWGc",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different footage"
+ },
+ {
+  "a": "eYjwZJ6REfo",
+  "b": "BZI2iFfzwHw",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different footage"
+ },
+ {
+  "a": "bqUc8wXqdhs",
+  "b": "c1w0uuJvi54",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different footage"
+ },
+ {
+  "a": "c988VtU6i7o",
+  "b": "yy9eMxUlPpI",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different footage"
+ },
+ {
+  "a": "w5kGb-Qg8ZY",
+  "b": "NxOjl9bYN7w",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different songs and footage"
+ },
+ {
+  "a": "klBxHUBLToI",
+  "b": "_YlYArHJ7ss",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Different footage"
+ },
+ {
+  "a": "DcYi-lndx5Q",
+  "b": "Mgk0kN1bDak",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same Blippi Wonders series intro, different episodes"
+ }
+]

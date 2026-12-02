@@ -1,0 +1,72 @@
+[
+ {
+  "a": "f_8pS350DnQ",
+  "b": "16liwCAHnCg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Same scenes at 1/2 and 3/4 (tiger cars, train); different 1/4 shot; channel reuses scenes."
+ },
+ {
+  "a": "kVZx_glAoV8",
+  "b": "ScIquHzz9QU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "'Where is my...' song format, different animation."
+ },
+ {
+  "a": "77Y21zvad5Q",
+  "b": "aXEBUkcThqI",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Ice cream sharing song, different animation."
+ },
+ {
+  "a": "aX8lWXqn45A",
+  "b": "8WLEJNLcvsc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same characters and set, different content."
+ },
+ {
+  "a": "Eh3mM2Ln0dk",
+  "b": "wq5mOrf4jc8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same characters and sets, different content; reused stock scenes elsewhere."
+ },
+ {
+  "a": "kCSk5E4_tBQ",
+  "b": "2nPau-rSAuM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Police and thief theme, different animation."
+ },
+ {
+  "a": "kVZx_glAoV8",
+  "b": "XJcOhaex3Ho",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "'Where is my...' song format, different animation."
+ },
+ {
+  "a": "XJcOhaex3Ho",
+  "b": "ScIquHzz9QU",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "'Where is my...' song format, different animation."
+ },
+ {
+  "a": "kVZx_glAoV8",
+  "b": "Qy_VqjnsWtU",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a compilation (822 s) starting with A's song."
+ },
+ {
+  "a": "wD_s5J1uNUg",
+  "b": "YI_3hrJqPi0",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is a compilation (885 s) including A's baby care song."
+ }
+]

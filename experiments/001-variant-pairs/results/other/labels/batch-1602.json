@@ -1,0 +1,72 @@
+[
+ {
+  "a": "fLVxM51MDi8",
+  "b": "UXKrvjBfQII",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Same word-grid challenge template, different word sequences"
+ },
+ {
+  "a": "6wpj-gxmTAw",
+  "b": "aa9SRbo4S-8",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Helicopter song shorts, different shots (bear with hammer vs tire, cat with pole)"
+ },
+ {
+  "a": "HuDTqOAiVbw",
+  "b": "ILltq8_ry4I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Phonics series, letter G vs H, different words and characters"
+ },
+ {
+  "a": "dzAKOp5Mv8Y",
+  "b": "ZtvuZzYtpVg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Finger family series, Grandma vs Uncle, different characters and colors"
+ },
+ {
+  "a": "5v29foXFBmE",
+  "b": "WO7d4wp5cnY",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same food quiz layout, different characters (raccoons vs Bimi and Lindsey) and items"
+ },
+ {
+  "a": "XATUklWFvBo",
+  "b": "vNzgLx7WxwQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Guess-the-shape template, different shapes"
+ },
+ {
+  "a": "Ckr5U4V07z8",
+  "b": "-vs7iOT3xI0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Phonics series, letter B vs C"
+ },
+ {
+  "a": "G9GNgjsvWws",
+  "b": "mjhAoH7ungM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same title and identical frames"
+ },
+ {
+  "a": "Ckr5U4V07z8",
+  "b": "GxcQDUN6W8Y",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Phonics series, letter B vs D"
+ },
+ {
+  "a": "HuDTqOAiVbw",
+  "b": "oC6RaUSok20",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Phonics series, letter G vs I"
+ }
+]

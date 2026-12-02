@@ -1,0 +1,72 @@
+[
+ {
+  "a": "3Eb-ixqt4JE",
+  "b": "62XYtJhiNEU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different craft projects, shared intro"
+ },
+ {
+  "a": "XqK5ytpnN-Y",
+  "b": "8kUE--Rzth8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "62XYtJhiNEU",
+  "b": "pc5rH1wdVXI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "h774ToqXwiE",
+  "b": "JgzoMtwTcII",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same Hickory Dickory animation; lyric caption replaced by logo overlay"
+ },
+ {
+  "a": "5Sxx1zxvGw8",
+  "b": "gFXzMjd0wY0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "A7uPS0MQM1U",
+  "b": "VPBLx7nICPc",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same story, different animation"
+ },
+ {
+  "a": "J0NWqw9C0C4",
+  "b": "3DKNYOppEAw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same pumpkin animation, now shown beside Mr Jessup playing guitar"
+ },
+ {
+  "a": "y7iLJ2EHt-s",
+  "b": "LQCKSkKOEKs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "VPBLx7nICPc",
+  "b": "8q7tpDmoUsA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "Awjj7tVc030",
+  "b": "y7iLJ2EHt-s",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same story, read aloud vs sing along"
+ }
+]

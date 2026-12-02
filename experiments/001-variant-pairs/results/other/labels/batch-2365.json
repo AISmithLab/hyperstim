@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pB6n-sjs5cQ",
+  "b": "SaGYe0jamdQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel format, different content"
+ },
+ {
+  "a": "tRnly1LvG6E",
+  "b": "hXkevViuiPs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel format, different content"
+ },
+ {
+  "a": "li3pOFEpFz0",
+  "b": "trMhQauJQJ8",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ },
+ {
+  "a": "eBm6q4Oakgw",
+  "b": "cdP39Cjljlw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel format, different content"
+ },
+ {
+  "a": "50kCGALmKtc",
+  "b": "xOkfz5D0jw4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel format, different content"
+ },
+ {
+  "a": "nUA97KNQklI",
+  "b": "7hNQJ64UNhs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same plasticine shots reused, B adds overlay and other clips"
+ },
+ {
+  "a": "STiZMQKxEv4",
+  "b": "j-nbuFUenUU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel format, different content"
+ },
+ {
+  "a": "VA20Pgs7Y94",
+  "b": "ViQzcAb8s0c",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different content"
+ },
+ {
+  "a": "GBHM6WAsfW0",
+  "b": "RUiSi86swug",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same channel format, different content"
+ },
+ {
+  "a": "6wO3jDEp_e0",
+  "b": "A_7bDd6fjsE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same family shots reordered, captions swapped, one shorter"
+ }
+]

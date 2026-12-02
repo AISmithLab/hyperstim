@@ -1,0 +1,72 @@
+[
+ {
+  "a": "vgeFwZc_Sjc",
+  "b": "qhI1CJZgRkQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same mouse and clock animation, frames at same positions show different moments; possibly reordered cut"
+ },
+ {
+  "a": "xsTLQQXLdT0",
+  "b": "kHWV3gyBPiU",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "same fruit characters; B has superhero fruit shots not seen in A, A has shots not in B"
+ },
+ {
+  "a": "_R3wXfISBiU",
+  "b": "-aos47-t560",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same finger family layout and shots, human family replaced by pug family, different backgrounds"
+ },
+ {
+  "a": "ReQnaKf_8m0",
+  "b": "mQtQL560wRg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same kangaroo animation; B adds KANGAROO text, different baby face insert, pillarboxed shots"
+ },
+ {
+  "a": "r8plsFGbywI",
+  "b": "pgP9oeoxSH8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames; only thumbnail adds a 5M sign"
+ },
+ {
+  "a": "lKnMf86vbQo",
+  "b": "OqRDMJOoeLk",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same animation; one shot changed (broccoli replaced by carrot), rest identical"
+ },
+ {
+  "a": "4704iSPqKRA",
+  "b": "T7mvgrTh9rM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same pig and penguin set; B adds PIG title, pizza plate shot, different layout; lengths differ"
+ },
+ {
+  "a": "SirHrmEBreM",
+  "b": "hAeOpYCUXKU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same lion animation; lower-case vs upper-case letter, B adds LADYBUG text and pillarboxed shots"
+ },
+ {
+  "a": "X6iJny8ijPA",
+  "b": "1FJj9XZQumc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "vegetables song with different vegetable characters and shots"
+ },
+ {
+  "a": "r7kYgD0h9AM",
+  "b": "7tmJc9Th8TI",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same panda dance animation, nothing visibly changed"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "-IXmSWvWH8s",
+  "b": "mFnvarUFZko",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "same live-action footage; music-note overlay placed differently at 3/4"
+ },
+ {
+  "a": "3hEvSkffR70",
+  "b": "AxtQeFB2MfA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "vcNF_VfPyNg",
+  "b": "AxtQeFB2MfA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "Vv6Wr4h8mgs",
+  "b": "-JCjidaZ5G4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "emoji challenge, different animals"
+ },
+ {
+  "a": "AxtQeFB2MfA",
+  "b": "lo5rbh6qGXo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different sink-or-float episodes"
+ },
+ {
+  "a": "4Rnh1Cnk4NY",
+  "b": "-JCjidaZ5G4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "emoji challenge, different animals"
+ },
+ {
+  "a": "Vv6Wr4h8mgs",
+  "b": "4Rnh1Cnk4NY",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "emoji challenge, different animals"
+ },
+ {
+  "a": "dxauXvPfnQg",
+  "b": "wpMZIl08_t0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "same live-action footage"
+ },
+ {
+  "a": "3hEvSkffR70",
+  "b": "kIhFRZCZSk4",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "both dino sink-or-float, same 61 s length, but no frames match; possibly reshot or reordered"
+ },
+ {
+  "a": "7I0O9xDX5Zw",
+  "b": "u3Cv3qE8zP0",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same 55 s length; 1/2 frame and bus-with-trees shot shared, other frames differ (sad vs happy bus)"
+ }
+]

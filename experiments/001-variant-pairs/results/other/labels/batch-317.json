@@ -1,0 +1,72 @@
+[
+ {
+  "a": "iHPxm3bOWWc",
+  "b": "myL08G-22Qs",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Nearly identical; needlefish clip at 1/2 shows a different shot, rest of frames match"
+ },
+ {
+  "a": "jRVrbl2ozmo",
+  "b": "qzWRtEliNcs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical; title wording differs"
+ },
+ {
+  "a": "znSlCijmnGI",
+  "b": "ol2dm8II5r4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "uOc4c-iW4ug",
+  "b": "pen7B0F0qas",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "txbk9Td39Fk",
+  "b": "tF-_le_WWkM",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical"
+ },
+ {
+  "a": "EG3T1MtIIgk",
+  "b": "k_vW1qVW7Y4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same vehicles ABC song, different car footage and label font at every frame"
+ },
+ {
+  "a": "brUPMOK_5NY",
+  "b": "19lgXMMSlmQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same insects ABC song; different clips, beach background added to letters"
+ },
+ {
+  "a": "3mzEbXBWz88",
+  "b": "pJ3FdIZsmm0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same fruit ABC song, different fruit footage throughout"
+ },
+ {
+  "a": "VO5zL0I8rRE",
+  "b": "n8Z41okEFdY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Same sea animals ABC song, different animals and footage"
+ },
+ {
+  "a": "ZzECtzxhp4s",
+  "b": "AuQN7D6i2us",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames identical; only thumbnail differs"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a":"xpllvvtYh14","b":"IdPcvNe3_go","label":"re-upload","confidence":0.9,"note":"same short, all frames identical, same title and length"},
+{"a":"vmnmQxt4Hh0","b":"cQneQlIxO3c","label":"re-upload","confidence":0.9,"note":"same short, all frames identical, same title and length"},
+{"a":"qyvUF-iREQI","b":"kZS7l3j79zs","label":"re-edit","confidence":0.5,"note":"same field scene at 1/2; B has logo card and different later shots, A ends early on end screen; cut differently"},
+{"a":"IdPcvNe3_go","b":"v7_fy_ZFL8s","label":"re-upload","confidence":0.9,"note":"same short, all frames identical, same title and length"},
+{"a":"xpllvvtYh14","b":"v7_fy_ZFL8s","label":"re-upload","confidence":0.9,"note":"same short, all frames identical, same title and length"},
+{"a":"NUQCsM0rhdM","b":"u7ctK1x3KlU","label":"re-edit","confidence":0.5,"note":"same length, same bus shots and balloon character, but other frames show different shots; maybe reordered"},
+{"a":"W1KuA4HiJqY","b":"BoKxRc0gCQM","label":"re-skin","confidence":0.55,"note":"same thumbnail and length; pink bus same pose but new road background; other frames differ, unsure"},
+{"a":"PwktAtTAe0I","b":"uCJfahmbdmE","label":"re-upload","confidence":0.9,"note":"same short, all frames identical, same title and length"},
+{"a":"kFV64m9dzHk","b":"u7ctK1x3KlU","label":"re-edit","confidence":0.5,"note":"same length, same bus and scared-balloon shots; 1/4 differs (sheep vs Cuquin); maybe shots swapped"},
+{"a":"gZLEdwe8N-s","b":"G8BPD4IJoLQ","label":"re-upload","confidence":0.9,"note":"same short, all frames identical, same title and length"}
+]

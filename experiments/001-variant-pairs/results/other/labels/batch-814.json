@@ -1,0 +1,37 @@
+[
+ {
+  "a": "qjCrR7HHkKw",
+  "b": "JUZ7UTHPB9E",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the Om Nom Stories series; shared intro and characters, different settings and story"
+ },
+ {
+  "a": "CUpsdYSD5R0",
+  "b": "auXJnmkWKOI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the Om Nom Stories series; shared intro and characters, different settings and story"
+ },
+ {
+  "a": "CUpsdYSD5R0",
+  "b": "tpLqnz8z2ps",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the Om Nom Stories series; shared intro and characters, different settings and story"
+ },
+ {
+  "a": "bDf6duDw8L0",
+  "b": "tpLqnz8z2ps",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the Om Nom Stories series; shared intro and characters, different settings and story"
+ },
+ {
+  "a": "CUpsdYSD5R0",
+  "b": "00ok0Okqa34",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "different episodes of the Om Nom Stories series; shared intro and characters, different settings and story"
+ }
+]

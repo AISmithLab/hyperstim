@@ -1,0 +1,72 @@
+[
+ {
+  "a": "8YKEkzJFCQM",
+  "b": "Q0HRT6bHntA",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same boy-with-lamb 3D render and pose; A adds a girl on pink set, B boy alone on green background"
+ },
+ {
+  "a": "UsKD16LLd1k",
+  "b": "NOLTzCBRZFA",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same calculator tutorial template and title card, different topic"
+ },
+ {
+  "a": "rvN66j23laA",
+  "b": "5XfL3tTi01k",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same chalkboard fraction template, opposite conversion, different content"
+ },
+ {
+  "a": "zz6fHULGsio",
+  "b": "3Vb8fw4qmwg",
+  "label": "re-upload",
+  "confidence": 0.5,
+  "note": "mostly a still drawing, not animation (still-card rule): same Elsa drawing collage layout, hair recolored blonde to purple; mostly still image"
+ },
+ {
+  "a": "xxqClcDmt7U",
+  "b": "9F4vytvj_Fw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different lyric parts of same song on the same Sebastian template"
+ },
+ {
+  "a": "wGzaqhD1MpM",
+  "b": "9F4vytvj_Fw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different lyric parts of same song on the same Sebastian template"
+ },
+ {
+  "a": "KURX4EGMLKU",
+  "b": "9F4vytvj_Fw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different lyric parts of same song on the same Sebastian template"
+ },
+ {
+  "a": "C1aTmolkMxk",
+  "b": "9F4vytvj_Fw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different lyric parts of same song on the same Sebastian template"
+ },
+ {
+  "a": "xlA1tLkQlYA",
+  "b": "C1aTmolkMxk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different lyric parts of same song on the same Sebastian template"
+ },
+ {
+  "a": "C1aTmolkMxk",
+  "b": "tBaJGhmBGkc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different lyric parts of same song on the same Sebastian template"
+ }
+]

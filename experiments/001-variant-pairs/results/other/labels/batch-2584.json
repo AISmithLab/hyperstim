@@ -1,0 +1,72 @@
+[
+ {
+  "a": "GUFUPmIt04M",
+  "b": "q1M92XdPbYA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same title and length; audio card redesigned"
+ },
+ {
+  "a": "C2L_hFpTwk8",
+  "b": "cQDV3v2VIJg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different songs"
+ },
+ {
+  "a": "0TupJvX_LRE",
+  "b": "bgBm0IMfi90",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same kids dance grid, different title overlay and host shots"
+ },
+ {
+  "a": "mM98QCzRzvk",
+  "b": "biNTDmSVQ3c",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different livestreams"
+ },
+ {
+  "a": "o9nu5HpD4xU",
+  "b": "k-07n_KLwkM",
+  "label": "captions",
+  "confidence": 0.55,
+  "note": "same challenge set, title overlay differs; possibly same footage"
+ },
+ {
+  "a": "IU632wBpS4o",
+  "b": "RoFWJwUwkyM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Lego happy vs sad songs"
+ },
+ {
+  "a": "mM98QCzRzvk",
+  "b": "1Soc_drZZAo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different livestream"
+ },
+ {
+  "a": "1Soc_drZZAo",
+  "b": "dLsnOAwDMDo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different livestream"
+ },
+ {
+  "a": "t5QHIkZbrzk",
+  "b": "f7Q5f5qmV1k",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different livestream"
+ },
+ {
+  "a": "tvr7HTY-SkA",
+  "b": "1Soc_drZZAo",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same livestream, frames identical"
+ }
+]

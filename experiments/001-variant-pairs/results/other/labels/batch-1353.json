@@ -1,0 +1,72 @@
+[
+ {
+  "a": "s6VodLGcmVc",
+  "b": "IJqyEyJ4SeA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Quiz series shorts, same pink quiz template, different questions"
+ },
+ {
+  "a": "V4mWLVAFCDM",
+  "b": "17DdzxXQIPI",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same anthem, lyric video vs instrumental with different animation"
+ },
+ {
+  "a": "Fn5wxY1WEUY",
+  "b": "VvPwfBSD0MM",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "Same rooster song, similar chicken art but different shots and scenes"
+ },
+ {
+  "a": "bNsr6SoCn2c",
+  "b": "K2GBBpsE3Yw",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Same song, farm/text scenes vs circus scenes; different animation"
+ },
+ {
+  "a": "pioKr0Tvplw",
+  "b": "uB8-xB0TvJc",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Same song, 3D animation vs 2D beach scenes"
+ },
+ {
+  "a": "8a2GiKrVxec",
+  "b": "U9pY1EASFeM",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same planets song, different animation and characters"
+ },
+ {
+  "a": "aYAhgScQsgo",
+  "b": "-nb13GVJR7U",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same ice-breaking song, different characters and scenes"
+ },
+ {
+  "a": "IJqyEyJ4SeA",
+  "b": "Q7jakQf2Qrk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Quiz series shorts, same pink quiz template, different questions"
+ },
+ {
+  "a": "ba1tAfD354k",
+  "b": "WwtmIikX-ks",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "Same song, cartoon gecko vs silhouette animation"
+ },
+ {
+  "a": "UY3b0vrYSVU",
+  "b": "29fWySYDqnU",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same prayer song, different animation and characters"
+ }
+]

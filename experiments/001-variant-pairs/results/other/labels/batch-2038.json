@@ -1,0 +1,72 @@
+[
+ {
+  "a": "QuOjWcyn72k",
+  "b": "sLMpPUS1KAA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Halloween storytime shorts: zoo animals vs skeleton song, different picture books in same vertical frame"
+ },
+ {
+  "a": "z06foUOVMq0",
+  "b": "WYv2tELlErg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "live-action craft series, same hosts and set; mask vs sock puppet craft"
+ },
+ {
+  "a": "z06foUOVMq0",
+  "b": "QPDpD_625Pk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same craft series; monster mask vs mitten craft, different outfits and content"
+ },
+ {
+  "a": "1D3RAvT6kJo",
+  "b": "8q1uM0DfIIM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different shorts: Earth story vs opposites characters"
+ },
+ {
+  "a": "8hjbWBnFakI",
+  "b": "8q1uM0DfIIM",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "punctuation picture book vs opposites characters, different art"
+ },
+ {
+  "a": "b1ACBcooQjY",
+  "b": "nK7NpzUhNxk",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "16-min activity plus read-aloud vs 3-min activity-only cut; same mitten craft footage"
+ },
+ {
+  "a": "Ab-WlTVxCrg",
+  "b": "QPDpD_625Pk",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same craft series; painting with leaves vs mitten craft"
+ },
+ {
+  "a": "R6DJnlkE6W8",
+  "b": "a2qpKjq1eZs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "word shorts series: physics words vs technology words, different illustrations"
+ },
+ {
+  "a": "JvQFjBWjhsY",
+  "b": "WYv2tELlErg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same craft series; playdough octopus vs sock puppet"
+ },
+ {
+  "a": "JvQFjBWjhsY",
+  "b": "Ab-WlTVxCrg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same craft series; playdough octopus vs painting with leaves"
+ }
+]

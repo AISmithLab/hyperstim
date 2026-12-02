@@ -1,0 +1,14 @@
+[
+{"a":"abwPNFOSocY","b":"W6OwMT-t9uA","label":"same-template","confidence":0.8,"note":"Baby Taku challenge shorts series; football vs bowling, different content on same set and characters"},
+{"a":"2beAr_WwZAo","b":"IrR31h3Yc_U","label":"shared-segments","confidence":0.6,"note":"short cut from long story; B frames show teacher scenes not seen in A's frames"},
+{"a":"SpZOfjc5b7Y","b":"egDmo2Bh-PI","label":"shared-segments","confidence":0.65,"note":"short cut from long story; elephant with ball shot shared"},
+{"a":"hWEvNjRyWgQ","b":"fOnC8hFCzNM","label":"same-song","confidence":0.5,"note":"same title and story, but frames show different scenes and characters"},
+{"a":"2NUV1MuqHd4","b":"W6OwMT-t9uA","label":"same-template","confidence":0.8,"note":"Baby Taku challenge series; football vs bowling episodes"},
+{"a":"648s0--ClWY","b":"0WQK7WMACQ8","label":"same-song","confidence":0.5,"note":"same title and story, frames show different scenes; possibly shared footage"},
+{"a":"6g_AC6NoYJo","b":"abwPNFOSocY","label":"same-template","confidence":0.75,"note":"football challenge episode 1 vs 2, different shots on same set"},
+{"a":"bPzulKH8Cnk","b":"pLFPFzs46ew","label":"same-song","confidence":0.5,"note":"same title, frames show different scenes (strongman vs swings, bus)"},
+{"a":"RptORS5gMlI","b":"TQJyNEQz9ec","label":"same-template","confidence":0.75,"note":"different Cussly stories in same series style"},
+{"a":"lNZOEyNwQsY","b":"QMhsAtCGMY4","label":"same-template","confidence":0.85,"note":"different Baby Toy Show episodes"},
+{"a":"2NUV1MuqHd4","b":"6g_AC6NoYJo","label":"same-template","confidence":0.65,"note":"two football challenge shorts with different shots"},
+{"a":"6g_AC6NoYJo","b":"W6OwMT-t9uA","label":"same-template","confidence":0.8,"note":"football vs bowling challenge episodes"}
+]

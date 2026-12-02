@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2Np0QMA0tTg",
+  "b": "AQF-J2FXLN4",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "A is a long Christmas compilation likely containing B's ski-lift song"
+ },
+ {
+  "a": "hFw6PCP_zt0",
+  "b": "bN8stV18TD8",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, Arky Arky 3D version vs different animal-character animation"
+ },
+ {
+  "a": "hFw6PCP_zt0",
+  "b": "4Dlnla3_Rbw",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, Arky Arky 3D version vs different animal-character animation"
+ },
+ {
+  "a": "fr61HK7yUl8",
+  "b": "y5ObAF8w1Qw",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "same swing shot; A is a long storytime compilation, B a short story"
+ },
+ {
+  "a": "n2B_pFPTPqk",
+  "b": "8DfwSG1U58o",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song, pool scene vs river scene; different shots seen"
+ },
+ {
+  "a": "xUojZrKqKsA",
+  "b": "droS6gA3P6M",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "A looks like a vertical-framed shorter cut of B's animation; same sunglasses and lineup shots"
+ },
+ {
+  "a": "pxh5HjtmHKg",
+  "b": "GKfkTDBxLqc",
+  "label": "shared-segments",
+  "confidence": 0.85,
+  "note": "same eagle shot; B is a patriotic compilation including A"
+ },
+ {
+  "a": "7it5W1FVtTs",
+  "b": "YtZoSZgTrfo",
+  "label": "re-edit",
+  "confidence": 0.75,
+  "note": "same typography animation (in my soul, joy, peace love joy), B vertical-framed crop"
+ },
+ {
+  "a": "XS8lTUYleS4",
+  "b": "AQF-J2FXLN4",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "A is a long Christmas compilation likely containing B's ski-lift song"
+ },
+ {
+  "a": "XoOtLF4YUZ0",
+  "b": "Bmq5NveA6vY",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same moon and tiger cockpit shots; A short vertical cut, B longer new version"
+ }
+]

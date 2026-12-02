@@ -1,0 +1,72 @@
+[
+ {
+  "a": "uycQ4LETCPA",
+  "b": "gxDc6wx6vY8",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "B is a much longer compilation; its 1/4 frame resembles A's cave hammer shot, rest is other footage"
+ },
+ {
+  "a": "t5EuHObjxPY",
+  "b": "XKO4vXaIeTc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same finger family balloon song, different animation (soccer ball, balloons)"
+ },
+ {
+  "a": "t5EuHObjxPY",
+  "b": "bEYiaCzljyo",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same finger family song, different shots and scenes"
+ },
+ {
+  "a": "5O_t0_UxvQc",
+  "b": "LCxXCZWekXY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same dino surprise eggs song, different animation (park with dad vs monkey and wolf)"
+ },
+ {
+  "a": "t5EuHObjxPY",
+  "b": "H2S2r-MQ4t0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same finger family song, different animation (balls, balloons)"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "D4hBilXC0jw",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B contains A's egg and hammer shots then adds new kitchen footage; much longer version"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "X5QR6Qkowl0",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B contains A's egg and hammer shots then adds further footage; much longer version"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "la-OHkEQ58E",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a much longer video, same thumbnail style; frames shown are other footage"
+ },
+ {
+  "a": "mAPyFdWgciA",
+  "b": "R8OYMI5HPww",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same wheels on the bus song, different animation and bus designs"
+ },
+ {
+  "a": "uycQ4LETCPA",
+  "b": "4wNjO91o0mU",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "B 1/4 matches A's cave hammer shot; B is much longer with added egg scenes"
+ }
+]

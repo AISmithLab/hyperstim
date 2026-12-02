@@ -1,0 +1,30 @@
+[
+ {
+  "a": "GTtKJTr679o",
+  "b": "A4l8lSCK3wI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Caillou 'vs' shorts series, different characters and scenes"
+ },
+ {
+  "a": "GTtKJTr679o",
+  "b": "qNukJO5QRjM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Caillou 'vs' shorts series, different content (giant/wizard vs doctor)"
+ },
+ {
+  "a": "GTtKJTr679o",
+  "b": "v4uLI-xhLR8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Caillou 'vs' shorts series, different content (giant vs Teletubbies)"
+ },
+ {
+  "a": "hjnXfOO5mZ4",
+  "b": "lYRGFTKfnlI",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Caillou shorts, fidget spinner vs beanstalk, different scenes"
+ }
+]

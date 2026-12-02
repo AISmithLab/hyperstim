@@ -1,0 +1,72 @@
+[
+ {
+  "a": "M5jZaIM-LF8",
+  "b": "eSqp76yxScw",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage and length; 1/4 and 3/4 identical, 1/2 shows a different shot, shots likely reordered"
+ },
+ {
+  "a": "27xJarwEHkA",
+  "b": "0FSSE0_mpVk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animation and captions style, same length; 1/2 and 3/4 show different shots, possibly reordered"
+ },
+ {
+  "a": "0krxahsOgLI",
+  "b": "_qpm9UKHKcA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same live-action lava lamp footage; animated Blippi overlay added or placed differently in some shots"
+ },
+ {
+  "a": "C1oi3UnwfYM",
+  "b": "BFOoo9ngBgQ",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same painting footage and Baby John overlays, same length; frames match"
+ },
+ {
+  "a": "sOvziwVDoEU",
+  "b": "aXvjTKci_VY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames, same length; only title changed"
+ },
+ {
+  "a": "HAki1JExtug",
+  "b": "1OLlswksRd8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different CoComelon songs on the channel's shared format"
+ },
+ {
+  "a": "1OLlswksRd8",
+  "b": "OrZyzQDxWy8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different CoComelon songs, shared intro and format"
+ },
+ {
+  "a": "4dIVQzWNEzU",
+  "b": "fmeqDZLEHSU",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different CoComelon shorts, different songs"
+ },
+ {
+  "a": "MPk089uJYxc",
+  "b": "YXbIxWOn-As",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Gecko's Garage episodes"
+ },
+ {
+  "a": "2SZJTMl6SIM",
+  "b": "1CfLDjcsyBw",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different CoComelon songs, shared intro"
+ }
+]

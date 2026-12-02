@@ -1,0 +1,72 @@
+[
+ {
+  "a": "I7ObjiJrBxE",
+  "b": "b6gJCZkF-uA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lion Guard UnBungalievable episodes: shared intro and end screen, different scenes and content"
+ },
+ {
+  "a": "0X6-no4cwS4",
+  "b": "kcXC7hrBsuc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lion Guard UnBungalievable episodes: shared intro and end screen, different scenes and content"
+ },
+ {
+  "a": "kcXC7hrBsuc",
+  "b": "HgSmmwV20ZA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lion Guard UnBungalievable episodes: shared intro and end screen, different scenes and content"
+ },
+ {
+  "a": "GFP9fCRYSCo",
+  "b": "kcXC7hrBsuc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lion Guard UnBungalievable episodes: shared intro and end screen, different scenes and content"
+ },
+ {
+  "a": "I7ObjiJrBxE",
+  "b": "0X6-no4cwS4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lion Guard UnBungalievable episodes: shared intro and end screen, different scenes and content"
+ },
+ {
+  "a": "I7ObjiJrBxE",
+  "b": "HgSmmwV20ZA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lion Guard UnBungalievable episodes: shared intro and end screen, different scenes and content"
+ },
+ {
+  "a": "QieESKcLqI8",
+  "b": "HgSmmwV20ZA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lion Guard UnBungalievable episodes: shared intro and end screen, different scenes and content"
+ },
+ {
+  "a": "QieESKcLqI8",
+  "b": "kcXC7hrBsuc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lion Guard UnBungalievable episodes: shared intro and end screen, different scenes and content"
+ },
+ {
+  "a": "GFP9fCRYSCo",
+  "b": "b6gJCZkF-uA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lion Guard UnBungalievable episodes: shared intro and end screen, different scenes and content"
+ },
+ {
+  "a": "b6gJCZkF-uA",
+  "b": "HgSmmwV20ZA",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Lion Guard UnBungalievable episodes: shared intro and end screen, different scenes and content"
+ }
+]

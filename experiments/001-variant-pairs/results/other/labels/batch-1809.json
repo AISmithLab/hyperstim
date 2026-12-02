@@ -1,0 +1,30 @@
+[
+ {
+  "a": "4z3iJAjKyO4",
+  "b": "HHVML4HO5yw",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, same length; only title differs"
+ },
+ {
+  "a": "gmHQvR2Z090",
+  "b": "ISxcE0qrnow",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "identical frames, same length; only title differs"
+ },
+ {
+  "a": "KCnTG0mNmTw",
+  "b": "kfFVVLZlmUU",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same bus animation and layout, bus recolored (yellow/green/gray vs pink/black/purple); series parts"
+ },
+ {
+  "a": "Wo1MKIZjw04",
+  "b": "KCnTG0mNmTw",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "same bus song template recolored; A adds an ABC section and blue/red buses"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "_5aAHGSciW8",
+  "b": "CbxcyfZmuIU",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same thumbnail and first shots; 3/4 frame is a different shot (close-up with green juice), maybe shots swapped."
+ },
+ {
+  "a": "O4iVYI_f3fs",
+  "b": "kAqVLlEhs0o",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same dance shots at thumb, 1/4, 1/2; 3/4 shows a different character on a gold background."
+ },
+ {
+  "a": "uNf00ozIZkE",
+  "b": "VjiNFYX-fY4",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "Same doll story; A is landscape, B vertical with different shots at each frame; no clear shared footage seen."
+ },
+ {
+  "a": "P0rgxp56WeY",
+  "b": "igYBoxtKrNw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same shots at thumb, 1/2 and 3/4; 1/4 frame is a different shot (crying blonde girl)."
+ },
+ {
+  "a": "uaFOpENIbnc",
+  "b": "g6sjURTbH08",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same shots at thumb, 1/2 and 3/4; 1/4 frame is a different shot (crying blonde girl)."
+ },
+ {
+  "a": "TvXqgBFibgo",
+  "b": "TTrMBqkZKSE",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "Same thumbnail and opening; B shows A's later shot earlier with a caption, plus a new close-up; shots reordered."
+ },
+ {
+  "a": "632910iyWpA",
+  "b": "1VSId2lw3yM",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical."
+ },
+ {
+  "a": "WO3pfwoSrUM",
+  "b": "4lGtLpBxJ7k",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical."
+ },
+ {
+  "a": "O4iVYI_f3fs",
+  "b": "5-ojq0ZByPg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same dance opening; 1/2 and 3/4 show other dance shots of the same characters; maybe reordered."
+ },
+ {
+  "a": "z4E5RnwGiiE",
+  "b": "LhjtuRYnaG0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "All frames identical, same caption overlay."
+ }
+]

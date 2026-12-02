@@ -1,0 +1,72 @@
+[
+ {
+  "a": "17uEMxDyHq4",
+  "b": "i9-Q8Tlk91U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "k_dPy85WcXw",
+  "b": "3FLZDTqNCpM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "7QW6rqv-bfA",
+  "b": "3FLZDTqNCpM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "k_dPy85WcXw",
+  "b": "17uEMxDyHq4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "fyJHD2BG5w0",
+  "b": "17uEMxDyHq4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "fyJHD2BG5w0",
+  "b": "i9-Q8Tlk91U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "k_dPy85WcXw",
+  "b": "i9-Q8Tlk91U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "rV7IKb_RdbA",
+  "b": "17uEMxDyHq4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "LFfZTcd7HSc",
+  "b": "17uEMxDyHq4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ },
+ {
+  "a": "LFfZTcd7HSc",
+  "b": "i9-Q8Tlk91U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same times-table rap template (number cards on blue); different table, numbers and card color, so different content."
+ }
+]

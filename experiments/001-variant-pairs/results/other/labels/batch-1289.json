@@ -1,0 +1,58 @@
+[
+ {
+  "a": "fZha1Ye0k5Q",
+  "b": "0fqg1W3bkKg",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "alphabet compilations share the bus song segment; other segments differ"
+ },
+ {
+  "a": "4BIwFHyuOnw",
+  "b": "q2_n9hPr5Ug",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "number song compilations, no shared segments visible"
+ },
+ {
+  "a": "fZha1Ye0k5Q",
+  "b": "9Kb2Aes9rTI",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "alphabet compilations share bus and Hey yo segments, reordered; lengths differ"
+ },
+ {
+  "a": "SHrQZ5hp9ug",
+  "b": "9Kb2Aes9rTI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "alphabet compilations; bus song in different version, other segments differ"
+ },
+ {
+  "a": "SHrQZ5hp9ug",
+  "b": "YxAExd1yBEo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "alphabet compilations; bus song in different version, other segments differ"
+ },
+ {
+  "a": "YxAExd1yBEo",
+  "b": "fZha1Ye0k5Q",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "alphabet compilations share lion and bus segments, reordered; lengths differ"
+ },
+ {
+  "a": "Of5OQjCVV4w",
+  "b": "hHcGptONE5M",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "number song compilations, no shared segments visible"
+ },
+ {
+  "a": "hHcGptONE5M",
+  "b": "q2_n9hPr5Ug",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "number song compilations, no shared segments visible"
+ }
+]

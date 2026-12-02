@@ -1,0 +1,72 @@
+[
+ {
+  "a": "NZRGc-8roDk",
+  "b": "eVoZJF_emu8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animal photos and labels, order shifted (snake moved); same length"
+ },
+ {
+  "a": "YnmH4GsXMW4",
+  "b": "wjLXOwxtdtE",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same vegetable photos, shifted timing, label style changed; still-image slideshow"
+ },
+ {
+  "a": "Qi5fUE_Tm6c",
+  "b": "F7cyGyDfoQQ",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same topic, different drawings, background and words"
+ },
+ {
+  "a": "6kL7dnQa5Ts",
+  "b": "g8tJOcChBjc",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same vehicle topic, mostly different footage and drawings, shorter"
+ },
+ {
+  "a": "6kL7dnQa5Ts",
+  "b": "5VpwDBM1xkc",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same footage and length, new thumbnail; one label missing at 3/4"
+ },
+ {
+  "a": "NsnWXMKE-Aw",
+  "b": "HRIqXC31c4U",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "ice cream drawing tutorial, different drawing"
+ },
+ {
+  "a": "R5RfQ473c64",
+  "b": "L_AN0eUBQdQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "fruit slideshow sharing some photos (cranberry), reordered, new label style"
+ },
+ {
+  "a": "9rd3DvePRMw",
+  "b": "4paluqqNKG0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same ABC words, different pictures (photos vs cartoons)"
+ },
+ {
+  "a": "5WBbJeIekPo",
+  "b": "MfT5-Q6Lt6E",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "drawing tutorials, tractor vs shape truck, shared intro"
+ },
+ {
+  "a": "3m1-PzcTwzY",
+  "b": "B3ICO9EKsg8",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same stock clips, reordered, word captions added in B, slightly longer"
+ }
+]

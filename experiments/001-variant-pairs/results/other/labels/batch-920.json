@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DOvA5hLFqVQ",
+  "b": "y-K_9fqMweQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same Steamworks engine-maker set and opening; builds Thomas vs Percy"
+ },
+ {
+  "a": "DOvA5hLFqVQ",
+  "b": "ZKcoSYvFPaQ",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Same Steamworks engine-maker set and opening; builds Thomas vs Diesel"
+ },
+ {
+  "a": "y-K_9fqMweQ",
+  "b": "ZKcoSYvFPaQ",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same set; near-identical opening shot, then builds Percy vs Diesel"
+ },
+ {
+  "a": "sYmYt5KnYFg",
+  "b": "AADGvNvS0P4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same wooden railway playtime series; different engines and footage"
+ },
+ {
+  "a": "sYmYt5KnYFg",
+  "b": "VaPnA4jpOuY",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same wooden railway playtime series; different engines and footage"
+ },
+ {
+  "a": "DOvA5hLFqVQ",
+  "b": "RFUVq7ow_Dc",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is 415 s compilation of Thomas, Percy, Diesel builds; A's Thomas footage appears in B"
+ },
+ {
+  "a": "9ZrufFCZI2E",
+  "b": "4jPgtcRu5GI",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "Same train show live feed, different footage"
+ },
+ {
+  "a": "ZKcoSYvFPaQ",
+  "b": "RFUVq7ow_Dc",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "B is compilation of Thomas, Percy, Diesel builds containing A's Diesel footage"
+ },
+ {
+  "a": "JiL0DRi8y-4",
+  "b": "WUdrSFaipjg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Feature Friday episodes 2 and 4: same format and end screen, different engines"
+ },
+ {
+  "a": "PmEki9U6zVA",
+  "b": "xPR0Uh_7fW0",
+  "label": "same-template",
+  "confidence": 0.45,
+  "note": "Same play table playtime series; different trains and footage"
+ }
+]

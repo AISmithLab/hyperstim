@@ -1,0 +1,72 @@
+[
+ {
+  "a": "0M6Q-HqmRHA",
+  "b": "9Re9m2dl-B8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same topic, different footage"
+ },
+ {
+  "a": "r_HyAmrIVX8",
+  "b": "JnVmcbSW0IM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same shots, girl and plush, pink wig woman"
+ },
+ {
+  "a": "jZJ8stvHgPc",
+  "b": "78hcmUAKy5s",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "Ui47IBYtSrg",
+  "b": "cdP39Cjljlw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "50kCGALmKtc",
+  "b": "_8TpNbRzsy0",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "78hcmUAKy5s",
+  "b": "YtA_rVfafYM",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "-bd7cphNw20",
+  "b": "rv7wbm1hRMw",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "KF8x0d-73F4",
+  "b": "fJzlbbPmXcc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "f2GhNLZymDQ",
+  "b": "c0Gs1y_78hU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "Lpa7tJVGsJY",
+  "b": "UPbRy42J3Sw",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same topic, different actors"
+ }
+]

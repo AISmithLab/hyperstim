@@ -1,0 +1,72 @@
+[
+ {
+  "a": "tJZP4y3BQms",
+  "b": "xSC6JLhN-wo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same thumbnail and length; 1/2 and 3/4 identical, 1/4 shows a different shot"
+ },
+ {
+  "a": "c23IDjjOpmM",
+  "b": "VHNmyrV3QUk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length and opening shot; other frames show different scenes from the same room, maybe reordered"
+ },
+ {
+  "a": "TwUtOEDsaIc",
+  "b": "0s1Wd4MyrSI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "ABC phonics vs ABC song on the same beach/blocks set, different shots"
+ },
+ {
+  "a": "QZq_1zBwjzo",
+  "b": "xSC6JLhN-wo",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same thumbnail and length; 1/2 and 3/4 identical, 1/4 shows a different shot"
+ },
+ {
+  "a": "tq5w00cfA_I",
+  "b": "dZ7WPmqLos8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "all four images identical, same length"
+ },
+ {
+  "a": "dnCw7vgc4tg",
+  "b": "JRiz_se-Ra4",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Lola Cow both; same thumbnail but different scenes (park vs beach)"
+ },
+ {
+  "a": "hkQ7j-4A0fc",
+  "b": "fFf475LKTxk",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "ABC song vs ABC phonics on the same set, different shots"
+ },
+ {
+  "a": "XL_Zsz2PQwg",
+  "b": "GObrKR7jQcA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "1/4 and 1/2 identical, 3/4 same dance scene at slightly different moment; new thumbnail"
+ },
+ {
+  "a": "dh4wHArcLmA",
+  "b": "k1wLlpTx2qM",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Lola Cow both; park scenes vs beach scenes, different animation"
+ },
+ {
+  "a": "FGBuZMiE_ic",
+  "b": "cg3qvdmHpmY",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Five little ducks both; different scenes and shots"
+ }
+]

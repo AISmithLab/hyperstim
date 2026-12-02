@@ -1,0 +1,72 @@
+[
+ {
+  "a": "wu-SkaKAX7U",
+  "b": "V48aL8sGptw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same Little Angel characters and Color Time shorts format, different story and scenes"
+ },
+ {
+  "a": "MJHBDDd8X_0",
+  "b": "Plj3gSXEmKM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same Little Angel characters and Color Time shorts format, different story and scenes"
+ },
+ {
+  "a": "tITUsXNwWVg",
+  "b": "pLSXow_71Lg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same Little Angel characters and Color Time shorts format, different story and scenes"
+ },
+ {
+  "a": "wu-SkaKAX7U",
+  "b": "MJHBDDd8X_0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same Little Angel characters and Color Time shorts format, different story and scenes"
+ },
+ {
+  "a": "tITUsXNwWVg",
+  "b": "3PGRdyvvQ7o",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same Little Angel characters and Color Time shorts format, different story and scenes"
+ },
+ {
+  "a": "F0Dt4bFn0PU",
+  "b": "1OLlswksRd8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "CoComelon episodes, different songs and scenes"
+ },
+ {
+  "a": "2brtnqNSLbQ",
+  "b": "eYMZOdVCCc0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same Little Angel characters and Color Time shorts format, different story and scenes"
+ },
+ {
+  "a": "wu-SkaKAX7U",
+  "b": "sqZPqlJCsrw",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same Little Angel characters and Color Time shorts format, different story and scenes"
+ },
+ {
+  "a": "2brtnqNSLbQ",
+  "b": "3k3CauK74Vg",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same Little Angel characters and Color Time shorts format, different story and scenes"
+ },
+ {
+  "a": "saZTK5Vn3v0",
+  "b": "OrZyzQDxWy8",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "Morphle episode vs CoComelon episode, different series"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "a0Yx8Jea9nE",
+  "b": "8J1Np9-BHf0",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "both include the same Johny Johny shots; A park section, B longer"
+ },
+ {
+  "a": "vVioXhBuFJc",
+  "b": "NHJbVdRbLqs",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Johny Johny body shots (papa holding baby, green chair); different opening (eggs vs balloons)"
+ },
+ {
+  "a": "UZSRYKWHwkw",
+  "b": "uAhuTFGMdQY",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, entirely different animation"
+ },
+ {
+  "a": "lAhOynYFxNI",
+  "b": "oMzmrp5Kdo0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same papa-at-door and crib shots; different opening segment (dinos vs lollipops)"
+ },
+ {
+  "a": "F4tHL8reNCs",
+  "b": "a0Yx8Jea9nE",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Johny Johny shots shared; different extra sections (blocks vs amusement park)"
+ },
+ {
+  "a": "vHEmf54bEa4",
+  "b": "XQKX1FNQMaQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same papa-at-door shots; balls and balloons props differ"
+ },
+ {
+  "a": "9s0dAxDf4XY",
+  "b": "4fTdmRQZ2y0",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, 2D monkeys vs 3D baby animation"
+ },
+ {
+  "a": "2R5sDG10dEg",
+  "b": "8JANkT69mGY",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Halloween Johny Johny variants; props differ (finger family vs lollipop and gumball)"
+ },
+ {
+  "a": "vHEmf54bEa4",
+  "b": "ZOSLLWUVTFw",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same Johny Johny base; marble run vs balls and slime props"
+ },
+ {
+  "a": "_rac7Eo--_A",
+  "b": "vs-6A_mS4vk",
+  "label": "same-song",
+  "confidence": 0.85,
+  "note": "same song, different animation"
+ }
+]

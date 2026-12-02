@@ -1,0 +1,72 @@
+[
+ {
+  "a": "PGRCPkI1OWQ",
+  "b": "e1Ax3u85C1c",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical shorts frames, same animation"
+ },
+ {
+  "a": "vBDshQ1Dj5Q",
+  "b": "f8MZ9Y9s9mw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template, different letter or song"
+ },
+ {
+  "a": "KtXP9OBFGhw",
+  "b": "RM4M6pEbZDs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template, different letter or song"
+ },
+ {
+  "a": "hlNwESOUT7Y",
+  "b": "H4-qXaEzZOk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template, different letter or song"
+ },
+ {
+  "a": "hlNwESOUT7Y",
+  "b": "RM4M6pEbZDs",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template, different letter or song"
+ },
+ {
+  "a": "hlNwESOUT7Y",
+  "b": "HwviKnnOwrc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template, different letter or song"
+ },
+ {
+  "a": "RM4M6pEbZDs",
+  "b": "DL4nNFD3wc0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template, different letter or song"
+ },
+ {
+  "a": "I-GTvH_VJ_g",
+  "b": "KtXP9OBFGhw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template, different letter or song"
+ },
+ {
+  "a": "KtXP9OBFGhw",
+  "b": "DL4nNFD3wc0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template, different letter or song"
+ },
+ {
+  "a": "2iHFJWVUmPk",
+  "b": "H4-qXaEzZOk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same series template, different letter or song"
+ }
+]

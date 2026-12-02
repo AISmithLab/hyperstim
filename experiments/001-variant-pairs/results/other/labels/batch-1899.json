@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5LOzkhZfBhk",
+  "b": "nfZ_IrjdheY",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same Gandhi drawing and title but different recording (different pencil, B adds tricolor coloring)"
+ },
+ {
+  "a": "nJsqODWzIis",
+  "b": "vS6W5-1KUCU",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Part 1 and part 2 of Krishna jhula craft; one shot of the woman with jhula shared"
+ },
+ {
+  "a": "0-9yehPKGdo",
+  "b": "dk3HR1zg3YA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Zentangle bird vs zentangle peacock, different drawings"
+ },
+ {
+  "a": "L0UiVJVaCwg",
+  "b": "Vk2MV3_Ns6Q",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Same title but different footage: cake drawing vs birthday card"
+ },
+ {
+  "a": "Vk2MV3_Ns6Q",
+  "b": "KNTk5bvvBC4",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Same thumbnail, but B draws a different pink cake; different footage"
+ },
+ {
+  "a": "GliM7mj2D4o",
+  "b": "CGpW-TT7pWU",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Unicorn cake card vs cute face cake card, different drawings"
+ },
+ {
+  "a": "Hr4oFn75z8Y",
+  "b": "16TEJYup90M",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Different dot mandala shorts, different pieces"
+ },
+ {
+  "a": "NVxJHgZUqhs",
+  "b": "16TEJYup90M",
+  "label": "unrelated",
+  "confidence": 0.75,
+  "note": "Different dot mandala shorts, different pieces"
+ },
+ {
+  "a": "za8QxTN_pyY",
+  "b": "R4x_pNTxypo",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Miniature bottle painting: pink hearts bottle vs different blue bottle"
+ },
+ {
+  "a": "NUjEMBC6oac",
+  "b": "JgXW8e4ou6g",
+  "label": "unrelated",
+  "confidence": 0.85,
+  "note": "Caterpillar vs butterfly drawing"
+ }
+]

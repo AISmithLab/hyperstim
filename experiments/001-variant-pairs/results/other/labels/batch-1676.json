@@ -1,0 +1,72 @@
+[
+ {
+  "a": "5fjoWF7ogYQ",
+  "b": "ibe7RVTiTHs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Pete the Cat books read aloud"
+ },
+ {
+  "a": "6D-dTMZzzLs",
+  "b": "JAWt-lT7B9M",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Pete the Cat books read aloud"
+ },
+ {
+  "a": "NhLVSNVJC_k",
+  "b": "fV89HZ9mHbE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Peppa Christmas books read aloud"
+ },
+ {
+  "a": "6ek1EiiXgHk",
+  "b": "MW7EPwzKc7U",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Fancy Nancy books read aloud"
+ },
+ {
+  "a": "6D-dTMZzzLs",
+  "b": "qbWNyymf3FU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Pete the Cat books read aloud"
+ },
+ {
+  "a": "5fjoWF7ogYQ",
+  "b": "6D-dTMZzzLs",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Pete the Cat books read aloud"
+ },
+ {
+  "a": "iPsjF-HEuqQ",
+  "b": "fV89HZ9mHbE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Peppa Pig books read aloud"
+ },
+ {
+  "a": "NyInStpI2Gw",
+  "b": "wg9rFbfsEvA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different Christmas books (Elmo vs Peppa) read aloud"
+ },
+ {
+  "a": "6D-dTMZzzLs",
+  "b": "hm2-HwMjpJo",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Pete the Cat books read aloud"
+ },
+ {
+  "a": "iPsjF-HEuqQ",
+  "b": "OyC7l9aKAuc",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different Peppa Pig books read aloud"
+ }
+]

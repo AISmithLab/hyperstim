@@ -1,0 +1,72 @@
+[
+ {
+  "a": "E4tqq9IFDIc",
+  "b": "dfAgvT6F-p4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Different Oscar's Oasis episodes; no shared frames despite similar titles and length"
+ },
+ {
+  "a": "UU3HnapdXoY",
+  "b": "q2wIBwz3o6g",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same cart scene at 1/4 and 1/2, same length; 3/4 differs (crocodile vs dance) - maybe reordered clips"
+ },
+ {
+  "a": "V2YvTXV3hAA",
+  "b": "lGkGZSCHnUU",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different episodes of the series, no shared shots"
+ },
+ {
+  "a": "B62Rwhuyvb4",
+  "b": "mHTJqsNGj5w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same thumbnail, B 24s shorter; frames differ but skunk shot at 3/4 in both - maybe trimmed copy"
+ },
+ {
+  "a": "3PTVTgoHolU",
+  "b": "DGmc-BgGXwo",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same length and near-identical title, but no frames shared; different episodes"
+ },
+ {
+  "a": "QmM2UflrftA",
+  "b": "pIFfSxBqRww",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same length; identical two-lizard shot at 1/2, other frames differ - possibly reordered"
+ },
+ {
+  "a": "AA5V36riswk",
+  "b": "Zxy-IX7d5us",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "B 24s shorter; same thumbnail, same shots at 1/4 and 3/4, 1/2 differs - trimmed copy"
+ },
+ {
+  "a": "ShgivtV1TXg",
+  "b": "NI_Mpbm4tA0",
+  "label": "re-upload",
+  "confidence": 0.55,
+  "note": "Same shots, B 23s shorter (likely end card removed); no visible change in picture"
+ },
+ {
+  "a": "I-UcrSv0kZc",
+  "b": "dfAgvT6F-p4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Different episodes of the series, no shared shots"
+ },
+ {
+  "a": "d4MzJ_Zpq8w",
+  "b": "xzpxN907XX4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Identical frames and length, only title and thumbnail changed"
+ }
+]

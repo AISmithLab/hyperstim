@@ -1,0 +1,72 @@
+[
+ {
+  "a": "xGpz2eVU76w",
+  "b": "boy0h7kXJ6o",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames, same length; only thumbnail and title differ"
+ },
+ {
+  "a": "aIax9U_wlHE",
+  "b": "AWDV5JTJXwo",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames and thumbnail, same length; new title"
+ },
+ {
+  "a": "5ykzfYcc7Sw",
+  "b": "Ojg_pfqJS9M",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same fruit-bowl footage at all frames, same length; new title"
+ },
+ {
+  "a": "NckdLvSpXho",
+  "b": "Ra-vOW575jw",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Same squishy-toy footage and thumbnail, same length; 3/4 frame slightly offset"
+ },
+ {
+  "a": "LZGKu8tF_-Q",
+  "b": "dffIySNBiJc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical cookie footage at all frames, same length"
+ },
+ {
+  "a": "FNNuyL9lIc4",
+  "b": "ryvN81K8_9o",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical cake craft frames, same length"
+ },
+ {
+  "a": "Po1GFuuK4cg",
+  "b": "vR4caggGZN0",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical Build A Bear frames, same length; new title"
+ },
+ {
+  "a": "2o08pSs5H4A",
+  "b": "GmHjatcn3uI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical paper craft frames, same length"
+ },
+ {
+  "a": "xYAG1uJsZFM",
+  "b": "x1KiVn_c_Qw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Same ball pit footage at all frames, same length"
+ },
+ {
+  "a": "FNNuyL9lIc4",
+  "b": "SCIBoT_mVa8",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same cake craft footage and length; 1/4 frame slightly different moment, possibly small edit"
+ }
+]

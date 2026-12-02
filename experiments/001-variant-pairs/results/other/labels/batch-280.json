@@ -1,0 +1,23 @@
+[
+ {
+  "a": "xmymCxxlAlk",
+  "b": "IA6UW7BKKbA",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "-W94OQJkzfM",
+  "b": "xmymCxxlAlk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "N0anP8dphGQ",
+  "b": "2nHUgEwp7iw",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same footage and letters, letter tiles on beach instead of snow background; 3/4 grid vs single"
+ }
+]

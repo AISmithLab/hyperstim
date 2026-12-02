@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UdJRbyHS7PY",
+  "b": "-QdUa55hBME",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "WJjyeG5hBHc",
+  "b": "vpYHBPKw0Y0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "BVH_mjtzKLY",
+  "b": "g1ItG8-ROfc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "1c9MRtMMzbE",
+  "b": "d52rCE6smwk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "rpu7e3UZbNo",
+  "b": "1c9MRtMMzbE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "1c9MRtMMzbE",
+  "b": "WMf9Cm7kEw4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "pSK0Wj1Pt9k",
+  "b": "WMf9Cm7kEw4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ },
+ {
+  "a": "TlRhrWQUOfI",
+  "b": "pjm_ZJuZ5OU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different episodes of the cartoon"
+ },
+ {
+  "a": "Cf1i8Yj3ZLY",
+  "b": "Mtnw9nWmeMI",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same pink-bear cartoon; opening shots differ, later shots identical, different length"
+ },
+ {
+  "a": "UyF_WF9t-u8",
+  "b": "JYbEW3yji-I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series, different content"
+ }
+]

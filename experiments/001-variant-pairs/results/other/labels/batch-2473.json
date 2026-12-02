@@ -1,0 +1,58 @@
+[
+ {
+  "a": "1ZsyHDMe2So",
+  "b": "Nf38itsal90",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "different Christmas songs, same kids"
+ },
+ {
+  "a": "ABJce5wA5sE",
+  "b": "TLA-xo8UWcU",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same song, different animation"
+ },
+ {
+  "a": "UkE7LaVyuTA",
+  "b": "FNudU7M7Lbg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, some shots swapped (tent scene vs wall character), different thumbnail"
+ },
+ {
+  "a": "1ZsyHDMe2So",
+  "b": "UGgoqzOFr8U",
+  "label": "unrelated",
+  "confidence": 0.8,
+  "note": "different songs"
+ },
+ {
+  "a": "fDpbrZmxxtc",
+  "b": "XRfhPhMxS38",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "long compilation shares segments with shorter one"
+ },
+ {
+  "a": "RMU0Z8SVEcw",
+  "b": "XRfhPhMxS38",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "compilations share segments"
+ },
+ {
+  "a": "fDpbrZmxxtc",
+  "b": "RMU0Z8SVEcw",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "compilations share segments"
+ },
+ {
+  "a": "RMU0Z8SVEcw",
+  "b": "IzpPB2rGL74",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "compilations share some segments"
+ }
+]

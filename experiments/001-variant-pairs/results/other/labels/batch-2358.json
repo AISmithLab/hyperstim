@@ -1,0 +1,72 @@
+[
+ {
+  "a": "b0Ou6aNOGcc",
+  "b": "Yawiq50WET8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "uFl3pBI04zA",
+  "b": "o-9NCzeld1M",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "Bxbyz0HHIRM",
+  "b": "B54YBp3Mr8A",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same crane/truck layout, blue vs green recolor; content differs"
+ },
+ {
+  "a": "GbtDX1kOVyE",
+  "b": "vRX2-Vt1ghY",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "QCbQWqAD1cY",
+  "b": "GbtDX1kOVyE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "CaQSR21OPCY",
+  "b": "GbtDX1kOVyE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "i0klp0KaRzo",
+  "b": "Latag8DTOD8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "7EOwyE06Qz4",
+  "b": "kf0sHQUmmWs",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same episode republished; same shots and tractor"
+ },
+ {
+  "a": "kAfPfheHB_s",
+  "b": "sC4FcfQCZag",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ },
+ {
+  "a": "GbtDX1kOVyE",
+  "b": "PGlhP4HK1Pk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different content, same series"
+ }
+]

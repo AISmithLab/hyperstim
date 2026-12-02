@@ -1,0 +1,114 @@
+[
+ {
+  "a": "k6KbOPNZDyY",
+  "b": "UYvVBCLzJfE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same demolition derby set with Miss Fritter; storm vs daylight, frames show different moments and poses"
+ },
+ {
+  "a": "k6KbOPNZDyY",
+  "b": "zMV5HvD1xBU",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "bus on wooden ramp in similar shots; thunderstorm vs daylight look; unclear how much is shared"
+ },
+ {
+  "a": "NZ7Sk7gSFy0",
+  "b": "BFhwLD1T0eM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "HVoUvOn9F-Y",
+  "b": "sL03AO80Y3Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "RmL_pOA8BSg",
+  "b": "rWYu_Rdeszo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "zMV5HvD1xBU",
+  "b": "UYvVBCLzJfE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same derby stadium and bus, different shots and action"
+ },
+ {
+  "a": "k0T9-u6w8JY",
+  "b": "B-4g_QzjwA0",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "a1FJNqdwVJo",
+  "b": "RMU_F7KwhpE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "9n66hfhefUI",
+  "b": "p7diRYXnInc",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "NZ7Sk7gSFy0",
+  "b": "8uevN-TL4U4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "HVoUvOn9F-Y",
+  "b": "a1FJNqdwVJo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "RMU_F7KwhpE",
+  "b": "ju21Cj8RAtM",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "a1FJNqdwVJo",
+  "b": "sL03AO80Y3Q",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "aTLtwitsr64",
+  "b": "rWYu_Rdeszo",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "QHZCsFqJCEc",
+  "b": "LcwWJ8ZRofI",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ },
+ {
+  "a": "BFhwLD1T0eM",
+  "b": "8uevN-TL4U4",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "same GTA Cars racing series template, different track and race footage"
+ }
+]

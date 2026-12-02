@@ -1,0 +1,72 @@
+[
+ {
+  "a": "G3V99ORbeE0",
+  "b": "Lb3y9NYOFb4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "Ihe4aHGdT5Y",
+  "b": "cn-YrMGT__8",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "tuFMSuXbPLY",
+  "b": "Agcg1GHywbg",
+  "label": "shared-segments",
+  "confidence": 0.45,
+  "note": "different Miffy compilations; one classroom/bed scene looks shared, rest differs"
+ },
+ {
+  "a": "pBtxQ9CNNpQ",
+  "b": "TFd9wCDsCXE",
+  "label": "same-template",
+  "confidence": 0.75,
+  "note": "Peppa Halloween compilations, different episodes in frames"
+ },
+ {
+  "a": "29AKKXbYSbk",
+  "b": "6D67597DESo",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same length compilation; classroom scene shared, other frames differ, maybe reordered episodes"
+ },
+ {
+  "a": "tuFMSuXbPLY",
+  "b": "2PKT1OxnfmA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "Agcg1GHywbg",
+  "b": "2PKT1OxnfmA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Miffy compilations of different episodes; no shared shots visible"
+ },
+ {
+  "a": "53TAIx0L3ig",
+  "b": "qa9yzKBtbOg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Mr Bean episodes"
+ },
+ {
+  "a": "9hbr9SVpj9Y",
+  "b": "qa9yzKBtbOg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Mr Bean episodes"
+ },
+ {
+  "a": "9hbr9SVpj9Y",
+  "b": "S_9Qjbe_O40",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Mr Bean episodes"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HRP4oy6T8zo",
+  "b": "LFW1q4VdJ8Q",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames; only title changed"
+ },
+ {
+  "a": "2mapkoQBzqU",
+  "b": "UD-tqBFYixQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames; only title changed"
+ },
+ {
+  "a": "-4fCopNYh5Y",
+  "b": "pBUTaoYVgXc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same facts-series template, different topic (babies vs cats)"
+ },
+ {
+  "a": "hSGJxK4IX28",
+  "b": "pBUTaoYVgXc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "same facts-series template, different topic (dogs vs cats)"
+ },
+ {
+  "a": "w5G0Ww-Udm4",
+  "b": "kS7YXUu9wAo",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames; only title changed"
+ },
+ {
+  "a": "ag51WexULh8",
+  "b": "U8HhtQWtycE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames; only title changed"
+ },
+ {
+  "a": "i0bi7iDcTvw",
+  "b": "16bUEa11fIk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames; only title changed"
+ },
+ {
+  "a": "U8HhtQWtycE",
+  "b": "mhVJ1agiTQs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames; only title changed"
+ },
+ {
+  "a": "1KSiFl89W10",
+  "b": "3kEifmqr0Rg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames; only title changed"
+ },
+ {
+  "a": "bAw87ogWt2o",
+  "b": "wutTKqny2is",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "same song-series style, different songs (My Bonnie vs Oranges and Lemons)"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "w1UmZJxKXl0",
+  "b": "O6KuxBh0wrg",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same cake short, but frames at 1/4 and 3/4 show different moments; maybe reordered shots or timing shift"
+ },
+ {
+  "a": "eeNUR0GrSvg",
+  "b": "roQ_z5PsL_E",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, only title changed"
+ },
+ {
+  "a": "jcef15eG6Oo",
+  "b": "j1BPMkfXdP0",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, only title changed"
+ },
+ {
+  "a": "DNa14UDseVc",
+  "b": "jtHzW-imVhU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same soccer short, frame at 1/4 differs (ball over heads vs kick); rest identical"
+ },
+ {
+  "a": "tl4Cs4zccZI",
+  "b": "ECSPUGNVvPA",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same Thor's Hammer short; 1/4 frame slightly different moment of same shot, rest identical"
+ },
+ {
+  "a": "PSfeYreI_c0",
+  "b": "DIUR4Nduqo8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, only title changed"
+ },
+ {
+  "a": "QCUawF1gJ6Y",
+  "b": "l1L-IMZefMk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, only title changed"
+ },
+ {
+  "a": "YIO8_7BSBpI",
+  "b": "9IRCU5HJr7s",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Thor's Hammer short; A has logo overlay and different shots at 1/4 and 3/4 (Slick slipping, Pogo close-up)"
+ },
+ {
+  "a": "ijjX29K-1Kk",
+  "b": "l1L-IMZefMk",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical, same title"
+ },
+ {
+  "a": "YIO8_7BSBpI",
+  "b": "ECSPUGNVvPA",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same Thor's Hammer short; A has logo overlay and different shots at 1/4 and 3/4"
+ }
+]

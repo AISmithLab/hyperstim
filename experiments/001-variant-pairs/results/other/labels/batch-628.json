@@ -1,0 +1,72 @@
+[
+ {
+  "a": "LZCZPhw9tKc",
+  "b": "UnuCPKU7wkw",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same Bible series, consecutive parts of one story, different scenes"
+ },
+ {
+  "a": "iq7WQadxcQQ",
+  "b": "Edv-dO4izyM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same Bible series template, different parts of the story"
+ },
+ {
+  "a": "MROdvsQ2N00",
+  "b": "3ZP8p0u3sKI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Christmas Stories shorts on shared template, different scenes"
+ },
+ {
+  "a": "nIihNIS5Uxk",
+  "b": "gUcOi8lcEvM",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series, part 2 vs part 3, different scenes"
+ },
+ {
+  "a": "nfNC4A747VE",
+  "b": "2me2cCgaaQ8",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same series, different parts, different scenes"
+ },
+ {
+  "a": "x4TUoxcyc1Q",
+  "b": "88iOLJv1STc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same Bible shorts template, different stories"
+ },
+ {
+  "a": "4dvlsa7CY6o",
+  "b": "32Y2_FEAaYs",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "5pTw2UweTQY",
+  "b": "dHGCtVpLcYg",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "f2ahPnxwbnQ",
+  "b": "bob9MeCgfvI",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "Identical frames and length; only title changed"
+ },
+ {
+  "a": "XKdHhSUvjgk",
+  "b": "J-PqSs7F7Ss",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Same Bible shorts template, different stories"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "a": "1rx8Q9U1T-w",
+  "b": "Ggz6rGUgJC4",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "different Rubik tutorials, same channel"
+ },
+ {
+  "a": "luto2QBvA4s",
+  "b": "vREpYhjaJVc",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "logo intro videos"
+ },
+ {
+  "a": "Ep4dFc-el04",
+  "b": "I4_hGKLLMmU",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "bat plane short shares footage with long tutorial"
+ },
+ {
+  "a": "YtE5cT2Kdlc",
+  "b": "HcBUYiQHX_E",
+  "label": "same-template",
+  "confidence": 0.4,
+  "note": "origami tutorials, different footage"
+ },
+ {
+  "a": "Ep4dFc-el04",
+  "b": "UFGGB6eQnVk",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "same plane, different folding footage"
+ },
+ {
+  "a": "9xc1W2W9ImQ",
+  "b": "IxyioSksQyQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different cube tutorials"
+ },
+ {
+  "a": "Ad1AZNsWvbw",
+  "b": "rro_IaU8q74",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "different origami tutorials"
+ }
+]

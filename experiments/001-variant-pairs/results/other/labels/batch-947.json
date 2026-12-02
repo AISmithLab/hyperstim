@@ -1,0 +1,72 @@
+[
+ {
+  "a": "FMi8ilyRLGk",
+  "b": "OkchcabhT9k",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "Faster version: same host shots at 1/4 and 3/4, new purple disco background in mid; sped up 97 to 66 s"
+ },
+ {
+  "a": "tnfDfeAEljo",
+  "b": "_VrssTfU6Rs",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "Sped-up copy: same rainbow, bus and animal shots, 98 to 90 s"
+ },
+ {
+  "a": "mNTvAHhVX2c",
+  "b": "uyjWuoijXVg",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Doctor Tenny shorts template; baby shark vs mommy shark, different scenes"
+ },
+ {
+  "a": "APEeMecvEyk",
+  "b": "gbckR8U6o0k",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Faster sing-along shorts; different songs and costumes"
+ },
+ {
+  "a": "FMi8ilyRLGk",
+  "b": "TrwqhYXEwxA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Same host and format, different songs (Baby Shark vs T-Rex)"
+ },
+ {
+  "a": "cKD-RqcBd9c",
+  "b": "FMi8ilyRLGk",
+  "label": "shared-segments",
+  "confidence": 0.4,
+  "note": "15-min compilation (farm footage) vs Baby Shark single; may include it"
+ },
+ {
+  "a": "74SOSOmxFb8",
+  "b": "Dxi7cN7HAzs",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 466 s compilation containing A's octopus and shark-phone shots"
+ },
+ {
+  "a": "RKbCC7APNrw",
+  "b": "7vMKQUg0zk8",
+  "label": "re-skin",
+  "confidence": 0.7,
+  "note": "Sped-up copy of Halloween dance: same skeleton, clock and purple shots; 170 to 148 s"
+ },
+ {
+  "a": "74SOSOmxFb8",
+  "b": "7kEEicTHBIU",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "B is a 544 s compilation containing A's Five Little Sharks shots"
+ },
+ {
+  "a": "FtGf56VOGeQ",
+  "b": "2IFgP9BGkOQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Jumping on the bed shorts; monkeys vs red dino, different look and doctor actress"
+ }
+]

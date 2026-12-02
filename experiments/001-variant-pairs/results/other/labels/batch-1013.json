@@ -1,0 +1,16 @@
+[
+ {
+  "a": "RIu6AYPwMe4",
+  "b": "51m_GH1cjBQ",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe series, lizard vs crab pose"
+ },
+ {
+  "a": "RIu6AYPwMe4",
+  "b": "jDvHinRqU9o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe series, lizard vs fish pose"
+ }
+]

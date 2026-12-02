@@ -1,0 +1,13 @@
+[
+ {"a": "sooe78Nc2_E", "b": "F39TooPXiMc", "label": "re-edit", "confidence": 0.5, "note": "same character grid on starry background, B a vertical version with a narrower re-laid-out grid"},
+ {"a": "yATeHNKFyeI", "b": "XyOnYmp4bV0", "label": "same-template", "confidence": 0.5, "note": "same red curtain stage and characters; B mostly lowercase shots, different cuts and length"},
+ {"a": "0Ixsb4yNZBo", "b": "fH3A0Nv5LzA", "label": "same-template", "confidence": 0.5, "note": "both A-Z character grids on starry background, B's characters look differently designed and colored"},
+ {"a": "sfzIVAiI_Mc", "b": "Yx7aLoucwBE", "label": "same-song", "confidence": 0.55, "note": "same alphabet song and length, stock photo slides differ at the same points"},
+ {"a": "YUUeiDATVWY", "b": "KGpQdMnif0E", "label": "re-skin", "confidence": 0.6, "note": "same letter pattern shots and snail, B adds phonics word objects (zebra, tiger, dress)"},
+ {"a": "sU160q4mpqo", "b": "Ooy0j-tnpdE", "label": "re-skin", "confidence": 0.55, "note": "same letter-pattern layout and length, letters recolored (red A vs yellow A), timing may differ"},
+ {"a": "PZqVxcJSWUo", "b": "HwRjqvYAUjQ", "label": "re-skin", "confidence": 0.55, "note": "same number grid and length; A has blue/pink backgrounds and color changes, B black background throughout"},
+ {"a": "0Ixsb4yNZBo", "b": "m_gWtUmn18Y", "label": "same-template", "confidence": 0.5, "note": "alphabet character grids, B with different arrangement, backgrounds and closeups"},
+ {"a": "CJZce_v0Q8k", "b": "eofCc7QCc4w", "label": "same-song", "confidence": 0.5, "note": "same shape-built letter designs, A big letters on navy, B full grid on black"},
+ {"a": "oNBQiU2mdr4", "b": "KUBw_NVY_-Q", "label": "same-song", "confidence": 0.6, "note": "same ABC and numbers song, different letter designs and layouts"},
+ {"a": "sU160q4mpqo", "b": "1zpBu_UhbJM", "label": "same-template", "confidence": 0.75, "note": "capital vs lowercase letter-pattern versions on same template, different letters"}
+]

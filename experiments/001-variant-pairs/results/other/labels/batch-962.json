@@ -1,0 +1,72 @@
+[
+ {
+  "a": "YSZJfo9adBU",
+  "b": "8Cc4CkJbNSQ",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "B is a 10-min compilation; frames show shark/octopus segments, A's monkey song likely included"
+ },
+ {
+  "a": "YSZJfo9adBU",
+  "b": "oazGKeCG30I",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "same jumping-on-bed song with sharks underwater instead of monkeys on bed; different shots and Tenny footage"
+ },
+ {
+  "a": "YSZJfo9adBU",
+  "b": "1boB9--55go",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "sharks-on-coral version of the monkeys song; Tenny footage and shots differ"
+ },
+ {
+  "a": "FtGf56VOGeQ",
+  "b": "YSZJfo9adBU",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "vertical short cut of the monkeys bed song; same bed and phone footage, three monkeys"
+ },
+ {
+  "a": "h_Qc1oYWBOk",
+  "b": "EOe9OnXvqWw",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "both Wheels on the Bus shorts; ukulele live footage vs sped-up bus animation"
+ },
+ {
+  "a": "YSZJfo9adBU",
+  "b": "yi4zvLkgGyI",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "sharks jumping-on-bed short with shell phone vs monkeys song; different footage"
+ },
+ {
+  "a": "tnfDfeAEljo",
+  "b": "h_Qc1oYWBOk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "full bus animation vs ukulele short of the same song"
+ },
+ {
+  "a": "h_Qc1oYWBOk",
+  "b": "M1jwklvvmOo",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ukulele short vs Doors on the Bus short from the bus animation; different footage"
+ },
+ {
+  "a": "yuNDWCgvNpU",
+  "b": "DOFQGgdJXJo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same 616 s length, same compilation segments (dino, shark phone, doll room) in a different order"
+ },
+ {
+  "a": "POvEFHSviX0",
+  "b": "DOFQGgdJXJo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same 616 s length, same compilation segments (octopus, pink shark, dino) in a different order"
+ }
+]

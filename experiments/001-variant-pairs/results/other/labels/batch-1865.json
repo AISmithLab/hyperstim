@@ -1,0 +1,12 @@
+[
+{"a":"IlaHOpMjn1Y","b":"LMsrkXriSV8","label":"shared-segments","confidence":0.45,"note":"two 63 s trailers for the same series; no frames match, likely a different cut that may share some shots"},
+{"a":"Ob59Q-u00ts","b":"IlaHOpMjn1Y","label":"re-upload","confidence":0.9,"note":"same trailer, identical frames; only title changed"},
+{"a":"FxEbBIzA8mA","b":"evm-48P0RPo","label":"re-upload","confidence":0.75,"note":"same trailer, same shots and timing; only the end promo card differs (game screen vs title art)"},
+{"a":"dL1Ek3wkeMc","b":"mKmX_WuG-jw","label":"same-template","confidence":0.8,"note":"How To shorts series with Hank, same framing template, different content"},
+{"a":"lCgHhZAnkRw","b":"IlaHOpMjn1Y","label":"re-upload","confidence":0.9,"note":"same trailer, identical frames; only thumbnail and title changed"},
+{"a":"4AIfNkejjjE","b":"sL33cWLu9Ts","label":"same-template","confidence":0.7,"note":"different My Talking Tom 2 promo videos (snowman update vs toilet trailer)"},
+{"a":"kV5U5Ys8DRw","b":"fBGBfqep3Wc","label":"same-template","confidence":0.85,"note":"two different Angry Birds x Talking Tom episodes"},
+{"a":"dSBKTm-sojI","b":"PtXZyJsbkFY","label":"same-template","confidence":0.8,"note":"two different My Talking Tom Friends trailers, different content"},
+{"a":"JH10F1j2_4A","b":"gGHHduOGG1c","label":"same-template","confidence":0.8,"note":"How To shorts series with Hank, different content"},
+{"a":"hCzv8F0XJ-Y","b":"3eJyAe-Fs44","label":"same-template","confidence":0.8,"note":"two different My Talking Tom update gameplay trailers"}
+]

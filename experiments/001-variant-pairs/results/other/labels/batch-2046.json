@@ -1,0 +1,72 @@
+[
+ {
+  "a": "2vhxYPuX9Ks",
+  "b": "cSXEpi7_Yng",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and thumbnail, re-posted short"
+ },
+ {
+  "a": "jistR2rzSnA",
+  "b": "EFF567uuKJc",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames; 3/4 frame a slightly different moment of the same scene"
+ },
+ {
+  "a": "cSXEpi7_Yng",
+  "b": "reLpUWIzugk",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same thumbnail and length, but 1/4, 1/2, 3/4 show different shots; maybe recut or different animation"
+ },
+ {
+  "a": "l3YrQh8BFnQ",
+  "b": "nNpmX8wi-Rk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "three frames identical, 3/4 shot differs (girl at night vs egg in snow); possibly a swapped shot"
+ },
+ {
+  "a": "B-XmhfqixRo",
+  "b": "MYlMvATd4YA",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "identical frames, same length"
+ },
+ {
+  "a": "0EYK-50WweI",
+  "b": "2oc0EZyj12k",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "R_4daEIS8R0",
+  "b": "Xg77QVmY1zw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "nmkOLX89Sgo",
+  "b": "za7RXi96Iao",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and thumbnail"
+ },
+ {
+  "a": "PJ4iTAf_Uq4",
+  "b": "okXVHShOKFg",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same thumbnail and 1/4 shot; 1/2 and 3/4 show different shots; possibly recut"
+ },
+ {
+  "a": "PJ4iTAf_Uq4",
+  "b": "oS867nQu9Z4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames and thumbnail"
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "a": "piR48F2Nl4Y",
+  "b": "alXxfyMeZE0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same farm animation; B adds mid-video logo bumper and different JJ close-up shot at 1/2, rest matches"
+ },
+ {
+  "a": "aK8Up7bfu0s",
+  "b": "mkBCh9uaXeU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "Frames identical: logo bumper, JJ pointing, farmer; only thumbnail and title differ"
+ },
+ {
+  "a": "piR48F2Nl4Y",
+  "b": "aK8Up7bfu0s",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same animation; B has mid-video logo bumper, other shots shifted, 3/4 farmer identical"
+ },
+ {
+  "a": "aK8Up7bfu0s",
+  "b": "Fr0fPkP6om8",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical; only thumbnail differs"
+ },
+ {
+  "a": "piR48F2Nl4Y",
+  "b": "Z8UfMjK96rc",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same animation; B has mid-video logo bumper, timing shifted, 3/4 farmer identical"
+ },
+ {
+  "a": "piR48F2Nl4Y",
+  "b": "Fr0fPkP6om8",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same animation; B has mid-video logo bumper, timing shifted, 3/4 farmer identical"
+ },
+ {
+  "a": "U4nBcXvT7Sg",
+  "b": "Hh1DVK8U7ZQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "All frames identical (logo, cat, muffins); new thumbnail and series name"
+ },
+ {
+  "a": "CmQmVGqoNYk",
+  "b": "mkBCh9uaXeU",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same animation; A shows a different JJ close-up shot at 1/2, other frames identical"
+ },
+ {
+  "a": "Z8UfMjK96rc",
+  "b": "mkBCh9uaXeU",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "All frames identical; only thumbnail and title differ"
+ }
+]

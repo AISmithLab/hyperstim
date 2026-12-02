@@ -1,0 +1,16 @@
+[
+ {
+  "a": "ZJaQ22zaaOM",
+  "b": "C7dOtXNLa4g",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Guess the Eggs episodes 2 and 3; same series format, different content"
+ },
+ {
+  "a": "HvgdavcjTwE",
+  "b": "rQ6Db7fVEpg",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "Same handwashing song; girl replaced by boy in same poses, hands shot same; sink shot missing in B"
+ }
+]

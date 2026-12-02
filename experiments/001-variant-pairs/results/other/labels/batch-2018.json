@@ -1,0 +1,16 @@
+[
+ {
+  "a": "UPFo2S_8Rpo",
+  "b": "MVzHE1aOSzk",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "Both short cuts of 5 Little Monkeys on the Farm; different shots and characters in every frame"
+ },
+ {
+  "a": "5qL2yzYaZ1M",
+  "b": "UPFo2S_8Rpo",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "Different songs (Apples and Bananas vs 5 Little Monkeys) with the same characters and farm set"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"a":"fazGNf6Cbuw","b":"qYY-BbEZJQc","label":"same-song","confidence":0.85,"note":"same song, entirely different animation and characters"},
+{"a":"QIZtQR5_4Vg","b":"b90SArFvW-E","label":"shared-segments","confidence":0.7,"note":"321s compilation (adds Wheels on the Bus) shares Johny Johny and Baby Shark footage with 145s video"},
+{"a":"x96KZ2Gd2JY","b":"N8_jwLP_L14","label":"same-song","confidence":0.8,"note":"same lullaby, different animation and characters"},
+{"a":"F4tHL8reNCs","b":"bc1szir16k4","label":"shared-segments","confidence":0.7,"note":"101s Johny Johny reused inside a 350s compilation with Wheels on the Bus"},
+{"a":"fc9QWMcjoM8","b":"03m-jjNinvk","label":"re-edit","confidence":0.55,"note":"same length and title; 1/4 and 3/4 shots match, middle shot differs (candy land vs girls), likely a swapped segment"},
+{"a":"9D_SiFXynZc","b":"v-RBOyxrjfY","label":"same-template","confidence":0.7,"note":"two different Halloween songs from one series, same characters"},
+{"a":"_QDYZ6WwAag","b":"-PMdxbuPerg","label":"re-edit","confidence":0.5,"note":"two shorts of the same song; same baby and helmet shots, but different moments and cuts"},
+{"a":"fGVH-OVqXNA","b":"lGQt0fRxJ2s","label":"new-intro","confidence":0.5,"note":"same classroom footage at 1/2, old gift-box intro vs new logo intro; 3/4 frames differ"},
+{"a":"YxuyOB2rOzY","b":"vHEmf54bEa4","label":"re-edit","confidence":0.55,"note":"same grandpa and balloon shots in both, B adds logo intro and marble-run thumbnail; shifted timing"},
+{"a":"B5yehhCgL1I","b":"CXB8B83c8hA","label":"shared-segments","confidence":0.75,"note":"A Ram Sam Sam reused at start of a longer video adding Zigaloo"}
+]

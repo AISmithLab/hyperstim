@@ -1,0 +1,149 @@
+[
+ {
+  "a": "G6v-rYWzJYw",
+  "b": "RllVziJvZFw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Daniel Tiger sing-along episodes, different scenes and songs"
+ },
+ {
+  "a": "IbpulqXhtsA",
+  "b": "iRfVvhKRJA0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "1f6LBzrX-Ic",
+  "b": "BpTzGwrWFZM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Lu & Bally Bunch; B is a 6-min compilation, A's shots not visible in B's frames"
+ },
+ {
+  "a": "2G7uU5hPo1U",
+  "b": "kyyq48S4Dos",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "p4zB1DjpUgo",
+  "b": "9g558LBLl_Y",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Lu & Bally Bunch bubble songs; B longer compilation with different scenes"
+ },
+ {
+  "a": "yKbByB_CR9o",
+  "b": "tV5RlvrHK7Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "hweoPMKj51U",
+  "b": "UV_Huck_eGs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a 10-min Napkin Man compilation; same teddy-bear thumbnail as A, may contain A"
+ },
+ {
+  "a": "-srdQ9sPAcw",
+  "b": "RbVgHZHJQTw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "h30HXLRJW_U",
+  "b": "JqXd0JjcG_s",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same song and shots, B reframed to vertical with blurred sides (Shorts-style)"
+ },
+ {
+  "a": "VJ-CO7lxZAE",
+  "b": "IbpulqXhtsA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "SFLGzIThPrs",
+  "b": "kyyq48S4Dos",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "kyyq48S4Dos",
+  "b": "tV5RlvrHK7Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "2G7uU5hPo1U",
+  "b": "UV_Huck_eGs",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "B is a 10-min compilation; A's shots not seen in B's frames"
+ },
+ {
+  "a": "iRfVvhKRJA0",
+  "b": "EOuSIqELeDE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "u0TU7fWgxzk",
+  "b": "kyyq48S4Dos",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "-srdQ9sPAcw",
+  "b": "u0TU7fWgxzk",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "hweoPMKj51U",
+  "b": "IbpulqXhtsA",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "-srdQ9sPAcw",
+  "b": "h30HXLRJW_U",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "FjzBAF5ys84",
+  "b": "tV5RlvrHK7Y",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ },
+ {
+  "a": "JqXd0JjcG_s",
+  "b": "V9Bn7T4kkQo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "both vertical Napkin Man clips, different songs and scenes"
+ },
+ {
+  "a": "hweoPMKj51U",
+  "b": "VJ-CO7lxZAE",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "episodes of one series, different content"
+ }
+]

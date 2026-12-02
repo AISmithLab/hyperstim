@@ -1,0 +1,16 @@
+[
+ {
+  "a": "-19RFYJa4r4",
+  "b": "okFRiBdbbzM",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ },
+ {
+  "a": "-19RFYJa4r4",
+  "b": "1Gg-y2tqy_s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ }
+]

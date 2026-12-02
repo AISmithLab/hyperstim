@@ -1,0 +1,72 @@
+[
+ {
+  "a": "HHLnULiZB7k",
+  "b": "2CtNedRwy6U",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "58 s short cut from the 243 s brain break compilation"
+ },
+ {
+  "a": "2CtNedRwy6U",
+  "b": "FQXepcP6S9w",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "brain break shorts sharing the Mario jump segment, other parts differ"
+ },
+ {
+  "a": "7-fVCaajWOo",
+  "b": "a62LAAMi2xY",
+  "label": "shared-segments",
+  "confidence": 0.65,
+  "note": "60 s short cut from the 334 s space workout, full video link card"
+ },
+ {
+  "a": "W5WP95qMO2I",
+  "b": "Gg30JpZHINQ",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "53 s short cut from the 192 s Mario workout"
+ },
+ {
+  "a": "DuCFeXRquUU",
+  "b": "wroQYCXWxqs",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "brain break shorts compilations; share Go Bananas segment, rest differs"
+ },
+ {
+  "a": "S-ggtizpkP4",
+  "b": "csoNheXi7FM",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "brain break shorts compilations; share some segments, rest differs"
+ },
+ {
+  "a": "rUs-qc1TzNA",
+  "b": "EEJdGd6u8T0",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Minecraft fitness run series: same host and HUD, different worlds and moves"
+ },
+ {
+  "a": "QCmAcF_r_6U",
+  "b": "HlImCQ0F6l8",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "floor-is-lava series: same layout and host, dinosaur vs ninja theme, different shots"
+ },
+ {
+  "a": "lB6OuNoZ8AY",
+  "b": "CxlZLVEYwuI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "superhero race series: same host and split-screen race, Sonic vs Superman content"
+ },
+ {
+  "a": "WKR82pWGbeY",
+  "b": "rUs-qc1TzNA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Minecraft fitness run series: same host and HUD, different worlds and moves"
+ }
+]

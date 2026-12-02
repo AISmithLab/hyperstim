@@ -1,0 +1,72 @@
+[
+ {
+  "a": "IPaU-_XCN9g",
+  "b": "NYRRZNy6alQ",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "static title card only (audio story), not animation: same static promo card and character; only the on-screen sale text changed"
+ },
+ {
+  "a": "AmBlr_ntcu4",
+  "b": "D829-6R0eas",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different talking-head vlogs by the same host, different settings"
+ },
+ {
+  "a": "OKsX2iaZ0SY",
+  "b": "D829-6R0eas",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different talking-head vlogs by the same host"
+ },
+ {
+  "a": "AmBlr_ntcu4",
+  "b": "7d08XdOWjPc",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same length, but different footage and setting; separate vlog episodes"
+ },
+ {
+  "a": "lyTuyy9otVk",
+  "b": "DWBAxc4cYd4",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "static title card only (audio story), not animation: same audio story and length; static title card redesigned: dark blue, character with headphones"
+ },
+ {
+  "a": "zOOiJgcHVmQ",
+  "b": "G_l9Fa8EuWI",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "static title card only (audio story), not animation: same story and length; static card changed from pillarboxed logo card to full [Encore] title card"
+ },
+ {
+  "a": "-K7D8LHuuOk",
+  "b": "2j7f--jSAXE",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "static title card only (audio story), not animation: same story, 18 s shorter; static logo card replaced by [Encore] title card"
+ },
+ {
+  "a": "6czMCGW1KZk",
+  "b": "D829-6R0eas",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "different vlog episodes by the same host"
+ },
+ {
+  "a": "7VMEBvCSbaE",
+  "b": "d3huTTTrE8g",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "static title card only (audio story), not animation: same audio story and length; static card redesigned: dark blue, character on pillow"
+ },
+ {
+  "a": "amMh28qpw7M",
+  "b": "M0quA8IjoHY",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "static title card only (audio story), not animation: same story and length (Encore); static card redesigned, smaller character on dark blue"
+ }
+]

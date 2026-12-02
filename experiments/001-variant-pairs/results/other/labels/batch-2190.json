@@ -1,0 +1,72 @@
+[
+ {
+  "a": "AWLKJBgLQvc",
+  "b": "lI8UfpRVxVY",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames at 1/4, 1/2, 3/4, same length; new thumbnail"
+ },
+ {
+  "a": "GfJ1CHVjsew",
+  "b": "AWLKJBgLQvc",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "identical frames at 1/4, 1/2; A adds a pop-up Blippi head overlay at 3/4; new thumbnail"
+ },
+ {
+  "a": "qnld4YG3ELI",
+  "b": "nr0IZnr3E14",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same length, identical at 1/4 and 1/2; 3/4 shows a different segment (Teacup vs Tools)"
+ },
+ {
+  "a": "MvilIVPJKO0",
+  "b": "VoJgpMuMUYE",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Blippi Job Show shorts, different jobs (sculpture vs tower)"
+ },
+ {
+  "a": "oqy-jUxb1WU",
+  "b": "F9JodsxGceA",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different shorts: orbeez timer vs ball pit"
+ },
+ {
+  "a": "IpoHQX7lFkQ",
+  "b": "p8zR8sT0Ejo",
+  "label": "same-song",
+  "confidence": 0.4,
+  "note": "same balloon sink-or-float topic; live action vs animated, different shots"
+ },
+ {
+  "a": "U2B5bEtIy24",
+  "b": "60oVN-_rW6o",
+  "label": "same-template",
+  "confidence": 0.55,
+  "note": "Gecko shorts, different episodes (rain vs welding)"
+ },
+ {
+  "a": "IcpCLW3-2eo",
+  "b": "9-vQxSmWHbk",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same animated sink/float shots at 1/4, 1/2; A has Float text, 3/4 different object; same length"
+ },
+ {
+  "a": "_i11P7JrYIQ",
+  "b": "Rf8X5Z-pu3E",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "truck silhouette guessing vs Gecko clumsy baby truck clips"
+ },
+ {
+  "a": "s2RiZReQJSk",
+  "b": "Y8iVfs9j_fg",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "different Gecko shorts (space weasel vs soccer)"
+ }
+]

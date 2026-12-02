@@ -1,0 +1,72 @@
+[
+ {
+  "a": "UP4-q_Z5zKg",
+  "b": "HLmzbHfLOvo",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same live-action footage; middle item swapped (mustache vs glasses overlay), slightly shorter"
+ },
+ {
+  "a": "jOrUbDEeHuY",
+  "b": "9Re9m2dl-B8",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, same shots, cut 4 s shorter"
+ },
+ {
+  "a": "O9c95WB81Mw",
+  "b": "B7m9iMx5k9k",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same footage at same moments, same length; only title changed"
+ },
+ {
+  "a": "Z01QeJ4m4j0",
+  "b": "xeBuYW13EWg",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, cut 6 s shorter"
+ },
+ {
+  "a": "V-Z3DgnU7ls",
+  "b": "ghs60O63coQ",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, cut 6 s shorter"
+ },
+ {
+  "a": "HR_hY59Z9ZY",
+  "b": "nA1qfX0wrZQ",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "shares the Halloween witch-hat footage but B shorter with different shots (Nutella close-up)"
+ },
+ {
+  "a": "lvU64TK_k_o",
+  "b": "WfTvW3viY2k",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage and overlays, cut slightly shorter"
+ },
+ {
+  "a": "wdhx7p_8swg",
+  "b": "WG0e2UEhcsQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same footage, slightly longer cut"
+ },
+ {
+  "a": "KOw-9cdJ96A",
+  "b": "qwAHP6VRByM",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same footage, near same length; title changed"
+ },
+ {
+  "a": "NL-nxlIzbEg",
+  "b": "oJNPGZSSq5o",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same footage, cut slightly shorter"
+ }
+]

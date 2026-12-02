@@ -1,0 +1,23 @@
+[
+ {
+  "a": "qa03eBSjMv4",
+  "b": "ZdLCcznuv1I",
+  "label": "re-skin",
+  "confidence": 0.6,
+  "note": "similar poses and crib scene, but main boy replaced by pink-haired girl; some shots differ, needs measuring"
+ },
+ {
+  "a": "GUGhbMH8YDU",
+  "b": "I79vUMuESpw",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "same puzzle song; live-action vs 3D animated Baby DB version"
+ },
+ {
+  "a": "xujHllXMkiI",
+  "b": "U3cbjaeeRyU",
+  "label": "shared-segments",
+  "confidence": 0.75,
+  "note": "short cut from the long Hello Beaver video; shared toothbrush and beaver shots"
+ }
+]

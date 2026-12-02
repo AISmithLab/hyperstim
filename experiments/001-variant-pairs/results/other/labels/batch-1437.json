@@ -1,0 +1,72 @@
+[
+ {
+  "a": "x79HCp9wQBs",
+  "b": "X97DipQQ0n0",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "20-minute compilation opening with the same Zoom Zoom Zoom song"
+ },
+ {
+  "a": "x79HCp9wQBs",
+  "b": "sJ6kKaRP8QY",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "16-minute compilation opening with the same Zoom Zoom Zoom song"
+ },
+ {
+  "a": "x79HCp9wQBs",
+  "b": "zZ3hSDXlHao",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "26-minute compilation opening with the same Zoom Zoom Zoom song"
+ },
+ {
+  "a": "BOsTYqiQIKQ",
+  "b": "SqgZFJkcKfs",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same Humpty song footage; B much longer with added playroom segments"
+ },
+ {
+  "a": "3efI3xQe4eY",
+  "b": "PHbZRxE2Cpo",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same space-background singing; B twice as long with added playroom segments"
+ },
+ {
+  "a": "x79HCp9wQBs",
+  "b": "lOQ-DhjE0BI",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same rocket-on-earth layout, alien/jungle astronauts swapped for farm animals; B adds intro, unsure shots match"
+ },
+ {
+  "a": "RoBwlHID_ok",
+  "b": "ekcuYMByjb8",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different counting songs (ducks vs frogs) in the same channel style"
+ },
+ {
+  "a": "ImlOFyYe0mg",
+  "b": "bppfH3keLJQ",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "same song in playroom set; B nearly twice as long, mostly sitting shots"
+ },
+ {
+  "a": "rVgIZ_-akvw",
+  "b": "N7JHiSVhMzo",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same jungle characters; B adds Vicky over a lighter jungle background; unclear if shots match"
+ },
+ {
+  "a": "nVSB_lTFm_A",
+  "b": "fvfw2gFxq24",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "same green-screen monkey song footage; B longer with added playroom segment"
+ }
+]

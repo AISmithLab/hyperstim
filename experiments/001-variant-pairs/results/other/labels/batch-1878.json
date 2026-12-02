@@ -1,0 +1,16 @@
+[
+ {
+  "a": "Yt1G_8NqriQ",
+  "b": "1hg4ai5H06I",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes; same characters and clay set, different story"
+ },
+ {
+  "a": "OwUkHDnToXk",
+  "b": "MhzyXi6lCaQ",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different Pingu episodes; same characters and clay set, different story"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pcQPIhEvMGE",
+  "b": "UP2Vd9fMOt4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Blippi with Gecko trucks; different songs (monster truck vs baby truck), different shots"
+ },
+ {
+  "a": "k-BNzvpCTvc",
+  "b": "UP2Vd9fMOt4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "baby truck episodes; birthday song vs Blippi baby truck song, different shots"
+ },
+ {
+  "a": "FD7QnzB9KFM",
+  "b": "1vR5UtFmEK0",
+  "label": "same-song",
+  "confidence": 0.75,
+  "note": "same song title, entirely different animation and shots"
+ },
+ {
+  "a": "mt9X-Wduxks",
+  "b": "tFMh7V6tnD4",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus vs Wheels on Gecko's Trucks; different vehicles and scenes"
+ },
+ {
+  "a": "2ifcLTiE7fE",
+  "b": "hkk7thM447o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Halloween night baby truck vs daytime fix-the-truck song; different shots"
+ },
+ {
+  "a": "zSXGjEtVCVU",
+  "b": "gCeWE1OUc6U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories and shots"
+ },
+ {
+  "a": "ioMz9rWXY2Q",
+  "b": "vUyPS-34AEc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "recycling truck song vs Blippi monster truck song; different shots"
+ },
+ {
+  "a": "2ifcLTiE7fE",
+  "b": "UP2Vd9fMOt4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Halloween baby truck vs Blippi baby truck song; different shots"
+ },
+ {
+  "a": "rn87UEcoamQ",
+  "b": "IWuitqJTTMg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes: snowman vs snowy Christmas; different shots"
+ },
+ {
+  "a": "41PpUHxVg_E",
+  "b": "gCeWE1OUc6U",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Go Buster episodes, different stories and shots"
+ }
+]

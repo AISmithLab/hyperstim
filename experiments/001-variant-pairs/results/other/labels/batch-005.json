@@ -1,0 +1,12 @@
+[
+ {"a": "kUcndG0Y5Ks", "b": "QppVvrMQBmM", "label": "same-template", "confidence": 0.7, "note": "freeze-dance series, same length and format; different theme footage (summer beach vs back to school)"},
+ {"a": "NXTQE_aHMBI", "b": "bdEFgZpR3hc", "label": "same-template", "confidence": 0.7, "note": "same animal trivia intro and outro; different questions in between"},
+ {"a": "D9lZTdpY6NE", "b": "lQbsbovS6No", "label": "same-template", "confidence": 0.7, "note": "freeze-dance series format; entirely different movie footage (Bad Guys vs Lightyear)"},
+ {"a": "w-Q2JH-T5OE", "b": "QppVvrMQBmM", "label": "same-template", "confidence": 0.7, "note": "freeze-dance series format; different theme footage (Minions vs back to school)"},
+ {"a": "lQbsbovS6No", "b": "w-Q2JH-T5OE", "label": "same-template", "confidence": 0.7, "note": "freeze-dance series format; different movie footage (Lightyear vs Minions)"},
+ {"a": "oWfH9G8capc", "b": "1TceaVS0T-s", "label": "unrelated", "confidence": 0.5, "note": "both Trolls-themed but different formats (fitness run vs freeze dance) and different footage"},
+ {"a": "PYBh7WCojsM", "b": "2YPPhvNguGA", "label": "same-template", "confidence": 0.7, "note": "Mario fitness-run series, same level cards; summer vs Valentine's footage, different lengths"},
+ {"a": "6VUZR4XKExY", "b": "GK94UKRVNMg", "label": "same-template", "confidence": 0.7, "note": "freeze-dance series format; different movie footage (Avengers vs Sea Beast)"},
+ {"a": "kUcndG0Y5Ks", "b": "GK94UKRVNMg", "label": "same-template", "confidence": 0.7, "note": "freeze-dance series format; different theme footage (summer vs Sea Beast)"},
+ {"a": "kUcndG0Y5Ks", "b": "w-Q2JH-T5OE", "label": "same-template", "confidence": 0.7, "note": "freeze-dance series format; different theme footage (summer vs Minions)"}
+]

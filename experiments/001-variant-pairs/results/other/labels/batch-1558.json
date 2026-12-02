@@ -1,0 +1,16 @@
+[
+ {
+  "a": "fSTeIIxiGUc",
+  "b": "tS6sZQDJ9YY",
+  "label": "re-skin",
+  "confidence": 0.65,
+  "note": "Same Gecko pose and sad robot shots; bedroom set redecorated as school room for back-to-school"
+ },
+ {
+  "a": "jV3-Zqqt6zk",
+  "b": "h9T0nW_Oh5c",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Different episodes of the same series"
+ }
+]

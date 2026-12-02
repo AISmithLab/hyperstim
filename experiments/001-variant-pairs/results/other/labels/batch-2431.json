@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hveNwD5fTzw",
+  "b": "m3oLvb5BEpM",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same Call&Response layout, hands and mic; new character"
+ },
+ {
+  "a": "mMampmjE5PE",
+  "b": "Sp4XnuJSVxc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different characters"
+ },
+ {
+  "a": "kWugUzyg610",
+  "b": "aHMvBIgz3EI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "same series"
+ },
+ {
+  "a": "xGIc6anYDuk",
+  "b": "LOa5k7bR1vQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "seasonal variant, different content"
+ },
+ {
+  "a": "CMUy1qZ5GOs",
+  "b": "py9kDfSQoC4",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same layout and moves, new girl and Halloween look"
+ },
+ {
+  "a": "ndCmhVq5CG4",
+  "b": "hveNwD5fTzw",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same hands and mic layout, new character"
+ },
+ {
+  "a": "-O-7ZvrcORI",
+  "b": "ri0Ovf-Lb9A",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Frozen vs Encanto template"
+ },
+ {
+  "a": "bKPMU9XNZ68",
+  "b": "hveNwD5fTzw",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same hands and mic layout, new character"
+ },
+ {
+  "a": "XriFtAQvLf4",
+  "b": "amuvkLztxAg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Moana vs Aladdin template"
+ },
+ {
+  "a": "-O-7ZvrcORI",
+  "b": "amuvkLztxAg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Frozen vs Aladdin template"
+ }
+]

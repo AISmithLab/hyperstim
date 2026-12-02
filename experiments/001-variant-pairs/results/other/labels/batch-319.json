@@ -1,0 +1,72 @@
+[
+ {
+  "a": "rCMwFxsRfbA",
+  "b": "eXo2Kwp_FZc",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "Same characters and stage; B is a shorter vertical Short re-laid out from A's horizontal video"
+ },
+ {
+  "a": "6306c3DDOW4",
+  "b": "sFxBSj0kE8A",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same stage template and grid layouts, but different character designs and different letters at each timepoint"
+ },
+ {
+  "a": "o3X0H3wyyuM",
+  "b": "QhDr0vPgS6o",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC plus numbers song; A plain bubbly letters, B faced characters, different shots and length"
+ },
+ {
+  "a": "RWEb9Mz0UsE",
+  "b": "j35Y7IPw2FQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same grid layout at 1/4, game-themed characters replace alphabet characters; other frames differ"
+ },
+ {
+  "a": "GTu9lZ6iZ3U",
+  "b": "LPw-cOyk1cg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "A-M and N-Z halves of one phonics series, same card template"
+ },
+ {
+  "a": "ijOaLyw0Ufw",
+  "b": "BBkUSmd42Lc",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same A-L song; A repeated-letter grids on starfield, B letter pairs on cloud stage"
+ },
+ {
+  "a": "pLVKTKOuoIU",
+  "b": "uddKhSkr4N8",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Similar opening layout, but A uppercase characters, B plain letters with lowercase; frames differ"
+ },
+ {
+  "a": "erECXhBp4mU",
+  "b": "34R1jVpLZZc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "A-M and N-Z halves of one phonics series, same card template"
+ },
+ {
+  "a": "a6xtsidRig8",
+  "b": "eEEbvhKUU4Q",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "Same A-Z grid layout, different character designs and backgrounds, B adds lowercase"
+ },
+ {
+  "a": "EvKi3Izal7I",
+  "b": "hrjgU8QsGuE",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same 1-10 grid layout; flat characters on bokeh vs plush characters on starfield; B longer, timing differs"
+ }
+]

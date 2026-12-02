@@ -1,0 +1,16 @@
+[
+ {
+  "a": "dP98j-gn2KA",
+  "b": "gdGoy5kmGpk",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a 514s compilation likely containing the 143s finger family song; frames shown differ"
+ },
+ {
+  "a": "k6RIM9-qi2A",
+  "b": "IXERGGlKrj4",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same Om Nom color-mixing shorts template, different colors mixed (green vs pink)"
+ }
+]

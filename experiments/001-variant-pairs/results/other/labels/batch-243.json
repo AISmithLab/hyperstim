@@ -1,0 +1,16 @@
+[
+ {
+  "a": "FnxPBuHkTAk",
+  "b": "LzSwV4lHJOY",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same toothbrush song; outdoor animal scenes vs bathroom finger-family animation."
+ },
+ {
+  "a": "FnxPBuHkTAk",
+  "b": "0fGfIBRAyWQ",
+  "label": "same-song",
+  "confidence": 0.8,
+  "note": "Same toothbrush song; outdoor animals vs bathroom finger-family scenes, different animation."
+ }
+]

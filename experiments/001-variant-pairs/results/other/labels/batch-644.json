@@ -1,0 +1,72 @@
+[
+ {
+  "a": "RjlCyvrDkuc",
+  "b": "hhLJr5NJpY4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "tambDoJEpXI",
+  "b": "Xm0QI4kbOYU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "RjlCyvrDkuc",
+  "b": "33JKjhzUdlo",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "ZxAcskGJRQ4",
+  "b": "NHbyssANKV0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "RjlCyvrDkuc",
+  "b": "fSd2StfJTNc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "gpLlJf_GSw0",
+  "b": "-qYs2T2TcHE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "3fsSQheh_tg",
+  "b": "-qYs2T2TcHE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "RjlCyvrDkuc",
+  "b": "ZxAcskGJRQ4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "33JKjhzUdlo",
+  "b": "NHbyssANKV0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ },
+ {
+  "a": "RjlCyvrDkuc",
+  "b": "a1FIjxEsoM4",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "different drawing tutorials in the same short-video format"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "pQU9ItxbqgM",
+  "b": "V5pPUqSLFx8",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical live-action frames; same short re-posted."
+ },
+ {
+  "a": "SMQtJWB7zxw",
+  "b": "mtIsml8QOfM",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "Same deer pose short; frames match, 3/4 a nearby moment."
+ },
+ {
+  "a": "51m_GH1cjBQ",
+  "b": "gdmD4xWdP_I",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro, different poses."
+ },
+ {
+  "a": "gdmD4xWdP_I",
+  "b": "jDvHinRqU9o",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro, different poses."
+ },
+ {
+  "a": "VjJYWr-z8lA",
+  "b": "hqdwUEgu8W4",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "Identical frames including end screen; new title."
+ },
+ {
+  "a": "jDvHinRqU9o",
+  "b": "WKQS6YWAmRc",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "Yoga Pose Universe episodes, shared intro, different poses."
+ },
+ {
+  "a": "Lvx-eDYUQ50",
+  "b": "w-5j-SQD008",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same soccer balance short; frames match, retitled."
+ },
+ {
+  "a": "1nMfLj5AlCU",
+  "b": "KRfp8gRAx8w",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same footage; text-overlay and clip shots appear in different order; possibly reordered."
+ },
+ {
+  "a": "oZuu_u_4ddE",
+  "b": "G49cN_-4nfQ",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same dress short; frames match closely."
+ },
+ {
+  "a": "--xPrEHir5Y",
+  "b": "ijQosOAF4L0",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same TMNT footage, shots at different positions; A has end card, B not; possibly recut."
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "ZeB1xqr7gAU",
+  "b": "ZCxYhx-qpL0",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Crafty Carol craft episodes on the same set, different crafts"
+ },
+ {
+  "a": "ZCxYhx-qpL0",
+  "b": "MIrZzEpPEUI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Crafty Carol craft episodes on the same set, different crafts"
+ },
+ {
+  "a": "EdlyPaqWfHI",
+  "b": "Vf31JKByktM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Crafty Carol craft episodes on the same set, different crafts"
+ },
+ {
+  "a": "7vEHGo6b444",
+  "b": "_0pS2OkzNkg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Crafty Carol craft episodes on the same set, different crafts"
+ },
+ {
+  "a": "eLiCV5z-9fA",
+  "b": "ZeB1xqr7gAU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Crafty Carol craft episodes on the same set, different crafts"
+ },
+ {
+  "a": "eLiCV5z-9fA",
+  "b": "QJh_5M6MMBE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Crafty Carol craft episodes on the same set, different crafts"
+ },
+ {
+  "a": "ZCxYhx-qpL0",
+  "b": "QJh_5M6MMBE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Crafty Carol craft episodes on the same set, different crafts"
+ },
+ {
+  "a": "eXyT5WKRiuM",
+  "b": "QJh_5M6MMBE",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Crafty Carol craft episodes on the same set, different crafts"
+ },
+ {
+  "a": "7vEHGo6b444",
+  "b": "N-9figwapms",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Crafty Carol craft episodes on the same set, different crafts"
+ },
+ {
+  "a": "eLiCV5z-9fA",
+  "b": "eXyT5WKRiuM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Crafty Carol craft episodes on the same set, different crafts"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "a": "ARdHv2LpH-Q",
+  "b": "qMX9tSMhoTQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different fruit characters, same series"
+ },
+ {
+  "a": "ARdHv2LpH-Q",
+  "b": "Yp-RDwJPOs4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different fruit characters, same series"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "hLXFh-k2_zA",
+  "b": "B6Z95ufMfno",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "B is a longer cut (98s) that seems to include balloon-wall footage plus other sink-or-float segments"
+ },
+ {
+  "a": "klRFvEYgSOU",
+  "b": "pd1rVAnM-ZY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same monster-truck sand footage, frames in different order and A has a show promo card"
+ },
+ {
+  "a": "vcNF_VfPyNg",
+  "b": "ey5mMKdc9aM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "pop the balloon series, Christmas vs Halloween, different footage"
+ },
+ {
+  "a": "jE7zK1C18do",
+  "b": "49xMKFWRS_o",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "floor-is-lava challenge in different playgrounds, different footage"
+ },
+ {
+  "a": "U8e_wmXAiYc",
+  "b": "-tJg-opVSA4",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Meekah witch-hat footage with added stickers (ghost, question mark); 3/4 shot differs"
+ },
+ {
+  "a": "THhVvnTdmS8",
+  "b": "I3DSWN9h40Q",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same Meekah craft footage, B adds emoji sticker and confetti effects"
+ },
+ {
+  "a": "tjTWWkzTXzs",
+  "b": "w5sFHsWOcgI",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "car race series, different cars and footage"
+ },
+ {
+  "a": "fUqn5m_JPZE",
+  "b": "AxtQeFB2MfA",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same fruit sink-or-float footage (avocado shots), B adds Sink or Float title and different balloon shots"
+ },
+ {
+  "a": "AUG7sXnJ_JE",
+  "b": "G6KHLKsV2dM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "different footage: ice cream counting vs Halloween balloon pop"
+ },
+ {
+  "a": "fUqn5m_JPZE",
+  "b": "vcNF_VfPyNg",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "pop the balloon series, fruit vs Christmas, different footage"
+ }
+]

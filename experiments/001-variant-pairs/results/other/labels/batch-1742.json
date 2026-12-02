@@ -1,0 +1,23 @@
+[
+ {
+  "a": "mMXdWnW5PZQ",
+  "b": "uLBMacIWyik",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; safety rules vs body puzzle"
+ },
+ {
+  "a": "uLBMacIWyik",
+  "b": "jx1SANDWq-k",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; Labubu body puzzle vs body puzzle game, different shots"
+ },
+ {
+  "a": "5lfevB0epkg",
+  "b": "-2asPS_Cp7E",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Same series and characters; puzzle game vs body parts game, different shots"
+ }
+]

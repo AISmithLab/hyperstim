@@ -1,0 +1,44 @@
+[
+ {
+  "a": "e31vY2veCB0",
+  "b": "Dt1anYPV77c",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "acapella overlay template; different finger family songs (farm animals vs cake)"
+ },
+ {
+  "a": "rK6Istu4kdQ",
+  "b": "K6xa9XcXLBw",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "acapella overlay template; different ABC songs, different backgrounds and inset videos"
+ },
+ {
+  "a": "tffCdSVZc9k",
+  "b": "PvnUhde-sms",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same video in a frame/circle over new still art: re-edit (framing rule). same Brush Your Teeth inset footage likely, new acapella wrapper: different background art and layout; needs measuring"
+ },
+ {
+  "a": "YmaiUkinvv8",
+  "b": "Qx6eC29SVY0",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "same song and singer image; inset shows different Wheels on the Bus animation (Monkey Mechanic version)"
+ },
+ {
+  "a": "5TToLOOl3Kc",
+  "b": "PZ9T3CrlKus",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "same wrapper image; inset scenes differ (bedroom dressing vs bathroom), possibly different This Is The Way versions"
+ },
+ {
+  "a": "1rzMcFjwGmo",
+  "b": "GmYFI-HBRXI",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "letter song series template; J vs O, different content"
+ }
+]

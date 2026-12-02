@@ -1,0 +1,23 @@
+[
+ {
+  "a": "vnadh8gYqyg",
+  "b": "x0fIxRDYsh8",
+  "label": "shared-segments",
+  "confidence": 0.8,
+  "note": "song vs compilation; same 1/4 frame"
+ },
+ {
+  "a": "PC6TUaqpHWM",
+  "b": "1NnUZhn0pqk",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "duck song variants, same characters, different shots"
+ },
+ {
+  "a": "LUHgZQ5l9gE",
+  "b": "XBOJaRmzwDM",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "shorts with same characters, different songs"
+ }
+]

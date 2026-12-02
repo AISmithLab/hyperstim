@@ -1,0 +1,72 @@
+[
+ {
+  "a": "zkd3i9AdpkI",
+  "b": "Kmu56ez7OHQ",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "same cartoon, shots reordered/swapped (cat vs granny), same length"
+ },
+ {
+  "a": "3dRaJIeWgeo",
+  "b": "0bha-aKEilk",
+  "label": "re-upload",
+  "confidence": 0.7,
+  "note": "same frames, only end card differs"
+ },
+ {
+  "a": "5pJBNJT2AEI",
+  "b": "cd1ZFXyknus",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same frames, only end card differs"
+ },
+ {
+  "a": "5issB136AcQ",
+  "b": "BJ5r1ysKcU0",
+  "label": "re-upload",
+  "confidence": 0.65,
+  "note": "same frames, only end card differs"
+ },
+ {
+  "a": "f58gzDUUF0g",
+  "b": "K3w6IWI7aY4",
+  "label": "re-upload",
+  "confidence": 0.8,
+  "note": "same frames, only end card differs"
+ },
+ {
+  "a": "lL4wQ8WodQY",
+  "b": "h0d9Cb_xwHg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "-PpNYpyltRo",
+  "b": "o_jyWMMRixw",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "identical frames"
+ },
+ {
+  "a": "w-NwRRChfEQ",
+  "b": "Wu-DkQR6FYw",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ },
+ {
+  "a": "ksAk7Ki8PpM",
+  "b": "HPJriQ2in5s",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "same episode, different cut, similar shots"
+ },
+ {
+  "a": "HyuhlwwWRL4",
+  "b": "w-NwRRChfEQ",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episode, same series"
+ }
+]

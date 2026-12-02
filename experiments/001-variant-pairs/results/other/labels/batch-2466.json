@@ -1,0 +1,37 @@
+[
+ {
+  "a": "QnNKZ_RrjDk",
+  "b": "s2_bOIfg8Qw",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "same Jingle Bells compilation, different opening/shots at 1/4"
+ },
+ {
+  "a": "oDbXTEdZHPM",
+  "b": "trG1MbBiQLY",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "ABC song compilation, similar shots cut differently"
+ },
+ {
+  "a": "o88SaukAZFk",
+  "b": "i62BYb3DK8s",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Pat a Cake compilation, similar shots recut"
+ },
+ {
+  "a": "svZV6ss5-_Q",
+  "b": "0KHMC_BWFY0",
+  "label": "re-edit",
+  "confidence": 0.6,
+  "note": "shared Five Little Monkeys footage, slightly recut"
+ },
+ {
+  "a": "13JYjlwR7j4",
+  "b": "y3iG6rPCCLE",
+  "label": "shared-segments",
+  "confidence": 0.55,
+  "note": "Jingle Bells, some shared scenes, different length"
+ }
+]

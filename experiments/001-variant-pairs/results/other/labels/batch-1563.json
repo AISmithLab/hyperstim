@@ -1,0 +1,23 @@
+[
+ {
+  "a": "mEDApTBaPFs",
+  "b": "g55c83BrzSg",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus parts 9 and 11: same song, different animation"
+ },
+ {
+  "a": "mEDApTBaPFs",
+  "b": "WsYMFXoy8I4",
+  "label": "same-song",
+  "confidence": 0.7,
+  "note": "Wheels on the Bus parts 9 and 13: same song, different animation"
+ },
+ {
+  "a": "TldpD0Lj7HA",
+  "b": "YUeuOfBeb5E",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "Same Disco Tires Short; frames match apart from slight timing offsets"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Qd3kFJRCP7g",
+  "b": "AI47NF4IV8U",
+  "label": "same-template",
+  "confidence": 0.65,
+  "note": "ball pit episode 1 vs 2: same toy set, different scenes and colors"
+ },
+ {
+  "a": "jlSGN2YQydw",
+  "b": "KP-DsDO6WaE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes: shared intro and alphabet board, different letter content"
+ },
+ {
+  "a": "St7bY4woXGE",
+  "b": "ysQxtaVXJ9U",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes: shared intro and alphabet board, different letter content"
+ },
+ {
+  "a": "zh7EaBtdjec",
+  "b": "1QoFx_CK-G4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes: shared intro and alphabet board, different letter content"
+ },
+ {
+  "a": "sHxa6XsUT40",
+  "b": "1QoFx_CK-G4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes: shared intro and alphabet board, different letter content"
+ },
+ {
+  "a": "St7bY4woXGE",
+  "b": "1QoFx_CK-G4",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes: shared intro and alphabet board, different letter content"
+ },
+ {
+  "a": "DJHZuADUzKI",
+  "b": "boa9JyVb0oE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes: shared intro and alphabet board, different letter content"
+ },
+ {
+  "a": "Nyt0fdnPYYc",
+  "b": "boa9JyVb0oE",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes: shared intro and alphabet board, different letter content"
+ },
+ {
+  "a": "sHxa6XsUT40",
+  "b": "_Bgy8RaFz88",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes: shared intro and alphabet board, different letter content"
+ },
+ {
+  "a": "zh7EaBtdjec",
+  "b": "8lQoomyDhas",
+  "label": "same-template",
+  "confidence": 0.9,
+  "note": "alphabet series episodes: shared intro and alphabet board, different letter content"
+ }
+]

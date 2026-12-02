@@ -1,0 +1,72 @@
+[
+ {
+  "a": "VXZJ8Qy8YpA",
+  "b": "DrcsJQgU9_8",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same letter-character-builds-letter shots; red curtain background vs black starfield"
+ },
+ {
+  "a": "RkH1p4aLbh8",
+  "b": "K6K7XrZ8xg0",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "vertical shorts cut from the longer rock ABC video"
+ },
+ {
+  "a": "rHDGtoFk3M8",
+  "b": "hdLKLKz-IQQ",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC and numbers song; different backgrounds and shots"
+ },
+ {
+  "a": "cIgBlzSYnag",
+  "b": "iF4XPCZQJX8",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "same shape-letter animation and length; dark vs cream background, frames show different moments"
+ },
+ {
+  "a": "R1YqZRm2MPo",
+  "b": "dKLS2jS6p-w",
+  "label": "same-song",
+  "confidence": 0.6,
+  "note": "ABC song, monster letters vs curtain stage characters; different animation"
+ },
+ {
+  "a": "dpR0El3pE5g",
+  "b": "rIwd3n33d0s",
+  "label": "shared-segments",
+  "confidence": 0.5,
+  "note": "similar alphabet character grids; longer version with different character styles"
+ },
+ {
+  "a": "Ku_GEhly0k8",
+  "b": "osRAEB79nTs",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC and numbers song; different shots and backgrounds"
+ },
+ {
+  "a": "mjsntAlfXNc",
+  "b": "osRAEB79nTs",
+  "label": "same-song",
+  "confidence": 0.5,
+  "note": "ABC and counting song; different animation and length"
+ },
+ {
+  "a": "aE0mhdCagl4",
+  "b": "kJrH9kRw_nQ",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "similar stacked letter layout and final grid; dark space background vs curtain stage"
+ },
+ {
+  "a": "0GoKpeMPBZo",
+  "b": "CL-_P85f1Jw",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "alphabet character grids in shared style; different shots"
+ }
+]

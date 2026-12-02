@@ -1,0 +1,72 @@
+[
+ {
+  "a": "6WemtPsOxFs",
+  "b": "14lbtUC_bMI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Blippi shorts: dance tutorial vs indoor play; no shared footage seen"
+ },
+ {
+  "a": "poJNbDZtDI8",
+  "b": "PGDgH4hSmI8",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "CoComelon Halloween: 30-min compilation vs 3-min song; frames differ, compilation might include the song"
+ },
+ {
+  "a": "F8RBFzrYHBY",
+  "b": "hFgGefyqwKk",
+  "label": "unrelated",
+  "confidence": 0.9,
+  "note": "CoComelon Baby Shark vs Go Buster soft play hide and seek; different shows"
+ },
+ {
+  "a": "H89_5iEZX-I",
+  "b": "LhaRIuW0plA",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Meekah challenge shorts: sink or float vs water beads"
+ },
+ {
+  "a": "c7wO6djHIMs",
+  "b": "BKKZ2A8I3y8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Both Blippi what's-in-the-box shorts, different footage: toys/slime vs food"
+ },
+ {
+  "a": "pS53zOV01uQ",
+  "b": "xjtDRKt3mZs",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same floor-is-lava short, same length, same frames; new title and thumbnail"
+ },
+ {
+  "a": "TBIp4f70wuk",
+  "b": "0xOgCMOyq7E",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Morphle episodes: 28-min compilation vs 2-min clip; different frames"
+ },
+ {
+  "a": "qyOgyG0q9VY",
+  "b": "UZ5ta-5665g",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Different Blippi shorts: mystery box vs be curious"
+ },
+ {
+  "a": "bxf68ndIvZA",
+  "b": "9GJMrUW9m9o",
+  "label": "shared-segments",
+  "confidence": 0.6,
+  "note": "Go Buster Halloween song vs 29-min compilation with same thumbnail; compilation likely contains it"
+ },
+ {
+  "a": "JTXny3Ibmrw",
+  "b": "jzlPj1p2P88",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Two Blippi playground explore shorts; frames show different shots"
+ }
+]

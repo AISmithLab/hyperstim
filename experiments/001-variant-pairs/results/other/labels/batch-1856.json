@@ -1,0 +1,23 @@
+[
+ {
+  "a": "bKbxNWtc_0Q",
+  "b": "apj5iGUGKek",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Baby John shorts; bubbles vs mud, different content."
+ },
+ {
+  "a": "Yt4PfaDGPvE",
+  "b": "ixOr8-5qjuo",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Baby John shorts; stinky shoes vs bubbles, different content."
+ },
+ {
+  "a": "bKbxNWtc_0Q",
+  "b": "V9t7Ja2RXSI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Baby John shorts; bubbles vs mud, different content."
+ }
+]

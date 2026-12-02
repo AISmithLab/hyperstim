@@ -1,0 +1,37 @@
+[
+ {
+  "a": "FE7pKEDFyz0",
+  "b": "e7HZbGXe1eU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ },
+ {
+  "a": "FE7pKEDFyz0",
+  "b": "Tl19TKYez_I",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ },
+ {
+  "a": "-19RFYJa4r4",
+  "b": "FE7pKEDFyz0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ },
+ {
+  "a": "FE7pKEDFyz0",
+  "b": "1Gg-y2tqy_s",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ },
+ {
+  "a": "okFRiBdbbzM",
+  "b": "FE7pKEDFyz0",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Same presenter/puppet series template; different 'goes to' story footage and poses; shared song animation segment at most."
+ }
+]

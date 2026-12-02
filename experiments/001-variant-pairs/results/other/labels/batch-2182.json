@@ -1,0 +1,72 @@
+[
+ {
+  "a": "cu4U5vAd-5E",
+  "b": "KHkJw-ZwJCM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, music band G-O vs ocean A-G"
+ },
+ {
+  "a": "LTqKSAlceoo",
+  "b": "KHkJw-ZwJCM",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, winter G-O vs ocean A-G"
+ },
+ {
+  "a": "LTqKSAlceoo",
+  "b": "m4SkvAw5kMk",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, winter G-O vs farm A-G"
+ },
+ {
+  "a": "Lt7VkkWUdCo",
+  "b": "feAu2ZfM1ag",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, blur A-G vs superhero G-N"
+ },
+ {
+  "a": "UKSGnGWvQUk",
+  "b": "l2uZkdSeZhc",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, blur G-N vs superhero A-G"
+ },
+ {
+  "a": "nvbIN3i8jeQ",
+  "b": "xyM7luSFReU",
+  "label": "same-template",
+  "confidence": 0.85,
+  "note": "Alphabet series, winter A-G vs ocean G-O"
+ },
+ {
+  "a": "49kBSBLU-4A",
+  "b": "-rovKiN9SbY",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same O-Y song, winter vs ocean theme; letters at same times differ (P vs O, UVWXY vs T)"
+ },
+ {
+  "a": "vNYKhEWMue4",
+  "b": "KHkJw-ZwJCM",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same A-G song, 2D vs ocean theme; different pictures and timing"
+ },
+ {
+  "a": "M2ix9asmszk",
+  "b": "t4H5dWfjAOQ",
+  "label": "re-skin",
+  "confidence": 0.5,
+  "note": "Same O-T song, kitchen vs 2D cards; S sun at 3/4 in both, 1/4 differs (P vs O)"
+ },
+ {
+  "a": "sq63NlERy0I",
+  "b": "BVm3lYguxuo",
+  "label": "same-song",
+  "confidence": 0.55,
+  "note": "Same O-Y song, farm vs music band theme; letters at same times differ"
+ }
+]

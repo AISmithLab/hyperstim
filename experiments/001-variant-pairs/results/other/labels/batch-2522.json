@@ -1,0 +1,72 @@
+[
+ {
+  "a": "meKC93cHhjY",
+  "b": "yf6IBvuoW5s",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "nBNEVkm0acM",
+  "b": "2jXXvkgJOcE",
+  "label": "re-skin",
+  "confidence": 0.55,
+  "note": "same odd-one-out layout and timing, characters swapped (Mario vs Sonic); puzzles may differ"
+ },
+ {
+  "a": "rX9px9JpKWc",
+  "b": "QoPKOdPnMKU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "4KhFt2JQlCs",
+  "b": "CMD_AceGXpQ",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "yFejmpOWpok",
+  "b": "LDxZIY8Xpu8",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "QoPKOdPnMKU",
+  "b": "3POFyEGFOF4",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "6tYed5TPxc4",
+  "b": "KQvPOpqwoDI",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "same freeze-dance template, one shared Share clip, other shots differ"
+ },
+ {
+  "a": "5mo6nKambPQ",
+  "b": "AVGDEO_Iv_E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "6tYed5TPxc4",
+  "b": "e1OGyomkclE",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ },
+ {
+  "a": "6tYed5TPxc4",
+  "b": "cNSYfkn1O7Y",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "same series, different content"
+ }
+]

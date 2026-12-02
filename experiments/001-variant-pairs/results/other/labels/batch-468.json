@@ -1,0 +1,37 @@
+[
+ {
+  "a": "yYZzukpSdfk",
+  "b": "1e10bjOzpDc",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only thumbnail and title differ"
+ },
+ {
+  "a": "yYZzukpSdfk",
+  "b": "eAxQEbQPURg",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only thumbnail and title differ"
+ },
+ {
+  "a": "yYZzukpSdfk",
+  "b": "Hh1DVK8U7ZQ",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only thumbnail and title differ"
+ },
+ {
+  "a": "yYZzukpSdfk",
+  "b": "mFTQU5-hKLs",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only thumbnail and title differ"
+ },
+ {
+  "a": "yYZzukpSdfk",
+  "b": "NsGpz-9a_gE",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "all frames identical; only thumbnail and title differ"
+ }
+]

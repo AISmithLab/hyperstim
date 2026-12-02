@@ -1,0 +1,23 @@
+[
+ {
+  "a": "Ey97bxm1g5E",
+  "b": "xQBflG0Hbko",
+  "label": "re-upload",
+  "confidence": 0.85,
+  "note": "same frames at all points and same length; only title and thumbnail differ"
+ },
+ {
+  "a": "QGovX2SQ5A0",
+  "b": "xQBflG0Hbko",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same length, same 1/2 and end card; 1/4 shows the ant table from another angle, maybe a small edit"
+ },
+ {
+  "a": "6GW5PSRnOFY",
+  "b": "xQBflG0Hbko",
+  "label": "re-upload",
+  "confidence": 0.6,
+  "note": "same length, same 1/2 and end card; 1/4 shows the ant table from another angle, maybe a small edit"
+ }
+]

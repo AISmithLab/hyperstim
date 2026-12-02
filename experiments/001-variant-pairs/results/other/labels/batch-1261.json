@@ -1,0 +1,37 @@
+[
+ {
+  "a": "omEWaTTD9Yk",
+  "b": "CpP3Qt4GAuc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes, same characters and desert set"
+ },
+ {
+  "a": "Hn7WFZ50g6I",
+  "b": "Z9edsGU65SU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different episodes, same characters and set"
+ },
+ {
+  "a": "JIxKN1DotCU",
+  "b": "1Pke2M7ubVA",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames and captions at all points; new title"
+ },
+ {
+  "a": "sDPcjI_tOJA",
+  "b": "0FJ0fJTCqWU",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "different Find the Blippis levels on same Roblox template"
+ },
+ {
+  "a": "B6vocd8BBvo",
+  "b": "28GccPKENyc",
+  "label": "re-upload",
+  "confidence": 0.9,
+  "note": "identical frames at all points; new title"
+ }
+]

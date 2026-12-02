@@ -1,0 +1,72 @@
+[
+ {
+  "a": "Bw5TkCqMnCs",
+  "b": "-GNHHLIg9UU",
+  "label": "same-template",
+  "confidence": 0.6,
+  "note": "Toy maze shorts, different sets and vehicles"
+ },
+ {
+  "a": "Bw5TkCqMnCs",
+  "b": "Qt9jRUrmYns",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Toy construction maze vs animated Gecko rainbow short"
+ },
+ {
+  "a": "9vpNYh3dCK0",
+  "b": "p3CiFw2MNVQ",
+  "label": "same-template",
+  "confidence": 0.5,
+  "note": "Both fire truck toy shorts; different shots, no clear shared footage"
+ },
+ {
+  "a": "TY5aM3T1iBg",
+  "b": "Rf8X5Z-pu3E",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Baby Truck episodes, different stories and characters"
+ },
+ {
+  "a": "JFFVe4yarKY",
+  "b": "caE9kw_pO8c",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Meekah and Blippi Dove project shorts, same set, different dances and captions"
+ },
+ {
+  "a": "TY5aM3T1iBg",
+  "b": "vHXwwee2KMU",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Baby Truck episodes, different settings and stories"
+ },
+ {
+  "a": "bTyEfHAGH9Y",
+  "b": "i_mW3nlPcmQ",
+  "label": "unrelated",
+  "confidence": 0.6,
+  "note": "Live dinosaur car race vs crafted caterpillar race"
+ },
+ {
+  "a": "XC3BXdXEQAE",
+  "b": "B40u3HfkVKc",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Toy floor-is-lava short vs live Blippi floor-is-lava with captions"
+ },
+ {
+  "a": "nSKFkDv5JOY",
+  "b": "OYQZi_j8WHI",
+  "label": "same-template",
+  "confidence": 0.7,
+  "note": "Gecko garage episodes, different stories"
+ },
+ {
+  "a": "ECjEfQESfpY",
+  "b": "xkIkOQbLgRs",
+  "label": "unrelated",
+  "confidence": 0.7,
+  "note": "Meekah ASL short vs Blippi rocket challenge"
+ }
+]

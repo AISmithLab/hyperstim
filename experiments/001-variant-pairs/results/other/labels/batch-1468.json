@@ -1,0 +1,7 @@
+[
+{"a":"tbxVSEBdnrQ","b":"hPDww0b4ZEA","label":"same-song","confidence":0.5,"note":"same sharing story, different scenes: Johny with Monica vs Johny with Zigaloo dinosaur"},
+{"a":"fGVH-OVqXNA","b":"QVHvsvaHOFc","label":"same-template","confidence":0.5,"note":"phonics song vs ABC song, different songs and scenes, same characters"},
+{"a":"aOH-7G94PqQ","b":"k-iGimUl2As","label":"shared-segments","confidence":0.5,"note":"short likely cut from long Wheels On The Bus video; frames not clearly matching"},
+{"a":"QVHvsvaHOFc","b":"rYROXa8nr20","label":"same-song","confidence":0.6,"note":"ABC song, indoor Johny and Emmy version vs outdoor playground version, different animation"},
+{"a":"j9BDZlZLy8Q","b":"SOqae4q8s-g","label":"shared-segments","confidence":0.65,"note":"short cut from full Five Little Monkeys video; monkey toys and pajama girl shots shared"}
+]

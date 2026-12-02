@@ -1,0 +1,72 @@
+[
+ {
+  "a": "DszwIkYMmeM",
+  "b": "NSqIFtPyevM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same mud story assets and shots but at different points; A shows end screen by 3/4, B still in story"
+ },
+ {
+  "a": "27up4vy4HcE",
+  "b": "DszwIkYMmeM",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same mud story shots appearing at shifted positions; B ends earlier with end screen"
+ },
+ {
+  "a": "0LlPE9Yn1U0",
+  "b": "OXQhTxIxiug",
+  "label": "re-edit",
+  "confidence": 0.55,
+  "note": "Thumb, 1/4, 1/2 identical; at 3/4 A is end screen, B still shows a train scene"
+ },
+ {
+  "a": "g55c83BrzSg",
+  "b": "WsYMFXoy8I4",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Wheels on the Bus parts, different scenes"
+ },
+ {
+  "a": "rLxnX6MSyYI",
+  "b": "g55c83BrzSg",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Wheels on the Bus parts, different scenes"
+ },
+ {
+  "a": "zpLK4StflWY",
+  "b": "6rpMWqJ0utY",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Intro and 1/2 identical; 3/4 night shot differs; new thumbnail"
+ },
+ {
+  "a": "fsUvpyocRiE",
+  "b": "o-9pZR6lKCI",
+  "label": "re-upload",
+  "confidence": 0.75,
+  "note": "Same title and length; frames identical, 3/4 a nearby moment of same scene"
+ },
+ {
+  "a": "rLxnX6MSyYI",
+  "b": "ZyqhKBNwbIc",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Wheels on the Bus parts, different scenes"
+ },
+ {
+  "a": "V5DLkMsjWUw",
+  "b": "rLxnX6MSyYI",
+  "label": "same-template",
+  "confidence": 0.8,
+  "note": "Different Wheels on the Bus parts, different scenes"
+ },
+ {
+  "a": "5Xx3slx_jPQ",
+  "b": "9mYJ1GgUwYw",
+  "label": "re-edit",
+  "confidence": 0.5,
+  "note": "Same street shot at 1/2; other frames differ, A has end screen at 3/4; single version may be cut differently"
+ }
+]
