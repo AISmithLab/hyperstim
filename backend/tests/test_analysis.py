@@ -14,6 +14,7 @@ from hyperstim_api import analysis
 from hyperstim_api.analysis import (
     BLOCK_MARKER,
     BLOCKED,
+    FAILING_MARKER,
     GIVE_UP_WAITING_S,
     MAX_QUEUE,
     MAX_WAITING,
@@ -644,3 +645,206 @@ def test_a_failed_download_that_youtube_refused_is_a_block(
     with pytest.raises(AnalysisError, match="Sign in to conf") as raised:
         ResearchPipeline().download(live(1), tmp_path)
     assert raised.value.code == "unavailable"
+
+
+# The look-up asks three ways, and a playable video that fails waits (plan 004, 2026-12-02).
+
+NOT_AVAILABLE = "ERROR: [youtube] abc: This video is not available"
+
+
+def clients_asked(monkeypatch: pytest.MonkeyPatch, answers: dict[str | None, str]) -> list[str]:
+    """`ResearchPipeline._run` answering by player client: a JSON line, or an error to raise."""
+    asked: list[str] = []
+
+    def run(self: object, cmd: list[str], timeout: float, cores: int | None = None) -> str:
+        client = next((a.split("=")[1] for a in cmd if a.startswith("youtube:player_client")), None)
+        asked.append(client or "default")
+        answer = answers[client]
+        if answer.startswith("ERROR"):
+            raise subprocess.CalledProcessError(1, cmd, "", answer)
+        return answer
+
+    monkeypatch.setattr(ResearchPipeline, "_run", run)
+    return asked
+
+
+def test_the_look_up_tries_other_clients_when_the_default_fails(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    found = json.dumps({"title": "T", "channel": "C", "channel_id": "UC1", "duration": 300})
+    asked = clients_asked(monkeypatch, {None: NOT_AVAILABLE, "mweb": found, "android": found})
+    assert ResearchPipeline().lookup(live(1)).title == "T"
+    assert asked == ["default", "mweb"]
+
+
+def test_the_look_up_fails_with_the_last_error_when_every_client_fails(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    last = "ERROR: [youtube] abc: Video unavailable"
+    asked = clients_asked(
+        monkeypatch, {None: NOT_AVAILABLE, "mweb": NOT_AVAILABLE, "android": last}
+    )
+    with pytest.raises(AnalysisError, match="Video unavailable") as raised:
+        ResearchPipeline().lookup(live(1))
+    assert raised.value.code == "unavailable"
+    assert asked == ["default", "mweb", "android"]
+
+
+def test_the_look_up_stops_on_shutdown(monkeypatch: pytest.MonkeyPatch) -> None:
+    asked = clients_asked(monkeypatch, {None: NOT_AVAILABLE})
+    pipeline = ResearchPipeline()
+    pipeline.cancel()
+    with pytest.raises(AnalysisError, match="not available"):
+        pipeline.lookup(live(1))
+    assert asked == ["default"]
+
+
+def test_the_look_up_stops_at_the_bot_check(monkeypatch: pytest.MonkeyPatch) -> None:
+    bot = "ERROR: [youtube] abc: Sign in to confirm you’re not a bot"
+    asked = clients_asked(monkeypatch, {None: bot, "mweb": "{}", "android": "{}"})
+    with pytest.raises(AnalysisError, match=BLOCKED):
+        ResearchPipeline().lookup(live(1))
+    assert asked == ["default"]  # asking again would only add to the block
+
+
+def checking_analyzer(
+    tmp_path: Path, now: list[float], pipeline: FakePipeline, answer: bool | None
+) -> tuple[Analyzer, list[str]]:
+    asked: list[str] = []
+
+    def playable(video_id: str) -> bool | None:
+        asked.append(video_id)
+        return answer
+
+    analyzer = Analyzer(tmp_path, pipeline, limit_per_ip=0, playable=playable, clock=lambda: now[0])
+    return analyzer, asked
+
+
+@pytest.mark.parametrize("step", ["lookup", "download"])
+def test_a_playable_video_that_fails_waits_like_a_blocked_one(tmp_path: Path, step: str) -> None:
+    now = [100_000.0]
+    pipeline = FakePipeline()
+    analyzer, asked = checking_analyzer(tmp_path, now, pipeline, True)
+    pipeline.fail[live(0)] = (step, "unavailable")
+    pipeline.details[live(0)] = NOT_AVAILABLE
+    analyzer.start(live(0), "ip")
+    analyzer.start(live(1), "ip")
+    assert analyzer.run_next()
+    assert asked == [live(0)]
+    # Without the change: ("failed", "unavailable"), "may be private, removed, or restricted".
+    assert statuses(analyzer, live(0), live(1)) == [("waiting", None)] * 2
+    assert (tmp_path / FAILING_MARKER).read_text().strip() == str(now[0])
+    assert not (tmp_path / BLOCK_MARKER).exists()  # the collector isn't paused for it
+    analyzer.start(live(2), "ip")  # while it's known, new checks wait without asking YouTube
+    assert statuses(analyzer, live(2)) == [("waiting", None)]
+    assert pipeline.looked_up == [live(0)]
+
+
+def test_the_wait_ends_once_a_retry_gets_through(tmp_path: Path) -> None:
+    now = [100_000.0]
+    pipeline = FakePipeline()
+    analyzer, _ = checking_analyzer(tmp_path, now, pipeline, True)
+    pipeline.fail[live(0)] = ("lookup", "unavailable")
+    analyzer.start(live(0), "ip")
+    analyzer.start(live(1), "ip")
+    analyzer.run_next()
+    now[0] += RETRY_BLOCKED_S
+    assert analyzer.run_next()  # still failing: waits another hour
+    assert statuses(analyzer, live(0), live(1)) == [("waiting", None)] * 2
+    del pipeline.fail[live(0)]  # yt-dlp upgraded
+    now[0] += RETRY_BLOCKED_S
+    while analyzer.run_next():
+        pass
+    assert statuses(analyzer, live(0), live(1)) == [("done", None)] * 2
+
+
+@pytest.mark.parametrize("answer", [False, None])
+def test_a_failure_stays_the_videos_when_youtube_doesnt_list_it_as_playable(
+    tmp_path: Path, answer: bool | None
+) -> None:
+    # False: removed, private, blocked in the US, age-restricted or upcoming; None: the Data API
+    # couldn't answer, so we can't tell.
+    now = [100_000.0]
+    pipeline = FakePipeline()
+    analyzer, asked = checking_analyzer(tmp_path, now, pipeline, answer)
+    pipeline.fail[live(0)] = ("download", "unavailable")
+    analyzer.start(live(0), "ip")
+    analyzer.run_next()
+    assert asked == [live(0)]
+    assert statuses(analyzer, live(0)) == [("failed", "unavailable")]
+    assert not (tmp_path / FAILING_MARKER).exists()
+    analyzer.start(live(1), "ip")
+    assert statuses(analyzer, live(1)) == [("queued", None)]
+
+
+def test_only_a_failed_look_up_or_download_asks_the_data_api(tmp_path: Path) -> None:
+    now = [100_000.0]
+    pipeline = FakePipeline()
+    analyzer, asked = checking_analyzer(tmp_path, now, pipeline, True)
+    pipeline.fail[live(0)] = ("measure", "failed")
+    pipeline.fail[live(1)] = ("lookup", "too_short")
+    pipeline.fail[live(2)] = ("lookup", "live")
+    for n in range(3):
+        analyzer.start(live(n), "ip")
+    while analyzer.run_next():
+        pass
+    assert asked == []
+    assert statuses(analyzer, live(0), live(1), live(2)) == [
+        ("failed", "failed"),
+        ("failed", "too_short"),
+        ("failed", "live"),
+    ]
+
+
+def test_without_a_key_a_failure_is_the_videos(tmp_path: Path) -> None:
+    pipeline = FakePipeline()
+    analyzer = Analyzer(tmp_path, pipeline, limit_per_ip=0)
+    pipeline.fail[live(0)] = ("lookup", "unavailable")
+    analyzer.start(live(0), "ip")
+    analyzer.run_next()
+    assert statuses(analyzer, live(0)) == [("failed", "unavailable")]
+
+
+def test_after_a_restart_the_next_try_counts_from_the_last_failure(tmp_path: Path) -> None:
+    now = [100_000.0]
+    pipeline = FakePipeline()
+    first, _ = checking_analyzer(tmp_path, now, pipeline, True)
+    (tmp_path / BLOCK_MARKER).write_text(f"{now[0] - 5 * 3600}\n")  # an old block
+    pipeline.fail[live(0)] = ("lookup", "unavailable")
+    first.start(live(0), "ip")
+    first.run_next()
+    now[0] += 600
+    again, _ = checking_analyzer(tmp_path, now, pipeline, True)
+    del pipeline.fail[live(0)]
+    now[0] += RETRY_BLOCKED_S - 601  # an hour after the failure, not after the old block
+    assert not again.run_next()
+    now[0] += 1
+    assert again.run_next()
+    assert statuses(again, live(0)) == [("done", None)]
+
+
+def test_the_app_asks_the_data_api_only_with_a_key(
+    dataset: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from hyperstim_api.config import Settings
+    from hyperstim_api.main import create_app
+
+    def settings(key: str | None) -> Settings:
+        return Settings(
+            dataset_path=dataset,
+            cors_origin=ORIGIN,
+            analysis_dir=tmp_path / "analyses",
+            thumbnail_dir=tmp_path / "thumbs",
+            youtube_api_key=key,
+        )
+
+    with_key = cast(Analyzer, create_app(settings("key"), FakePipeline()).state.analyzer)
+    without = cast(Analyzer, create_app(settings(None), FakePipeline()).state.analyzer)
+    assert with_key._playable is not None
+    assert without._playable is None
+    monkeypatch.setenv("YOUTUBE_API_KEY", " k ")
+    from hyperstim_api.config import load_settings
+
+    for name in ("DATASET_PATH", "CORS_ORIGIN", "ANALYSIS_DIR", "THUMBNAIL_DIR"):
+        monkeypatch.setenv(name, "x")
+    assert load_settings().youtube_api_key == "k"

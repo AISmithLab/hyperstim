@@ -875,6 +875,20 @@ def test_a_block_seen_by_a_live_check_pauses_downloads(
     assert len(collected_ids(collector)) == 1
 
 
+def test_playable_videos_failing_in_live_checks_dont_pause_downloads(
+    tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
+) -> None:
+    # Our look-up broke, not a block (plan 004, 2026-12-02): the collector's own downloads would
+    # find a real block, so it keeps going.
+    clock = Clock()
+    collector = make_collector(tmp_path, youtube, pipeline, clock)
+    collector.store.add_uploads(CHANNEL, youtube.uploads[CHANNEL])
+    (tmp_path / "analyses").mkdir()
+    (tmp_path / "analyses" / "youtube-failing").write_text(f"{NOW - 60}\n")
+    collector.tick()
+    assert len(collected_ids(collector)) == 1
+
+
 def test_a_live_check_waiting_for_youtube_does_not_hold_up_downloads(
     tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
 ) -> None:
@@ -2842,6 +2856,25 @@ def test_other_api_errors_surface() -> None:
 
     with pytest.raises(ApiError):
         DataApi(failing, lambda units: None).videos(["a"])
+
+
+def test_playable_says_whether_youtube_lists_a_video_we_could_get(youtube: FakeYouTube) -> None:
+    # The live check's question after a failed look-up or download (plan 004, 2026-12-02).
+    api = DataApi(youtube.get, lambda units: None)
+    youtube.video("public00001")
+    youtube.video("usblocked01", contentDetails__regionRestriction={"blocked": ["US"]})
+    youtube.video("agerestrict", contentDetails__contentRating={"ytRating": "ytAgeRestricted"})
+    youtube.video("upcoming001", snippet__liveBroadcastContent="upcoming")
+    assert api.playable("public00001") is True
+    assert api.playable("gone0000001") is False  # removed or private: not listed
+    assert api.playable("usblocked01") is False
+    assert api.playable("agerestrict") is False
+    assert api.playable("upcoming001") is False
+    youtube.fails = lambda method, params: True
+    assert api.playable("public00001") is None
+    youtube.fails = lambda method, params: False
+    youtube.quota_exceeded = True
+    assert api.playable("public00001") is None
 
 
 # --- seeding from v2 -----------------------------------------------------------------------

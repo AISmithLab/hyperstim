@@ -372,6 +372,7 @@ class Details:
     tags: str  # joined with " | ", as v2's snippets
     channel_title: str
     published_at: str = ""
+    age_restricted: bool = False  # `contentRating.ytRating`; used by the live check (plan 004)
 
 
 def region_blocked(content_details: dict[str, object], region: str = REGION) -> bool:

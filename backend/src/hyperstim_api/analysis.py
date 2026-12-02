@@ -46,7 +46,11 @@ PIPELINE_DIR = Path(__file__).resolve().parents[2] / "pipeline"
 DOWNLOAD_SCRIPT = PIPELINE_DIR / "58_download_clips_v2.py"
 EXTRACT_SCRIPT = PIPELINE_DIR / "04_extract_features_v2.py"
 MIN_CLIP_BYTES = 10000  # the download script's own success floor
-LOOKUP_TIMEOUT_S = 60
+LOOKUP_TIMEOUT_S = 60  # per client
+# The look-up asks YouTube the way the download script does (its PLAYER_CLIENTS): yt-dlp's
+# default client, then the next only after a failure (plan 004, 2026-12-02: YouTube refused
+# the default way for every video while the script's downloads kept working).
+LOOKUP_CLIENTS: tuple[str | None, ...] = (None, "mweb", "android")
 DOWNLOAD_TIMEOUT_S = 15 * 60  # the script tries three YouTube clients, 5 min each
 MEASURE_TIMEOUT_S = 10 * 60
 # Measuring is mostly single-threaded (only ffmpeg's decoding uses more cores): timed on our
@@ -57,6 +61,11 @@ MEASURE_CORES = 4
 # written here with the time, and pauses its downloads.
 BLOCK_MARKER = "youtube-blocked"
 BLOCKED = "blocked by YouTube"
+# A look-up or download failed for a video the Data API lists as playable, so the problem is on
+# our side (plan 004, 2026-12-02): the check waits like a blocked one, but the collector, whose
+# own downloads find a real block, doesn't pause. Removed once a check is done; the alert check
+# (plan 013) reads it.
+FAILING_MARKER = "youtube-failing"
 # While YouTube blocks us, checks wait instead of failing (plan 004, 2026-11-25): once an hour
 # the oldest is tried again (blocks so far lasted 2-8 hours, and each refused request may
 # lengthen one); after a day of waiting one fails as `blocked`; at most this many wait.
@@ -150,19 +159,31 @@ class ResearchPipeline:
         self._cancelled = False
 
     def lookup(self, video_id: str) -> VideoInfo:
-        cmd = [sys.executable, "-m", "yt_dlp", "--no-warnings", "--skip-download"]
-        cmd += ["--remote-components", "ejs:github"]
-        if self._cookies:
-            cmd += ["--cookies", str(self._cookies)]
-        cmd += ["--print", "%(.{title,channel,channel_id,duration,live_status})j"]
-        cmd.append(f"https://www.youtube.com/watch?v={video_id}")
-        try:
-            out = self._run(cmd, LOOKUP_TIMEOUT_S)
-        except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
-            if isinstance(exc, subprocess.CalledProcessError) and "not a bot" in (exc.stderr or ""):
-                raise AnalysisError("unavailable", BLOCKED) from exc
-            raise AnalysisError("unavailable", _stderr_tail(exc)) from exc
-        return parse_lookup(video_id, out)
+        failure: subprocess.CalledProcessError | subprocess.TimeoutExpired | None = None
+        for client in LOOKUP_CLIENTS:
+            cmd = [sys.executable, "-m", "yt_dlp", "--no-warnings", "--skip-download"]
+            cmd += ["--remote-components", "ejs:github"]
+            if client:
+                cmd += ["--extractor-args", f"youtube:player_client={client}"]
+            if self._cookies:
+                cmd += ["--cookies", str(self._cookies)]
+            cmd += ["--print", "%(.{title,channel,channel_id,duration,live_status})j"]
+            cmd.append(f"https://www.youtube.com/watch?v={video_id}")
+            try:
+                out = self._run(cmd, LOOKUP_TIMEOUT_S)
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
+                if isinstance(exc, subprocess.CalledProcessError) and "not a bot" in (
+                    exc.stderr or ""
+                ):
+                    # Asking again, another way, would only add to the block.
+                    raise AnalysisError("unavailable", BLOCKED) from exc
+                failure = exc
+                if self._cancelled:  # shutting down: don't start the next client
+                    break
+                continue
+            return parse_lookup(video_id, out)
+        assert failure is not None
+        raise AnalysisError("unavailable", _stderr_tail(failure)) from failure
 
     def download(self, video_id: str, workdir: Path) -> None:
         manifest = _manifest(video_id, workdir)
@@ -380,6 +401,7 @@ class Analyzer:
         pipeline: Pipeline,
         limit_per_ip: int,
         limit_per_day: int = 0,
+        playable: Callable[[str], bool | None] | None = None,
         clock: Callable[[], float] = time.time,
     ) -> None:
         self._dir = directory
@@ -387,13 +409,17 @@ class Analyzer:
         self._pipeline = pipeline
         self._limit = limit_per_ip
         self._limit_per_day = limit_per_day
+        # Asks the Data API whether YouTube lists a video as playable here (None: can't tell);
+        # None when the API has no key, and a failed look-up or download is the video's.
+        self._playable = playable
         self.clock = clock
         self._lock = threading.Lock()
         self._wake = threading.Condition(self._lock)
         self._records: dict[str, Record] = {}
         self._queue: deque[str] = deque()
-        # Refused by YouTube's bot check, in the order requested; while `_blocked`, new checks
-        # join them, and from `_next_try` on the worker tries the oldest again.
+        # Refused by YouTube's bot check, or failed though YouTube lists the video as playable
+        # (2026-12-02), in the order requested; while `_blocked`, new checks join them, and
+        # from `_next_try` on the worker tries the oldest again.
         self._waiting: list[str] = []
         self._blocked = False
         self._next_try = 0.0
@@ -448,11 +474,12 @@ class Analyzer:
         )
 
     def _blocked_at(self, default: float) -> float:
-        """When YouTube last refused us, from the marker the collector reads too."""
-        try:
-            return float((self._dir / BLOCK_MARKER).read_text(encoding="utf-8").strip())
-        except (OSError, ValueError):
-            return default
+        """When YouTube last refused us or a playable video last failed, from the markers."""
+        times = []
+        for marker in (BLOCK_MARKER, FAILING_MARKER):
+            with contextlib.suppress(OSError, ValueError):
+                times.append(float((self._dir / marker).read_text(encoding="utf-8").strip()))
+        return max(times, default=default)
 
     def snapshot(self, video_id: str) -> tuple[Record, int | None] | None:
         """The video's record and, while it waits, how many videos are ahead of it."""
@@ -573,6 +600,15 @@ class Analyzer:
                 (self._dir / BLOCK_MARKER).write_text(f"{self.clock()}\n", encoding="utf-8")
                 self._wait_for_youtube(video_id)
                 return
+            if self._ours(video_id, exc, failed_in=STEPS[len(times) - 1]):
+                log.warning(
+                    "Analysis of %s failed though YouTube lists it as playable: it waits (%s)",
+                    video_id,
+                    exc,
+                )
+                (self._dir / FAILING_MARKER).write_text(f"{self.clock()}\n", encoding="utf-8")
+                self._wait_for_youtube(video_id)
+                return
             if isinstance(exc, AnalysisError):
                 log.warning("Analysis of %s failed (%s): %s", video_id, exc.code, exc)
                 code: ErrorCode = exc.code
@@ -582,13 +618,26 @@ class Analyzer:
             self._update(video_id, status="failed", error=code)
             self._unblock()
         else:
+            # A check went through: whatever made playable videos fail is fixed.
+            (self._dir / FAILING_MARKER).unlink(missing_ok=True)
             self._unblock()
         finally:
             shutil.rmtree(workdir, ignore_errors=True)
 
+    def _ours(self, video_id: str, exc: Exception, failed_in: Step) -> bool:
+        """A failed look-up or download of a video the Data API lists as playable: the problem
+        is on our side, not the video's (plan 004, 2026-12-02). yt-dlp's error text can't tell
+        the two apart, so ask; when the Data API can't answer, it's the video's, as before."""
+        if self._playable is None or failed_in == "measure":
+            return False
+        if not isinstance(exc, AnalysisError) or exc.code != "unavailable":
+            return False
+        return self._playable(video_id) is True
+
     def _wait_for_youtube(self, video_id: str) -> None:
-        """YouTube's bot check refused the video: it waits, and so do the ones queued behind
-        it, so visitors don't add to the block; the oldest is tried again in an hour."""
+        """YouTube's bot check refused the video, or a playable video failed: it waits, and so
+        do the ones queued behind it, so visitors don't add to a block; the oldest is tried
+        again in an hour."""
         with self._lock:
             now = self.clock()
             for vid in [video_id, *self._queue]:

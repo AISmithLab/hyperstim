@@ -112,6 +112,18 @@ class DataApi:
                 uploads.append((details["videoId"], details.get("videoPublishedAt") or ""))
         return uploads, body.get("nextPageToken")
 
+    def playable(self, video_id: str) -> bool | None:
+        """Whether YouTube lists the video as one we could get (the live check, plan 004,
+        2026-12-02): listed (so not removed or private), not blocked in the US, not
+        age-restricted, not live or upcoming. None when the Data API can't answer."""
+        try:
+            found = self.videos([video_id]).get(video_id)
+        except (ApiError, OutOfUnits):
+            return None
+        if found is None:
+            return False
+        return not (found.region_blocked or found.age_restricted or found.live)
+
     def videos(self, ids: list[str]) -> dict[str, Details]:
         """Up to 50 uploads' details; a missing ID is deleted or private."""
         assert len(ids) <= 50
@@ -132,6 +144,8 @@ class DataApi:
                 tags=" | ".join(snippet.get("tags") or []),
                 channel_title=snippet.get("channelTitle", ""),
                 published_at=snippet.get("publishedAt", ""),
+                age_restricted=(content.get("contentRating") or {}).get("ytRating")
+                == "ytAgeRestricted",
             )
         return out
 

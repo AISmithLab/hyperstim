@@ -23,6 +23,7 @@ from hyperstim_api.analysis import (
     estimate,
 )
 from hyperstim_api.channel_lookup import ChannelLookup, NotALink, NotFound
+from hyperstim_api.collector.youtube import DataApi, http_get
 from hyperstim_api.config import Settings, load_settings
 from hyperstim_api.dataset import CATEGORIES, Channel, Feature, Video
 from hyperstim_api.ranking import CRITERIA, Order, Ranked
@@ -266,11 +267,18 @@ def create_app(
     blog_videos = load_blog_videos(settings.dataset_path)
     if pipeline is None:
         pipeline = ResearchPipeline(settings.ytdlp_cookies)
+    # The live check's few units aren't counted: the collector leaves it 3,000 a day (plan 013).
+    youtube = (
+        DataApi(http_get(settings.youtube_api_key), spend=lambda units: None)
+        if settings.youtube_api_key
+        else None
+    )
     analyzer = Analyzer(
         settings.analysis_dir,
         pipeline,
         settings.analysis_limit_per_ip,
         settings.analysis_limit_per_day,
+        playable=youtube.playable if youtube else None,
     )
 
     @asynccontextmanager

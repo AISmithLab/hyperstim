@@ -32,7 +32,7 @@ See `.env.example`.
 | `ANALYSIS_LIMIT_PER_IP` | New live analyses one IP address may start per hour; `0` = no limit (local development). Optional, default 60. |
 | `ANALYSIS_LIMIT_PER_DAY` | New live analyses all visitors together may start in 24 hours (over it: `503 Busy`, like a full queue); `0` = no limit (local development). Optional, default 1000. Survives a restart. |
 | `API_DOCS` | `1` = serve the API docs (`/docs`, `/redoc`, `/openapi.json`), `0` = off (production). Optional, default 1. |
-| `YOUTUBE_API_KEY` | YouTube Data API key for the collector (below); the API doesn't use it. Never commit it. |
+| `YOUTUBE_API_KEY` | YouTube Data API key for the collector (below). The API uses it, optionally, after a live check's failed look-up or download (Live analysis, below). Never commit it. |
 | `YTDLP_COOKIES` | Optional cookies file for yt-dlp, if YouTube asks for one. Never commit it. |
 | `COLLECTED_DIR` | The collector's exported files, added to the dataset and reloaded when they change (see **Growing dataset**). Optional; unset = `DATASET_PATH` only. |
 | `COLLECTED_RELOAD_S` | Seconds between looks at `COLLECTED_DIR`. Optional, default 300. |
@@ -121,6 +121,8 @@ A video that isn't in the dataset is analyzed on request (`POST /api/analyses/{i
 - One video at a time, in a background thread of the API process; up to 30 more wait in a queue. **Run the API as a single process** (no `--workers`).
 - Measuring uses at most 4 cores (`MEASURE_CORES` in `analysis.py`; more barely help, since most of the work is single-threaded), leaving the rest of the server free.
 - Each video's state is `ANALYSIS_DIR/<id>.json`. Results are kept until the file is deleted; videos waiting or running when the API stopped start again at the next start.
+- The look-up asks YouTube with yt-dlp's default client, then `mweb`, then `android`, as the download script does; YouTube's bot check (`not a bot`) stops it at once.
+- **When YouTube won't give us a video, the check waits instead of failing** (plan 004): after a refusal by YouTube's bot check (the API writes `ANALYSIS_DIR/youtube-blocked`, and the collector pauses), or after a failed look-up or download of a video the Data API lists as playable, so the problem is ours, e.g. a yt-dlp that YouTube broke (`ANALYSIS_DIR/youtube-failing`; the collector doesn't pause). Once an hour the oldest waiting check is tried again; a check that waited a day fails as `blocked`. Without `YOUTUBE_API_KEY`, a failed look-up or download is the video's (`unavailable`), as YouTube's error text can't tell the two apart.
 - The per-IP limit sees the visitor's address only if uvicorn trusts the reverse proxy: on the server, run it with `--proxy-headers --forwarded-allow-ips <proxy address>`. Its counts are kept in memory only; the daily limit (`ANALYSIS_LIMIT_PER_DAY`) is counted again from `ANALYSIS_DIR` at each start.
 
 ## Thumbnails

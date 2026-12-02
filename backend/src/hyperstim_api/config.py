@@ -21,6 +21,9 @@ class Settings:
     collected_dir: Path | None = None  # the collector's files (plan 013); None: reference set only
     collected_reload_s: int = 300  # how often to look for new ones
     usage_dir: Path | None = None  # daily usage counts (plan 014); None: not counted
+    # Asked after a live check's failed look-up or download (plan 004, 2026-12-02); None: such
+    # a failure is the video's, as before.
+    youtube_api_key: str | None = None
 
 
 def _required(name: str) -> str:
@@ -68,4 +71,5 @@ def load_settings() -> Settings:
         collected_dir=Path(collected) if collected else None,
         collected_reload_s=_limit("COLLECTED_RELOAD_S", 300) or 300,
         usage_dir=Path(usage) if usage else None,
+        youtube_api_key=os.environ.get("YOUTUBE_API_KEY", "").strip() or None,
     )
