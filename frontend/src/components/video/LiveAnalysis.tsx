@@ -19,7 +19,7 @@ export const GIVE_UP_MS = 30_000;
 
 export const STEPS = [
   { status: "lookup", label: "Looking up the video" },
-  { status: "download", label: "Downloading a clip of up to 5 minutes" },
+  { status: "download", label: "Downloading a clip" },
   { status: "measure", label: "Measuring" },
 ] as const;
 

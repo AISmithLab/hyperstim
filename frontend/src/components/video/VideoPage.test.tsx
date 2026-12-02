@@ -256,7 +256,7 @@ describe("VideoPage, a video not in the dataset", () => {
     const steps = screen.getAllByRole("listitem");
     expect(steps.map((li) => li.textContent)).toEqual([
       "Looking up the video(done)",
-      "Downloading a clip of up to 5 minutes(current)",
+      "Downloading a clip(current)",
       "Measuring",
     ]);
     expect(steps[1]).toHaveAttribute("aria-current", "step");
@@ -296,7 +296,7 @@ describe("VideoPage, a video not in the dataset", () => {
       .mockResolvedValueOnce(analysis({ status: "done", progress: 1 }));
     const { container } = open(ID);
     const live = () => container.querySelector("[aria-live=polite]");
-    await waitFor(() => expect(live()).toHaveTextContent("Downloading a clip of up to 5 minutes"));
+    await waitFor(() => expect(live()).toHaveTextContent("Downloading a clip"));
     await poll();
     expect(live()).toHaveTextContent("Measuring");
     vi.mocked(getVideo).mockResolvedValue(video());
@@ -316,7 +316,7 @@ describe("VideoPage, a video not in the dataset", () => {
     expect(await screen.findByText(text, VISIBLE)).toBeInTheDocument();
     expect(screen.getAllByRole("listitem").map((li) => li.textContent)).toEqual([
       "Looking up the video",
-      "Downloading a clip of up to 5 minutes",
+      "Downloading a clip",
       "Measuring",
     ]);
     expect(screen.getByRole("progressbar")).toHaveAttribute("aria-valuenow", "0");

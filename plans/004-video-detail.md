@@ -322,7 +322,7 @@ The look of the old "We haven’t checked this video yet" state, now saying the 
 │            Checking this video…                  │
 │                                                  │
 │      ✓ Looking up the video                      │
-│      ● Downloading a clip of up to 5 minutes     │
+│      ● Downloading a clip                        │
 │      ○ Measuring                                 │
 │        [██████████░░░░░░░░░░░░░░░░░░░░]          │
 │                About 1 min left                  │
@@ -345,7 +345,7 @@ The look of the old "We haven’t checked this video yet" state, now saying the 
 | H1 | Checking this video… |
 | Queued | {2} videos ahead of yours. (1: “1 video ahead of yours.”) |
 | Step 1 | Looking up the video |
-| Step 2 | Downloading a clip of up to 5 minutes _(human decision, 2026-11-23: a video can be as short as 60 s)_ |
+| Step 2 | Downloading a clip _(human decision, 2026-12-02: shorter)_ |
 | Step 3 | Measuring |
 | Time left | About {1} min left · Less than a minute left |
 | `unavailable` | We couldn’t get this video from YouTube. It may be private, removed, or restricted. |
@@ -360,7 +360,7 @@ The look of the old "We haven’t checked this video yet" state, now saying the 
 | 503 | We’re checking a lot of videos right now. Please try again in a few minutes. |
 | 429 | You’ve checked several new videos in the last hour. Please try again later. |
 | Failed-state links | Check another video → · Watch on YouTube ↗ |
-| Live region | Downloading a clip of up to 5 minutes · Measuring · Done · Your check is waiting in line · Checking this video · Link copied · Couldn’t copy |
+| Live region | Downloading a clip · Measuring · Done · Your check is waiting in line · Checking this video · Link copied · Couldn’t copy |
 
 ### Mocks
 
@@ -391,6 +391,7 @@ Mock mode gets a mock analysis: an unknown ID runs through the steps in ~12 s, t
 21. **Review.** Screenshots of the waiting state, full and compact, at 360, 768 and 1280 px; keyboard and screen reader pass. Stop for review.
 22. **Three clients, and failing playable videos wait** (2026-12-02), backend only: _built 2026-12-02._ `analysis.py`: `lookup` tries the default client, `mweb`, `android` in turn (a bot check stops it); after a failed look-up or download without the bot check, the worker (`Analyzer`, not `ResearchPipeline`, which the collector shares) asks `DataApi.playable` (`Details` gains `age_restricted`), and a playable answer makes the check wait as for a block, marked with `youtube-failing`, not `youtube-blocked`; a restart takes the next try from the newer marker. `config.py` and `main.py` read the optional `YOUTUBE_API_KEY`; `.env.example`, `backend/README.md`. No frontend change: the waiting and `blocked` states are reused. Tests (fake runner, fake Data API): the look-up falls back to `mweb` when the default client fails, and stops at a bot check; a failing video the Data API lists as public waits and writes `youtube-failing`, not `youtube-blocked` (fails without the change: today `unavailable`); one not listed, blocked in the US, age-restricted or upcoming fails as `unavailable` or `live`; no key, or an API error, fails as `unavailable` without waiting; the hourly retry ends the wait once the look-up works.
 23. **Review.** One real check by hand on the server (a public video, and a removed one). Stop for review; deployed with the next release.
+24. **Shorter step 2** (2026-12-02). `LiveAnalysis.tsx` step 2 reads “Downloading a clip”; its tests.
 
 ## Review decisions
 
@@ -406,7 +407,7 @@ Human decisions applied to the sketches, which can't carry an inline mark:
 
 8. **Desktop sketch** (2026-10-28): the playing state's × is the shrink icon (⤡) (see **Elements**: video preview).
 9. **Desktop and phone sketches** (2026-11-09): the dial's end labels read “less” / “more” (short for “less stimulating” / “more stimulating”, on two lines on the page) instead of “calm” / “intense” (see **Elements**: gauge column; **Copy**: dial end labels).
-10. **Live analysis sketch** (2026-11-23): step 2 reads “Downloading a clip of up to 5 minutes” (see **Live analysis → Copy**: Step 2).
+10. **Live analysis sketch** (2026-12-02): step 2 reads “Downloading a clip” (see **Live analysis → Copy**: Step 2).
 
 ## Open questions
 
