@@ -39,10 +39,11 @@ FIRST_VIDEOS_PER_DAY = 3  # channels that get their first video in a day (UTC), 
 CATCH_UP_MIN_VIDEOS = 5
 CATCH_UP_MIN_PER_YEAR = 0.5
 CHECKS_PER_YEAR = 3  # unchecked uploads of a channel-year checked at a time, lowest numbers first
-# A channel whose checked uploads are under 10 % made for kids is left out (decision 1),
+# A channel whose checked uploads are under 30 % made for kids (10 % until 2026-12-02) is left
+# out (decision 1),
 # judged once it has 20 answers; so is one with fewer than 5 eligible uploads per active year,
 # or fewer than 5 in all (judged also once all its uploads are checked, 2026-11-30).
-KIDS_PERCENT_MIN, KIDS_ANSWERS_MIN = 10, 20
+KIDS_PERCENT_MIN, KIDS_ANSWERS_MIN = 30, 20
 PER_YEAR_MIN = 5
 IN_ALL_MIN = 5
 # v2's duration rules (57_enumerate_and_sample.py): <= 60 s is a Short without asking,

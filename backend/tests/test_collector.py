@@ -1824,9 +1824,9 @@ def test_added_videos_are_scored_as_the_site_scores_them(tmp_path: Path) -> None
 
 @pytest.mark.parametrize(
     ("kids", "answers", "out"),
-    [(1, 20, True), (2, 21, True), (2, 20, False), (3, 30, False), (0, 19, False)],
+    [(5, 20, True), (6, 21, True), (6, 20, False), (9, 30, False), (0, 19, False), (2, 20, True)],
 )
-def test_a_channel_under_10_percent_made_for_kids_is_left_out(
+def test_a_channel_under_30_percent_made_for_kids_is_left_out(
     kids: int, answers: int, out: bool
 ) -> None:
     assert sampling.left_out(kids, answers) is out
@@ -1840,8 +1840,8 @@ def test_a_left_out_channel_gets_no_downloads_and_comes_back(
     collector = make_collector(tmp_path, youtube, pipeline, clock)
     store = collector.store
     small = small_channel(collector, youtube, 10, picks=15)  # unchecked
-    # 2 of 22 answers made for kids (9 %); v2's 15 picks don't count, or it'd be 17 of 37.
-    answered(store, SMALL, 1, 20, "nfk")
+    # 5 of 22 answers made for kids (23 %); v2's 15 picks don't count, or it'd be 20 of 37.
+    answered(store, SMALL, 4, 17, "nfk")
     waiting(store, SMALL, ["wait0000001"])
     collector.tick()
     assert [r["channel_id"] for r in store.db.execute("SELECT * FROM left_out")] == [SMALL]
@@ -1850,7 +1850,7 @@ def test_a_left_out_channel_gets_no_downloads_and_comes_back(
     # The numbers behind it, and its 15 v2 picks the site doesn't show. Its eligible uploads per
     # year are enough: only its kids share leaves it out.
     assert rows == [{"channel_id": SMALL, "channel_title": "Small", "checked": "22",
-                     "for_kids": "2", "kids_pct": "9.1", "per_year": "12.3", "in_all": "16.5",
+                     "for_kids": "5", "kids_pct": "22.7", "per_year": "12.3", "in_all": "16.5",
                      "reason": "kids_share", "since": "2026-10-26", "videos": "15"}]  # fmt: skip
     run(collector, clock, 5, step=3600)
     assert collected_ids(collector) == []  # nothing downloaded
@@ -1858,7 +1858,7 @@ def test_a_left_out_channel_gets_no_downloads_and_comes_back(
     # comes back: a few a day, 3 from this year today.
     picks = Counter(store.upload(v).pick for v in small)  # type: ignore[union-attr]
     assert picks == {"level": 3, "sample": 7}
-    # Those checks found 3 more made for kids: 5 of 25 (20 %). Judged again within a day, it's
+    # Those checks found 3 more made for kids: 8 of 25 (32 %). Judged again within a day, it's
     # back, and its waiting uploads are downloaded.
     assert store.db.execute("SELECT COUNT(*) FROM left_out").fetchone()[0] == 1
     clock.now += DAY_S
@@ -1910,9 +1910,9 @@ def test_the_log_keeps_who_left_came_back_or_changed_reason_and_since_when(
     answered(store, SMALL, 20, 0, "kid")
     store.update_left_out("2026-10-26", NOW + 120)
     assert log_of(store)[1:] == [(SMALL, NOW + 120, "out", "per_year")]
-    # ... and comes back the next day; TINY's kids share passes 10 %, so only its reason changes.
+    # ... and comes back the next day; TINY's kids share passes 30 %, so only its reason changes.
     judged(store, SMALL, 20)
-    answered(store, TINY, 5, 0, "kdb")
+    answered(store, TINY, 9, 0, "kdb")
     store.update_left_out("2026-10-27", NOW + DAY_S)
     assert log_of(store)[2:] == [
         (TINY, NOW + DAY_S, "out", "per_year"),
@@ -2035,28 +2035,95 @@ def test_a_channel_left_out_for_too_few_is_taken_out_that_day_in_the_changelog(
     assert (back["videos"], back["channels"], back["added_v"], back["new_ch"]) == (4, 1, 4, 1)
 
 
-def test_a_channel_left_out_for_its_kids_share_still_counts_as_never_there(
+def kids_30_on(store: Store, day: str) -> None:
+    """Dates the 30 % note (plan 013, step 43) on `day`: the day the release went live."""
+    store.date_notes([(notes.KIDS_30, day)], day)
+
+
+def test_a_channel_left_out_for_its_kids_share_before_the_30_percent_release_is_never_there(
     tmp_path: Path,
 ) -> None:
     store = make_store(tmp_path)
+    kids_30_on(store, "2026-10-28")  # the release comes after it left
     store.upsert_channel(id=SMALL, title="Small", status="in", source="v2", listed_at=NOW)
     fill_floor(store, SMALL, 5, year=2026)
     added(store, SMALL, "add00000001", NOW)
     store.update_left_out("2026-10-26", NOW)
     answered(store, SMALL, 0, 30, "nfk")
     store.update_left_out("2026-10-27", NOW + DAY_S)
+    rows = changelog(store, MIDNIGHT + 2 * DAY_S + 60)
+    assert all(r["videos"] == 0 and r["removed_v"] == 0 for r in rows)
+
+
+def test_a_channel_leaving_for_its_kids_share_from_the_30_percent_release_is_taken_out_that_day(
+    tmp_path: Path,
+) -> None:
+    store = make_store(tmp_path)
+    kids_30_on(store, "2026-10-27")
+    store.upsert_channel(id=SMALL, title="Small", status="in", source="v2", listed_at=NOW)
+    fill_floor(store, SMALL, 5, year=2026)  # on the site from the start
+    added(store, SMALL, "add00000001", NOW)
+    judged(store, SMALL, 20)  # 21 made for kids, the added one too
+    assert store.update_left_out("2026-10-26", NOW) == []
+    # The next day 52 not made for kids are found, 21 of 73 (29 %): its 6 videos are taken out
+    # that day.
+    answered(store, SMALL, 0, 52, "nfk")
+    assert [r["reason"] for r in store.update_left_out("2026-10-27", NOW + DAY_S)] == ["kids_share"]
+    rows = {r["date"]: r for r in changelog(store, MIDNIGHT + DAY_S + 60)}
+    assert (rows["2026-10-26"]["videos"], rows["2026-10-26"]["channels"]) == (6, 1)
+    day = rows["2026-10-27"]
+    assert (day["videos"], day["channels"], day["removed_v"], day["removed_ch"]) == (0, 0, 6, 1)
+    # Four more made for kids bring it back to 25 of 77 (32 %): its videos come back that day.
+    answered(store, SMALL, 4, 0, "kid")
+    assert store.update_left_out("2026-10-28", NOW + 2 * DAY_S) == []
+    rows = {r["date"]: r for r in changelog(store, MIDNIGHT + 2 * DAY_S + 60)}
+    assert rows["2026-10-27"]["videos"] == 0  # the past rows stay as they were
+    back = rows["2026-10-28"]
+    assert (back["videos"], back["channels"], back["added_v"], back["new_ch"]) == (6, 1, 6, 1)
+
+
+def test_a_channel_out_for_its_eligible_uploads_a_year_stays_never_there_after_the_release(
+    tmp_path: Path,
+) -> None:
+    store = make_store(tmp_path)
+    kids_30_on(store, "2026-10-26")
+    store.upsert_channel(id=SMALL, title="Small", status="in", source="v2", listed_at=NOW)
+    span(store, SMALL)
+    fill_floor(store, SMALL, 2, year=2023)
+    listing(store, SMALL)
+    answered(store, SMALL, 20, 0, "kid")  # made for kids, but none eligible
+    assert [r["reason"] for r in store.update_left_out("2026-10-26", NOW)] == ["per_year"]
     rows = changelog(store, MIDNIGHT + DAY_S + 60)
     assert all(r["videos"] == 0 and r["removed_v"] == 0 for r in rows)
 
 
-def test_too_few_spans_end_when_a_channel_comes_back_or_changes_reason(tmp_path: Path) -> None:
+def test_dated_spans_end_when_a_channel_comes_back_or_changes_reason(tmp_path: Path) -> None:
     store = make_store(tmp_path)
     store.db.executemany("INSERT INTO left_out_log VALUES (?, ?, ?, ?)", [
         (SMALL, 1.0, "out", "too_few"), (SMALL, 2.0, "in", None),
         (TINY, 3.0, "out", "too_few"), (TINY, 4.0, "out", "per_year"),
         (CHANNEL, 5.0, "out", "kids_share"), (SMALL, 6.0, "out", "too_few"),
     ])  # fmt: skip
-    assert store.too_few_spans() == [(SMALL, 1.0, 2.0), (TINY, 3.0, 4.0), (SMALL, 6.0, None)]
+    assert store.dated_spans(None) == [(SMALL, 1.0, 2.0), (TINY, 3.0, 4.0), (SMALL, 6.0, None)]
+
+
+def test_dated_spans_take_the_kids_share_from_the_release_for_channels_that_were_in(
+    tmp_path: Path,
+) -> None:
+    store = make_store(tmp_path)
+    other = "UC" + "d" * 22
+    store.db.executemany("INSERT INTO left_out_log VALUES (?, ?, ?, ?)", [
+        (CHANNEL, 1.0, "out", "kids_share"),  # before the release: never there
+        (CHANNEL, 2.0, "in", None),
+        (CHANNEL, 11.0, "out", "kids_share"),  # was in, after it: dated
+        (CHANNEL, 12.0, "out", "both"),  # still dated
+        (CHANNEL, 13.0, "out", "per_year"),  # never there from now: the span ends
+        (TINY, 1.0, "out", "per_year"), (TINY, 11.0, "out", "both"),  # was out: never there
+        (SMALL, 11.0, "out", "too_few"), (SMALL, 12.0, "out", "kids_share"),  # still dated
+        (other, 3.0, "out", "kids_share"), (other, 14.0, "out", "both"),  # out at the release
+    ])  # fmt: skip
+    assert store.dated_spans(10.0) == [(CHANNEL, 11.0, 13.0), (SMALL, 11.0, None)]
+    assert store.dated_spans(None) == [(SMALL, 11.0, 12.0)]
 
 
 def test_ch_out_is_counted_from_the_log_from_its_first_day(tmp_path: Path) -> None:
@@ -2113,7 +2180,7 @@ def test_status_shows_the_channels_left_out(
     answered(collector.store, SMALL, 0, 25, "nfk")
     collector.store.update_left_out("2026-10-26", NOW)
     assert left_out_line(collector.store) == (
-        "Left out (20+ answers): 1 channels, 2 of their videos; under 10 % made for kids 0, "
+        "Left out (20+ answers): 1 channels, 2 of their videos; under 30 % made for kids 0, "
         "under 5 eligible a year 0, both 1, under 5 in all 0"
     )
 
@@ -2160,7 +2227,8 @@ def test_export_is_read_by_the_api(
                  "Took out compilations of existing videos; no new ones are collected; "
                  "ch_held also counts channels whose thin years have nothing ready; "
                  "Channels under 5 videos refilled first; those that can't reach 5 left out; "
-                 "Channels of videos visitors check join, ahead of the waiting ones"}
+                 "Channels of videos visitors check join, ahead of the waiting ones; "
+                 "Channels with under 30% kids' videos left out, taken out that day"}
     ]  # fmt: skip
     assert "CHANGELOG.tsv" not in [p.name for p in collected_files(folder)]
 

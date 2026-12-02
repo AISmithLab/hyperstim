@@ -558,19 +558,35 @@ class Store:
             ).fetchone()[0]
         )
 
-    def too_few_spans(self) -> list[tuple[str, float, float | None]]:
-        """Each time a channel was left out for too few eligible uploads in all (decision 1,
-        2026-11-30), from the log: the channel, when it left, and when it came back or was left
-        out for another reason instead (None while it's still out for it)."""
+    def dated_spans(self, kids_from: float | None) -> list[tuple[str, float, float | None]]:
+        """Each time a channel was left out in a way the changelog dates (decision 1), from the
+        log: the channel, when it left, and when it came back or was left out for a reason that
+        counts as never there instead (None while it's still out). Dated: too few eligible
+        uploads in all (2026-11-30), and, from `kids_from` on (2026-12-02), the kids share
+        (`kids_share` or `both`) for a channel that was in or in a dated span just before; a
+        channel already out for another reason then stays never there."""
         spans: list[tuple[str, float, float | None]] = []
         start: dict[str, float] = {}
+        out: set[str] = set()  # out, counted as never there
         for r in self.db.execute("SELECT channel_id, at, change, reason FROM left_out_log "
                                  "ORDER BY at, rowid"):  # fmt: skip
-            c = r["channel_id"]
+            c, at = r["channel_id"], float(r["at"])
+            was_in = c not in out
+            dated = r["change"] == "out" and (
+                r["reason"] == "too_few"
+                or (r["reason"] in ("kids_share", "both") and was_in
+                    and kids_from is not None and at >= kids_from)
+            )  # fmt: skip
+            if dated:
+                start.setdefault(c, at)
+                out.discard(c)
+                continue
             if c in start:
-                spans.append((c, start.pop(c), float(r["at"])))
-            if r["change"] == "out" and r["reason"] == "too_few":
-                start[c] = float(r["at"])
+                spans.append((c, start.pop(c), at))
+            if r["change"] == "out":
+                out.add(c)
+            else:
+                out.discard(c)
         return spans + [(c, at, None) for c, at in start.items()]
 
     def daily(self) -> dict[str, sqlite3.Row]:

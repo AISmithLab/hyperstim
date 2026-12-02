@@ -1430,18 +1430,25 @@ def changelog(store: Store, now: float) -> list[dict[str, object]]:
     taken out for no longer fitting the criteria (the compilations), so the totals don't drop on
     the day each rule started. A channel left out for too few eligible uploads in all is taken
     out on the day it left instead, with its videos, and comes back on the day it returned
-    (2026-11-30). The days before each
+    (2026-11-30); so is one on the site that leaves for its kids share from the day of the note
+    `notes.KIDS_30` on (2026-12-02). The days before each
     record began have none (blank), since they can't be counted again; a recorded count not
     from 23:59:59 gets a note saying when it's from."""
     today = time.strftime("%Y-%m-%d", time.gmtime(now))
     store.date_notes(notes.NOTES, today, notes.REWORDED)
+    kids_day = next((d for d, ns in store.notes().items() if notes.KIDS_30 in ns), None)
+    spans = store.dated_spans(
+        None if kids_day is None else calendar.timegm(time.strptime(kids_day, "%Y-%m-%d"))
+    )
+    dated_now = {c for c, _, back in spans if back is None}  # left out, but dated
+    never = {r[0] for r in store.db.execute("SELECT channel_id FROM left_out")} - dated_now
     channel_of = {
         r["id"]: r["channel_id"]
         for r in store.db.execute(
-            "SELECT id, channel_id FROM uploads WHERE (state IN ('v2', 'collected') "
-            "OR (state = 'removed' AND reason != 'criteria')) "
-            "AND channel_id NOT IN (SELECT channel_id FROM left_out WHERE reason != 'too_few')"
+            "SELECT id, channel_id FROM uploads WHERE state IN ('v2', 'collected') "
+            "OR (state = 'removed' AND reason != 'criteria')"
         )
+        if r["channel_id"] not in never
     }
     known = set(channel_of.values())
     collected = {
@@ -1453,7 +1460,7 @@ def changelog(store: Store, now: float) -> list[dict[str, object]]:
         for r in store.removed_rows()
         if r["video_id"] in channel_of
     ]
-    for channel, gone, back in store.too_few_spans():
+    for channel, gone, back in spans:
         if channel in known:
             events.append((utc(gone), "leave", channel))
             if back is not None:
@@ -1463,7 +1470,7 @@ def changelog(store: Store, now: float) -> list[dict[str, object]]:
     notes_by_day = store.notes()
     # The reference set: v2's picks, also the ones removed since.
     visible = Counter(channel_of[v] for v in channel_of if v not in collected)
-    away: Counter[str] = Counter()  # the videos of a channel out for too few, while it's out
+    away: Counter[str] = Counter()  # the videos of a channel out but dated, while it's out
     out: set[str] = set()
     days = sorted(d for d in {at[:10] for at, _, _ in events} | set(daily) | set(notes_by_day)
                   if d < today)  # fmt: skip
@@ -1475,7 +1482,7 @@ def changelog(store: Store, now: float) -> list[dict[str, object]]:
             _, kind, key = events[i]
             i += 1
             if kind in ("leave", "return"):
-                _too_few(line, kind, key, visible, away, out)
+                _leave_or_return(line, kind, key, visible, away, out)
                 continue
             channel = channel_of[key]
             if channel in out:  # while it's out, its videos come and go unseen
@@ -1509,7 +1516,7 @@ def changelog(store: Store, now: float) -> list[dict[str, object]]:
     return lines[::-1]
 
 
-def _too_few(
+def _leave_or_return(
     line: dict[str, object],
     kind: str,
     channel: str,
@@ -1517,8 +1524,9 @@ def _too_few(
     away: Counter[str],
     out: set[str],
 ) -> None:
-    """A channel leaving for too few eligible uploads in all, or coming back (2026-11-30): its
-    videos on the site are taken out (or added back) that day, and it counts as a channel that
+    """A channel leaving in a way the changelog dates (too few eligible uploads in all, from
+    2026-11-30; its kids share, from 2026-12-02), or coming back: its videos on the site are
+    taken out (or added back) that day, and it counts as a channel that
     lost its last video (or got its first). They alternate, from the log's spans."""
     if kind == "leave":
         out.add(channel)

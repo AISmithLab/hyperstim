@@ -10,6 +10,9 @@ collector swaps the text and keeps the day.
 # From this note's day on, `ch_held` counts the channels whose thin years have nothing ready;
 # `recount` counts the days before it again from the backups (plan 013, step 37).
 HELD_READY = "ch_held also counts channels whose thin years have nothing ready"
+# From this note's day on, a channel on the site that leaves for its kids share is taken out
+# that day in the changelog, not counted as never there (plan 013, step 43).
+KIDS_30 = "Channels with under 30% kids' videos left out, taken out that day"
 
 # (note, day): the day only for the notes from before the collector dated them itself.
 NOTES: tuple[tuple[str, str | None], ...] = (
@@ -32,6 +35,7 @@ NOTES: tuple[tuple[str, str | None], ...] = (
     (HELD_READY, None),
     ("Channels under 5 videos refilled first; those that can't reach 5 left out", None),
     ("Channels of videos visitors check join, ahead of the waiting ones", None),
+    (KIDS_30, None),
 )
 
 # old wording: new wording, for notes reworded after they were dated.
