@@ -84,6 +84,13 @@ def test_featured_links_family_section_is_strong_mutual_generic_is_weak():
     assert links[("A", "D")] == "weak"
 
 
+def test_cut_featured_links_are_dropped():
+    lucas, cartoonito = ch.LUCAS, "UCrFslqncMIdjD2WfB6pAcEg"
+    cs = by_id(chan(lucas, featured=[(cartoonito, "More Lucas the Spider Channels")]),
+               chan(cartoonito, featured=[(lucas, "Featured Channels")]))
+    assert not [lk for lk in ch.build_links(cs) if lk.kind == "featured"]
+
+
 def test_family_channel_without_strong_link_is_featured_only():
     cs = by_id(chan("A", featured=[("F", "Featured channels")]), chan("F", origin="family"),
                chan("G", origin="family", holders=["acme"]), chan("H", holders=["acme"]))
