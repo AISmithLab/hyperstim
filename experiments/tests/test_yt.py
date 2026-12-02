@@ -451,3 +451,23 @@ def test_env_image_gap_paces(monkeypatch, tmp_path, clock):
     yt.image("https://i.ytimg.com/vi/a/0.jpg", "001", "thumbnail", "a")
     yt.image("https://i.ytimg.com/vi/b/0.jpg", "001", "thumbnail", "b")
     assert sleeps == [0.0, 2.0]
+
+
+def test_rows_reads_only_what_was_appended(tmp_path, monkeypatch):
+    monkeypatch.setattr(yt, "LEDGER", tmp_path / "ledger.tsv")
+    yt.log("001", "API", "videos", "a", 1, "ok")
+    assert [r["target"] for r in yt._rows()] == ["a"]
+    yt.log("001", "API", "videos", "b", 1, "ok")
+    assert [r["target"] for r in yt._rows()] == ["a", "b"]
+    yt.LEDGER.write_text("\t".join(yt.COLUMNS) + "\n")  # replaced: read again
+    assert yt._rows() == []
+
+
+def test_image_rows_go_to_the_image_ledger_when_set(tmp_path, monkeypatch):
+    monkeypatch.setattr(yt, "LEDGER", tmp_path / "ledger.tsv")
+    monkeypatch.setattr(yt, "ROOT", tmp_path)
+    monkeypatch.setenv("EXP_IMAGE_LEDGER", "cache/images.tsv")
+    yt.log("001", "image", "thumbnail", "a", 0, "ok")
+    yt.log("001", "API", "videos", "b", 1, "ok")
+    assert (tmp_path / "cache" / "images.tsv").read_text().count("thumbnail") == 1
+    assert [r["target"] for r in yt._rows()] == ["b"]
