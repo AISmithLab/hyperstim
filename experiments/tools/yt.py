@@ -19,6 +19,7 @@ Env vars:
 - COLLECTOR_DATA_DIR: folder of the collector's collector.db, to read `blocked_until`.
 - COLLECTOR_USER: if set and collector.db isn't readable, read it through `sudo -n -u` this user.
 - YTDLP_COOKIES: optional cookies file for yt-dlp.
+- EXP_IMAGE_LEDGER: optional file (relative to experiments/) for image rows instead of ledger.tsv.
 
 Library use: `from yt import api, image, download`. CLI: `python tools/yt.py --help`.
 """
@@ -74,16 +75,45 @@ def now_utc() -> datetime:
     return datetime.now(UTC)
 
 
+# ledger -> (bytes read, rows), so reads are incremental
+_read: dict[Path, tuple[int, list[dict[str, str]]]] = {}
+
+
 def _rows() -> list[dict[str, str]]:
+    """The ledger's rows; only the part appended since the last call is read."""
     if not LEDGER.exists():
+        _read.pop(LEDGER, None)
         return []
-    with LEDGER.open(newline="") as f:
-        return list(csv.DictReader(f, delimiter="\t"))
+    size = LEDGER.stat().st_size
+    done, rows = _read.get(LEDGER, (0, []))
+    if size < done:  # replaced or truncated: read it again
+        done, rows = 0, []
+    if size > done:
+        with LEDGER.open("rb") as f:
+            f.seek(done)
+            chunk = f.read(size - done)
+        end = chunk.rfind(b"\n") + 1  # a line still being written waits for the next call
+        lines = chunk[:end].decode().splitlines()
+        if done == 0 and lines:
+            lines = lines[1:]  # header
+        rows = rows + [dict(zip(COLUMNS, r, strict=False)) for r in csv.reader(lines, delimiter="\t")]
+        done += end
+    _read[LEDGER] = (done, rows)
+    return rows
+
+
+def image_ledger() -> Path | None:
+    """EXP_IMAGE_LEDGER (relative to experiments/): image rows go there instead of ledger.tsv, for runs
+    with too many image requests to commit one row each (PLAN.md of the experiment says when)."""
+    name = os.environ.get("EXP_IMAGE_LEDGER", "").strip()
+    return ROOT / name if name else None
 
 
 def log(experiment: str, kind: str, what: str, target: str, units: int, outcome: str, note: str = "") -> None:
-    new = not LEDGER.exists()
-    with LEDGER.open("a", newline="") as f:
+    ledger = (image_ledger() or LEDGER) if kind == "image" else LEDGER
+    new = not ledger.exists()
+    ledger.parent.mkdir(parents=True, exist_ok=True)
+    with ledger.open("a", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         if new:
             w.writerow(COLUMNS)
