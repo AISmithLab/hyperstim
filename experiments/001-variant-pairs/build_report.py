@@ -26,11 +26,20 @@ DOC_HEAD = ('<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n')
 
 
-def public_data(path: Path) -> dict:
-    """A results file as the page shows it: descriptions left out (only shared lines are shown)."""
+def public_data(path: Path, holdout: bool = False) -> dict:
+    """A results file as the page shows it: descriptions left out (only shared lines are shown).
+    With `holdout` (step 3's pages: the views test's hold-out set), no view or like counts either,
+    and the page leaves out its views rows."""
     data = json.loads(path.read_text())
     for v in data["videos"].values():
         v.pop("description", None)
+        if holdout:
+            v["stats"] = {}
+    if holdout:
+        data["holdout"] = True
+        ch = data.get("signals", {}).get("changes", {})
+        if "audience" in ch:
+            ch["audience"] = {k: {} for k in ch["audience"]}
     return data
 
 

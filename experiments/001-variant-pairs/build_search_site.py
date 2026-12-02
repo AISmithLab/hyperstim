@@ -211,10 +211,12 @@ def sort_key(x) -> str:
 
 
 def version_rows(videos: list[str], num: dict[str, int], vids: dict, strips: base.Strips,
-                 inten: dict) -> list[str]:
+                 inten: dict, audience: bool = True,
+                 channel_names: dict[str, str] | None = None) -> list[str]:
     """One table row per video: its strip, then title, channel, date, views, likes, like rate, visual
     intensity and visual brightness (`inten`: LEVELS key -> (values, reference pool)). Each cell's
-    data-v is what the column sorts by."""
+    data-v is what the column sorts by. Without `audience`, no views, likes or like rate (step 3's
+    views hold-out); with `channel_names` (side -> name), the channel is named without the A/B tag."""
     rows = []
     for v in videos:
         r = vids.get(v) or {"side": "?", "title": v, "published": "", "views": None, "likes": None}
@@ -225,6 +227,20 @@ def version_rows(videos: list[str], num: dict[str, int], vids: dict, strips: bas
         levels = "".join(
             f"<td data-label='{name}' class='num' data-v='{sort_key(intensity(v, *inten[key]))}'>"
             f"<span>{intensity_cell(v, *inten[key], raw)}</span></td>" for key, name, raw in LEVELS)
+        if channel_names is None:
+            chan = (f"<td data-label='Channel' class='chan' data-v='{esc(r['side'])}'><span>"
+                    f"<span class='tag {side}'>{esc(r['side'])}</span>"
+                    f"{esc(SIDE.get(r['side'], ''))}</span></td>")
+        else:
+            cname = channel_names.get(r["side"], r["side"])
+            chan = (f"<td data-label='Channel' class='chan' data-v='{esc(cname.lower())}'><span>{esc(cname)}"
+                    "</span></td>")
+        aud = (f"<td data-label='Views' class='num' data-v='{sort_key(r.get('views'))}'>"
+               f"<span>{views}</span></td>"
+               f"<td data-label='Likes' class='num' data-v='{sort_key(r.get('likes'))}'>"
+               f"<span>{likes}</span></td>"
+               f"<td data-label='Like rate' class='num' data-v='{sort_key(rate)}'>"
+               f"<span>{rate_text(rate)}</span></td>") if audience else ""
         rows.append(
             f"<tr data-n='{num[v]}'><td class='img' data-v='{num[v]}'><div class='vstrip' role='img' "
             f"aria-label='#{num[v]}: thumbnail and frames at 1/4, 1/2, 3/4' "
@@ -232,30 +248,28 @@ def version_rows(videos: list[str], num: dict[str, int], vids: dict, strips: bas
             f"<th scope='row' class='ttl' data-v='{esc(r['title'].lower())}'>"
             f"<span class='num'>#{num[v]}</span>"
             f"<a href='https://www.youtube.com/watch?v={esc(v)}'>{esc(r['title'])}</a></th>"
-            f"<td data-label='Channel' class='chan' data-v='{esc(r['side'])}'><span>"
-            f"<span class='tag {side}'>{esc(r['side'])}</span>{esc(SIDE.get(r['side'], ''))}</span></td>"
+            f"{chan}"
             f"<td data-label='Published' class='date' data-v='{esc(r['published'] or '')}'>"
             f"<span>{esc((r['published'] or '')[:10])}</span></td>"
-            f"<td data-label='Views' class='num' data-v='{sort_key(r.get('views'))}'>"
-            f"<span>{views}</span></td>"
-            f"<td data-label='Likes' class='num' data-v='{sort_key(r.get('likes'))}'>"
-            f"<span>{likes}</span></td>"
-            f"<td data-label='Like rate' class='num' data-v='{sort_key(rate)}'>"
-            f"<span>{rate_text(rate)}</span></td>"
-            f"{levels}</tr>")
+            f"{aud}{levels}</tr>")
     return rows
 
 
 # Every column sorts (sort.js in search_groups.html): text columns A to Z first, numbers high to low.
-COLUMNS = [("Thumbnail and frames", "num", "img", True), ("Title", "text", "", False),
-           ("Channel", "text", "", False), ("Published", "text", "", False), ("Views", "num", "num", False),
-           ("Likes", "num", "num", False), ("Like rate", "num", "num", False),
-           *((name, "num", "num", False) for _, name, _ in LEVELS)]
+def columns(audience: bool = True) -> list[tuple]:
+    """The versions table's columns; without `audience`, no views, likes or like rate."""
+    aud = [("Views", "num", "num", False), ("Likes", "num", "num", False), ("Like rate", "num", "num", False)]
+    return [("Thumbnail and frames", "num", "img", True), ("Title", "text", "", False),
+            ("Channel", "text", "", False), ("Published", "text", "", False), *(aud if audience else []),
+            *((name, "num", "num", False) for _, name, _ in LEVELS)]
 
 
-def sort_head() -> str:
+COLUMNS = columns()
+
+
+def sort_head(cols: list[tuple] | None = None) -> str:
     cells = []
-    for i, (name, kind, cls, hidden) in enumerate(COLUMNS):
+    for i, (name, kind, cls, hidden) in enumerate(cols or COLUMNS):
         text = f"<span class='sr'>{name}, by publish order</span>#" if hidden else name
         cells.append(f"<th scope='col' class='{cls}' aria-sort='none'><button type='button' class='sort' "
                      f"data-col='{i}' data-kind='{kind}'>{text}<span class='arrow' aria-hidden='true'>"
@@ -263,19 +277,21 @@ def sort_head() -> str:
     return f"<thead><tr>{''.join(cells)}</tr></thead>"
 
 
-def versions_table(rows: list[str], caption: str) -> str:
+def versions_table(rows: list[str], caption: str, cols: list[tuple] | None = None) -> str:
     """All rows in one table; past SHOWN they stay hidden until "Show all" (sorting keeps that)."""
     more = ""
     if len(rows) > SHOWN:
         more = (f"<button type='button' class='more' aria-expanded='false'>Show all {len(rows)} versions"
                 "</button>")
     return (f"<div class='vscroll'><table class='vtable sortable' data-shown='{SHOWN}'>"
-            f"<caption class='sr'>{esc(caption)}</caption>{sort_head()}<tbody>{''.join(rows)}</tbody>"
+            f"<caption class='sr'>{esc(caption)}</caption>{sort_head(cols)}<tbody>{''.join(rows)}</tbody>"
             f"</table></div>{more}")
 
 
-def pairs_table(pairs: list[dict], num: dict[str, int], label: str, notes: dict) -> str:
-    overlap = label in base.OVERLAP_LABELS
+def pairs_table(pairs: list[dict], num: dict[str, int], label: str, notes: dict,
+                overlap: bool | None = None) -> str:
+    """The group's pairs; `overlap` (default: the label has an overlap step) adds the shared share."""
+    overlap = label in base.OVERLAP_LABELS if overlap is None else overlap
     head = ("<th scope='col'>Versions</th><th scope='col'>Pair type</th>"
             "<th scope='col' class='num'>Confidence</th>"
             + ("<th scope='col' class='num'>Overlap</th><th scope='col'>Aligned by</th>" if overlap else "")
@@ -303,15 +319,22 @@ def report_button(src: str, ident: str, title: str, text: str, sub: str) -> str:
 
 
 def group_section(k: int, g: dict, label: str, vids: dict, strips: base.Strips, notes: dict,
-                  reports: list[str], titles: dict[str, str], inten: dict) -> str:
+                  reports: list[str], titles: dict[str, str], inten: dict, *, audience: bool = True,
+                  channel_names: dict[str, str] | None = None, where: str | None = None,
+                  overlap: bool | None = None, group_report: bool | None = None) -> str:
+    """One group's card. Step 3 passes `audience` False (views hold-out), `channel_names` (channel
+    ID -> title, the videos' side being their channel ID), `where` (the line under the head) and
+    `overlap` (the pairs table's shared column); `group_report` (default: when the group has pair
+    reports) lists the all-versions report even before any pair report is built."""
     num = {v: i for i, v in enumerate(g["videos"], 1)}
     name = story.family_name([vids.get(v, {}).get("title", "") for v in g["videos"]])
-    sides = "".join(sorted({vids.get(v, {}).get("side", "?") for v in g["videos"]}))
-    where = {"A": "Kids TV only", "B": "Kids Channel only", "AB": "both channels"}.get(sides, sides)
-    vers = versions_table(version_rows(g["videos"], num, vids, strips, inten),
-                          f"{k}. {name}: its versions, by publish date")
+    if where is None:
+        sides = "".join(sorted({vids.get(v, {}).get("side", "?") for v in g["videos"]}))
+        where = {"A": "Kids TV only", "B": "Kids Channel only", "AB": "both channels"}.get(sides, sides)
+    vers = versions_table(version_rows(g["videos"], num, vids, strips, inten, audience, channel_names),
+                          f"{k}. {name}: its versions, by publish date", columns(audience))
     reps = ""
-    if reports:
+    if reports or group_report:
         items = [report_button(f"group.html#g={k}", f"group-{k}", f"{k}. {name}: all versions",
                                f"All {len(g['videos'])} versions together",
                                "played in sync, with their measures side by side")]
@@ -320,17 +343,20 @@ def group_section(k: int, g: dict, label: str, vids: dict, strips: base.Strips, 
             items.append(report_button(f"pairs/{n}/index.html", token(n),
                                        f"{k}. {name}: #{num[a]} → #{num[b]}",
                                        f"#{num[a]} → #{num[b]}",
-                                       f"{esc(titles.get(n, ''))}, {TYPE_SHORT.get(n[:3], n[:3])}"))
+                                       f"{esc(titles.get(n, ''))}"
+                                       + (f", {TYPE_SHORT[n[:3]]}" if n[:3] in TYPE_SHORT else "")))
         reps = (f"<div class='reps'><h3>Reports</h3><p class='muted'>Pair reports: each version against the "
                 f"group's earliest where the agent linked them, else along the links: {len(reports)} of "
                 f"{len(g['videos']) - 1}.</p><ul class='replist'>{''.join(items)}</ul></div>")
+    if group_report is not None and not group_report:
+        reps = ""
     key = g["videos"][0]   # the earliest version: what a star is saved under
     return (f"<section class='group' id='g{k}' data-key='{esc(key)}' aria-labelledby='g{k}h'>"
             f"<div class='sec-head'><div class='ghead'><h2 id='g{k}h'><span class='gnum'>{k}.</span> "
             f"{esc(name)}</h2><button type='button' class='star' aria-pressed='false' "
             f"aria-label='Star group {k}, {esc(name)}' hidden>☆</button></div>"
             f"<p>{len(g['videos'])} versions · {where}</p>{note_box(k, name)}</div>{vers}"
-            f"{pairs_table(g['pairs'], num, label, notes)}{reps}</section>")
+            f"{pairs_table(g['pairs'], num, label, notes, overlap)}{reps}</section>")
 
 
 def note_box(k: int, name: str) -> str:
@@ -478,7 +504,8 @@ def link_frames(n: str, data: dict) -> dict:
 
 def group_data(k: int, g: dict, name: str, reports: list[str], vids: dict, assets: dict[str, str],
                feats: dict[str, dict], inten: dict, lags: dict[tuple[str, str], float],
-               site: Path | None = None) -> dict:
+               site: Path | None = None, audience: bool = True,
+               channel_names: dict[str, str] | None = None) -> dict:
     """What group.html shows for one group: each version with its video, offset, cuts and measures,
     and for each version the full report that links it back towards the earliest, with that
     report's frame-by-frame data when `site` holds the built reports."""
@@ -503,8 +530,11 @@ def group_data(k: int, g: dict, name: str, reports: list[str], vids: dict, asset
     for i, v in enumerate(g["videos"], 1):
         r = vids.get(v) or {}
         out.append({"n": i, "id": v, "title": r.get("title", v), "side": r.get("side", "?"),
-                    "published": (r.get("published") or "")[:10], "views": r.get("views"),
-                    "likes": r.get("likes"), "url": assets.get(v), "offset": off.get(v),
+                    "published": (r.get("published") or "")[:10],
+                    "views": r.get("views") if audience else None,
+                    "likes": r.get("likes") if audience else None,
+                    "channel": (channel_names or {}).get(r.get("side", ""), None),
+                    "url": assets.get(v), "offset": off.get(v),
                     "intensity": intensity(v, *inten["mean_saturation"]),
                     "brightness": intensity(v, *inten["mean_lstar"]), "measures": feats.get(v, {}),
                     "cuts": cuts.get(v, []), "link": parent.get(v)})
@@ -518,14 +548,16 @@ def split_style(tpl: str) -> tuple[str, str]:
     return head.strip(), tpl[i:j]
 
 
-def label_page(label: str, body: str, facts: str, urls: dict[str, str], updated: str) -> str:
+def label_page(label: str, body: str, facts: str, urls: dict[str, str], updated: str, *,
+               title: str | None = None, lead: str | None = None, back: str | None = None) -> str:
+    """A label page; step 3 passes its own `title`, `lead` and `back` (HTML) link."""
     head, style = split_style((HERE / "search_overview.html").read_text())
-    title = f"{base.LABEL_NAME[label]} Groups"
-    back = base.page_link("base", urls, "Re-skin search: overall results")
+    title = title or f"{base.LABEL_NAME[label]} Groups"
+    back = back if back is not None else base.page_link("base", urls, "Re-skin search: overall results")
     tpl = (HERE / "search_groups.html").read_text()
     return (tpl.replace("__TITLE__", esc(title)).replace("__HEAD__", head)
             .replace("__STYLE__", style).replace("__UPDATED__", esc(updated)).replace("__H1__", esc(title))
-            .replace("__LEAD__", esc(base.LABEL_ABOUT[label])).replace("__BACK__", back)
+            .replace("__LEAD__", esc(lead or base.LABEL_ABOUT[label])).replace("__BACK__", back)
             .replace("__FACTS__", facts).replace("__GROUPS__", body))
 
 
@@ -567,10 +599,12 @@ def files(path: Path) -> list[Path]:
     return [f for f in path.rglob("*") if f.is_file() and f.name != "slots.json"]
 
 
-def group_page(head: str, style: str) -> str:
-    """group.html: the all-versions report, a page of its own inside the re-skin artifact."""
+def group_page(head: str, style: str, audience: bool = True) -> str:
+    """group.html: the all-versions report, a page of its own inside the re-skin artifact. Without
+    `audience`, its measures table leaves out views, likes and like rate (step 3's views hold-out)."""
     tpl = (HERE / "search_group_report.html").read_text()
-    return tpl.replace("__HEAD__", head).replace("__STYLE__", style)
+    return (tpl.replace("__HEAD__", head).replace("__STYLE__", style)
+            .replace("__AUDIENCE__", "true" if audience else "false"))
 
 
 def build_label(label: str, groups: dict, vids: dict, notes: dict, urls: dict[str, str],

@@ -1,6 +1,6 @@
 """Downloads for the search on another machine (PLAN.md, Search, filter 6): the laptop side.
 
-    python3 remote_download.py --server USER@HOST --remote-dir DIR [--out DIR] [--gap 5-20]
+    python3 remote_download.py --server USER@HOST --remote-dir DIR [--out DIR] [--gap 5-20] [--keep-waiting]
 
 Needs only Python 3.10+, yt-dlp, deno and ffmpeg on this machine and an SSH login to the server.
 Every minute it fetches DIR/todo.txt (the videos still needed, most important first) from the
@@ -8,7 +8,8 @@ server, downloads the next one it hasn't tried (≤ 360p with audio plus its inf
 settings as tools/yt.py), and an upload thread copies finished videos to DIR/inbox/ with rsync
 (files appear there only when complete) and deletes them here. A small random gap between
 downloads stays friendly to YouTube. Stops after 5 failed downloads in a row (likely a block);
-a failed video is tried once more at the end. Ends when the todo list is done.
+a failed video is tried once more at the end. Ends when the todo list is done, or with
+--keep-waiting checks for new videos every 5 minutes (a long run that keeps finding pairs).
 """
 
 from __future__ import annotations
@@ -85,6 +86,8 @@ def main() -> None:
     ap.add_argument("--remote-dir", required=True, help="the server's experiments/cache/remote folder")
     ap.add_argument("--out", type=Path, default=Path("variant-downloads"))
     ap.add_argument("--gap", default="5-20", help="random seconds between downloads, min-max")
+    ap.add_argument("--keep-waiting", action="store_true",
+                    help="when the todo list is done, wait for more instead of ending (Ctrl-C to stop)")
     args = ap.parse_args()
     lo, hi = (float(x) for x in args.gap.split("-"))
     (args.out / "partial").mkdir(parents=True, exist_ok=True)
@@ -100,6 +103,10 @@ def main() -> None:
         nxt = [v for v in left if tried.get(v, 0) == 0] or [v for v in left if tried.get(v, 0) == 1]
         if not nxt:
             pending = [v for v in todo if v in succeeded]
+            if args.keep_waiting and not pending:  # a long run: new videos come as pairs are found
+                log("nothing to download yet; checking again in 5 minutes")
+                time.sleep(300)
+                continue
             if not pending or waits >= 30:  # nothing left, or the server stopped importing
                 break
             log(f"waiting for the server to import {len(pending)} uploaded videos")

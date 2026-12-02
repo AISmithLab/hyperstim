@@ -478,7 +478,9 @@ const V = S.visual, M = S.metadata, AU = S.audio, CH = S.changes;
 const own = M.owner.detail, area = CH.area, col = CH.color, parts = CH.parts;
 const onlyA = parts.only_a.reduce((s, [a, b]) => s + b - a, 0), onlyB = parts.only_b.reduce((s, [a, b]) => s + b - a, 0);
 const cutsD = V.aligned_cuts.detail, td = M.description.detail, T = M.title.detail;
-const statsA = CH.audience[A], statsB = CH.audience[B];
+const HOLDOUT = !!D.holdout;   // step 3's pages: no views or likes (the views test's hold-out set)
+const statsA = CH.audience[A] || {}, statsB = CH.audience[B] || {};
+if (HOLDOUT) $('#h-feat').textContent = 'Our features';
 const bs = D.baseline_sizes;
 const SETS = { same_song: 'Same song, other studio', same_channel: 'Same channel', random: 'Random pairs', time_shift: 'Same pair, other moment' };
 const SET_SHORT = { same_song: 'same song', same_channel: 'same channel', random: 'random', time_shift: 'other moment' };
@@ -527,7 +529,7 @@ const BASICS = [
   ['Channel history', v => [`Created ${v.channel_created.slice(0, 10)}, ${ago(v.channel_created, v.published)} before this video`,
     h('small', {}, [`${big(v.channel_videos)} videos, ${big(v.channel_views)} views today`, v.channel_country ? `based in ${COUNTRY[v.channel_country] || v.channel_country}` : null].filter(Boolean).join('; '))]],
 ];
-for (const [label, cell] of BASICS)
+for (const [label, cell] of BASICS.filter(([label]) => !(HOLDOUT && label === 'Views')))
   $('#basics tbody').append(h('tr', {}, h('th', { scope: 'row' }, label), ...[['a', A, VA], ['b', B, VB]].map(([k, id, v]) => h('td', {}, cell(v, id, k)))));
 
 /* ---------- Inspection sheet: fixed rows, generic rules ---------- */
@@ -707,8 +709,8 @@ const SHEET = [
       'Stretches of at least 1 s that the alignment finds in one version only.', '#d-visual'],
     ['Our features', sameIf(featN && featFire >= 0.75 * featN), F_TXT.features(),
       'The dataset’s 12 pipeline features, measured on the shared song part. Same when at least 9 of 12 beat every baseline.', '#d-features'],
-    ['Audience', sameIf(ratio(viewRatio) < 2 && ratio(likeRatio) < 1.5), F_TXT.audience(),
-      `From the Data API${FETCHED}. Same when views are within 2× and like rates within 1.5× of each other.`, '#d-features'],
+    ...(HOLDOUT ? [] : [['Audience', sameIf(ratio(viewRatio) < 2 && ratio(likeRatio) < 1.5), F_TXT.audience(),
+      `From the Data API${FETCHED}. Same when views are within 2× and like rates within 1.5× of each other.`, '#d-features']]),
   ]],
 ];
 const tbody = $('#sheet tbody');
@@ -1164,14 +1166,14 @@ if (AU.stems_skipped || !AU.stem_corr) {
         h('thead', {}, h('tr', {}, h('th', {}, 'Feature'), h('th', {}, h('span', { class: 'tag a' }, 'A')), h('th', {}, h('span', { class: 'tag b' }, 'B')), h('th', {}, 'Dataset pct. A / B'), h('th', {}, 'Closer than same-song pairs'))),
         h('tbody', {}, rows))),
       zero.length ? h('p', { class: 'muted' }, `Zero for both, left out: ${zero.join(', ')}.`) : null),
-    h('div', { class: 'card' }, h('h3', {}, 'Audience', info(`View and like counts from the Data API${FETCHED}. ${LATER.toUpperCase()} is the later upload, on a channel created ${plural(daysBefore(VL), 'day')} before it.`, 'About the audience numbers')),
+    ...(HOLDOUT ? [] : [h('div', { class: 'card' }, h('h3', {}, 'Audience', info(`View and like counts from the Data API${FETCHED}. ${LATER.toUpperCase()} is the later upload, on a channel created ${plural(daysBefore(VL), 'day')} before it.`, 'About the audience numbers')),
       h('div', { class: 'scroll' }, h('table', { class: 'feat' },
         h('thead', {}, h('tr', {}, h('th', {}, h('span', { class: 'sr' }, 'Measure')), h('th', {}, h('span', { class: 'tag a' }, 'A')), h('th', {}, h('span', { class: 'tag b' }, 'B')), h('th', {}, 'B / A'))),
         h('tbody', {},
           h('tr', {}, h('td', {}, 'Views'), h('td', { class: 'mono' }, big(statsA.viewCount)), h('td', { class: 'mono' }, big(statsB.viewCount)), h('td', { class: 'mono' }, viewRatio == null ? '–' : viewRatio.toFixed(1) + '×')),
           h('tr', {}, h('td', {}, 'Likes'), h('td', { class: 'mono' }, big(statsA.likeCount)), h('td', { class: 'mono' }, big(statsB.likeCount)), h('td', { class: 'mono' }, div(statsB.likeCount, statsA.likeCount) == null ? '–' : div(statsB.likeCount, statsA.likeCount).toFixed(1) + '×')),
           h('tr', {}, h('td', {}, 'Like rate'), h('td', { class: 'mono' }, pct(statsA.likeCount / statsA.viewCount, 2)), h('td', { class: 'mono' }, pct(statsB.likeCount / statsB.viewCount, 2)), h('td', { class: 'mono' }, likeRatio == null ? '–' : likeRatio.toFixed(1) + '×')),
-          h('tr', {}, h('td', {}, 'Channel subscribers'), h('td', { class: 'mono' }, big(VA.channel_subscribers)), h('td', { class: 'mono' }, big(VB.channel_subscribers)), h('td', { class: 'mono' }, div(VB.channel_subscribers, VA.channel_subscribers) == null ? '–' : div(VB.channel_subscribers, VA.channel_subscribers).toFixed(2) + '×')))))));
+          h('tr', {}, h('td', {}, 'Channel subscribers'), h('td', { class: 'mono' }, big(VA.channel_subscribers)), h('td', { class: 'mono' }, big(VB.channel_subscribers)), h('td', { class: 'mono' }, div(VB.channel_subscribers, VA.channel_subscribers) == null ? '–' : div(VB.channel_subscribers, VA.channel_subscribers).toFixed(2) + '×'))))))]));
 }
 
 setSound('a'); setMode('side');
