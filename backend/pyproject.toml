@@ -7,6 +7,8 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     "fastapi>=0.115",
     "uvicorn>=0.32",
+    # The alert check signs in as its GitHub App (plan 013, decision 12).
+    "pyjwt[crypto]>=2.15",
     # Analysis pipeline (pipeline/). Pinned exactly like the research pipeline's
     # requirements.txt: feature values only match the dataset's if the decode
     # stack is identical. yt-dlp is the exception (plan 002): it only fetches

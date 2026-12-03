@@ -31,8 +31,15 @@ for name in $VARS; do
   export "${name?}"
 done
 export YTDLP_COOKIES="${YTDLP_COOKIES:-}"
-export ALERT_GITHUB_TOKEN="${ALERT_GITHUB_TOKEN:-}"
-case "$ALERT_GITHUB_TOKEN" in *"<"*) fail "ALERT_GITHUB_TOKEN still has a placeholder in deploy/server.env (leave it empty for none)." ;; esac
+# The alert check's GitHub App (plan 013, decision 12): both empty for none.
+export ALERT_APP_ID="${ALERT_APP_ID:-}"
+ALERT_APP_KEY="${ALERT_APP_KEY:-}"
+case "$ALERT_APP_ID" in *[!0-9]*) fail "ALERT_APP_ID must be the app's numeric ID (leave it empty for none)." ;; esac
+if [ -n "$ALERT_APP_ID" ] || [ -n "$ALERT_APP_KEY" ]; then
+  [ -n "$ALERT_APP_ID" ] && [ -n "$ALERT_APP_KEY" ] || fail "ALERT_APP_ID and ALERT_APP_KEY go together (both empty for none)."
+  [ -f "$ALERT_APP_KEY" ] || fail "ALERT_APP_KEY: no such file: $ALERT_APP_KEY"
+  grep -q -- "-----BEGIN .*PRIVATE KEY-----" "$ALERT_APP_KEY" || fail "ALERT_APP_KEY isn't a PEM private key: $ALERT_APP_KEY"
+fi
 # The repo the alert issues go to: this checkout's origin, as <owner>/<name>.
 ALERT_REPO="$(git -C "$ROOT" remote get-url origin | sed -E 's#^.*github\.com[:/]##; s#\.git$##')"
 export ALERT_REPO
@@ -53,7 +60,7 @@ as_bot() { sudo -u "$DATA_USER" env HOME="$BOT_HOME" PATH=/usr/bin:/bin "$@"; }
 install_file() {
   local tmp
   tmp="$(mktemp)"
-  envsubst "$(printf '${%s} ' $VARS YTDLP_COOKIES ALERT_GITHUB_TOKEN ALERT_REPO)" <"$HERE/$1" >"$tmp"
+  envsubst "$(printf '${%s} ' $VARS YTDLP_COOKIES ALERT_APP_ID ALERT_REPO)" <"$HERE/$1" >"$tmp"
   if [ -f "$2" ] && cmp -s "$tmp" "$2"; then
     chmod "$3" "$2" && chown "$4" "$2"
     rm "$tmp"
@@ -193,8 +200,19 @@ if [ -e "$DATA_REPO/.git" ] && ! systemctl is-enabled --quiet "$SERVICE-data.tim
   CHANGED+=("daily commit timer on")
 fi
 
-# The hourly alert check (plan 013, decision 12): its token in a root-only file.
+# The hourly alert check (plan 013, decision 12): its GitHub App's ID and key in root-only
+# files; systemd hands the key to the check alone. No app: an empty key, and the check only logs.
 install_file alerts.env.template "$PROD_DIR/alerts.env" 600 root:root || true
+APP_KEY_FILE="$PROD_DIR/alerts-app.pem"
+if [ -n "$ALERT_APP_KEY" ]; then
+  if ! cmp -s "$ALERT_APP_KEY" "$APP_KEY_FILE"; then
+    install -m 600 -o root -g root "$ALERT_APP_KEY" "$APP_KEY_FILE"
+    CHANGED+=("$APP_KEY_FILE")
+  fi
+elif [ -s "$APP_KEY_FILE" ] || [ ! -e "$APP_KEY_FILE" ]; then
+  install -m 600 -o root -g root /dev/null "$APP_KEY_FILE"
+  CHANGED+=("$APP_KEY_FILE (empty: no app)")
+fi
 for unit in alerts.service alerts.timer; do
   install_file "$unit.template" "$PROD_DIR/$SERVICE-$unit" 644 root:root || true
   [ -L "/etc/systemd/system/$SERVICE-$unit" ] || systemctl link --quiet "$PROD_DIR/$SERVICE-$unit"
@@ -204,7 +222,8 @@ if ! systemctl is-enabled --quiet "$SERVICE-alerts.timer"; then
   systemctl enable --now --quiet "$SERVICE-alerts.timer"
   CHANGED+=("alert check timer on")
 fi
-[ -n "$ALERT_GITHUB_TOKEN" ] || say "No ALERT_GITHUB_TOKEN: the alert check only logs what it would post."
+[ -n "$ALERT_APP_ID" ] || say "No ALERT_APP_ID: the alert check only logs what it would post."
+[ -z "$ALERT_APP_KEY" ] || say "The alert app's key is installed; you can delete $ALERT_APP_KEY."
 
 # --- Releasing --------------------------------------------------------------------------
 

@@ -43,7 +43,7 @@ Then make the first release with `hyperstim-release`.
    - `NEXT_PUBLIC_SITE_ORIGIN` = `https://<domain>` (no path, no trailing slash), for the sitemap and canonical URLs.
    - `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` = the token from Google Search Console's HTML tag. Optional: without it the pages have no verification tag. Search Console setup is in plan 011.
 
-4. **The alert issues' token** (plan 013, decision 12): GitHub → your settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token. Resource owner: the repo's owner; Repository access: only this repo; Permissions → Repository permissions → **Issues: Read and write** (nothing else; "Metadata: Read" is added by GitHub). Expiration: up to a year, with a calendar reminder to renew it. Put it in `ALERT_GITHUB_TOKEN` in `server.env` and run `sudo deploy/setup.sh`. Without it the hourly check only logs what it would post. The token can't push, read secrets or change settings; the issues it writes are fixed templates (`backend/src/hyperstim_api/collector/alerts.py`), never log text.
+4. **The alert issues' GitHub App** (plan 013, decision 12), by an org owner: the org's settings → Developer settings → GitHub Apps → New GitHub App. Homepage URL: the repo; Webhook: **Active** off; no callback or setup URL, no user authorization; Permissions → Repository permissions → **Issues: Read and write** (nothing else; "Metadata: Read" is added by GitHub); installable **only on this account**. Then on the app's page: note the **App ID**, **Generate a private key** (a `.pem` downloads), and **Install App** on the org with only this repo. Copy the `.pem` to the server outside the repo (`chmod 600`), put the ID in `ALERT_APP_ID` and the file's path in `ALERT_APP_KEY` in `server.env`, run `sudo deploy/setup.sh` (it installs a root-only copy) and delete the downloaded file. Without the app the hourly check only logs what it would post. The app can't push, read secrets or change settings; its issues show as the app's bot and are fixed templates (`backend/src/hyperstim_api/collector/alerts.py`), never log text. A lost or leaked key: generate a new one on the app's page, delete the old one there, and run `setup.sh` again.
 
 5. **Contributors' pull requests** (plan 016):
    - Settings → General → Pull Requests: only **Allow rebase merging** on (merge commits and squash off); **Automatically delete head branches** on.
@@ -74,7 +74,8 @@ In the cloud provider's security group for the server, allow only SSH (22) and H
   <service>-collector.service  systemd unit of the collector (plan 013)
   <service>-data.service/.timer  the data bot's daily commit of collected/day-end/ (the last day at 23:59:59) to GitHub, at 00:05 UTC
   <service>-alerts.service/.timer  the hourly alert check: GitHub issues when something hasn't worked for a day
-  alerts.env                   the alert issues' token (root only; systemd hands it to the check)
+  alerts.env                   the alert check's GitHub App ID and repo (root only)
+  alerts-app.pem               the GitHub App's private key (root only; systemd hands it to the check)
   data-bot/                    the data bot's home: its SSH key (data bot user)
   data-repo/                   the data bot's clone, pushed with the deploy key (data bot user)
 <clips-dir>/                   COLLECTOR_CLIPS_DIR: the collector's clips, feature caches and daily database backups (7 kept)

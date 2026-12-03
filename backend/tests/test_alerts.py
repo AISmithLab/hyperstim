@@ -2,12 +2,18 @@
 comments only on a change or at 3 and 7 days, closing on recovery, and the limits."""
 
 import importlib.metadata
+import io
 import json
+import urllib.error
+import urllib.request
+from email.message import Message
 from pathlib import Path
-from typing import Any
+from typing import Any, cast
 
+import jwt
 import pytest
 
+from hyperstim_api.collector import __main__ as collector_main
 from hyperstim_api.collector import alerts
 from hyperstim_api.collector.alerts import DAY_S, HOUR_S, Job, Seen
 from hyperstim_api.collector.collector import utc
@@ -426,3 +432,126 @@ def test_a_failing_yt_dlp_gets_the_3_day_reminder_and_unreadable_checks_are_skip
     assert [p.action for p in posts] == ["open", "comment"]
     assert "- Checks waiting: 1" in posts[0].body
     assert posts[1].body == "Still failing after 3 days."
+
+
+# --- Signing in as the GitHub App (2026-12-03) ------------------------------------------------
+
+
+@pytest.fixture(scope="module")
+def app_key() -> tuple[bytes, bytes]:
+    """A throwaway RSA key: the private key in PEM, and its public key to check signatures."""
+    from cryptography.hazmat.primitives import serialization
+    from cryptography.hazmat.primitives.asymmetric import rsa
+
+    key = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+    private = key.private_bytes(
+        serialization.Encoding.PEM,
+        serialization.PrivateFormat.PKCS8,
+        serialization.NoEncryption(),
+    )
+    public = key.public_key().public_bytes(
+        serialization.Encoding.PEM, serialization.PublicFormat.SubjectPublicKeyInfo
+    )
+    return private, public
+
+
+class FakeGitHub:
+    """Stands in for `urlopen`: the app's installation, its token, and the issue calls."""
+
+    def __init__(self, fail_exchange: bool = False) -> None:
+        self.calls: list[tuple[str, str, str, Any]] = []
+        self.fail_exchange = fail_exchange
+
+    def __call__(self, request: urllib.request.Request, timeout: float) -> io.BytesIO:
+        auth = str(request.get_header("Authorization")).removeprefix("Bearer ")
+        body = json.loads(cast(bytes, request.data)) if request.data else None
+        url = request.full_url
+        self.calls.append((request.get_method(), url, auth, body))
+        if url.endswith("/repos/lab/site/installation"):
+            answer: Any = {"id": 77}
+        elif url.endswith("/app/installations/77/access_tokens"):
+            if self.fail_exchange:
+                raise urllib.error.HTTPError(url, 401, "Bad", Message(), io.BytesIO(b"ghs_leak"))
+            answer = {"token": "ghs_installation"}
+        elif "/issues?state=open" in url:
+            answer = []
+        elif url.endswith("/issues"):
+            answer = {"number": 12}
+        else:
+            answer = {}
+        return io.BytesIO(json.dumps(answer).encode())
+
+
+def test_the_app_signs_in_once_and_the_issue_calls_use_its_installation_token(
+    monkeypatch: pytest.MonkeyPatch, app_key: tuple[bytes, bytes]
+) -> None:
+    github = FakeGitHub()
+    monkeypatch.setattr(urllib.request, "urlopen", github)
+    issues = alerts.GitHubIssues("lab/site", "123", app_key[0], clock=lambda: T0)
+    assert issues.find_open(("alert", "alert:stalled")) is None
+    assert issues.open("Title", "Body", ("alert",)) == 12
+    issues.close(12, "Working again.")
+
+    (_, _, app_jwt, _), (_, _, app_jwt2, exchange) = github.calls[:2]
+    assert app_jwt == app_jwt2
+    claims = jwt.decode(app_jwt, app_key[1], algorithms=["RS256"], options={"verify_exp": False})
+    assert claims["iss"] == "123"
+    assert claims["exp"] - T0 <= 10 * 60
+    assert claims["iat"] <= T0
+    assert exchange == {"repositories": ["site"], "permissions": {"issues": "write"}}
+    rest = github.calls[2:]
+    assert [c[0] for c in rest] == ["GET", "POST", "POST", "PATCH"]
+    assert all(c[1].startswith("https://api.github.com/repos/lab/site/issues") for c in rest)
+    assert all(c[2] == "ghs_installation" for c in rest)
+
+
+def test_a_failed_sign_in_posts_nothing_and_logs_no_response_text(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    caplog: pytest.LogCaptureFixture,
+    app_key: tuple[bytes, bytes],
+) -> None:
+    github = FakeGitHub(fail_exchange=True)
+    monkeypatch.setattr(urllib.request, "urlopen", github)
+    store = Store(tmp_path / "collector.db")
+    store.db.execute("INSERT INTO collected VALUES ('v1', ?, 'music', '{}', 0.1, '{}')", (utc(T0),))
+    memory = tmp_path / "alerts.json"
+    issues = alerts.GitHubIssues("lab/site", "123", app_key[0], clock=lambda: T0 + DAY_S)
+    alerts.check(store, memory, issues, T0 + DAY_S)
+    assert json.loads(memory.read_text())["issues"] == {}
+    assert not any("/issues" in c[1] for c in github.calls)
+    assert "HTTPError" in caplog.text
+    assert "ghs_leak" not in caplog.text
+
+
+def test_the_app_comes_from_its_id_and_the_key_systemd_hands_over(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    caplog: pytest.LogCaptureFixture,
+    app_key: tuple[bytes, bytes],
+) -> None:
+    for name in ("ALERT_APP_ID", "ALERT_APP_KEY", "CREDENTIALS_DIRECTORY"):
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setenv("ALERT_REPO", "lab/site")
+    assert isinstance(collector_main.alert_issues(), alerts.LogOnly)
+
+    monkeypatch.setenv("ALERT_APP_ID", "123")
+    assert isinstance(collector_main.alert_issues(), alerts.LogOnly)
+    assert "needs both" in caplog.text
+
+    (tmp_path / "alerts-app.pem").write_bytes(app_key[0])
+    monkeypatch.setenv("CREDENTIALS_DIRECTORY", str(tmp_path))
+    issues = collector_main.alert_issues()
+    assert isinstance(issues, alerts.GitHubIssues)
+    assert issues.key == app_key[0]
+
+    monkeypatch.delenv("CREDENTIALS_DIRECTORY")
+    monkeypatch.setenv("ALERT_APP_KEY", str(tmp_path / "alerts-app.pem"))
+    assert isinstance(collector_main.alert_issues(), alerts.GitHubIssues)
+
+
+def test_the_app_needs_a_repo_and_a_numeric_id(app_key: tuple[bytes, bytes]) -> None:
+    with pytest.raises(ValueError, match="ALERT_REPO"):
+        alerts.GitHubIssues("not a repo", "123", app_key[0])
+    with pytest.raises(ValueError, match="ALERT_APP_ID"):
+        alerts.GitHubIssues("lab/site", "my-app", app_key[0])

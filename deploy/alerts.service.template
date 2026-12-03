@@ -12,8 +12,10 @@ User=${SERVICE_USER}
 Group=${SERVICE_USER}
 WorkingDirectory=${PROD_DIR}/releases/current/backend
 EnvironmentFile=${PROD_DIR}/env
-# The issues token: readable by root only; systemd hands it to this service alone.
 EnvironmentFile=${PROD_DIR}/alerts.env
+# The GitHub App's private key: readable by root only; systemd hands it to this service alone,
+# in $CREDENTIALS_DIRECTORY. Without the file the check only logs.
+LoadCredential=alerts-app.pem:${PROD_DIR}/alerts-app.pem
 Environment=HOME=${PROD_DIR}/data ALERT_DATA_UNIT=${SERVICE}-data.service
 ExecStart=${PROD_DIR}/releases/current/backend/.venv/bin/python -m hyperstim_api.collector alerts
 Nice=10

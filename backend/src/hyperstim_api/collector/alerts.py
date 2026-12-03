@@ -22,6 +22,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Protocol
 
+import jwt
+
 from hyperstim_api.analysis import BLOCK_MARKER, FAILING_MARKER
 from hyperstim_api.collector.store import Store
 from hyperstim_api.collector.youtube import quota_day
@@ -531,22 +533,39 @@ class Issues(Protocol):
     def close(self, number: int, body: str) -> None: ...
 
 
-class GitHubIssues:
-    """GitHub's REST API with a fine-grained token that may only read and write issues."""
+GITHUB_API = "https://api.github.com"
+APP_JWT_S = 9 * 60  # GitHub takes an app's sign-in for at most 10 minutes
 
-    def __init__(self, repo: str, token: str) -> None:
+
+class GitHubIssues:
+    """GitHub's REST API as the org's GitHub App, which may only read and write issues. Each
+    run signs in once: a short JWT signed with the app's key, exchanged for an installation
+    token limited to this repo's issues."""
+
+    def __init__(
+        self, repo: str, app_id: str, key: bytes, clock: Callable[[], float] = time.time
+    ) -> None:
         if not re.fullmatch(r"[\w.-]+/[\w.-]+", repo):
             raise ValueError("ALERT_REPO must be <owner>/<name>")
-        self.base = f"https://api.github.com/repos/{repo}"
-        self.token = token
+        if not app_id.isdigit():
+            raise ValueError("ALERT_APP_ID must be the app's numeric ID")
+        self.repo = repo
+        self.base = f"{GITHUB_API}/repos/{repo}"
+        self.app_id = app_id
+        self.key = key
+        self.clock = clock
+        self.token: str | None = None
 
-    def _call(self, method: str, path: str, data: Mapping[str, object] | None = None) -> Any:
+    @staticmethod
+    def _request(
+        method: str, url: str, token: str, data: Mapping[str, object] | None = None
+    ) -> Any:
         request = urllib.request.Request(
-            self.base + path,
+            url,
             method=method,
             data=json.dumps(data).encode() if data is not None else None,
             headers={
-                "Authorization": f"Bearer {self.token}",
+                "Authorization": f"Bearer {token}",
                 "Accept": "application/vnd.github+json",
                 "X-GitHub-Api-Version": "2022-11-28",
                 "User-Agent": "hyperstim-alerts",
@@ -554,6 +573,23 @@ class GitHubIssues:
         )
         with urllib.request.urlopen(request, timeout=30) as response:
             return json.load(response)
+
+    def _token(self) -> str:
+        if self.token is None:
+            now = int(self.clock())
+            claims = {"iat": now - 60, "exp": now + APP_JWT_S, "iss": self.app_id}
+            app = jwt.encode(claims, self.key, algorithm="RS256")
+            installation = self._request("GET", f"{self.base}/installation", app)["id"]
+            self.token = self._request(
+                "POST",
+                f"{GITHUB_API}/app/installations/{int(installation)}/access_tokens",
+                app,
+                {"repositories": [self.repo.split("/")[1]], "permissions": {"issues": "write"}},
+            )["token"]
+        return self.token
+
+    def _call(self, method: str, path: str, data: Mapping[str, object] | None = None) -> Any:
+        return self._request(method, self.base + path, self._token(), data)
 
     def find_open(self, labels: tuple[str, ...]) -> int | None:
         found = self._call("GET", f"/issues?state=open&labels={','.join(labels)}&per_page=1")
@@ -572,7 +608,7 @@ class GitHubIssues:
 
 
 class LogOnly:
-    """No token: what would be posted goes to the log (local runs, or before the token)."""
+    """No GitHub App: what would be posted goes to the log (local runs, or before the app)."""
 
     def __init__(self) -> None:
         self.next = 1

@@ -347,12 +347,28 @@ def scores_against_reference(store: Store) -> list[str]:
     return lines
 
 
-def check_alerts(s: Settings) -> None:
-    """Plan 013, decision 12. Without ALERT_GITHUB_TOKEN, what would be posted is only logged."""
-    token = os.environ.get("ALERT_GITHUB_TOKEN", "").strip()
-    issues: alerts.Issues = (
-        alerts.GitHubIssues(_required("ALERT_REPO"), token) if token else alerts.LogOnly()
+def alert_issues() -> alerts.Issues:
+    """Plan 013, decision 12: the GitHub App from `ALERT_APP_ID` and its private key, which
+    systemd hands over as a credential (or `ALERT_APP_KEY`, a path, for local runs). Without
+    either, what would be posted is only logged."""
+    app_id = os.environ.get("ALERT_APP_ID", "").strip()
+    credentials = os.environ.get("CREDENTIALS_DIRECTORY", "").strip()
+    key_path = (
+        Path(credentials) / "alerts-app.pem"
+        if credentials
+        else Path(os.environ.get("ALERT_APP_KEY", "").strip() or os.devnull)
     )
+    key = key_path.read_bytes() if key_path.is_file() else b""
+    if not app_id or not key:
+        if app_id or key:
+            log.warning("Alert check: the GitHub App needs both ALERT_APP_ID and its key")
+        return alerts.LogOnly()
+    return alerts.GitHubIssues(_required("ALERT_REPO"), app_id, key)
+
+
+def check_alerts(s: Settings) -> None:
+    """Plan 013, decision 12."""
+    issues = alert_issues()
     store = open_store(s)
     posts = alerts.check(
         store,
