@@ -35,11 +35,6 @@ export YTDLP_COOKIES="${YTDLP_COOKIES:-}"
 export ALERT_APP_ID="${ALERT_APP_ID:-}"
 ALERT_APP_KEY="${ALERT_APP_KEY:-}"
 case "$ALERT_APP_ID" in *[!0-9]*) fail "ALERT_APP_ID must be the app's numeric ID (leave it empty for none)." ;; esac
-if [ -n "$ALERT_APP_ID" ] || [ -n "$ALERT_APP_KEY" ]; then
-  [ -n "$ALERT_APP_ID" ] && [ -n "$ALERT_APP_KEY" ] || fail "ALERT_APP_ID and ALERT_APP_KEY go together (both empty for none)."
-  [ -f "$ALERT_APP_KEY" ] || fail "ALERT_APP_KEY: no such file: $ALERT_APP_KEY"
-  grep -q -- "-----BEGIN .*PRIVATE KEY-----" "$ALERT_APP_KEY" || fail "ALERT_APP_KEY isn't a PEM private key: $ALERT_APP_KEY"
-fi
 # The repo the alert issues go to: this checkout's origin, as <owner>/<name>.
 ALERT_REPO="$(git -C "$ROOT" remote get-url origin | sed -E 's#^.*github\.com[:/]##; s#\.git$##')"
 export ALERT_REPO
@@ -203,16 +198,8 @@ fi
 # The hourly alert check (plan 013, decision 12): its GitHub App's ID and key in root-only
 # files; systemd hands the key to the check alone. No app: an empty key, and the check only logs.
 install_file alerts.env.template "$PROD_DIR/alerts.env" 600 root:root || true
-APP_KEY_FILE="$PROD_DIR/alerts-app.pem"
-if [ -n "$ALERT_APP_KEY" ]; then
-  if ! cmp -s "$ALERT_APP_KEY" "$APP_KEY_FILE"; then
-    install -m 600 -o root -g root "$ALERT_APP_KEY" "$APP_KEY_FILE"
-    CHANGED+=("$APP_KEY_FILE")
-  fi
-elif [ -s "$APP_KEY_FILE" ] || [ ! -e "$APP_KEY_FILE" ]; then
-  install -m 600 -o root -g root /dev/null "$APP_KEY_FILE"
-  CHANGED+=("$APP_KEY_FILE (empty: no app)")
-fi
+key_changed="$("$HERE/alert-key.sh" "$ALERT_APP_ID" "$ALERT_APP_KEY" "$PROD_DIR/alerts-app.pem")"
+[ -z "$key_changed" ] || CHANGED+=("$key_changed")
 for unit in alerts.service alerts.timer; do
   install_file "$unit.template" "$PROD_DIR/$SERVICE-$unit" 644 root:root || true
   [ -L "/etc/systemd/system/$SERVICE-$unit" ] || systemctl link --quiet "$PROD_DIR/$SERVICE-$unit"
@@ -223,7 +210,9 @@ if ! systemctl is-enabled --quiet "$SERVICE-alerts.timer"; then
   CHANGED+=("alert check timer on")
 fi
 [ -n "$ALERT_APP_ID" ] || say "No ALERT_APP_ID: the alert check only logs what it would post."
-[ -z "$ALERT_APP_KEY" ] || say "The alert app's key is installed; you can delete $ALERT_APP_KEY."
+if [ -n "$ALERT_APP_ID" ] && [ -f "$ALERT_APP_KEY" ]; then
+  say "The alert app's key is installed; you can delete $ALERT_APP_KEY."
+fi
 
 # --- Releasing --------------------------------------------------------------------------
 
