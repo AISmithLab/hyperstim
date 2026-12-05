@@ -1,6 +1,7 @@
 import { leastStimulatingVideo, topChannels, topVideos } from "./api";
 import type { Page } from "@playwright/test";
 import { expect, isPhone, tabTo, test } from "./fixtures";
+import { COLLECTED_VIDEO } from "./servers";
 
 /** The ranked list: a table on wider screens, a list on phones. */
 function results(page: Page, kind: "Videos" | "Channels" = "Videos") {
@@ -53,6 +54,25 @@ test.describe("rankings", () => {
     await page.keyboard.press("Enter");
     await expect(page).toHaveURL(/q=/);
     await expect(results(page).getByRole("link", { name: video.title, exact: true })).toBeVisible();
+  });
+
+  test("a collected video appears once in All and in each applicable category", async ({ page }) => {
+    const query = new URLSearchParams({ q: COLLECTED_VIDEO.id });
+    await page.goto(`/rankings/?${query}`);
+    const video = results(page).getByRole("link", { name: COLLECTED_VIDEO.title, exact: true });
+    await expect(video).toHaveCount(1);
+    const chips = page.getByRole("group", { name: "Category" }).filter({ visible: true });
+    for (const name of ["Music", "Educational"]) {
+      if (await chips.isVisible()) {
+        await chips.getByRole("button", { name, exact: true }).click();
+      } else {
+        await page.getByRole("combobox", { name: "Category" }).selectOption({ label: name });
+      }
+      await expect(page).toHaveURL(new RegExp(`category%3A${name.toLowerCase()}`));
+      await page.reload();
+      await expect(page.getByText(new RegExp(`^Showing .* ${name.toLowerCase()} video for this link$`))).toBeVisible();
+      await expect(video).toHaveCount(1);
+    }
   });
 
   test("a click anywhere in a table row opens its video", async ({ page, request }) => {

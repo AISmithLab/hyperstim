@@ -34,6 +34,8 @@ def collected_row(
 def write_collected(directory: Path, rows: list[Row], removed: list[tuple[str, str]]) -> Path:
     directory.mkdir(parents=True, exist_ok=True)
     columns = [*video_row("x", "y", 1.0), "added_at"]
+    if any("categories" in row for row in rows):
+        columns.append("categories")
     with (directory / "2026.tsv").open("w", newline="", encoding="utf-8") as fh:
         writer = csv.DictWriter(fh, columns, delimiter="\t", lineterminator="\n")
         writer.writeheader()
@@ -93,6 +95,28 @@ def test_counts_categories_and_removals(dataset_path: Path, collected: Path) -> 
     assert grown.last_added_at() == T2
     assert grown.channel_count_at(T1) == 3
     assert grown.channel_count_at(T2) == 4
+
+
+def test_collected_video_is_in_both_rankings(
+    tmp_path: Path, make_client: Callable[..., TestClient]
+) -> None:
+    video_id = "mixed-video"
+    path = write_dataset(tmp_path / "videos.tsv", [video_row("legacy", "legacy", 3.0)])
+    row = collected_row(video_id, "mixed-channel", 5.0, T1)
+    row["categories"] = "music,educational"
+    collected = write_collected(tmp_path / "collected", [row], [])
+    with make_client(path, collected_dir=collected) as client:
+        for category in ("", "music", "educational"):
+            params = {"category": category}
+            videos = client.get("/api/videos", params=params).json()["items"]
+            mixed = [video for video in videos if video["id"] == video_id]
+            assert len(mixed) == 1
+            assert mixed[0]["category"] == "music"
+            assert mixed[0]["categories"] == ["music", "educational"]
+            legacy = [video["categories"] for video in videos if video["id"] == "legacy"]
+            assert legacy == ([] if category == "educational" else [["music"]])
+            channels = client.get("/api/channels", params=params)
+            assert [row["id"] for row in channels.json()["items"]].count("mixed-channel") == 1
 
 
 def test_unknown_category_in_the_collected_files_is_an_error(

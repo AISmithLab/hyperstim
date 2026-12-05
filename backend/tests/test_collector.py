@@ -2192,6 +2192,8 @@ def test_export_is_read_by_the_api(
     tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
 ) -> None:
     clock = Clock()
+    for video_id, _ in youtube.uploads[CHANNEL]:
+        youtube.video(video_id, snippet__title="How to sing a song")
     collector = make_collector(tmp_path, youtube, pipeline, clock, at_floor=False)
     collector.store.add_uploads(CHANNEL, youtube.uploads[CHANNEL])
     span(collector.store, CHANNEL)
@@ -2206,6 +2208,13 @@ def test_export_is_read_by_the_api(
     dataset = load_dataset(reference, folder)
     assert len(dataset.videos) == 4
     assert all(dataset.videos_by_id[r["video_id"]].added_at == r["added_at"] for r in rows)
+    video_id = rows[0]["video_id"]
+    assert rows[0]["categories"] == "music,educational"
+    assert dataset.videos_by_id[video_id].memberships == ("music", "educational")
+    collector.export()
+    assert load_dataset(reference, folder).videos_by_id[video_id].memberships == (
+        "music", "educational"
+    )  # fmt: skip
     # The changelog the release notes read: one line a finished day, with the totals. The day
     # still running has none; the next day's first tick closes it.
     assert (folder / "CHANGELOG.tsv").read_text().count("\n") == 1

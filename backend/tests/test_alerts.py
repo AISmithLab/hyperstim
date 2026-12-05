@@ -224,7 +224,7 @@ def test_the_daily_commit_is_followed_through_systemds_last_run() -> None:
 
 def test_the_check_reads_the_collector_and_sends(tmp_path: Path) -> None:
     store = Store(tmp_path / "collector.db")
-    store.db.execute("INSERT INTO collected VALUES ('v1', ?, 'music', '{}', 0.1, '{}')", (utc(T0),))
+    store.add_collected("v1", utc(T0), "music", {}, 0.1, {})
     store.set("tick_at", T0 + 2 * DAY_S)  # running
     store.set("blocked_until", T0 + 3 * DAY_S)
     store.set("ok:repair", utc(T0 + 2 * DAY_S))
@@ -236,10 +236,7 @@ def test_the_check_reads_the_collector_and_sends(tmp_path: Path) -> None:
     assert "State: `blocked`" in body
     assert json.loads(memory.read_text())["issues"]["stalled"]["number"] == 41
 
-    store.db.execute(
-        "INSERT INTO collected VALUES ('v2', ?, 'music', '{}', 0.1, '{}')",
-        (utc(T0 + 2 * DAY_S + 600),),
-    )
+    store.add_collected("v2", utc(T0 + 2 * DAY_S + 600), "music", {}, 0.1, {})
     alerts.check(store, memory, issues, T0 + 2 * DAY_S + HOUR_S)
     assert issues.log[-1] == ("close", 41, "Working again since 2026-10-28 07:43 UTC.")
     assert json.loads(memory.read_text())["issues"] == {}
@@ -247,7 +244,7 @@ def test_the_check_reads_the_collector_and_sends(tmp_path: Path) -> None:
 
 def test_a_failed_send_is_tried_again_at_the_next_check(tmp_path: Path) -> None:
     store = Store(tmp_path / "collector.db")
-    store.db.execute("INSERT INTO collected VALUES ('v1', ?, 'music', '{}', 0.1, '{}')", (utc(T0),))
+    store.add_collected("v1", utc(T0), "music", {}, 0.1, {})
 
     class Down(FakeIssues):
         def open(self, title: str, body: str, labels: tuple[str, ...]) -> int:
@@ -297,10 +294,7 @@ class YtDlpScene:
         self.n += 1
         self.store.log_attempt(f"vid{self.n:08d}", at, outcome, message)
         if outcome == "collected":
-            self.store.db.execute(
-                "INSERT INTO collected VALUES (?, ?, 'music', '{}', 0.1, '{}')",
-                (f"vid{self.n:08d}", utc(at)),
-            )
+            self.store.add_collected(f"vid{self.n:08d}", utc(at), "music", {}, 0.1, {})
 
     def marker(self, name: str, at: float) -> None:
         (self.analyses / name).write_text(f"{at}\n")
@@ -514,7 +508,7 @@ def test_a_failed_sign_in_posts_nothing_and_logs_no_response_text(
     github = FakeGitHub(fail_exchange=True)
     monkeypatch.setattr(urllib.request, "urlopen", github)
     store = Store(tmp_path / "collector.db")
-    store.db.execute("INSERT INTO collected VALUES ('v1', ?, 'music', '{}', 0.1, '{}')", (utc(T0),))
+    store.add_collected("v1", utc(T0), "music", {}, 0.1, {})
     memory = tmp_path / "alerts.json"
     issues = alerts.GitHubIssues("lab/site", "123", app_key[0], clock=lambda: T0 + DAY_S)
     alerts.check(store, memory, issues, T0 + DAY_S)
