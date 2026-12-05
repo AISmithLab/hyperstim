@@ -1,9 +1,11 @@
+import fs from "node:fs";
 import path from "node:path";
 import type { PlaywrightTestConfig } from "@playwright/test";
 import { API_PORT, GA_ID, prepareBackendDirs, SITE_PORT } from "./backend";
 
 /** The blog's test posts, which the E2E build shows instead of content/blog/ (plan 018). */
 const BLOG_FIXTURES = "src/lib/blog/fixtures";
+export const COLLECTED_VIDEO = { id: "E2Emixed001", title: "How to sing a song" };
 
 /**
  * The two servers the end-to-end tests run against (plan 012): the real backend with the
@@ -12,6 +14,16 @@ const BLOG_FIXTURES = "src/lib/blog/fixtures";
  */
 export function servers(frontend: string, ci: boolean): PlaywrightTestConfig["webServer"] {
   const dirs = prepareBackendDirs();
+  const collected = path.join(path.dirname(dirs.analysis), "collected");
+  fs.mkdirSync(collected, { recursive: true });
+  const [header, firstRow] = fs.readFileSync(path.join(frontend, "../backend/data/videos.tsv"), "utf8").split(/\r?\n/, 2);
+  const columns = header.split("\t");
+  const values = firstRow.split("\t");
+  values[columns.indexOf("video_id")] = COLLECTED_VIDEO.id;
+  values[columns.indexOf("title")] = COLLECTED_VIDEO.title;
+  values[columns.indexOf("category")] = "music";
+  fs.writeFileSync(path.join(collected, "2026.tsv"),
+    `${header}\tadded_at\tcategories\n${values.join("\t")}\t2026-10-01T00:00:00Z\tmusic,educational\n`);
   return [
     {
       command: "uv run uvicorn --factory hyperstim_api.main:create_app --port " + API_PORT,
@@ -21,8 +33,7 @@ export function servers(frontend: string, ci: boolean): PlaywrightTestConfig["we
       timeout: 120_000,
       env: {
         DATASET_PATH: "data/videos.tsv",
-        // Only the reference set, so the server's daily data commits don't move what tests see.
-        COLLECTED_DIR: "",
+        COLLECTED_DIR: collected,
         CORS_ORIGIN: `http://localhost:${SITE_PORT}`,
         ANALYSIS_DIR: dirs.analysis,
         THUMBNAIL_DIR: dirs.thumbnails,

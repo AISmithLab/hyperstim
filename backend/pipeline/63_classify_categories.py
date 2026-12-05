@@ -172,6 +172,44 @@ def evidence_str(detail, cat, fld):
     return "; ".join(out[:8])
 
 
+# Candidate for issue #1. Keep classify() available as the evaluation baseline.
+_CONTENT_TITLE_SEPARATOR = re.compile(r"[|•]|\s+[-–—]\s+")
+_LESSON_TITLE = re.compile(
+    r"\b(?:phonics|(?:math|science|grammar|vocabulary) lessons?|"
+    r"(?:learn|teach) (?:the )?(?:alphabet|counting|addition|subtraction))\b", re.I
+)
+_VIDEO_GAME_TITLE = re.compile(
+    r"\b(?:game[ -]?play|gaming|minecraft|roblox|nintendo|video games?)\b", re.I
+)
+_CRAFT_TITLE = re.compile(
+    r"\b(?:arts?\s*(?:and|&)\s*crafts?|paper crafts?|craft tutorials?|"
+    r"DIY (?:paper|crafts?))\b", re.I
+)
+_NUMBERED_EPISODE = re.compile(r"\b(?:episode|ep\.?)\s*#?\s*\d+\b", re.I)
+_HOW_TO_TITLE = re.compile(r"\bhow to\s+\w+", re.I)
+
+
+def classify_memberships(row):
+    """Revise the primary category using explicit title and content cues."""
+    primary = classify(row)[0]
+    title = _CONTENT_TITLE_SEPARATOR.split(row.get("title") or "", maxsplit=1)[0]
+    if _VIDEO_GAME_TITLE.search(title):
+        primary = "gaming"
+    elif _CRAFT_TITLE.search(title):
+        primary = "play"
+    elif _LESSON_TITLE.search(title):
+        primary = "educational"
+    elif _NUMBERED_EPISODE.search(title):
+        primary = "narrative"
+
+    memberships = [primary] if primary else []
+    if _HOW_TO_TITLE.search(title) and primary not in {"gaming", "play", "educational"}:
+        primary = primary or "educational"
+        memberships.append("educational")
+
+    return primary, tuple(memberships)
+
+
 def unescape(s):
     return (s or "").replace("\\n", "\n")
 
