@@ -112,18 +112,20 @@ LIVE_RUNNING = {"queued", "lookup", "download", "measure"}
 
 
 @functools.cache
-def load_classifier() -> Callable[[dict[str, str]], str | None]:
-    """v2's keyword classifier (`pipeline/63_classify_categories.py`, unchanged): title, then
-    tags, then description; None when no keyword fires."""
+def load_classifier() -> Callable[[dict[str, str]], tuple[str | None, tuple[str, ...]]]:
+    """Return the primary category and all supported memberships in dataset spelling."""
     path = PIPELINE_DIR / "63_classify_categories.py"
     spec = importlib.util.spec_from_file_location("classify_categories", path)
     assert spec and spec.loader
     module: Any = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
 
-    def classify(row: dict[str, str]) -> str | None:
-        category = module.classify(row)[0]
-        return CATEGORY_NAMES[category] if category else None
+    def classify(row: dict[str, str]) -> tuple[str | None, tuple[str, ...]]:
+        primary, memberships = module.classify_memberships(row)
+        return (
+            CATEGORY_NAMES[primary] if primary else None,
+            tuple(CATEGORY_NAMES[key] for key in memberships),
+        )
 
     return classify
 
@@ -172,7 +174,7 @@ class Collector:
         api: DataApi,
         pipeline: Pipeline,
         is_short: Callable[[str], bool | None],
-        classify: Callable[[dict[str, str]], str | None],
+        classify: Callable[[dict[str, str]], tuple[str | None, tuple[str, ...]]],
         probe_block: Callable[[str], bool],
         clock: Callable[[], float] = time.time,
         rng: random.Random | None = None,
@@ -668,9 +670,12 @@ class Collector:
             upload = self.store.upload(video_id)
             if upload is None or not upload.complete():
                 continue
+            category, categories = self.classify_upload(upload)
             with self.store.transaction():
                 self.store.db.execute(
-                    "UPDATE collected SET added_at = ? WHERE video_id = ?", (utc(now), video_id)
+                    "UPDATE collected SET added_at = ?, category = ?, categories = ? "
+                    "WHERE video_id = ?",
+                    (utc(now), category, ",".join(categories), video_id),
                 )
                 self.store.set_state(video_id, "collected")
             added += 1
@@ -958,9 +963,7 @@ class Collector:
                 self.keep_clip(upload.id, work)
             if all(features.get(k) is None for k in scoring.FEATURES):
                 raise AnalysisError("failed", "measured no feature values")
-            category = self.classify(
-                {"title": upload.title, "tag": upload.tags, "desc": upload.description}
-            )
+            category, categories = self.classify_upload(upload)
         except AnalysisError as exc:
             self.failed(upload, now, str(exc), self.keep_logs(upload.id, work, now))
             return
@@ -980,6 +983,7 @@ class Collector:
                 features,
                 0.0,  # no cut-off under rule v2: the year files leave it blank
                 {**self.s.provenance, "measured_by": source},
+                categories=categories,
             )
             self.store.set_state(upload.id, "collected" if complete else "measured",
                                  online_at=now, score=self.score(features))  # fmt: skip
@@ -993,6 +997,11 @@ class Collector:
             return
         self.export()
         log.info("Added %s (%s, %s)", upload.id, category or "no category", upload.title[:60])
+
+    def classify_upload(self, upload: Upload) -> tuple[str | None, tuple[str, ...]]:
+        return self.classify(
+            {"title": upload.title, "tag": upload.tags, "desc": upload.description}
+        )
 
     def failed(
         self, upload: Upload, now: float, message: str, log_file: Path | None, probe: bool = True
@@ -1257,6 +1266,7 @@ COLUMNS = (
     "video_id", "title", "channel_id", "channel_title", "category", "published_at",
     "duration_s", *scoring.FEATURES, "added_at", "r", "cutoff", "pick", "rule_version",
     "measured_by", "ytdlp_version", "ffmpeg_version", "pipeline_commit", "cache_version",
+    "categories",
 )  # fmt: skip
 
 
@@ -1284,6 +1294,7 @@ def export(
             "channel_id": row["channel_id"],
             "channel_title": row["channel_title"],
             "category": row["category"] or "",
+            "categories": row["categories"],
             "published_at": row["published_at"][:10],
             "duration_s": row["duration_s"] if row["duration_s"] is not None else "",
             "added_at": row["added_at"],

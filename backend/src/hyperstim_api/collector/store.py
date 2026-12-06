@@ -78,7 +78,8 @@ CREATE TABLE IF NOT EXISTS collected (
     category TEXT,                     -- None: no keyword placed it
     features TEXT NOT NULL,            -- JSON: the 12 raw values
     cutoff REAL NOT NULL,              -- the cut-off when it was picked (rule v1; 0 under v2)
-    provenance TEXT NOT NULL           -- JSON
+    provenance TEXT NOT NULL,          -- JSON
+    categories TEXT NOT NULL DEFAULT '' -- comma-separated dataset category names
 );
 CREATE TABLE IF NOT EXISTS removed (
     video_id TEXT PRIMARY KEY,
@@ -134,6 +135,7 @@ ADDED_COLUMNS = {
         "named_at": "TEXT",
     },
     "attempts": {"explore": "INTEGER NOT NULL DEFAULT 0"},
+    "collected": {"categories": "TEXT NOT NULL DEFAULT ''"},
     "uploads": {
         "unsure": "INTEGER NOT NULL DEFAULT 0",
         "api_failures": "INTEGER NOT NULL DEFAULT 0",
@@ -746,10 +748,21 @@ class Store:
         features: dict[str, float | None],
         cutoff: float,
         provenance: dict[str, object],
+        categories: tuple[str, ...] = (),
     ) -> None:
         self.db.execute(
-            "INSERT OR REPLACE INTO collected VALUES (?, ?, ?, ?, ?, ?)",
-            (video_id, added_at, category, json.dumps(features), cutoff, json.dumps(provenance)),
+            "INSERT OR REPLACE INTO collected "
+            "(video_id, added_at, category, features, cutoff, provenance, categories) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?)",
+            (
+                video_id,
+                added_at,
+                category,
+                json.dumps(features),
+                cutoff,
+                json.dumps(provenance),
+                ",".join(categories),
+            ),
         )
 
     def collected_rows(self) -> list[sqlite3.Row]:
