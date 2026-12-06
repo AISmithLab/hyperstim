@@ -32,19 +32,21 @@ cp "${files[@]}" "$snapshot/"
 "${git[@]}" fetch --quiet origin main
 "${git[@]}" checkout --quiet -B main origin/main
 
-# The changelog's days after the newest one committed: their added and removed videos and new
-# channels, and the first and last of them (columns found by name).
+# The changelog's days after the newest one committed: their added and removed videos and
+# channels, and the first and last of them (columns found by name; an older changelog has no
+# removed_ch, which then counts 0).
 newest="$("${git[@]}" show "HEAD:$DEST/CHANGELOG.tsv" 2>/dev/null |
   awk -F'\t' 'NR > 1 && $1 > day { day = $1 } END { print day }')" || true
-read -r days added removed new_channels first last < <(
+read -r days added removed new_channels removed_channels first last < <(
   awk -F'\t' -v after="$newest" '
     NR == 1 { for (i = 1; i <= NF; i++) col[$i] = i; next }
     $1 > after {
       n++; a += $col["added_v"]; r += $col["removed_v"]; c += $col["new_ch"]
+      if ("removed_ch" in col) rc += $col["removed_ch"]
       if (first == "" || $1 < first) first = $1
       if ($1 > last) last = $1
     }
-    END { print n + 0, a + 0, r + 0, c + 0, first, last }' "$snapshot/CHANGELOG.tsv" 2>/dev/null ||
+    END { print n + 0, a + 0, r + 0, c + 0, rc + 0, first, last }' "$snapshot/CHANGELOG.tsv" 2>/dev/null ||
     echo 0
 )
 [ "${days:-0}" -gt 0 ] || exit 0
@@ -59,10 +61,19 @@ here="$(cd "$(dirname "$0")/.." && pwd)"
 "${git[@]}" add -- "$DEST"
 "${git[@]}" diff --cached --quiet && exit 0
 
-plural() { [ "$1" = 1 ] && echo "$1 $2" || echo "$1 ${2}s"; }
-subject="data: Add $(plural "$added" video)"
-[ "$new_channels" -gt 0 ] && subject+=" and $(plural "$new_channels" channel)"
-[ "$removed" -gt 0 ] && subject+=", remove $removed"
+# "Videos +91 −401, channels +2 −15": each count next to its noun, the zeros left out.
+change() {
+  local part=""
+  [ "$2" -gt 0 ] && part+=" +$2"
+  [ "$3" -gt 0 ] && part+=" −$3"
+  [ -n "$part" ] && echo "$1$part"
+  return 0
+}
+videos="$(change videos "$added" "$removed")"
+channels="$(change channels "$new_channels" "$removed_channels")"
+changes="$videos${videos:+${channels:+, }}$channels"
+changes="${changes:-no videos or channels added or removed}"
+subject="data: ${changes^}"
 if [ "$first" = "$last" ]; then subject+=" ($last)"; else subject+=" ($first to $last)"; fi
 "${git[@]}" commit --quiet -m "$subject"
 

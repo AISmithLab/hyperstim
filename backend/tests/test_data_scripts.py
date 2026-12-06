@@ -90,7 +90,7 @@ def test_the_next_daily_commit_brings_a_new_layout_and_redraws_the_chart(
     )
     out = subprocess.run([str(COMMIT_DATA), str(clone), str(source)], check=True,
                          capture_output=True, text=True).stdout  # fmt: skip
-    assert out.strip() == "data: Add 135 videos and 3 channels (2026-10-30)"
+    assert out.strip() == "data: Videos +135, channels +3 (2026-10-30)"
     dest = "HEAD:backend/data/collected/"
     assert "ch_yr_med" in git(clone, "show", dest + "CHANGELOG.tsv").splitlines()[0]
     assert "per_year" in git(clone, "show", dest + "excluded-channels.tsv")
@@ -111,7 +111,7 @@ def test_the_daily_commit_reads_the_held_channels_layout(tmp_path: Path, clone: 
     ))  # fmt: skip
     out = subprocess.run([str(COMMIT_DATA), str(clone), str(source)], check=True,
                          capture_output=True, text=True).stdout  # fmt: skip
-    assert out.strip() == "data: Add 135 videos and 3 channels (2026-10-30)"
+    assert out.strip() == "data: Videos +135, channels +3 (2026-10-30)"
     assert "16,860 videos" in git(clone, "show", "HEAD:backend/data/collected/growth.svg")
 
 
@@ -139,13 +139,44 @@ def commit(clone: Path, source: Path) -> str:
 def test_the_commit_message_is_the_new_days_rows(tmp_path: Path, clone: Path) -> None:
     source = collected(tmp_path)
     assert commit(clone, source) == (
-        "data: Add 423 videos and 46 channels, remove 73 (2026-10-26 to 2026-10-29)"
+        "data: Videos +423 −73, channels +46 (2026-10-26 to 2026-10-29)"
     )
     (source / "CHANGELOG.tsv").write_text(
         HEADER + line("2026-10-30", 16727, 591, 2, 0, 3) + CHANGELOG.removeprefix(HEADER)
     )
     (source / "2026.tsv").write_text("video_id\nabc\ndef\nghi\nnext-day\n")
-    assert commit(clone, source) == "data: Add 2 videos and 3 channels (2026-10-30)"
+    assert commit(clone, source) == "data: Videos +2, channels +3 (2026-10-30)"
+
+
+def test_the_commit_message_names_what_each_count_counts(tmp_path: Path, clone: Path) -> None:
+    # The layout with removed_ch: channels taken out are in the message too, each count next to
+    # its noun, and the zeros left out.
+    from hyperstim_api.collector.collector import CHANGELOG_COLUMNS
+
+    def changelog(*rows: dict[str, str]) -> str:
+        return (
+            "\t".join(CHANGELOG_COLUMNS)
+            + "\n"
+            + "".join("\t".join(r.get(c, "0") for c in CHANGELOG_COLUMNS) + "\n" for r in rows)
+        )
+
+    days = [
+        {"date": "2026-12-02", "added_v": "91", "removed_v": "401", "new_ch": "2",
+         "removed_ch": "15"},
+        {"date": "2026-12-03", "removed_v": "4", "removed_ch": "1"},
+        {"date": "2026-12-04"},
+    ]  # fmt: skip
+    source = collected(tmp_path)
+    subjects = []
+    for n in range(1, len(days) + 1):
+        (source / "CHANGELOG.tsv").write_text(changelog(*reversed(days[:n])))
+        (source / "2026.tsv").write_text(f"video_id\n{n}\n")
+        subjects.append(commit(clone, source))
+    assert subjects == [
+        "data: Videos +91 −401, channels +2 −15 (2026-12-02)",
+        "data: Videos −4, channels −1 (2026-12-03)",
+        "data: No videos or channels added or removed (2026-12-04)",
+    ]
 
 
 def test_nothing_is_committed_without_a_new_day(tmp_path: Path, clone: Path) -> None:

@@ -28,7 +28,7 @@ def test_well_formed_messages_pass(tmp_path: Path) -> None:
         tmp_path,
         "feat: Add the compare page (plan 008)",
         "fix!: Move the rankings page\n\nBREAKING CHANGE: old links stop working.",
-        "data: Add 2 videos and 3 channels (2026-10-30)",
+        "data: Videos +2 −1, channels +3 (2026-10-30)",
     )
     assert result.returncode == 0, result.stderr
 
