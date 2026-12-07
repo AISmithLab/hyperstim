@@ -91,7 +91,13 @@ export default function Slot({
         <LiveAnalysis id={id} onDone={result.retry} announce={announce} compact />
       ) : (
         <div className="rounded-2xl bg-sky p-4 text-center sm:p-5">
-          <p>{missing ? `We couldn’t find this ${noun}.` : `We couldn’t load this ${noun}.`}</p>
+          <p>
+            {status === 404
+              ? "This channel isn’t in our dataset yet." // a channel ID we don't have: the same words as elsewhere
+              : missing
+                ? `We couldn’t find this ${noun}.`
+                : `We couldn’t load this ${noun}.`}
+          </p>
           {!missing && (
             <button type="button" onClick={result.retry} className={`mt-3 ${OUTLINED_BUTTON} text-sm`}>
               Try again

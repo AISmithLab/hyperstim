@@ -370,7 +370,7 @@ describe("ChannelPage", () => {
   it("says when the channel isn't in the dataset", async () => {
     vi.mocked(getChannel).mockRejectedValue(new ApiError(404, "Channel not found"));
     const { container } = open(ID);
-    expect(await screen.findByText("This channel isn’t in our dataset.")).toBeInTheDocument();
+    expect(await screen.findByText("This channel isn’t in our dataset yet.")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Check a video/ })).toHaveAttribute("href", "/");
     expect(container.querySelector("img[data-kid]")).toHaveAttribute("src", "/images/kid_2.webp");
   });

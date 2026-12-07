@@ -366,7 +366,12 @@ export default function Picker({
           {!expanded && message && <p className="px-3 py-2 text-sm text-ink">{message}</p>}
         </div>
       </div>
-      <p id={`${id}-hint`} aria-live="polite" className={`mt-2 text-sm ${lookup ? "font-semibold text-navy" : "text-ink"}`}>
+      {/* A lookup's state or answer sits in a small message box, apart from the field (STYLE.md, Compare picker). */}
+      <p
+        id={`${id}-hint`}
+        aria-live="polite"
+        className={`text-sm text-ink ${lookup ? "mt-4 rounded-2xl bg-sky px-4 py-3" : "mt-2"}`}
+      >
         {lookup ?? text.hint}
       </p>
       <p aria-live="polite" className="sr-only">

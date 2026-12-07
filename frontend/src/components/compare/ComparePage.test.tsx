@@ -339,6 +339,8 @@ describe("ComparePage", () => {
         "Faraway Friends isn’t in our dataset yet. Checking a whole channel is coming soon. For now, pick a channel from our dataset.",
       ),
     ).toBeInTheDocument();
+    // In its message box it still describes the field, so screen readers hear it with the field.
+    expect(box).toHaveAccessibleDescription(/^Faraway Friends isn’t in our dataset yet\./);
     expect(url.push).not.toHaveBeenCalled();
 
     vi.mocked(lookupChannel).mockRejectedValueOnce(new ApiError(429, "limit"));
@@ -508,6 +510,12 @@ describe("ComparePage", () => {
     open(`view=channels&a=${CHANNEL_A}&b=${CHANNEL_B}`);
     await screen.findByText(/as stimulating as each other/);
     await expectNoAxeViolations();
+  });
+
+  it("says a channel ID we don't have isn't in the dataset yet, as the other pages do", async () => {
+    open(`view=channels&a=${CHANNEL_A}&b=UC${"z".repeat(22)}`); // unknown IDs answer 404
+    expect(await screen.findByText("This channel isn’t in our dataset yet.")).toBeInTheDocument();
+    expect(screen.queryByText("We couldn’t find this channel.")).toBeNull();
   });
 
   it("has no accessibility violations while checking a video, and on slot errors", async () => {

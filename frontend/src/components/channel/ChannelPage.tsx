@@ -46,7 +46,7 @@ function ChannelDetails({ id }: { id: string }) {
   if (channel.status === "error") {
     return channel.error instanceof ApiError && channel.error.status === 404 ? (
       <KidMessage heading={HEADING}>
-        <p>This channel isn’t in our dataset.</p>
+        <p>This channel isn’t in our dataset yet.</p>
         <div className="mt-2">
           <CheckAnother label="Check a video" />
         </div>

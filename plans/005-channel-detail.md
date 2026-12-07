@@ -138,7 +138,7 @@ DOM order: header → score panel → over-years section → footer.
 
 - Loading: skeletons for the name, the panel (as on the video page) and a grey chart box; `aria-busy`, sr-only "Loading channel…".
 - No `id` or not a channel ID (`UC` + 22 characters): message box, "That doesn’t look like a channel link.", "Check a video →" to `/`.
-- Not in the dataset (404): `kid_2` above the message box (hidden below `md`, 001): "This channel isn’t in our dataset." + "Check a video →". (Also reached from a live-analyzed video whose channel isn't in the dataset.)
+- Not in the dataset (404): `kid_2` above the message box (hidden below `md`, 001): "This channel isn’t in our dataset yet." + "Check a video →" _(human decision, 2026-12-07: the same words wherever a channel isn't in our dataset, as the rankings and compare say)_. (Also reached from a live-analyzed video whose channel isn't in the dataset.)
 - Error: message box + "Try again", as on the other pages.
 
 ### Copy
@@ -164,7 +164,7 @@ DOM order: header → score panel → over-years section → footer.
 | Video panel | {title} · {Sep 6, 2024} · {Overall} + meter (or No cuts / No sound / Not measured) · Video details → · Close |
 | sr-only table caption | {Channel name}’s videos over the years |
 | sr-only table columns | Published · Video · {Overall / measurement name} |
-| Not in dataset | This channel isn’t in our dataset. |
+| Not in dataset | This channel isn’t in our dataset yet. _(human decision, 2026-12-07)_ |
 | Error | We couldn’t load this channel. |
 
 ## API contract (frontend `api.ts` ↔ backend)
@@ -204,6 +204,7 @@ At most 60 videos per channel (~40 KB), so no paging. Thumbnails are built from 
 7. **Panel scroll** (2026-10-28). `VideoPanel` scrolls to the middle of the screen, also upward (the browser stops at the page's ends); `STYLE.md` (Video panel); tests that opening the panel scrolls it to the center, down or up.
 8. **Panel layout and playing** (2026-10-28). The title link and × replacing the links line; the playing layout and the player's size; the grow and the scroll in one motion (`grow` in `video/grow.ts` slides several elements); the shrink button; `STYLE.md` (Video panel); tests (the title links to the video page, × closes the panel and returns focus to the thumbnail, Play shows the player under the text with the shrink button, shrink removes the player and focuses the play button, playing centres the panel).
 9. **Review.** Recordings at 360, 768 and 1280 px, screenshots at 1280 × 800 and 1920 × 1080 while playing; reduced motion; keyboard-only. Stop for review.
+10. **“yet”** (2026-12-07, with plan 008 step 9). Not in the dataset: “This channel isn’t in our dataset yet.” Component test updated.
 
 ## Review decisions
 
