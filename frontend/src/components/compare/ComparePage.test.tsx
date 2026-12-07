@@ -170,6 +170,7 @@ describe("ComparePage", () => {
   it("starts with two empty pickers and a way into the rankings", () => {
     open();
     expect(screen.getByRole("heading", { level: 1, name: "Compare" })).toBeInTheDocument();
+    expect(screen.getByText("Put two videos side by side and see which is more stimulating, and how.")).toBeInTheDocument();
     expect(screen.getAllByRole("combobox", { name: "Video name or video link" })).toHaveLength(2);
     expect(screen.getByRole("link", { name: /Browse the rankings/ })).toHaveAttribute("href", "/rankings?view=videos");
   });
@@ -180,6 +181,7 @@ describe("ComparePage", () => {
     const options = within(screen.getByRole("group", { name: "Compare" })).getAllByRole("button");
     expect(options.map((b) => b.textContent)).toEqual(["Channels", "Videos"]);
     expect(options[0]).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByText("Put two channels side by side and see which is more stimulating, and how.")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Browse the rankings/ })).toHaveAttribute("href", "/rankings?view=channels");
   });
 
@@ -401,7 +403,7 @@ describe("ComparePage", () => {
     const slot = screen.getByRole("region", { name: "Video B" });
     await waitFor(() => expect(within(slot).getByRole("progressbar")).toHaveAttribute("aria-valuenow", "30"));
     // No comparison until both are scored; A stays usable.
-    expect(screen.queryByText(/more stimulating/)).toBeNull();
+    expect(screen.queryByText(/more stimulating overall|as stimulating as each other/)).toBeNull();
     expect(screen.getByText("Turbo Trucks")).toBeInTheDocument();
   });
 

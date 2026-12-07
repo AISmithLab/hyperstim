@@ -18,8 +18,8 @@ import { parseState, type CompareState, type Side, type View } from "./state";
 
 const CONTAINER = "mx-auto max-w-6xl px-4 pt-8 sm:px-6 md:pt-12 lg:px-8";
 const INTRO: Record<View, string> = {
-  videos: "Put two videos side by side and see where their production differs.",
-  channels: "Put two channels side by side and see where their production differs.",
+  videos: "Put two videos side by side and see which is more stimulating, and how.",
+  channels: "Put two channels side by side and see which is more stimulating, and how.",
 };
 
 function useItem(view: View, id: string) {

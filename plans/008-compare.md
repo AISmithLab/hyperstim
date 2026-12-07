@@ -76,7 +76,7 @@ DOM order: H1 + intro → view control → slot A → “vs.” → slot B → s
 │ HyperStim?                                      Home  Rankings  Compare  How it works  About │
 ├────────────────────────────────────────────────────────────────────────────────────────────┤
 │  Compare                                                                                   │
-│  Put two videos side by side and see where their production differs.     {kid, two cards} │
+│  Put two videos side by side and see which is more stimulating, and how. {kid, two cards} │
 │  ( Channels | Videos )                                                    {sits on edge}  │
 │  ╭─ card ──────────────────────────────────────────────────────────────────────────────╮  │
 │  │  (A)                            ×           (B)                            ×         │  │
@@ -161,7 +161,7 @@ DOM order: H1 + intro → view control → slot A → “vs.” → slot B → s
 | `<title>` | Compare - HyperStim? · once both are loaded: {A} vs {B} - HyperStim? |
 | Meta description | Is one kids’ video or channel more overstimulating than another? Put two side by side and see how their scene changes, colors, and sounds differ. _(human decision, 2026-10-29; plan 011, Page descriptions)_ |
 | H1 | Compare |
-| Intro | Videos: Put two videos side by side and see where their production differs. · Channels: Put two channels side by side and see where their production differs. |
+| Intro | Videos: Put two videos side by side and see which is more stimulating, and how. · Channels: Put two channels side by side and see which is more stimulating, and how. _(human decision, 2026-12-07: centered on stimulation, not production, for coherence)_ |
 | View control `aria-label` | Compare · Channels · Videos _(human decision, 2026-11-29: channel scores tell parents more than single videos)_ |
 | Slot heading (sr-only H2) | Video A / Video B · Channel A / Channel B |
 | Picker label | Videos: Video name or video link · Channels: Channel name or channel link |
@@ -277,6 +277,7 @@ The frontend is built against mock data, then reviewed. There is no backend step
 - Desktop, picking and phone sketches: × at each slot's top right, “vs.” between the slots, linked titles, no scores in the suggestions, and the headlines and table in place of the bars (see **Decisions**: "vs.", the picker, a filled slot, what a comparison shows).
 - Desktop and phone sketches (2026-11-09): the summary reads “more stimulating” (see **Copy**).
 - Desktop and phone sketches (2026-11-29): the view control reads ( Channels | Videos ), Channels the default (see **Decisions**, Channels or videos).
+- Desktop sketch (2026-12-07): the intro reads “which is more stimulating, and how” (see **Copy**, Intro).
 - Desktop and phone sketches: headlines in 0–100 values, the table in two columns from `lg`, the headline rows highlighted (see **Decisions**, what a comparison shows).
 
 ## Open questions
