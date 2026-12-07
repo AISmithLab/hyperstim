@@ -39,7 +39,7 @@ export default function CheckVideoForm({ className = "" }: { className?: string 
       <label htmlFor={`${id}-input`} className="block font-semibold text-navy">
         YouTube link or video ID
       </label>
-      <div className="mt-2 flex flex-col gap-3 md:flex-row">
+      <div className="mt-2 flex gap-3">
         <input
           ref={input}
           id={`${id}-input`}
@@ -47,7 +47,7 @@ export default function CheckVideoForm({ className = "" }: { className?: string 
           inputMode="url"
           autoComplete="off"
           spellCheck={false}
-          placeholder="https://www.youtube.com/watch?v=…"
+          placeholder="youtube.com/watch?v=…"
           value={value}
           onChange={(e) => {
             setValue(e.target.value);
@@ -55,13 +55,16 @@ export default function CheckVideoForm({ className = "" }: { className?: string 
           }}
           aria-invalid={error ? true : undefined}
           aria-describedby={`${id}-error`}
-          className="h-12 w-full min-w-0 rounded-full border-2 border-navy bg-white px-5 text-navy placeholder:text-ink/70 focus:shadow-[0_0_0_5px_var(--color-sunny)] focus:outline-none aria-invalid:border-error md:flex-1"
+          className="h-12 w-full min-w-0 flex-1 rounded-full border-2 border-navy bg-white px-4 text-navy placeholder:text-ink/70 focus:shadow-[0_0_0_5px_var(--color-sunny)] focus:outline-none aria-invalid:border-error md:px-5"
         />
         <button
           type="submit"
-          className="h-12 shrink-0 rounded-full bg-primary px-6 font-bold text-white hover:bg-navy"
+          aria-label="Check video"
+          className="h-12 w-12 shrink-0 rounded-full bg-primary font-bold text-white hover:bg-navy md:w-auto md:px-6"
         >
-          Check video <span aria-hidden="true">→</span>
+          {/* Only the arrow on phones, so the field has room (plan 002). */}
+          <span className="hidden md:inline">Check </span>
+          <span aria-hidden="true">→</span>
         </button>
       </div>
       {/* Always there (a live region), but takes no room until there's an error. */}

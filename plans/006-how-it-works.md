@@ -117,7 +117,7 @@ In the second box, one channel's uploads are small rectangles stacked by year, u
 │  ╭─ (1) Paste a link ───────────────────────────────────────────────_kid lies here_──╮    │
 │  │  one sentence                         ┌─ butter ───────────────────────────────┐   │    │
 │  │                                       │ YouTube link or video ID               │   │    │
-│  │                                       │ [https://www.youtube… ] (Check video →)│   │    │
+│  │                                       │ [youtube.com/watch?v=…      ] (Check →)│   │    │
 │  │                                       └────────────────────────────────────────┘   │    │
 │  ╰────────────────────────────────────────────────────────────────────────────────────╯    │
 │  ╭─ (2) We measure 12 things ─────────────────────────────────────────────────────────╮    │
@@ -167,7 +167,7 @@ In the second box, one channel's uploads are small rectangles stacked by year, u
 
 ### Elements
 
-- **Check field** (shared): the home page's form (label, input, "Check video →", hint, error) moves into `CheckVideoForm`, used by the home card and step ①. Same validation, errors and navigation to the video page. A link pasted before the page's script ran is kept (2026-11-11, plan 012: it stayed in the field, but Check said to paste one first).
+- **Check field** (shared): the home page's form (label, input, button, hint, error) moves into `CheckVideoForm`, used by the home card and step ①. Same validation, errors and navigation to the video page. A link pasted before the page's script ran is kept (2026-11-11, plan 012: it stayed in the field, but Check said to paste one first).
 - **Step headings** (**new**): steps ①–④ are section cards whose H2 starts with a `sunny` number circle (`size-9`, `font-hand`, `aria-hidden`), with sr-only "Step 1: " in the H2 text. The questions panel has a plain H2.
 - **Timeline and measurement list** (**new**): diagram F and the list under it (see **Diagrams**). Each measurement has an anchor (`#rapid-cutting`, …), so other pages can link to it; where it lands is under **Decisions** (Measurement popovers link here). The marker number appears in both the diagram and the list, `aria-hidden` in the list (screen readers get the list alone).
 - **Accordion** (**new**): native `<details>`/`<summary>`, so there's no JavaScript.
@@ -194,7 +194,7 @@ Final text for every string on the page goes in a table here, as in plans 002/00
 |---|---|
 | H2 | ① Paste a link |
 | Lead | Paste any YouTube video. _(human decision, 2026-11-23: the live analysis no longer requires made for kids, plan 004)_ |
-| Check field | As on the home page (plan 002): “YouTube link or video ID”, “Check video →” and its two errors; no length hint _(human decision, 2026-10-26: its 15-minute limit had nothing behind it; a check takes about the same time for any length, since only a 5-minute clip is measured)_. |
+| Check field | As on the home page (plan 002): “YouTube link or video ID”, “Check →” (only “→” below `md`; accessible name “Check video”), placeholder “youtube.com/watch?v=…” _(human decision, 2026-12-07, plan 002: more room for the field)_ and its two errors; no length hint _(human decision, 2026-10-26: its 15-minute limit had nothing behind it; a check takes about the same time for any length, since only a 5-minute clip is measured)_. |
 
 **② We measure 12 things**
 
@@ -301,6 +301,7 @@ The list shows the existing one-line descriptions (plan 004).
 - The phone sketch below **Layout** has no kid under the H1 (2026-10-16; see **Decisions**, Art).
 - Diagram C's sketch reads “less stimulating” / “more stimulating” and “74 of every 100 videos are less stimulating” (2026-11-09; see **Diagrams**, C).
 - Diagram E's sketch lists “✓ not a compilation” among the checks (2026-11-18; see **Diagrams**, E, Box 3).
+- Step ①'s sketch shows the button as “Check →” and the placeholder “youtube.com/watch?v=…” (2026-12-07, plan 002; see **Copy**, Check field).
 
 ## Open questions
 

@@ -13,6 +13,18 @@ beforeEach(() => push.mockReset());
 
 // Empty submit, an invalid link and a valid youtu.be link are covered by CheckVideoCard.test.tsx.
 describe("CheckVideoForm", () => {
+  it("shows a short example link, so it fits the phone-width field", () => {
+    render(<CheckVideoForm />);
+    expect(screen.getByRole("textbox")).toHaveAttribute("placeholder", "youtube.com/watch?v=…");
+  });
+
+  it("shows “Check →” from md and only the arrow below it, always named “Check video”", () => {
+    render(<CheckVideoForm />);
+    const button = screen.getByRole("button", { name: "Check video" });
+    expect(screen.getByText("Check")).toHaveClass("hidden", "md:inline");
+    expect(button).toHaveClass("w-12", "md:w-auto");
+  });
+
   it("clears the error as soon as the visitor types again", async () => {
     const user = userEvent.setup();
     render(<CheckVideoForm />);

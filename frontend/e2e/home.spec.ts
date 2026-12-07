@@ -86,6 +86,21 @@ test.describe("home", () => {
     await expect(page.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "true");
   });
 
+  test("on a phone the check button shows only its arrow, beside the field", async ({ page }) => {
+    await page.setViewportSize({ width: 360, height: 740 });
+    await page.goto("/");
+    const button = page.getByRole("button", { name: "Check video" });
+    await expect(button).toHaveText("→", { useInnerText: true });
+    // Measured together, once the page has settled (the hero's numbers load above them).
+    const [field, box] = await page.evaluate(() => {
+      const rect = (el: Element | null) => el!.getBoundingClientRect().toJSON() as DOMRect;
+      const input = document.querySelector('input[inputmode="url"]');
+      return [rect(input), rect(input!.parentElement!.querySelector("button"))];
+    });
+    expect(Math.abs(box.y - field.y)).toBeLessThan(2);
+    expect(box.x).toBeGreaterThan(field.x + field.width);
+  });
+
   test("the hero counts the dataset", async ({ page }) => {
     await page.goto("/");
     // The numbers count up; wait for the final ones.
