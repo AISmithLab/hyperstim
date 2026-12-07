@@ -1,6 +1,6 @@
 import { leastStimulatingVideo, topChannels, topVideos } from "./api";
 import type { Page } from "@playwright/test";
-import { expect, isPhone, tabTo, test } from "./fixtures";
+import { expect, expectNoAxeViolations, isPhone, tabTo, test } from "./fixtures";
 
 /** The ranked list: a table on wider screens, a list on phones. */
 function results(page: Page, kind: "Videos" | "Channels" = "Videos") {
@@ -114,6 +114,32 @@ test.describe("rankings", () => {
     await expect(first).toHaveAccessibleName(channel.name);
     await first.click();
     await expect(page.getByRole("heading", { level: 1, name: channel.name })).toBeVisible();
+  });
+
+  test("a video link in Channels switches to the video rankings by keyboard and shows its row", async ({ page, request }) => {
+    const [video] = await topVideos(request);
+    await page.goto("/rankings/?view=channels");
+    // Once the list is in, the page has its script: text filled in before would be lost.
+    await expect(results(page, "Channels").getByRole("link").first()).toBeVisible();
+    const search = page.getByRole("searchbox", { name: "Search channels" });
+    await search.fill(`https://youtu.be/${video.id}`);
+    await expect(page.getByText("That’s a video link.")).toBeVisible();
+    await tabTo(page, page.getByRole("button", { name: "Switch to video rankings" }));
+    await page.keyboard.press("Enter");
+    await expect(page).toHaveURL(new RegExp(`view=videos&q=${video.id}`));
+    await expect(page.getByRole("searchbox", { name: "Search videos" })).toHaveValue(`https://youtu.be/${video.id}`);
+    await expect(results(page).getByRole("link", { name: video.title, exact: true })).toBeVisible();
+  });
+
+  test("a video title in Channels says how many videos match, and switches to them", async ({ page, request }) => {
+    const [video] = await topVideos(request);
+    const title = video.title.replace(/\s+/g, " ");
+    await page.goto(`/rankings/?view=channels&q=${encodeURIComponent(title)}`);
+    await expect(page.getByText(/^No matching channels, but we found [\d,]+ matching videos?\.$/)).toBeVisible();
+    await expectNoAxeViolations(page);
+    await page.getByRole("button", { name: "Switch to video rankings" }).click();
+    await expect(page).toHaveURL(/view=videos/);
+    await expect(results(page).getByRole("link", { name: video.title, exact: true })).toBeVisible();
   });
 
   test("an older link to a video, without a view, still opens it among the videos", async ({ page, request }) => {

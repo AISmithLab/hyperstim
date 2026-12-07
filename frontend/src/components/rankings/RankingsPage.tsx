@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode, type RefObject } from "react";
 import ChannelName from "@/components/ChannelName";
 import Chip from "@/components/Chip";
 import MeasurementPicker from "@/components/MeasurementPicker";
@@ -28,10 +28,15 @@ import { MAX_QUERY, MAX_TEXT, PAGE_SIZE, parseState, serializeState, type Rankin
 const OUTLINED_BUTTON =
   "min-h-11 rounded-full border-2 border-navy px-5 font-semibold text-navy hover:bg-white";
 const MESSAGE_BOX = "mt-6 rounded-2xl bg-sky p-6 text-center";
+const TEXT_LINK =
+  "mt-1 inline-flex min-h-11 items-center font-bold text-navy underline decoration-2 underline-offset-4 hover:decoration-sunny";
 const FEATURE_KEYS = FEATURE_GROUPS.flatMap((g) => g.keys);
 
 /** What the search field says instead of a search: a message, or that a channel is being looked up. */
-type Notice = { kind: "message"; text: string } | { kind: "busy" } | null;
+type Notice = { kind: "message"; text: string; switchTo?: View } | { kind: "busy" } | null;
+
+/** Opens the other view, as its control does, carrying over what the search field holds. */
+type SwitchView = (view: View) => void;
 
 type Row = {
   key: string;
@@ -63,7 +68,10 @@ const formatCount = (n: number) => n.toLocaleString("en-US");
  */
 export type Pin = { asOf?: string };
 
-async function loadRows(state: RankingState, pin: Pin): Promise<ListResponse<Row>> {
+/** A page of rows; for a channel search that found none, how many videos match it. */
+type Rows = ListResponse<Row> & { videoMatches?: number };
+
+async function loadRows(state: RankingState, pin: Pin): Promise<Rows> {
   const search = parseSearch(state.q);
   const params = {
     sort: state.sort,
@@ -96,9 +104,17 @@ async function loadRows(state: RankingState, pin: Pin): Promise<ListResponse<Row
   }
   const { items, total, asOf } = await getChannels(params);
   pin.asOf ??= asOf;
+  // A video title typed in Channels (the default view): say how many videos match, so the
+  // visitor can switch (plan 007). Not counted as a search: the visitor didn't type it as one.
+  let videoMatches: number | undefined;
+  if (total === 0 && params.q && !isChannelId(params.q)) {
+    const videos = await getVideos({ ...params, offset: 0, limit: 1, counted: false }).catch(() => null);
+    videoMatches = videos?.total;
+  }
   return {
     total,
     asOf,
+    videoMatches,
     items: items.map((c) => ({
       key: c.id,
       rank: c.rank,
@@ -169,6 +185,14 @@ export default function RankingsPage() {
     update({ q: "" });
   };
   const message = notice?.kind === "message" ? notice.text : null;
+  // The search field carries its link or text over (it knows what the field holds); focus then
+  // moves to the results line once the other view's rows are in, as after a page change.
+  const switchRef = useRef<SwitchView | null>(null);
+  const switchView = (next: View) => {
+    focusResults.current = true;
+    if (switchRef.current) switchRef.current(next);
+    else update({ view: next });
+  };
 
   // A new column keeps the current order; the selected column's header flips it.
   const sortBy = (key: string) => update(key === sort ? { order: order === "desc" ? "asc" : "desc" } : { sort: key });
@@ -180,7 +204,14 @@ export default function RankingsPage() {
         aria-label="Rankings"
         className="relative mt-8 rounded-[2rem] border border-navy/15 bg-white px-4 py-8 sm:px-8 md:mt-0"
       >
-        <Controls state={state} update={update} onNotice={setNotice} clears={clears} onClear={clearSearch} />
+        <Controls
+          state={state}
+          update={update}
+          onNotice={setNotice}
+          clears={clears}
+          onClear={clearSearch}
+          switchRef={switchRef}
+        />
 
         <p role="status" className="sr-only">
           {notice?.kind === "busy" ? LOOKING_UP : result.status === "loading" ? "Loading rankings…" : ""}
@@ -192,6 +223,9 @@ export default function RankingsPage() {
         {message ? (
           <div className={MESSAGE_BOX}>
             <p aria-live="polite">{message}</p>
+            {notice?.kind === "message" && notice.switchTo && (
+              <SwitchLink view={notice.switchTo} onSwitch={switchView} />
+            )}
           </div>
         ) : result.status === "error" && !result.stale ? (
           <div className={MESSAGE_BOX}>
@@ -201,7 +235,7 @@ export default function RankingsPage() {
             </button>
           </div>
         ) : result.status === "success" && !result.stale && result.data.total === 0 ? (
-          <NoMatch state={state} />
+          <NoMatch state={state} videoMatches={result.data.videoMatches} onSwitch={switchView} />
         ) : (
           <div
             aria-busy={result.status !== "success" || result.stale || notice?.kind === "busy"}
@@ -305,14 +339,17 @@ function Controls({
   onNotice,
   clears,
   onClear,
+  switchRef,
 }: {
   state: RankingState;
   update: (change: Partial<RankingState>, how?: "push" | "replace") => void;
   onNotice: (notice: Notice) => void;
   clears: number;
   onClear: () => void;
+  switchRef: RefObject<SwitchView | null>;
 }) {
   const onSearch = useCallback((q: string) => update({ q }, "replace"), [update]);
+  const onSwitch = useCallback((view: View, q?: string) => update(q === undefined ? { view } : { view, q }), [update]);
   return (
     <div className="grid gap-4">
       {/* The view control comes first (above the search on phones); from `md` it sits on the right. */}
@@ -331,6 +368,8 @@ function Controls({
           onNotice={onNotice}
           clears={clears}
           onClear={onClear}
+          onSwitch={onSwitch}
+          switchRef={switchRef}
         />
       </div>
 
@@ -437,6 +476,8 @@ function SearchBox({
   onNotice,
   clears,
   onClear,
+  onSwitch,
+  switchRef,
 }: {
   value: string;
   view: View;
@@ -444,6 +485,9 @@ function SearchBox({
   onNotice: (notice: Notice) => void;
   clears: number;
   onClear: () => void;
+  /** Opens the other view, with this search if given (else the URL's stays). */
+  onSwitch: (view: View, q?: string) => void;
+  switchRef: RefObject<SwitchView | null>;
 }) {
   const [text, setText] = useState(value);
   const [seen, setSeen] = useState(value);
@@ -488,6 +532,7 @@ function SearchBox({
   const entry = readSearchInput(words);
   let target: string | null = null;
   let message: string | null = null;
+  let switchTo: View | undefined;
   let busy = false;
   if (parsed.error) message = parsed.error;
   else if (entry.kind === "empty") target = withFilters("");
@@ -495,9 +540,9 @@ function SearchBox({
   else if (entry.kind === "badLink") message = "That doesn’t look like a YouTube link or video ID.";
   else if (view === "videos") {
     if (entry.kind === "video") target = withFilters(entry.id);
-    else message = "That’s a channel link. Switch to Channels to find a channel.";
+    else [message, switchTo] = ["That’s a channel link.", "channels"];
   } else if (entry.kind === "video") {
-    message = "That’s a video link. To find a channel, paste a channel’s link or type its name.";
+    [message, switchTo] = ["That’s a video link.", "videos"];
   } else if (entry.kind === "channel") {
     target = withFilters(entry.id); // its ID is in the link: no lookup
   } else if (linkToFind !== words) {
@@ -511,8 +556,8 @@ function SearchBox({
   }
 
   useEffect(() => {
-    onNotice(message ? { kind: "message", text: message } : busy ? { kind: "busy" } : null);
-  }, [message, busy, onNotice]);
+    onNotice(message ? { kind: "message", text: message, switchTo } : busy ? { kind: "busy" } : null);
+  }, [message, switchTo, busy, onNotice]);
 
   const search = useCallback(
     (q: string) => {
@@ -527,6 +572,23 @@ function SearchBox({
     const timer = setTimeout(() => search(target), 300);
     return () => clearTimeout(timer);
   }, [target, latest, search]);
+
+  // The other view, as its control opens it, with the field's link or text. A video or channel ID
+  // link goes to the URL as its ID, as a search would send it; a handle link is looked up at once,
+  // as when pasted. Text the URL already has stays. Our own echo keeps the field as it is.
+  const switchView: SwitchView = (next) => {
+    if (parsed.error) return onSwitch(next);
+    if (entry.kind === "video" || entry.kind === "channel") {
+      const q = withFilters(entry.id);
+      setPending((sent) => [...sent, q]);
+      return onSwitch(next, q);
+    }
+    if (entry.kind === "channelPage" && next === "channels") setLinkToFind(words);
+    onSwitch(next);
+  };
+  useEffect(() => {
+    switchRef.current = switchView;
+  });
 
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -651,7 +713,16 @@ function Highlighted({ text, marks }: { text: string; marks: TokenSpan[] }) {
   return <>{parts}</>;
 }
 
-function NoMatch({ state }: { state: RankingState }) {
+function NoMatch({
+  state,
+  videoMatches,
+  onSwitch,
+}: {
+  state: RankingState;
+  /** For a channel search: how many videos match it (unknown if not asked or it failed). */
+  videoMatches?: number;
+  onSwitch: SwitchView;
+}) {
   const label = categoryLabel(state.category)?.toLowerCase();
   const things = `${label ? `${label} ` : ""}${VIEWS[state.view].noun}`;
   // A pasted link (searched by its ID) that isn't ranked: say why. With a category, the category may hide it.
@@ -661,7 +732,8 @@ function NoMatch({ state }: { state: RankingState }) {
   if (!words) {
     return <p className={MESSAGE_BOX}>{addedText ? `No ${filtered}.` : `No ${things} yet.`}</p>;
   }
-  // The search box's × clears the search, so each message has at most one action: here, the live check.
+  // The search box's × clears the search, so each message has at most one action: the live check, or
+  // the switch to the video rankings.
   return (
     <div className={MESSAGE_BOX}>
       {linked && state.view === "videos" ? (
@@ -673,12 +745,29 @@ function NoMatch({ state }: { state: RankingState }) {
         </>
       ) : linked ? (
         <UnrankedChannel id={words} />
+      ) : state.view === "channels" && videoMatches ? (
+        <>
+          <p>
+            No matching {things}, but we found {formatCount(videoMatches)} matching {label ? `${label} ` : ""}
+            {videoMatches === 1 ? "video" : "videos"}.
+          </p>
+          <SwitchLink view="videos" onSwitch={onSwitch} />
+        </>
       ) : (
         <p>
           No {filtered} match “{words}”.
         </p>
       )}
     </div>
+  );
+}
+
+/** Opens the other rankings, as the view control does: a quiet text link (STYLE.md, Text link). */
+function SwitchLink({ view, onSwitch }: { view: View; onSwitch: SwitchView }) {
+  return (
+    <button type="button" onClick={() => onSwitch(view)} className={TEXT_LINK}>
+      Switch to {view === "videos" ? "video" : "channel"} rankings&nbsp;<span aria-hidden="true">→</span>
+    </button>
   );
 }
 

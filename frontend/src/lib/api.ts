@@ -203,8 +203,11 @@ function listParams(params: Record<string, string | number | undefined>): Params
   );
 }
 
-export function getVideos(params: ListParams): Promise<ListResponse<RankedVideo>> {
-  return get("/api/videos", listParams(params));
+/** `counted: false` leaves the search out of the usage counts (plan 007: the rankings' count of
+ * videos matching a channel search that found nothing, which the visitor didn't type as one). */
+export function getVideos(params: ListParams & { counted?: boolean }): Promise<ListResponse<RankedVideo>> {
+  const { counted, ...rest } = params;
+  return get("/api/videos", listParams({ ...rest, counted: counted === false ? "false" : undefined }));
 }
 
 /** Channels with at least `minVideos` videos (default 1: every channel, plan 013). */

@@ -611,7 +611,8 @@ describe("RankingsPage", () => {
       const box = screen.getByRole("searchbox");
       await user.click(box);
       await user.paste("https://www.youtube.com/@CoComelon");
-      expect(await screen.findByText("That’s a channel link. Switch to Channels to find a channel.")).toBeInTheDocument();
+      expect(await screen.findByText("That’s a channel link.")).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: "Switch to channel rankings" })).toBeInTheDocument();
       expect(screen.queryByRole("table")).not.toBeInTheDocument();
       expect(lookupChannel).not.toHaveBeenCalled();
       await user.click(screen.getByRole("button", { name: "Clear search" }));
@@ -621,9 +622,102 @@ describe("RankingsPage", () => {
       await user.click(screen.getByRole("button", { name: "Channels" }));
       await user.click(box);
       await user.paste(`https://youtu.be/${VIDEO_ID}`);
+      expect(await screen.findByText("That’s a video link.")).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: "Switch to video rankings" })).toBeInTheDocument();
+    });
+
+    it("switches to the video rankings from a video link in Channels, as the view control does", async () => {
+      const user = userEvent.setup();
+      open("view=channels");
+      const box = screen.getByRole("searchbox", { name: "Search channels" });
+      await user.click(box);
+      await user.paste(`https://youtu.be/${VIDEO_ID}`);
+      await user.click(await screen.findByRole("button", { name: "Switch to video rankings" }));
+      // One history entry, as a click on Videos makes; the link goes to the URL as its ID.
+      expect(lastCall(url.push)).toBe(`/rankings?view=videos&q=${VIDEO_ID}`);
+      expect(screen.getByRole("searchbox", { name: "Search videos" })).toHaveValue(`https://youtu.be/${VIDEO_ID}`);
+      expect(screen.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "true");
+      expect(screen.queryByText("That’s a video link.")).not.toBeInTheDocument();
+      await waitFor(() => expect(lastCall(vi.mocked(getVideos))).toMatchObject({ q: VIDEO_ID }));
+    });
+
+    it("switches to the channel rankings from a handle link in Videos, and looks it up at once", async () => {
+      vi.mocked(lookupChannel).mockResolvedValue({ channelId: CHANNEL_ID, name: "Cocomelon", inDataset: true, videoCount: 40 });
+      const user = userEvent.setup();
+      open();
+      const box = screen.getByRole("searchbox", { name: "Search videos" });
+      await user.type(box, "youtube.com/@CoComelon");
+      expect(lookupChannel).not.toHaveBeenCalled();
+      await user.click(await screen.findByRole("button", { name: "Switch to channel rankings" }));
+      expect(lookupChannel).toHaveBeenCalledWith("youtube.com/@CoComelon");
+      await waitFor(() => expect(lastCall(url.replace)).toBe(`/rankings?view=channels&q=${CHANNEL_ID}`));
+      expect(screen.getByRole("searchbox", { name: "Search channels" })).toHaveValue("youtube.com/@CoComelon");
+    });
+
+    it("switches to the channel rankings from a channel-ID link in Videos", async () => {
+      const user = userEvent.setup();
+      open();
+      await user.type(screen.getByRole("searchbox"), `youtube.com/channel/${CHANNEL_ID}`);
+      await user.click(await screen.findByRole("button", { name: "Switch to channel rankings" }));
+      expect(lastCall(url.push)).toBe(`/rankings?view=channels&q=${CHANNEL_ID}`);
+      expect(lookupChannel).not.toHaveBeenCalled();
+    });
+  });
+
+  describe("a video title searched in Channels", () => {
+    const CHANNEL_ID = "UCbCmjCuTUZos6Inko4u57UQ";
+    const nothing = { items: [], total: 0, asOf: "2026-10-26T00:00:00Z" };
+
+    it("says how many videos match, without counting it as a search, and switches to them", async () => {
+      vi.mocked(getChannels).mockResolvedValue(nothing);
+      vi.mocked(getVideos).mockResolvedValue({ items: [], total: 46, asOf: nothing.asOf });
+      const user = userEvent.setup();
+      open("view=channels&q=five+little+ducks");
+      expect(await screen.findByText("No matching channels, but we found 46 matching videos.")).toBeInTheDocument();
+      expect(lastCall(vi.mocked(getVideos))).toMatchObject({ q: "five little ducks", offset: 0, limit: 1, counted: false });
+      await expectNoAxeViolations();
+
+      vi.mocked(getVideos).mockImplementation(list(video, 46));
+      await user.click(screen.getByRole("button", { name: "Switch to video rankings" }));
+      expect(lastCall(url.push)).toBe("/rankings?view=videos&q=five+little+ducks");
+      expect(screen.getByRole("searchbox", { name: "Search videos" })).toHaveValue("five little ducks");
+      expect(await screen.findByText(/^Showing 1–25 of 46 videos matching “five little ducks”/)).toBeInTheDocument();
+    });
+
+    it("names the category, and says one video", async () => {
+      vi.mocked(getChannels).mockResolvedValue(nothing);
+      vi.mocked(getVideos).mockResolvedValue({ items: [], total: 1, asOf: nothing.asOf });
+      open("view=channels&q=category%3Amusic+ducks");
       expect(
-        await screen.findByText("That’s a video link. To find a channel, paste a channel’s link or type its name."),
+        await screen.findByText("No matching music channels, but we found 1 matching music video."),
       ).toBeInTheDocument();
+      expect(lastCall(vi.mocked(getVideos))).toMatchObject({ q: "ducks", category: "music", counted: false });
+    });
+
+    it("says only that no channels match when no videos do either, or the count fails", async () => {
+      vi.mocked(getChannels).mockResolvedValue(nothing);
+      vi.mocked(getVideos).mockResolvedValue(nothing);
+      const { unmount } = open("view=channels&q=zzz");
+      expect(await screen.findByText("No channels match “zzz”.")).toBeInTheDocument();
+      expect(screen.queryByRole("button", { name: /Switch to/ })).not.toBeInTheDocument();
+      unmount();
+
+      vi.mocked(getVideos).mockRejectedValue(new Error("down"));
+      open("view=channels&q=zzz");
+      expect(await screen.findByText("No channels match “zzz”.")).toBeInTheDocument();
+    });
+
+    it("doesn't count videos when channels match, or for a channel ID", async () => {
+      const { unmount } = open("view=channels&q=tiny");
+      await screen.findByText(/^Showing 1–25 of 30 channels/);
+      expect(getVideos).not.toHaveBeenCalled();
+      unmount();
+
+      vi.mocked(getChannels).mockResolvedValue(nothing);
+      vi.mocked(lookupChannel).mockResolvedValue({ channelId: CHANNEL_ID, name: null, inDataset: false, videoCount: 0 });
+      open(`view=channels&q=${CHANNEL_ID}`);
+      await screen.findByText("This channel isn’t in our dataset yet.");
+      expect(getVideos).not.toHaveBeenCalled();
     });
   });
 

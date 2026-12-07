@@ -49,6 +49,30 @@ describe("api client", () => {
     expect(call()[0]).toBe("/api/videos?sort=score&order=desc&offset=0&limit=20");
   });
 
+  it("leaves a video count out of the usage counts only when asked", async () => {
+    reply(200, { total: 0, items: [] });
+    await getVideos({ sort: "score", order: "desc", q: "ducks", limit: 1, counted: false });
+    expect(call()[0]).toBe("/api/videos?sort=score&order=desc&q=ducks&limit=1&counted=false");
+  });
+
+  it("counts a video search by default", async () => {
+    reply(200, { total: 0, items: [] });
+    await getVideos({ sort: "score", order: "desc", q: "ducks", limit: 1, counted: true });
+    expect(call()[0]).toBe("/api/videos?sort=score&order=desc&q=ducks&limit=1");
+  });
+
+  it("asks for a list as of an earlier version", async () => {
+    reply(200, { total: 0, items: [], asOf: "2026-10-26T10:00:00Z" });
+    await getVideos({ sort: "score", order: "desc", limit: 20, asOf: "2026-10-26T10:00:00Z" });
+    expect(call()[0]).toBe("/api/videos?sort=score&order=desc&limit=20&asOf=2026-10-26T10%3A00%3A00Z");
+  });
+
+  it("encodes the search text in the query", async () => {
+    reply(200, { total: 0, items: [] });
+    await getChannels({ sort: "score", order: "asc", q: "Zoë & co", limit: 10, minVideos: 5 });
+    expect(call()[0]).toBe("/api/channels?sort=score&order=asc&q=Zo%C3%AB+%26+co&limit=10&minVideos=5");
+  });
+
   it("asks for channels by ID, as many as given, in the default ranking", async () => {
     reply(200, { total: 0, items: [] });
     await getChannelsById(["UCaaaaaaaaaaaaaaaaaaaaaa", "UCbbbbbbbbbbbbbbbbbbbbbb"]);

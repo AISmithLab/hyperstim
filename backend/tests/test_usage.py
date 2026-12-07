@@ -116,6 +116,8 @@ def test_the_api_counts_what_visitors_do_and_never_their_ip(
     client.get("/api/videos", params={"q": "Title of"})
     client.get("/api/videos", params={"q": "Title of", "offset": 20})  # a later page
     client.get("/api/channels", params={"q": "zzz", "minVideos": 1})
+    # The rankings' count of videos matching a channel search that found nothing: not a search.
+    client.get("/api/videos", params={"q": "zzz", "limit": 1, "counted": "false"})
     client.get("/api/channels", params={"ids": CHANNEL})  # the home card: not a search
     pipeline.links["https://www.youtube.com/@known"] = ("UC" + "k" * 22, "Known")
     client.get("/api/channel-lookup", params={"url": "https://www.youtube.com/@known"})

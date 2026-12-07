@@ -374,15 +374,19 @@ def create_app(
         as_of: AsOf = None,
         added_from: AddedFrom = None,
         added_before: AddedBefore = None,
+        counted: bool = True,
     ) -> VideoList:
         """Videos ranked by `sort`, searched by title and channel name; as the dataset was at
         `asOf` if given. `addedFrom`/`addedBefore` show only videos added then (the reference
-        set counts as added on its date); like `q`, they don't change the ranks."""
+        set counts as added on its date); like `q`, they don't change the ranks. `counted=false`
+        leaves the search out of the usage counts: the rankings asking how many videos match a
+        search that found no channels (plan 007), which the visitor didn't type as one."""
         dataset = store.current
         page, total = dataset.ranked_videos(
             sort, order, category or None, q, offset, limit, as_of, (added_from, added_before)
         )
-        count_search(request, "search_videos", q, offset, total)
+        if counted:
+            count_search(request, "search_videos", q, offset, total)
         return VideoList(
             items=[ranked_video(r) for r in page],
             total=total,
