@@ -22,11 +22,21 @@ describe("ScoreMeter", () => {
     expect(screen.getByText("Higher than 40% of videos")).toHaveClass("sr-only");
   });
 
+  it("in block size, shows one block in the meter's colour below sm and the meter from sm", () => {
+    const { container } = render(<ScoreMeter score={63.4} size="block" />);
+    expect(screen.getByText("63")).toBeInTheDocument();
+    const [block, meter] = Array.from(container.querySelectorAll("[data-filled]"));
+    expect(block).toHaveAttribute("aria-hidden", "true");
+    expect(block).toHaveClass("sm:hidden", "bg-scale-mid");
+    expect(meter).toHaveClass("hidden", "sm:flex");
+  });
+
   it("has no accessibility violations", async () => {
     render(
       <>
         <ScoreMeter score={92.6} />
         <ScoreMeter score={40} size="compact" srLabel="Higher than 40% of videos" />
+        <ScoreMeter score={12} size="block" />
       </>,
     );
     await expectNoAxeViolations();

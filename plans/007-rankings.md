@@ -176,6 +176,7 @@ GET /api/channels?sort=…&order=…&category=…&q=…&offset=0&limit=25
 ```
 
 - `q` that is exactly a row's ID (an 11-character video ID, or a `UC…` channel ID) also matches that row (links in the search, 2026-10-17).
+- `ids` on `GET /api/channels` (2026-12-07, plan 002, for the home card): a comma-separated list of up to 20 channel IDs; only those rows, with their real ranks. Not logged as a search. Details in plan 002's API contract.
 - `sort` defaults to `score` and `order` to `desc`. `category` is a key from `lib/categories.ts` (`play` = the dataset's “play & activity”); empty = all; an unknown key → 422. `q` 1–100 characters. `offset` ≥ 0, `limit` 1–100 (default 20). Anything else → 422.
 - **Breaking change:** `sort=score_desc|score_asc` becomes `sort=score&order=desc|asc`. The home card is updated in the same change.
 - 25 rows × 12 features ≈ 10 KB per page.

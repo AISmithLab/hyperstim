@@ -21,6 +21,16 @@ export function topChannels(request: APIRequestContext, n = 1) {
   return list<RankedChannel>(request, `/channels?limit=${n}`);
 }
 
+/** These channels as the home card gets them: in rank order, the ones in the dataset only. */
+export function channelsById(request: APIRequestContext, ids: string[]) {
+  return list<RankedChannel>(request, `/channels?limit=${ids.length}&ids=${ids.join(",")}`);
+}
+
+/** The rankings page's channel search (an ID finds that channel, with its real rank). */
+export function searchChannels(request: APIRequestContext, q: string) {
+  return list<RankedChannel>(request, `/channels?q=${encodeURIComponent(q)}`);
+}
+
 /** The least stimulating video. */
 export async function leastStimulatingVideo(request: APIRequestContext) {
   return (await list<RankedVideo>(request, "/videos?order=asc&limit=1"))[0];

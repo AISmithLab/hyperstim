@@ -213,6 +213,14 @@ export function getChannels(params: ListParams & { minVideos?: number }): Promis
 }
 
 /**
+ * Just these channels (at most 20), most stimulating first, with the ranks and scores they have
+ * on the rankings page's default channel ranking (home card, plan 002). Unknown IDs are left out.
+ */
+export function getChannelsById(ids: string[]): Promise<ListResponse<RankedChannel>> {
+  return get("/api/channels", { sort: "score", order: "desc", limit: ids.length, ids: ids.join(",") });
+}
+
+/**
  * One video in the dataset, or one analyzed live. Any other video rejects with an `ApiError`
  * with status 404.
  */

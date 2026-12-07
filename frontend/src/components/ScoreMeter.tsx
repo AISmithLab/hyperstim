@@ -12,8 +12,9 @@ export function filledSegments(score: number): number {
 
 /**
  * A 0–100 score as a bold number and a 5-segment meter (see STYLE.md, Score meter). `regular`
- * puts the number above the meter on phones; `compact` keeps it beside a narrow meter.
- * `srLabel` replaces the number for screen readers.
+ * puts the number above the meter on phones; `compact` keeps it beside a narrow meter;
+ * `block` is `regular` from `sm`, and below it one block in the meter's colour before the
+ * number, for narrow columns (home card, plan 002). `srLabel` replaces the number for screen readers.
  */
 export default function ScoreMeter({
   score,
@@ -21,20 +22,28 @@ export default function ScoreMeter({
   srLabel,
 }: {
   score: number;
-  size?: "regular" | "compact";
+  size?: "regular" | "compact" | "block";
   srLabel?: string;
 }) {
   const rounded = Math.round(score);
   const filled = filledSegments(rounded);
   const compact = size === "compact";
+  const block = size === "block";
   return (
     <span
       className={
-        compact
+        compact || block
           ? "flex items-center gap-2"
           : "flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-2"
       }
     >
+      {block && (
+        <span
+          aria-hidden="true"
+          data-filled={filled}
+          className={`h-2.5 w-2.5 shrink-0 rounded-[3px] sm:hidden ${METER_COLORS[filled - 1]}`}
+        />
+      )}
       <span
         aria-hidden={srLabel ? true : undefined}
         className={`font-bold text-navy tabular-nums ${compact ? "w-8 text-right" : "sm:w-7 sm:text-right"}`}
@@ -45,7 +54,7 @@ export default function ScoreMeter({
       <span
         aria-hidden="true"
         data-filled={filled}
-        className={`flex gap-1 ${compact ? "w-[4.5rem] shrink-0" : "flex-1"}`}
+        className={`gap-1 ${compact ? "flex w-[4.5rem] shrink-0" : block ? "hidden flex-1 sm:flex" : "flex flex-1"}`}
       >
         {Array.from({ length: SEGMENTS }, (_, i) => (
           <span

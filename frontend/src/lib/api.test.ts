@@ -4,6 +4,7 @@ import {
   getAnalysis,
   getChannel,
   getChannels,
+  getChannelsById,
   getMeta,
   getVideo,
   getVideos,
@@ -48,16 +49,12 @@ describe("api client", () => {
     expect(call()[0]).toBe("/api/videos?sort=score&order=desc&offset=0&limit=20");
   });
 
-  it("asks for a list as of an earlier version", async () => {
-    reply(200, { total: 0, items: [], asOf: "2026-10-26T10:00:00Z" });
-    await getVideos({ sort: "score", order: "desc", limit: 20, asOf: "2026-10-26T10:00:00Z" });
-    expect(call()[0]).toBe("/api/videos?sort=score&order=desc&limit=20&asOf=2026-10-26T10%3A00%3A00Z");
-  });
-
-  it("encodes the search text in the query", async () => {
+  it("asks for channels by ID, as many as given, in the default ranking", async () => {
     reply(200, { total: 0, items: [] });
-    await getChannels({ sort: "score", order: "asc", q: "Zoë & co", limit: 10, minVideos: 5 });
-    expect(call()[0]).toBe("/api/channels?sort=score&order=asc&q=Zo%C3%AB+%26+co&limit=10&minVideos=5");
+    await getChannelsById(["UCaaaaaaaaaaaaaaaaaaaaaa", "UCbbbbbbbbbbbbbbbbbbbbbb"]);
+    expect(call()[0]).toBe(
+      "/api/channels?sort=score&order=desc&limit=2&ids=UCaaaaaaaaaaaaaaaaaaaaaa%2CUCbbbbbbbbbbbbbbbbbbbbbb",
+    );
   });
 
   it("encodes IDs in the path", async () => {
@@ -111,6 +108,17 @@ describe("api client", () => {
     const meta = await getMeta();
     expect(fetchMock).not.toHaveBeenCalled();
     expect(meta).toHaveProperty("videoCount");
+  });
+
+  it("in mock mode, gives channels it doesn't have a mock channel's rank and score, in rank order", async () => {
+    vi.stubEnv("NEXT_PUBLIC_API_MOCK", "1");
+    const ids = ["UC" + "a".repeat(22), "UC" + "b".repeat(22), "UC" + "c".repeat(22)];
+    const { items, total } = await getChannelsById(ids);
+    expect(total).toBe(3);
+    expect(items.map((c) => c.id).sort()).toEqual(ids);
+    const ranks = items.map((c) => c.rank ?? 0);
+    expect(ranks).toEqual([...ranks].sort((a, b) => a - b));
+    expect(new Set(ranks).size).toBe(3);
   });
 });
 

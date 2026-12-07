@@ -457,8 +457,17 @@ export async function mockRequest(method: Method, path: string, params: Params):
         // The 3 added videos (see meta) are the list's last 3.
         (v) => (allVideos().slice(-3).some((added) => added.id === v.id) ? MOCK_VERSION : MOCK_REFERENCE),
       );
-    case "/api/channels":
-      return rankList(allChannels(Number(params.minVideos ?? 1), category), params, (c) => [c.name]);
+    case "/api/channels": {
+      const list = allChannels(Number(params.minVideos ?? 1), category);
+      if (params.ids === undefined) return rankList(list, params, (c) => [c.name]);
+      // The home card asks for real channels: an ID we don't have stands in for a mock channel.
+      const ranked = rankList(list, { sort: "score" }, (c) => [c.name]).items;
+      const items = String(params.ids)
+        .split(",")
+        .map((id, i) => ({ ...(ranked.find((c) => c.id === id) ?? ranked[(i * 7) % ranked.length]), id }))
+        .sort((a, b) => (a.rank ?? 0) - (b.rank ?? 0));
+      return { items, total: items.length, asOf: MOCK_VERSION };
+    }
     case "/api/channel-lookup":
       return channelLookup(String(params.url ?? ""));
     default:

@@ -104,18 +104,19 @@ class Ranking[T: Rankable]:
         offset: int,
         limit: int,
         added: Added | None = None,
+        ids: frozenset[str] | None = None,
     ) -> tuple[list[Ranked[T]], int]:
-        """One page of the rows `keep` selects (None: the default view's) that `query` and
-        `added` match, and their count. `query` and `added` only hide rows: the ranks stay
-        those among all `keep` selects."""
+        """One page of the rows `keep` selects (None: the default view's) that `query`, `added`
+        and `ids` match, and their count. These only hide rows: the ranks stay those among all
+        `keep` selects."""
         rows = self._base[criterion] if keep is None else self._orders[criterion].keep(keep)
         if added == (None, None):
             added = None
-        if not query and added is None:
+        if not query and added is None and ids is None:
             n = len(rows)
             return [rows.ranked(i, order) for i in range(n)[offset : offset + limit]], n
-        match = self._matcher(query, added)
-        if keep is None and not query and added is not None:
+        match = self._matcher(query, added, ids)
+        if keep is None and not query and added is not None and ids is None:
             # Counted from the sorted add times, so no row is visited past the page.
             total = _count_between(self._base_added, added)
             found = (i for i in range(len(rows)) if match(rows.at(i, order)))
@@ -123,11 +124,15 @@ class Ranking[T: Rankable]:
         hits = [i for i in range(len(rows)) if match(rows.at(i, order))]
         return [rows.ranked(i, order) for i in hits[offset : offset + limit]], len(hits)
 
-    def _matcher(self, query: str | None, added: Added | None) -> Callable[[T], bool]:
+    def _matcher(
+        self, query: str | None, added: Added | None, ids: frozenset[str] | None = None
+    ) -> Callable[[T], bool]:
         q = fold(query) if query else None
         start, end = added or (None, None)
 
         def match(item: T) -> bool:
+            if ids is not None and item.id not in ids:
+                return False
             if q is not None and item.id != query and q not in self._text[item.id]:
                 return False
             if added is not None:

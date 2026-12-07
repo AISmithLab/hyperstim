@@ -1,4 +1,5 @@
-import { topChannels, topVideos } from "./api";
+import { CHANNELS } from "../src/components/home/channels";
+import { channelsById, searchChannels, topVideos } from "./api";
 import { ANALYZED } from "./backend";
 import { expect, tabTo, test } from "./fixtures";
 
@@ -56,20 +57,33 @@ test.describe("home", () => {
     await expect(page).toHaveURL("/");
   });
 
-  test("the rankings card shows the most stimulating videos and channels", async ({ page, request }) => {
-    const [video] = await topVideos(request);
-    const [channel] = await topChannels(request);
+  test("the channel card lists the familiar channels with the ranks the rankings page shows", async ({ page, request }) => {
+    // The test dataset is the reference set: some of the five joined later, so they're left out.
+    const listed = await channelsById(request, CHANNELS.map((c) => c.id));
+    expect(listed.length).toBeGreaterThan(0);
+    expect(listed.length).toBeLessThan(CHANNELS.length);
     await page.goto("/");
-    const card = page.getByRole("region", { name: "Stimulation rankings" });
-    // Channels first.
-    await expect(card.getByRole("button", { name: "Channels" })).toHaveAttribute("aria-pressed", "true");
-    await expect(card.getByRole("link", { name: channel.name, exact: true })).toBeVisible();
-    await card.getByRole("button", { name: "Videos" }).click();
-    await expect(card.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "true");
-    await expect(card.getByRole("link", { name: video.title, exact: true })).toBeVisible();
-    await card.getByRole("link", { name: "See full rankings" }).click();
+    const card = page.getByRole("region", { name: "Compare channels" });
+    const rows = card.getByRole("table").getByRole("row");
+    await expect(rows).toHaveCount(listed.length + 1);
+    for (const [i, channel] of listed.entries()) {
+      // The same rank as the channel's row on the rankings page (a search for its ID keeps it).
+      const [onRankings] = await searchChannels(request, channel.id);
+      expect(channel.rank).toBe(onRankings.rank);
+      const name = CHANNELS.find((c) => c.id === channel.id)!.name;
+      await expect(rows.nth(i + 1).getByRole("cell").first()).toHaveText(String(channel.rank));
+      await expect(rows.nth(i + 1).getByRole("link", { name })).toHaveAttribute("href", /\/channel\/?\?id=/);
+    }
+    await card.getByRole("link", { name: "See full channel rankings" }).click();
+    await expect(page).toHaveURL(/\/rankings\/?\?view=channels$/);
+    await expect(page.getByRole("button", { name: "Channels" })).toHaveAttribute("aria-pressed", "true");
+  });
+
+  test("the check card links to the video rankings", async ({ page }) => {
+    await page.goto("/");
+    await page.getByRole("link", { name: "See full video rankings" }).click();
     await expect(page).toHaveURL(/\/rankings\/?\?view=videos$/);
-    await expect(page.getByRole("heading", { level: 1, name: "Stimulation rankings" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "true");
   });
 
   test("the hero counts the dataset", async ({ page }) => {

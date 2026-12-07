@@ -53,6 +53,14 @@ describe("CheckVideoCard", () => {
     expect(input).toHaveAccessibleDescription("That doesn’t look like a YouTube link or video ID.");
   });
 
+  it("links to the full video rankings", () => {
+    render(<CheckVideoCard />);
+    expect(screen.getByRole("link", { name: "See full video rankings" })).toHaveAttribute(
+      "href",
+      "/rankings?view=videos",
+    );
+  });
+
   it("has no accessibility violations, with and without an error", async () => {
     const user = userEvent.setup();
     render(<CheckVideoCard />);

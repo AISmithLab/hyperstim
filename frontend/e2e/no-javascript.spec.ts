@@ -1,5 +1,6 @@
 import type { Page } from "@playwright/test";
 import { fixedPages } from "../src/lib/site";
+import { CHANNELS } from "../src/components/home/channels";
 import { topChannels, topVideos } from "./api";
 import { expect, test } from "./fixtures";
 
@@ -29,6 +30,12 @@ for (const path of fixedPages) {
     expect(text.replace(LOADING, "").replace(h1, "").trim().length).toBeGreaterThan(40);
   });
 }
+
+test("the home page names its five channels without JavaScript", async ({ page }) => {
+  await page.goto("/");
+  const card = page.getByRole("region", { name: "Compare channels" });
+  for (const { name } of CHANNELS) await expect(card.getByText(name, { exact: true })).toBeVisible();
+});
 
 // Video and channel pages are one page for every ID, filled in by the browser; without
 // JavaScript they say only what they are (plan 011, Future improvements).

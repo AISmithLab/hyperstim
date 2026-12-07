@@ -66,6 +66,12 @@ AddedBefore = Annotated[
     str | None,
     Query(alias="addedBefore", pattern=r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$"),
 ]
+# Only these channels (the home card, plan 002): comma-separated IDs, at most MAX_IDS.
+MAX_IDS = 20
+Ids = Annotated[
+    str | None,
+    Query(pattern=rf"^UC[A-Za-z0-9_-]{{22}}(,UC[A-Za-z0-9_-]{{22}}){{0,{MAX_IDS - 1}}}$"),
+]
 WEEK_S = 7 * 24 * 3600
 
 
@@ -459,11 +465,13 @@ def create_app(
         as_of: AsOf = None,
         added_from: AddedFrom = None,
         added_before: AddedBefore = None,
+        ids: Ids = None,
     ) -> ChannelList:
         """Channels ranked by `sort` (whole-channel scores): all of them, unless `minVideos` asks
         for more videos (plan 013). Listed under a category when at least one of their videos is
         in it; searched by name. As the dataset was at `asOf` if given. `addedFrom`/`addedBefore`
-        show only channels whose first video was added then."""
+        show only channels whose first video was added then. `ids` lists only those channels
+        (the home card, plan 002); like `q`, it never changes the ranks."""
         dataset = store.current
         page, total = dataset.ranked_channels(
             sort,
@@ -475,6 +483,7 @@ def create_app(
             min_videos,
             as_of,
             (added_from, added_before),
+            frozenset(ids.split(",")) if ids else None,
         )
         count_search(request, "search_channels", q, offset, total)
         return ChannelList(

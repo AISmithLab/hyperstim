@@ -172,10 +172,11 @@ class Dataset:
         min_videos: int,
         as_of: str | None = None,
         added: Added | None = None,
+        ids: frozenset[str] | None = None,
     ) -> tuple[list[Ranked[Channel]], int]:
         """A page of channels with `min_videos`+ videos and at least one in `category`; as the
-        dataset was at `as_of` if given. `added` (when a channel's first video was added) only
-        hides rows, like `query`."""
+        dataset was at `as_of` if given. `added` (when a channel's first video was added) and
+        `ids` (only these channels) only hide rows, like `query`."""
         as_of = self.current(as_of)
         ranking = self.channel_ranking if as_of is None else self._channel_ranking_at(as_of)
         return ranking.page(
@@ -188,6 +189,7 @@ class Dataset:
             offset,
             limit,
             added,
+            ids,
         )
 
     def _channel_ranking_at(self, as_of: str) -> Ranking[Channel]:

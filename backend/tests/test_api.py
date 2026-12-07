@@ -434,6 +434,46 @@ def test_channel_detail_malformed_id(channel_client: TestClient, channel_id: str
     assert channel_client.get(f"/api/channels/{channel_id}").status_code == 422
 
 
+CHAN_C = "UC" + "c" * 22
+CHAN_D = "UC" + "d" * 22
+
+
+def test_channels_by_id_keep_their_ranks(channel_client: TestClient) -> None:
+    """The home card's channels (plan 002): only those, in rank order, with their real ranks."""
+    unknown = "UC" + "z" * 22
+    body = channel_client.get("/api/channels", params={"ids": f"{CHAN_A},{unknown}"}).json()
+    assert [summary(c) for c in body["items"]] == [{"id": CHAN_A, "rank": 2, "score": 25.0}]
+    assert body["total"] == 1
+    body = channel_client.get("/api/channels", params={"ids": f"{CHAN_A},{CHAN_B}"}).json()
+    assert [c["id"] for c in body["items"]] == [CHAN_B, CHAN_A]
+
+
+def test_channels_by_id_share_tied_ranks(
+    tmp_path: Path, make_client: Callable[[Path], TestClient]
+) -> None:
+    rows = [
+        video_row("cccccccccc1", CHAN_C, 1.0),
+        video_row("dddddddddd1", CHAN_D, 1.0),
+        video_row("aaaaaaaaaa1", CHAN_A, 2.0),
+    ]
+    client = make_client(write_dataset(tmp_path / "videos.tsv", rows))
+    body = client.get("/api/channels", params={"ids": f"{CHAN_D},{CHAN_C}"}).json()
+    assert [(c["id"], c["rank"]) for c in body["items"]] == [(CHAN_C, 2), (CHAN_D, 2)]
+
+
+@pytest.mark.parametrize(
+    "ids",
+    ["", "UC" + "a" * 21, f"{CHAN_A},", f"{CHAN_A} ,{CHAN_B}", ",".join([CHAN_A] * 21)],
+)
+def test_channels_by_id_reject_bad_lists(channel_client: TestClient, ids: str) -> None:
+    assert channel_client.get("/api/channels", params={"ids": ids}).status_code == 422
+
+
+def test_channels_by_id_accept_twenty(channel_client: TestClient) -> None:
+    ids = ",".join([CHAN_A] * 20)
+    assert channel_client.get("/api/channels", params={"ids": ids}).json()["total"] == 1
+
+
 def test_dataset_channel_ids_match_the_pattern() -> None:
     from hyperstim_api.dataset import load_dataset
     from hyperstim_api.main import CHANNEL_ID_PATTERN

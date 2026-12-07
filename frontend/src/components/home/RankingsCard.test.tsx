@@ -1,165 +1,116 @@
 import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { getChannels, getVideos, type RankedChannel, type RankedVideo } from "@/lib/api";
+import { getChannelsById, type RankedChannel } from "@/lib/api";
 import { expectNoAxeViolations } from "@/test/axe";
-import RankingsCard, { joinEnds } from "./RankingsCard";
+import { CHANNELS } from "./channels";
+import RankingsCard from "./RankingsCard";
 
 const push = vi.fn();
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push }) }));
 
-vi.mock("@/lib/api", () => ({
-  getVideos: vi.fn(),
-  getChannels: vi.fn(),
-}));
+vi.mock("@/lib/api", () => ({ getChannelsById: vi.fn() }));
 
-const video = (n: number, score: number): RankedVideo => ({
-  id: `video${String(n).padStart(6, "0")}`,
-  title: `Video ${n}`,
-  channelId: `chan${n}`,
-  channel: `Channel of ${n}`,
-  category: "music",
-  rank: n,
-  score,
-  features: [],
-});
+const [cocomelon, babyShark, disneyKids, msRachel, pingu] = CHANNELS.map((c) => c.id);
 
-// 120 videos in the dataset; the API returns the 3 at each end.
-const videosDesc = { items: [video(1, 96.6), video(2, 90.1), video(3, 85.4)], total: 120, asOf: "2026-10-26T00:00:00Z" };
-const videosAsc = { items: [video(120, 3.2), video(119, 5.5), video(118, 7.9)], total: 120, asOf: "2026-10-26T00:00:00Z" };
-
-const channel = (name: string, score: number): RankedChannel => ({
-  id: `id-${name}`,
-  name,
+const channel = (id: string, rank: number, score: number): RankedChannel => ({
+  id,
+  // The API's name; the card shows its own copy.
+  name: `API name of ${id}`,
   score,
   videoCount: 12,
-  rank: null,
+  rank,
   features: [],
 });
-const channelsDesc = { items: [channel("Loud", 88), channel("Busy", 80), channel("Zippy", 75)], total: 40, asOf: "2026-10-26T00:00:00Z" };
-const channelsAsc = { items: [channel("Calm", 9), channel("Slow", 12), channel("Soft", 15)], total: 40, asOf: "2026-10-26T00:00:00Z" };
+
+// As the API answers: in rank order, here with Disney Kids above Baby Shark.
+const answer = [
+  channel(cocomelon, 72, 80.6),
+  channel(disneyKids, 150, 66.2),
+  channel(babyShark, 197, 63.4),
+  channel(msRachel, 490, 27.4),
+  channel(pingu, 538, 20.4),
+];
 
 beforeEach(() => {
   push.mockReset();
-  vi.mocked(getVideos)
+  vi.mocked(getChannelsById)
     .mockReset()
-    .mockImplementation(async ({ order }) => (order === "desc" ? videosDesc : videosAsc));
-  vi.mocked(getChannels)
-    .mockReset()
-    .mockImplementation(async ({ order }) => (order === "desc" ? channelsDesc : channelsAsc));
+    .mockResolvedValue({ items: answer, total: answer.length, asOf: "2026-12-07T00:00:00Z" });
 });
 
-// First cell of every body row (as read by screen readers too), including the gap row.
-const rankCells = (table: HTMLElement) =>
-  Array.from(table.querySelectorAll("tbody tr"), (row) => row.querySelector("td")?.textContent);
+const rows = (table: HTMLElement) =>
+  Array.from(table.querySelectorAll("tbody tr"), (row) =>
+    Array.from(row.querySelectorAll("td"), (cell) => cell.textContent),
+  );
 
-// The table shows while loading too (busy, with empty rows), so wait for the data.
-async function loadedTable(name: string | RegExp) {
-  const table = await screen.findByRole("table", { name });
+async function loadedTable() {
+  const table = await screen.findByRole("table", { name: "Popular channels, most stimulating first" });
   await waitFor(() => expect(table).toHaveAttribute("aria-busy", "false"));
   return table;
 }
 
-/** Renders the card and switches it to videos (it opens on channels). */
-async function renderVideos() {
-  const user = userEvent.setup();
-  const result = render(<RankingsCard />);
-  await user.click(screen.getByRole("button", { name: "Videos" }));
-  return result;
-}
-
 describe("RankingsCard", () => {
-  it("shows the 3 most and 3 least stimulating videos in one table", async () => {
-    await renderVideos();
+  it("asks for the five channels once, by ID", async () => {
+    render(<RankingsCard />);
+    await loadedTable();
+    expect(getChannelsById).toHaveBeenCalledTimes(1);
+    expect(getChannelsById).toHaveBeenCalledWith([cocomelon, babyShark, disneyKids, msRachel, pingu]);
+  });
 
-    const table = await loadedTable("The 3 most and 3 least stimulating videos");
-    expect(rankCells(table)).toEqual([
-      "1",
-      "2",
-      "3",
-      "Least stimulating",
-      "−33rd least stimulating",
-      "−22nd least stimulating",
-      "−1least stimulating",
+  it("lists the channels in the API's rank order, with their real ranks and scores", async () => {
+    render(<RankingsCard />);
+    expect(rows(await loadedTable())).toEqual([
+      ["72", "CoComelon JJ's Animal Time - Nursery Rhymes", "81"],
+      ["150", "Disney Kids", "66"],
+      ["197", "Baby Shark - Pinkfong Kids’ Songs & Stories", "63"],
+      ["490", "Ms Rachel - Toddler Learning Videos", "27"],
+      ["538", "Pingu - Official Channel", "20"],
     ]);
-    expect(within(table).getByRole("link", { name: "Video 1" })).toHaveAttribute(
-      "href",
-      "/video?id=video000001",
-    );
-    expect(within(table).getByRole("link", { name: "Channel of 1" })).toHaveAttribute("href", "/channel?id=chan1");
-    expect(within(table).getByText("97")).toBeInTheDocument();
-    const meters = table.querySelectorAll("[data-filled]");
-    expect(Array.from(meters, (m) => m.getAttribute("data-filled"))).toEqual(["5", "5", "5", "1", "1", "1"]);
-    expect(within(table).getByRole("link", { name: "Video 120" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("Compare channels");
   });
 
-  it("shows the gap as a quiet divider that isn't a row to click", async () => {
-    const user = userEvent.setup();
-    await renderVideos();
-    const table = await loadedTable(/videos/);
-    const gap = within(table).getByText("Least stimulating").closest("tr")!;
-    expect(within(gap).queryByRole("link")).toBeNull();
-    // No row lines around it: neither its own nor the one of the row above.
-    expect(gap).not.toHaveClass("border-b");
-    expect(gap.previousElementSibling).not.toHaveClass("border-b");
-
-    await user.click(within(gap).getByRole("cell"));
-    expect(push).not.toHaveBeenCalled();
+  it("leaves out a channel the API no longer has", async () => {
+    vi.mocked(getChannelsById).mockResolvedValue({
+      items: answer.filter((c) => c.id !== disneyKids),
+      total: 4,
+      asOf: "2026-12-07T00:00:00Z",
+    });
+    render(<RankingsCard />);
+    const table = await loadedTable();
+    expect(rows(table)).toHaveLength(4);
+    expect(within(table).queryByText("Disney Kids")).not.toBeInTheDocument();
   });
 
-  it("opens a row's page from a click anywhere in it; the name's link covers its cell, not the row", async () => {
+  it("opens a channel's page from a click anywhere in its row; the name's link covers its cell", async () => {
     const user = userEvent.setup();
-    await renderVideos();
-    const table = await loadedTable(/videos/);
-    const name = within(table).getByRole("link", { name: "Video 120" });
+    render(<RankingsCard />);
+    const table = await loadedTable();
+    const name = within(table).getByRole("link", { name: "Pingu - Official Channel" });
+    expect(name).toHaveAttribute("href", `/channel?id=${pingu}`);
     // Safari ignores `relative` on a row, so the link would cover the whole card instead.
     expect(name.closest("td")).toHaveClass("relative");
     expect(table.querySelector("tr.relative")).toBeNull();
 
-    const row = name.closest("tr")!;
-    await user.click(within(row).getAllByRole("cell")[0]);
-    expect(push).toHaveBeenCalledWith("/video?id=video000120");
+    await user.click(within(name.closest("tr")!).getAllByRole("cell")[0]);
+    expect(push).toHaveBeenCalledWith(`/channel?id=${pingu}`);
   });
 
-  it("shows channels first, then switches to videos", async () => {
-    const user = userEvent.setup();
+  it("shows the score as one block below sm and the full meter from sm", async () => {
     render(<RankingsCard />);
-    const options = within(screen.getByRole("group", { name: "Show ranking of" })).getAllByRole("button");
-    expect(options.map((b) => b.textContent)).toEqual(["Channels", "Videos"]);
-
-    const table = await loadedTable("The 3 most and 3 least stimulating channels");
-    expect(rankCells(table).slice(3)).toEqual([
-      "Least stimulating",
-      "−33rd least stimulating",
-      "−22nd least stimulating",
-      "−1least stimulating",
-    ]);
-    expect(within(table).getByText("Loud")).toBeInTheDocument();
-    expect(within(table).getAllByText("12 videos")).toHaveLength(6);
-    expect(within(table).getByRole("link", { name: "Loud" })).toHaveAttribute("href", "/channel?id=id-Loud");
-    expect(within(table).getAllByRole("link")).toHaveLength(6);
-    expect(screen.getByRole("button", { name: "Channels" })).toHaveAttribute("aria-pressed", "true");
-    expect(screen.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "false");
-    expect(screen.getByRole("link", { name: /See full rankings/ })).toHaveAttribute("href", "/rankings?view=channels");
-
-    await user.click(screen.getByRole("button", { name: "Videos" }));
-    await loadedTable("The 3 most and 3 least stimulating videos");
-    expect(screen.getByRole("button", { name: "Videos" })).toHaveAttribute("aria-pressed", "true");
-    expect(screen.getByRole("button", { name: "Channels" })).toHaveAttribute("aria-pressed", "false");
-    expect(screen.getByRole("link", { name: /See full rankings/ })).toHaveAttribute("href", "/rankings?view=videos");
+    const table = await loadedTable();
+    const score = within(table).getByText("20").parentElement!;
+    const [block, meter] = Array.from(score.querySelectorAll("[data-filled]"));
+    expect(block).toHaveClass("sm:hidden", "bg-sky-blue");
+    expect(meter).toHaveClass("hidden", "sm:flex");
   });
 
-  it("ranks every channel, as the rankings page does, however few videos it has", async () => {
-    vi.mocked(getChannels).mockImplementation(async ({ order }) =>
-      order === "desc"
-        ? { ...channelsDesc, items: [{ ...channel("Tiny", 99), videoCount: 1 }, ...channelsDesc.items.slice(1)] }
-        : channelsAsc,
+  it("links to the full channel rankings", async () => {
+    render(<RankingsCard />);
+    expect(screen.getByRole("link", { name: "See full channel rankings" })).toHaveAttribute(
+      "href",
+      "/rankings?view=channels",
     );
-    render(<RankingsCard />);
-    const table = await loadedTable("The 3 most and 3 least stimulating channels");
-    expect(within(table).getByText("1 video")).toBeInTheDocument();
-    for (const [params] of vi.mocked(getChannels).mock.calls)
-      expect(params).not.toHaveProperty("minVideos");
   });
 
   it("explains the score in an info popup next to the Score header", async () => {
@@ -172,28 +123,19 @@ describe("RankingsCard", () => {
     expect(text).toBeVisible();
   });
 
-  it("shows plain ranks and no gap row when both ends meet", async () => {
-    const v = [1, 2, 3, 4].map((n) => video(n, 100 - n * 10));
-    vi.mocked(getVideos).mockImplementation(async ({ order }) =>
-      order === "desc" ? { items: v.slice(0, 3), total: 4, asOf: "2026-10-26T00:00:00Z" } : { items: [v[3], v[2], v[1]], total: 4, asOf: "2026-10-26T00:00:00Z" },
-    );
-    await renderVideos();
-
-    expect(rankCells(await loadedTable(/videos/))).toEqual(["1", "2", "3", "4"]);
-  });
-
-  it("shows a busy table with loading text while loading", () => {
-    vi.mocked(getChannels).mockReturnValue(new Promise(() => {}));
+  it("shows the names in a busy table with loading text while loading", () => {
+    vi.mocked(getChannelsById).mockReturnValue(new Promise(() => {}));
     render(<RankingsCard />);
 
     expect(screen.getByRole("status")).toHaveTextContent("Loading rankings…");
-    expect(screen.getByRole("table")).toHaveAttribute("aria-busy", "true");
-    expect(rankCells(screen.getByRole("table"))).toHaveLength(7); // 3 + gap + 3
+    const table = screen.getByRole("table");
+    expect(table).toHaveAttribute("aria-busy", "true");
+    expect(rows(table).map((r) => r[1])).toEqual(CHANNELS.map((c) => c.name));
   });
 
   it("shows an error with a retry that reloads", async () => {
     const user = userEvent.setup();
-    vi.mocked(getChannels).mockRejectedValueOnce(new Error("down"));
+    vi.mocked(getChannelsById).mockRejectedValueOnce(new Error("down"));
     render(<RankingsCard />);
 
     expect(await screen.findByText("We couldn’t load the rankings.")).toBeInTheDocument();
@@ -201,60 +143,23 @@ describe("RankingsCard", () => {
 
     await user.click(screen.getByRole("button", { name: "Try again" }));
 
-    expect(await screen.findByRole("link", { name: "Loud" })).toBeInTheDocument();
+    expect(await screen.findByRole("link", { name: "Pingu - Official Channel" })).toBeInTheDocument();
   });
 
-  it("shows a message when there are no rankings", async () => {
-    vi.mocked(getChannels).mockResolvedValue({ items: [], total: 0, asOf: "2026-10-26T00:00:00Z" });
-    render(<RankingsCard />);
-
-    expect(await screen.findByText("No rankings yet.")).toBeInTheDocument();
-    expect(screen.queryByRole("table")).not.toBeInTheDocument();
-  });
-
-  it("has no accessibility violations, for videos and channels", async () => {
-    const user = userEvent.setup();
-    render(<RankingsCard />);
-    await screen.findByRole("link", { name: "Loud" });
+  it("has no accessibility violations, loaded, while loading, or on an error", async () => {
+    const first = render(<RankingsCard />);
+    await loadedTable();
     await expectNoAxeViolations();
-    await user.click(screen.getByRole("button", { name: "Videos" }));
-    await screen.findByRole("link", { name: "Video 1" });
-    await expectNoAxeViolations();
-  });
+    first.unmount();
 
-  it("has no accessibility violations while loading or on an error", async () => {
-    vi.mocked(getChannels).mockReturnValueOnce(new Promise(() => {}));
-    const { unmount } = render(<RankingsCard />);
+    vi.mocked(getChannelsById).mockReturnValueOnce(new Promise(() => {}));
+    const second = render(<RankingsCard />);
     await expectNoAxeViolations();
-    unmount();
+    second.unmount();
 
-    vi.mocked(getChannels).mockRejectedValueOnce(new Error("down"));
+    vi.mocked(getChannelsById).mockRejectedValueOnce(new Error("down"));
     render(<RankingsCard />);
     await screen.findByText("We couldn’t load the rankings.");
     await expectNoAxeViolations();
-  });
-});
-
-describe("joinEnds", () => {
-  const toRow = (v: RankedVideo, rank: number) => ({
-    key: v.id,
-    rank,
-    name: v.title,
-    detail: "",
-    score: v.score,
-    href: "",
-  });
-  const ranks = (top: RankedVideo[], bottom: RankedVideo[], total: number) =>
-    joinEnds({ items: top, total, asOf: "2026-10-26T00:00:00Z" }, { items: bottom, total, asOf: "2026-10-26T00:00:00Z" }, toRow).map((r) => r.rank);
-
-  it("drops items from the bottom that are already in the top", () => {
-    const [a, b, c, d] = [video(1, 90), video(2, 80), video(3, 70), video(4, 60)];
-    expect(ranks([a, b, c], [d, c, b], 4)).toEqual([1, 2, 3, 4]);
-    expect(ranks([a, b], [b, a], 2)).toEqual([1, 2]);
-  });
-
-  it("keeps all 6 when the ends just meet", () => {
-    const v = [1, 2, 3, 4, 5, 6].map((n) => video(n, 100 - n));
-    expect(ranks(v.slice(0, 3), [v[5], v[4], v[3]], 6)).toEqual([1, 2, 3, 4, 5, 6]);
   });
 });

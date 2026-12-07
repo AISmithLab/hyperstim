@@ -10,13 +10,12 @@ Build the home page (`/`) following the look of the mockup's home panel: hero wi
 
 - **Scope.** This plan also covers what the home page needs to exist at all: frontend scaffold, root layout (header + footer), the typed API client, and the backend scaffold with the endpoints below. Cookie banner, other pages, live analysis, and the Pages deploy workflow are later plans.
 - **Score shown.** "Stimulation score", 0–100 = the dataset's composite percentile (higher = more stimulating than other videos in the dataset). Shown as an integer plus a small bar.
-- **"Top" means highest score.** The table is titled "Stimulation rankings", never "top-rated" or "best". _(was: “Most stimulating”, kept even though it also shows the least stimulating; briefly “Most and least stimulating”)_
-- **High ranks are a warning, not a prize.** The table highlights the most stimulating videos/channels as the ones to watch out for. Nothing in it looks like an award: no gold/silver/bronze, trophies, stars, or crowns. Ranks 1–3 may later get a warning style (see table card below); this is shown by design only, with no extra text. The score meter's warmest colour (coral) is at the high end.
-- **Both ends in one table.** The table shows the 3 most and the 3 least stimulating, separated by a quiet “Least stimulating” divider, so parents see the range. _(was: no calm view; only the most stimulating, calmer videos on `/rankings`)_
-- **Table rows.**
-  - Videos: rank, video title (channel name in small text below it), score. Row links to `/video?id=…`.
-  - Channels: rank, channel name, score, plus "N videos" in small text below the name. Not linked for now (no channel page yet).
-  - Ranks 1–3, a “Least stimulating” divider, then the 3 lowest-scoring, shown as −3, −2, −1 (−1 = least stimulating; screen readers: “3rd least stimulating”, …, “least stimulating”). _(was: their real ranks counting back from `total`, e.g. 10,410, 10,411, 10,412)_ When the dataset is too small for a gap, overlapping items are dropped and the gap row is left out; every row then shows its plain rank. Then a "See full rankings →" link to `/rankings`, carrying the current view (`/rankings?view=channels`) _(human decision, 2026-10-15, with plan 007)_. _(was: top 5 rows)_
+- **The home page shows the site's main features**, each once: check a video, the rankings (videos and channels), and comparing channels _(human decision, 2026-12-07)_.
+- **Familiar channels, not the two ends** _(human decision, 2026-12-07: the 3 most and 3 least stimulating were channels nobody knows, so they didn't catch parents' attention)_. The table card, titled “Compare channels”, lists five channels many parents know, picked by hand from the channels with the most subscribers: CoComelon JJ's Animal Time, Baby Shark - Pinkfong, Disney Kids, Ms Rachel and Pingu _(human decision, 2026-12-07: Disney Kids instead of Bluey, which shared the green score color with Ms Rachel)_. Their channel IDs are fixed in the frontend (`components/home/`); changing the list is a code change. They're listed most stimulating first, by their current rank.
+- **High ranks are a warning, not a prize.** Nothing in the table looks like an award: no gold/silver/bronze, trophies, stars, or crowns. The score meter's warmest colour (coral) is at the high end.
+- **Ranks match the rankings page at all times** _(human decision, 2026-12-07)_. Each row shows the channel's rank in the default channel ranking on `/rankings` (overall score, all categories, most stimulating first; e.g. 72 of 621 channels), and its score, both fetched from the backend on every visit, never written into the page.
+- **Table rows.** Rank, channel name, score. Row links to the channel page (`/channel?id=…`). No second line _(human decision, 2026-12-07: dropped the “e.g.” typical video under each name)_. A channel that has left the dataset is left out. Then a “See full channel rankings →” link to `/rankings?view=channels`.
+- **No Videos/Channels control and no video rows** _(human decision, 2026-12-07: a hand-picked video list didn't fit; the check card links to the video rankings instead)_. No compare link either _(human decision, 2026-12-07)_.
 - **Channel score** = mean stimulation score of the channel's videos in the dataset; every channel is ranked, however few videos it has _(human decision, 2026-10-28: the minimum kept small channels from being judged on a few videos; the collector now keeps adding videos to them, plan 013)_.
 - **Art location** changes from 001: originals live in `frontend/art/`, and `public/images/` holds only generated WebP files (see **Images**).
 - **Mock data** uses made-up video titles and channel names, so the public repo makes no claims about real channels.
@@ -29,8 +28,10 @@ Build the home page (`/`) following the look of the mockup's home panel: hero wi
 | Width | Layout |
 |---|---|
 | `lg`+ (≥1024) | Row 1: hero text (left, ~55%) · illustration (right). Row 2: check-a-video card (left, ~45%) · table card (right). Max-width container. |
-| `md` (768–1023) | Hero as on `lg`: text on the left, illustration at the top right (344 px wide, see the kid's size in 001) _(human decision, 2026-10-16: as on the other pages; same head size on every page)_; at 768 px the H1 wraps to five lines. Row 2 stacked: form card, then table card. |
+| `md` (768–1023) | Hero as on `lg`: text on the left, illustration at the top right (344 px wide, see the kid's size in 001) _(human decision, 2026-10-16: as on the other pages; same head size on every page)_; at 768 px the H1 wraps to five lines. Row 2 stacked: form card, then table card. The cards' decorations show from `lg` only _(human decision, 2026-12-07: on tablets they left an empty band in the form card and crowded the gap between the stacked cards)_. |
 | < `md` (320–767) | Single column: heading → paragraph → form card → table card. No illustration _(human decision, 2026-10-16)_; decorations hidden. Input and button stack, both full width. |
+
+On `lg`+ each card keeps its natural height, top-aligned; the table card is the taller one _(human decision, 2026-12-07: stretching the form card to match left a large empty space in it)_.
 
 ### Elements, top to bottom
 
@@ -39,16 +40,16 @@ All visible text is in **Copy** below; this list says only where things go.
 1. **Header** (shared layout): skip link (visible on focus) first; logo left, links to `/`; nav right with the current page underlined and `aria-current="page"`; `sun_1.png` small, decorative, beside the nav on `lg`+. Below `lg`: menu button opens the nav as a full-width list.
 2. **Hero, left.** H1 (Shantell Sans _(was: Patrick Hand)_, navy, large) with a yellow marker highlight behind its last words; intro in two paragraphs: the opening question alone, then what the site does and the invitation to compare (Nunito, slate) _(human decision, 2026-10-17)_. _(was: three paragraphs, one per sentence; before that two paragraphs, and one intro paragraph plus a small note under it)_
 3. **Hero, right.** `kid_1.png`, `aria-hidden`, no speech bubble. Hidden below `md`; a fixed width from `md` (344 / 392 / 464 px at `md` / `lg` / `xl`), so its head is the same size as the other pages' kids (001) _(human decision, 2026-10-16)_. _(was: with a hand-styled CSS speech bubble saying “What’s next?”)_
-4. **Check-a-video card** (butter panel `#FEF8D4`, large rounded corners). `grass_1.png` / `flower_1.png` peeking from the bottom-left corner on `md`+. H2 alone _(was: with an info button on the same row, right-aligned with the “Check video” button)_, visible label + input (white, 2px navy outline, thick sunny-yellow ring on focus _(was: light grey-navy outline, default focus outline)_), primary button, inline error (`aria-live="polite"`). No length hint under them _(human decision, 2026-10-26: its 15-minute limit had nothing behind it; a check takes about the same time for any length, since only a 5-minute clip is measured)_. The input's `aria-describedby` points to the error. No popup: the label already says what to paste, so the intro is dropped. _(was: intro and hint in a speech-bubble popup from the info button; before that, intro under the H2 and hint under the button)_
-5. **Table card** (white card, subtle border, large rounded corners). `flower_2.png` decorative at top-right corner on `md`+.
-   - H2 with a segmented control on the same line, to its right (wraps below it when the row is too narrow: phones, and 1024–~1110 px where the two-column card is narrowest). Compact pill with two options, the selected one filled sunny yellow (see `STYLE.md`). Two buttons with `aria-pressed`: Channels first (left) and the default, then Videos _(human decision, 2026-11-29: channel scores tell parents more than single videos)_. _(was: two separate pill chips, which wrapped below the longer H2 on desktop)_
-   - Table with an sr-only caption naming the current view. Columns: rank, name, score. The Score header has a small info "i" right after it (`InfoTip`: small navy-outlined circle, navy “i” in Shantell Sans, 44 px touch target) with the score explanation in the popover from `frontend/design/STYLE.md`, opening below the "i" so it covers table rows rather than the heading and the Videos/Channels control, above it when there is no room below. Shown while the mouse hovers; a click/tap or Enter/Space keeps it open until clicked again, Escape, or a click outside. _(was: a speech bubble, white with 2px navy outline, tail and slight tilt, opening below; shared with the check-a-video card)_ _(was: explanation as a footnote under the table)_
-   - Every row has the same fixed height (room for a two-line name plus the second line), so the card doesn't change height when switching views or while loading. The gap row is a divider, not a row: short, no row lines above or below it, “Least stimulating” centred, small and muted between two dotted rules (no arrow), not clickable, and read by screen readers too _(human decision, 2026-11-02: as a full-width row between row lines with a ↓, it looked like a link to the full ranking)_. _(was: rows sized to content; a short `aria-hidden` “…” row; briefly “16,369 videos in between”)_
-   - Rank cell: numbers (1, 2, 3, −3, −2, −1) right-aligned in a narrow fixed-width column, `tabular-nums` _(was: left-aligned)_; ranks 1–3 in navy, others slate. No row tint. _(was: rows 1–3 get a very light coral row tint)_ Deferred: ranks 1–3 inside a hand-drawn warning triangle (art below), `aria-hidden`, number staying real text, no "warning" wording. _(was: part of this plan)_
-   - Name cell: name clamped to 2 lines (full name stays in the DOM); second line in small text (channel name for videos, video count for channels).
-   - Score cell: integer, then the segmented score meter from `frontend/design/STYLE.md` (5 segments, `aria-hidden`; one colour per score, cool → warm) _(briefly 10 segments)_, beside the number from `sm` up and below it on phones. _(was: a continuous bar, yellow → orange → coral by value)_
-   - "See full rankings" link. _(was: footnote, then the link)_
-   - States: loading = 3 grey skeleton rows, the gap row, 3 more _(was: 5 rows)_ (`aria-busy`) plus sr-only loading text; error = message + retry button; empty = message.
+4. **Check-a-video card** (butter panel `#FEF8D4`, large rounded corners). `grass_1.png` / `flower_1.png` peeking from the bottom-left corner on `lg`+ _(human decision, 2026-12-07)_. Under the form, a “See full video rankings →” text link to `/rankings?view=videos` _(human decision, 2026-12-07: the home page's way to the video rankings)_. No example videos _(human decision, 2026-12-07: they drew the eye away from the link field)_. H2 alone _(was: with an info button on the same row, right-aligned with the “Check video” button)_, visible label + input (white, 2px navy outline, thick sunny-yellow ring on focus _(was: light grey-navy outline, default focus outline)_), primary button, inline error (`aria-live="polite"`). No length hint under them _(human decision, 2026-10-26: its 15-minute limit had nothing behind it; a check takes about the same time for any length, since only a 5-minute clip is measured)_. The input's `aria-describedby` points to the error. No popup: the label already says what to paste, so the intro is dropped. _(was: intro and hint in a speech-bubble popup from the info button; before that, intro under the H2 and hint under the button)_
+5. **Table card** (white card, subtle border, large rounded corners). `flower_2.png` decorative at top-right corner on `lg`+ _(human decision, 2026-12-07)_.
+   - H2 alone.
+   - Table with an sr-only caption. Columns: rank, channel, score. The Score header has a small info "i" right after it (`InfoTip`: small navy-outlined circle, navy “i” in Shantell Sans, 44 px touch target) with the score explanation in the popover from `frontend/design/STYLE.md`, opening below the "i" so it covers table rows rather than the heading, above it when there is no room below. Shown while the mouse hovers; a click/tap or Enter/Space keeps it open until clicked again, Escape, or a click outside. Below `sm` its touch area overlaps the header's text, so the narrow score column fits it.
+   - Every row has the same height _(human decision, 2026-12-07)_: a two-line name with 12 px above and below (72 px, down from 80), so a one-line row ends with less empty space. “See full channel rankings →” sits 16 px below the table _(human decision, 2026-12-07: the 80 px rows and 24 px margin left a large gap above the link)_.
+   - Rank cell: the rank right-aligned in a narrow fixed-width column, `tabular-nums`, slate. Equal scores share a rank, as on `/rankings` (plan 007).
+   - Name cell: the channel name clamped to 2 lines (full name stays in the DOM). The names are fixed in the frontend with the IDs, so they're in the built HTML for readers without JavaScript (plan 011).
+   - Score cell: from `sm`, the integer and the segmented score meter from `frontend/design/STYLE.md` (5 segments, `aria-hidden`; one colour per score, cool → warm) beside it. Below `sm`, one block in the meter's colour for that score, then the integer, in a narrower column _(human decision, 2026-12-07: the full meter crowded the names on phones)_. **New in `STYLE.md`** (Score meter, one-block form).
+   - “See full channel rankings →” link.
+   - States: loading = the names, with grey skeletons in the rank and score cells (`aria-busy`) plus sr-only loading text; error = message + retry button. No empty state: the five rows are always there, and a channel that has left the dataset is dropped.
 6. **Footer** (shared layout): copyright on the left, footer links on the right on `md`+ _(was: links left, copyright right)_; stacked below `md` with the links first. _(was: also a “Source code on GitHub” link)_ No contact email for now. "Cookie settings" comes with the cookie-banner plan.
 
 ### Copy
@@ -90,6 +91,7 @@ Final text for every string on the page. `{…}` = filled in at runtime. Arrows 
 | Input label | YouTube link or video ID |
 | Placeholder | https://www.youtube.com/watch?v=… |
 | Button | Check video → |
+| Link | See full video rankings → _(human decision, 2026-12-07)_ |
 | Error: empty | Paste a YouTube link or video ID first. |
 | Error: not valid | That doesn’t look like a YouTube link or video ID. |
 
@@ -97,22 +99,16 @@ Final text for every string on the page. `{…}` = filled in at runtime. Arrows 
 
 | Where | Text |
 |---|---|
-| H2 | Stimulation rankings _(was: “Most stimulating”; briefly “Most and least stimulating”)_ |
-| Segmented control `aria-label` | Show ranking of |
-| Segmented control options | Channels · Videos _(human decision, 2026-11-29: channel scores tell parents more than single videos)_ |
-| Caption (channels / videos) | The 3 most and 3 least stimulating channels / The 3 most and 3 least stimulating videos _(was: Top 5 most stimulating videos / channels)_ |
-| Gap row | Least stimulating _(human decision, 2026-11-02: no arrow)_ _(was: “…”; briefly “{n} videos in between” / “{n} channels in between”)_ |
-| Bottom ranks (sr-only) | 3rd least stimulating · 2nd least stimulating · least stimulating (shown as −3, −2, −1) |
-| Column headers | # (sr-only: Rank) · Video *or* Channel · Score + info “i” |
+| H2 | Compare channels _(human decision, 2026-12-07)_ |
+| Caption (sr-only) | Popular channels, most stimulating first |
+| Column headers | # (sr-only: Rank) · Channel · Score + info “i” |
+| Channel names | As on YouTube: CoComelon JJ's Animal Time - Nursery Rhymes · Baby Shark - Pinkfong Kids’ Songs & Stories · Disney Kids · Ms Rachel - Toddler Learning Videos · Pingu - Official Channel (see Open questions) |
 | Score info button label (sr) | About the score |
-| Video row, second line | {channel name} |
-| Channel row, second line | {n} videos |
-| Score info popup | Scores range from 0 to 100. Videos with higher scores are more stimulating. _(human decision, 2026-11-09: keep it simple, “stimulating” not “intense”, no word on how channel scores are worked out)_ _(was: footnote under the table)_ |
-| Link | See full rankings → |
+| Score info popup | Scores range from 0 to 100. Videos with higher scores are more stimulating. _(human decision, 2026-11-09: keep it simple, “stimulating” not “intense”, no word on how channel scores are worked out)_ |
+| Link | See full channel rankings → _(human decision, 2026-12-07)_ |
 | Loading (sr-only) | Loading rankings… |
 | Error | We couldn’t load the rankings. |
 | Error button | Try again |
-| Empty | No rankings yet. |
 
 **Footer**
 
@@ -150,7 +146,7 @@ GET /api/channels?sort=score&order=desc|asc&limit=3
   → { items: [{ name: string, score: number, videoCount: number, … }], total: number }
 ```
 
-The list endpoints' full contract (sorting by measurement, `order`, category, search, paging, and the extra item fields) is owned by plan 007; the home card uses `sort=score`, `order=desc|asc` and `limit` _(human decision, 2026-10-15, plan 007: `sort=score_desc|score_asc` became `sort=score&order=desc|asc`)_. The home table makes one request per end and view. `score` is rounded to 1 decimal by the backend; the frontend shows it as an integer.
+The list endpoints' full contract (sorting by measurement, `order`, category, search, paging, and the extra item fields) is owned by plan 007. The home table makes one request: `GET /api/channels?ids=<id>,<id>,…` (**new, additive**, 2026-12-07), which returns just those channels, in rank order, each with the `rank` and `score` it has in the default ranking. Like `q`, `ids` only picks rows and never changes ranks. Up to 20 IDs, each `^UC[A-Za-z0-9_-]{22}$`; unknown IDs are left out; anything else → 422. It isn't logged as a search (plan 014), since it's the page asking, not the visitor. `score` is rounded to 1 decimal by the backend; the frontend shows it as an integer.
 
 ## Backend (steps 7–8)
 
@@ -194,6 +190,13 @@ The list endpoints' full contract (sorting by measurement, `order`, category, se
 9. **Connect.** Frontend uses the real backend when `NEXT_PUBLIC_API_BASE` is set; run both locally and check the page end to end. `frontend/.env.example` now defaults to the local backend (`http://localhost:8000`, mock off); CI builds keep using the mock.
 10. **Safari fixes** (2026-10-30, plan 017). In Safari, a tap anywhere in the rankings card opened the least stimulating video, as Safari ignores `relative` on a table row. The name's link now covers its cell, and a click elsewhere in the row opens it (`LinkedRow`). The Videos/Channels pill gets its own height (`min-h-9`). `STYLE.md` (Tables, Segmented control, Browser pitfalls); tests.
 11. **Quieter gap row** (2026-11-02). The gap row becomes the divider described under Elements (no row lines, dotted rules, no arrow), so it no longer looks clickable; “See full rankings →” stays under the table _(human decision, 2026-11-02)_. Also the loading state's gap row. `STYLE.md` (Muted note); component test for the divider's text and that it has no link; the E2E home spec and the Safari check still pass.
+12. **Familiar channels** (2026-12-07). Reviewed as mockups in seven rounds.
+    - Backend: `ids` on `GET /api/channels` as in the API contract; pytest (only the listed channels, real ranks and shared ranks, rank order, unknown IDs left out, more than 20 or a bad ID → 422, not logged as a search).
+    - `api.ts`: the `ids` param; mock mode returns made-up rows for the given IDs.
+    - Table card as in Elements: the five fixed channels, rank, one-block score below `sm`, “See full channel rankings →”; the segmented control, gap row and both-ends logic go.
+    - Check-a-video card: “See full video rankings →”; decorations from `lg`.
+    - `STYLE.md`: the one-block score.
+    - Tests: component tests for both cards (rows in rank order, links, a missing channel dropped, loading and error states, button name, axe); the E2E home spec, the no-JavaScript check (names in the built HTML), the 320 px reflow and keyboard path, and the Safari check; the How it works spec still finds the button. Screenshots at 360, 768 and 1280 px.
 
 ## Review decisions
 
@@ -221,10 +224,12 @@ Human decisions from the step 6 review of the page on mock data (recorded per th
 20. **Videos/Channels is a segmented control on the same line as the H2, on its right** (instead of two chips).
 21. **A little more space between the table's columns** (rank → name 16/20 px, name → score 16/24 px, phone/desktop).
 22. **The footer copyright says “© {year} HyperStim?”** instead of “© {year} HyperStim Research Team”.
+23. **The table card shows five familiar channels** (2026-12-07; see Decisions and Elements, Table card). This replaces decisions 14, 15, 19 and 20 for the home card: no “Stimulation rankings” title, gap row, −3/−2/−1 ranks, or Videos/Channels control.
 
 ## Open questions
 
-None.
+1. **Short channel names?** The full YouTube names of CoComelon JJ's Animal Time and Baby Shark get cut off after two lines on phones. Short names (e.g. “CoComelon JJ's Animal Time”, “Baby Shark - Pinkfong”) would fit, but they'd be our wording, not YouTube's.
+2. **One-block score on `/rankings` too?** Its phone layout still uses the full meter (plan 007).
 
 ## Resolved questions
 
