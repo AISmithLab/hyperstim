@@ -187,6 +187,10 @@ _CRAFT_TITLE = re.compile(
 )
 _NUMBERED_EPISODE = re.compile(r"\b(?:episode|ep\.?)\s*#?\s*\d+\b", re.I)
 _HOW_TO_TITLE = re.compile(r"\bhow to\s+\w+", re.I)
+_SONG_TITLE = re.compile(r"\bsongs?\b", re.I)
+_CONCEPT_SONG_TITLE = re.compile(
+    r"\b(?:abcs?|alphabet|counting|(?:short|long) vowels?)\s+songs?\b", re.I
+)
 
 
 def classify_memberships(row):
@@ -197,6 +201,10 @@ def classify_memberships(row):
         primary = "gaming"
     elif _CRAFT_TITLE.search(title):
         primary = "play"
+    elif _CONCEPT_SONG_TITLE.search(title) or (
+        _SONG_TITLE.search(title) and _LESSON_TITLE.search(title)
+    ):
+        return "music", ("music", "educational")
     elif _LESSON_TITLE.search(title):
         primary = "educational"
     elif _NUMBERED_EPISODE.search(title):

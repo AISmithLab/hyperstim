@@ -614,6 +614,19 @@ By hand (the team), in order:
 
 **Open questions.** How many eligible uploads have original intake metadata? How many scorable Gaming positives and mixed-category examples will the fresh review yield? Use the resulting sample counts and uncertainty when deciding whether the evidence supports rollout.
 
+### Category classification regression fixture (2026-12-08) _(human decision: approved the regression fixture and cleared reviewed labels and sampling groups for the public repository)_
+
+- **Goal.** Preserve the 118 reviewed category sets as a reusable TSV fixture under `backend/tests/`. Include video ID, title, sample group, and canonical reviewed memberships. Omit reviewer notes. Keep the fixture out of the production dataset loader and API.
+- **Regression test.** Run `classify_memberships()` on the same title-only inputs and require at least 72 exact membership-set matches across the 100 core videos, the measured PR baseline. Verify unique IDs, valid labels, and expected group sizes. Keep the 18 targeted cases available for separate diagnostics. Report actual and required counts on failure.
+- **Future use.** Keep the original results in this plan. Treat the TSV as development regression data once it guides classifier edits. Use fresh, channel-disjoint reviews to evaluate subsequent rollout candidates.
+
+### Educational songs (2026-12-08)
+
+- **PR #10.** Update the draft description with core and targeted results, the paired richer-metadata comparison, the TF-IDF training limitations, and the sensitivity check excluding previously discussed cases. Keep individual reviews and notes out of the description.
+- **Rule** _(human decision, 2026-12-08)_. When the title identifies a song and explicitly names a lesson or a concept being taught, keep Music and add Educational. Require evidence of both in the video-specific title segment. Preserve Music as the primary category for those cases. Use the fixture for development without video-ID or channel overrides.
+- **Verification.** The revised rule cleared the core regression gate and recovered both memberships for six of the ten targeted songs.
+- **Rollout.** Prepare a fresh channel-disjoint blind sample after freezing the candidate. Review the new results before deciding whether to adopt the rule or backfill published categories.
+
 ## Review decisions
 
 Decisions made while building (2026-10-26), each in its spot above where it fits there:
