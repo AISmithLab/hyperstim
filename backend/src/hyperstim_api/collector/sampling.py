@@ -30,9 +30,9 @@ FIRST_YEAR = 2015  # v2's first year (YouTube Kids' launch)
 SETTLE_S = 24 * 3600  # an upload is checked once it's a day old
 REGION = "US"
 # A third of each day's downloads (UTC) goes to exploring: new channels' first videos and their
-# catch-up (`catch_up_order`); the rest to expanding the channels in (`pick_order`).
+# catch-up (`catch_up_order`); the rest to expanding the channels in (`pick_order`). The third
+# alone sets how many channels join a day (no cap since 2026-12-10).
 EXPLORE_SHARE = Fraction(1, 3)
-FIRST_VIDEOS_PER_DAY = 3  # channels that get their first video in a day (UTC), at most
 # A new channel catches up to at least this many videos, and this many a year, so it isn't
 # scored from one or two (fewer only when it has nothing more to take); a channel that falls
 # back under it catches up again (2026-11-30).

@@ -207,8 +207,7 @@ def first_videos_line(store: Store, now: float) -> str:
     return (
         f"Exploring today: {explored} of {downloads} downloads "
         f"(share {sampling.EXPLORE_SHARE}); {len(plan(store, now)[1])} channels catching up; "
-        f"first videos today: {store.first_videos_today(now)} of "
-        f"{sampling.FIRST_VIDEOS_PER_DAY} channels"
+        f"first videos today: {store.first_videos_today(now)} channels"
     )
 
 

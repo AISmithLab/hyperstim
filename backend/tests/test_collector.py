@@ -1488,7 +1488,7 @@ def test_a_channel_catching_up_with_nothing_ready_doesnt_hold_back_first_videos(
     assert collected_ids(collector)[-1] == numbers[1]
 
 
-def test_at_most_3_channels_get_their_first_video_a_day(
+def test_new_channels_get_their_first_videos_with_no_daily_cap(
     tmp_path: Path, youtube: FakeYouTube, pipeline: FakePipeline
 ) -> None:
     clock = Clock()
@@ -1503,16 +1503,10 @@ def test_at_most_3_channels_get_their_first_video_a_day(
         eligible_waiting(store, channel_id, [video_id], 2024)  # caught up with it
     failing(pipeline, numbers[0])  # a failed first download doesn't use up a slot
     run(collector, clock, 6, step=3600)
-    assert collected_ids(collector) == numbers[1:4]
-    assert store.first_videos_today(clock.now) == 3
-    assert store.ready(clock.now) == 0  # the 5th new channel's video waits for tomorrow
-    assert explore_flags(store) == [1, 1, 1, 1]  # the failed one was exploring too
-    # The next day: the failed one is tried again once it's due, then the 5th.
-    clock.now += DAY_S - 6 * 3600
-    run(collector, clock, 6, step=3600)
-    assert collected_ids(collector)[3] == numbers[4]
-    assert store.failures(numbers[0]) == 2
-    assert store.first_videos_today(clock.now) == 1
+    assert collected_ids(collector) == numbers[1:]  # 4 in a day: no cap (2026-12-10)
+    assert store.first_videos_today(clock.now) == 4
+    assert store.ready(clock.now) == 0  # only the failed one, waiting for its retry
+    assert explore_flags(store) == [1, 1, 1, 1, 1]  # the failed one was exploring too
 
 
 def subscribed(store: Store, channel_id: str, subscribers: int, title: str = "C") -> None:
@@ -1552,7 +1546,7 @@ def test_the_waiting_channel_with_the_most_subscribers_gets_the_first_video(
     assert [r["id"] for r in store.waiting_channels()] == [unjudged, big, tied, small]
     run(collector, clock, 4, step=3600)
     assert [channel_of(store, v) for v in collected_ids(collector)] == [tied, big, small]
-    assert store.first_videos_today(clock.now) == 3  # still at most 3 a day
+    assert store.first_videos_today(clock.now) == 3
 
 
 def test_checks_reach_the_new_channel_with_the_most_subscribers_first(
@@ -1780,7 +1774,7 @@ def test_status_shows_the_days_exploring_and_the_channels_catching_up(
     store = collector.store
     assert first_videos_line(store, clock.now) == (
         "Exploring today: 0 of 0 downloads (share 1/3); 0 channels catching up; "
-        "first videos today: 0 of 3 channels"
+        "first videos today: 0 channels"
     )
     new_channel(store, TINY)
     fill_floor(store, TINY, 1, year=2024)
@@ -1789,7 +1783,7 @@ def test_status_shows_the_days_exploring_and_the_channels_catching_up(
     store.log_attempt("tny0000001", clock.now, "failed")
     assert first_videos_line(store, clock.now) == (
         "Exploring today: 1 of 1 downloads (share 1/3); 1 channels catching up; "
-        "first videos today: 0 of 3 channels"
+        "first videos today: 0 channels"
     )
 
 
@@ -2228,7 +2222,8 @@ def test_export_is_read_by_the_api(
                  "ch_held also counts channels whose thin years have nothing ready; "
                  "Channels under 5 videos refilled first; those that can't reach 5 left out; "
                  "Channels of videos visitors check join, ahead of the waiting ones; "
-                 "Channels with under 30% kids' videos left out, taken out that day"}
+                 "Channels with under 30% kids' videos left out, taken out that day; "
+                 "No cap on new channels a day; the third for new channels sets the pace"}
     ]  # fmt: skip
     assert "CHANGELOG.tsv" not in [p.name for p in collected_files(folder)]
 
@@ -3436,7 +3431,7 @@ def test_a_visitors_channel_gets_the_next_first_video_and_its_checks_first(
     assert [r["id"] for r in store.waiting_channels()] == [visitor, big, small]
     run(collector, clock, 4, step=3600)
     assert [channel_of(store, v) for v in collected_ids(collector)] == [visitor, big, small]
-    assert store.first_videos_today(clock.now) == 3  # still at most 3 a day
+    assert store.first_videos_today(clock.now) == 3
 
     # Its uploads are checked first too, ahead of a bigger discovered channel's.
     late, huge = "UC" + "1" * 22, "UC" + "z" * 22

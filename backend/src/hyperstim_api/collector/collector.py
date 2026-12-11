@@ -752,8 +752,8 @@ class Collector:
         """The next upload to download (plan 013, decision 2). An exploring one while exploring
         has had under a third of today's downloads (`sampling.explore_turn`): the channels
         catching up first, in their order (`sampling.catch_up_order`), the first with an upload
-        ready in a year it needs; with none catching up, a channel's first video while fewer
-        than `FIRST_VIDEOS_PER_DAY` channels got theirs today. Otherwise an expanding one: by
+        ready in a year it needs; with none ready, a channel's first video (no daily cap: the
+        third sets the pace, 2026-12-10). Otherwise an expanding one: by
         the channel-first rule over the channels in, the first channel in line with an upload
         ready in one of its years below its threshold, the thinnest such year, its lowest
         number. Either goes to the other when it has nothing ready. A channel catching up with
@@ -777,9 +777,7 @@ class Collector:
                 for y in years:
                     if y.ready:
                         return self.store.ready_upload(channel_id, y.year, now)
-            if self.store.first_video_left(now):
-                return self.store.first_video(now)
-            return None
+            return self.store.first_video(now)
 
         def expanding() -> Upload | None:
             for channel_id, years in expand:

@@ -16,7 +16,6 @@ from typing import Any
 
 from hyperstim_api.collector import sampling
 from hyperstim_api.collector.sampling import (
-    FIRST_VIDEOS_PER_DAY,
     IN_ALL_MIN,
     KIDS_ANSWERS_MIN,
     PER_YEAR_MIN,
@@ -431,12 +430,11 @@ class Store:
 
     def ready(self, now: float) -> int:
         """Eligible uploads that can be downloaded now (not waiting for a retry, not of a
-        left-out channel, not a first video once today's are taken)."""
+        left-out channel)."""
         row = self.db.execute(
             "SELECT COUNT(*) AS n FROM uploads WHERE state = 'eligible' AND retry_at <= ? "
-            f"AND channel_id {KEPT} AND (? OR channel_id IN "
-            f"(SELECT channel_id FROM uploads WHERE state IN {IN_STATES}))",
-            (now, self.first_video_left(now)),
+            f"AND channel_id {KEPT}",
+            (now,),
         )
         return int(row.fetchone()["n"])
 
@@ -476,9 +474,6 @@ class Store:
         """Marks the channel catching up (a new one), refilling (`refill`), or neither."""
         value = (2 if refill else 1) if on else 0
         self.db.execute("UPDATE channels SET catching_up = ? WHERE id = ?", (value, channel_id))
-
-    def first_video_left(self, now: float) -> bool:
-        return self.first_videos_today(now) < FIRST_VIDEOS_PER_DAY
 
     def set_scores(self, scores: Iterable[tuple[str, float | None]]) -> None:
         """Dataset videos' scores, where not set yet (they never change)."""
