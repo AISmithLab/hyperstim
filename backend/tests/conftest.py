@@ -148,10 +148,11 @@ def make_client(
         fetch_thumbnail: Fetch | None = None,
         collected_dir: Path | None = None,
         usage_dir: Path | None = None,
+        cors_origins: tuple[str, ...] = (ORIGIN,),
     ) -> TestClient:
         settings = Settings(
             dataset_path=path,
-            cors_origin=ORIGIN,
+            cors_origins=cors_origins,
             analysis_dir=analysis_dir or tmp_path_factory.mktemp("analyses"),
             thumbnail_dir=tmp_path_factory.mktemp("thumbnails"),
             analysis_limit_per_ip=limit_per_ip,

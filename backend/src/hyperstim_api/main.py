@@ -340,7 +340,7 @@ def create_app(
     app.state.datasets = store
     app.state.usage = usage
     app.add_middleware(
-        CORSMiddleware, allow_origins=[settings.cors_origin], allow_methods=["GET", "POST"]
+        CORSMiddleware, allow_origins=list(settings.cors_origins), allow_methods=["GET", "POST"]
     )
 
     @app.get("/api/health")

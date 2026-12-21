@@ -136,3 +136,11 @@ test.describe("YouTube", () => {
     expect(youtubeRequests.every((url) => url.startsWith("https://www.youtube-nocookie.com/"))).toBe(true);
   });
 });
+
+test("robots.txt is served at the root and names the sitemap (plans 010, 011)", async ({ request }) => {
+  const response = await request.get("/robots.txt");
+  expect(response.ok()).toBe(true);
+  const text = await response.text();
+  expect(text).toMatch(/User-Agent: \*\nAllow: \//);
+  expect(text).toMatch(/Sitemap: \S+\/sitemap\.xml/);
+});

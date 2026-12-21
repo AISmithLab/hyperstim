@@ -52,6 +52,21 @@ A lightweight release with one command: `main` is the latest dev version, prod r
 - **The first release goes to this repo's Pages; the old site is deployed elsewhere and isn't affected** _(human decision, 2026-10-17)_.
 - **The YouTube API key is the one dev uses** _(human decision, 2026-10-17)_; dev and prod share its quota (10,000 units/day; a new analysis costs 1, prod caps at 1,000/day). In Google Cloud, restrict the key to the YouTube Data API and to the server's IP (dev and prod both run there).
 
+### Move to a subdomain (2026-12-21) _(human decision)_
+
+Serve the site at `https://<sub>.aismithlab.com/`, with `<sub>` = `hyperstim` _(human decision)_, instead of `https://aismithlab.com/hyperstim/`. The Pages custom domain is set on this repo, so it no longer depends on the org site's domain, and URLs no longer start with `/hyperstim`.
+
+- **No base path.** `NEXT_PUBLIC_BASE_PATH` becomes empty, as in local dev; the code already handles that. `deploy.yml` stops requiring the variable (an empty value is now valid). The site's origin comes from `NEXT_PUBLIC_SITE_ORIGIN` = `https://<sub>.aismithlab.com`.
+- **Custom domain on this repo's Pages**, set in Settings → Pages (with Actions deploys there's no `CNAME` file). DNS: a `CNAME` record `<sub>` → `<owner>.github.io`, in the domain's DNS on AWS (Route 53). GitHub then issues the HTTPS certificate; "Enforce HTTPS" is turned on once it's ready.
+- **The domain isn't verified with GitHub** (org settings → Pages → verified domains) _(human decision, 2026-12-21: lab members may host sites from personal GitHub accounts under the lab's domain, and verification would block them)_. Instead the `CNAME` record is added only right after the repo claims the name, and removed if the repo ever gives it up, so no other account can claim a name that points at GitHub.
+- **Old URLs:** once a project repo has its own custom domain, Pages should redirect `aismithlab.com/hyperstim/…` to `<sub>.aismithlab.com/…` and keep the rest of the path. Checked right after the switch. If it doesn't, the org site's repo needs redirect pages (not this repo; to be decided then).
+- **CORS: `CORS_ORIGIN` takes a comma-separated list of origins** (backend; additive, one origin still works). For the switch, prod allows both the old and the new origin, so the site never loses the API while the backend and the frontend deploy. The old one is removed a week after the switch.
+- **Links in the repo** move to the new address after the switch (before it, they'd be dead): the root `README.md`, the bug-report issue template's placeholder. Docs that describe `/<repo-name>` (001, this plan, `deploy/README.md` "Renaming the repo", `frontend/README.md`, `.env.example`) say instead that the site is at the domain's root; renaming the repo no longer moves the site.
+- **Search engines:** plan 011 (own `robots.txt`, new Search Console property).
+- **Google Analytics:** no change to the code or the property. The same measurement ID keeps working on the new host. Page paths in the reports lose the `/hyperstim` prefix from the switch date. Optional: update the data stream's URL (Admin → Data streams), which is only a label.
+- **Privacy:** no change. Same third parties, same data. The consent choice is kept per origin (`localStorage`), so returning visitors see the banner once more; the policy stays true.
+- **Not breaking** (release version): old URLs redirect.
+
 ### The prod instance
 
 Everything of the instance sits in one directory `<prod-dir>` on the server, so it's easy to find and trace _(human decision, 2026-10-17)_. It's outside home folders (in the system's usual place for what a machine serves): the service user can't enter home folders, and prod shouldn't depend on one person's account _(human decision, 2026-10-17)_. Layout and setup: `deploy/README.md`.
@@ -137,6 +152,27 @@ Not now (add if abuse shows up): fail2ban on repeated 429s; a CDN or bot-check i
 >     - `ci: Number release tags from .1 each day (plan 010)`
 >     - `feat!: Score videos with the v3 feature set (plan 002)` + body `BREAKING CHANGE: scores are not comparable with earlier releases.`
 
+10. **Move to a subdomain (2026-12-21; see the decision above):**
+
+    **Me (Claude):**
+    1. Backend: `CORS_ORIGIN` as a comma-separated list, with tests; `backend/.env.example` and `deploy/server.env.example` comments.
+    2. `deploy.yml`: drop the check for `NEXT_PUBLIC_BASE_PATH`.
+    3. `app/robots.ts` (plan 011).
+    4. Docs (above); the links after the switch. E2E and unit tests that assume a base path stay as they are (the base path still works, just unused in prod).
+
+    **You (team):**
+    1. Merge and release (`hyperstim-release`) with the steps above, while the old address is still live (the frontend still has the base path).
+    - **Me, after that release** (not before: the released backend must read the list, or it takes both origins as one and blocks the live site): add the new origin to `CORS_ORIGIN` in `deploy/server.env`, rerun `sudo deploy/setup.sh`, check the live site still reaches the API.
+    2. **GitHub, this repo**, at a quiet time (the site is broken for the few minutes between 3 and 5, since the build and the address don't match yet): Actions variables: `NEXT_PUBLIC_BASE_PATH` = empty, `NEXT_PUBLIC_SITE_ORIGIN` = `https://<sub>.aismithlab.com`, `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` = the new property's token (plan 011, Move to a subdomain, step 2.1).
+    3. Re-run the latest Deploy workflow (Actions → Deploy → the latest run → Re-run all jobs), so the frontend is built for the new address. No new release needed: the variables are read at build time.
+    4. While it runs: Settings → Pages → Custom domain: `<sub>.aismithlab.com`, Save (the DNS check fails until step 5).
+    5. Right after: **AWS console (Route 53)**, hosted zone `aismithlab.com`: create a record, name `<sub>`, type `CNAME`, value `<owner>.github.io` (the org's Pages host, lowercase), TTL 300. Back in Settings → Pages, wait for the DNS check to pass.
+    6. When the certificate is ready (Settings → Pages shows it; can take up to an hour), tick "Enforce HTTPS".
+    7. **Search Console:** plan 011, step "Move to a subdomain".
+    8. Optional, **Google Analytics:** Admin → Data streams → the web stream → edit the URL to the new address.
+
+    **Checks after the switch (me):** `https://<sub>.aismithlab.com/` loads and calls the API (no CORS errors); `http://` redirects to `https://`; `https://aismithlab.com/hyperstim/rankings/` redirects to `https://<sub>.aismithlab.com/rankings/`; sitemap, canonical and `og:url` use the new origin; `robots.txt` is served. Then the links in the repo (above). A week later: remove the old origin from `CORS_ORIGIN`.
+
 ## Open questions
 
-None.
+- Who has access to the Route 53 hosted zone and this repo's settings (both are needed in the same few minutes, steps 4–5)?

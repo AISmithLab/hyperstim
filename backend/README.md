@@ -26,7 +26,7 @@ See `.env.example`.
 | Variable | Purpose |
 |---|---|
 | `DATASET_PATH` | Dataset TSV (`data/videos.tsv`); its `videos.meta.json` must sit next to it. |
-| `CORS_ORIGIN` | The one origin allowed to call the API (the frontend's URL). |
+| `CORS_ORIGIN` | The origin allowed to call the API (the frontend's URL). Several may be given, comma-separated, while the site moves to a new address. |
 | `ANALYSIS_DIR` | Folder for live analyses: one JSON result per video, plus the running video's temporary clip. Outside the repo on the server (locally `analysis/`, git-ignored). |
 | `THUMBNAIL_DIR` | Folder for cached video thumbnails, one file per video and size. Outside the repo on the server (locally `thumbnails/`, git-ignored). |
 | `ANALYSIS_LIMIT_PER_IP` | New live analyses one IP address may start per hour; `0` = no limit (local development). Optional, default 60. |

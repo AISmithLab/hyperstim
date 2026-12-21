@@ -11,7 +11,7 @@ DEFAULT_LIMIT_PER_DAY = 1000  # new analyses in 24 hours when ANALYSIS_LIMIT_PER
 @dataclass(frozen=True)
 class Settings:
     dataset_path: Path
-    cors_origin: str
+    cors_origins: tuple[str, ...]  # the site's origins; more than one while it moves (plan 010)
     analysis_dir: Path
     thumbnail_dir: Path
     ytdlp_cookies: Path | None = None
@@ -31,6 +31,14 @@ def _required(name: str) -> str:
     if not value:
         raise RuntimeError(f"Environment variable {name} is not set (see .env.example).")
     return value
+
+
+def _origins(raw: str) -> tuple[str, ...]:
+    """Comma-separated origins, each without a trailing slash."""
+    origins = tuple(o.strip().rstrip("/") for o in raw.split(",") if o.strip())
+    if not origins:
+        raise RuntimeError("Environment variable CORS_ORIGIN has no origin in it.")
+    return origins
 
 
 def _limit(name: str, default: int) -> int:
@@ -61,7 +69,7 @@ def load_settings() -> Settings:
     usage = os.environ.get("USAGE_DIR", "").strip()
     return Settings(
         dataset_path=Path(_required("DATASET_PATH")),
-        cors_origin=_required("CORS_ORIGIN").rstrip("/"),
+        cors_origins=_origins(_required("CORS_ORIGIN")),
         analysis_dir=Path(_required("ANALYSIS_DIR")),
         thumbnail_dir=Path(_required("THUMBNAIL_DIR")),
         ytdlp_cookies=Path(cookies) if cookies else None,

@@ -35,12 +35,13 @@ Then make the first release with `hyperstim-release`.
 0. Settings → Rules → Rulesets → New tag ruleset: target `v*`; restrict creations, updates and deletions; bypass: repository admins only. The data bot's deploy key can push to `main`, so this keeps it from starting a deployment (plan 013).
 
 1. Settings → Pages → Build and deployment: source **GitHub Actions**.
+   Then, on the same page, Custom domain: the site's subdomain (`<sub>.<domain>`); then a `CNAME` record `<sub>` → `<owner>.github.io` in the domain's DNS, added right after, never before (the domain isn't verified with GitHub, so a record pointing at an unclaimed name could be claimed by any account). Tick "Enforce HTTPS" once the certificate is ready. If the custom domain is ever removed, remove the record too.
 2. Settings → Environments → `github-pages` → Deployment branches and tags: add the tag rule `v*` (by default only `main` may deploy).
 3. Settings → Secrets and variables → Actions → Variables:
    - `NEXT_PUBLIC_API_BASE` = `https://<api-host>/v2`
-   - `NEXT_PUBLIC_BASE_PATH` = `/<repo-name>`
+   - `NEXT_PUBLIC_BASE_PATH` = empty: the site is at the root of its own subdomain (plan 010, Move to a subdomain). The workflow passes it on as is.
    - `NEXT_PUBLIC_GA_ID` = the Google Analytics measurement ID (`G-…`). Optional: without it the site has no consent banner and no analytics. The GA property's settings are in plan 009.
-   - `NEXT_PUBLIC_SITE_ORIGIN` = `https://<domain>` (no path, no trailing slash), for the sitemap and canonical URLs.
+   - `NEXT_PUBLIC_SITE_ORIGIN` = `https://<sub>.<domain>` (no path, no trailing slash), for the sitemap, canonical URLs and `robots.txt`.
    - `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` = the token from Google Search Console's HTML tag. Optional: without it the pages have no verification tag. Search Console setup is in plan 011.
 
 4. **The alert issues' GitHub App** (plan 013, decision 12), by an org owner: the org's settings → Developer settings → GitHub Apps → New GitHub App. Homepage URL: the repo; Webhook: **Active** off; no callback or setup URL, no user authorization; Permissions → Repository permissions → **Issues: Read and write** (nothing else; "Metadata: Read" is added by GitHub); installable **only on this account**. Then on the app's page: note the **App ID**, **Generate a private key** (a `.pem` downloads), and **Install App** on the org with only this repo. Copy the `.pem` to the server outside the repo (`chmod 600`), put the ID in `ALERT_APP_ID` and the file's path in `ALERT_APP_KEY` in `server.env`, run `sudo deploy/setup.sh` (it installs a root-only copy) and delete the downloaded file; later runs keep the installed key. Without the app the hourly check only logs what it would post. The app can't push, read secrets or change settings; its issues show as the app's bot and are fixed templates (`backend/src/hyperstim_api/collector/alerts.py`), never log text. A lost or leaked key: generate a new one on the app's page, delete the old one there, put the new file's path in `ALERT_APP_KEY` and run `setup.sh` again.
@@ -89,14 +90,10 @@ The data bot is a separate system user (no login, no sudo) with the only key tha
 
 ## Renaming the repo
 
-The site's path is the repo's name (`<domain>/<repo-name>/`), so renaming the repo moves the site. It was renamed once: `hyperstimulation-website` → `hyperstim` (2026-10-17, plan 010). This repo never writes the name; it lives in:
+The site is at its own subdomain (plan 010), so renaming the repo doesn't move it. It was renamed once: `hyperstimulation-website` → `hyperstim` (2026-10-17, plan 010), back when the name was the site's path. After a rename:
 
-1. GitHub: the repo name, and the Actions variable `NEXT_PUBLIC_BASE_PATH` (`/<new-name>`).
-2. Each clone: `git remote set-url origin git@github.com:<owner>/<new-name>.git` (GitHub redirects the old URL, but don't rely on it).
-3. The prod clone: run `sudo deploy/setup.sh` from an updated clone; it points the prod clone at the new URL.
-4. A new release (`hyperstim-release`), so the frontend is built under the new path.
-
-The old address then returns 404: GitHub doesn't redirect a renamed repo's Pages. Links elsewhere (other sites, papers, posts) need updating by hand. If something still points at the old name, it's one of the places above.
+1. Each clone: `git remote set-url origin git@github.com:<owner>/<new-name>.git` (GitHub redirects the old URL, but don't rely on it).
+2. The prod clone: run `sudo deploy/setup.sh` from an updated clone; it points the prod clone at the new URL.
 
 ## Day to day
 

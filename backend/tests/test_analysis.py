@@ -832,7 +832,7 @@ def test_the_app_asks_the_data_api_only_with_a_key(
     def settings(key: str | None) -> Settings:
         return Settings(
             dataset_path=dataset,
-            cors_origin=ORIGIN,
+            cors_origins=(ORIGIN,),
             analysis_dir=tmp_path / "analyses",
             thumbnail_dir=tmp_path / "thumbs",
             youtube_api_key=key,

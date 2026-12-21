@@ -62,7 +62,7 @@ Steps (all built 2026-11-12):
 
 - Next.js App Router, TypeScript, Tailwind, `output: "export"`. Deployed by a GitHub Actions workflow when a release tag is pushed, so `main` is the latest dev version and the live site can be behind it (plan 010) _(human decision, 2026-10-17)_.
 - Backend URL injected at build time via `NEXT_PUBLIC_API_BASE` (GitHub Actions variable), not hard-coded.
-- Served as a GitHub Pages project page, so the app uses `basePath` = `/<repo-name>` (set from env so it can change).
+- Served by GitHub Pages at its own subdomain, with no `basePath` _(human decision, 2026-12-21; was a project page at `/<repo-name>`, plan 010)_. `basePath` is still read from env, so the site can be served under a path again.
 - Pages:
   - `/` Home: one-line pitch, one input that accepts a YouTube link or a video ID (no file upload), a few highlighted videos, links into the rest of the site.
   - `/rankings` Sortable, filterable, paginated table of all videos (score, category breakdown, topic, era, etc.). Each row links to its detail page.

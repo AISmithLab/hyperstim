@@ -33,7 +33,6 @@ jobs:
       - name: Check the Actions variables
         run: |
           [ -n "$NEXT_PUBLIC_API_BASE" ] || { echo "Actions variable NEXT_PUBLIC_API_BASE is not set"; exit 1; }
-          [ -n "$NEXT_PUBLIC_BASE_PATH" ] || { echo "Actions variable NEXT_PUBLIC_BASE_PATH is not set"; exit 1; }
           [ -n "$NEXT_PUBLIC_SITE_ORIGIN" ] || { echo "Actions variable NEXT_PUBLIC_SITE_ORIGIN is not set"; exit 1; }
       - uses: actions/setup-node@v4
         with:

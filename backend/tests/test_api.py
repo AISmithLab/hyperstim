@@ -203,13 +203,37 @@ def env(monkeypatch: pytest.MonkeyPatch) -> pytest.MonkeyPatch:
 def test_settings_from_env(env: pytest.MonkeyPatch) -> None:
     settings = load_settings()
     assert settings.dataset_path == Path("data/videos.tsv")
-    assert settings.cors_origin == ORIGIN
+    assert settings.cors_origins == (ORIGIN,)
     assert settings.analysis_dir == Path("analysis")
     assert settings.thumbnail_dir == Path("thumbnails")
     assert settings.ytdlp_cookies is None
     assert settings.analysis_limit_per_ip == 60  # unset: limited all the same
     assert settings.analysis_limit_per_day == 1000
     assert settings.api_docs
+
+
+def test_settings_take_several_origins(env: pytest.MonkeyPatch) -> None:
+    env.setenv("CORS_ORIGIN", f" {ORIGIN}/ , https://new.example.org,")
+    assert load_settings().cors_origins == (ORIGIN, "https://new.example.org")
+
+
+def test_settings_reject_an_empty_origin_list(env: pytest.MonkeyPatch) -> None:
+    env.setenv("CORS_ORIGIN", " , ")
+    with pytest.raises(RuntimeError, match="CORS_ORIGIN"):
+        load_settings()
+
+
+def test_cors_allows_each_configured_origin(
+    dataset_path: Path, make_client: Callable[..., TestClient]
+) -> None:
+    """While the site moves (plan 010), both its old and new address may call the API."""
+    second = "https://new.example.org"
+    client = make_client(dataset_path, cors_origins=(ORIGIN, second))
+    for origin in (ORIGIN, second):
+        response = client.get("/api/meta", headers={"Origin": origin})
+        assert response.headers["access-control-allow-origin"] == origin
+    other = client.get("/api/meta", headers={"Origin": "https://example.org"})
+    assert "access-control-allow-origin" not in other.headers
 
 
 @pytest.mark.parametrize("name", ["ANALYSIS_DIR", "THUMBNAIL_DIR"])
