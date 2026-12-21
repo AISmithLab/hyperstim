@@ -39,7 +39,7 @@ Then make the first release with `hyperstim-release`.
 2. Settings → Environments → `github-pages` → Deployment branches and tags: add the tag rule `v*` (by default only `main` may deploy).
 3. Settings → Secrets and variables → Actions → Variables:
    - `NEXT_PUBLIC_API_BASE` = `https://<api-host>/v2`
-   - `NEXT_PUBLIC_BASE_PATH` = empty: the site is at the root of its own subdomain (plan 010, Move to a subdomain). The workflow passes it on as is.
+   - `NEXT_PUBLIC_BASE_PATH`: not set. The site is at the root of its own subdomain (plan 010, Move to a subdomain); GitHub doesn't allow an empty variable, and an unset one reaches the build as empty.
    - `NEXT_PUBLIC_GA_ID` = the Google Analytics measurement ID (`G-…`). Optional: without it the site has no consent banner and no analytics. The GA property's settings are in plan 009.
    - `NEXT_PUBLIC_SITE_ORIGIN` = `https://<sub>.<domain>` (no path, no trailing slash), for the sitemap, canonical URLs and `robots.txt`.
    - `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` = the token from Google Search Console's HTML tag. Optional: without it the pages have no verification tag. Search Console setup is in plan 011.

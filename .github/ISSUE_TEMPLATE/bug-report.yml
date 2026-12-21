@@ -20,7 +20,7 @@ body:
     attributes:
       label: Page link
       description: The page where it happened, if it's on the website.
-      placeholder: https://aismithlab.com/hyperstim/…
+      placeholder: https://hyperstim.aismithlab.com/…
   - type: textarea
     id: what-happened
     attributes:

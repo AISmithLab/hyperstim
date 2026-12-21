@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://aismithlab.com/hyperstim/">
+  <a href="https://hyperstim.aismithlab.com/">
     <img src=".github/readme/banner.png" width="900" alt="HyperStim? How stimulating are the videos your child watches?">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://aismithlab.com/hyperstim/"><b>Website</b></a> &nbsp;|&nbsp;
-  <a href="https://aismithlab.com/hyperstim/how-it-works/">How it works</a> &nbsp;|&nbsp;
-  <a href="https://aismithlab.com/hyperstim/rankings/">Rankings</a> &nbsp;|&nbsp;
-  <a href="https://aismithlab.com/hyperstim/compare/">Compare</a>
+  <a href="https://hyperstim.aismithlab.com/"><b>Website</b></a> &nbsp;|&nbsp;
+  <a href="https://hyperstim.aismithlab.com/how-it-works/">How it works</a> &nbsp;|&nbsp;
+  <a href="https://hyperstim.aismithlab.com/rankings/">Rankings</a> &nbsp;|&nbsp;
+  <a href="https://hyperstim.aismithlab.com/compare/">Compare</a>
 </p>
 
 <p align="center">
