@@ -1,30 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" role="img">
-<title>HyperStim dataset: 19,706 videos and 660 channels on December 23, 2026</title>
+<title>HyperStim dataset: 19,715 videos and 662 channels on December 24, 2026</title>
 <rect width="800" height="380" rx="12" fill="#ffffff"/>
 <text x="24.0" y="36.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#0f2e8a" text-anchor="start" font-weight="700">HyperStim dataset</text>
-<text x="776.0" y="36.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5262" text-anchor="end">updated Dec 23, 2026</text>
+<text x="776.0" y="36.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5262" text-anchor="end">updated Dec 24, 2026</text>
 <line x1="24" x2="48" y1="62" y2="62" stroke="#2f5fd0" stroke-width="3" stroke-linecap="round"/>
-<text x="56.0" y="67.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4a5262" text-anchor="start"><tspan font-weight="700" fill="#0f2e8a">19,706</tspan> videos (left axis)</text>
+<text x="56.0" y="67.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4a5262" text-anchor="start"><tspan font-weight="700" fill="#0f2e8a">19,715</tspan> videos (left axis)</text>
 <line x1="300" x2="324" y1="62" y2="62" stroke="#d9603f" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
-<text x="332.0" y="67.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4a5262" text-anchor="start"><tspan font-weight="700" fill="#0f2e8a">660</tspan> channels (right axis)</text>
+<text x="332.0" y="67.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4a5262" text-anchor="start"><tspan font-weight="700" fill="#0f2e8a">662</tspan> channels (right axis)</text>
 <text x="62.0" y="334.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="end">14,000</text>
-<text x="738.0" y="334.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="start">400</text>
-<line x1="70" x2="730" y1="252.0" y2="252.0" stroke="#0f2e8a" stroke-opacity="0.10"/>
-<text x="62.0" y="256.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="end">16,000</text>
-<text x="738.0" y="256.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="start">500</text>
-<line x1="70" x2="730" y1="174.0" y2="174.0" stroke="#0f2e8a" stroke-opacity="0.10"/>
-<text x="62.0" y="178.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="end">18,000</text>
-<text x="738.0" y="178.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="start">600</text>
+<text x="738.0" y="334.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="start">450</text>
+<line x1="70" x2="730" y1="283.2" y2="283.2" stroke="#0f2e8a" stroke-opacity="0.10"/>
+<text x="62.0" y="287.2" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="end">16,000</text>
+<text x="738.0" y="287.2" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="start">500</text>
+<line x1="70" x2="730" y1="236.4" y2="236.4" stroke="#0f2e8a" stroke-opacity="0.10"/>
+<text x="62.0" y="240.4" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="end">18,000</text>
+<text x="738.0" y="240.4" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="start">550</text>
+<line x1="70" x2="730" y1="189.6" y2="189.6" stroke="#0f2e8a" stroke-opacity="0.10"/>
+<text x="62.0" y="193.6" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="end">20,000</text>
+<text x="738.0" y="193.6" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="start">600</text>
+<line x1="70" x2="730" y1="142.8" y2="142.8" stroke="#0f2e8a" stroke-opacity="0.10"/>
+<text x="62.0" y="146.8" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="end">22,000</text>
+<text x="738.0" y="146.8" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="start">650</text>
 <line x1="70" x2="730" y1="96.0" y2="96.0" stroke="#0f2e8a" stroke-opacity="0.10"/>
-<text x="62.0" y="100.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="end">20,000</text>
+<text x="62.0" y="100.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="end">24,000</text>
 <text x="738.0" y="100.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="start">700</text>
 <line x1="70" x2="730" y1="330" y2="330" stroke="#0f2e8a" stroke-opacity="0.30"/>
-<line x1="148.3" x2="148.3" y1="330" y2="335" stroke="#0f2e8a" stroke-opacity="0.30"/>
-<text x="148.3" y="350.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="middle">Nov 2026</text>
-<line x1="483.9" x2="483.9" y1="330" y2="335" stroke="#0f2e8a" stroke-opacity="0.30"/>
-<text x="483.9" y="350.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="middle">Dec</text>
-<path d="M70.0,277.0 L81.2,274.6 L92.4,261.4 L103.6,248.1 L114.7,207.5 L125.9,206.0 L137.1,205.2 L148.3,203.6 L159.5,202.1 L170.7,199.7 L181.9,197.4 L193.1,195.1 L204.2,193.5 L215.4,191.9 L226.6,189.6 L237.8,187.3 L249.0,185.7 L260.2,184.1 L271.4,182.6 L282.5,180.2 L293.7,179.5 L304.9,178.7 L316.1,177.1 L327.3,174.8 L338.5,172.4 L349.7,172.4 L360.8,172.4 L372.0,171.7 L383.2,170.1 L394.4,168.5 L405.6,167.0 L416.8,165.4 L428.0,164.6 L439.2,163.1 L450.3,160.7 L461.5,159.2 L472.7,158.4 L483.9,156.8 L495.1,167.0 L506.3,165.4 L517.5,163.1 L528.6,160.7 L539.8,158.4 L551.0,157.6 L562.2,155.3 L573.4,153.7 L584.6,151.4 L595.8,149.8 L606.9,148.3 L618.1,146.7 L629.3,144.4 L640.5,142.8 L651.7,141.2 L662.9,138.9 L674.1,136.6 L685.3,134.2 L696.4,131.9 L707.6,131.1 L718.8,129.5 L730.0,127.2" fill="none" stroke="#d9603f" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
-<circle cx="730.0" cy="127.2" r="4.5" fill="#d9603f" stroke="#ffffff" stroke-width="2"/>
-<path d="M70.0,295.5 L81.2,293.5 L92.4,288.4 L103.6,283.2 L114.7,278.6 L125.9,273.8 L137.1,269.4 L148.3,266.9 L159.5,265.3 L170.7,262.7 L181.9,259.9 L193.1,255.5 L204.2,251.1 L215.4,247.0 L226.6,242.3 L237.8,237.4 L249.0,234.0 L260.2,230.7 L271.4,227.1 L282.5,222.8 L293.7,220.0 L304.9,216.0 L316.1,212.7 L327.3,208.3 L338.5,204.6 L349.7,201.1 L360.8,197.4 L372.0,194.4 L383.2,191.4 L394.4,188.0 L405.6,184.4 L416.8,181.3 L428.0,183.0 L439.2,179.5 L450.3,175.7 L461.5,171.4 L472.7,168.7 L483.9,164.8 L495.1,176.9 L506.3,174.5 L517.5,170.4 L528.6,167.3 L539.8,164.7 L551.0,161.6 L562.2,159.2 L573.4,155.8 L584.6,152.0 L595.8,148.8 L606.9,145.1 L618.1,141.4 L629.3,138.1 L640.5,134.8 L651.7,131.0 L662.9,128.3 L674.1,124.1 L685.3,121.3 L696.4,118.6 L707.6,115.7 L718.8,112.5 L730.0,107.5" fill="none" stroke="#2f5fd0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="730.0" cy="107.5" r="4.5" fill="#2f5fd0" stroke="#ffffff" stroke-width="2"/>
+<line x1="147.0" x2="147.0" y1="330" y2="335" stroke="#0f2e8a" stroke-opacity="0.30"/>
+<text x="147.0" y="350.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="middle">Nov 2026</text>
+<line x1="477.0" x2="477.0" y1="330" y2="335" stroke="#0f2e8a" stroke-opacity="0.30"/>
+<text x="477.0" y="350.0" font-family="Nunito, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4a5262" text-anchor="middle">Dec</text>
+<path d="M70.0,313.2 L81.0,310.3 L92.0,294.4 L103.0,278.5 L114.0,229.8 L125.0,228.0 L136.0,227.0 L147.0,225.2 L158.0,223.3 L169.0,220.5 L180.0,217.7 L191.0,214.9 L202.0,213.0 L213.0,211.1 L224.0,208.3 L235.0,205.5 L246.0,203.6 L257.0,201.8 L268.0,199.9 L279.0,197.1 L290.0,196.2 L301.0,195.2 L312.0,193.3 L323.0,190.5 L334.0,187.7 L345.0,187.7 L356.0,187.7 L367.0,186.8 L378.0,184.9 L389.0,183.0 L400.0,181.2 L411.0,179.3 L422.0,178.4 L433.0,176.5 L444.0,173.7 L455.0,171.8 L466.0,170.9 L477.0,169.0 L488.0,181.2 L499.0,179.3 L510.0,176.5 L521.0,173.7 L532.0,170.9 L543.0,169.9 L554.0,167.1 L565.0,165.3 L576.0,162.5 L587.0,160.6 L598.0,158.7 L609.0,156.8 L620.0,154.0 L631.0,152.2 L642.0,150.3 L653.0,147.5 L664.0,144.7 L675.0,141.9 L686.0,139.1 L697.0,138.1 L708.0,136.2 L719.0,133.4 L730.0,131.6" fill="none" stroke="#d9603f" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="730.0" cy="131.6" r="4.5" fill="#d9603f" stroke="#ffffff" stroke-width="2"/>
+<path d="M70.0,309.3 L81.0,308.1 L92.0,305.0 L103.0,301.9 L114.0,299.2 L125.0,296.3 L136.0,293.6 L147.0,292.1 L158.0,291.2 L169.0,289.6 L180.0,287.9 L191.0,285.3 L202.0,282.7 L213.0,280.2 L224.0,277.4 L235.0,274.4 L246.0,272.4 L257.0,270.4 L268.0,268.2 L279.0,265.6 L290.0,264.0 L301.0,261.6 L312.0,259.6 L323.0,257.0 L334.0,254.7 L345.0,252.6 L356.0,250.5 L367.0,248.6 L378.0,246.8 L389.0,244.8 L400.0,242.6 L411.0,240.8 L422.0,241.8 L433.0,239.7 L444.0,237.4 L455.0,234.9 L466.0,233.2 L477.0,230.9 L488.0,238.1 L499.0,236.7 L510.0,234.2 L521.0,232.4 L532.0,230.8 L543.0,229.0 L554.0,227.5 L565.0,225.5 L576.0,223.2 L587.0,221.3 L598.0,219.1 L609.0,216.8 L620.0,214.9 L631.0,212.9 L642.0,210.6 L653.0,209.0 L664.0,206.5 L675.0,204.8 L686.0,203.2 L697.0,201.4 L708.0,199.5 L719.0,196.5 L730.0,196.3" fill="none" stroke="#2f5fd0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="730.0" cy="196.3" r="4.5" fill="#2f5fd0" stroke="#ffffff" stroke-width="2"/>
 </svg>
